@@ -133,6 +133,14 @@
    "fix": "sideways growth; ms rows count letter images + vertical bonds",
    "found_by": "dhruv",
    "at": "2026-11-28T18:47:42+00:00"
+  },
+  {
+   "pattern": "367",
+   "kind": "new",
+   "what": "MS structure printed centred: Dhruv wants left-aligned",
+   "fix": "ms_layout._chem_left",
+   "found_by": "dhruv",
+   "at": "2026-11-28T19:05:57+00:00"
   }
  ],
  "tokens": [],
@@ -207,6 +215,10 @@
   },
   {
    "at": "2026-11-28T18:47:42+00:00",
+   "task": "error C2b --pattern"
+  },
+  {
+   "at": "2026-11-28T19:05:57+00:00",
    "task": "error C2b --pattern"
   }
  ]

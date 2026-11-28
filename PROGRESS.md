@@ -57,7 +57,7 @@ Read this first in every session. Update it before ending a session.
   350 (SVG matrices cut to 3 decimals: 68 approved 2024-2026 figures out of place - fixed, 15 papers rebuilt). C2a APPROVED
   (58 papers; 2023-ON 51 not uploaded = not done). Approved C0/C1 papers re-touched by 345/346/348/349/350 keep their approval
   (cut unchanged). Physics 30 / maths 2 figures carry the 350 risk - frozen, for Dhruv to decide.
-- NEXT: (1) C2b: round 48 closed (4 wrong -> 364-366 fixed), round 50 OPEN (11 items, 2026-11-29; on the page as r49 / feedback_r49 - number 49 was taken by the maths chat) - read feedback_r49, fix, then approve C2b AND re-approve the sessions re-touched by 355-360 (2005 MJ, 2015 MJ, 2022 ON: diagrams / QA notes; 2023-2026 approved sessions: control-code text 357 + 21 MS rows 366), freeze checks, push. Then C3.
+- NEXT: (1) C3a = 2019-ON 2020-FM 2020-MJ 2020-ON (59 papers; 2020-MJ paper 33 not in Releases - ask Dhruv to upload, else record as not done). C3b = 2018-FM 2018-MJ 2018-ON 2019-FM 2019-MJ (66) after it. C2b APPROVED 2026-11-29 (66 papers + 2005 MJ 05, 2015 MJ 51-53 re-approved; rounds 48 + 50 closed). Pre-2023 checks every batch: figure count per theory paper (355), control-code glyphs = 0 (357), all new uncaptioned diagrams on contact sheets (356, 366).
 - 2026-11-18: CHEM stored: 1599 of 1600 PDFs in Releases (only chemistry_0652_to_0620_mapping.pdf, not a Cambridge name,
   stays on branch store-chem). inbox.py now keeps gt/ci/ir/in/eq/one-digit/combined files (302 had been skipped).
   Branches store-chem and store-chem-rest: Dhruv deletes them (this session cannot delete branches).

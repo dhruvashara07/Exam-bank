@@ -7,7 +7,7 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 | C0 | 2005-MJ 2015-MJ 2024-MJ 2026-MJ | 56 | 9.0 | 0.2 | 79.2 | 0.0 | 58.0 | 146.2 | 16 | 26 | 1 | n/a |
 | C1 | 2024-FM 2024-ON 2025-FM 2025-MJ 2025-ON 2026-FM | 70 | 15.5 | 0.2 | 88.1 | 0.0 | 0.4 | 104.0 | 10 | 8 | 2 | n/a |
 | C2a | 2022-ON 2023-FM 2023-MJ 2023-ON | 58 | 14.1 | 0.1 | 52.0 | 0.0 | 0.4 | 66.5 | 10 | 8 | 2 | n/a |
-| C2b | 2021-FM 2021-MJ 2021-ON 2022-FM 2022-MJ | 66 | 8.3 | 0.1 | 39.9 | 0.0 | 0.0 | 48.2 |  | 7 | 0 | n/a |
+| C2b | 2021-FM 2021-MJ 2021-ON 2022-FM 2022-MJ | 66 | 8.3 | 0.1 | 39.9 | 0.0 | 0.0 | 48.2 |  | 11 | 0 | n/a |
 | M0 | 2014-MJ 2019-ON 2021-FM 2025-MJ | 60 | 9.5 | 9.6 | 257.5 | 51.4 | 2766.0 | 3084.4 | 40 | 58 | 5 | n/a |
 | M1 | 2024-FM 2024-MJ 2024-ON 2025-FM 2025-ON 2026-FM 2026-MJ | 90 | 11.7 | 97.4 | 191.6 | 0.0 | 30.1 | 233.4 | 23 | 42 | 2 | n/a |
 | M2 | 2021-MJ 2021-ON 2022-FM 2022-MJ 2022-ON 2023-FM 2023-MJ 2023-ON | 117 | 100.3 | 131.2 | 0.0 | 0.0 | 0.0 | 100.3 | 13 | 28 | 4 | n/a |
@@ -80,6 +80,10 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 - [new] pattern 355: papers before 2023 print no 'Fig.' captions: ZERO figures in every theory/practical paper of 2005 MJ, 2015 MJ, 2021-2022 (approved C0 + 2022 ON included) - diagrams were loose lines + text in the print layout (rotated labels broken), missing from the editable layer → extract: chemistry papers with no caption anywhere use the maths uncaptioned-diagram finder; mark lines '[2]' / '[Total: n]' trimmed off; region_svg respaces words for chemistry ('leastreactive') (found by claude)
 - [new] pattern 356: uncaptioned diagrams: ruled tables as pictures, 'Name ester X.' / [5] in crop, side-by-side labels not pulled in, smallest drawing of a row lost → extract table skip by merged rule segments, row merge, label groups; store FIT_SENT_DOT (diagrams only) + FIT_MARK_LINE (found by claude)
 - [new] pattern 357: control code (BEL) at line starts drew lines as glyph pictures with a ghost letter; 111 papers incl. approved → chemistry: control codes are spaces in store_text.odd + store.unit run split; store rebuilt (found by claude)
+- [new] pattern 364: QA notes inside last practical question (singular headings) → QA_HEADS singular -> data_sheet (found by dhruv)
+- [new] pattern 365: table across parts broken by 6 pt gaps in stacked review picture → no gap between touching units (found by dhruv)
+- [new] pattern 366: diagram cut sideways (reaction product); MS row cut above lower H row → sideways growth; ms rows count letter images + vertical bonds (found by dhruv)
+- [new] pattern 367: MS structure printed centred: Dhruv wants left-aligned → ms_layout._chem_left (found by dhruv)
 
 ### M0
 - [new] pattern 64: equation-editor symbol fonts drew # for x etc. in print and text → store_text MATHS_GLYPHS/MATHS_WIDE by eye (found by claude)

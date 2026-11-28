@@ -85,7 +85,8 @@ chemistry rules written to ERROR_PATTERNS / MS_TABLE_RULES, measured times -> co
 | C7 | 2005-ON 2006 2007 2008 | 34 |
 | C8 | 2002-ON 2003 2004 (combined MS files split first) | 25 |
 C2 / C3 are as big as maths M2 (117): split into a / b. C2a = 2022-ON 2023-FM 2023-MJ 2023-ON (59; 2023-ON paper 51 not in
-Releases), C2b = 2021-FM 2021-MJ 2021-ON 2022-FM 2022-MJ (66).
+Releases), C2b = 2021-FM 2021-MJ 2021-ON 2022-FM 2022-MJ (66). C2a approved 2026-11-28, C2b approved 2026-11-29.
+C3a = 2019-ON 2020-FM 2020-MJ 2020-ON (59; 2020-MJ qp_33 missing), C3b = 2018-FM 2018-MJ 2018-ON 2019-FM 2019-MJ (66).
 
 ## 7. Decisions for Dhruv (asked 2026-11-25; answers recorded in section 8)
 - D1 formulae on the website: runs with sub/superscript as physics (recommended) / LaTeX mhchem.

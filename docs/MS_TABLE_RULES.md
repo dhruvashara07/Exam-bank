@@ -344,3 +344,4 @@ the Answer column below moves down (Marks and Guidance stay). A row's drawn stru
 row (317).
 - (C1 round 45) An empty Marks cell takes the question paper's marks for that part (320). A Guidance note stays level with the
   Answer line it was printed beside, also after the Answer column re-wraps (321).
+- (Chemistry, round 50) Structure pictures in the Answer cell are left-aligned at the text margin, even when printed centred (ERROR_PATTERNS 367).

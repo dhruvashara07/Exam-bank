@@ -1236,3 +1236,7 @@ rebuilds restored too). Guard: `[ $(echo $P | wc -w) -gt 0 ]`.
     (gap < 40 pt), +1.5 pt for italic overhang. MS rows of chemistry stopped above the lower H row of a structure built from narrow
     letter IMAGES (< 12 pt wide) and vertical bonds (2021 FM 42 6(b)(i), 5(c)(ii), 5(g)(ii)) -> ms.structured_rows_table counts
     letter images >= 4 pt wide and short vertical bonds inside the Answer cell. Blast: 21 MS rows, all grew downward (wanted).
+367. RULE (Dhruv, round 49 on the page / 50 in the repo): a structure picture in a chemistry mark-scheme Answer cell starts at
+    the cell's text margin (left-aligned), even where Cambridge printed it centred (2021 FM 42 5(c)(ii), 6(c)(ii)). ->
+    ms_layout._chem_left (chemistry only), unless text stands before it on its own lines. ms_rebuild over all 0620: 10
+    questions moved, all looked at.

@@ -2,13 +2,13 @@
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: git pull,
 then every file it lists (for chemistry read docs/CHEM_PLAN.md instead of MATHS_PLAN), PROGRESS.md NEXT line first. Section 5
 (usage budget) applies.
-Task (only if round 47 is still open): read feedback_r47 on the chemistry review page (own account, PCdP6oibAkjQvGz8mKm73e),
-fix wrong items as classes gated to 0620, approve C2a (58 papers; 2023-ON 51 not uploaded), docs, push.
-Otherwise: chemistry batch C2b = 2021-FM 2021-MJ 2021-ON 2022-FM 2022-MJ (66 papers). Full cycle (skill exam-batch-cycle):
-GitHub pass 1 (ms_marksum hint), ONE Claude check round (ms_overlap.py, zoom formulae at 2x, editable text scan for 'Cl ' and
-BEL - ERROR_PATTERNS 344-348; look at EVERY question a layout fix changes), pass 2, my review round on the chemistry review page,
-fixes as classes gated to 0620, freeze checks (golden 0, nothing under 0625/0607, maths ms_layout hash = baseline computed in the
-same repo), approve, docs, push with pipeline/push.sh, write the NEXT line.
+Task: chemistry batch C3a = 2019-ON 2020-FM 2020-MJ 2020-ON (59 papers; 2020-MJ qp_33 not in Releases - if still missing,
+record it as not done). Full cycle (skill exam-batch-cycle): GitHub pass 1 (ms_marksum hint), ONE Claude check round (ms_overlap.py,
+editable text scan; pre-2023 papers: figures per theory paper > 0 (355), 0 control-code glyphs (357), contact sheets of EVERY new
+uncaptioned diagram (356/366), MS structures left-aligned (367)), pass 2, my review round on the chemistry review page (own account,
+PCdP6oibAkjQvGz8mKm73e), fixes as classes gated to 0620 with blasts over ALL 0620 (ms rows: tools/ms_seg_blast-style with cleaned()),
+freeze checks (golden 0, nothing under 0625/0607), approve, docs, push with pipeline/push.sh, write the NEXT line. Then C3b.
+Round numbers are shared with the maths chat: check review/rounds/ for the next free number before 'review_round.py new'.
 
 # Maths M3b (only when Dhruv has uploaded 2019 MJ; separate chat, shared account)
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: git pull,

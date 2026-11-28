@@ -1956,6 +1956,30 @@ def _wrap_overrun(v, ne):
     return v
 
 
+
+def _chem_left(rows, info):
+    """Chemistry (Dhruv, round 49): a structure picture in the Answer cell starts at the cell's text margin, even where the
+    mark scheme printed it centred - unless text stands before it on its own lines."""
+    if not info:
+        return
+    a, b = info['new_edges'][0], info['new_edges'][1]
+    for v in rows:
+        ims = [im for im in (v.get('images') or []) if im.get('structure') and a <= im['x'] < b]
+        if not ims:
+            continue
+        tx = [t['x'] for t in v['text'] if a < t['x'] < b and t.get('role') != 'mslabel']
+        left = min(tx) if tx else a + 5.3
+        groups = []
+        for im in sorted(ims, key=lambda m: m['y']):
+            g = next((g for g in groups if im['y'] < max(m['y'] + m['h'] for m in g) and im['y'] + im['h'] > min(m['y'] for m in g)), None)
+            (g.append(im) if g else groups.append([im]))
+        for g in groups:
+            y0, y1, x0 = min(m['y'] for m in g), max(m['y'] + m['h'] for m in g), min(m['x'] for m in g)
+            if x0 <= left + 1 or any(y0 - 2 < t['y'] < y1 + 2 and a < t['x'] < x0 for t in v['text']):
+                continue
+            for m in g:
+                m['x'] = round(m['x'] - (x0 - left), 2)
+
 def build(q, store):
     MP.EQUAL_FLEX = subjects.is_maths(str((q.get('paper') or {}).get('syllabus', '0625')))
     MP.CHEM = subjects.is_chem(str((q.get('paper') or {}).get('syllabus', '0625')))   # maths: Answer = Partial Marks width
@@ -2024,6 +2048,8 @@ def build(q, store):
             nxt = out[i + 1] if i + 1 < len(out) else None
             _frame(v, bottom_from=first['new_edges'][0] if nxt is not None and nxt.get('cont') else 0.0,
                    bottom_to=first['new_edges'][1] if v.get('mjoin') else None)
+        if MP.CHEM:
+            _chem_left(out, first)
         return {'w': W, 'h': round(sum(v['h'] for v in out), 2), 'rows': out, 'problems': [], 'modes': modes,
                 'printed_total': None, 'info': {k: first[k] for k in ('edges', 'new_edges', 'new_w')}, 'has_header': True}
     widths = MP.column_widths(units)
@@ -2180,6 +2206,8 @@ def build(q, store):
                 v['lines'] = keep
             _frame(v, top=(i == 0), bottom_from=Lq if cont else 0.0)
 
+    if MP.CHEM and first:
+        _chem_left(out, first)
     return {'w': W, 'h': round(sum(v['h'] for v in out), 2), 'rows': out, 'problems': problems, 'modes': modes,
             'printed_total': printed_total,
             'info': {k: first[k] for k in ('edges', 'new_edges', 'new_w')} if first else None,

@@ -773,3 +773,11 @@ the other open items (see earlier entries) still wait for approval; hourly task 
 - Time: ~5 h, most of it waiting: run.py of 23 papers (~1 h on 2 CPUs), MS / layout / figure blasts. Own detours: a layout blast
   with the old pipeline in /tmp read no PDFs (all pictures fell back) - symlinked raw/ and re-ran.
 - A chemistry chat pushed to shared files (store.py, extract.py, ms_layout.py, run.py) during this work: merged by hand.
+
+## 2026-11-29 (chemistry chat, continued) - C2b approved
+- Rounds 48 (23 items, 4 wrong) and 50 (page r49; 11 items, 2 wrong) closed. Fixes 364-367: QA notes as data sheet (singular
+  headings), no gap between touching units (tables whole), sideways diagram growth, MS rows count letter images + vertical bonds,
+  MS structures left-aligned (Dhruv's rule). C2b (66) + 2005 MJ 05, 2015 MJ 51-53 approved.
+- Repeat cause: chemistry pre-2023 papers differ from 2023+ in layout (no captions, BEL codes, singular QA headings, letter images)
+  - each found late. Next batches (C3+, all pre-2023) start with the pre-2023 checks listed in PROGRESS.
+- Clash with the maths chat on pattern and round numbers (358-363, round 49): renumbered mine; NEXT_CHAT now says to check first.
