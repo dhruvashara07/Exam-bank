@@ -111,7 +111,8 @@ ELEMENTS = set('''hydrogen helium lithium beryllium boron carbon nitrogen oxygen
     praseodymium neodymium promethium samarium europium gadolinium terbium dysprosium holmium erbium thulium ytterbium lutetium
     hafnium tantalum tungsten rhenium osmium iridium platinum gold mercury thallium lead bismuth polonium astatine radon francium
     radium actinium thorium protactinium uranium'''.split())
-QA_HEADS = ('qualitative analysis', 'tests for anions', 'tests for aqueous cations', 'tests for gases', 'flame tests')
+QA_HEADS = ('qualitative analysis', 'tests for anions', 'tests for aqueous cations', 'tests for gases', 'flame tests',
+            'test for anions', 'test for aqueous cations', 'test for gases')      # (singular before 2016, round 48)
 
 
 def chem_doc(doc):
@@ -1342,6 +1343,19 @@ def extract(pdf_path, syllabus, year, session, pv):
                         if re.fullmatch(r'\[(?:Total:)?\d*\]?|\d+\]', w_[4]) and fb_.intersects(wr_) and wr_.y0 > fb_.y0 + 0.5 * fb_.height:
                             fb_.y1 = min(fb_.y1, wr_.y0 - 1)
                     pw_ = doc[f['page']].get_text('words')
+                    pg_ = doc[f['page']]                 # the rest of a drawing printed on the same row ('-> product' of a
+                    dr_ = [d_['rect'] for d_ in pg_.get_drawings() if d_['rect'].width < 0.9 * pg_.rect.width]   # reaction,
+                    oy0_, oy1_ = fb_.y0, fb_.y1          # (sideways only: the rows above / below are question text)
+                    for _ in range(4):                   # 2022 FM 42 q5(c)(ii), round 48): ink level with the box joins it
+                        grown_ = False
+                        for r_ in dr_ + [fitz.Rect(w_[:4]) for w_ in pw_ if not re.fullmatch(r'\.{3,}|\[\d+\]', w_[4])]:
+                            cy_ = (r_.y0 + r_.y1) / 2
+                            if oy0_ + 1 < cy_ < oy1_ - 1 and r_.y0 > oy0_ - 6 and r_.y1 < oy1_ + 6 \
+                                    and (r_.x1 <= fb_.x0 and fb_.x0 - r_.x1 < 40 or r_.x0 >= fb_.x1 and r_.x0 - fb_.x1 < 40) \
+                                    and r_.x0 > 40 and r_.x1 < pg_.rect.width - 30:
+                                fb_.x0, fb_.x1 = min(fb_.x0, r_.x0 - 1.5), max(fb_.x1, r_.x1 + 1.5); grown_ = True   # (italic 'l' overhangs)
+                        if not grown_:
+                            break
                     for _ in range(3):               # ... but a short label line right under it belongs to it (the 2nd line
                         below_ = [fitz.Rect(w_[:4]) for w_ in pw_         # of an axis label, 2021 MJ 31 q4(e); C2b 355)
                                   if -3 <= w_[1] - fb_.y1 <= 5 and w_[3] > fb_.y1 + 2 and fb_.x0 - 2 <= w_[0] and w_[2] <= fb_.x1 + 2]

@@ -65,3 +65,7 @@ Phone reading mode (reflow), topics/units/keywords, MongoDB/hosting load.
 4. Review page upgrade (H).
 5. Update BACKLOG.md for v5 (the 2014 round 4 answers are already handled; re-check rounds use v5).
 6. Switch the hourly task back on.
+
+- Stacking layout units (round 48): two units printed edge to edge (same source page, the lower one's top = the upper one's
+  bottom, e.g. a table running across parts (a), (b), (c)) are placed with NO gap, so table rules stay whole; other units keep
+  the usual gap.

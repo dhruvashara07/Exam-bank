@@ -1224,3 +1224,15 @@ rebuilds restored too). Guard: `[ $(echo $P | wc -w) -gt 0 ]`.
     5(a), 2017 MJ 63 5(a)(i).
     Lesson (my own slip): a layout blast with the old pipeline in /tmp needs raw/ next to it (symlink) - without the PDFs every
     picture cell falls back and ~560 questions looked changed (pattern 211 again).
+
+## Chemistry round 48 (Dhruv, 2026-11-29: 23 items, 4 wrong)
+364. 'NOTES FOR USE IN QUALITATIVE ANALYSIS' (practical papers 2005 / 2015) ended up INSIDE the last question: the sheet's
+    headings are singular there ('Test for anions'), so data_page_kind missed the page. -> QA_HEADS also singular; the notes are
+    the paper's data_sheet (stored once, like the Periodic Table). (Dhruv: 'store it one time and point to it'.)
+365. A ruled table running across parts (a), (b), ... was broken at each part boundary in the review picture: stacked_svg put a
+    6 pt gap between every unit. -> units printed edge to edge (same page, touching boxes) stack with no gap. Front end: same rule.
+366. Chemistry uncaptioned diagram cut short sideways: the product of a reaction after the arrow (2022 FM 42 q5(c)(ii)), the 4th
+    structure of a row, the key 'represents pentane' -> extract grows the box sideways (never up / down) over ink level with it
+    (gap < 40 pt), +1.5 pt for italic overhang. MS rows of chemistry stopped above the lower H row of a structure built from narrow
+    letter IMAGES (< 12 pt wide) and vertical bonds (2021 FM 42 6(b)(i), 5(c)(ii), 5(g)(ii)) -> ms.structured_rows_table counts
+    letter images >= 4 pt wide and short vertical bonds inside the Answer cell. Blast: 21 MS rows, all grew downward (wanted).

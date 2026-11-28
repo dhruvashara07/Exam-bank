@@ -109,6 +109,30 @@
    "fix": "chemistry: control codes are spaces in store_text.odd + store.unit run split; store rebuilt",
    "found_by": "claude",
    "at": "2026-11-28T18:01:41+00:00"
+  },
+  {
+   "pattern": 364,
+   "kind": "new",
+   "what": "QA notes inside last practical question (singular headings)",
+   "fix": "QA_HEADS singular -> data_sheet",
+   "found_by": "dhruv",
+   "at": "2026-11-28T18:47:41+00:00"
+  },
+  {
+   "pattern": 365,
+   "kind": "new",
+   "what": "table across parts broken by 6 pt gaps in stacked review picture",
+   "fix": "no gap between touching units",
+   "found_by": "dhruv",
+   "at": "2026-11-28T18:47:42+00:00"
+  },
+  {
+   "pattern": 366,
+   "kind": "new",
+   "what": "diagram cut sideways (reaction product); MS row cut above lower H row",
+   "fix": "sideways growth; ms rows count letter images + vertical bonds",
+   "found_by": "dhruv",
+   "at": "2026-11-28T18:47:42+00:00"
   }
  ],
  "tokens": [],
@@ -171,6 +195,18 @@
   },
   {
    "at": "2026-11-28T18:01:41+00:00",
+   "task": "error C2b --pattern"
+  },
+  {
+   "at": "2026-11-28T18:47:41+00:00",
+   "task": "error C2b --pattern"
+  },
+  {
+   "at": "2026-11-28T18:47:42+00:00",
+   "task": "error C2b --pattern"
+  },
+  {
+   "at": "2026-11-28T18:47:42+00:00",
    "task": "error C2b --pattern"
   }
  ]

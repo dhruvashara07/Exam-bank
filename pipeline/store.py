@@ -1996,9 +1996,14 @@ def stacked_svg(units, store, figs, path, gap=6):
     """Write one SVG with the units under each other (each at its own width), as stored = as students get it."""
     y, body = 0, []
     W = max([u['w'] for u in units] + [1])
+    prev = None
     for u in units:
-        body.append(unit_svg(u, 'file://' + store, 0, y, figs=figs)); y += u['h'] + gap
-    H = max(y - gap, 1)
+        if prev is not None:                  # two pieces printed edge to edge (a table running across parts (a), (b) ...):
+            pb, ub = prev['src'], u['src']    # no gap - the table's rules stay whole (round 48, 2015 MJ 51 q2)
+            y += 0 if (pb['page'] == ub['page'] and abs(pb['box'][3] - ub['box'][1]) < 0.6) else gap
+        body.append(unit_svg(u, 'file://' + store, 0, y, figs=figs)); y += u['h']
+        prev = u
+    H = max(y, 1)
     open(path, 'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" width="{W:.2f}" height="{H:.2f}" viewBox="0 0 {W:.2f} {H:.2f}">'
                           f'<rect width="100%" height="100%" fill="#fff"/>' + '\n'.join(body) + '</svg>')
     return path

@@ -451,7 +451,9 @@ def structured_rows_table(doc):
             # column headings was cut off at the last text line)
             rot = page.rotation_matrix                # image boxes are unrotated; text is as displayed (landscape pages)
             pics = [r for r in ((fitz.Rect(i['bbox']).quad * rot).rect for i in page.get_image_info())
-                    if y - 1 <= r.y0 < y_end - 1 and r.x0 >= QX - 2 and r.x1 <= CX + 2 and r.width >= 12 and r.height >= 12]
+                    if y - 1 <= r.y0 < y_end - 1 and r.x0 >= QX - 2 and r.x1 <= CX + 2 and r.height >= 12
+                    and (r.width >= 12 or CHEM and not MATHS and r.width >= 4)]   # (chemistry: atom letters pasted as narrow
+            #   images, 2021 FM 42 6(b)(i) lost its lower H row; round 48)
             # ... but not a picture of the next row (2016 MJ 41 q10: the diode starts above the next label)
             ink_y1 = max(r.y1 for r in ink)
             pics = [r for r in pics if not any(ink_y1 - 1 <= ry <= r.y0 + 1 for ry in hrules)]
@@ -462,7 +464,9 @@ def structured_rows_table(doc):
                     r_ = d_['rect']
                     if not (y - 1 <= r_.y0 < y_end - 1 and r_.y1 <= y_end + 1 and r_.x0 >= QX - 2):
                         continue
-                    if (r_.height < 1.6 and r_.width > 0.45 * (x1 - x0)) or r_.width < 1.6 or r_.width > 0.9 * (x1 - x0):
+                    if (r_.height < 1.6 and r_.width > 0.45 * (x1 - x0)) or r_.width > 0.9 * (x1 - x0) \
+                            or (r_.width < 1.6 and not (CHEM and not MATHS and r_.height < 40 and QX + 6 < r_.x0 < CX - 6
+                                                       and y + 2 < r_.y0 and r_.y1 < y_end - 2)):   # (chemistry: a vertical bond, round 48)
                         continue                      # table rules (row / column lines), the page box
                     if d_.get('fill') and not d_.get('color') and r_.width > 0.3 * (x1 - x0):
                         continue                      # a shaded cell background
@@ -471,6 +475,11 @@ def structured_rows_table(doc):
                         continue                      # chemistry: only small strokes inside the Answer cell (bonds), no rules
                     drawn.append(r_)
             seg_bottom = min(y_end, max([r.y1 for r in ink] + [r.y1 for r in pics] + [r.y1 for r in drawn]) + 6)
+            if CHEM and not MATHS:                    # (a letter image reaches past the row's own bottom rule: the rule must not
+                low_ = max([r.y1 for r in ink] + [(r.y0 + r.y1) / 2 for r in pics] + [r.y1 for r in drawn])   # come into the
+                below_ = [ry for ry in hrules if low_ < ry < seg_bottom]                                    # picture, round 49)
+                if below_ and any(r.y1 > min(below_) for r in pics):
+                    seg_bottom = min(below_) - 0.5
             current['segments'].append({'page': pno + 1, 'bbox': [x0, round(y, 1), x1, round(seg_bottom, 1)]})
             current['text'] = (current['text'] + '\n' + '\n'.join(l['text'] for l in body)).strip()
             current['marks_codes'] += codes
