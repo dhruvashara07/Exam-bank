@@ -1190,3 +1190,37 @@ rebuilds restored too). Guard: `[ $(echo $P | wc -w) -gt 0 ]`.
     the review images were read for content, not for the letters' shapes. -> store_text.odd / store.unit (chemistry, store_text.CHEM):
     a control code is an invisible space, never a glyph; the line stays text. 111 papers' store rebuilt; 0 control-code glyphs left.
     Check for every batch: `git grep -lE 'g_[A-Za-z]+_(7|9|[0-1][0-9a-f])_' store/.../0620-chemistry` must list nothing.
+## ML - maths known leftovers (2026-11-28, shared account; round 49)
+358. Mark-scheme text layer BROKEN into overlapping pieces that repeat letters ('B' under 'B1', 'for 310° b' + 'bearing', '(2' +
+    '270', '9' under '91.8'): ms_maths chunks joined the whole line, so a Partial Marks cell was scaled to 60 % (2017 MJ 42 q7/q8,
+    2015 ON 41 q3-q5; KNOWN 335). -> ms_layout._dedupe_strict before ms_maths.build: only a piece that starts where another
+    starts with the same letters, or whose first letters repeat the end of the piece before it AT the place they are printed
+    (character-width check); never stacked digits, indices or fractions (the loose physics _dedupe changed 135 maths questions,
+    the strict one 21 - all looked at side by side, all better or the same).
+359. A redrawn graph taller than the printed picture pushed the wrapped LAST line of a Partial Marks paragraph under the graph
+    (2015 MJ 43 5(b) 'max & min', 11(d) 'x-axis'; KNOWN 335). -> ms_maths pic_grow: a line in another column that continues its
+    paragraph (<= 1.6 line heights under a kept line) stays. Blast: 8 more questions, all looked at.
+360. A part printed with NO label at the bottom of the row above (2016 MJ 41 13(b) '3 [1]' under 13(a)(iii)): 13(b) had no mark
+    scheme (KNOWN 335). -> run.py (maths): one row whose marks = its part's + the next free part's is cut at that mark's line.
+    Only 2016 MJ 41 in all maths (bank scan).
+361. 2014-2016 column-layout mark schemes: a row ended at its last TEXT line, so a pasted picture under the label (2014 ON 62 q3's
+    dotted grids, KNOWN 335 'picture edges') fell out of the row (only a strip was left). -> ms.py column path: images in the
+    row's band count for its bottom (like drawings since round 28). Blast over 461 maths MS: 35 rows in 17 papers grow (graphs,
+    grids now whole); all rebuilt with run.py and looked at side by side. 2014 ON 62 3(c)(iii)'s partial redraw dropped (the
+    printed grid is whole now). Re-approved after the look: 2014 MJ 41.
+362. Labels STACKED beside one graph ('(a)' '(f)(i)' '(g)(i)' on three lines, 2014 ON 42 q4; the same parts printed again
+    below with their own marks) were cut into three one-line rows and the graph into strips. -> ms.py column path: a stacked
+    label whose part is printed again later is the row's 'also' (one row, shared with those parts). Only 2014 ON 42.
+363. A question sentence the figure crop's edge cuts through (most of the line outside): its stub stayed in the picture
+    ('gle is sqrt(3^2+4^2) = ...' under the 2014 ON 63 q2 triangle, 'r.' beside the 2015 ON 62 q2 star, KNOWN 327). ->
+    store.fit_crop FIT_CUTLINE (maths): such a line (< 15 % inside, >= 2 words) below / above / beside the drawing's ink is cut
+    off, with its formula pieces (radical signs are drawings); skipped when other text would be left between (2015 MJ 41 q15's
+    denominator). fig_blast: 4 crops (also 2015 MJ 22 q11, 2021 MJ 23 q6 stubs), all looked at.
+    STILL KNOWN (not fixed, no wrong data): 2016 MJ 33 q7(c) bracket piece over the grid, 2015 ON 63 q5 2nd camera diagram cut at
+    the right, 2021 FM 42 4(b)(i) 'Table 1' crop from its 2nd row, 2018 ON 62 A spiral grid not a task figure (338), 2022 ON 51
+    5(a) empty working grid printed under the answer line (309), 2014 ON 42 q4 Q column shows only 4(a) (print: (a)(f)(i)(g)(i)).
+    Also open: 6 investigation-model MS sketches still KEPT as printed (ms_graphs.KEPT 'Dhruv decides') although Dhruv said in
+    round 46 'redraw if possible' for 2016 MJ 62 - 2015 ON 61 5(a)/8(a), 2015 ON 63 7(a)/9(c), 2016 ON 62 10(a), 2016 ON 63
+    5(a), 2017 MJ 63 5(a)(i).
+    Lesson (my own slip): a layout blast with the old pipeline in /tmp needs raw/ next to it (symlink) - without the PDFs every
+    picture cell falls back and ~560 questions looked changed (pattern 211 again).

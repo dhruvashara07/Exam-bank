@@ -1955,3 +1955,5 @@ for _v in ('31', '32', '33'):    # (M4 final check) 8(a) Venn printed as image t
     SPECS[(f'0607_2015ON_{_v}_q08', '8(a)')] = {'venn': {'sets': 'AB', 'nums': {'A': '5\n6\n8', 'AB': '1\n3\n7', 'B': '4\n9',
                                                                                 '': '2   10'}},   # the tiles drew as garbage
                                                 'w': 190.0, 'h': 120.0, 'vector': True}
+# (ML, pattern 361: 2014 ON 62 3(c)(iii)'s grid is now whole in its row like (i) and (ii) - the partial redraw is not needed)
+SPECS.pop(('0607_2014ON_62_q03', '3(c)(iii)'), None)

@@ -1033,7 +1033,7 @@ def layout_row(u, label, ncols, first_unit=True, hint=None, QW=QW, fam=None, bas
                 ox_, oy_ = ours[c][0] + PAD, py0 + shift
                 if gh > (py1 - py0) + 0.5:              # the drawing is taller than the printed picture: what is under
                     CTX.setdefault('pic_grow', []).append(  # it in the row moves down (Dhruv round 38, 2021 MJ 63 7(d):
-                        (oy_ + (py1 - py0), gh - (py1 - py0), len(v['lines']), len(v['text'])))   # graph over the next sub-row)
+                        (oy_ + (py1 - py0), gh - (py1 - py0), len(v['lines']), len(v['text']), ours[c]))   # graph over the next sub-row)
                 from ms_layout import _map_path
                 for l_ in gL:
                     l2 = dict(l_, _g=1); l2['d'] = _map_path(l_['d'], lambda x: x + ox_, lambda y: y + oy_); v['lines'].append(l2)
@@ -1085,11 +1085,27 @@ def layout_row(u, label, ncols, first_unit=True, hint=None, QW=QW, fam=None, bas
             note = note[:2] + (min(it.y0 + dy for it, dx, dy, k, x0 in placed) - 4, max(it.y1 + dy for it, dx, dy, k, x0 in placed) + 4) + note[2:4]
         if bot is not None:
             bottoms.append(bot)
-    for thr_, ext_, nl_, nt_ in CTX.pop('pic_grow', []):     # (the drawing's own pieces come after nl_ / nt_ and stay)
+    for thr_, ext_, nl_, nt_, gc_ in CTX.pop('pic_grow', []):     # (the drawing's own pieces come after nl_ / nt_ and stay)
         from ms_layout import _map_path
         dl_ = len(v['lines']); dt_ = len(v['text'])
+        stay_ = set()                            # a paragraph in ANOTHER column that runs on past the printed picture's
+        for oc_ in ours:                         # bottom keeps its lines together: its wrapped last line is no row under
+            if abs(oc_[0] - gc_[0]) < 1 or oc_[0] >= gc_[0] and oc_[1] <= gc_[1]:   # the picture (2015 MJ 43 5(b), 359)
+                continue
+            col_ = sorted((t_ for t_ in v['text'] if not t_.get('_g') and oc_[0] <= t_['x'] < oc_[1]), key=lambda t_: t_['y'])
+            prev_ = None                         # (baseline, kept, below) of the line before
+            for t_ in col_:
+                below_ = t_['y'] - 0.75 * t_.get('s', 11) >= thr_ - 0.5
+                if prev_ is not None and abs(t_['y'] - prev_[0]) <= 0.5:      # another word of the same line
+                    if prev_[1]:
+                        stay_.add(id(t_))
+                    continue
+                keep_ = below_ and prev_ is not None and (prev_[1] or not prev_[2]) and t_['y'] - prev_[0] <= 1.6 * t_.get('s', 11)
+                if keep_:
+                    stay_.add(id(t_))
+                prev_ = (t_['y'], keep_, below_)
         for k_, t_ in enumerate(v['text']):
-            if not t_.get('_g') and t_['y'] - 0.75 * t_.get('s', 11) >= thr_ - 0.5:
+            if not t_.get('_g') and id(t_) not in stay_ and t_['y'] - 0.75 * t_.get('s', 11) >= thr_ - 0.5:
                 t_['y'] = round(t_['y'] + ext_, 2)
         for k_, l_ in enumerate(v['lines']):
             bb = _bbox(l_['d'])

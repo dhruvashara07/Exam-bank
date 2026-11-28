@@ -779,6 +779,16 @@ def structured_rows_columns(doc):
                 starts[-1] = (starts[-1][0], path, also or starts[-1][2])
             else:
                 starts.append((y, path, also))
+        if _maths(doc):     # labels STACKED on one row ('(a) (f)(i) (g)(i)' beside one graph, 2014 ON 42 q4, pattern 362): a label
+            st_, ly_ = [], None   # one line under another whose part is printed AGAIN further down is that row's 'also', no row
+            for k_, (y_, p_, a_) in enumerate(starts):
+                if st_ and p_ != ('C',) and st_[-1][1] not in (None, ('C',)) and 0 < y_ - ly_ < 14 and p_[0] == st_[-1][1][0] \
+                        and any(p2 == p_ for _, p2, _ in starts[k_ + 1:]) and len(p_) >= 2:
+                    st_[-1] = (st_[-1][0], st_[-1][1], list(st_[-1][2]) + [p_])
+                    ly_ = y_
+                    continue
+                st_.append((y_, p_, a_)); ly_ = y_
+            starts = st_
         cuts = [(y - 4, p, a) for y, p, a in starts]
         if re.search(r'/(?:200\d|201[012])-', doc.name or '') or _maths(doc):   # (maths too: 2014 MJ 21 q5(b), round 28)
             # a fraction's numerators ('1/u' printed as a fraction, 2012 ON 63 q4(b), round 26) stand above the
@@ -824,6 +834,10 @@ def structured_rows_columns(doc):
                     if (r_.height < 1.6 and r_.width > 0.45 * page.rect.width) or r_.width < 1.6 or r_.width > 0.8 * page.rect.width:
                         continue
                     drawn.append(r_)
+                for im_ in page.get_image_info():     # and pasted pictures (2014 ON 62 q3: the dotted grids are images -
+                    r_ = fitz.Rect(im_['bbox'])       # the rows ended at their label line, pattern 361)
+                    if y - 1 <= r_.y0 < y_end - 1 and r_.y1 <= y_end + 1 and r_.x0 >= 90 and min(r_.width, r_.height) >= 5:
+                        drawn.append(r_)
             seg_bottom = min(y_end, max([l['y1'] for l in band] + [r.y1 for r in drawn]) + 6)
             current['segments'].append({'page': pno + 1, 'bbox': [36.0, round(y, 1), page.rect.width - 36.0, round(seg_bottom, 1)]})
             current['text'] = (current['text'] + '\n' + '\n'.join(l['text'] for l in body)).strip()

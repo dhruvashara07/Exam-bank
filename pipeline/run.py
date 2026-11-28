@@ -362,6 +362,34 @@ def process(qp_path):
                             for r_ in rest:
                                 r_['path'] = fr
                                 r_['label'] = str(fr[0]) + ''.join(f'({x})' for x in fr[1:])
+                    elif maths and len(rows_p) == 1 and len(rows_p[0]['segments']) == 1 and mp_ and mf_ and msdoc is not None:
+                        # a part printed with NO label: its answer and mark sit at the bottom of the row above (2016 MJ 41
+                        # 13(b) under 13(a)(iii), ERROR_PATTERNS 360): the row's marks are the part's + the free part's ->
+                        # cut the row at the mark that starts the free part's marks
+                        r0 = rows_p[0]; cds = [c for c in r0['marks_codes'] if c.isdigit()]
+                        acc, k_ = 0, 0
+                        while k_ < len(cds) and acc < mp_:
+                            acc += int(cds[k_]); k_ += 1
+                        if acc == mp_ and k_ < len(cds) and sum(int(c) for c in cds[k_:]) == mf_:
+                            sg = r0['segments'][0]; pg_ = msdoc[sg['page'] - 1]; x0, y0, x1, y1 = sg['bbox']
+                            mx = [w for w in pg_.get_text('words', clip=fitz.Rect(x0, y0, x1, y1)) if w[4] in cds]
+                            mx = sorted(mx, key=lambda w: w[1])
+                            col_ = [w for w in mx if abs(w[0] - mx[-1][0]) < 6] if mx else []
+                            if len(col_) == len(cds):
+                                cut = col_[k_][1] - 2
+                                prev_ = max([w[3] for w in pg_.get_text('words', clip=fitz.Rect(x0, y0, x1, cut))] + [y0])
+                                cut = round((prev_ + col_[k_][1]) / 2, 1)
+                                lo_ = [w[4] for w in sorted(pg_.get_text('words', clip=fitz.Rect(x0, cut, x1, y1)), key=lambda w: (w[1], w[0]))
+                                       if abs(w[0] - col_[0][0]) >= 6]            # the free part's words (not its marks)
+                                new_ = dict(r0, path=fr, label=str(fr[0]) + ''.join(f'({x})' for x in fr[1:]),
+                                            segments=[dict(sg, bbox=[x0, cut, x1, y1])], marks_codes=cds[k_:], text='\n'.join(lo_))
+                                r0['segments'] = [dict(sg, bbox=[x0, y0, x1, cut])]; r0['marks_codes'] = cds[:k_]
+                                t_ = r0['text'].rstrip()
+                                for w_ in reversed(lo_):
+                                    if t_.endswith(w_):
+                                        t_ = t_[:-len(w_)].rstrip()
+                                r0['text'] = t_
+                                ms_rows.insert(ms_rows.index(r0) + 1, new_)
             for row in [r for r in ms_rows if r['path'][0] == q['number']]:
                 node, exact = find_node(q, row['path'])
                 segs = []

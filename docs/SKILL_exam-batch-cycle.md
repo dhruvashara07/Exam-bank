@@ -179,3 +179,5 @@ MATHS_PLAN.md if the plan changed; docs/NEXT_CHAT.md prompt; `pipeline/push.sh`;
   change is a layout change: diff store/ after a local rebuild. Pattern numbers: check origin/main before taking a number
   (the maths chat may be writing at the same time).
 
+- (ML, 2026-11-28) Before telling Dhruv what is 'left', check the item against ERROR_PATTERNS / the latest PROGRESS lines -
+  a NOT DONE line can be stale. A blast with an old pipeline copy needs raw/ beside it (symlink), else every picture falls back.

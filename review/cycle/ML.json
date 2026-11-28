@@ -1,0 +1,173 @@
+{
+ "batch": "ML",
+ "subject": "0607",
+ "sessions": [
+  "2014-ON",
+  "2015-MJ",
+  "2015-ON",
+  "2016-MJ",
+  "2017-MJ",
+  "2018-ON",
+  "2021-FM",
+  "2022-ON",
+  "2024-ON"
+ ],
+ "created": "2026-11-28T15:13:55+00:00",
+ "phases": {
+  "build": [],
+  "claude": [],
+  "claude1": [],
+  "claude2": [],
+  "review": [
+   {
+    "start": "2026-11-28T17:59:44+00:00",
+    "end": "2026-11-28T18:01:21+00:00"
+   }
+  ],
+  "fix": [
+   {
+    "start": "2026-11-28T15:13:55+00:00",
+    "end": "2026-11-28T17:59:44+00:00"
+   }
+  ]
+ },
+ "github_runs": [],
+ "counts": {
+  "papers": 27,
+  "questions": 60,
+  "round_items": 9
+ },
+ "errors": [
+  {
+   "pattern": "358",
+   "kind": "new",
+   "what": "broken MS text layer (overlapping repeated pieces 'B'+'B1', 'b'+'bearing'): chunks joined, Partial Marks cell scaled small (2017 MJ 42 q7/q8, 2015 ON 41 q3-5)",
+   "fix": "ms_layout._dedupe_strict before ms_maths.build (prefix / repeated-letter pieces only, geometric check)",
+   "found_by": "claude",
+   "at": "2026-11-28T15:19:14+00:00"
+  },
+  {
+   "pattern": "359",
+   "kind": "new",
+   "what": "wrapped last line of a Partial Marks paragraph pushed under a redrawn graph (2015 MJ 43 5(b), 11(d))",
+   "fix": "ms_maths pic_grow: a line in another column that continues its paragraph stays",
+   "found_by": "claude",
+   "at": "2026-11-28T15:28:47+00:00"
+  },
+  {
+   "pattern": "360",
+   "kind": "new",
+   "what": "2016 MJ 41 13(b) printed with no label at the bottom of 13(a)(iii)'s row: 13(b) had no mark scheme",
+   "fix": "run.py (maths): split a single row whose marks = its part + the next free part at that mark",
+   "found_by": "claude",
+   "at": "2026-11-28T15:30:39+00:00"
+  },
+  {
+   "pattern": "361",
+   "kind": "new",
+   "what": "2014-2016 column-layout MS rows ended at their text: pasted pictures under the label (2014 ON 62 q3 grids) fell out of the row",
+   "fix": "ms.py column path: images in the row's band count for its bottom",
+   "found_by": "claude",
+   "at": "2026-11-28T17:49:14+00:00"
+  },
+  {
+   "pattern": "362",
+   "kind": "new",
+   "what": "stacked labels '(a) (f)(i) (g)(i)' beside one graph (2014 ON 42 q4) cut into 3 one-line rows",
+   "fix": "ms.py column path: a stacked label printed again later is the row's 'also'",
+   "found_by": "claude",
+   "at": "2026-11-28T17:49:14+00:00"
+  },
+  {
+   "pattern": "363",
+   "kind": "repeat",
+   "what": "question sentence stub cut by a figure crop edge (2014 ON 63 q2, 2015 ON 62 q2a 'r.', 2015 MJ 22 q11, 2021 MJ 23 q6)",
+   "fix": "store.fit_crop FIT_CUTLINE",
+   "found_by": "claude",
+   "at": "2026-11-28T17:49:14+00:00"
+  }
+ ],
+ "tokens": [],
+ "events": [
+  {
+   "at": "2026-11-28T15:13:55+00:00",
+   "task": "start ML --subject"
+  },
+  {
+   "at": "2026-11-28T15:13:55+00:00",
+   "task": "phase ML fix"
+  },
+  {
+   "at": "2026-11-28T15:13:55+00:00",
+   "task": "leftover 1: 2017 MJ 42 q7/q8 partial marks shrunk"
+  },
+  {
+   "at": "2026-11-28T15:19:14+00:00",
+   "task": "error ML --pattern"
+  },
+  {
+   "at": "2026-11-28T15:19:15+00:00",
+   "task": "leftover 2: 2015 MJ 43 5(b)/11(d)"
+  },
+  {
+   "at": "2026-11-28T15:28:47+00:00",
+   "task": "error ML --pattern"
+  },
+  {
+   "at": "2026-11-28T15:28:47+00:00",
+   "task": "leftover 3: 2016 MJ 41 13(b) unlabelled"
+  },
+  {
+   "at": "2026-11-28T15:30:39+00:00",
+   "task": "error ML --pattern"
+  },
+  {
+   "at": "2026-11-28T15:30:39+00:00",
+   "task": "leftover 8: 2024 ON 23 q7"
+  },
+  {
+   "at": "2026-11-28T15:31:15+00:00",
+   "task": "leftover 4: picture edges 2014 ON 42 q4, 2014 ON 62 q3, 2015 ON 42 q15"
+  },
+  {
+   "at": "2026-11-28T15:56:20+00:00",
+   "task": "run.py 17 papers (ms.py: rows take in pasted pictures, 351)"
+  },
+  {
+   "at": "2026-11-28T16:50:03+00:00",
+   "task": "fig_blast old/new (FIT_CUTLINE 353)"
+  },
+  {
+   "at": "2026-11-28T17:49:14+00:00",
+   "task": "error ML --pattern"
+  },
+  {
+   "at": "2026-11-28T17:49:14+00:00",
+   "task": "error ML --pattern"
+  },
+  {
+   "at": "2026-11-28T17:49:14+00:00",
+   "task": "error ML --pattern"
+  },
+  {
+   "at": "2026-11-28T17:58:18+00:00",
+   "task": "golden + checks"
+  },
+  {
+   "at": "2026-11-28T17:59:44+00:00",
+   "task": "phase ML fix"
+  },
+  {
+   "at": "2026-11-28T17:59:44+00:00",
+   "task": "phase ML review"
+  },
+  {
+   "at": "2026-11-28T18:01:21+00:00",
+   "task": "phase ML review"
+  },
+  {
+   "at": "2026-11-28T18:01:21+00:00",
+   "task": "count ML papers=27"
+  }
+ ]
+}

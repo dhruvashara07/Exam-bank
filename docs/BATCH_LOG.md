@@ -13,6 +13,7 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 | M2 | 2021-MJ 2021-ON 2022-FM 2022-MJ 2022-ON 2023-FM 2023-MJ 2023-ON | 117 | 100.3 | 131.2 | 0.0 | 0.0 | 0.0 | 100.3 | 13 | 28 | 4 | n/a |
 | M3 | 2018-MJ 2018-ON 2020-MJ 2020-ON | 69 | 29.2 | 0.2 | 38.4 | 0.0 | 0.0 | 67.6 | 8 | 15 | 0 | n/a |
 | M4 | 2014-ON 2015-MJ 2015-ON 2016-MJ 2016-ON 2017-MJ 2017-ON | 124 | 0.4 | 0.2 | 108.9 | 0.0 | 189.6 | 298.9 | 19 | 19 | 1 | n/a |
+| ML | 2014-ON 2015-MJ 2015-ON 2016-MJ 2017-MJ 2018-ON 2021-FM 2022-ON 2024-ON | 27 | 0.0 | 0 | 0.0 | 0.0 | 52.9 | 52.9 | 9 | 5 | 1 | n/a |
 | RD |  |  | 0.0 | 0 | 0.0 | 0.0 | 13.2 | 13.2 |  | 0 | 0 | n/a |
 | RD2 | 2014-MJ 2018-MJ 2018-ON 2019-ON 2020-MJ 2020-ON 2021-FM 2021-MJ 2021-ON 2022-FM 2022-MJ 2022-ON 2023-FM 2023-MJ 2023-ON 2024-FM 2024-MJ 2024-ON 2025-FM 2025-MJ 2025-ON 2026-FM 2026-MJ | 0 | 0.0 | 0 | 0.0 | 0.0 | 89.8 | 89.8 | 16 | 9 | 2 | n/a |
 
@@ -264,6 +265,14 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 - [new] pattern 341: tile pictures lost letters/arrow; crosses read as lines → specs + cross size (found by claude)
 - [repeat] pattern 347: 2014 ON 51 MS: narrow ruled table fell to the wrap/old layout (q2 Partial Marks lost, q3 3(b)(i) boxed, q4 table squashed + marks '1 5 1 6 2 4 5'); unlabelled 'Communication in ...' row inside 6(c) (also 2014 ON 63 7(b)) → ms_maths.columns drops the outer pair of a narrow table + _drop_outer_borders; ms.py column layout reads COMMX rows (found by claude)
 
+### ML
+- [new] pattern 358: broken MS text layer (overlapping repeated pieces 'B'+'B1', 'b'+'bearing'): chunks joined, Partial Marks cell scaled small (2017 MJ 42 q7/q8, 2015 ON 41 q3-5) → ms_layout._dedupe_strict before ms_maths.build (prefix / repeated-letter pieces only, geometric check) (found by claude)
+- [new] pattern 359: wrapped last line of a Partial Marks paragraph pushed under a redrawn graph (2015 MJ 43 5(b), 11(d)) → ms_maths pic_grow: a line in another column that continues its paragraph stays (found by claude)
+- [new] pattern 360: 2016 MJ 41 13(b) printed with no label at the bottom of 13(a)(iii)'s row: 13(b) had no mark scheme → run.py (maths): split a single row whose marks = its part + the next free part at that mark (found by claude)
+- [new] pattern 361: 2014-2016 column-layout MS rows ended at their text: pasted pictures under the label (2014 ON 62 q3 grids) fell out of the row → ms.py column path: images in the row's band count for its bottom (found by claude)
+- [new] pattern 362: stacked labels '(a) (f)(i) (g)(i)' beside one graph (2014 ON 42 q4) cut into 3 one-line rows → ms.py column path: a stacked label printed again later is the row's 'also' (found by claude)
+- [repeat] pattern 363: question sentence stub cut by a figure crop edge (2014 ON 63 q2, 2015 ON 62 q2a 'r.', 2015 MJ 22 q11, 2021 MJ 23 q6) → store.fit_crop FIT_CUTLINE (found by claude)
+
 ### RD2
 - [new] pattern 271: RD2: 181 blurry MS pictures in all batches (tables, grid shapes, dots, pies, Venns, trees, mappings, plots, graphs) had no drawer → ms_graphs: table / plane (squares, dots, iso, isov, panels, stack) / pie / map drawers, smooth data curves, alts per label (found by claude)
 - [new] pattern 272: a formula line under a screenshot (its bar / root lines in the picture's cluster) was swallowed by the redraw (2024 ON 61 2(d)) → ms_maths: the drawing replaces the pasted image's box only; lines/glyphs outside it stay text (found by claude)
@@ -296,5 +305,6 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 - M2: pattern 230 came back: pass 3: my 225 cut an x axis / tree
 - M2: pattern 232 came back: pass 4: my 231 grouping rules too wide (54 collateral)
 - M4: pattern 347 came back: 2014 ON 51 MS: narrow ruled table fell to the wrap/old layout (q2 Partial Marks lost, q3 3(b)(i) boxed, q4 table squashed + marks '1 5 1 6 2 4 5'); unlabelled 'Communication in ...' row inside 6(c) (also 2014 ON 63 7(b))
+- ML: pattern 363 came back: question sentence stub cut by a figure crop edge (2014 ON 63 q2, 2015 ON 62 q2a 'r.', 2015 MJ 22 q11, 2021 MJ 23 q6)
 - RD2: pattern 309 came back: dot paper partial picture again (275 kept dots, Dhruv wants whole picture)
 - RD2: pattern 312 came back: fraction labels not at branch middle (310 only did decimals)

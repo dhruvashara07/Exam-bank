@@ -651,6 +651,7 @@ def _bond_end(pg, l, b):
     return bool(cols) and sum(1 for v in cols if v < 128) >= 0.5 * len(cols)
 
 
+FIT_CUTLINE = True   # maths: trim a sentence the crop edge cuts through (pattern 363)
 FIT_M4 = {'dots', 'num'}   # M4 rules (pattern 324): tree answer slots, number labels - a flag so fig_blast can toggle it
 
 
@@ -869,6 +870,29 @@ def fit_crop(pg, b, max_grow=50.0, maths=False, chem=False):
                 b.y0 = max(b.y0, l.y1 + 0.5)
             else:
                 b.y1 = min(b.y1, l.y0 - 0.5)
+    if maths and FIT_CUTLINE and ink:     # a question sentence the crop's edge CUTS THROUGH (most of it outside): its stub
+        left_, right_ = min(r.x0 for r in ink), max(r.x1 for r in ink)    # is no label - 'gle is sqrt(3^2+4^2)...'
+        for l in lines:                   # under the triangle (2014 ON 63 q2), 'r.' beside a star (2015 ON 62 q2; 363)
+            if not l.intersects(b) or b.contains(l) or not (l.x0 < b.x0 - 15 or l.x1 > b.x1 + 15) \
+                    or (l & b).get_area() > 0.15 * max(l.get_area(), 1):
+                continue                  # (a line more inside is the sentence pass's below)
+            if len([w for w in words_of(l) if REALW.fullmatch(w[4])]) < 2:
+                continue
+            row_ = [o for o in lines if abs(o.y0 - l.y0) < 4 or abs(o.y1 - l.y1) < 4]     # the sentence's row (its formula pieces)
+            ry0_, ry1_ = min(o.y0 for o in row_) - 3, max(o.y1 for o in row_) + 3
+            only_row = lambda rs: all(ry0_ <= r.y0 and r.y1 <= ry1_ for r in rs)   # (its radical signs are drawings)
+            if l.y0 >= bot - 1 or (l.y0 > (top + bot) / 2 and only_row([r for r in ink if r.y1 > l.y0 + 1])):
+                nb_ = fitz.Rect(b.x0, b.y0, b.x1, min([b.y1, l.y0 - 0.5] + [r.y0 - 0.5 for r in ink if r.y1 > l.y0 + 1 and r.y0 > top + 2]))
+                if not any(o.intersects(nb_) and o.y1 > bot + 1 for o in lines):   # (text left between: a stacked formula
+                    b = nb_                                                         # row, the sentence pass's job)
+            elif l.y1 <= top + 1 or (l.y1 < (top + bot) / 2 and only_row([r for r in ink if r.y0 < l.y1 - 1])):
+                nb_ = fitz.Rect(b.x0, max([b.y0, l.y1 + 0.5] + [r.y1 + 0.5 for r in ink if r.y0 < l.y1 - 1 and r.y1 < bot - 2]), b.x1, b.y1)
+                if not any(o.intersects(nb_) and o.y0 < top - 1 for o in lines):    # (2015 MJ 41 q15: the denominator)
+                    b = nb_
+            elif l.x1 <= left_ + 1:
+                b.x0 = max(b.x0, l.x1 + 0.5)
+            elif l.x0 >= right_ - 1:
+                b.x1 = min(b.x1, l.x0 - 0.5)
     for l in sorted(lines, key=lambda l: l.y0):
         ov = (l & b).get_area() / max(l.get_area(), 1)
         if ov <= 0.15 or not sentence(words_of(l), l):

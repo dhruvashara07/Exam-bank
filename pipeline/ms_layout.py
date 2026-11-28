@@ -144,6 +144,37 @@ def _dedupe(u):
     return v
 
 
+def _dedupe_strict(u):
+    """Maths: a BROKEN text layer only (2017 MJ 42 q7: 'B' + 'B1', 'for 310° b' + 'bearing', '(2' + '270'): a piece that
+    starts where another starts with the same letters, or whose first letters repeat the end of the piece before it at
+    the place those letters are printed. Any other overlap (stacked digits, indices, fractions) is maths, never joined
+    (ERROR_PATTERNS 358)."""
+    ws = sorted(u['text'], key=lambda t: (round(t['y'], 1), round(t['x'], 1), -len(t['t'])))
+    out = []
+    for t in ws:
+        p = out[-1] if out else None
+        if p and abs(p['y'] - t['y']) < 0.3 and abs(p.get('s', 11) - t.get('s', 11)) < 0.1 and abs(t['x'] - p['x']) < 1.0 \
+                and t['t'].startswith(p['t']) and len(t['t']) > len(p['t']) and any(c.isalnum() for c in p['t']):
+            out[-1] = dict(t)                         # '9' printed under '91.8' (a hair to its left)
+            continue
+        if p and abs(p['y'] - t['y']) < 0.3 and abs(p.get('s', 11) - t.get('s', 11)) < 0.1 and len(p['t']) > 1 \
+                and p['x'] - 0.2 <= t['x'] < p['x'] + p['w'] - 0.8:
+            cw = p['w'] / len(p['t'])
+            if t['x'] > p['x'] and t['x'] + t['w'] <= p['x'] + p['w'] + 0.6 and p['t'].endswith(t['t']) and any(c.isalnum() for c in t['t']):
+                continue                              # 'correct' + 't' printed over its last letter
+            if abs(t['x'] - p['x']) < 1.0 and p['t'].startswith(t['t']) and len(t['t']) < len(p['t']):
+                continue                              # 'B' printed under 'B1'
+            over = max([m for m in range(1, len(t['t']) + 1) if p['t'].endswith(t['t'][:m])] + [0])
+            if over and t['t'] != p['t'] and abs((p['x'] + p['w'] - t['x']) - over * cw) < 0.45 * cw * over + 1.0:
+                p = dict(p); p['t'] = p['t'] + t['t'][over:]; p['w'] = round(max(p['x'] + p['w'], t['x'] + t['w']) - p['x'], 2)
+                out[-1] = p                           # 'for 310° b' + 'bearing': the 'b' printed twice
+                continue
+        out.append(dict(t))
+    if len(out) == len(u['text']):
+        return u
+    return dict(u, text=out)
+
+
 def _under_images(u):
     """Words lying inside a small picture of the same label (2022 ON 41 q7, 2022 MJ 41 q9: the labels are printed as
     pictures with a hidden text copy underneath): the picture shows them, the copy would print them a second time."""
@@ -1945,6 +1976,7 @@ def build(q, store):
             fake = {'src': uniq[0][1]['src'], 'w': W, 'h': 22.0,
                     'text': [{'t': n, 'x': 100.0 * k_, 'y': 15.0, 'w': 6.4 * len(n), 's': 11.0, 'f': fam or 'sans', 'b': 1} for k_, n in enumerate(names)]}
             return _header_unit(fake, first)
+        uniq = [(r, _dedupe_strict(u)) for r, u in uniq]   # a broken text layer: one word, not overlapping pieces (358)
         try:
             res = ms_maths.build(q, uniq, store, hdr_unit, _own_total, _frame)
         except ImportError:

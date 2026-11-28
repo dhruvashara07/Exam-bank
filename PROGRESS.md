@@ -91,9 +91,14 @@ Read this first in every session. Update it before ending a session.
   2022 ON 51 q2, 2023 ON 62 q2, 2025 MJ 61 q2 (labels / tree slots now inside the crop).
   Round 46 (19 items: 6 fixes, 4 decisions, 5 round-44 rechecks, 4 calibration) on the shared page
   https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8.
-- MATHS NEXT: Batch M3b when Dhruv uploads 2019 MJ (prompt NEXT_CHAT 'Maths M3b'); nothing else pending - every 0607 paper is
-  approved (approve.py --pending lists no 0607). Open, all KNOWN: 335 leftovers; 2018 ON 62 A spiral grid not an intro figure (338);
-  2022 ON 51 5(a) empty grid; 2024 ON 23 q7 partial marks small.
+- MATHS NEXT: Round 49 (9 items, maths leftovers) is open on the shared page https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8 -
+  read Dhruv's answers (review_round.py close 49), fix wrongs. Then: the 6 investigation-model MS sketches still KEPT (pattern 363
+  'Also open': Dhruv said 'redraw if possible' in round 46), the small KNOWN list in 363, and Batch M3b when 2019 MJ is uploaded.
+- 2026-11-28: ML (maths leftovers) DONE locally: patterns 358-363 (broken MS text layer, paragraph under a redrawn graph,
+  unlabelled 13(b), pictures in 2014-2016 column-layout rows, stacked labels, sentence stubs in figure crops). ~60 questions in
+  27 papers rebuilt and looked at side by side; golden 0, nothing under 0625/0620; re-approved 2014 MJ 41, 2014 ON 42, 2016 MJ 41.
+  Correction: the 'raster MS redraws' and 'pattern 240' in the NOT DONE line below were done on 2026-11-24 (that line was stale).
+
 - 2026-11-28: M4 FINISHED: 2014 ON 51/52/53 approved (pattern 347: narrow ruled MS table now in the maths layout - q2 Partial Marks
   column, q3 3(b)(i), q4 cube table + its 4 mark; unlabelled 'Communication in ...' row = paper communication mark). The same
   ms.py fix moved APPROVED 2014 ON 63's 'Communication in 2(c)' out of 7(b) (Dhruv: yes) - re-approved after a look. Blasts: only
@@ -413,4 +418,4 @@ reads it in Settings > Usage before/after a year (I cannot see it).
 | 2025-2026 + round 20 | 2026-11-09 | 6.6 (to 14:00) + round 20 fixes | 27 % | - |
 | round 20 fixes + 2013-2015 + round 21 | 2026-11-09 12:30-18:30 | - | - | 15 % (Dhruv) |
 
-- NOT DONE (recorded 2026-11-23): maths 2019 May/June (0607 2019-MJ) - skipped in M3 by Dhruv's choice, PDFs missing; later batch M3b. Also not done: 2002-2012, the ~60 raster MS picture redraws of M2, 3 vector-bracket defects (pattern 240), MongoDB push of everything.
+- NOT DONE (recorded 2026-11-23): maths 2019 May/June (0607 2019-MJ) - skipped in M3 by Dhruv's choice, PDFs missing; later batch M3b. Also not done: 2002-2012, MongoDB push of everything. (The raster MS redraws and pattern 240 were done 2026-11-24.)

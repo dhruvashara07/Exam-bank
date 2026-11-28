@@ -764,3 +764,12 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   letter shapes: added both checks to ERROR_PATTERNS.
 - Slowest phase: the 355 diagram crops (4 rounds of contact sheets over 210 diagrams: tables, bullet lines, marks, side labels).
 - Round 48 (23 items) published; approvals of C2b and the re-touched sessions wait for it.
+## 2026-11-28 - Maths leftovers ML (same chat as M4 finish, shared account)
+- Dhruv: M3b? -> no 2019 MJ PDFs. Then 'do the raster redraws and pattern 240 and the other known leftovers in this chat'.
+- My slip: I told him the raster redraws / pattern 240 were open, from a stale PROGRESS line - both were done 2026-11-24. Said so
+  at once, corrected the line, and did the real known leftovers (patterns 358-363).
+- Not fixed, said in the message: 5 small crop/figure items (363 STILL KNOWN) and the 6 model sketches still KEPT.
+- Round 49 (9 items: 8 fixes + 1 choice: 10 pt Partial Marks as printed) on the shared page.
+- Time: ~5 h, most of it waiting: run.py of 23 papers (~1 h on 2 CPUs), MS / layout / figure blasts. Own detours: a layout blast
+  with the old pipeline in /tmp read no PDFs (all pictures fell back) - symlinked raw/ and re-ran.
+- A chemistry chat pushed to shared files (store.py, extract.py, ms_layout.py, run.py) during this work: merged by hand.
