@@ -64,7 +64,11 @@ Read this first in every session. Update it before ending a session.
   Known: structures in ruled table cells keep letters in the editable cells.
 - NEXT: read round 56 (db_list feedback_r56 on the shared page); fix what is wrong as classes; approve C3a (57 papers + 2020 MJ 63
   question side) and RE-APPROVE the changed approved papers (review/claude/C3a_reapprove.txt, 58 papers - only the approved
-  ones need it); docs; push. C3b (2018-FM 2018-MJ 2018-ON 2019-FM 2019-MJ): see its record / PROGRESS line below.
+  ones need it); docs; push.
+- C3b (2018-FM 2018-MJ 2018-ON 2019-FM 2019-MJ, 66 papers): record pushed, GitHub pass 1 DONE (run 46686062092, 8.7 min, 91 open
+  reasons: 20 ms_picture, 17 ms_table, 23 figure crop notes, 11 text %, 4 marksum ...; the new struct cuts already in it).
+  NEXT for C3b: step 1b (reasons.py classes / sheets / set), spec every new MS displayed-formula picture (CHEM_PLAN 14 'A NEW
+  batch'), pass 2, round.
 - 2026-11-18: CHEM stored: 1599 of 1600 PDFs in Releases (only chemistry_0652_to_0620_mapping.pdf, not a Cambridge name,
   stays on branch store-chem). inbox.py now keeps gt/ci/ir/in/eq/one-digit/combined files (302 had been skipped).
   Branches store-chem and store-chem-rest: Dhruv deletes them (this session cannot delete branches).

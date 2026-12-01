@@ -5,7 +5,8 @@ then every file it lists (chemistry: docs/CHEM_PLAN.md, sections 13 and 14 first
 Task: read round 56 on the shared page (https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8, collection feedback_r56); fix what
 Dhruv marked wrong as classes (structures: pipeline/chem_structs.json + chem_draw.py; question-side cuts: extract.chem_structures);
 approve C3a and re-approve the changed approved papers (review/claude/C3a_reapprove.txt); docs; push with pipeline/push.sh.
-Then continue C3b from its record (review/cycle/C3b.json; GitHub pass 1 may already be done - check PROGRESS).
+Then C3b: GitHub pass 1 is DONE (91 open reasons) - continue at step 1b (PLAYBOOK 1a.2), spec the new MS structure pictures,
+pass 2, Claude check, round.
 
 # Maths M3b (only when Dhruv has uploaded 2019 MJ; separate chat, shared account)
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: git pull,

@@ -10,14 +10,29 @@
  ],
  "created": "2026-12-01T15:55:58+00:00",
  "phases": {
-  "build": [],
+  "build": [
+   {
+    "start": "2026-12-01T16:01:00+00:00",
+    "end": "2026-12-01T16:09:43+00:00"
+   }
+  ],
   "claude": [],
   "claude1": [],
   "claude2": [],
   "review": [],
   "fix": []
  },
- "github_runs": [],
+ "github_runs": [
+  {
+   "id": 46686062092,
+   "name": "Question bank",
+   "branch": "main",
+   "conclusion": "success",
+   "start": "2026-12-01T16:01:02Z",
+   "end": "2026-12-01T16:09:20Z",
+   "minutes": 8.3
+  }
+ ],
  "counts": {},
  "errors": [],
  "tokens": [],
@@ -25,6 +40,30 @@
   {
    "at": "2026-12-01T15:55:58+00:00",
    "task": "start C3b --subject"
+  },
+  {
+   "at": "2026-12-01T16:01:00+00:00",
+   "task": "phase C3b build"
+  },
+  {
+   "at": "2026-12-01T16:01:40+00:00",
+   "task": "gh C3b 46686069385"
+  },
+  {
+   "at": "2026-12-01T16:07:59+00:00",
+   "task": "gh C3b 46686062092"
+  },
+  {
+   "at": "2026-12-01T16:09:43+00:00",
+   "task": "gh C3b 46686062092"
+  },
+  {
+   "at": "2026-12-01T16:09:43+00:00",
+   "task": "phase C3b build"
+  },
+  {
+   "at": "2026-12-01T16:09:53+00:00",
+   "task": "pass 1 done; stop here (round 56 pending)"
   }
  ]
 }
