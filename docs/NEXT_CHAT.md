@@ -2,13 +2,11 @@
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: git pull,
 then every file it lists (for chemistry read docs/CHEM_PLAN.md instead of MATHS_PLAN), PROGRESS.md NEXT line first. Section 5
 (usage budget) applies.
-Task: chemistry batch C3a = 2019-ON 2020-FM 2020-MJ 2020-ON (59 papers; 2020-MJ qp_33 not in Releases - if still missing,
-record it as not done). Full cycle (skill exam-batch-cycle): GitHub pass 1 (ms_marksum hint), ONE Claude check round (ms_overlap.py,
-editable text scan; pre-2023 papers: figures per theory paper > 0 (355), 0 control-code glyphs (357), contact sheets of EVERY new
-uncaptioned diagram (356/366), MS structures left-aligned (367)), pass 2, my review round on the chemistry review page (own account,
-PCdP6oibAkjQvGz8mKm73e), fixes as classes gated to 0620 with blasts over ALL 0620 (ms rows: tools/ms_seg_blast-style with cleaned()),
-freeze checks (golden 0, nothing under 0625/0607), approve, docs, push with pipeline/push.sh, write the NEXT line. Then C3b.
-Round numbers are shared with the maths chat: check review/rounds/ for the next free number before 'review_round.py new'.
+Task: chemistry C3a round 55: read feedback_r55 on the SHARED review page (slug 3d0b9b0b-3d1f-4bbf-be63-d9ae308eaaf3,
+https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8), close round 55, fix wrong items as classes gated to 0620 (blasts over ALL
+0620: parts with /tmp-style partblast, MS rows with run.cleaned(), figures with fig_blast - compare two old runs first), golden 0,
+nothing under 0625/0607, re-approve 2021 FM 42 and approve C3a, docs, push with pipeline/push.sh, write the NEXT line. Then C3b
+(push the batch record BEFORE dispatching pass 1). Round numbers are shared with maths: check review/rounds/ first.
 
 # Maths M3b (only when Dhruv has uploaded 2019 MJ; separate chat, shared account)
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: git pull,

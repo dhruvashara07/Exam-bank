@@ -128,3 +128,10 @@ for 'Cl ' / BEL; diff store/ after any local rebuild. Approved C0/C1 must be reb
 C2a approved 2026-11-28 after round 47 (1 wrong -> 349) and 350. Every chemistry batch: MCQ option figures must be separate
 pictures (Dhruv r47) - check every MCQ with drawn options A-D.
 
+## 13. C3a (2026-12-01, shared account, the maths chat took over chemistry)
+59 papers stored (2020 MJ: qp_33 / ms_33 / ms_63 not in Releases - Dhruv: 'start without them'). Pass 1 (once rerun: the batch
+record had not been pushed), 121 reasons, fixes 374-380 (right-aligned romans, landscape MS structures, text-atom structures,
+structure frames, '(iv' label slip, MCQ option split retry, 'On the diagram:' trim), pass 2 (+ 2021-FM, 2021-MJ, 2024-MJ rebuilt
+for the fixes; 2024-MJ also took up the C0 rebuild owed since 345/346/348). Round 55 (20 items) on the shared page.
+Observed: since C2b, MCQs whose options sit in a table / figure have NO 'options' block in the bank (editable) json; the store json
+has them (checked 2019-ON, 2022-MJ, 2024-MJ: every such MCQ has store options or is a duplicate) - store is what students get.

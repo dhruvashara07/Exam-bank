@@ -8,6 +8,7 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 | C1 | 2024-FM 2024-ON 2025-FM 2025-MJ 2025-ON 2026-FM | 70 | 15.5 | 0.2 | 88.1 | 0.0 | 0.4 | 104.0 | 10 | 8 | 2 | n/a |
 | C2a | 2022-ON 2023-FM 2023-MJ 2023-ON | 58 | 14.1 | 0.1 | 52.0 | 0.0 | 0.4 | 66.5 | 10 | 8 | 2 | n/a |
 | C2b | 2021-FM 2021-MJ 2021-ON 2022-FM 2022-MJ | 66 | 8.3 | 0.1 | 39.9 | 0.0 | 0.0 | 48.2 |  | 11 | 0 | n/a |
+| C3a | 2019-ON 2020-FM 2020-MJ 2020-ON | 59 | 0.0 | 0.2 | 37.9 | 0.0 | 0.0 | 37.9 | 20 | 6 | 1 | n/a |
 | M0 | 2014-MJ 2019-ON 2021-FM 2025-MJ | 60 | 9.5 | 9.6 | 257.5 | 51.4 | 2766.0 | 3084.4 | 40 | 58 | 5 | n/a |
 | M1 | 2024-FM 2024-MJ 2024-ON 2025-FM 2025-ON 2026-FM 2026-MJ | 90 | 11.7 | 97.4 | 191.6 | 0.0 | 30.1 | 233.4 | 23 | 42 | 2 | n/a |
 | M2 | 2021-MJ 2021-ON 2022-FM 2022-MJ 2022-ON 2023-FM 2023-MJ 2023-ON | 117 | 100.3 | 131.2 | 0.0 | 0.0 | 0.0 | 100.3 | 13 | 28 | 4 | n/a |
@@ -86,6 +87,15 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 - [new] pattern 365: table across parts broken by 6 pt gaps in stacked review picture → no gap between touching units (found by dhruv)
 - [new] pattern 366: diagram cut sideways (reaction product); MS row cut above lower H row → sideways growth; ms rows count letter images + vertical bonds (found by dhruv)
 - [new] pattern 367: MS structure printed centred: Dhruv wants left-aligned → ms_layout._chem_left (found by dhruv)
+
+### C3a
+- [new] pattern 374: right-aligned romans (iii)/(viii) at x 76-84 not labels (also approved 2021 FM 42) → chem roman token x 76-84 (found by claude)
+- [new] pattern 375: landscape MS letter images dropped, chain bonds one path → image own-pixel ink fallback; path lines as bonds (found by claude)
+- [new] pattern 376: text atom letters + stroked bonds laid out loose → atom words touching bonds join structure (found by claude)
+- [new] pattern 377: frame round structure cut → curved frame joins picture (found by claude)
+- [new] pattern 378: label slip 4(b)(iv → label_text adds ) (found by claude)
+- [repeat] pattern 379: MCQ options one picture: end atom wholly outside box (349 too narrow) → edge_atoms retry (found by claude)
+- [new] pattern 380: 'On the diagram:' inside crop → FIT_SENT_DOT also ':' (found by claude)
 
 ### M0
 - [new] pattern 64: equation-editor symbol fonts drew # for x etc. in print and text → store_text MATHS_GLYPHS/MATHS_WIDE by eye (found by claude)
@@ -303,6 +313,7 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 - C1: pattern 319 came back: _wrap_overrun: row grew by a full line though the cell had room (2015 MJ 21 6(a)(iv)); and V path commands not moved -> stop-clock boxes black (2025 MJ 63 2(a)), missed by my own check
 - C2a: pattern 297 came back: 2023 ON 43 6(e)(ii): noisy hand-drawn scan structures with a black bar
 - C2a: pattern 346 came back: first 346 fix missed the thin space U+2009 glued to the next letter ('Al\u2009F3', 'KCl (aq)'); a wider lstrip ate real spaces ('C2H5Cl+')
+- C3a: pattern 379 came back: MCQ options one picture: end atom wholly outside box (349 too narrow)
 - M0: pattern 92 came back: repeat of a round-27 class: the round-27 fix covered the reported item, not the class
 - M0: pattern 93 came back: repeat of a round-27 class: the round-27 fix covered the reported item, not the class
 - M0: pattern 97 came back: repeat of a round-27 class: the round-27 fix covered the reported item, not the class

@@ -23,7 +23,12 @@
   ],
   "claude1": [],
   "claude2": [],
-  "review": [],
+  "review": [
+   {
+    "start": "2026-12-01T12:44:18+00:00",
+    "end": null
+   }
+  ],
   "fix": []
  },
  "github_runs": [
@@ -55,7 +60,11 @@
    "minutes": 0.0
   }
  ],
- "counts": {},
+ "counts": {
+  "papers": 59,
+  "flags": 121,
+  "round_items": 20
+ },
  "errors": [
   {
    "pattern": "374",
@@ -183,6 +192,14 @@
   {
    "at": "2026-12-01T12:27:47+00:00",
    "task": "gh C3a 46646337731"
+  },
+  {
+   "at": "2026-12-01T12:44:18+00:00",
+   "task": "count C3a papers=59"
+  },
+  {
+   "at": "2026-12-01T12:44:18+00:00",
+   "task": "phase C3a review"
   }
  ]
 }

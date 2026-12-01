@@ -794,3 +794,8 @@ the other open items (see earlier entries) still wait for approval; hourly task 
 - 2026-12-01: round 53 closed (8 ok; 1 wrong: 5(a) model graph). Dhruv also could not find the cropped figures: the Figures
   tab was off-screen on his phone. Fixed both (373); round 54 (1 item) published.
 - 2026-12-01: round 54 ok (closed). Dhruv: pause maths M3b (2019 MJ later); continue chemistry C3a in this chat.
+- 2026-12-01: Dhruv: pause maths M3b; 'check chemistry and continue it here' (other chat's subscription is over); 2020 MJ gaps:
+  'start without them'. C3a built and checked (fixes 374-380), round 55 (20 items) on the shared page. Lessons: push the batch
+  record before pass 1; store.build reads a de-rotated page (test store fixes through store.build); chemistry MS blasts need
+  run.cleaned(); fig_blast differs run to run on a few 2024-2026 papers (compare two old runs before blaming a change).
+
