@@ -13,6 +13,8 @@ The repo's own docs are the source of truth; this skill is the checklist that ke
 3. If the batch is M3: remind Dhruv to upload 2019 May/June before building.
 
 ## Record every phase (pipeline/batch_log.py)
+- (C3a) PUSH the new batch record (review/cycle/<batch>.json) before dispatching pass 1: reasons.py reads the subject from it.
+- (C3a) store.build works on a DE-ROTATED page: test store fixes through store.build; chemistry MS blasts open run.cleaned(pdf).
 - `start <batch> --subject 0607 --sessions ...` once (a continued batch keeps its record).
 - `phase <batch> build|claude|review|fix start` / `end --note ...` at each boundary (claude = the ONE check round).
 - `gh <batch> <run ids>` for every GitHub Action run used.
