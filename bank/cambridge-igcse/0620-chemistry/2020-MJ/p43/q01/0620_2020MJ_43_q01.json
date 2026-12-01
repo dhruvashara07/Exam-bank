@@ -21,11 +21,8 @@
   }
  ],
  "review": {
-  "reasons": [
-   "mark scheme row 1(a)(vii) has no matching part in the paper",
-   "mark scheme row 1(a)(viii) has no matching part in the paper"
-  ],
-  "status": "flagged"
+  "reasons": [],
+  "status": "auto"
  },
  "parts": [
   {
@@ -370,37 +367,20 @@
         30.0,
         673.0,
         570.0,
-        773.5
+        721.5
        ],
        "continued": false,
        "answer_space": {
         "kind": "lines",
-        "dotted_lines": 2,
+        "dotted_lines": 1,
         "answer_line": null,
-        "working_gap_pt": 11.2,
-        "height_pt": 100.5
-       }
-      },
-      {
-       "page": 3,
-       "bbox": [
-        30.0,
-        58.5,
-        570.0,
-        260.0
-       ],
-       "continued": true,
-       "answer_space": {
-        "kind": "none",
-        "dotted_lines": 0,
-        "answer_line": null,
-        "working_gap_pt": 141.4,
-        "height_pt": 201.5
+        "working_gap_pt": 10.8,
+        "height_pt": 48.5
        }
       }
      ],
-     "text": "Give the letter of the compound that is in the same homologous series as hex‑1‑ene.\n.......................................................................................................................................  [1]\n(vii) Give the letter of one compound that is an acid.\n.......................................................................................................................................  [1]\n(viii) Draw a structural isomer of compound D.\nShow all of the atoms and all of the bonds.\n\b\n[1]",
-     "marks": 3,
+     "text": "Give the letter of the compound that is in the same homologous series as hex‑1‑ene.\n.......................................................................................................................................  [1]",
+     "marks": 1,
      "path": "1(a)(vi)",
      "mark_scheme": [
       {
@@ -429,6 +409,62 @@
        "text": "Give the letter of the compound that is in the same homologous series as hex‑1‑ene."
       },
       {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "vii",
+     "segments": [
+      {
+       "page": 2,
+       "bbox": [
+        30.0,
+        725.0,
+        570.0,
+        773.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 10.8,
+        "height_pt": 48.5
+       }
+      }
+     ],
+     "text": "Give the letter of one compound that is an acid.\n.......................................................................................................................................  [1]",
+     "marks": 1,
+     "path": "1(a)(vii)",
+     "mark_scheme": [
+      {
+       "label": "1(a)(vii)",
+       "text": "A or E",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          58.0,
+          223.2,
+          784.0,
+          245.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
        "type": "text",
        "html": "Give the letter of <b>one</b> compound that is an acid.",
        "text": "Give the letter of one compound that is an acid."
@@ -436,12 +472,59 @@
       {
        "type": "answer",
        "kind": "lines",
-       "lines": 2
+       "lines": 1
       },
       {
        "type": "marks",
-       "value": 2
-      },
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "viii",
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        30.0,
+        55.2,
+        570.0,
+        260.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 141.4,
+        "height_pt": 204.8
+       }
+      }
+     ],
+     "text": "Draw a structural isomer of compound D.\nShow all of the atoms and all of the bonds.\n\b\n[1]",
+     "marks": 1,
+     "path": "1(a)(viii)",
+     "mark_scheme": [
+      {
+       "label": "1(a)(viii)",
+       "text": "H\nH\nO\nH\nH\nC\nC\nC\nH\nH\nH\nH",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          58.0,
+          247.7,
+          784.0,
+          324.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
       {
        "type": "text",
        "html": "Draw a structural isomer of compound <b>D</b>.",
@@ -470,44 +553,6 @@
     }
    ],
    "path": "1(a)",
-   "mark_scheme": [
-    {
-     "label": "1(a)(vii)",
-     "text": "A or E",
-     "codes": [
-      "1"
-     ],
-     "segments": [
-      {
-       "page": 5,
-       "bbox": [
-        58.0,
-        223.2,
-        784.0,
-        245.5
-       ]
-      }
-     ]
-    },
-    {
-     "label": "1(a)(viii)",
-     "text": "H\nH\nO\nH\nH\nC\nC\nC\nH\nH\nH\nH",
-     "codes": [
-      "1"
-     ],
-     "segments": [
-      {
-       "page": 5,
-       "bbox": [
-        58.0,
-        247.7,
-        784.0,
-        324.3
-       ]
-      }
-     ]
-    }
-   ],
    "content": [
     {
      "type": "text",
