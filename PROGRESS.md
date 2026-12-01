@@ -57,12 +57,9 @@ Read this first in every session. Update it before ending a session.
   350 (SVG matrices cut to 3 decimals: 68 approved 2024-2026 figures out of place - fixed, 15 papers rebuilt). C2a APPROVED
   (58 papers; 2023-ON 51 not uploaded = not done). Approved C0/C1 papers re-touched by 345/346/348/349/350 keep their approval
   (cut unchanged). Physics 30 / maths 2 figures carry the 350 risk - frozen, for Dhruv to decide.
-- NEXT: read feedback_r55 on the SHARED review page (https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8 - Dhruv's own account
-  is over; chemistry rounds now go there too), close round 55, fix wrong items as classes, re-approve 2021 FM 42 (and any other
-  changed approved paper), approve C3a (57 papers + 2020 MJ 63 question side; 2020 MJ 33 / ms_63 not in Releases), docs, push.
-  Then C3b = 2018-FM 2018-MJ 2018-ON 2019-FM 2019-MJ (66). C3a built 2026-12-01: pass 1 + pass 2, fixes 374-380, round 55 (20 items).
-  Pre-2023 checks every batch: figure count per theory paper (355), control-code glyphs = 0 (357), contact sheet of ALL new
-  uncaptioned diagrams (356, 366), MS structures left-aligned (367); and (C3a) push the batch record before pass 1.
+- NEXT: STRUCTURES PLAN (docs/CHEM_PLAN.md section 14) - round 55 closed (12 ok, 8 wrong, all structures): redraw every MS
+  displayed formula (S1), question-side text-letter drawings as figures (S2), then rebuild + round, approve C3a (57 papers +
+  2020 MJ 63 question side) and re-approve what changed. C3b after that.
 - 2026-11-18: CHEM stored: 1599 of 1600 PDFs in Releases (only chemistry_0652_to_0620_mapping.pdf, not a Cambridge name,
   stays on branch store-chem). inbox.py now keeps gt/ci/ir/in/eq/one-digit/combined files (302 had been skipped).
   Branches store-chem and store-chem-rest: Dhruv deletes them (this session cannot delete branches).

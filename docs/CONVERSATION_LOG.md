@@ -798,4 +798,7 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   'start without them'. C3a built and checked (fixes 374-380), round 55 (20 items) on the shared page. Lessons: push the batch
   record before pass 1; store.build reads a de-rotated page (test store fixes through store.build); chemistry MS blasts need
   run.cleaned(); fig_blast differs run to run on a few 2024-2026 papers (compare two old runs before blaming a change).
+- 2026-12-01: round 55 done (12 ok, 8 wrong). Dhruv: MS structures look faint - draw them ourselves, exactly like the original
+  but clear (font, size, colour, angles, proportions), check previous batches too, make a plan, update docs. Analysis: 101 MS
+  pictures (~70 structures), and ~90 question-side text-letter drawings lost from the editable copy. Plan = CHEM_PLAN 14.
 

@@ -135,3 +135,36 @@ structure frames, '(iv' label slip, MCQ option split retry, 'On the diagram:' tr
 for the fixes; 2024-MJ also took up the C0 rebuild owed since 345/346/348). Round 55 (20 items) on the shared page.
 Observed: since C2b, MCQs whose options sit in a table / figure have NO 'options' block in the bank (editable) json; the store json
 has them (checked 2019-ON, 2022-MJ, 2024-MJ: every such MCQ has store options or is a duplicate) - store is what students get.
+
+## 14. STRUCTURES PLAN (Dhruv, round 55, 2026-12-01: 'MS structures look faint - draw them ourselves, exactly like the
+original but clear, like maths'; notes 'our font and size', 'use colour when they use it', 'check angle, alignment and
+proportion')
+### Findings (round 55: 12 ok, 8 wrong - all about structures)
+- S1 MS displayed formulae: 101 MS pictures in C0-C3a; ~70 are displayed formulae (~50 blurry raster copies 'img_ms*.png',
+  ~20 vector cuts 'msfml*.svg'); the rest are apparatus sketches (~20), dot-and-cross diagrams (4), junk crops (2021 MJ 41
+  'O / ru' fragment, 2025 ON 33 lone '+' / '-').
+- S2 Question side: structures printed as TEXT letters + bond lines (2019 ON 43 7(b) polymer, 2020 MJ 43 1(a)(iv), 2024 MJ 32
+  7(d), ...) are no figure: the page view is right (vector), but the EDITABLE copy gets lines like 'CH3 CH3 ... C C C H H H' and
+  the drawing is lost. ~90 such lines in 20 sessions (approved ones too; also ion-lattice drawings 'Ca2+ CO3' of 2015 MJ).
+- S3 small: '�' glyphs in 2020 MJ 43 1(a)(v) editable text.
+### Decisions (mine, from Dhruv's notes; he can change them)
+- D5 Every MS displayed formula (raster AND vector, so all look the same) is REDRAWN: our MS font (sans, as the MS text), atom
+  letters at the MS text size (11 pt, subscripts like the text), bonds 0.75 pt black, double / triple bonds parallel 2.2 pt apart,
+  geometry = the PRINTED atom positions and angles (cleaned: near-horizontal / vertical bonds exact, near-equal bond lengths made
+  equal), colour per atom as printed (red Cl, blue structures), boxes / brackets / 'n' / charges / frames kept.
+- D6 Question-side text-letter drawings become FIGURES (exact vector crops of the print, like every other question figure);
+  their letters leave the editable text. (They are crisp already; only the MS copies are blurry.)
+- D7 Apparatus sketches and dot-and-cross diagrams in mark schemes stay pictures of the print; junk crops are removed.
+### Method (like maths SPECS: data checked by eye, the pipeline only renders)
+1. pipeline/chem_struct_read.py (local tool): every MS structure -> a spec {atoms: [label, x, y, colour], bonds: [a, b, order]
+   or free ends, boxes, brackets, frames, charges} read from the print - vector: text spans / glyph outlines / letter images /
+   lines; raster: letter recognition (template match against the font) + line detection. Output pipeline/chem_structs.json
+   (committed data, keyed by paper + MS picture), hand corrections in the same file.
+2. pipeline/chem_draw.py: spec -> SVG; store build uses it in place of the img_ms / msfml picture when a spec exists.
+3. Check every one: automatic overlay (each atom centre within 1.5 pt of the print, every printed bond covered) + a side-by-side
+   sheet (print | ours) of ALL ~70, looked at one by one; a failure is fixed in its spec.
+4. Question side (S2): extract finds text-letter drawing clusters (atom words + bond lines) -> uncaptioned diagram (0620 only);
+   blast over all 0620 QPs, contact sheet of every new crop, false hits (tables, 'A B C D') excluded.
+5. Rebuild the touched sessions on GitHub, golden 0, nothing under 0625 / 0607, then one review round (every redraw type + the 8
+   round-55 items), re-approve.
+
