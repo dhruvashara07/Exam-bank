@@ -14,6 +14,8 @@ Papers of a session: `python3 pipeline/session_papers.py 0607/2024-MJ`. Fetch th
 `python3 pipeline/raw_store.py fetch $(python3 pipeline/session_papers.py 0607/2024-MJ)`.
 
 ## 1. Build on GitHub (free; Claude only starts and waits)
+PUSH the batch record (review/cycle/<batch>.json from `batch_log.py start`) BEFORE dispatching pass 1: reasons.py reads the
+subject from it, and without it on GitHub it falls back to 0607 (C3a pass 1 collected the maths papers, 2026-12-01).
 `batch_log.py phase M1 build start`
 `gh api -X POST repos/dhruvashara07/Exam-bank/actions/workflows/bank.yml/dispatches -f ref=main -f 'inputs[sessions]=0607/2024-FM 0607/2024-MJ ...'`
 Wait: `gh api "repos/dhruvashara07/Exam-bank/actions/runs?per_page=3" -q '.workflow_runs[]|[.id,.status,.conclusion]|@tsv'`

@@ -1,0 +1,52 @@
+{
+ "batch": "C3a",
+ "subject": "0620",
+ "sessions": [
+  "2019-ON",
+  "2020-FM",
+  "2020-MJ",
+  "2020-ON"
+ ],
+ "created": "2026-12-01T11:38:52+00:00",
+ "phases": {
+  "build": [
+   {
+    "start": "2026-12-01T11:38:52+00:00",
+    "end": null
+   }
+  ],
+  "claude": [],
+  "claude1": [],
+  "claude2": [],
+  "review": [],
+  "fix": []
+ },
+ "github_runs": [
+  {
+   "id": 46638546763,
+   "name": "Question bank",
+   "branch": "main",
+   "conclusion": null,
+   "start": "2026-12-01T11:39:29Z",
+   "end": "2026-12-01T11:39:34Z",
+   "minutes": 0.1
+  }
+ ],
+ "counts": {},
+ "errors": [],
+ "tokens": [],
+ "events": [
+  {
+   "at": "2026-12-01T11:38:52+00:00",
+   "task": "start C3a --subject"
+  },
+  {
+   "at": "2026-12-01T11:38:52+00:00",
+   "task": "phase C3a build"
+  },
+  {
+   "at": "2026-12-01T11:39:45+00:00",
+   "task": "gh C3a 46638546763"
+  }
+ ]
+}
