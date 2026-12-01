@@ -58,8 +58,8 @@ h1 span { font-family: var(--mono); font-weight: 500; color: var(--accent); }
 .meta { font-size: 15px; font-weight: 600; }
 .meta .marks { font-family: var(--mono); font-weight: 500; color: var(--muted); }
 .reasons { margin: 0; padding: 8px 12px; background: var(--warn-soft); color: var(--warn); border-radius: 6px; font-size: 13.5px; list-style: none; display: grid; gap: 2px; }
-.tabs { display: flex; gap: 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); overflow-x: auto; }
-.tabs button { flex: 1 0 auto; font: 500 13px var(--sans); color: var(--muted); background: transparent; border: 0;
+.tabs { display: flex; gap: 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); flex-wrap: wrap; } /* all 5 tabs visible on a phone: Figures was off-screen (round 53) */
+.tabs button { flex: 1 1 auto; font: 500 13px var(--sans); color: var(--muted); background: transparent; border: 0;
   border-bottom: 2px solid transparent; padding: 9px 12px; cursor: pointer; white-space: nowrap; }
 .tabs button[aria-selected="true"] { color: var(--accent); border-bottom-color: var(--accent); }
 .view { background: #ffffff; padding: 8px; color: #111; min-width: 0; overflow-x: auto; }

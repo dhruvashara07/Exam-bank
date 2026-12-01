@@ -928,8 +928,9 @@ def draw(sp, w, h, size=9.0):
             segs.append(cur)
         for sg in segs:
             d = 'M' + 'L'.join(f'{a:.2f} {b:.2f}' for a, b in sg)
-            ln = {'d': d, 'stroke': '#000000', 'sw': 1.0}
-            if dashes[n % 3] and sp.get('dash', True):      # ('dash': False - all curves solid, as printed)
+            cols_ = sp.get('colors') or []                # ('colors': one stroke per curve, as printed in colour -
+            ln = {'d': d, 'stroke': cols_[n] if n < len(cols_) else '#000000', 'sw': 1.0}   #  Dhruv round 53: 3 black
+            if dashes[n % 3] and sp.get('dash', True):      #  curves crossing could not be told apart)      # ('dash': False - all curves solid, as printed)
                 ln['dash'] = dashes[n % 3]
             L.append(ln)
     if sp.get('smooth') and sp.get('points'):    # a smooth curve through the plotted points (cumulative frequency, RD2)
@@ -1986,7 +1987,8 @@ SPECS.update({
     ('0607_2015ON_61_q08', '8(a)'): dict(NO, f=[('-0.1*x**3 + 18.1*x', ''), ('55 - 45*math.cos(math.radians(18*x))', ''),
                                                 ('100*2**x/(9 + 2**x)', '')], x=(0, 15), y=(0, 100), grid=(1, 10),
                                          xt=[5, 10, 15], yt=[10, 20, 30, 40, 50, 60, 70, 80, 90, 100], xlab='x', ylab='y',
-                                         points=FISH, ar=1.5),
+                                         points=FISH, ar=2.3, colors=['#1f4fd8', '#d63aa0', '#d62020']),   # (blue cubic, pink trig, red
+                                         #  logistic and the wide shape, as printed - round 53)
     ('0607_2015ON_63_q07', '7(a)'): dict(NO, f=[('83.0*1.45**x', '')], x=(0, 5), y=(0, 600), grid=(0.2, 20),
                                          xt=[1, 2, 3, 4, 5], yt=[100, 200, 300, 400, 500, 600], xlab='x', ylab='n', points=BACT, ar=0.85),
     ('0607_2015ON_63_q09', '9(c)'): dict(NO, f=[('1.917 + 0.161*x', '')], x=(0, 5), y=(0, 3), grid=(0.2, 0.1),

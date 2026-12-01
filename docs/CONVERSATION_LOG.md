@@ -791,3 +791,5 @@ the other open items (see earlier entries) still wait for approval; hourly task 
 - 2026-12-01 (later): Dhruv 'fix the real open problem, ask if you need me'; sketches: 'All 7'. Fixed the 3 unsplit
   questions (370), the missing dot grids (371), redrew the 7 model sketches (372), store_view charset. Blasts clean,
   golden 0, re-approved. Round 53 (9 items) published on the shared page.
+- 2026-12-01: round 53 closed (8 ok; 1 wrong: 5(a) model graph). Dhruv also could not find the cropped figures: the Figures
+  tab was off-screen on his phone. Fixed both (373); round 54 (1 item) published.

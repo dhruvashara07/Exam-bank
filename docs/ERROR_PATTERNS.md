@@ -1280,3 +1280,9 @@ rebuilds restored too). Guard: `[ $(echo $P | wc -w) -gt 0 ]`.
     Also: store_view.py pages carry <meta charset="utf-8"> (symbols showed as mojibake in local views).
     STILL KNOWN, no question-view impact: standalone figure crops of 2015 ON 63 q5 and 2016 MJ 33 q7(c); 2018 ON 62 spiral
     grid is drawn as layout, not a figure file.
+373. Round 53 (Dhruv): (1) '8a ms diagram is messed up' (2015 ON 61 task B 5(a), 372's redraw): three black curves crossing on
+    a small graph could not be told apart; the print draws them in colour on a wide graph. -> SPECS key 'colors' (one stroke
+    per curve; default black, so no other redraw changes) and ar 2.3 for this graph. RULE: a printed graph in colour keeps its
+    colours in the redraw. (2) 'I don't see any images at the end - how do I check the crops': on a phone (390 px) the 5th tab
+    'Figures' started at x 381, off the right edge of a sideways-scrolling tab bar. -> site/review/index.html: the tabs wrap
+    (flex-wrap), all 5 always visible. Checked with playwright at 390 px. Round 54.
