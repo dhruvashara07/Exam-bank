@@ -39,12 +39,8 @@
   }
  ],
  "review": {
-  "reasons": [
-   "mark scheme row 1(a)(iii) has no matching part in the paper",
-   "mark scheme row 1(a)(iv) has no matching part in the paper",
-   "mark scheme row 1(a)(v) has no matching part in the paper"
-  ],
-  "status": "flagged"
+  "reasons": [],
+  "status": "auto"
  },
  "parts": [
   {
@@ -141,20 +137,20 @@
         30.0,
         367.8,
         570.0,
-        563.0
+        414.0
        ],
        "continued": false,
        "answer_space": {
         "kind": "lines",
-        "dotted_lines": 4,
+        "dotted_lines": 1,
         "answer_line": null,
-        "working_gap_pt": 10.7,
-        "height_pt": 195.2
+        "working_gap_pt": 10.3,
+        "height_pt": 46.2
        }
       }
      ],
-     "text": "is a non-metal which is used as a lubricant\n.......................................................................................................................................  [1]\n(iii)is used to neutralise acidic industrial waste\n.......................................................................................................................................  [1]\n(iv)is extracted from bauxite\n.......................................................................................................................................  [1]\n(v)is used as an electrical insulator.\n.......................................................................................................................................  [1]",
-     "marks": 4,
+     "text": "is a non-metal which is used as a lubricant\n.......................................................................................................................................  [1]",
+     "marks": 1,
      "path": "1(a)(ii)",
      "mark_scheme": [
       {
@@ -183,15 +179,183 @@
        "text": "is a non-metal which is used as a lubricant"
       },
       {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 2,
+       "bbox": [
+        30.0,
+        417.3,
+        570.0,
+        463.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 10.3,
+        "height_pt": 46.2
+       }
+      }
+     ],
+     "text": "is used to neutralise acidic industrial waste\n.......................................................................................................................................  [1]",
+     "marks": 1,
+     "path": "1(a)(iii)",
+     "mark_scheme": [
+      {
+       "label": "1(a)(iii)",
+       "text": "calcium oxide",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          39.250247955322266,
+          83.1,
+          537.280029296875,
+          99.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
        "type": "text",
        "html": "is used to neutralise acidic industrial waste",
        "text": "is used to neutralise acidic industrial waste"
       },
       {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 2,
+       "bbox": [
+        30.0,
+        466.8,
+        570.0,
+        513.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 10.3,
+        "height_pt": 46.7
+       }
+      }
+     ],
+     "text": "is extracted from bauxite\n.......................................................................................................................................  [1]",
+     "marks": 1,
+     "path": "1(a)(iv)",
+     "mark_scheme": [
+      {
+       "label": "1(a)(iv)",
+       "text": "aluminium",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          39.250247955322266,
+          99.6,
+          537.280029296875,
+          116.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
        "type": "text",
        "html": "is extracted from bauxite",
        "text": "is extracted from bauxite"
       },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "v",
+     "segments": [
+      {
+       "page": 2,
+       "bbox": [
+        30.0,
+        516.4,
+        570.0,
+        563.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 10.3,
+        "height_pt": 46.6
+       }
+      }
+     ],
+     "text": "is used as an electrical insulator.\n.......................................................................................................................................  [1]",
+     "marks": 1,
+     "path": "1(a)(v)",
+     "mark_scheme": [
+      {
+       "label": "1(a)(v)",
+       "text": "ceramic",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          39.250247955322266,
+          116.0,
+          537.280029296875,
+          132.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
       {
        "type": "text",
        "html": "is used as an electrical insulator.",
@@ -200,72 +364,16 @@
       {
        "type": "answer",
        "kind": "lines",
-       "lines": 4
+       "lines": 1
       },
       {
        "type": "marks",
-       "value": 4
+       "value": 1
       }
      ]
     }
    ],
    "path": "1(a)",
-   "mark_scheme": [
-    {
-     "label": "1(a)(iii)",
-     "text": "calcium oxide",
-     "codes": [
-      "1"
-     ],
-     "segments": [
-      {
-       "page": 4,
-       "bbox": [
-        39.250247955322266,
-        83.1,
-        537.280029296875,
-        99.6
-       ]
-      }
-     ]
-    },
-    {
-     "label": "1(a)(iv)",
-     "text": "aluminium",
-     "codes": [
-      "1"
-     ],
-     "segments": [
-      {
-       "page": 4,
-       "bbox": [
-        39.250247955322266,
-        99.6,
-        537.280029296875,
-        116.0
-       ]
-      }
-     ]
-    },
-    {
-     "label": "1(a)(v)",
-     "text": "ceramic",
-     "codes": [
-      "1"
-     ],
-     "segments": [
-      {
-       "page": 4,
-       "bbox": [
-        39.250247955322266,
-        116.0,
-        537.280029296875,
-        132.5
-       ]
-      }
-     ]
-    }
-   ],
    "content": [
     {
      "type": "text",

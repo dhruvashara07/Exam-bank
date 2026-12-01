@@ -39,10 +39,8 @@
   }
  ],
  "review": {
-  "reasons": [
-   "mark scheme row 4(c)(iii) has no matching part in the paper"
-  ],
-  "status": "flagged"
+  "reasons": [],
+  "status": "auto"
  },
  "parts": [
   {
@@ -435,20 +433,20 @@
         30.0,
         217.9,
         570.0,
-        425.5
+        314.0
        ],
        "continued": false,
        "answer_space": {
         "kind": "lines",
-        "dotted_lines": 4,
+        "dotted_lines": 2,
         "answer_line": null,
         "working_gap_pt": 10.8,
-        "height_pt": 207.6
+        "height_pt": 96.1
        }
       }
      ],
-     "text": "The reaction of sodium with water is exothermic.\nWhat is meant by the term exothermic?\n.............................................................................................................................................\n.......................................................................................................................................  [1]\n(iii)Sodium reacts with oxygen to form sodium oxide.\nIs sodium oxide an acidic oxide or a basic oxide?\nGive a reason for your answer.\n.............................................................................................................................................\n.......................................................................................................................................  [1]",
-     "marks": 2,
+     "text": "The reaction of sodium with water is exothermic.\nWhat is meant by the term exothermic?\n.............................................................................................................................................\n.......................................................................................................................................  [1]",
+     "marks": 1,
      "path": "4(c)(ii)",
      "mark_scheme": [
       {
@@ -477,6 +475,62 @@
        "text": "The reaction of sodium with water is exothermic. What is meant by the term exothermic?"
       },
       {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        317.0,
+        570.0,
+        425.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 10.8,
+        "height_pt": 108.5
+       }
+      }
+     ],
+     "text": "Sodium reacts with oxygen to form sodium oxide.\nIs sodium oxide an acidic oxide or a basic oxide?\nGive a reason for your answer.\n.............................................................................................................................................\n.......................................................................................................................................  [1]",
+     "marks": 1,
+     "path": "4(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "4(c)(iii)",
+       "text": "basic (no mark alone)\nAND\nsodium is a metal (1)",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          39.250247955322266,
+          217.1,
+          537.280029296875,
+          259.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
        "type": "text",
        "html": "Sodium reacts with oxygen to form sodium oxide. Is sodium oxide an acidic oxide or a basic oxide? Give a reason for your answer.",
        "text": "Sodium reacts with oxygen to form sodium oxide. Is sodium oxide an acidic oxide or a basic oxide? Give a reason for your answer."
@@ -484,36 +538,16 @@
       {
        "type": "answer",
        "kind": "lines",
-       "lines": 4
+       "lines": 2
       },
       {
        "type": "marks",
-       "value": 2
+       "value": 1
       }
      ]
     }
    ],
    "path": "4(c)",
-   "mark_scheme": [
-    {
-     "label": "4(c)(iii)",
-     "text": "basic (no mark alone)\nAND\nsodium is a metal (1)",
-     "codes": [
-      "1"
-     ],
-     "segments": [
-      {
-       "page": 7,
-       "bbox": [
-        39.250247955322266,
-        217.1,
-        537.280029296875,
-        259.1
-       ]
-      }
-     ]
-    }
-   ],
    "content": [
     {
      "type": "text",

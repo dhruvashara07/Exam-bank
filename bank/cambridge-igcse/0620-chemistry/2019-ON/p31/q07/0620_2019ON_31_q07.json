@@ -21,10 +21,8 @@
   }
  ],
  "review": {
-  "reasons": [
-   "mark scheme row 7(d)(iii) has no matching part in the paper"
-  ],
-  "status": "flagged"
+  "reasons": [],
+  "status": "auto"
  },
  "parts": [
   {
@@ -432,20 +430,20 @@
         30.0,
         399.0,
         570.0,
-        544.5
+        458.0
        ],
        "continued": false,
        "answer_space": {
         "kind": "lines",
-        "dotted_lines": 2,
+        "dotted_lines": 1,
         "answer_line": null,
-        "working_gap_pt": 10.8,
-        "height_pt": 145.5
+        "working_gap_pt": 10.3,
+        "height_pt": 59.0
        }
       }
      ],
-     "text": "Which sample, R, S, T or U, does not contain the same ions as either solution  Y or\nsolution Z?\n.......................................................................................................................................  [1]\n(iii)In which sample, R, S, T or U, has the greatest number of transition element ions been\nseparated?\n.......................................................................................................................................  [1]\n\b\n[Total: 11]",
-     "marks": 2,
+     "text": "Which sample, R, S, T or U, does not contain the same ions as either solution  Y or\nsolution Z?\n.......................................................................................................................................  [1]",
+     "marks": 1,
      "path": "7(d)(ii)",
      "mark_scheme": [
       {
@@ -474,6 +472,62 @@
        "text": "Which sample, R, S, T or U, does not contain the same ions as either solution Y or solution Z?"
       },
       {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        30.0,
+        460.9,
+        570.0,
+        544.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 10.8,
+        "height_pt": 83.6
+       }
+      }
+     ],
+     "text": "In which sample, R, S, T or U, has the greatest number of transition element ions been\nseparated?\n.......................................................................................................................................  [1]\n\b\n[Total: 11]",
+     "marks": 1,
+     "path": "7(d)(iii)",
+     "mark_scheme": [
+      {
+       "label": "7(d)(iii)",
+       "text": "R",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          39.250247955322266,
+          254.1,
+          537.280029296875,
+          272.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
        "type": "text",
        "html": "In which sample, <b>R</b>, <b>S</b>, <b>T</b> or <b>U</b>, has the greatest number of transition element ions been separated?",
        "text": "In which sample, R, S, T or U, has the greatest number of transition element ions been separated?"
@@ -486,36 +540,16 @@
       {
        "type": "answer",
        "kind": "lines",
-       "lines": 2
+       "lines": 1
       },
       {
        "type": "marks",
-       "value": 2
+       "value": 1
       }
      ]
     }
    ],
    "path": "7(d)",
-   "mark_scheme": [
-    {
-     "label": "7(d)(iii)",
-     "text": "R",
-     "codes": [
-      "1"
-     ],
-     "segments": [
-      {
-       "page": 10,
-       "bbox": [
-        39.250247955322266,
-        254.1,
-        537.280029296875,
-        272.4
-       ]
-      }
-     ]
-    }
-   ],
    "content": [
     {
      "type": "text",

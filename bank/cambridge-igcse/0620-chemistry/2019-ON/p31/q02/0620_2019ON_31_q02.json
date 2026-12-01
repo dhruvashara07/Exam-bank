@@ -39,10 +39,8 @@
   }
  ],
  "review": {
-  "reasons": [
-   "mark scheme row 2(b)(iii) has no matching part in the paper"
-  ],
-  "status": "flagged"
+  "reasons": [],
+  "status": "auto"
  },
  "parts": [
   {
@@ -224,20 +222,20 @@
         30.0,
         390.5,
         570.0,
-        742.0
+        461.5
        ],
        "continued": false,
        "answer_space": {
         "kind": "none",
         "dotted_lines": 0,
         "answer_line": null,
-        "working_gap_pt": 29.3,
-        "height_pt": 351.5
+        "working_gap_pt": 10.7,
+        "height_pt": 71.0
        }
       }
      ],
-     "text": "Which one of these compounds belongs to the same homologous series as methane?\nDraw a circle around the correct answer.\nmethanoic acid       methanol       propane       propanol       propene\b\n[1]\n(iii) Methane is present in the refinery gas fraction produced by the fractional distillation of\npetroleum.\nMatch the fractions on the left with their uses on the right.\nThe first one has been done for you.\nfraction\nuse\nrefinery gas\nmaking roads\nfuel oil fraction\nmaking chemicals\nbitumen\nfuel for heating and cooking\nnaphtha fraction\nfuel for ships\n\b\n[2]",
-     "marks": 3,
+     "text": "Which one of these compounds belongs to the same homologous series as methane?\nDraw a circle around the correct answer.\nmethanoic acid       methanol       propane       propanol       propene\b\n[1]",
+     "marks": 1,
      "path": "2(b)(ii)",
      "mark_scheme": [
       {
@@ -270,6 +268,57 @@
        "html": "<b>methanoic acid methanol propane propanol propene</b>\b",
        "text": "methanoic acid methanol propane propanol propene\b"
       },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        30.0,
+        464.8,
+        570.0,
+        742.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 29.3,
+        "height_pt": 277.2
+       }
+      }
+     ],
+     "text": "Methane is present in the refinery gas fraction produced by the fractional distillation of\npetroleum.\nMatch the fractions on the left with their uses on the right.\nThe first one has been done for you.\nfraction\nuse\nrefinery gas\nmaking roads\nfuel oil fraction\nmaking chemicals\nbitumen\nfuel for heating and cooking\nnaphtha fraction\nfuel for ships\n\b\n[2]",
+     "marks": 2,
+     "path": "2(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(b)(iii)",
+       "text": "3 correct (2)\n1 or 2 correct (1)\nfuel oil → fuel for ships\nbitumen → making roads\nnaphtha → making chemicals",
+       "codes": [
+        "2"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          39.250247955322266,
+          116.6,
+          537.280029296875,
+          175.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
       {
        "type": "text",
        "html": "Methane is present in the refinery gas fraction produced by the fractional distillation of petroleum. Match the fractions on the left with their uses on the right. The first one has been done for you.",
@@ -327,32 +376,12 @@
       },
       {
        "type": "marks",
-       "value": 3
+       "value": 2
       }
      ]
     }
    ],
-   "path": "2(b)",
-   "mark_scheme": [
-    {
-     "label": "2(b)(iii)",
-     "text": "3 correct (2)\n1 or 2 correct (1)\nfuel oil → fuel for ships\nbitumen → making roads\nnaphtha → making chemicals",
-     "codes": [
-      "2"
-     ],
-     "segments": [
-      {
-       "page": 5,
-       "bbox": [
-        39.250247955322266,
-        116.6,
-        537.280029296875,
-        175.6
-       ]
-      }
-     ]
-    }
-   ]
+   "path": "2(b)"
   },
   {
    "label": "c",

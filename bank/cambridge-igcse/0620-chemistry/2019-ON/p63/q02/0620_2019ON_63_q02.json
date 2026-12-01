@@ -67,10 +67,8 @@
   }
  ],
  "review": {
-  "reasons": [
-   "mark scheme row 2(d)(iii) has no matching part in the paper"
-  ],
-  "status": "flagged"
+  "reasons": [],
+  "status": "auto"
  },
  "parts": [
   {
@@ -378,20 +376,20 @@
         30.0,
         463.6,
         570.0,
-        646.5
+        522.5
        ],
        "continued": false,
        "answer_space": {
         "kind": "lines",
-        "dotted_lines": 4,
+        "dotted_lines": 1,
         "answer_line": null,
-        "working_gap_pt": 10.8,
-        "height_pt": 182.9
+        "working_gap_pt": 10.7,
+        "height_pt": 58.9
        }
       }
      ],
-     "text": "Determine the simplest whole number ratio of volumes of dilute hydrochloric acid used in\nExperiments 1 and 2.\nExperiment 1 ............ : ............ Experiment 2\b\n[1]\n(iii)Deduce the order of concentrations of the solutions of aqueous sodium  hydroxide,\nR, S and T.\nmost concentrated\t ..............................\n..............................\nleast concentrated\t ..............................\n\b\n[1]",
-     "marks": 2,
+     "text": "Determine the simplest whole number ratio of volumes of dilute hydrochloric acid used in\nExperiments 1 and 2.\nExperiment 1 ............ : ............ Experiment 2\b\n[1]",
+     "marks": 1,
      "path": "2(d)(ii)",
      "mark_scheme": [
       {
@@ -416,8 +414,68 @@
      "content": [
       {
        "type": "text",
-       "html": "Determine the simplest whole number ratio of volumes of dilute hydrochloric acid used in Experiments 1 and 2. Experiment 1 …… <b>:</b> …… Experiment 2\b Deduce the order of concentrations of the solutions of aqueous sodium hydroxide, <b>R</b>, <b>S</b> and <b>T</b>.",
-       "text": "Determine the simplest whole number ratio of volumes of dilute hydrochloric acid used in Experiments 1 and 2. Experiment 1 …… : …… Experiment 2\b Deduce the order of concentrations of the solutions of aqueous sodium hydroxide, R, S and T."
+       "html": "Determine the simplest whole number ratio of volumes of dilute hydrochloric acid used in Experiments 1 and 2. Experiment 1 …… <b>:</b> …… Experiment 2\b",
+       "text": "Determine the simplest whole number ratio of volumes of dilute hydrochloric acid used in Experiments 1 and 2. Experiment 1 …… : …… Experiment 2\b"
+      },
+      {
+       "type": "answer",
+       "kind": "lines"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        525.5,
+        570.0,
+        646.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 10.8,
+        "height_pt": 121.0
+       }
+      }
+     ],
+     "text": "Deduce the order of concentrations of the solutions of aqueous sodium  hydroxide,\nR, S and T.\nmost concentrated\t ..............................\n..............................\nleast concentrated\t ..............................\n\b\n[1]",
+     "marks": 1,
+     "path": "2(d)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(d)(iii)",
+       "text": "most concentrated\nS\nR\nleast concentrated\nT",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          58.0,
+          369.2,
+          784.0,
+          416.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Deduce the order of concentrations of the solutions of aqueous sodium hydroxide, <b>R</b>, <b>S</b> and <b>T</b>.",
+       "text": "Deduce the order of concentrations of the solutions of aqueous sodium hydroxide, R, S and T."
       },
       {
        "type": "answer",
@@ -441,32 +499,12 @@
       },
       {
        "type": "marks",
-       "value": 2
+       "value": 1
       }
      ]
     }
    ],
-   "path": "2(d)",
-   "mark_scheme": [
-    {
-     "label": "2(d)(iii)",
-     "text": "most concentrated\nS\nR\nleast concentrated\nT",
-     "codes": [
-      "1"
-     ],
-     "segments": [
-      {
-       "page": 5,
-       "bbox": [
-        58.0,
-        369.2,
-        784.0,
-        416.7
-       ]
-      }
-     ]
-    }
-   ]
+   "path": "2(d)"
   },
   {
    "label": "e",
