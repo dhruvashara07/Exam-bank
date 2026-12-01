@@ -23,7 +23,7 @@ for real decisions. Keep messages short.
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: git pull,
 then every file it lists, PROGRESS.md MATHS NEXT line first. Section 5 (usage budget) applies.
 Task: read feedback_r52 on the shared maths review page (https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8), close round 52,
-fix wrong items as classes (maths-gated; patterns 358-363), the 24 ON 23 q7 choice (10 pt Partial Marks), then the 6 model
+fix wrong items as classes (maths-gated; patterns 358-363) and 368, then the 6 model
 sketches still KEPT (pattern 363 'Also open'). Full MS blast after every ms.py change; layout / fig blasts with raw/ symlinked
 next to the old pipeline copy; golden 0; nothing under 0625/0620; re-approve what changes after a look; docs; push with
 pipeline/push.sh; write the MATHS NEXT line. Ask me with options only for real decisions. Keep messages short.
