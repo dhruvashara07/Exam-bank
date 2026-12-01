@@ -638,6 +638,7 @@ def _scaled_unit(u, K):
 
 def layout_row(u, label, ncols, first_unit=True, hint=None, QW=QW, fam=None, base=None):
     """One printed row unit -> our row unit, or None when its columns cannot be read."""
+    label_all, label = label, (label or '').split('\n')[0] if label else label   # (several stacked labels: the first is the row's)
     if base:
         K = 11.0 / base
         u = _scaled_unit(u, K)
@@ -1232,9 +1233,10 @@ def layout_row(u, label, ncols, first_unit=True, hint=None, QW=QW, fam=None, bas
                  [i.ref['y'] for c in (1, 2) for i in by[c] if i.kind == 't'] or [top_pad + 0.78 * s0])
         f = next((i.ref.get('f') for i in lab_items if i.kind == 't'), 'serif')
         s0 = 11.0
-        tw = text_width(label, fam or f, s0)               # the real width: a guessed one stretched the label (round 28)
-        v['text'].append({'t': label, 'x': round(max(2.0, (QW - tw) / 2), 2), 'y': round(y0 + push(y0 - 0.5), 2), 'w': tw,
-                          's': s0, 'f': f})            # Q labels in normal weight (Dhruv, round 28)
+        for k_, lb_ in enumerate(label_all.split('\n')):      # one row for parts printed stacked beside one graph ('4(a)' over
+            tw = text_width(lb_, fam or f, s0)             # '4(f)(i)' over '4(g)(i)', Dhruv round 49): every label, as printed
+            v['text'].append({'t': lb_, 'x': round(max(2.0, (QW - tw) / 2), 2), 'y': round(y0 + 13.0 * k_ + push(y0 - 0.5), 2),
+                              'w': tw, 's': s0, 'f': f})   # Q labels in normal weight (Dhruv, round 28)
     bottom_pad = max(3.0, min(8.0, u['h'] - max([i.y1 for i in its] + [0])))
     lab_bot = max([i.y1 for i in by[0]] + [0]) + push(1e9)
     v['h'] = round(max([b + bottom_pad for b in bottoms] + [lab_bot + bottom_pad, 18.0]), 2) if bottoms else u['h']
@@ -2016,7 +2018,16 @@ def build(q, uniq, store, hdr_unit, own_total, frame):
     ncols = 5 if CTX['five'] and any(len(c or []) == 4 for c, _ in cols) else 4 if any(len(c or []) == 3 for c, _ in cols) else 3
     good = [(c, w) for c, w in cols if c and len(c) == ncols - 1]
     hint = max(good, key=lambda cw: sum(1 for c2, w2 in good if c2 == cw[0])) if good else None
-    qw = max([QW] + [round(text_width(r['label'], fam, 11.0) + 10) for r, _ in uniq])   # long labels ('11(d)(iii)'): wider Q
+    shared_ = collections.defaultdict(list)          # one printed row shared by several parts (stacked / '(a),(d)' labels):
+    for p_ in q.get('parts', []):                     # its Q cell shows all their labels (Dhruv round 49, pattern 368)
+        for r_ in p_.get('ms') or []:
+            for u_ in r_.get('layout', []):
+                k_ = (u_['src']['page'], tuple(u_['src']['box']))
+                if r_['label'] not in shared_[k_]:
+                    shared_[k_].append(r_['label'])
+    qlab = lambda r, u: '\n'.join(shared_.get((u['src']['page'], tuple(u['src']['box'])), [])) \
+        if len(shared_.get((u['src']['page'], tuple(u['src']['box'])), [])) > 1 else r['label']
+    qw = max([QW] + [round(text_width(l_, fam, 11.0) + 10) for r, u in uniq for l_ in qlab(r, u).split('\n')])   # long labels ('11(d)(iii)'): wider Q
     if re.match(r'[56]\d$', (q.get('id') or '___').split('_')[2]):   # papers 5/6: their questions join in ONE task table - one Q
         try:                                                      # column width for the whole paper (Dhruv round 46, 2016 MJ
             import glob as _gl, json as _js                        # 62: q8-9 and q10-12 had different widths; pattern 337)
@@ -2030,7 +2041,7 @@ def build(q, uniq, store, hdr_unit, own_total, frame):
     for r, u in uniq:
         if u['h'] < 4:
             continue
-        v = layout_row(u, r['label'], ncols, first_unit=r['label'] not in seen_lab, hint=hint, QW=qw, fam=fam)
+        v = layout_row(u, qlab(r, u), ncols, first_unit=r['label'] not in seen_lab, hint=hint, QW=qw, fam=fam)
         if v == 'empty':
             continue
         if v is None:

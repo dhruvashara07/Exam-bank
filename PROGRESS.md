@@ -91,9 +91,13 @@ Read this first in every session. Update it before ending a session.
   2022 ON 51 q2, 2023 ON 62 q2, 2025 MJ 61 q2 (labels / tree slots now inside the crop).
   Round 46 (19 items: 6 fixes, 4 decisions, 5 round-44 rechecks, 4 calibration) on the shared page
   https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8.
-- MATHS NEXT: Round 49 (9 items, maths leftovers) is open on the shared page https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8 -
-  read Dhruv's answers (review_round.py close 49), fix wrongs. Then: the 6 investigation-model MS sketches still KEPT (pattern 363
-  'Also open': Dhruv said 'redraw if possible' in round 46), the small KNOWN list in 363, and Batch M3b when 2019 MJ is uploaded.
+- MATHS NEXT: Round 52 (5 items: round 49's wrongs fixed) is open on the shared page https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8
+  - read feedback_r52, close it, fix wrongs. Then the 6 model sketches still KEPT (ERROR_PATTERNS 363 'Also open') and Batch M3b
+  when 2019 MJ is uploaded. Every 0607 paper is approved (approve.py --pending: no 0607).
+- 2026-12-01: round 49 closed (4 ok incl. 2024 ON 23 q7 'keep 10 pt as printed'; 5 wrong) -> pattern 368: stacked / '(a),(d)'
+  labels shown in the Q column, 2 graphs + 4 dotted grids redrawn, my figure-revert slip undone (24 papers rebuilt), Editable
+  figures on small rounds. Golden 0; 2015 ON 41 re-approved after a look.
+
 - 2026-11-28: ML (maths leftovers) DONE locally: patterns 358-363 (broken MS text layer, paragraph under a redrawn graph,
   unlabelled 13(b), pictures in 2014-2016 column-layout rows, stacked labels, sentence stubs in figure crops). ~60 questions in
   27 papers rebuilt and looked at side by side; golden 0, nothing under 0625/0620; re-approved 2014 MJ 41, 2014 ON 42, 2016 MJ 41.

@@ -781,3 +781,10 @@ the other open items (see earlier entries) still wait for approval; hourly task 
 - Repeat cause: chemistry pre-2023 papers differ from 2023+ in layout (no captions, BEL codes, singular QA headings, letter images)
   - each found late. Next batches (C3+, all pre-2023) start with the pre-2023 checks listed in PROGRESS.
 - Clash with the maths chat on pattern and round numbers (358-363, round 49): renumbered mine; NEXT_CHAT now says to check first.
+
+## 2026-12-01 - Maths round 49 answers (same chat, shared account)
+- Dhruv: 'Review is done'. 4 ok, 5 wrong (labels like the print for shared graphs, redraw distorted graphs and the dotted grids,
+  2014 ON 63 stub still there, images missing in the page's Editable tab).
+- Found my own slip from 11-28: a bulk 'git checkout' of modified figure files reverted run.py's real rebuilds (~100 files in
+  24 papers) - the reason 2014 ON 63's stub was still there. Rebuilt the 24 papers; rule written in 368.
+- Round 52 (5 items) published on the shared page. Time ~1 h 15 min (most of it the 24-paper run.py).

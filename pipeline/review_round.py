@@ -161,10 +161,13 @@ def new(rnd, pids, sample=3, title=None, intro=None, max_items=None, recheck=Non
     for it in built:
         q = json.load(open(byid[it['id']]))
         it['editable'], it['figure_images'] = editable_payload(q, os.path.join(out_dir, it['id']), it['id'])
-        for fn in os.listdir(os.path.join(out_dir, it['id'])):     # one page version holds max 511 files: keep figs.jpg only
-            if re.fullmatch(r'fig\d+\.jpg', fn):
-                os.remove(os.path.join(out_dir, it['id'], fn))
-        it['figure_images'] = {}
+    total = sum(len(fs) for _, _, fs in os.walk(out_dir))
+    if total > 450:                          # one page version holds max 511 files: a big round keeps figs.jpg only (a small
+        for it in built:                     # one keeps each figure under its part in 'Editable' - Dhruv round 49: 'why can't
+            for fn in os.listdir(os.path.join(out_dir, it['id'])):   # I see any images below')
+                if re.fullmatch(r'fig\d+\.jpg', fn):
+                    os.remove(os.path.join(out_dir, it['id'], fn))
+            it['figure_images'] = {}
     json.dump(built, open(os.path.join(out_dir, 'items.json'), 'w'), ensure_ascii=False)
     now = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%MZ')
     meta = {'round': rnd, 'collection': f'feedback_r{rnd}', 'created': now,

@@ -1240,3 +1240,15 @@ rebuilds restored too). Guard: `[ $(echo $P | wc -w) -gt 0 ]`.
     the cell's text margin (left-aligned), even where Cambridge printed it centred (2021 FM 42 5(c)(ii), 6(c)(ii)). ->
     ms_layout._chem_left (chemistry only), unless text stands before it on its own lines. ms_rebuild over all 0620: 10
     questions moved, all looked at.
+
+## MR - maths round 49 answers (2026-12-01; round 52)
+368. Round 49 (Dhruv): (1) parts printed beside ONE graph show ALL their labels in our Q column, stacked ('4(a)' / '4(f)(i)' /
+    '4(g)(i)', 2014 ON 42 q4; '3(a)' / '3(d)', 2015 ON 41 q3) -> ms_maths.build: a printed row shared by several parts gets their
+    labels on lines in the Q cell; ms.py table path reads '(a),(d)' beside the number as row (a) shared with (d) (NONUML;
+    blast: only 2015 ON 41). (2) Their graphs were distorted / blurred screenshots -> ms_graphs SPECS from the question's
+    functions on its axes. (3) 2014 ON 62 q3's dotted grids are pasted images (with the scan's shading) -> all four drawn again
+    as vector grids (plane specs). (4) MY SLIP: after an ms_rebuild I ran 'git checkout' on every modified figure file 'as a
+    side effect' - that also put back ~100 figure files that run.py had rightly rebuilt on 11-28 (2014 ON 63 q2's triangle kept
+    its sentence stub: Dhruv saw it). Rebuilt the 24 papers again. RULE: never revert figure files in bulk; revert only the
+    files of questions a NON-writing ms_rebuild touched, by name. (5) review_round: a small round keeps each figure image for
+    the 'Editable' tab (Dhruv: 'why can't I see any images below'); a round over 450 files keeps figs.jpg only (page limit).

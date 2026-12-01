@@ -1956,4 +1956,24 @@ for _v in ('31', '32', '33'):    # (M4 final check) 8(a) Venn printed as image t
                                                                                 '': '2   10'}},   # the tiles drew as garbage
                                                 'w': 190.0, 'h': 120.0, 'vector': True}
 # (ML, pattern 361: 2014 ON 62 3(c)(iii)'s grid is now whole in its row like (i) and (ii) - the partial redraw is not needed)
-SPECS.pop(('0607_2014ON_62_q03', '3(c)(iii)'), None)
+# (Dhruv round 49: 2014 ON 62 q3's dotted grids are pasted images - draw them all again, as vectors; the scan's shading over
+#  3(c)(i) goes with them. 2015 ON 41 3(a),(d) and 2014 ON 42 4(a),(f)(i),(g)(i): the printed graphs are blurred / distorted
+#  screenshots - drawn again from the question's functions on its axes; pattern 368)
+_G62 = lambda n, crosses, pts, labs, w: {'w': w, 'h': w, 'u': 24.0, 'plane': {'style': 'squares', 'dash': '2 2', 'n': n, 'crosses': crosses,
+                                                                   'pts': pts, 'big': 2.0, 'text': [(x + 0.2, y + 0.2, t, {}) for x, y, t in labs]}}
+SPECS.update({
+    ('0607_2014ON_62_q03', '3(a)'): _G62((0, 6, 0, 6), [(3, b) for b in range(7)], [(2, 3), (4, 3)], [(2, 3, 'S'), (4, 3, 'T')], 160.0),
+    ('0607_2014ON_62_q03', '3(c)(i)'): _G62((0, 2, 0, 2), [(0, 2), (1, 1), (2, 0)], [(0, 0), (2, 2)], [(0, 0, 'X'), (2, 2, 'Y')], 62.0),
+    ('0607_2014ON_62_q03', '3(c)(ii)'): _G62((0, 4, 0, 4), [(0, 4), (1, 4), (0, 3), (1, 3), (2, 2), (3, 1), (4, 1), (3, 0), (4, 0)],
+                                            [(1, 1), (3, 3)], [(1, 1, 'X'), (3, 3, 'Y')], 110.0),
+    ('0607_2014ON_62_q03', '3(c)(iii)'): _G62((0, 6, 0, 6), [(a, b) for a in (0, 1, 2) for b in (4, 5, 6)] + [(3, 3)]
+                                             + [(a, b) for a in (4, 5, 6) for b in (0, 1, 2)], [(2, 2), (4, 4)],
+                                             [(2, 2, 'X'), (4, 4, 'Y')], 160.0),
+    ('0607_2015ON_41_q03', '3(a)'): dict(NO, f=[('1 - 2/x', ''), ('2/(1 - x)', '')], x=(-5, 5), y=(-5, 5), grid=None,
+                                         xt=[-5, 5], yt=[-5, 5], ar=1.0),
+    ('0607_2014ON_42_q04', '4(a)'): dict(NO, f=[('x*x/(x - 2)', ''), ('x + 2', ''), ('1.5*x + 10', '')], x=(-5, 10), y=(-20, 20),
+                                         grid=None, xt=[-5, 10], yt=[-20, 20], ar=1.45),
+})
+for _k in [('0607_2015ON_41_q03', '3(a)'), ('0607_2014ON_42_q04', '4(a)'), ('0607_2014ON_62_q03', '3(a)'),
+           ('0607_2014ON_62_q03', '3(c)(i)'), ('0607_2014ON_62_q03', '3(c)(ii)'), ('0607_2014ON_62_q03', '3(c)(iii)')]:
+    KEPT.pop(_k, None)

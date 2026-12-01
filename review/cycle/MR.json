@@ -1,0 +1,44 @@
+{
+ "batch": "MR",
+ "subject": "0607",
+ "sessions": [
+  "2014-ON",
+  "2015-ON"
+ ],
+ "created": "2026-12-01T08:13:59+00:00",
+ "phases": {
+  "build": [],
+  "claude": [],
+  "claude1": [],
+  "claude2": [],
+  "review": [],
+  "fix": [
+   {
+    "start": "2026-12-01T08:13:59+00:00",
+    "end": "2026-12-01T09:08:38+00:00"
+   }
+  ]
+ },
+ "github_runs": [],
+ "counts": {},
+ "errors": [],
+ "tokens": [],
+ "events": [
+  {
+   "at": "2026-12-01T08:13:59+00:00",
+   "task": "start MR --subject"
+  },
+  {
+   "at": "2026-12-01T08:13:59+00:00",
+   "task": "phase MR fix"
+  },
+  {
+   "at": "2026-12-01T08:34:22+00:00",
+   "task": "run.py 24 papers (restore figure files my git checkout reverted on 11-28; round 49 fixes)"
+  },
+  {
+   "at": "2026-12-01T09:08:38+00:00",
+   "task": "phase MR fix"
+  }
+ ]
+}

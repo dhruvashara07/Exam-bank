@@ -34,6 +34,7 @@ _CHEM_LABELS = False                       # set by structured_rows_table for a 
 
 
 NONUM = re.compile(r'^\([a-z]\)(\([ivx]+\))?$')     # '(b)(ii)' printed without its question number
+NONUML = re.compile(r'^\([a-z]\)(,\([a-z]\))+$')   # maths: '(a),(d)' beside ONE graph (2015 ON 41 q3, round 49)
 NONUM4 = re.compile(r'^\([a-z]\)\([ivx]+\)\([a-h]\)$')   # maths: '(a)(ii)(b)' (4th level, no number: 2024 MJ 41 q2, M1)
 # 1(a)(ii)        a normal row
 # 2(a)(i),(ii)    one answer for several parts -> one row per listed part, same pieces
@@ -304,6 +305,8 @@ def structured_rows_table(doc):
         labels = [l for l in qcol if LABEL.match(label_text(l['text'])) or ((rows or ((MATHS or CHEM) and any(
                       LABEL.match(label_text(o['text'])) and o['y0'] < l['y0'] + (1 if MATHS else 0) for o in qcol))) and NONUM.match(label_text(l['text'])))
                   or (MATHS and NONUM4.match(label_text(l['text'])))
+                  or (MATHS and NONUML.match(label_text(l['text'])) and any(LABEL.match(label_text(o['text'])) and abs(o['y0'] - l['y0']) < 3
+                                                                       for o in qcol))
                   or (MATHS and SUB4.match(label_text(l['text'])))
                   or (MATHS and COMM.match(l['text']))
                   or (MATHS and ROMAN1.match(label_text(l['text'])) and (rows or any(
