@@ -15,7 +15,12 @@
     "end": null
    }
   ],
-  "claude": [],
+  "claude": [
+   {
+    "start": "2026-12-01T11:49:43+00:00",
+    "end": null
+   }
+  ],
   "claude1": [],
   "claude2": [],
   "review": [],
@@ -30,10 +35,76 @@
    "start": "2026-12-01T11:39:29Z",
    "end": "2026-12-01T11:39:34Z",
    "minutes": 0.1
+  },
+  {
+   "id": 46639808298,
+   "name": "Question bank",
+   "branch": "main",
+   "conclusion": null,
+   "start": "2026-12-01T11:47:20Z",
+   "end": "2026-12-01T11:47:26Z",
+   "minutes": 0.1
   }
  ],
  "counts": {},
- "errors": [],
+ "errors": [
+  {
+   "pattern": "374",
+   "kind": "new",
+   "what": "right-aligned romans (iii)/(viii) at x 76-84 not labels (also approved 2021 FM 42)",
+   "fix": "chem roman token x 76-84",
+   "found_by": "claude",
+   "at": "2026-12-01T12:18:28+00:00"
+  },
+  {
+   "pattern": "375",
+   "kind": "new",
+   "what": "landscape MS letter images dropped, chain bonds one path",
+   "fix": "image own-pixel ink fallback; path lines as bonds",
+   "found_by": "claude",
+   "at": "2026-12-01T12:18:28+00:00"
+  },
+  {
+   "pattern": "376",
+   "kind": "new",
+   "what": "text atom letters + stroked bonds laid out loose",
+   "fix": "atom words touching bonds join structure",
+   "found_by": "claude",
+   "at": "2026-12-01T12:18:28+00:00"
+  },
+  {
+   "pattern": "377",
+   "kind": "new",
+   "what": "frame round structure cut",
+   "fix": "curved frame joins picture",
+   "found_by": "claude",
+   "at": "2026-12-01T12:18:28+00:00"
+  },
+  {
+   "pattern": "378",
+   "kind": "new",
+   "what": "label slip 4(b)(iv",
+   "fix": "label_text adds )",
+   "found_by": "claude",
+   "at": "2026-12-01T12:18:28+00:00"
+  },
+  {
+   "pattern": "379",
+   "kind": "repeat",
+   "what": "MCQ options one picture: end atom wholly outside box (349 too narrow)",
+   "fix": "edge_atoms retry",
+   "found_by": "claude",
+   "at": "2026-12-01T12:18:28+00:00"
+  },
+  {
+   "pattern": "380",
+   "kind": "new",
+   "what": "'On the diagram:' inside crop",
+   "fix": "FIT_SENT_DOT also ':'",
+   "found_by": "claude",
+   "at": "2026-12-01T12:18:28+00:00"
+  }
+ ],
  "tokens": [],
  "events": [
   {
@@ -47,6 +118,54 @@
   {
    "at": "2026-12-01T11:39:45+00:00",
    "task": "gh C3a 46638546763"
+  },
+  {
+   "at": "2026-12-01T11:47:35+00:00",
+   "task": "gh C3a 46639808298"
+  },
+  {
+   "at": "2026-12-01T11:49:43+00:00",
+   "task": "phase C3a claude"
+  },
+  {
+   "at": "2026-12-01T11:57:03+00:00",
+   "task": "romans 76-84 chem (374); sheets ms_picture/ms_table"
+  },
+  {
+   "at": "2026-12-01T12:13:27+00:00",
+   "task": "fixes 374-378 written; next marksum/options/figs"
+  },
+  {
+   "at": "2026-12-01T12:18:22+00:00",
+   "task": "docs 374-380; fig_blast running"
+  },
+  {
+   "at": "2026-12-01T12:18:28+00:00",
+   "task": "error C3a --pattern"
+  },
+  {
+   "at": "2026-12-01T12:18:28+00:00",
+   "task": "error C3a --pattern"
+  },
+  {
+   "at": "2026-12-01T12:18:28+00:00",
+   "task": "error C3a --pattern"
+  },
+  {
+   "at": "2026-12-01T12:18:28+00:00",
+   "task": "error C3a --pattern"
+  },
+  {
+   "at": "2026-12-01T12:18:28+00:00",
+   "task": "error C3a --pattern"
+  },
+  {
+   "at": "2026-12-01T12:18:28+00:00",
+   "task": "error C3a --pattern"
+  },
+  {
+   "at": "2026-12-01T12:18:28+00:00",
+   "task": "error C3a --pattern"
   }
  ]
 }

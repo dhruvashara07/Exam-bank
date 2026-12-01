@@ -1286,3 +1286,40 @@ rebuilds restored too). Guard: `[ $(echo $P | wc -w) -gt 0 ]`.
     colours in the redraw. (2) 'I don't see any images at the end - how do I check the crops': on a phone (390 px) the 5th tab
     'Figures' started at x 381, off the right edge of a sideways-scrolling tab bar. -> site/review/index.html: the tabs wrap
     (flex-wrap), all 5 always visible. Checked with playwright at 390 px. Round 54.
+
+## Chemistry C3a (2019-ON 2020-FM 2020-MJ 2020-ON, 2026-12-01, shared account)
+374. Part labels (iii) / (iv) / (vii) / (viii) missing in 2019-2021 chemistry papers: the romans are printed RIGHT-aligned, so the
+    wide ones start at x 76-84 ('(iii)' 81.6, '(viii)' 79.6) - between LETTER_X (64-80) and ROMAN_X (84-104); their MS rows hung
+    on the parent ('mark scheme row 1(a)(iii) has no matching part', 31 reasons in 9 papers). Also in APPROVED 2021 FM 42 q1
+    ((vii), (viii) missing - not caught in C2b). -> layout.label_tokens, chemistry only: a '(ii)'-style roman of 2+ letters at
+    x 76-84 is a roman token. Part blast over ALL 0620 QPs: only the 8 C3a papers + 2021 FM 42 changed, only additions; no
+    chemistry paper prints a roman left of x 76.
+375. MS structure pictures on landscape pages (2019 ON 43 7(b)(ii) but-2-ene) lost most atoms: the letters are 7 x 53 pt image
+    strips with the glyph at one end; _ink rendered the PAGE under each strip and also caught the bonds / the line below
+    ('but-2-ene'), so the ink box grew past 50 pt and the letter was dropped; and the C-C / C=C / C-C bonds were ONE stroked path
+    (63 pt box, not a 'bond'). -> store._chem_structures: when the page ink fails (None or > 50 pt) the letter box comes from the
+    IMAGE's own pixels (letters that worked before keep their old box: approved output unchanged); a stroked path of 2+ straight
+    lines adds each line as a bond. Also fixed approved 2021 MJ 41 (the C=O 'O' was cut off a picture). Only 1 MS in all
+    chemistry has such a path.
+376. MS structure with TEXT atom letters ('COOH', 'CH2OH', 'C', 'H' in Arial) and stroked bonds (2020 MJ 42 6(d)(i)) was laid out
+    piece by piece: letters re-flowed, bonds misplaced, a long stray line. -> _chem_structures: an atom-symbol word touching a
+    bond (<= 3 pt) is a structure letter. Blast (every 0620 MS page): 2020 MJ 42, 2020 MJ 43 1(a)(viii), approved 2024 MJ 43
+    7(b)(ii) (C=C with four bonds) - all three real structures, now one picture each.
+377. A frame drawn round a structure (the rounded repeat-unit box of 2020 ON 43 6(b)(i), 100 x 50 pt, curves) was cut through by
+    the picture and its rest laid out beside it, out of place (a box drawn twice). -> a stroked path with curves that contains
+    the structure's centre (<= 160 pt) joins the picture box. Blast: only the target.
+378. Cambridge label slip '4(b)(iv' (no closing bracket; also '1(a)(iv', '2(b)(iv', 2020 ON 42) -> ms.label_text (chemistry) adds
+    the ')'. MS blast over all 0620 (with run.cleaned(): the plain blast read 2 rows per MS): only 2020 ON 42 changed, +3 rows.
+379. MCQ options A-D drawn as displayed formulae stayed ONE picture (2020 FM 22 q39, 2020 MJ 13 q36; Dhruv r47 'options separate'):
+    the end atom 'H' lies WHOLLY outside the bank figure box, joined by a bond that is neither a drawing nor text, so edge_words
+    (words crossing the edge, 349) did not widen the box and diagram_options failed. -> store.edge_atoms: an atom symbol <= 18 pt
+    outside the box, level with an atom just inside it; used ONLY as a retry when the split fails, the wider box kept only if the
+    split then works. Blast over all chemistry MCQ figures: the box grows for 13, the split changes for exactly the 2 targets.
+380. 'On the diagram:' (question text) inside an uncaptioned diagram crop (2020 MJ 32 q7(d)): FIT_SENT_DOT trimmed only lines
+    ending in '.' / '?' -> also ':'. (fig_blast over all 0620 figures before the push.)
+KNOWN (C3a, < 5 questions, no wrong text / marks): a practical MS heading row printed at the END of question 1's table ('Tests on
+    solid C', 2020 ON 51-53; 'tests on solid U', 2019 ON 51) stays as the last row of q1 instead of the top of q2.
+Tool lessons: (a) push the batch record BEFORE dispatching pass 1 (reasons.py read 0607 without it). (b) store.build opens a
+    DE-ROTATED copy: 'page.rotation' gates never fire there - test a store fix through store.build, not on the raw PDF. (c) chemistry
+    MS blasts must open run.cleaned(pdf).
+

@@ -115,6 +115,11 @@ def _chem_structures(doc, pno, clip, store):
             items.append(('g', r))                                    # a letter drawn as an outline
         elif (min(w, h) < 1.6 and 2.5 <= max(w, h) <= 40) or (d['type'] == 's' and 2.5 <= max(w, h) <= 40 and min(w, h) >= 1.6):
             items.append(('b', r))                                    # a bond (straight, double, slanted)
+        elif d['type'] == 's' and len(d['items']) > 1 and all(it[0] == 'l' for it in d['items']):
+            for it in d['items']:      # (2019 ON 43 MS, pattern 375) all the C-C / C=C bonds of a chain drawn as ONE path:
+                q_ = (fitz.Rect(it[1], it[2]).normalize().quad * m).rect   # its box (63 pt) is no bond - each line is
+                if 2.5 <= max(q_.width, q_.height) <= 40 and min(q_.width, q_.height) < 1.6 and clip.contains(q_.tl) and clip.contains(q_.br):
+                    items.append(('b', q_ + (-0.3, -0.3, 0.3, 0.3)))
     def _ink(r):                       # chemistry (C2b 353): a letter image is ~6 x 42 pt, the letter only ~6 x 8 of it - its
         try:                           # box reached into the next text line ('nvoneerepeatunit(1)', 2021 MJ 41): use the ink
             pr_ = fitz.Rect(r) * ~m if page.rotation else fitz.Rect(r)
@@ -132,16 +137,38 @@ def _chem_structures(doc, pno, clip, store):
             return (ib.quad * m).rect if page.rotation else ib
         except Exception:
             return r
-    for i_ in page.get_image_info():               # 2024 MS: atom letters pasted as tiny images (~6 x 40 pt boxes, pattern 258)
+    def _own_ink(i_):                  # (pattern 375) the letter's ink from the IMAGE's own pixels: rendering the
+        try:                           # page area also caught the bonds / the next line ('but-2-ene') -> box > 50 pt, letter lost
+            pix = fitz.Pixmap(doc, i_['xref']); sm, w_, h_, st_ = pix.samples, pix.width, pix.height, pix.stride
+            on = (lambda v: v > 0) if pix.alpha else (lambda v: v < 128)
+            ys = [yy for yy in range(h_) if any(on(sm[yy * st_ + xx * pix.n]) for xx in range(w_))]
+            xs = [xx for xx in range(w_) if any(on(sm[yy * st_ + xx * pix.n]) for yy in ys)]
+            if not xs:
+                return None
+            u = fitz.Rect(min(xs) / w_, min(ys) / h_, (max(xs) + 1) / w_, (max(ys) + 1) / h_)
+            return (u.quad * fitz.Matrix(i_['transform']) * m).rect
+        except Exception:
+            return False
+    for i_ in page.get_image_info(xrefs=True):     # 2024 MS: atom letters pasted as tiny images (~6 x 40 pt boxes, pattern 258)
         r = (fitz.Rect(i_['bbox']).quad * m).rect
         if r.intersects(clip) and max(r.width, r.height) > 3 * min(r.width, r.height) and max(r.width, r.height) <= 60:
-            r = _ink(r)
+            r0_, r = r, _ink(r)
+            if (r is None or max(r.width, r.height) > 50) and i_.get('xref'):   # the page ink reached the next line / bonds:
+                o_ = _own_ink(i_)                                             # the image's own pixels (pattern 375)
+                r = o_ if o_ is not False else r
             if r is None:
                 continue
         if r.intersects(clip) and (clip.contains(fitz.Point((r.x0 + r.x1) / 2, (r.y0 + r.y1) / 2)) or
                                    (r & clip).height >= 4 and clip.x0 <= (r.x0 + r.x1) / 2 <= clip.x1) \
                 and 2.5 <= min(r.width, r.height) <= 11 and max(r.width, r.height) <= 50:
             items.append(('g', r))           # (a letter image reaching below the row - its centre is outside: 2021 FM 42, 352)
+    bonds_ = [r for k, r in items if k == 'b']
+    if bonds_:                         # (2020 MJ 42 6(d)(i), pattern 376) atom letters printed as TEXT ('C', 'COOH', 'CH2OH') with
+        for w_ in page.get_text('words'):              # stroked bonds: a symbol touching a bond end is part of the structure
+            wr = (fitz.Rect(w_[:4]).quad * m).rect
+            if (re.fullmatch(r'(?:[A-Z][a-z]?\d*)+', w_[4]) and len(w_[4]) <= 6 and clip.contains(wr)
+                    and any((wr + (-3, -3, 3, 3)).intersects(b_) for b_ in bonds_)):
+                items.append(('g', wr))
     groups = []
     for k, r in items:
         rr = r + (-17, -17, 17, 17)           # atom letters ~22 pt apart (gaps ~16 pt); the bonds are often no drawing at all
@@ -155,6 +182,12 @@ def _chem_structures(doc, pno, clip, store):
             b = fitz.Rect(g[0][1])
             for _, x in g:
                 b |= x
+            for d_ in page.get_drawings():            # (2020 ON 43 6(b)(i), pattern 377) a frame drawn round the structure (the
+                fr_ = (d_['rect'].quad * m).rect       # rounded repeat-unit box, 100 x 50 pt) belongs to the picture: cut, its
+                if (d_['type'] == 's' and any(it[0] == 'c' for it in d_['items']) and fr_.intersects(b)   # rest was laid out
+                        and fr_.contains(fitz.Point((b.x0 + b.x1) / 2, (b.y0 + b.y1) / 2)) and max(fr_.width, fr_.height) <= 160
+                        and clip.contains(fr_)):      # beside it, out of place
+                    b |= fr_
             b = (b + (-1.5, -1.5, 1.5, 1.5)) & clip
             for w_ in page.get_text('words'):         # chemistry (353): a text line the picture only partly covers stays text -
                 wr = (fitz.Rect(w_[:4]).quad * m).rect   # the picture stops above / starts below it
@@ -686,7 +719,7 @@ def fit_crop(pg, b, max_grow=50.0, maths=False, chem=False):
         real = [w for w in lw if REALW.fullmatch(w[4])]
         if chem and lw and (lw[0][4] in ('●', '•') or (lw[0][4] == 'Experiment' and len(lw) <= 3)
                             or FIT_MARK_LINE and (re.match(r'\[(?:Total:|\d)', lw[0][4]) or re.fullmatch(r'\d+\]', lw[-1][4]))
-                            or (FIT_SENT_DOT and chem == 'dia' and len(lw) >= 3 and lw[-1][4][-1:] in '.?' and lw[0][4][:1].isupper())):   # 'Name ester X.'
+                            or (FIT_SENT_DOT and chem == 'dia' and len(lw) >= 3 and lw[-1][4][-1:] in '.?:' and lw[0][4][:1].isupper())):   # 'Name ester X.' / 'On the diagram:' (2020 MJ 32 q7d, 380)
             return True           # chemistry practical: '● Use a 25 cm3 ...' and its 'Experiment 1' heading (C2b 355)
         long_ = len(real) >= 5 or (len(real) >= 3 and lw and lw[-1][4][-1:] in '.?:')
         at_margin = l is None or l.x0 <= body_x0 + 25
@@ -1045,6 +1078,24 @@ FIT_EDGE_WORDS = True             # toggle for the blast harness (C2a 345)
 OPT_EDGE_WORDS = True             # the same growth before the MCQ option split (C2a round 47, 349)
 
 
+def edge_atoms(pg, b):
+    """(2020 FM 22 q39 / 2020 MJ 13 q36, pattern 379) b grown over an end atom 'H' WHOLLY outside the box, level with an atom
+    just inside it (the bond between them is neither a drawing nor text). Used only as a retry of the MCQ option split."""
+    b = fitz.Rect(b)
+    ATOM_ = r'(?:[A-Z][a-z]?\d*){1,3}'
+    ws_ = [fitz.Rect(w[:4]) for w in pg.get_text('words') if re.fullmatch(ATOM_, w[4])]
+    for wr in ws_:
+        if not (b.y0 < (wr.y0 + wr.y1) / 2 < b.y1):
+            continue
+        for ir in ws_:
+            if abs((ir.y0 + ir.y1) / 2 - (wr.y0 + wr.y1) / 2) < 2 and b.contains(ir):
+                if 0 < b.x0 - wr.x1 <= 18 and 0 <= ir.x0 - b.x0 <= 6 and ir.x0 - wr.x1 <= 25:
+                    b = fitz.Rect(wr.x0 - 0.5, b.y0, b.x1, b.y1)
+                elif 0 < wr.x0 - b.x1 <= 18 and 0 <= b.x1 - ir.x1 <= 6 and wr.x0 - ir.x1 <= 25:
+                    b = fitz.Rect(b.x0, b.y0, wr.x1 + 0.5, b.y1)
+    return b
+
+
 def edge_words(pg, b, atoms_only=False):
     """b grown sideways over words crossing its left / right edge (>= 1 pt inside, centre level with b) - chemistry 345/349.
     atoms_only: only atom symbols / groups ('H', 'OH', 'Cl', 'CH3') - the bank figure box (run.py), where a '?' or a question
@@ -1324,6 +1375,11 @@ def build(pid):
             if meta.get('is_mcq') and opts is None and subjects.is_chem(meta['syllabus']) and OPT_EDGE_WORDS:
                 b = edge_words(pg, b)               # end atoms sticking out of the crop kept the four options as ONE picture
             got = OPT.diagram_options(pg, b, with_labels=True) if meta.get('is_mcq') and opts is None else None   # (Dhruv r47, 349)
+            if not got and meta.get('is_mcq') and opts is None and subjects.is_chem(meta['syllabus']) and OPT_EDGE_WORDS:
+                b_ = edge_atoms(pg, b)              # (379) an end atom wholly outside: retry the split; keep the wider box only if it works
+                got_ = OPT.diagram_options(pg, b_, with_labels=True) if b_ != b else None
+                if got_:
+                    got, b = got_, b_
             regions, letters = got if got else (None, {})
             if regions:                             # four option drawings: one figure each, WITHOUT the printed letter A-D
                 opts = []                           # (the site shows the letter; Dhruv 2026-11-05)

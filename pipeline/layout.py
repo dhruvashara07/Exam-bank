@@ -171,6 +171,11 @@ def _maths_page(page):
     return subjects.is_maths(subjects.path_syl(page.parent.name or '') or '')
 
 
+def _chem_page(page):
+    import subjects
+    return subjects.subject(subjects.path_syl(page.parent.name or '') or '').get('chem', False)
+
+
 def label_tokens(page, top, bottom):
     """Candidate structural labels on a page: ('q', n) / ('l', 'a') / ('r', 'ii'), with y and x."""
     toks = []
@@ -200,6 +205,10 @@ def label_tokens(page, top, bottom):
                 # maths: letters indented under a one-line stem ('6 Solve.' / '(a) 9x = 54' at x 93, 2025 ON 33 q6;
                 # pattern 370) - boundaries() only takes the NEXT letter of the current question
                 toks.append({'kind': 'l', 'val': v, 'x0': x0, 'y0': y0, 'y1': y1, 'wide': True})
+            elif 76.0 <= x0 < ROMAN_X[0] and v in ROMAN and len(v) > 1 and w.startswith('(') and _chem_page(page):
+                # chemistry 2019-2021: romans RIGHT-aligned, the wide ones start left of 84 ('(iii)' at x 81.6, '(viii)' at 79.6,
+                # 2019 ON 31 q1; C3a): one-letter ones stay out (a letter (i) / (v) / (x))
+                toks.append({'kind': 'r', 'val': v, 'x0': x0, 'y0': y0, 'y1': y1})
             elif ROMAN_X[1] < x0 <= 122 and v in ROMAN and w.startswith('(') and _maths_page(page):
                 # maths 2015: romans indented under a diagram (2015 MJ 42/43 9(a)(i)-(iii) at x 112-119; M4, pattern 332)
                 toks.append({'kind': 'r', 'val': v, 'x0': x0, 'y0': y0, 'y1': y1})
