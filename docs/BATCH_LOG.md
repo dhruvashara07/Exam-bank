@@ -14,6 +14,7 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 | M3 | 2018-MJ 2018-ON 2020-MJ 2020-ON | 69 | 29.2 | 0.2 | 38.4 | 0.0 | 0.0 | 67.6 | 8 | 15 | 0 | n/a |
 | M4 | 2014-ON 2015-MJ 2015-ON 2016-MJ 2016-ON 2017-MJ 2017-ON | 124 | 0.4 | 0.2 | 108.9 | 0.0 | 189.6 | 298.9 | 19 | 19 | 1 | n/a |
 | ML | 2014-ON 2015-MJ 2015-ON 2016-MJ 2017-MJ 2018-ON 2021-FM 2022-ON 2024-ON | 27 | 0.0 | 0 | 0.0 | 0.0 | 52.9 | 52.9 | 9 | 5 | 1 | n/a |
+| MP | 2014-MJ 2025-ON 2015-ON 2016-ON 2017-MJ |  | 0.0 | 0 | 0.0 | 0.0 | 30.0 | 30.0 |  | 2 | 0 | n/a |
 | MR | 2014-ON 2015-ON |  | 0.0 | 0 | 0.0 | 0.0 | 54.6 | 54.6 |  | 0 | 0 | n/a |
 | RD |  |  | 0.0 | 0 | 0.0 | 0.0 | 13.2 | 13.2 |  | 0 | 0 | n/a |
 | RD2 | 2014-MJ 2018-MJ 2018-ON 2019-ON 2020-MJ 2020-ON 2021-FM 2021-MJ 2021-ON 2022-FM 2022-MJ 2022-ON 2023-FM 2023-MJ 2023-ON 2024-FM 2024-MJ 2024-ON 2025-FM 2025-MJ 2025-ON 2026-FM 2026-MJ | 0 | 0.0 | 0 | 0.0 | 0.0 | 89.8 | 89.8 | 16 | 9 | 2 | n/a |
@@ -277,6 +278,10 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 - [new] pattern 361: 2014-2016 column-layout MS rows ended at their text: pasted pictures under the label (2014 ON 62 q3 grids) fell out of the row → ms.py column path: images in the row's band count for its bottom (found by claude)
 - [new] pattern 362: stacked labels '(a) (f)(i) (g)(i)' beside one graph (2014 ON 42 q4) cut into 3 one-line rows → ms.py column path: a stacked label printed again later is the row's 'also' (found by claude)
 - [repeat] pattern 363: question sentence stub cut by a figure crop edge (2014 ON 63 q2, 2015 ON 62 q2a 'r.', 2015 MJ 22 q11, 2021 MJ 23 q6) → store.fit_crop FIT_CUTLINE (found by claude)
+
+### MP
+- [new] pattern 370: 3 approved questions with no parts: number and letter on one row sorted letter-first (2014 MJ 31/33 q3); letters indented at x 93 under a stem (2025 ON 33 q6) → layout.label_tokens (maths): q before l on one row; indented letters as 'wide' tokens (found by claude)
+- [new] pattern 371: light grey DOT PAPER (fill 0.78) under the dark mask: working grids under answer lines lost (2022 ON 51 / 61) → extract.trim (maths): >=20 small filled dots extend the strip (found by claude)
 
 ### RD2
 - [new] pattern 271: RD2: 181 blurry MS pictures in all batches (tables, grid shapes, dots, pies, Venns, trees, mappings, plots, graphs) had no drawer → ms_graphs: table / plane (squares, dots, iso, isov, panels, stack) / pie / map drawers, smooth data curves, alts per label (found by claude)

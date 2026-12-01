@@ -195,10 +195,20 @@ def label_tokens(page, top, bottom):
                 toks.append({'kind': 'l', 'val': v, 'x0': x0, 'y0': y0, 'y1': y1, 'wide': True})
             elif ROMAN_X[0] <= x0 <= ROMAN_X[1] and v in ROMAN:
                 toks.append({'kind': 'r', 'val': v, 'x0': x0, 'y0': y0, 'y1': y1})
+            elif (LETTER_X[1] < x0 <= 100 and v in LETTERS and v not in ('i', 'v', 'x') and w.startswith('(') and _maths_page(page)
+                  and any(abs(o[1] - y0) < 3 and QNUM_X[0] <= o[0] <= QNUM_X[1] + 30 for o in words) is False):
+                # maths: letters indented under a one-line stem ('6 Solve.' / '(a) 9x = 54' at x 93, 2025 ON 33 q6;
+                # pattern 370) - boundaries() only takes the NEXT letter of the current question
+                toks.append({'kind': 'l', 'val': v, 'x0': x0, 'y0': y0, 'y1': y1, 'wide': True})
             elif ROMAN_X[1] < x0 <= 122 and v in ROMAN and w.startswith('(') and _maths_page(page):
                 # maths 2015: romans indented under a diagram (2015 MJ 42/43 9(a)(i)-(iii) at x 112-119; M4, pattern 332)
                 toks.append({'kind': 'r', 'val': v, 'x0': x0, 'y0': y0, 'y1': y1})
     toks.sort(key=lambda t: (round(t['y0']), t['x0']))
+    if _maths_page(page):         # number and letter on ONE row, the letter's glyph a hair higher ('3 (a) 41, 37, ...' at y 65.9 /
+        for k in range(len(toks) - 1):    # 64.7, 2014 MJ 31/33 q3: (a) went to question 2, q3 lost all its parts; pattern 370)
+            a, b = toks[k], toks[k + 1]
+            if a['kind'] in ('l', 'r') and b['kind'] == 'q' and abs(a['y0'] - b['y0']) < 2.5 and b['x0'] < a['x0']:
+                toks[k], toks[k + 1] = b, a
     return toks
 
 

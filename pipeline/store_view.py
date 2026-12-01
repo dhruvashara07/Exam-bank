@@ -66,7 +66,7 @@ def question_svg(qid, view, number=None, sel=None, ms=False, relabel=False):
 def shot(svgs, out_png, width=900, scale=2):
     """svgs: list of svg strings placed side by side; one PNG (Chromium, as a browser shows it)."""
     from playwright.sync_api import sync_playwright
-    html = ['<!doctype html><body style="margin:0;background:#e9e9e9;display:flex;gap:16px;padding:12px;align-items:flex-start">']
+    html = ['<!doctype html><meta charset="utf-8"><body style="margin:0;background:#e9e9e9;display:flex;gap:16px;padding:12px;align-items:flex-start">']
     for s in svgs:
         sv = s.replace('<svg ', '<svg style="width:100%;height:auto;display:block" ', 1)
         html.append('<div style="background:#fff;box-shadow:0 0 4px #999;width:%dpx">%s</div>' % (width // len(svgs) - 20, sv))

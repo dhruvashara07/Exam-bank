@@ -788,3 +788,6 @@ the other open items (see earlier entries) still wait for approval; hourly task 
 - Found my own slip from 11-28: a bulk 'git checkout' of modified figure files reverted run.py's real rebuilds (~100 files in
   24 papers) - the reason 2014 ON 63's stub was still there. Rebuilt the 24 papers; rule written in 368.
 - Round 52 (5 items) published on the shared page. Time ~1 h 15 min (most of it the 24-paper run.py).
+- 2026-12-01 (later): Dhruv 'fix the real open problem, ask if you need me'; sketches: 'All 7'. Fixed the 3 unsplit
+  questions (370), the missing dot grids (371), redrew the 7 model sketches (372), store_view charset. Blasts clean,
+  golden 0, re-approved. Round 53 (9 items) published on the shared page.

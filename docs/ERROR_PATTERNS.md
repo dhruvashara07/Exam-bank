@@ -1259,6 +1259,24 @@ rebuilds restored too). Guard: `[ $(echo $P | wc -w) -gt 0 ]`.
     11 800 px) was drawn only at its top on Dhruv's device ('it doesn't show the images at the end' - the 2015 ON 62 /
     2014 ON 63 tasks, rounds 49 and 52). -> review_round.py cuts every picture over 4000 px into 3600 px slices, items.json
     lists them, site/review/index.html shows a list of slices (a single name still works). Round 52 republished in slices.
-    FOUND in the maths audit (2026-12-01), NOT fixed yet: 3 approved questions have no parts - their MS rows hang on the
+    FOUND in the maths audit (2026-12-01), FIXED the same day in 370: 3 approved questions have no parts - their MS rows hang on the
     question (review reasons 'mark scheme row ... has no matching part'): 2025 ON 33 q6 ('(a)' indented at x 93, outside
     LETTER_X 64-80 - like pattern 332 for romans), 2014 MJ 31 q3 = 2014 MJ 33 q3 ('3 (a) 41, 37, ...' - letters at x 71).
+370. Maths question with no parts (369's audit): the part letters were indented - '(a)' at x 93 (2025 ON 33 q6, outside
+    LETTER_X 64-80) or the letter on the SAME row as the question number but left of it in sort order (2014 MJ 31/33 q3
+    '3 (a) 41, 37, ...'). -> layout.label_tokens, maths only: (1) after the sort, a letter/roman token left of a question
+    number on the same row is swapped behind it; (2) a '(a)'-style letter (not i/v/x) at LETTER_X[1] < x0 <= 100, on a row
+    with no question number, is a letter token ('wide'). Part-structure blast over ALL 0607 QPs: only these 3 questions
+    changed. Re-approved after a look. Round 53.
+371. Light-grey dot working grids missing (2022 ON 51 q1-3, 2022 ON 61 SPARE GRID; 363 'small known'): the grid is hundreds
+    of tiny filled drawings below the last text line, so trim() cut the strip above them. -> extract.trim, maths pages: >= 20
+    small filled drawings (< 6 pt) in the strip that reach > 2 pt below ink_bottom extend ink_bottom. Blast: only these 2
+    papers changed. Golden 0. Round 53.
+372. The 7 model sketches KEPT as pictures (363 'Also open'; Dhruv 2026-12-01 'All 7') are now SPECS redraws in ms_graphs.py:
+    2015 ON 61 q8 5(a) (cubic, trig, logistic + fish data), 2015 ON 63 q7 1(a) and q9 3(c) (bacteria points + curve, log
+    points + best-fit line), 2016 ON 63 q5 (two bell curves A/B), 2017 MJ 63 q5 (decay curve), 2016 ON 62 q10 (line and
+    curve crossing). Shape-only sketches carry no numbers on the axes (xlab/ylab '' where the print has none). Check every
+    redraw against the MS answer (round 52 lesson: g(x) = 1.5^x + 10, not 1.5x + 10). Stale KEPT entry 2015 ON 61 q5 removed.
+    Also: store_view.py pages carry <meta charset="utf-8"> (symbols showed as mojibake in local views).
+    STILL KNOWN, no question-view impact: standalone figure crops of 2015 ON 63 q5 and 2016 MJ 33 q7(c); 2018 ON 62 spiral
+    grid is drawn as layout, not a figure file.

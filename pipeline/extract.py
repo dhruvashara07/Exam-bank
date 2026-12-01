@@ -298,6 +298,12 @@ def trim(doc, seg):
     if not ext:
         return None
     ink_top, ink_bottom = ext
+    if subjects.is_maths(subjects.path_syl(doc.name or '') or ''):   # light grey DOT PAPER is ink too (printed at grey 0.78 it
+        dots = [d_['rect'] for d_ in page.get_drawings()             # fell under the dark mask: 2022 ON 51 5(a)'s working grid
+                if d_.get('fill') and d_['rect'].width < 6 and d_['rect'].height < 6        # under the answer line was lost;
+                and seg['y0'] <= d_['rect'].y0 and d_['rect'].y1 <= seg['y1']]              # pattern 371)
+        if len(dots) >= 20 and max(r_.y1 for r_ in dots) > ink_bottom + 2:     # (only a grid the dark mask MISSED: a
+            ink_bottom = max(r_.y1 for r_ in dots)                                # dot paper it saw is no change)
     seg = dict(seg)
     if seg['continued']:
         seg['y0'] = max(seg['y0'], ink_top - PAD_TOP)
