@@ -180,4 +180,8 @@ proportion')
 - THEN: one review round (redraw samples of every kind + round-55 items), approve C3a, re-approve changed approved papers.
 - A NEW batch: every new MS structure picture needs its spec before the round (check: MS pictures that are displayed formulae
   without a spec = 0); the reader tool pipeline/chem_struct_read.py is NOT reliable on rasters - write specs by eye.
+### Dhruv's answers (2026-12-01, after round 55)
+- Question-side text-letter drawings (S2): EXACT CUTS of the print (vector figures), not redrawn.
+- MS dot-and-cross diagrams (4, 2025 ON 31/32/33): REDRAW them (circles, crosses, dots, brackets, charges sharp; layout as printed).
+- MS apparatus sketches (~20): KEEP as printed pictures.
 

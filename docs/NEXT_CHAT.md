@@ -2,7 +2,9 @@
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: git pull,
 then every file it lists (chemistry: docs/CHEM_PLAN.md, sections 13 and 14 first), PROGRESS.md NEXT line first. Section 5
 (usage budget) applies.
-Task: finish the STRUCTURES PLAN (CHEM_PLAN 14 'Status'): specs for the remaining complex MS structures (grid specs in
+Task: finish the STRUCTURES PLAN (CHEM_PLAN 14 'Status' + 'Dhruv's answers'): specs for the remaining complex MS structures
+(and REDRAW the 4 MS dot-and-cross diagrams of 2025 ON 31-33; apparatus sketches stay as printed; question-side drawings are exact
+cuts of the print) (grid specs in
 pipeline/chem_structs.json, format in pipeline/chem_draw.py; compare each side by side with the print), remove the junk crops,
 S2 question-side text-letter drawings -> figures (0620-gated, blast over all 0620 QPs, contact sheet of every new crop), S3 bad
 glyphs; ms_rebuild over all 0620 (only spec'd questions may change), golden 0, nothing under 0625/0607; ONE review round on the

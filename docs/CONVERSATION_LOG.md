@@ -801,4 +801,4 @@ the other open items (see earlier entries) still wait for approval; hourly task 
 - 2026-12-01: round 55 done (12 ok, 8 wrong). Dhruv: MS structures look faint - draw them ourselves, exactly like the original
   but clear (font, size, colour, angles, proportions), check previous batches too, make a plan, update docs. Analysis: 101 MS
   pictures (~70 structures), and ~90 question-side text-letter drawings lost from the editable copy. Plan = CHEM_PLAN 14.
-
+- 2026-12-01: Dhruv: question-side drawings = exact cuts of the print; redraw the 4 MS dot-and-cross diagrams; MS apparatus sketches stay as printed.
