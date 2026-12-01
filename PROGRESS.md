@@ -91,9 +91,10 @@ Read this first in every session. Update it before ending a session.
   2022 ON 51 q2, 2023 ON 62 q2, 2025 MJ 61 q2 (labels / tree slots now inside the crop).
   Round 46 (19 items: 6 fixes, 4 decisions, 5 round-44 rechecks, 4 calibration) on the shared page
   https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8.
-- MATHS NEXT: Round 52 (5 items: round 49's wrongs fixed) is open on the shared page https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8
-  - read feedback_r52, close it, fix wrongs. Then the 6 model sketches still KEPT (ERROR_PATTERNS 363 'Also open') and Batch M3b
-  when 2019 MJ is uploaded. Every 0607 paper is approved (approve.py --pending: no 0607).
+- MATHS NEXT: round 52 closed (2 ok; 2014 ON 42 4(g)(i) redrawn with g = 1.5^x + 10, sent to Dhruv as a picture in chat;
+  2 notes were questions, answered). Next: the 7 model sketches still KEPT (ERROR_PATTERNS 363 'Also open', Dhruv round 46
+  'redraw if possible') and Batch M3b when 2019 MJ is uploaded. Every 0607 paper is approved.
+
 - 2026-12-01: round 49 closed (4 ok incl. 2024 ON 23 q7 'keep 10 pt as printed'; 5 wrong) -> pattern 368: stacked / '(a),(d)'
   labels shown in the Q column, 2 graphs + 4 dotted grids redrawn, my figure-revert slip undone (24 papers rebuilt), Editable
   figures on small rounds. Golden 0; 2015 ON 41 re-approved after a look.

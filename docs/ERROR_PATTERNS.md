@@ -1252,3 +1252,6 @@ rebuilds restored too). Guard: `[ $(echo $P | wc -w) -gt 0 ]`.
     its sentence stub: Dhruv saw it). Rebuilt the 24 papers again. RULE: never revert figure files in bulk; revert only the
     files of questions a NON-writing ms_rebuild touched, by name. (5) review_round: a small round keeps each figure image for
     the 'Editable' tab (Dhruv: 'why can't I see any images below'); a round over 450 files keeps figs.jpg only (page limit).
+    Round 52: 4(g)(i)'s g is 1.5^x + 10, not 1.5x + 10 (my misreading of the garbled QP text; the MS's 2 < x < 2.48 confirms
+    the power) - spec fixed. LESSON: check a redrawn function against the MS's own answers (intersections, ranges) before
+    showing it. Dhruv's other two notes were questions (are the question's axes / figures saved as pictures?) - answered.
