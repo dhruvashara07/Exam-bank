@@ -1255,3 +1255,10 @@ rebuilds restored too). Guard: `[ $(echo $P | wc -w) -gt 0 ]`.
     Round 52: 4(g)(i)'s g is 1.5^x + 10, not 1.5x + 10 (my misreading of the garbled QP text; the MS's 2 < x < 2.48 confirms
     the power) - spec fixed. LESSON: check a redrawn function against the MS's own answers (intersections, ranges) before
     showing it. Dhruv's other two notes were questions (are the question's axes / figures saved as pictures?) - answered.
+369. Review page: a picture taller than ~8000 px (the 'Rebuilt' / 'Original page' views of a whole paper-5/6 task: up to
+    11 800 px) was drawn only at its top on Dhruv's device ('it doesn't show the images at the end' - the 2015 ON 62 /
+    2014 ON 63 tasks, rounds 49 and 52). -> review_round.py cuts every picture over 4000 px into 3600 px slices, items.json
+    lists them, site/review/index.html shows a list of slices (a single name still works). Round 52 republished in slices.
+    FOUND in the maths audit (2026-12-01), NOT fixed yet: 3 approved questions have no parts - their MS rows hang on the
+    question (review reasons 'mark scheme row ... has no matching part'): 2025 ON 33 q6 ('(a)' indented at x 93, outside
+    LETTER_X 64-80 - like pattern 332 for romans), 2014 MJ 31 q3 = 2014 MJ 33 q3 ('3 (a) 41, 37, ...' - letters at x 71).

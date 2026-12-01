@@ -91,9 +91,10 @@ Read this first in every session. Update it before ending a session.
   2022 ON 51 q2, 2023 ON 62 q2, 2025 MJ 61 q2 (labels / tree slots now inside the crop).
   Round 46 (19 items: 6 fixes, 4 decisions, 5 round-44 rechecks, 4 calibration) on the shared page
   https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8.
-- MATHS NEXT: round 52 closed (2 ok; 2014 ON 42 4(g)(i) redrawn with g = 1.5^x + 10, sent to Dhruv as a picture in chat;
-  2 notes were questions, answered). Next: the 7 model sketches still KEPT (ERROR_PATTERNS 363 'Also open', Dhruv round 46
-  'redraw if possible') and Batch M3b when 2019 MJ is uploaded. Every 0607 paper is approved.
+- MATHS NEXT: (1) the 3 approved questions with no parts (ERROR_PATTERNS 369: 2025 ON 33 q6, 2014 MJ 31/33 q3) - fix as a
+  class (indented letters) with a part-structure blast over all 0607 QPs; (2) the 7 model sketches still KEPT (363 'Also open',
+  Dhruv round 46 'redraw if possible'); (3) Batch M3b when 2019 MJ is uploaded. Small known (363): 5 picture crops, 2018 ON 62
+  spiral grid, 2022 ON 51 5(a) working grid. Every 0607 paper is approved; MongoDB push of maths not done (Dhruv's call).
 
 - 2026-12-01: round 49 closed (4 ok incl. 2024 ON 23 q7 'keep 10 pt as printed'; 5 wrong) -> pattern 368: stacked / '(a),(d)'
   labels shown in the Q column, 2 graphs + 4 dotted grids redrawn, my figure-revert slip undone (24 papers rebuilt), Editable

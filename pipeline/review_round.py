@@ -161,6 +161,21 @@ def new(rnd, pids, sample=3, title=None, intro=None, max_items=None, recheck=Non
     for it in built:
         q = json.load(open(byid[it['id']]))
         it['editable'], it['figure_images'] = editable_payload(q, os.path.join(out_dir, it['id']), it['id'])
+    for it in built:                         # a picture taller than 4000 px goes to the page in slices: phone browsers drew
+        for key, name in list(it['images'].items()):   # only the top of an 11 000 px tall page picture (Dhruv: 'it doesn't
+            path_ = os.path.join(out_dir, name)        # show the images at the end', round 52)
+            if not isinstance(name, str) or not os.path.exists(path_):
+                continue
+            im = Image.open(path_)
+            if im.height <= 4000:
+                continue
+            parts_ = []
+            for k, y in enumerate(range(0, im.height, 3600)):
+                pn = name[:-4] + f'_{k + 1}.jpg'
+                im.crop((0, y, im.width, min(im.height, y + 3600))).convert('RGB').save(os.path.join(out_dir, pn), quality=80, optimize=True)
+                parts_.append(pn)
+            os.remove(path_)
+            it['images'][key] = parts_
     total = sum(len(fs) for _, _, fs in os.walk(out_dir))
     if total > 450:                          # one page version holds max 511 files: a big round keeps figs.jpg only (a small
         for it in built:                     # one keeps each figure under its part in 'Editable' - Dhruv round 49: 'why can't

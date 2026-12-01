@@ -226,7 +226,8 @@ function card(it) {
     if (key === 'edit') {
       const d = el('div', { class: 'ed' }); d.innerHTML = editableHtml(it); view.append(d);
       if (window.renderMathInElement) renderMathInElement(d, { delimiters: [{ left: '\\(', right: '\\)', display: false }], throwOnError: false });
-    } else view.append(el('img', { src: base + it.images[key], alt: `${VIEWS.find(x => x[0] === key)[1]} for ${it.id}`, loading: 'lazy' }));
+    } else for (const src of [].concat(it.images[key]))     // a tall picture comes in slices (phones cut one long image off)
+      view.append(el('img', { src: base + src, alt: `${VIEWS.find(x => x[0] === key)[1]} for ${it.id}`, loading: 'lazy' }));
     legend.textContent = key === 'orig' ? 'Boxes = detected pieces. Orange = cropped figures. Check nothing important falls outside a box.'
       : key === 'q' ? 'Rebuilt from the exact pieces. Red lines only mark where one piece ends; they are not printed.'
       : key === 'edit' ? 'The editable copy (text you can search and change). Diagrams stay pictures.'
