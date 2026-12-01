@@ -167,4 +167,17 @@ proportion')
    blast over all 0620 QPs, contact sheet of every new crop, false hits (tables, 'A B C D') excluded.
 5. Rebuild the touched sessions on GitHub, golden 0, nothing under 0625 / 0607, then one review round (every redraw type + the 8
    round-55 items), re-approve.
+### Status (2026-12-01, end of the shared-account chat)
+- S1 DONE for 64 structures in 44 questions (pattern 381; specs in pipeline/chem_structs.json, rebuilt locally with ms_rebuild =
+  the Action). NOT redrawn yet (kept as print cuts, all crisp vector except one raster): 2015 MJ 33 polymer in brackets with 'n';
+  2020 ON 43 rounded-frame repeat unit + polyamide chain (msfml_11_128_261, 12_126_83); 2021 FM 42 skeletal methylpropene
+  (msfml_8_389_195) + polyamide (10_308_108); 2021 MJ 41 polymer chain (msfml_10_135_349); 2025 MJ 41 two esters with 'OR'
+  (raster img_ms12_127_211); 2025 ON 43 angled skeletal (msfml_13_133_137, 13_298_136). Grid specs can do the chains (BOX) and
+  'n' brackets need a small renderer addition.
+- TODO: junk crops (2021 MJ 41 img_ms10_174_172 'O / ru' fragment; 2025 ON 33 img_ms10_251_361 / 429_361 lone '+' '-').
+- TODO: S2 question-side text-letter drawings (~90 lines, list: scan bank editable text for lines of only atom symbols).
+- TODO: S3 '\ufffd' in 2020 MJ 43 1(a)(v) editable text.
+- THEN: one review round (redraw samples of every kind + round-55 items), approve C3a, re-approve changed approved papers.
+- A NEW batch: every new MS structure picture needs its spec before the round (check: MS pictures that are displayed formulae
+  without a spec = 0); the reader tool pipeline/chem_struct_read.py is NOT reliable on rasters - write specs by eye.
 

@@ -1980,6 +1980,103 @@ def _chem_left(rows, info):
             for m in g:
                 m['x'] = round(m['x'] - (x0 - left), 2)
 
+_CHEM_SPECS = None
+
+
+def _chem_redraw(u, store):
+    """Chemistry (Dhruv round 55, CHEM_PLAN 14): a mark-scheme picture that is a displayed formula with a spec in
+    pipeline/chem_structs.json is replaced by OUR drawing (chem_draw: MS font 11 pt, clean bonds, printed colours); the row
+    takes the drawing's own size. Pictures without a spec stay as printed."""
+    global _CHEM_SPECS
+    if _CHEM_SPECS is None:
+        fp = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'chem_structs.json')
+        _CHEM_SPECS = json.load(open(fp)) if os.path.exists(fp) else {}
+    ims = u.get('images') or []
+    parts = os.path.normpath(store).split(os.sep)
+    key0 = f'{parts[-2]}/{parts[-1]}:'
+    if not any(key0 + im.get('file', '') in _CHEM_SPECS for im in ims):
+        return u
+    import chem_draw
+    u = copy.deepcopy(u)
+    ss = sorted(t['s'] for t in u['text'] if t.get('s'))
+    med = ss[len(ss) // 2] if ss else 11.0
+    k = 11.0 / med if (med < 9.5 and u['w'] >= 400) else 1.0     # _unshrink scales the row by k later: enter at size / k
+    vr = []                                                       # vertical cell rules of the row
+    for ln in u.get('lines') or []:
+        nums = [float(v) for v in re.findall(r'-?\d+(?:\.\d+)?', ln.get('d', ''))]
+        xs_, ys_ = nums[0::2], nums[1::2]
+        if xs_ and max(xs_) - min(xs_) < 1.5 and max(ys_) - min(ys_) > 0.5 * u['h']:
+            vr.append(min(xs_))
+    def cell_right(x):                                            # the Answer cell's right edge (never Marks / Guidance)
+        r_ = [v for v in vr if v > x + 5]
+        return min(r_) if r_ else 0.88 * u['w']
+    xlim = 0.88 * u['w']
+    def move_pts(d, below, ddy):
+        nums = re.findall(r'-?\d+(?:\.\d+)?', d)
+        vals = [float(v) for v in nums]
+        for n_ in range(1, len(vals), 2):
+            if vals[n_] >= below:
+                vals[n_] += ddy
+        it = iter(vals)
+        return re.sub(r'-?\d+(?:\.\d+)?', lambda m_: f'{next(it):.2f}', d)
+    def shift(right_of=None, band=None, below=None, ddx=0.0, ddy=0.0, skip=None):
+        for k_ in ('text', 'images', 'glyphs', 'figs'):
+            for e in u.get(k_) or []:
+                if e is skip:
+                    continue
+                ey0 = e['y'] - e.get('s', 0) if k_ == 'text' else e['y']
+                ey1 = e['y'] if k_ == 'text' else e['y'] + e.get('h', 0)
+                if right_of is not None and right_of <= e['x'] < xlim and ey1 > band[0] and ey0 < band[1]:
+                    e['x'] = round(e['x'] + ddx, 2)
+                if below is not None and ey0 >= below:
+                    e['y'] = round(e['y'] + ddy, 2)
+        if below is not None:                     # rules: points under the picture move down (full-height rules stretch)
+            for ln in u.get('lines') or []:
+                if 'd' in ln:
+                    ln['d'] = move_pts(ln['d'], below, ddy)
+    grow = 0.0
+    def items():
+        for k_ in ('text', 'images', 'glyphs', 'figs'):
+            for e in u.get(k_) or []:
+                y0_ = e['y'] - e.get('s', 0) * 0.75 if k_ == 'text' else e['y']
+                y1_ = e['y'] if k_ == 'text' else e['y'] + e.get('h', 0)
+                yield k_, e, y0_, y1_
+    for im in sorted([i for i in u['images'] if key0 + i.get('file', '') in _CHEM_SPECS], key=lambda i: -i['x']):
+        sp = _CHEM_SPECS[key0 + im['file']]
+        svg, w, h = chem_draw.draw(sp)
+        w, h = w / k, h / k
+        xlim = cell_right(im['x']) - 2
+        if im['x'] + w > xlim and xlim - im['x'] > 20:            # wider than its cell (4-column MS): scaled to fit
+            f_ = (xlim - im['x']) / w
+            w, h = w * f_, h * f_
+        name = 'chemfml_' + os.path.splitext(im['file'])[0] + '.svg'
+        os.makedirs(os.path.join(store, 'figures'), exist_ok=True)
+        open(os.path.join(store, 'figures', name), 'w').write(svg)
+        ox1, oy0, oy1 = im['x'] + im['w'], im['y'], im['y'] + im['h']
+        dw, dh = w - im['w'], h - im['h']
+        # beside it (to its right in the Answer cell, wholly within its printed height): a second structure, '(1)'
+        side = [(k_, e) for k_, e, a_, b_ in items() if e is not im and ox1 - 1 <= e['x'] < xlim and a_ >= oy0 - 1 and b_ <= oy1 + 1]
+        for k_, e in side:
+            if dw > 0:
+                e['x'] = round(e['x'] + dw + 3, 2)
+            e['y'] = round(oy0 + (e['y'] - oy0) * (h / im['h']), 2)     # same place relative to the new drawing
+        sid = {id(e) for _, e in side}
+        under = [(k_, e) for k_, e, a_, b_ in items() if e is not im and id(e) not in sid and a_ >= oy1 - 1]
+        busy = [e for k_, e, a_, b_ in items() if e is not im and id(e) not in sid and a_ < oy1 - 1 and b_ > oy0 + min(h, im['h']) + 1]
+        ddy = (dh + 1.5) if dh > 0 else (dh if (dh < -3 and not busy) else 0.0)
+        if ddy:
+            for k_, e in under:
+                e['y'] = round(e['y'] + ddy, 2)
+            for ln in u.get('lines') or []:
+                if 'd' in ln:
+                    ln['d'] = move_pts(ln['d'], oy1 - 1, ddy)
+            grow = max(grow, ddy) if ddy > 0 else min(grow, ddy)
+        im.update(file=name, w=round(w, 2), h=round(h, 2))
+    if grow:
+        u['h'] = round(u['h'] + grow, 2)
+    return u
+
+
 def build(q, store):
     MP.EQUAL_FLEX = subjects.is_maths(str((q.get('paper') or {}).get('syllabus', '0625')))
     MP.CHEM = subjects.is_chem(str((q.get('paper') or {}).get('syllabus', '0625')))   # maths: Answer = Partial Marks width
@@ -1992,6 +2089,8 @@ def build(q, store):
             seen.add(k); uniq.append((r, u))
     if not uniq:
         return None
+    if MP.CHEM:                                       # chemistry: displayed formulae REDRAWN from their checked specs (CHEM_PLAN 14)
+        uniq = [(r, _chem_redraw(u, store)) for r, u in uniq]
     uniq.sort(key=lambda ru: (ru[1]['src']['page'], ru[1]['src']['box'][1]))   # the mark scheme's own order (2017 ON 41 q8: 8 Hydroelectric (a)(b)(c), 8 Tidal flow (a)(b)(c) ...)
     if MP.EQUAL_FLEX:                                 # maths: its own cell layout (pipeline/ms_maths.py, MS_TABLE_RULES 24)
         import ms_maths

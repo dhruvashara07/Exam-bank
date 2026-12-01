@@ -1322,4 +1322,13 @@ KNOWN (C3a, < 5 questions, no wrong text / marks): a practical MS heading row pr
 Tool lessons: (a) push the batch record BEFORE dispatching pass 1 (reasons.py read 0607 without it). (b) store.build opens a
     DE-ROTATED copy: 'page.rotation' gates never fire there - test a store fix through store.build, not on the raw PDF. (c) chemistry
     MS blasts must open run.cleaned(pdf).
+381. RULE (Dhruv round 55): mark-scheme displayed formulae are REDRAWN, not cut: 'MS structure look faint - draw it ... exactly like
+    original but clear', 'our font and size', 'use colour when they use it', 'check angle and alignment and proportion'. 70 of
+    the 101 MS pictures in C0-C3a are displayed formulae (50 blurry rasters, 20 vector cuts). -> pipeline/chem_structs.json holds
+    one hand-checked GRID SPEC per picture (rows / columns as printed, double bonds, diagonals at the print's angle via 'at',
+    free bond ends '~', repeat-unit boxes, colours as printed); pipeline/chem_draw.py draws it in the MS font at 11 pt;
+    ms_layout._chem_redraw swaps the picture before layout (enters at size / unshrink factor, fits the Answer cell of 4-column
+    MS, moves things beside / under it, grows or closes the row). Every spec compared side by side with the print; ms_rebuild
+    over ALL 0620 changed exactly the 44 questions holding a spec'd picture. Automatic reading (OCR / template matching) was tried
+    first and rejected: blurry rasters gave false letters ('lH', 'BP' for Br) - specs are data checked by eye, like maths SPECS.
 
