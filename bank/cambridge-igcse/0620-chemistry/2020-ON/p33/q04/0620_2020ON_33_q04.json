@@ -39,10 +39,8 @@
   }
  ],
  "review": {
-  "reasons": [
-   "mark scheme row 4(a)(iii) has no matching part in the paper"
-  ],
-  "status": "flagged"
+  "reasons": [],
+  "status": "auto"
  },
  "parts": [
   {
@@ -121,20 +119,20 @@
         30.0,
         231.6,
         570.0,
-        491.0
+        290.5
        ],
        "continued": false,
        "answer_space": {
-        "kind": "answer_line",
-        "dotted_lines": 2,
-        "answer_line": "relative molecular mass = ……  [2]",
-        "working_gap_pt": 29.3,
-        "height_pt": 259.4
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 10.8,
+        "height_pt": 58.9
        }
       }
      ],
-     "text": "Deduce the formula of crotonic acid to show the number of carbon, hydrogen and oxygen\natoms.\n.......................................................................................................................................  [1]\n(iii)Complete the table to calculate the relative molecular mass of crotonic acid.\nUse your Periodic Table to help you.\nnumber\nrelative\ntype of atom\nof atoms\natomic mass\ncarbon\n4\n12\n4 × 12 = 48\nhydrogen\n1\noxygen\n16\n\b\nrelative molecular mass = ..............................  [2]",
-     "marks": 3,
+     "text": "Deduce the formula of crotonic acid to show the number of carbon, hydrogen and oxygen\natoms.\n.......................................................................................................................................  [1]",
+     "marks": 1,
      "path": "4(a)(ii)",
      "mark_scheme": [
       {
@@ -162,6 +160,62 @@
        "html": "Deduce the formula of crotonic acid to show the number of carbon, hydrogen and oxygen atoms.",
        "text": "Deduce the formula of crotonic acid to show the number of carbon, hydrogen and oxygen atoms."
       },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        293.5,
+        570.0,
+        491.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "relative molecular mass = ……  [2]",
+        "working_gap_pt": 29.3,
+        "height_pt": 197.5
+       }
+      }
+     ],
+     "text": "Complete the table to calculate the relative molecular mass of crotonic acid.\nUse your Periodic Table to help you.\nnumber\nrelative\ntype of atom\nof atoms\natomic mass\ncarbon\n4\n12\n4 × 12 = 48\nhydrogen\n1\noxygen\n16\n\b\nrelative molecular mass = ..............................  [2]",
+     "marks": 2,
+     "path": "4(a)(iii)",
+     "mark_scheme": [
+      {
+       "label": "4(a)(iii)",
+       "text": "86 (2)\nIf two marks not scored, 1 mark for 6 × 1 = 6 / 2 × 16 = 32",
+       "codes": [
+        "2"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          58.0,
+          470.3,
+          784.0,
+          518.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
       {
        "type": "text",
        "html": "Complete the table to calculate the relative molecular mass of crotonic acid. Use your Periodic Table to help you.",
@@ -203,32 +257,12 @@
       },
       {
        "type": "marks",
-       "value": 3
+       "value": 2
       }
      ]
     }
    ],
-   "path": "4(a)",
-   "mark_scheme": [
-    {
-     "label": "4(a)(iii)",
-     "text": "86 (2)\nIf two marks not scored, 1 mark for 6 × 1 = 6 / 2 × 16 = 32",
-     "codes": [
-      "2"
-     ],
-     "segments": [
-      {
-       "page": 6,
-       "bbox": [
-        58.0,
-        470.3,
-        784.0,
-        518.6
-       ]
-      }
-     ]
-    }
-   ]
+   "path": "4(a)"
   },
   {
    "label": "b",

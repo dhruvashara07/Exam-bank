@@ -6,10 +6,8 @@
  "marks": 13,
  "figures": [],
  "review": {
-  "reasons": [
-   "mark scheme row 3(d)(iii) has no matching part in the paper"
-  ],
-  "status": "flagged"
+  "reasons": [],
+  "status": "auto"
  },
  "parts": [
   {
@@ -308,20 +306,20 @@
         30.0,
         485.2,
         570.0,
-        692.5
+        606.0
        ],
        "continued": false,
        "answer_space": {
         "kind": "lines",
-        "dotted_lines": 6,
+        "dotted_lines": 4,
         "answer_line": null,
         "working_gap_pt": 10.8,
-        "height_pt": 207.3
+        "height_pt": 120.8
        }
       }
      ],
-     "text": "Explain, using ideas about particles, why ammonia gas spreads throughout the laboratory.\n.............................................................................................................................................\n.............................................................................................................................................\n.............................................................................................................................................\n.......................................................................................................................................  [2]\n(iii) Explain why carbon dioxide gas, CO2, will spread throughout the laboratory at a slower\nrate than ammonia gas, NH3.\n.............................................................................................................................................\n.......................................................................................................................................  [1]",
-     "marks": 3,
+     "text": "Explain, using ideas about particles, why ammonia gas spreads throughout the laboratory.\n.............................................................................................................................................\n.............................................................................................................................................\n.............................................................................................................................................\n.......................................................................................................................................  [2]",
+     "marks": 2,
      "path": "3(d)(ii)",
      "mark_scheme": [
       {
@@ -350,6 +348,62 @@
        "text": "Explain, using ideas about particles, why ammonia gas spreads throughout the laboratory."
       },
       {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 4
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        609.1,
+        570.0,
+        692.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 10.8,
+        "height_pt": 83.4
+       }
+      }
+     ],
+     "text": "Explain why carbon dioxide gas, CO2, will spread throughout the laboratory at a slower\nrate than ammonia gas, NH3.\n.............................................................................................................................................\n.......................................................................................................................................  [1]",
+     "marks": 1,
+     "path": "3(d)(iii)",
+     "mark_scheme": [
+      {
+       "label": "3(d)(iii)",
+       "text": "CO2 molecules are heavier (than NH3)",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          38.967464447021484,
+          243.0,
+          537.280029296875,
+          259.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
        "type": "text",
        "html": "Explain why carbon dioxide gas, CO<sub>2</sub>, will spread throughout the laboratory at a slower rate than ammonia gas, NH<sub>3</sub>.",
        "text": "Explain why carbon dioxide gas, CO2, will spread throughout the laboratory at a slower rate than ammonia gas, NH3."
@@ -357,36 +411,16 @@
       {
        "type": "answer",
        "kind": "lines",
-       "lines": 6
+       "lines": 2
       },
       {
        "type": "marks",
-       "value": 3
+       "value": 1
       }
      ]
     }
    ],
    "path": "3(d)",
-   "mark_scheme": [
-    {
-     "label": "3(d)(iii)",
-     "text": "CO2 molecules are heavier (than NH3)",
-     "codes": [
-      "1"
-     ],
-     "segments": [
-      {
-       "page": 6,
-       "bbox": [
-        38.967464447021484,
-        243.0,
-        537.280029296875,
-        259.5
-       ]
-      }
-     ]
-    }
-   ],
    "content": [
     {
      "type": "text",

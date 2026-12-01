@@ -39,11 +39,8 @@
   }
  ],
  "review": {
-  "reasons": [
-   "mark scheme row 7(b)(iii) has no matching part in the paper",
-   "mark scheme row 7(b)(iv) has no matching part in the paper"
-  ],
-  "status": "flagged"
+  "reasons": [],
+  "status": "auto"
  },
  "parts": [
   {
@@ -288,20 +285,20 @@
         30.0,
         151.0,
         570.0,
-        494.5
+        197.5
        ],
        "continued": false,
        "answer_space": {
         "kind": "answer_line",
-        "dotted_lines": 3,
+        "dotted_lines": 1,
         "answer_line": "time = …… s  [1]",
-        "working_gap_pt": 10.8,
-        "height_pt": 343.5
+        "working_gap_pt": 10.3,
+        "height_pt": 46.5
        }
       }
      ],
-     "text": "Deduce the time taken to collect 36 cm3 of carbon dioxide.\n\b\ntime = .............................. s  [1]\n(iii)The experiment is repeated using smaller pieces of calcium carbonate.\nDraw a line on the grid to show how the volume of carbon dioxide changes with time\nwhen smaller pieces of calcium carbonate are used.\nAll other conditions stay the same.\b\n[2]\n(iv)Describe what effect the following changes have on the rate of this reaction.\n●\n●\nThe temperature is increased.\nAll other conditions stay the same.\n......................................................................................................................................\n●\n●\nThe concentration of the hydrochloric acid is decreased.\nAll other conditions stay the same.\n......................................................................................................................................\n\b\n[2]\n\b\n[Total: 8]",
-     "marks": 5,
+     "text": "Deduce the time taken to collect 36 cm3 of carbon dioxide.\n\b\ntime = .............................. s  [1]",
+     "marks": 1,
      "path": "7(b)(ii)",
      "mark_scheme": [
       {
@@ -336,9 +333,116 @@
        "unit": "s"
       },
       {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        30.0,
+        200.5,
+        570.0,
+        284.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 10.8,
+        "height_pt": 84.0
+       }
+      }
+     ],
+     "text": "The experiment is repeated using smaller pieces of calcium carbonate.\nDraw a line on the grid to show how the volume of carbon dioxide changes with time\nwhen smaller pieces of calcium carbonate are used.\nAll other conditions stay the same.\b\n[2]",
+     "marks": 2,
+     "path": "7(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(iii)",
+       "text": "line starts at 0, 0 and steeper gradient (1)\nline levels out at 48 cm carbon dioxide and before the line already on the grid (1)\n3",
+       "codes": [
+        "2"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          149.9,
+          784.0,
+          197.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
        "type": "text",
-       "html": "The experiment is repeated using smaller pieces of calcium carbonate. Draw a line <b>on the grid</b> to show how the volume of carbon dioxide changes with time when smaller pieces of calcium carbonate are used. All other conditions stay the same.\b Describe what effect the following changes have on the rate of this reaction. ●● The temperature is increased.",
-       "text": "The experiment is repeated using smaller pieces of calcium carbonate. Draw a line on the grid to show how the volume of carbon dioxide changes with time when smaller pieces of calcium carbonate are used. All other conditions stay the same.\b Describe what effect the following changes have on the rate of this reaction. ●● The temperature is increased."
+       "html": "The experiment is repeated using smaller pieces of calcium carbonate. Draw a line <b>on the grid</b> to show how the volume of carbon dioxide changes with time when smaller pieces of calcium carbonate are used. All other conditions stay the same.\b",
+       "text": "The experiment is repeated using smaller pieces of calcium carbonate. Draw a line on the grid to show how the volume of carbon dioxide changes with time when smaller pieces of calcium carbonate are used. All other conditions stay the same.\b"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        30.0,
+        287.2,
+        570.0,
+        494.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 10.8,
+        "height_pt": 207.3
+       }
+      }
+     ],
+     "text": "Describe what effect the following changes have on the rate of this reaction.\n●\n●\nThe temperature is increased.\nAll other conditions stay the same.\n......................................................................................................................................\n●\n●\nThe concentration of the hydrochloric acid is decreased.\nAll other conditions stay the same.\n......................................................................................................................................\n\b\n[2]\n\b\n[Total: 8]",
+     "marks": 2,
+     "path": "7(b)(iv)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(iv)",
+       "text": "temperature: increases / gets faster (1)\nconcentration: decreases / gets slower (1)",
+       "codes": [
+        "2"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          199.7,
+          784.0,
+          247.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Describe what effect the following changes have on the rate of this reaction. ●● The temperature is increased.",
+       "text": "Describe what effect the following changes have on the rate of this reaction. ●● The temperature is increased."
       },
       {
        "type": "text",
@@ -356,51 +460,18 @@
        "text": "\b \b"
       },
       {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
        "type": "marks",
-       "value": 5
+       "value": 2
       }
      ]
     }
    ],
    "path": "7(b)",
-   "mark_scheme": [
-    {
-     "label": "7(b)(iii)",
-     "text": "line starts at 0, 0 and steeper gradient (1)\nline levels out at 48 cm carbon dioxide and before the line already on the grid (1)\n3",
-     "codes": [
-      "2"
-     ],
-     "segments": [
-      {
-       "page": 9,
-       "bbox": [
-        58.0,
-        149.9,
-        784.0,
-        197.5
-       ]
-      }
-     ]
-    },
-    {
-     "label": "7(b)(iv)",
-     "text": "temperature: increases / gets faster (1)\nconcentration: decreases / gets slower (1)",
-     "codes": [
-      "2"
-     ],
-     "segments": [
-      {
-       "page": 9,
-       "bbox": [
-        58.0,
-        199.7,
-        784.0,
-        247.2
-       ]
-      }
-     ]
-    }
-   ],
    "content": [
     {
      "type": "text",

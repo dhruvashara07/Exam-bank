@@ -39,10 +39,8 @@
   }
  ],
  "review": {
-  "reasons": [
-   "mark scheme row 2(d)(iii) has no matching part in the paper"
-  ],
-  "status": "flagged"
+  "reasons": [],
+  "status": "auto"
  },
  "parts": [
   {
@@ -594,20 +592,20 @@
         30.0,
         101.5,
         570.0,
-        386.0
+        324.0
        ],
        "continued": false,
        "answer_space": {
-        "kind": "lines",
-        "dotted_lines": 1,
+        "kind": "none",
+        "dotted_lines": 0,
         "answer_line": null,
         "working_gap_pt": 67.2,
-        "height_pt": 284.5
+        "height_pt": 222.5
        }
       }
      ],
-     "text": "Complete the energy level diagram for the reaction of carbon monoxide with oxygen by\nwriting these words on the diagram:\n●\n●\nreactants\n●\n●\nproducts.\nenergy\nprogress of reaction\n\b\n[1]\n(iii)Explain, using information on the energy level diagram, how you know that this reaction is\nexothermic.\n.......................................................................................................................................  [1]",
-     "marks": 2,
+     "text": "Complete the energy level diagram for the reaction of carbon monoxide with oxygen by\nwriting these words on the diagram:\n●\n●\nreactants\n●\n●\nproducts.\nenergy\nprogress of reaction\n\b\n[1]",
+     "marks": 1,
      "path": "2(d)(ii)",
      "mark_scheme": [
       {
@@ -646,6 +644,62 @@
        "text": "\b"
       },
       {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 67.2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        327.3,
+        570.0,
+        386.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 10.8,
+        "height_pt": 58.7
+       }
+      }
+     ],
+     "text": "Explain, using information on the energy level diagram, how you know that this reaction is\nexothermic.\n.......................................................................................................................................  [1]",
+     "marks": 1,
+     "path": "2(d)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(d)(iii)",
+       "text": "the reactants have more energy / the product(s) have less energy",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          58.0,
+          101.0,
+          784.0,
+          123.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
        "type": "text",
        "html": "Explain, using information on the energy level diagram, how you know that this reaction is exothermic.",
        "text": "Explain, using information on the energy level diagram, how you know that this reaction is exothermic."
@@ -657,32 +711,12 @@
       },
       {
        "type": "marks",
-       "value": 2
+       "value": 1
       }
      ]
     }
    ],
-   "path": "2(d)",
-   "mark_scheme": [
-    {
-     "label": "2(d)(iii)",
-     "text": "the reactants have more energy / the product(s) have less energy",
-     "codes": [
-      "1"
-     ],
-     "segments": [
-      {
-       "page": 6,
-       "bbox": [
-        58.0,
-        101.0,
-        784.0,
-        123.3
-       ]
-      }
-     ]
-    }
-   ]
+   "path": "2(d)"
   },
   {
    "label": "e",
