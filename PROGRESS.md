@@ -91,10 +91,9 @@ Read this first in every session. Update it before ending a session.
   2022 ON 51 q2, 2023 ON 62 q2, 2025 MJ 61 q2 (labels / tree slots now inside the crop).
   Round 46 (19 items: 6 fixes, 4 decisions, 5 round-44 rechecks, 4 calibration) on the shared page
   https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8.
-- MATHS NEXT: Batch M3b when Dhruv uploads 2019 MJ (NEXT_CHAT 'Maths M3b'); first read feedback_r54 on the shared page
-  and fix wrong items as classes (round 53: 8 ok, 1 wrong -> 373). Done 2026-12-01: 3 unsplit questions (370), dot grids 2022 ON 51/61 (371), all 7 model
-  sketches redrawn (372). Every 0607 paper is approved; MongoDB push of maths not done (Dhruv's call). Small known (372):
-  2 standalone figure crops, 2018 ON 62 spiral grid as layout.
+- MATHS NEXT: PAUSED by Dhruv 2026-12-01 (work moved to chemistry C3a). Later: Batch M3b when Dhruv uploads 2019 MJ
+  (NEXT_CHAT 'Maths M3b'). Rounds 53 + 54 closed (all ok after 373). Every 0607 paper is approved; MongoDB push of maths not
+  done (Dhruv's call). Small known (372): 2 standalone figure crops, 2018 ON 62 spiral grid as layout.
 
 - 2026-12-01: round 49 closed (4 ok incl. 2024 ON 23 q7 'keep 10 pt as printed'; 5 wrong) -> pattern 368: stacked / '(a),(d)'
   labels shown in the Q column, 2 graphs + 4 dotted grids redrawn, my figure-revert slip undone (24 papers rebuilt), Editable

@@ -793,3 +793,4 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   golden 0, re-approved. Round 53 (9 items) published on the shared page.
 - 2026-12-01: round 53 closed (8 ok; 1 wrong: 5(a) model graph). Dhruv also could not find the cropped figures: the Figures
   tab was off-screen on his phone. Fixed both (373); round 54 (1 item) published.
+- 2026-12-01: round 54 ok (closed). Dhruv: pause maths M3b (2019 MJ later); continue chemistry C3a in this chat.
