@@ -2,14 +2,10 @@
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: git pull,
 then every file it lists (chemistry: docs/CHEM_PLAN.md, sections 13 and 14 first), PROGRESS.md NEXT line first. Section 5
 (usage budget) applies.
-Task: finish the STRUCTURES PLAN (CHEM_PLAN 14 'Status' + 'Dhruv's answers'): specs for the remaining complex MS structures
-(and REDRAW the 4 MS dot-and-cross diagrams of 2025 ON 31-33; apparatus sketches stay as printed; question-side drawings are exact
-cuts of the print) (grid specs in
-pipeline/chem_structs.json, format in pipeline/chem_draw.py; compare each side by side with the print), remove the junk crops,
-S2 question-side text-letter drawings -> figures (0620-gated, blast over all 0620 QPs, contact sheet of every new crop), S3 bad
-glyphs; ms_rebuild over all 0620 (only spec'd questions may change), golden 0, nothing under 0625/0607; ONE review round on the
-shared page (https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8; round number: check review/rounds/), approve C3a and re-approve
-changed approved papers, docs, push with pipeline/push.sh. Then C3b (push the batch record BEFORE pass 1).
+Task: read round 56 on the shared page (https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8, collection feedback_r56); fix what
+Dhruv marked wrong as classes (structures: pipeline/chem_structs.json + chem_draw.py; question-side cuts: extract.chem_structures);
+approve C3a and re-approve the changed approved papers (review/claude/C3a_reapprove.txt); docs; push with pipeline/push.sh.
+Then continue C3b from its record (review/cycle/C3b.json; GitHub pass 1 may already be done - check PROGRESS).
 
 # Maths M3b (only when Dhruv has uploaded 2019 MJ; separate chat, shared account)
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: git pull,

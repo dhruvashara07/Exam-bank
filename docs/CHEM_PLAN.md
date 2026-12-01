@@ -180,6 +180,15 @@ proportion')
 - THEN: one review round (redraw samples of every kind + round-55 items), approve C3a, re-approve changed approved papers.
 - A NEW batch: every new MS structure picture needs its spec before the round (check: MS pictures that are displayed formulae
   without a spec = 0); the reader tool pipeline/chem_struct_read.py is NOT reliable on rasters - write specs by eye.
+### Status (2026-12-01, structures chat 2) - DONE except Dhruv's round 56
+- S1: the 9 complex structures + 3 dot-and-cross pictures spec'd (ERROR_PATTERNS 382); junk: 2021 MJ 41 stray 'O' dropped,
+  2025 ON 33 '+'/'-' crops were charges' dotted lines - dropped, the redraw draws them.
+- S2: extract.chem_structures (383): 47 exact-cut pictures in 45 questions (blast over all 0620 QPs, contact sheet checked).
+  Known: structures in ruled table cells keep letters in the editable cells.
+- S3: '\b'+U+FFFD answer dots -> dots in 110 files (385). Also fixed 384 (_chem_nocap cache).
+- Rebuilt LOCALLY (= Action: fonttools + PDFs; only intended changes, checked file by file); golden 0; nothing under 0625/0607.
+- Round 56 (24 items) on the shared page https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8. After it: approve C3a, re-approve
+  the changed approved papers (list: review/claude/C3a_reapprove.txt).
 ### Dhruv's answers (2026-12-01, after round 55)
 - Question-side text-letter drawings (S2): EXACT CUTS of the print (vector figures), not redrawn.
 - MS dot-and-cross diagrams (4, 2025 ON 31/32/33): REDRAW them (circles, crosses, dots, brackets, charges sharp; layout as printed).

@@ -450,6 +450,11 @@ def build_node(doc, node, q):
 CHEM = False                      # chemistry paper (set by build; C2a, ERROR_PATTERNS 346)
 
 
+def _clean_chem(v):
+    """BEL (348) out; answer-line dots printed in an unmapped font ('\\b' + U+FFFD per dot, 2019-2024) -> dots (CHEM_PLAN 14 S3)."""
+    return re.sub(r'\x08?\ufffd+', lambda m_: '.' * m_.group().count('\ufffd'), v.replace('\x07', ''))
+
+
 def build(doc, q):
     global CHEM
     import subjects
@@ -460,15 +465,15 @@ def build(doc, q):
             if isinstance(n, dict):   # still see the printed line as it is
                 for k, v in n.items():
                     if isinstance(v, str):
-                        if '\x07' in v:
-                            n[k] = v.replace('\x07', '')
+                        if '\x07' in v or '\ufffd' in v:
+                            n[k] = _clean_chem(v)
                     else:
                         _nobel(v)
             elif isinstance(n, list):
                 for i_, v in enumerate(n):
                     if isinstance(v, str):
-                        if '\x07' in v:
-                            n[i_] = v.replace('\x07', '')
+                        if '\x07' in v or '\ufffd' in v:
+                            n[i_] = _clean_chem(v)
                     else:
                         _nobel(v)
         _nobel(q)

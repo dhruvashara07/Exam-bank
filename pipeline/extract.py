@@ -470,10 +470,205 @@ def _chem_nocap(doc, syllabus):
     like maths ones (C2b, ERROR_PATTERNS 355)."""
     if not subjects.is_chem(syllabus):
         return False
-    k = id(doc)
-    if k not in _NOCAP:
+    k = (doc.name, len(doc))                        # (not id(doc): a freed document's id is reused by the next paper of the
+    if k not in _NOCAP:                             # same process - a 2023 paper was taken for a caption-less one)
         _NOCAP[k] = not any(re.search(r'\b(?:Fig\.|Figure|Table)\s*\d', p.get_text()) for p in doc)
     return _NOCAP[k]
+
+
+_ATOM_W = re.compile(r'^\(?(?:(?:H|C|O|N|S|P|F|Cl|Br|I|R)\d*)+\)?(?:\d*[+–−-])?$|^(?:n|\d{1,2}[+–−-])$')
+_FORMULA_W = re.compile(r'^(?:\d{0,2}(?:[A-Z][a-z]?\d*)+(?:\d*[+–−-])?|[+→➔⟶⇌\d]+|\((?:g|l|s|aq)\)|n)$')
+
+
+def chem_structures(doc, seg, taken):
+    """Chemistry (CHEM_PLAN 14 S2, Dhruv 2026-12-01 'exact cuts of the print'): a structure printed as TEXT letters joined by
+    drawn bond lines (2019 ON 43 7(b) polymer, 2022 MJ 42 q6 '-C-O-[box]-', 2024 MJ 32 7(d)) is no figure for the other rules
+    (bonds inside a text line look like fraction bars), so its letters fell into the editable text ('CH3 H CH3 H ... C C C')
+    and the drawing was lost. -> clusters of short straight lines (bonds, any angle) and small boxes (repeat units) whose ends
+    touch atom words ('H', 'CH3', 'Cl', 'O', 'n', ...) become uncaptioned diagram crops. Returns [{'caption': None, 'page',
+    'bbox'}] (page index 0-based) not overlapping `taken` figures."""
+    page = doc[seg['page']]
+    top, bottom = page_bounds(page)
+    y0s, y1s = max(seg['y0'], top), min(seg['y1'], bottom)
+    words = []
+    for w in page.get_text('words'):
+        r = fitz.Rect(w[:4])
+        if y0s - 2 <= r.y0 and r.y1 <= y1s + 2:
+            words.append((r, w[4]))
+    atoms = [r for r, t in words if _ATOM_W.match(t)]
+    others = [(r, t) for r, t in words if not _ATOM_W.match(t)]
+    bonds, boxes, longs, bigs = [], [], [], []
+    for d in clipped_drawings(page):
+        r = fitz.Rect(d['rect'])
+        if r.y1 < y0s - 1 or r.y0 > y1s + 1:
+            continue
+        its = d['items']
+        if (r.width > 60 or r.height > 60) and any(it[0] == 'c' or (it[0] in ('re', 'qu') and max(fitz.Rect(it[1].rect if it[0] == 'qu' else it[1]).width,
+                                                                                                    fitz.Rect(it[1].rect if it[0] == 'qu' else it[1]).height) > 60) for it in its):
+            bigs.append(r)                                 # a vessel / frame / curve: a bigger diagram, not a structure
+        def _closed4(its):                             # four lines that ARE a rectangle (not 'O=C-' drawn as 4 lines)
+            if len(its) != 4 or any(it[0] != 'l' for it in its):
+                return False
+            hs = [it for it in its if abs(it[1].y - it[2].y) < 0.6 and abs(abs(it[1].x - it[2].x) - r.width) < 1.5]
+            vs = [it for it in its if abs(it[1].x - it[2].x) < 0.6 and abs(abs(it[1].y - it[2].y) - r.height) < 1.5]
+            return len(hs) == 2 and len(vs) == 2
+        if 8 <= r.width <= 60 and 4 <= r.height <= 20 and (len(its) == 1 and its[0][0] in ('re', 'qu') or _closed4(its)):
+            boxes.append(r)                                # a repeat-unit box (white / grey / black)
+        elif all(it[0] in ('l', 're', 'qu') for it in its) and len(its) <= 40 and not d.get('fill'):
+            for it in its:                          # (lines and boxes of a chain can be ONE path: 2020 ON 43 6(b))
+                if it[0] != 'l':
+                    q_ = fitz.Rect(it[1].rect if it[0] == 'qu' else it[1])
+                    if 8 <= q_.width <= 60 and 4 <= q_.height <= 20:
+                        boxes.append(q_)
+                    continue
+                a, b = it[1], it[2]
+                L = math.hypot(b.x - a.x, b.y - a.y)
+                if 4 <= L <= 40:
+                    bonds.append((a, b))
+                elif 40 < L <= 500 and (abs(a.x - b.x) < 0.6 or abs(a.y - b.y) < 0.6):
+                    longs.append((a, b))            # a chain drawn as ONE line behind its letters (2019 ON 43 7(b))
+        elif d.get('fill') is not None and not d.get('color') and len(its) <= 4 and all(it[0] in ('l', 're') for it in its) \
+                and (r.width < 1.6 or r.height < 1.6) and 4 <= max(r.width, r.height) <= 500:
+            # a bond drawn as a thin FILLED rectangle (Cambridge's 2019+ structures)
+            if r.width < r.height:
+                ab = (fitz.Point((r.x0 + r.x1) / 2, r.y0), fitz.Point((r.x0 + r.x1) / 2, r.y1))
+            else:
+                ab = (fitz.Point(r.x0, (r.y0 + r.y1) / 2), fitz.Point(r.x1, (r.y0 + r.y1) / 2))
+            (bonds if max(r.width, r.height) <= 40 else longs).append(ab)
+    for a, b in longs:                                  # a long line counts as a bond only where it runs through 2+ atoms / boxes
+        lr = fitz.Rect(min(a.x, b.x), min(a.y, b.y), max(a.x, b.x), max(a.y, b.y)) + (-0.8, -0.8, 0.8, 0.8)
+        if sum(1 for r in atoms + boxes if lr.intersects(r)) >= 2:
+            bonds.append((a, b))
+    if len(bonds) < 2 or len(atoms) < 2:
+        return []
+    def near(pt, r, d=4.0):
+        return r.x0 - d <= pt.x <= r.x1 + d and r.y0 - d <= pt.y <= r.y1 + d
+    n = len(bonds)
+    par = list(range(n + len(atoms) + len(boxes)))
+    def find(i):
+        while par[i] != i:
+            par[i] = par[par[i]]; i = par[i]
+        return i
+    def union(i, j):
+        par[find(i)] = find(j)
+    touch = [0] * n
+    for i, (a, b) in enumerate(bonds):
+        lr = fitz.Rect(min(a.x, b.x), min(a.y, b.y), max(a.x, b.x), max(a.y, b.y)) + (-0.8, -0.8, 0.8, 0.8)
+        lng = math.hypot(b.x - a.x, b.y - a.y) > 40
+        for j, r in enumerate(atoms):
+            if near(a, r) or near(b, r) or (lng and lr.intersects(r)):
+                union(i, n + j); touch[i] += 1
+        for j, r in enumerate(boxes):
+            if near(a, r, 2.5) or near(b, r, 2.5) or (lng and lr.intersects(r)):
+                union(i, n + len(atoms) + j); touch[i] += 1
+        for k in range(i):
+            c, e = bonds[k]
+            if min(math.hypot(p.x - q.x, p.y - q.y) for p in (a, b) for q in (c, e)) < 1.5:
+                union(i, k)
+    groups = {}
+    for i in range(n):
+        groups.setdefault(find(i), []).append(i)
+    vrules = []                                       # table column rules (a whole table may be one path of many lines)
+    for d in clipped_drawings(page):
+        for it in d['items']:
+            if it[0] == 'l' and abs(it[1].x - it[2].x) < 0.6 and abs(it[1].y - it[2].y) > 20:
+                vrules.append(fitz.Rect(it[1].x - 0.3, min(it[1].y, it[2].y), it[1].x + 0.3, max(it[1].y, it[2].y)))
+            elif it[0] == 're' and it[1].height > 20:
+                vrules += [fitz.Rect(it[1].x0, it[1].y0, it[1].x0 + 0.5, it[1].y1), fitz.Rect(it[1].x1 - 0.5, it[1].y0, it[1].x1, it[1].y1)]
+        if d['rect'].width < 1.6 and d['rect'].height > 20:
+            vrules.append(fitz.Rect(d['rect']))
+    eqw = _FORMULA_W                                  # what may stand between / beside drawings of one equation row
+    cand = []
+    for g in groups.values():
+        root = find(g[0])
+        ats = [atoms[j] for j in range(len(atoms)) if find(n + j) == root]
+        bxs = [boxes[j] for j in range(len(boxes)) if find(n + len(atoms) + j) == root]
+        if len(ats) < 2 or len(g) < 2 or sum(1 for i in g if touch[i]) < 0.6 * len(g):
+            continue
+        r = fitz.Rect(ats[0])
+        for x in ats + bxs:
+            r |= x
+        for i in g:
+            for p in bonds[i]:
+                r |= fitz.Rect(p.x - 0.4, p.y - 0.4, p.x + 0.4, p.y + 0.4)
+        cand.append(r)
+    merged = True                                     # one row of an equation / one structure broken at a gap: ONE picture
+    while merged:                                     # when only atoms, '+', '->', numbers or state symbols lie between
+        merged = False
+        for a in cand:
+            for b in cand:
+                if a is b:
+                    continue
+                ov = min(a.y1, b.y1) - max(a.y0, b.y0)
+                L_, R_ = (a, b) if a.x0 <= b.x0 else (b, a)
+                gap = R_.x0 - L_.x1
+                if ov > 0.5 * min(a.height, b.height) and gap <= 45:
+                    mid = fitz.Rect(L_.x1 - 1, max(a.y0, b.y0), R_.x0 + 1, min(a.y1, b.y1))
+                    if all(eqw.match(t) for o, t in words if mid.intersects(o)):
+                        cand[cand.index(a)] = a | b; cand.remove(b); merged = True    # (Rect |= makes a NEW rect)
+                        break
+                xo = min(a.x1, b.x1) - max(a.x0, b.x0)    # stacked molecules (a column of 'F-F' / 'H-F')
+                if xo > 0.5 * min(a.width, b.width) and -2 <= max(a.y0, b.y0) - min(a.y1, b.y1) <= 6:
+                    cand[cand.index(a)] = a | b; cand.remove(b); merged = True
+                    break
+            if merged:
+                break
+    for k, r in enumerate(cand):                      # an equation row of displayed formulae ('4 H-N-H + 5 O=O -> ...'):
+        row = [(o, t) for o, t in words if r.y0 - 1 <= (o.y0 + o.y1) / 2 <= r.y1 + 1]     # the whole row, one picture
+        if r.height < 40 and len(row) > 1 and all(eqw.match(t) for o, t in row) and any(re.fullmatch(r'[+\u2192]', t) for o, t in row):
+            for o, t in row:
+                r = r | o
+        for o, t in words:                            # one-letter names right above each drawing ('P', 'Q', ...: 2021 ON 33 5(c))
+            if re.fullmatch(r'[A-Z]', t) and 0 <= r.y0 - o.y1 <= 12 and r.x0 <= o.x0 and o.x1 <= r.x1 and \
+                    not any(o2 is not o and abs(o2.y0 - o.y0) < 3 and abs(o2.x0 - o.x0) < 40 for o2, t2 in words):
+                r = r | o                             # (alone on its line: never the bold 'X' of 'polymer X is shown')
+        cand[k] = r
+    again = True                                      # drawings of one row side by side: ONE picture (as the C2b rule)
+    while again:
+        again = False
+        for a in cand:
+            for b in cand:
+                if a is not b and min(a.y1, b.y1) - max(a.y0, b.y0) > 0.8 * min(a.height, b.height) and \
+                        not any(re.search(r'[a-z]{3,}', t) for o, t in others
+                                if o.y0 >= min(a.y0, b.y0) and o.y1 <= max(a.y1, b.y1) and min(a.x1, b.x1) <= o.x0 and o.x1 <= max(a.x0, b.x0)):
+                    cand[cand.index(a)] = a | b; cand.remove(b); again = True
+                    break
+            if again:
+                break
+    out = []
+    for r in cand:
+        for o, t in words:                            # its '+' / '->' / numbers and atoms touching it on its row join it
+            if eqw.match(t) and o.y0 >= r.y0 - 2 and o.y1 <= r.y1 + 2 and (0 <= o.x0 - r.x1 < 6 or 0 <= r.x0 - o.x1 < 6):
+                r |= o
+        if r.width < 15 or r.height > 260:
+            continue
+        # a structure is drawn: never a sentence inside it or on its row (a condensed formula inside a sentence stays text)
+        band = fitz.Rect(CONTENT_X0, r.y0 + 0.3 * r.height, CONTENT_X1, r.y1 - 0.3 * r.height)
+        if r.height < 20 and any(band.intersects(o) and not r.intersects(o) and re.search(r'[a-z]{3,}', t) for o, t in others):
+            continue
+        if sum(1 for o, t in others if r.intersects(o) and (o & r).get_area() > 0.5 * o.get_area() and re.search(r'[a-z]{3,}', t)) >= 1:
+            continue
+        # inside a ruled table (structures in its cells): the table stays a table (known: editable cells keep the letters)
+        def cover(vs):                                # how much of the drawing's height these rules cover
+            segs, tot, end = sorted((max(v.y0, r.y0), min(v.y1, r.y1)) for v in vs if v.y1 > r.y0 and v.y0 < r.y1), 0.0, r.y0
+            for a_, b_ in segs:
+                if b_ > end:
+                    tot += b_ - max(a_, end); end = b_
+            return tot
+        if cover([v for v in vrules if 0 <= r.x0 - v.x0 < 120]) > 0.7 * r.height and \
+                cover([v for v in vrules if 0 <= v.x0 - r.x1 < 120]) > 0.7 * r.height:
+            continue
+        if any((r + (-6, -6, 6, 6)).intersects(b) and not (r + (-3, -3, 3, 3)).contains(b) for b in bigs):
+            continue                                  # (molecules drawn inside a vessel: the vessel's diagram)
+        r = r + (-2, -2, 2, 2)
+        if any((r & fitz.Rect(f['bbox'])).get_area() > 0.3 * r.get_area() for f in taken if f.get('page') in (seg['page'], None)):
+            continue
+        row = [k for k, f in enumerate(taken) if f.get('page') == seg['page'] and not f.get('caption')
+               and min(r.y1, f['bbox'][3]) - max(r.y0, f['bbox'][1]) > 0.5 * min(r.height, f['bbox'][3] - f['bbox'][1])
+               and (0 <= r.x0 - f['bbox'][2] < 150 or 0 <= f['bbox'][0] - r.x1 < 150)]
+        # beside an uncaptioned diagram on its row ('F' four methane molecules beside lattice 'E', 2020 FM 32 q8): joins it
+        out.append({'caption': None, 'page': seg['page'], 'bbox': [round(v, 1) for v in r], 'join': row[0] if row else None})
+    return out
 
 
 def diagrams(doc, seg, lines, captioned):
@@ -1396,9 +1591,34 @@ def extract(pdf_path, syllabus, year, session, pv):
                     near[0]['bbox'] = [round(v, 1) for v in fitz.Rect(near[0]['bbox']) | fitz.Rect(f['bbox'])]
                     continue
                 label = ''.join(str(x) for x in s['path'][1:])
-                n_ = sum(1 for g in q['figures'] if g.get('kind') == 'diagram') + 1
+                n_ = sum(1 for g in q['figures'] if g.get('kind') == 'diagram' and '_struct' not in g.get('id', '')) + 1
                 f.update(id=f"{q['id']}{label}_diagram{n_}", page=f['page'] + 1, alt='', kind='diagram',
                          part='(' + ')('.join(str(x) for x in s['path'][1:]) + ')' if len(s['path']) > 1 else '')
+                q['figures'].append(f)
+        if subjects.is_chem(syllabus) and int(str(pv)[0]) not in subjects.subject(syllabus).get('mcq_papers', ()):
+            # structures printed as text letters + drawn bonds: exact cuts of the print (CHEM_PLAN 14 S2)
+            tk_ = [dict(g, page=g['page'] - 1) for g in q['figures']]
+            for f in chem_structures(doc, s, tk_ + list(found)):
+                j_ = f.pop('join')
+                if j_ is not None and j_ < len(tk_):
+                    g_ = q['figures'][j_]
+                    u_ = fitz.Rect(g_['bbox']) | fitz.Rect(f['bbox'])
+                    pg_ = doc[s['page']]                  # ... with the rest of its molecules (ink within 12 pt, no words)
+                    ink_ = [fitz.Rect(d_['rect']) for d_ in clipped_drawings(pg_) if d_['rect'].width < 200] + \
+                           [fitz.Rect(w_[:4]) for w_ in pg_.get_text('words') if _FORMULA_W.match(w_[4])]
+                    for _ in range(6):
+                        grown_ = False
+                        for r_ in ink_:
+                            if (u_ + (-12, -12, 12, 12)).intersects(r_) and not u_.contains(r_) and s['y0'] <= r_.y0 and r_.y1 <= s['y1']:
+                                u_ |= r_; grown_ = True
+                        if not grown_:
+                            break
+                    g_['bbox'] = [round(v, 1) for v in u_]
+                    continue
+                label = ''.join(str(x) for x in s['path'][1:])
+                n_ = sum(1 for g in q['figures'] if '_struct' in g.get('id', '')) + 1     # own numbering: the ids of the
+                f.update(id=f"{q['id']}{label}_struct{n_}", page=f['page'] + 1, alt='', kind='diagram',   # other diagrams
+                         part='(' + ')('.join(str(x) for x in s['path'][1:]) + ')' if len(s['path']) > 1 else '')   # stay as they were
                 q['figures'].append(f)
         for f in found:
             num = ''.join(re.match(r'^(?:Fig\.?|Figure|Table)\s*([\d.]+)([a-d]?)', f['caption']).groups()).replace('.', '-')   # 'Fig. 2.1a' -> 2-1a

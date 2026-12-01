@@ -13,6 +13,11 @@ SPEC  {"grid": ["H  C  C  H", ...], "dx": 22, "dy": 20, "bonds": ["0,1=0,2", "1,
 - dx / dy: column / row spacing in pt (the print's proportions; diagonal bond angle = atan(dy/dx)); 'colour': '#c00000' for all,
   or {"r,c": "#c00000"} per atom (as printed); 'align': 'left' (default) - the picture starts at the cell's text margin (367).
 
+- auto: false = no automatic bonds (free layouts: every atom placed by 'at', every bond listed); '*' = a bond junction
+  without a letter (skeletal chain crossings, 2021 MJ 41); shapes: [{'rrect': [x0, y0, x1, y1, radius], 'sw': w},
+  {'ellipse': [cx, cy, rx, ry]}, {'text': 'n' / 'OR', 'at': [x, y], 'bold': 1}] in grid units (frames, oval brackets, 'n').
+- type 'dotcross': dot-and-cross diagram of ions (draw_dotcross); {'drop': true}: a junk crop removed (ms_layout).
+
     svg, w, h = chem_draw.draw(spec)
 """
 import math
@@ -61,7 +66,89 @@ def cell(s):
     return int(r), int(c)
 
 
+def _shape_pts(sh, dx, dy):
+    """Extent of a free shape (coordinates in grid units: x * dx, y * dy pt; radius / stroke / size in pt)."""
+    if 'rrect' in sh:
+        x0, y0, x1, y1 = sh['rrect'][:4]
+        w = sh.get('sw', BOND_W) / 2
+        return [(x0 * dx - w, y0 * dy - w), (x1 * dx + w, y1 * dy + w)]
+    if 'ellipse' in sh:
+        cx, cy, rx, ry = sh['ellipse']
+        return [(cx * dx - rx - 1, cy * dy - ry - 1), (cx * dx + rx + 1, cy * dy + ry + 1)]
+    if 'text' in sh:
+        x, y = sh['at']; sz = sh.get('size', SIZE)
+        return [(x * dx, y * dy - 0.75 * sz), (x * dx + tw(sh['text'], sz) * (1.06 if sh.get('bold') else 1), y * dy + 0.25 * sz)]
+    return []
+
+
+def _shape_svg(sh, dx, dy, mx, my):
+    sw = sh.get('sw', BOND_W)
+    if 'rrect' in sh:
+        x0, y0, x1, y1, rad = sh['rrect']
+        return (f'<rect x="{x0 * dx - mx:.2f}" y="{y0 * dy - my:.2f}" width="{(x1 - x0) * dx:.2f}" height="{(y1 - y0) * dy:.2f}" '
+                f'rx="{rad}" ry="{rad}" fill="none" stroke="#000" stroke-width="{sw}"/>')
+    if 'ellipse' in sh:
+        cx, cy, rx, ry = sh['ellipse']
+        return f'<ellipse cx="{cx * dx - mx:.2f}" cy="{cy * dy - my:.2f}" rx="{rx}" ry="{ry}" fill="none" stroke="#000" stroke-width="{sw}"/>'
+    if 'text' in sh:
+        x, y = sh['at']
+        b = ' font-weight="bold"' if sh.get('bold') else ''
+        st = ' font-style="italic"' if sh.get('italic') else ''
+        return (f'<text x="{x * dx - mx:.2f}" y="{y * dy - my:.2f}" font-family="{FAMILY}" font-size="{sh.get("size", SIZE)}"{b}{st} '
+                f'fill="{sh.get("colour", "#000000")}">{sh["text"]}</text>')
+    return ''
+
+
+def draw_dotcross(spec):
+    """Dot-and-cross diagram of ions (Dhruv 2026-12-01: 'redraw them, layout as printed'), coordinates in pt as printed:
+    ions [{c: [x, y], r: [shell radii], label, e: [[shell, angle (0 top, clockwise), 'x' | 'o' | pair 'xx' / 'oo' / 'xo' / 'ox']]}],
+    brackets [[x_line, y0, y1, serif (+ right / - left)]], charges [{t: '+' | '-', c: [x, y], s: half size}], dotlines
+    [[x0, x1, y]], dot (radius), cross (half size), pair (half distance of a pair), sw (line width)."""
+    dot, crs, pr, sw = spec.get('dot', 4.0), spec.get('cross', 2.8), spec.get('pair', 5.2), spec.get('sw', 0.75)
+    W, H = spec['w'], spec['h']
+    y_off = spec.get('top', 0.0)                           # room above the printed box (a charge printed above it)
+    o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W:.2f}" height="{H + y_off:.2f}" viewBox="0 {-y_off:.2f} {W:.2f} {H + y_off:.2f}">']
+    for x, y0, y1, sf in spec.get('brackets', []):
+        o.append(f'<polyline points="{x + sf:.2f},{y0:.2f} {x:.2f},{y0:.2f} {x:.2f},{y1:.2f} {x + sf:.2f},{y1:.2f}" fill="none" stroke="#000" stroke-width="{sw}"/>')
+    for x0, x1, y in spec.get('dotlines', []):
+        n = int((x1 - x0) / 2.9) + 1
+        for k in range(n):
+            o.append(f'<circle cx="{x0 + k * 2.9:.2f}" cy="{y:.2f}" r="0.55" fill="#000"/>')
+    for ch in spec.get('charges', []):
+        (x, y), s_ = ch['c'], ch.get('s', 4.6)
+        o.append(f'<line x1="{x - s_:.2f}" y1="{y:.2f}" x2="{x + s_:.2f}" y2="{y:.2f}" stroke="#000" stroke-width="1.1"/>')
+        if ch['t'] == '+':
+            o.append(f'<line x1="{x:.2f}" y1="{y - s_:.2f}" x2="{x:.2f}" y2="{y + s_:.2f}" stroke="#000" stroke-width="1.1"/>')
+    for ion in spec['ions']:
+        cx, cy = ion['c']
+        for r in ion['r']:
+            o.append(f'<circle cx="{cx:.2f}" cy="{cy:.2f}" r="{r:.2f}" fill="none" stroke="#000" stroke-width="{sw}"/>')
+        lab = ion['label']
+        size = spec.get('size', 10.0)
+        if lab == 'Cl':                                    # Cambridge prints chlorine with an italic l (as in our MS text)
+            t = 'C<tspan font-style="italic">l</tspan>'; w_ = tw('Cl', size)
+        else:
+            t = lab; w_ = tw(lab, size)
+        o.append(f'<text x="{cx - w_ / 2:.2f}" y="{cy + 0.36 * size:.2f}" font-family="{FAMILY}" font-size="{size}" fill="#000">{t}</text>')
+        for sh, ang, kind in ion['e']:
+            r = ion['r'][sh]
+            a = math.radians(ang)
+            px, py = cx + r * math.sin(a), cy - r * math.cos(a)
+            tx, ty = math.cos(a), math.sin(a)
+            pts = [(px, py, kind)] if len(kind) == 1 else [(px - pr * tx, py - pr * ty, kind[0]), (px + pr * tx, py + pr * ty, kind[1])]
+            for x, y, k in pts:
+                if k == 'o':
+                    o.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="{dot}" fill="#000"/>')
+                else:
+                    o.append(f'<path d="M{x - crs:.2f},{y - crs:.2f}L{x + crs:.2f},{y + crs:.2f}M{x - crs:.2f},{y + crs:.2f}L{x + crs:.2f},{y - crs:.2f}" '
+                             f'stroke="#000" stroke-width="{sw}" fill="none"/>')
+    o.append('</svg>')
+    return '\n'.join(o), W, H + y_off
+
+
 def draw(spec):
+    if spec.get('type') == 'dotcross':
+        return draw_dotcross(spec)
     dx, dy = float(spec.get('dx', 22)), float(spec.get('dy', 20))
     rows = [r.split() for r in spec['grid']]
     atoms = {}
@@ -82,10 +169,10 @@ def draw(spec):
             return at[rc][0] * dx, at[rc][1] * dy
         return rc[1] * dx, rc[0] * dy
     def is_atom(t):
-        return t not in ('~',) and not t.startswith('BOX')
+        return t not in ('~', '*') and not t.startswith('BOX')
     # bonds
     B = {}
-    for (r, c), t in atoms.items():
+    for (r, c), t in (atoms.items() if spec.get('auto', True) else ()):
         for rr, cc in ((r, c + 1), (r + 1, c)):
             u = atoms.get((rr, cc))
             if u is None:
@@ -131,8 +218,8 @@ def draw(spec):
         (x0, y0), (x1, y1) = pos(a_), pos(b_)
         L = math.hypot(x1 - x0, y1 - y0); ux, uy = (x1 - x0) / L, (y1 - y0) / L
         boxa = atoms[a_].startswith('BOX'); boxb = atoms[b_].startswith('BOX')
-        t0 = (spec.get('box_w', 18) / 2 if boxa else clip(a_, ux, uy)) if atoms[a_] != '~' else 0
-        t1 = L - ((spec.get('box_w', 18) / 2 if boxb else clip(b_, -ux, -uy)) if atoms[b_] != '~' else 0)
+        t0 = (spec.get('box_w', 18) / 2 if boxa else clip(a_, ux, uy)) if atoms[a_] not in ('~', '*') else 0
+        t1 = L - ((spec.get('box_w', 18) / 2 if boxb else clip(b_, -ux, -uy)) if atoms[b_] not in ('~', '*') else 0)
         if atoms[a_] == '~': t0 = L * 0.15
         if atoms[b_] == '~': t1 = L * 0.85
         ca, cb = colour(a_), colour(b_)
@@ -151,6 +238,10 @@ def draw(spec):
             xs += [x - bw / 2, x + bw / 2]; ys += [y - bh / 2, y + bh / 2]
     for l in out_lines:
         xs += [l[0], l[2]]; ys += [l[1], l[3]]
+    shp = spec.get('shapes', [])
+    for sh in shp:
+        for x_, y_ in _shape_pts(sh, dx, dy):
+            xs.append(x_); ys.append(y_)
     mx, my = min(xs) - 1.0, min(ys) - 1.0
     W, H = max(xs) - mx + 1.0, max(ys) - my + 1.0
     svg = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W:.2f}" height="{H:.2f}" viewBox="0 0 {W:.2f} {H:.2f}">']
@@ -163,6 +254,8 @@ def draw(spec):
                            '<line x1="0" y1="0" x2="0" y2="3" stroke="#000" stroke-width="0.6"/></pattern></defs>')
             svg.append(f'<rect x="{x - bw / 2 - mx:.2f}" y="{y - bh / 2 - my:.2f}" width="{bw}" height="{bh}" fill="{fill}" '
                        f'stroke="#000" stroke-width="{BOND_W}"/>')
+    for sh in shp:
+        svg.append(_shape_svg(sh, dx, dy, mx, my))
     for x0, y0, x1, y1, c_ in out_lines:
         svg.append(f'<line x1="{x0 - mx:.2f}" y1="{y0 - my:.2f}" x2="{x1 - mx:.2f}" y2="{y1 - my:.2f}" stroke="{c_}" stroke-width="{BOND_W}"/>')
     for rc, t in atoms.items():

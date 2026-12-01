@@ -8,7 +8,7 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 | C1 | 2024-FM 2024-ON 2025-FM 2025-MJ 2025-ON 2026-FM | 70 | 15.5 | 0.2 | 88.1 | 0.0 | 0.4 | 104.0 | 10 | 8 | 2 | n/a |
 | C2a | 2022-ON 2023-FM 2023-MJ 2023-ON | 58 | 14.1 | 0.1 | 52.0 | 0.0 | 0.4 | 66.5 | 10 | 8 | 2 | n/a |
 | C2b | 2021-FM 2021-MJ 2021-ON 2022-FM 2022-MJ | 66 | 8.3 | 0.1 | 39.9 | 0.0 | 0.0 | 48.2 |  | 11 | 0 | n/a |
-| C3a | 2019-ON 2020-FM 2020-MJ 2020-ON | 59 | 0.0 | 0.2 | 37.9 | 0.0 | 0.0 | 37.9 | 20 | 6 | 1 | n/a |
+| C3a | 2019-ON 2020-FM 2020-MJ 2020-ON | 59 | 0.0 | 0.2 | 37.9 | 0.0 | 0.0 | 37.9 | 20 | 10 | 1 | n/a |
 | M0 | 2014-MJ 2019-ON 2021-FM 2025-MJ | 60 | 9.5 | 9.6 | 257.5 | 51.4 | 2766.0 | 3084.4 | 40 | 58 | 5 | n/a |
 | M1 | 2024-FM 2024-MJ 2024-ON 2025-FM 2025-ON 2026-FM 2026-MJ | 90 | 11.7 | 97.4 | 191.6 | 0.0 | 30.1 | 233.4 | 23 | 42 | 2 | n/a |
 | M2 | 2021-MJ 2021-ON 2022-FM 2022-MJ 2022-ON 2023-FM 2023-MJ 2023-ON | 117 | 100.3 | 131.2 | 0.0 | 0.0 | 0.0 | 100.3 | 13 | 28 | 4 | n/a |
@@ -96,6 +96,10 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 - [new] pattern 378: label slip 4(b)(iv → label_text adds ) (found by claude)
 - [repeat] pattern 379: MCQ options one picture: end atom wholly outside box (349 too narrow) → edge_atoms retry (found by claude)
 - [new] pattern 380: 'On the diagram:' inside crop → FIT_SENT_DOT also ':' (found by claude)
+- [new] pattern None:  →  (found by claude)
+- [new] pattern None:  →  (found by claude)
+- [new] pattern None:  →  (found by claude)
+- [new] pattern None:  →  (found by claude)
 
 ### M0
 - [new] pattern 64: equation-editor symbol fonts drew # for x etc. in print and text → store_text MATHS_GLYPHS/MATHS_WIDE by eye (found by claude)

@@ -2041,6 +2041,9 @@ def _chem_redraw(u, store):
                 y0_ = e['y'] - e.get('s', 0) * 0.75 if k_ == 'text' else e['y']
                 y1_ = e['y'] if k_ == 'text' else e['y'] + e.get('h', 0)
                 yield k_, e, y0_, y1_
+    drop = [i for i in u['images'] if (_CHEM_SPECS.get(key0 + i.get('file', '')) or {}).get('drop')]
+    if drop:                                                      # junk crops (a stray letter cut from a structure; charges now drawn
+        u['images'] = [i for i in u['images'] if i not in drop]  # inside their dot-and-cross redraw) - CHEM_PLAN 14
     for im in sorted([i for i in u['images'] if key0 + i.get('file', '') in _CHEM_SPECS], key=lambda i: -i['x']):
         sp = _CHEM_SPECS[key0 + im['file']]
         svg, w, h = chem_draw.draw(sp)
@@ -2054,6 +2057,10 @@ def _chem_redraw(u, store):
         open(os.path.join(store, 'figures', name), 'w').write(svg)
         ox1, oy0, oy1 = im['x'] + im['w'], im['y'], im['y'] + im['h']
         dw, dh = w - im['w'], h - im['h']
+        ny = oy0
+        if sp.get('anchor') == 'bottom':          # text printed LEFT of the drawing on its bond line ('H or C --C-O-C', 2025 MJ 41
+            ny = oy1 + sp.get('anchor_dy', 0.0) - h   # 5(d)(i)): the drawing keeps its bottom row level with that text
+            dh = ny + h - oy1
         # beside it (to its right in the Answer cell, wholly within its printed height): a second structure, '(1)'
         side = [(k_, e) for k_, e, a_, b_ in items() if e is not im and ox1 - 1 <= e['x'] < xlim and a_ >= oy0 - 1 and b_ <= oy1 + 1]
         for k_, e in side:
@@ -2071,7 +2078,7 @@ def _chem_redraw(u, store):
                 if 'd' in ln:
                     ln['d'] = move_pts(ln['d'], oy1 - 1, ddy)
             grow = max(grow, ddy) if ddy > 0 else min(grow, ddy)
-        im.update(file=name, w=round(w, 2), h=round(h, 2))
+        im.update(file=name, w=round(w, 2), h=round(h, 2), y=round(ny, 2))
     if grow:
         u['h'] = round(u['h'] + grow, 2)
     return u

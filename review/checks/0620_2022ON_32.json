@@ -1,14 +1,20 @@
 {
  "paper": "0620_2022ON_32",
  "pipeline_version": "2.1",
- "checked_at": "2026-11-28T16:49Z",
+ "checked_at": "2026-12-01T15:52Z",
  "clean": true,
- "warnings": 1,
+ "warnings": 2,
  "problems": [
   {
    "id": "0620_2022ON_32_q01",
    "kind": "figure",
    "detail": "0620_2022ON_32_q01_diagram1: crop cut: ink crosses the top edge",
+   "blocking": false
+  },
+  {
+   "id": "0620_2022ON_32_q04",
+   "kind": "figure",
+   "detail": "0620_2022ON_32_q04c_diagram1: crop cut: 1 text line(s) half inside",
    "blocking": false
   }
  ],

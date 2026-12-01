@@ -57,9 +57,14 @@ Read this first in every session. Update it before ending a session.
   350 (SVG matrices cut to 3 decimals: 68 approved 2024-2026 figures out of place - fixed, 15 papers rebuilt). C2a APPROVED
   (58 papers; 2023-ON 51 not uploaded = not done). Approved C0/C1 papers re-touched by 345/346/348/349/350 keep their approval
   (cut unchanged). Physics 30 / maths 2 figures carry the 350 risk - frozen, for Dhruv to decide.
-- NEXT: STRUCTURES PLAN (docs/CHEM_PLAN.md 14, Status): S1 done for 64 MS structures (pattern 381); left: the 9 complex ones
-  listed there, junk crops, S2 question-side text-letter drawings, S3 bad glyphs; then one round, approve C3a (57 papers + 2020 MJ
-  63 question side), re-approve changed approved papers; then C3b.
+- 2026-12-01 (structures chat 2): STRUCTURES PLAN done (CHEM_PLAN 14, patterns 382-385): 9 complex MS structures + 3 MS
+  dot-and-cross pictures redrawn from specs, junk crops dropped, question-side text-letter structures -> 47 exact-cut pictures
+  (extract.chem_structures), U+FFFD answer dots -> dots (110 files), _chem_nocap cache bug. Rebuilt locally (= Action), golden 0,
+  nothing under 0625/0607. Round 56 (24 items) on the shared page https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8.
+  Known: structures in ruled table cells keep letters in the editable cells.
+- NEXT: read round 56 (db_list feedback_r56 on the shared page); fix what is wrong as classes; approve C3a (57 papers + 2020 MJ 63
+  question side) and RE-APPROVE the changed approved papers (review/claude/C3a_reapprove.txt, 58 papers - only the approved
+  ones need it); docs; push. C3b (2018-FM 2018-MJ 2018-ON 2019-FM 2019-MJ): see its record / PROGRESS line below.
 - 2026-11-18: CHEM stored: 1599 of 1600 PDFs in Releases (only chemistry_0652_to_0620_mapping.pdf, not a Cambridge name,
   stays on branch store-chem). inbox.py now keeps gt/ci/ir/in/eq/one-digit/combined files (302 had been skipped).
   Branches store-chem and store-chem-rest: Dhruv deletes them (this session cannot delete branches).

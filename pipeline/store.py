@@ -387,6 +387,9 @@ def unit(doc, pno, clip, figs, cstyle, store, docname, ctx=None):
                     x, y = tp(m, *chars[0]['origin'])
                     w = {'t': ''.join(unpua(c['c']) for c in chars), 'x': round(x - ox, 2), 'y': round(y - oy, 2),
                          'w': round(span_len(chars, l['dir']), 2), 's': round(s['size'], 2), 'f': FAM[family(font)]}
+                    if '\ufffd' in w['t'] and not w['t'].replace('\ufffd', '').replace('\x08', '').strip() and _is_chem_doc(doc):
+                        w['t'] = '.' * w['t'].count('\ufffd')   # chemistry: answer-line dots in an unmapped font (2019-2024: a
+                        # backspace + U+FFFD per dot) are dots on the page - S3, CHEM_PLAN 14 (each glyph is one dot wide)
                     if MATHS and w['f'] == 'sans' and re.match(r'TT[0-9A-F]+o00$', font.split('+')[-1]) and (s['flags'] & 4):
                         w['f'] = 'serif'           # 2014 maths: nameless subset fonts are Times (the font's serif flag)
                     if MATHS and w['f'] == 'sans' and font.split('+')[-1].startswith('AllAndNone') and (s['flags'] & 4):

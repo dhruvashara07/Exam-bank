@@ -1332,3 +1332,38 @@ Tool lessons: (a) push the batch record BEFORE dispatching pass 1 (reasons.py re
     over ALL 0620 changed exactly the 44 questions holding a spec'd picture. Automatic reading (OCR / template matching) was tried
     first and rejected: blurry rasters gave false letters ('lH', 'BP' for Br) - specs are data checked by eye, like maths SPECS.
 
+
+## Chemistry STRUCTURES PLAN finish (CHEM_PLAN 14, 2026-12-01, shared account; round 56)
+382. The 9 complex MS structures and the 3 MS dot-and-cross pictures (2025 ON 31 / 32 / 33; Dhruv: 'redraw them') are SPECS
+    now (pipeline/chem_structs.json): chem_draw learned free layouts ('auto': false + 'at' per atom, measured from the print's
+    glyph / bond coordinates - vector prints read with fitz, rasters with connected components), '*' bond junctions without a
+    letter (skeletal chain crossings), 'shapes' (rounded frame, oval bracket, 'n', bold 'OR'), type 'dotcross' (shell circles,
+    dots / crosses / pairs by angle, brackets, charges, answer dots), {'drop': true} for junk crops, and 'anchor': 'bottom'
+    (a drawing whose bond line carries text printed LEFT of it, 'H or C --C-O-C' 2025 MJ 41 5(d)(i): its bottom row stays level
+    with that text - a shorter redraw had left the text below and _chem_left then pulled the drawing over it). 2025 ON 33's
+    lone '+' / '-' crops were NOT junk: the charges are printed text; the crops (dotted lines) are dropped, the redraw draws
+    the dots. ms_rebuild over all 0620: only spec'd questions changed. Every spec looked at side by side with the print.
+383. Question-side structures printed as TEXT letters + drawn bonds were no figure (bonds inside a text line look like fraction
+    bars; Cambridge draws bonds as thin filled rectangles, lines, or ONE path holding a chain's lines AND its boxes), so the
+    editable copy got 'CH3 H CH3 H ... C C C' and lost the drawing. -> extract.chem_structures (0620 theory / practical, all
+    years): bonds (any angle, 4-40 pt; longer straight lines only where they run through 2+ atoms / boxes), repeat-unit boxes
+    ('re' / 'qu' or 4 lines that ARE a rectangle - 'O=C-' drawn as 4 lines is not), atom words (non-metal formulae, 'n');
+    union of bonds touching atoms / boxes (4 pt); clusters merged along an equation row (only formulae / '+' / arrows between),
+    stacked molecules, one-letter names alone above ('P' 'Q' 'R' 'S'), side by side on one row; rejected: a sentence inside,
+    a one-line formula inside a sentence, structures in ruled table cells, molecules in a vessel (curves / frames > 60 pt);
+    beside an uncaptioned diagram on its row it JOINS that diagram (2020 FM 32 q8: 'F' methane molecules beside lattice 'E').
+    Ids '<q><part>_struct<n>' (own numbering: the other diagrams keep their ids). Blast over all 0620 QPs: 47 new pictures in
+    45 questions, contact sheet looked at one by one; 5 existing diagrams grew to their row.
+    Lessons: fitz.Rect '|=' makes a NEW rect (a merge loop that did 'a |= b; cand.remove(b)' lost both); a one-letter name
+    test took the bold 'X' of 'polymer X is shown' (now: alone on its line).
+384. extract._chem_nocap cached by id(doc): a freed document's id is reused by the next paper of the SAME process, so a local
+    run of many papers took 2023 MJ 31 / 2023 ON 32-33 / 2024 MJ 33 (captioned) for caption-less papers and gave them
+    'least reactive -> most reactive' box diagrams. -> keyed by (doc.name, page count). (The Action builds a session per
+    process too: the same risk there.)
+385. S3: answer dots of 2019-2024 chemistry papers in an unmapped font came out as '\b' + U+FFFD per dot (110 bank + 55 store
+    files, approved papers too): store text 't' and editable strings -> dots (one per glyph; widths unchanged), so the
+    bank view now also hides them as answer lines.
+KNOWN (budget rule, CHEM_PLAN 14): structures INSIDE ruled table cells (2021 ON 31-33 q5, 2021 FM 42 q5 compound tables): the
+    page view is right (vector), the editable table cells keep the letters - the editable table has no picture cells.
+Tool lessons: local run.py PNG re-encodes MS rasters (pixels identical) and re-writes a few 2025-2026 captioned SVGs
+    (run-to-run noise): restore them with git checkout before a push; never 'git clean' store/ (it deletes new figures).

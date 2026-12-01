@@ -802,3 +802,7 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   but clear (font, size, colour, angles, proportions), check previous batches too, make a plan, update docs. Analysis: 101 MS
   pictures (~70 structures), and ~90 question-side text-letter drawings lost from the editable copy. Plan = CHEM_PLAN 14.
 - 2026-12-01: Dhruv: question-side drawings = exact cuts of the print; redraw the 4 MS dot-and-cross diagrams; MS apparatus sketches stay as printed.
+- 2026-12-01 (structures chat 2, shared account): Dhruv: finish the structures plan, one round, approve, then C3b. Done: specs
+  (free layouts, dot-and-cross), question-side exact cuts (47), answer-dot glyphs, a cache bug that made phantom diagrams in
+  local multi-paper runs. Round 56 (24 items) published. Slow parts: S2 detector tuning (6 blasts: Rect '|=' bug, table / vessel /
+  label rules), and a 'git clean' of store/ that deleted new figures (one extra rebuild). Lesson written (383, tool lessons).

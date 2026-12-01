@@ -4,7 +4,36 @@
  "segments": [],
  "text": "",
  "marks": 18,
- "figures": [],
+ "figures": [
+  {
+   "caption": null,
+   "page": 12,
+   "bbox": [
+    180.4,
+    107.6,
+    341.4,
+    176.4
+   ],
+   "id": "0620_2022ON_43_q06a_struct1",
+   "alt": "",
+   "kind": "diagram",
+   "part": "(a)"
+  },
+  {
+   "caption": null,
+   "page": 13,
+   "bbox": [
+    214.9,
+    354.6,
+    380.6,
+    424.0
+   ],
+   "id": "0620_2022ON_43_q06b_struct2",
+   "alt": "",
+   "kind": "diagram",
+   "part": "(b)"
+  }
+ ],
  "review": {
   "reasons": [],
   "status": "auto"
@@ -243,9 +272,14 @@
      "text": "The equation can be represented as shown."
     },
     {
+     "type": "figure",
+     "id": "0620_2022ON_43_q06a_struct1",
+     "caption": null
+    },
+    {
      "type": "text",
-     "html": "C<i>l</i> H C<i>l</i> H H C C C<i>l</i> C C + H C<i>l</i> H H H H",
-     "text": "Cl H Cl H H C C Cl C C + H Cl H H H H"
+     "html": "+ H C<i>l</i>",
+     "text": "+ H Cl"
     }
    ]
   },
@@ -479,9 +513,9 @@
      "text": "Part of a synthetic polymer is shown."
     },
     {
-     "type": "text",
-     "html": "C<sub>2</sub>H<sub>5</sub> H C<sub>2</sub>H<sub>5</sub> H C C C C H H H H",
-     "text": "C2H5 H C2H5 H C C C C H H H H"
+     "type": "figure",
+     "id": "0620_2022ON_43_q06b_struct2",
+     "caption": null
     }
    ]
   },
