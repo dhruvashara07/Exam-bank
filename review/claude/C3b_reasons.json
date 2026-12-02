@@ -83,10 +83,11 @@
 "part": "",
 "blocking": false,
 "rid": "63a032946a",
-"status": "fixed",
+"status": "not fixed",
 "note": "numbered statements are question text, the crop is the table only",
 "pattern": 395,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018FM_22_q23",
@@ -95,10 +96,11 @@
 "part": "",
 "blocking": false,
 "rid": "3637497d69",
-"status": "fixed",
+"status": "not fixed",
 "note": "numbered statements are question text, the crop is the table only",
 "pattern": 395,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018FM_22_q40",
@@ -110,7 +112,8 @@
 "status": "known",
 "note": "left continuation bond of the polymer drawn short (crop edge)",
 "pattern": 396,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018FM_32_q03",
@@ -122,7 +125,8 @@
 "status": "passed",
 "note": "crop matches the print (labels / apparatus whole), looked at on the page",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018FM_32_q07",
@@ -134,7 +138,8 @@
 "status": "passed",
 "note": "redrawn piece = page (1-2% extra = answer dots re-flowed)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018FM_42_q02",
@@ -146,7 +151,8 @@
 "status": "passed",
 "note": "redrawn piece = page (1-2% extra = answer dots re-flowed)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018FM_42_q05",
@@ -158,7 +164,32 @@
 "status": "passed",
 "note": "crop matches the print (labels / apparatus whole), looked at on the page",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
+},
+{
+"qid": "0620_2018FM_42_q05",
+"check": "checks.figure",
+"detail": "0620_2018FM_42_q05d_struct2: crop cut: ink crosses the top/bottom edge",
+"part": "",
+"blocking": false,
+"rid": "d1a990945f",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
+},
+{
+"qid": "0620_2018FM_42_q05",
+"check": "fig_overlap",
+"detail": "struct1 / struct2",
+"part": "",
+"blocking": false,
+"rid": "79f5996c13",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "0620_2018FM_52_q03",
@@ -170,7 +201,8 @@
 "status": "passed",
 "note": "inner tables / summary tables match the print side by side",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018FM_62_q02",
@@ -182,7 +214,8 @@
 "status": "passed",
 "note": "crop matches the print (labels / apparatus whole), looked at on the page",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "0620_2018FM_62_q02",
@@ -194,7 +227,8 @@
 "status": "passed",
 "note": "crop matches the print (labels / apparatus whole), looked at on the page",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018FM_62_q02",
@@ -206,7 +240,8 @@
 "status": "passed",
 "note": "rows 2(i)(i), 2(i)(ii) follow the MS print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018FM_62_q04",
@@ -218,7 +253,8 @@
 "status": "passed",
 "note": "inner tables / summary tables match the print side by side",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018MJ_11_q04",
@@ -230,7 +266,8 @@
 "status": "passed",
 "note": "text is there: missing counts are answer-dot runs glued to words, stacked nuclide numbers (235/92 U), labels inside figures",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018MJ_31_q05",
@@ -242,7 +279,8 @@
 "status": "passed",
 "note": "text is there: missing counts are answer-dot runs glued to words, stacked nuclide numbers (235/92 U), labels inside figures",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018MJ_31_q06",
@@ -254,7 +292,8 @@
 "status": "passed",
 "note": "text is there: missing counts are answer-dot runs glued to words, stacked nuclide numbers (235/92 U), labels inside figures",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018MJ_33_q03",
@@ -266,7 +305,8 @@
 "status": "passed",
 "note": "crop matches the print (labels / apparatus whole), looked at on the page",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018MJ_33_q04",
@@ -278,7 +318,8 @@
 "status": "passed",
 "note": "text is there: missing counts are answer-dot runs glued to words, stacked nuclide numbers (235/92 U), labels inside figures",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018MJ_33_q05",
@@ -290,7 +331,8 @@
 "status": "passed",
 "note": "crop matches the print (labels / apparatus whole), looked at on the page",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018MJ_33_q06",
@@ -302,7 +344,8 @@
 "status": "passed",
 "note": "text is there: missing counts are answer-dot runs glued to words, stacked nuclide numbers (235/92 U), labels inside figures",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018MJ_41_q03",
@@ -314,7 +357,8 @@
 "status": "passed",
 "note": "inner tables / summary tables match the print side by side",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018MJ_41_q06",
@@ -326,7 +370,20 @@
 "status": "known",
 "note": "6(g) drawing-task row split: grey box missing, white box cut",
 "pattern": 396,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
+},
+{
+"qid": "0620_2018MJ_41_q06",
+"check": "checks.figure",
+"detail": "0620_2018MJ_41_q06g_struct2: crop cut: ink crosses the left/bottom edge",
+"part": "",
+"blocking": false,
+"rid": "31e4b16e14",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "0620_2018MJ_42_q03",
@@ -338,7 +395,8 @@
 "status": "passed",
 "note": "inner tables / summary tables match the print side by side",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018MJ_42_q05",
@@ -350,7 +408,8 @@
 "status": "known",
 "note": "long label 'equilibrium mixture of hydrogen, ...' cut at the right",
 "pattern": 396,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018MJ_42_q06",
@@ -362,7 +421,8 @@
 "status": "passed",
 "note": "inner tables / summary tables match the print side by side",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018MJ_42_q07",
@@ -371,10 +431,11 @@
 "part": "7(c)(ii)",
 "blocking": false,
 "rid": "9c167f6460",
-"status": "fixed",
+"status": "verified",
 "note": "every MS structure picture redrawn from a spec (rule 389); split 2018 MJ 42 / 2019 MJ 42 pieces covered by one spec ('cover')",
 "pattern": 390,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018MJ_42_q07",
@@ -383,10 +444,11 @@
 "part": "7(c)(iii)",
 "blocking": false,
 "rid": "a3406f918a",
-"status": "fixed",
+"status": "verified",
 "note": "every MS structure picture redrawn from a spec (rule 389); split 2018 MJ 42 / 2019 MJ 42 pieces covered by one spec ('cover')",
 "pattern": 390,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "0620_2018MJ_42_q07",
@@ -395,10 +457,11 @@
 "part": "7(d)(ii)",
 "blocking": false,
 "rid": "df6026dc8f",
-"status": "fixed",
+"status": "verified",
 "note": "every MS structure picture redrawn from a spec (rule 389); split 2018 MJ 42 / 2019 MJ 42 pieces covered by one spec ('cover')",
 "pattern": 390,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018MJ_42_q07",
@@ -410,7 +473,8 @@
 "status": "passed",
 "note": "inner tables / summary tables match the print side by side",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018MJ_43_q04",
@@ -419,10 +483,11 @@
 "part": "4(e)(i)",
 "blocking": false,
 "rid": "0b23eccb13",
-"status": "fixed",
+"status": "verified",
 "note": "every MS structure picture redrawn from a spec (rule 389); split 2018 MJ 42 / 2019 MJ 42 pieces covered by one spec ('cover')",
 "pattern": 390,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018MJ_43_q06",
@@ -431,10 +496,11 @@
 "part": "6(a)(ii)",
 "blocking": true,
 "rid": "f45b5bdde1",
-"status": "fixed",
+"status": "verified",
 "note": "answer line '...mol [2]' of 6(a)(i) went to 6(a)(ii): marks now 2 / 1",
 "pattern": 394,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "0620_2018MJ_43_q06",
@@ -446,7 +512,8 @@
 "status": "passed",
 "note": "text is there: missing counts are answer-dot runs glued to words, stacked nuclide numbers (235/92 U), labels inside figures",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018ON_21_q40",
@@ -458,7 +525,8 @@
 "status": "known",
 "note": "left continuation bond of the polymer drawn short (crop edge)",
 "pattern": 396,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018ON_22_q40",
@@ -470,7 +538,8 @@
 "status": "known",
 "note": "left continuation bond of the polymer drawn short (crop edge)",
 "pattern": 396,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018ON_22_q40",
@@ -482,7 +551,8 @@
 "status": "known",
 "note": "left continuation bond of the polymer drawn short (crop edge)",
 "pattern": 396,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018ON_23_q09",
@@ -494,7 +564,8 @@
 "status": "passed",
 "note": "text is there: missing counts are answer-dot runs glued to words, stacked nuclide numbers (235/92 U), labels inside figures",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018ON_23_q40",
@@ -506,7 +577,8 @@
 "status": "known",
 "note": "left continuation bond of the polymer drawn short (crop edge)",
 "pattern": 396,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018ON_31_q08",
@@ -518,7 +590,8 @@
 "status": "passed",
 "note": "crop matches the print (labels / apparatus whole), looked at on the page",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018ON_41_q04",
@@ -530,7 +603,8 @@
 "status": "passed",
 "note": "Marks column as printed (max 6 methods / M-points over one mark); compared side by side",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018ON_41_q06",
@@ -539,10 +613,11 @@
 "part": "6(b)(ii)",
 "blocking": false,
 "rid": "6b8a5349e8",
-"status": "fixed",
+"status": "verified",
 "note": "every MS structure picture redrawn from a spec (rule 389); split 2018 MJ 42 / 2019 MJ 42 pieces covered by one spec ('cover')",
 "pattern": 390,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018ON_41_q06",
@@ -551,10 +626,11 @@
 "part": "6(d)(ii)",
 "blocking": false,
 "rid": "4b202bc0c3",
-"status": "fixed",
+"status": "verified",
 "note": "every MS structure picture redrawn from a spec (rule 389); split 2018 MJ 42 / 2019 MJ 42 pieces covered by one spec ('cover')",
 "pattern": 390,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018ON_41_q06",
@@ -563,10 +639,11 @@
 "part": "6(e)",
 "blocking": false,
 "rid": "c2a2e8925c",
-"status": "fixed",
+"status": "verified",
 "note": "every MS structure picture redrawn from a spec (rule 389); split 2018 MJ 42 / 2019 MJ 42 pieces covered by one spec ('cover')",
 "pattern": 390,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018ON_42_q02",
@@ -578,7 +655,8 @@
 "status": "passed",
 "note": "crop matches the print (labels / apparatus whole), looked at on the page",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018ON_42_q02",
@@ -587,10 +665,11 @@
 "part": "",
 "blocking": false,
 "rid": "71d902d80d",
-"status": "fixed",
+"status": "verified",
 "note": "QP [2] repeated on 2(b)(ii) though the MS prints it on 2(b)(i): now once",
 "pattern": 393,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "0620_2018ON_42_q04",
@@ -602,7 +681,8 @@
 "status": "passed",
 "note": "crop matches the print (labels / apparatus whole), looked at on the page",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018ON_43_q02",
@@ -614,7 +694,8 @@
 "status": "passed",
 "note": "inner tables / summary tables match the print side by side",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018ON_43_q03",
@@ -626,7 +707,8 @@
 "status": "passed",
 "note": "inner tables / summary tables match the print side by side",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018ON_43_q04",
@@ -635,10 +717,11 @@
 "part": "4(b)",
 "blocking": false,
 "rid": "bca3ce8ae8",
-"status": "fixed",
+"status": "verified",
 "note": "notes under the SUMMARY table went left out of the cell (lead shift of the indented table)",
 "pattern": 392,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018ON_43_q05",
@@ -647,10 +730,11 @@
 "part": "",
 "blocking": false,
 "rid": "eb756576df",
-"status": "fixed",
+"status": "verified",
 "note": "label 'lumps of calcium carbonate' / bottom row of boxes now inside the crop",
 "pattern": 391,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "0620_2018ON_43_q05",
@@ -659,10 +743,23 @@
 "part": "",
 "blocking": false,
 "rid": "7785b5d083",
-"status": "fixed",
+"status": "verified",
 "note": "label 'lumps of calcium carbonate' / bottom row of boxes now inside the crop",
 "pattern": 391,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
+},
+{
+"qid": "0620_2018ON_43_q05",
+"check": "fig_text",
+"detail": "diagram1: lumps of calcium carbonate dilute hydroc",
+"part": "",
+"blocking": false,
+"rid": "c6a5242f0b",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "0620_2018ON_43_q06",
@@ -674,7 +771,8 @@
 "status": "known",
 "note": "struct4 holds D and E, struct5 E again (duplicate)",
 "pattern": 396,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018ON_43_q06",
@@ -686,7 +784,8 @@
 "status": "passed",
 "note": "inner tables / summary tables match the print side by side",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018ON_61_q01",
@@ -698,7 +797,8 @@
 "status": "passed",
 "note": "crop matches the print (labels / apparatus whole), looked at on the page",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018ON_61_q02",
@@ -710,7 +810,8 @@
 "status": "known",
 "note": "label 'lumps of magnesium carbonate' cut at the right",
 "pattern": 396,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018ON_61_q04",
@@ -722,7 +823,8 @@
 "status": "passed",
 "note": "Marks column as printed (max 6 methods / M-points over one mark); compared side by side",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2018ON_63_q04",
@@ -734,7 +836,8 @@
 "status": "passed",
 "note": "Marks column as printed (max 6 methods / M-points over one mark); compared side by side",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2019FM_32_q07",
@@ -743,10 +846,11 @@
 "part": "",
 "blocking": false,
 "rid": "1387c0adec",
-"status": "fixed",
+"status": "not fixed",
 "note": "label 'lumps of calcium carbonate' / bottom row of boxes now inside the crop",
 "pattern": 391,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2019FM_32_q07",
@@ -755,10 +859,11 @@
 "part": "",
 "blocking": false,
 "rid": "54c820b59c",
-"status": "fixed",
+"status": "verified",
 "note": "label 'lumps of calcium carbonate' / bottom row of boxes now inside the crop",
 "pattern": 391,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "0620_2019FM_32_q07",
@@ -770,7 +875,8 @@
 "status": "passed",
 "note": "crop matches the print (labels / apparatus whole), looked at on the page",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2019FM_42_q02",
@@ -782,7 +888,8 @@
 "status": "passed",
 "note": "text is there: missing counts are answer-dot runs glued to words, stacked nuclide numbers (235/92 U), labels inside figures",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2019FM_42_q02",
@@ -794,7 +901,8 @@
 "status": "passed",
 "note": "inner tables / summary tables match the print side by side",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2019FM_42_q03",
@@ -803,10 +911,11 @@
 "part": "3(f)(iii)",
 "blocking": false,
 "rid": "dcceaec3b5",
-"status": "fixed",
+"status": "verified",
 "note": "every MS structure picture redrawn from a spec (rule 389); split 2018 MJ 42 / 2019 MJ 42 pieces covered by one spec ('cover')",
 "pattern": 390,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2019FM_42_q03",
@@ -815,10 +924,11 @@
 "part": "3(f)(iv)",
 "blocking": false,
 "rid": "e921d0d350",
-"status": "fixed",
+"status": "verified",
 "note": "every MS structure picture redrawn from a spec (rule 389); split 2018 MJ 42 / 2019 MJ 42 pieces covered by one spec ('cover')",
 "pattern": 390,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2019FM_42_q04",
@@ -827,10 +937,11 @@
 "part": "4(d)(ii)",
 "blocking": false,
 "rid": "124bd0ae46",
-"status": "fixed",
+"status": "verified",
 "note": "every MS structure picture redrawn from a spec (rule 389); split 2018 MJ 42 / 2019 MJ 42 pieces covered by one spec ('cover')",
 "pattern": 390,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2019FM_42_q04",
@@ -842,7 +953,8 @@
 "status": "passed",
 "note": "inner tables / summary tables match the print side by side",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2019FM_62_q02",
@@ -854,7 +966,8 @@
 "status": "passed",
 "note": "crop matches the print (labels / apparatus whole), looked at on the page",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2019FM_62_q02",
@@ -866,7 +979,8 @@
 "status": "passed",
 "note": "crop matches the print (labels / apparatus whole), looked at on the page",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2019FM_62_q02",
@@ -878,7 +992,8 @@
 "status": "passed",
 "note": "crop matches the print (labels / apparatus whole), looked at on the page",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2019FM_62_q02",
@@ -890,7 +1005,8 @@
 "status": "passed",
 "note": "crop matches the print (labels / apparatus whole), looked at on the page",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2019MJ_12_q13",
@@ -902,7 +1018,8 @@
 "status": "passed",
 "note": "crop matches the print (labels / apparatus whole), looked at on the page",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2019MJ_22_q10",
@@ -914,7 +1031,8 @@
 "status": "passed",
 "note": "crop matches the print (labels / apparatus whole), looked at on the page",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2019MJ_22_q10",
@@ -926,7 +1044,8 @@
 "status": "passed",
 "note": "text is there: missing counts are answer-dot runs glued to words, stacked nuclide numbers (235/92 U), labels inside figures",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2019MJ_23_q39",
@@ -938,7 +1057,8 @@
 "status": "passed",
 "note": "crop matches the print (labels / apparatus whole), looked at on the page",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2019MJ_31_q05",
@@ -947,10 +1067,11 @@
 "part": "5(a)(ii)",
 "blocking": false,
 "rid": "4d533ec510",
-"status": "fixed",
+"status": "verified",
 "note": "every MS structure picture redrawn from a spec (rule 389); split 2018 MJ 42 / 2019 MJ 42 pieces covered by one spec ('cover')",
 "pattern": 390,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2019MJ_32_q05",
@@ -959,10 +1080,11 @@
 "part": "5(a)",
 "blocking": false,
 "rid": "4ac40fc57d",
-"status": "fixed",
+"status": "verified",
 "note": "every MS structure picture redrawn from a spec (rule 389); split 2018 MJ 42 / 2019 MJ 42 pieces covered by one spec ('cover')",
 "pattern": 390,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2019MJ_33_q05",
@@ -971,10 +1093,11 @@
 "part": "5(d)(iii)",
 "blocking": false,
 "rid": "e0d6852e59",
-"status": "fixed",
+"status": "verified",
 "note": "every MS structure picture redrawn from a spec (rule 389); split 2018 MJ 42 / 2019 MJ 42 pieces covered by one spec ('cover')",
 "pattern": 390,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2019MJ_41_q01",
@@ -986,7 +1109,8 @@
 "status": "passed",
 "note": "text is there: missing counts are answer-dot runs glued to words, stacked nuclide numbers (235/92 U), labels inside figures",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2019MJ_41_q05",
@@ -995,10 +1119,11 @@
 "part": "5(f)(i)",
 "blocking": false,
 "rid": "8acb9dcf79",
-"status": "fixed",
+"status": "verified",
 "note": "every MS structure picture redrawn from a spec (rule 389); split 2018 MJ 42 / 2019 MJ 42 pieces covered by one spec ('cover')",
 "pattern": 390,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2019MJ_42_q02",
@@ -1010,7 +1135,8 @@
 "status": "passed",
 "note": "text is there: missing counts are answer-dot runs glued to words, stacked nuclide numbers (235/92 U), labels inside figures",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2019MJ_42_q04",
@@ -1019,10 +1145,11 @@
 "part": "4(c)(ii)",
 "blocking": false,
 "rid": "9c6e5d6f92",
-"status": "fixed",
+"status": "verified",
 "note": "every MS structure picture redrawn from a spec (rule 389); split 2018 MJ 42 / 2019 MJ 42 pieces covered by one spec ('cover')",
 "pattern": 390,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2019MJ_42_q04",
@@ -1031,10 +1158,11 @@
 "part": "4(d)(iii)",
 "blocking": false,
 "rid": "20ebc4db45",
-"status": "fixed",
+"status": "verified",
 "note": "every MS structure picture redrawn from a spec (rule 389); split 2018 MJ 42 / 2019 MJ 42 pieces covered by one spec ('cover')",
 "pattern": 390,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2019MJ_42_q04",
@@ -1046,7 +1174,8 @@
 "status": "passed",
 "note": "inner tables / summary tables match the print side by side",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2019MJ_43_q01",
@@ -1058,7 +1187,8 @@
 "status": "passed",
 "note": "inner tables / summary tables match the print side by side",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2019MJ_43_q02",
@@ -1070,7 +1200,8 @@
 "status": "passed",
 "note": "crop matches the print (labels / apparatus whole), looked at on the page",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2019MJ_43_q05",
@@ -1079,10 +1210,11 @@
 "part": "5(a)(ii)",
 "blocking": false,
 "rid": "b2dacb5b52",
-"status": "fixed",
+"status": "verified",
 "note": "every MS structure picture redrawn from a spec (rule 389); split 2018 MJ 42 / 2019 MJ 42 pieces covered by one spec ('cover')",
 "pattern": 390,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2019MJ_43_q06",
@@ -1091,10 +1223,11 @@
 "part": "6(b)",
 "blocking": false,
 "rid": "ed419fe853",
-"status": "fixed",
+"status": "verified",
 "note": "every MS structure picture redrawn from a spec (rule 389); split 2018 MJ 42 / 2019 MJ 42 pieces covered by one spec ('cover')",
 "pattern": 390,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2019MJ_43_q06",
@@ -1103,10 +1236,11 @@
 "part": "6(c)(ii)",
 "blocking": false,
 "rid": "89c1a25716",
-"status": "fixed",
+"status": "verified",
 "note": "every MS structure picture redrawn from a spec (rule 389); split 2018 MJ 42 / 2019 MJ 42 pieces covered by one spec ('cover')",
 "pattern": 390,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2019MJ_43_q06",
@@ -1115,10 +1249,11 @@
 "part": "6(d)",
 "blocking": false,
 "rid": "637a0cccfc",
-"status": "fixed",
+"status": "verified",
 "note": "every MS structure picture redrawn from a spec (rule 389); split 2018 MJ 42 / 2019 MJ 42 pieces covered by one spec ('cover')",
 "pattern": 390,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2019MJ_51_q01",
@@ -1130,7 +1265,8 @@
 "status": "passed",
 "note": "inner tables / summary tables match the print side by side",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2019MJ_52_q03",
@@ -1142,7 +1278,8 @@
 "status": "known",
 "note": "merged table cells (M1 / M2 spanning columns) drawn split; all words there",
 "pattern": 396,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2019MJ_61_q02",
@@ -1154,7 +1291,8 @@
 "status": "passed",
 "note": "crop matches the print (labels / apparatus whole), looked at on the page",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2019MJ_62_q04",
@@ -1166,7 +1304,8 @@
 "status": "known",
 "note": "merged table cells (M1 / M2 spanning columns) drawn split; all words there",
 "pattern": 396,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 }
 ]
 }
