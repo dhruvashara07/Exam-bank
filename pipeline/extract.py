@@ -244,10 +244,10 @@ def raw_segments(doc, bnds):
             continue
         # a lone mark '[1]' of the part above printed level with the top of this label: cut below it
         mk = [l for l in visible_lines(doc[p], *bounds[p]) if (MARK.fullmatch(l['text'].strip()) and l['x0'] > 400
-              or (_maths_page(doc[p]) and l['x0'] > 300 and re.search(r'\[\s*\d{1,2}\s*\]$', l['text'].strip())))
+              or ((_maths_page(doc[p]) or chem_doc(doc)) and l['x0'] > 300 and re.search(r'\[\s*\d{1,2}\s*\]$', l['text'].strip())))
               and b['y'] - 20 < l['y0'] < b['y'] - 1 and l['y1'] > b['y'] - 6]
         #   maths: a whole answer line 'B ( ...... , ...... ) [2]' printed level with the next label's top (2018 MJ 32/33:
-        #   its mark went to the part below; M3 reasons, pattern 245)
+        #   its mark went to the part below; M3 reasons, pattern 245; chemistry '...... mol [2]' over '(ii)', 2018 MJ 43 6(a), 394)
         if mk:
             from layout import dark_mask
             m = dark_mask(doc[p]); Z = ZOOM
@@ -388,7 +388,7 @@ def _label_like(t, tb, box, text):
         return True
     if re.fullmatch(r'\d{1,2}', s) and tb.x0 < 62:
         return False                                 # the question number at the margin (2014 MJ 11 q12, round 29)
-    if _sentence(t, text):
+    if _sentence(t, text, box):
         return False                                 # a piece of a sentence ('Sketch the model for', round 27)
     if not (len(s) <= 22 or (len(s) <= 40 and not s.endswith('.') and tb.intersects(box + (-4, -2, 4, 2)))
             or re.fullmatch(r'(Diagram|Pattern|Shape|Figure)\s*\d+(\s+(Diagram|Pattern|Shape|Figure)\s*\d+)*', s)):
@@ -396,10 +396,23 @@ def _label_like(t, tb, box, text):
     return True
 
 
-def _sentence(t, text):
+_CHEM_LBL = [False]
+
+
+def _sentence(t, text, box=None):
     """True when the words on t's baseline read as a sentence (all pieces of that baseline together > 26 characters
     with at least 4 words, or ending with a full stop after a word), not as labels."""
     same = [o for o in text if abs(o['y0'] - t['y0']) < 2]
+    if _CHEM_LBL[0] and box is not None and not box.contains(fitz.Rect(t['x0'], t['y0'], t['x1'], t['y1'])):   # chemistry: labels LEFT and RIGHT of a drawing on one baseline ('dilute nitric acid' ...
+        same.sort(key=lambda o: o['x0'])                     # 'lumps of magnesium carbonate', 2018 ON 61 q2) are two labels,
+        i_ = next(k for k, o in enumerate(same) if o is t) if any(o is t for o in same) else None   # not a sentence (391):
+        if i_ is not None:                                   # only the run of pieces around t with gaps < 40 pt
+            lo, hi = i_, i_
+            while lo > 0 and same[lo]['x0'] - same[lo - 1]['x1'] < 40:
+                lo -= 1
+            while hi < len(same) - 1 and same[hi + 1]['x0'] - same[hi]['x1'] < 40:
+                hi += 1
+            same = same[lo:hi + 1]
     whole = ' '.join(o['text'].strip() for o in sorted(same, key=lambda o: o['x0']))
     words = re.findall(r'[A-Za-z]{2,}', whole)
     if re.fullmatch(r'((Diagram|Pattern|Shape|Figure|Row|Column)\s*\d+\W*\s*)+', whole.strip()):
@@ -705,6 +718,7 @@ def diagrams(doc, seg, lines, captioned):
     """Maths: drawings with no caption (a triangle 'NOT TO SCALE', axes, a grid to draw on, a stem-and-leaf box ...) inside
     a segment -> figure crops {'caption': None, 'page', 'bbox'}. Not figures: answer lines and dots, fraction bars and
     root signs inside a text line, ruled tables of text (kept as text + rules, store decision 4), the page furniture."""
+    _CHEM_LBL[0] = chem_doc(doc)
     page = doc[seg['page']]
     top, bottom = page_bounds(page)
     y0s, y1s = max(seg['y0'], top), min(seg['y1'], bottom)

@@ -1386,3 +1386,41 @@ Tool lessons: local run.py PNG re-encodes MS rasters (pixels identical) and re-w
     pieces - rasters + vectors + text letters - and need one spec covering the pieces).
 KNOWN: 2005 MJ paper 1 (MCQ, old numbering '01') is treated as caption-less: duplicate 'diagram1' crops beside figA in some
     questions (extract nocap test uses str(pv)[0]); left as approved (no change).
+
+
+## Chemistry C3b (2018-FM 2018-MJ 2018-ON 2019-FM 2019-MJ, 66 papers, 2026-12-03, shared account)
+390. MS structures printed in PIECES (2018 MJ 42 7(c)(ii) / 7(d)(ii): vector cuts + 8 pt letter strips; 2019 MJ 42 4(c)(ii):
+    only the H-C-H column is a picture, the rest bond LINES with the letters lost) were laid out piece by piece (letters on top
+    of each other, 'V OR' re-flowed). -> spec key 'cover': [dx0, dy0, dx1, dy1] (pt, from the spec'd picture's corner) = the whole
+    printed structure: every other picture / text / glyph / line inside it goes, the drawing takes the box. Labels printed WITH
+    side-by-side structures ('T' 'V' 'OR') are drawn in the spec (bold shapes), else the re-wrap pulls them together. All 30 C3b MS
+    pictures are now specs (28 structures + 2 pieces; 0 apparatus). Also: two STACKED redraws that both shrink left an empty band
+    (the row took only the larger shrink while the rules moved by both): stacked redraws now add up (6 approved questions
+    corrected: 2019 ON 41 q5, 2020 MJ 43 q8, 2020 ON 42 q4, 2021 FM 42 q5, 2023 MJ 41 q7, 2024 ON 43 q6). 2020 MJ 43 8(a)(ii): a
+    stray grey box of the print beside the redraw -> 'cover' on its spec. Blast (ms_rebuild over every 0620 MS with a PDF): only
+    these questions changed.
+391. Labels LEFT and RIGHT of an apparatus on ONE baseline ('lumps of calcium carbonate' ... 'dilute hydrochloric acid', 2018
+    ON 43 q5) read as one sentence (> 26 characters, 4 words) and were cut off the crop (also approved 2022 ON 43 3(c) had lost
+    'negative electrode'). -> extract._sentence (chemistry, only for a label sticking out of the drawing's box): the run of
+    pieces around it with gaps < 40 pt. And store.fit_crop (chemistry): a short vertical box side (4-60 pt, an EMPTY rect -
+    intersects() never fires) crossing the crop's bottom edge pulls the crop down (2019 FM 32 7(d) last row of boxes). fig_blast
+    over all 638 0620 QPs (old vs new, old run twice = stable): 16 changes, all labels / borders taken in, looked at on the page;
+    approved papers changed: 2005 MJ 05 q2 (table bottom border), 2020 MJ 31 q7, 2020 MJ 63 q1, 2021 FM 32 q5, 2022 MJ 62 q2,
+    2022 ON 32 q4, 2022 ON 43 q3 (rebuilt in pass 2, re-shown). (2010 ON 31 q3 gains its missing diagram - not built yet.)
+392. 2018 ON 43 4(b): text under a SUMMARY table (an indented inner table) went LEFT out of the cell: the notes used the band's
+    left edge AFTER the lead-space shift of the table. -> ms_layout (chemistry): notes use the edge before the shift. MS blast: 1.
+393. 2018 ON 42 2(b)(ii) showed a '2' the MS does not print: QP '(i) ... (ii) ... [2]', MS prints the 2 on 2(b)(i) - rule 320
+    (QP mark into an empty Marks cell) added it again. -> not when a sibling part with QP marks 0 carries MS marks >= it. MS blast: 1.
+394. 2018 MJ 43 6(a)(i)'s answer line '.......... mol [2]' (bottom overlapping the '(ii)' line) went to 6(a)(ii): marks 0 / 3
+    instead of 2 / 1. -> extract cut rule for a whole answer line ending '[n]' level with the next label (maths 245) now also
+    for chemistry. Part blast over all 638 0620 QPs (marks + segments, old vs new): only this question changed.
+395. Numbered statements over an MCQ table ('1' and 'In Group I, ...' are SEPARATE text lines; 2018 FM 12 q20, 2018 FM 22 q23)
+    stayed in the picture, cut at the crop edge, the rest of each sentence as text. -> store._chem_trim_prose skips a lone digit
+    line and counts the statement after it (2 words inside the box suffice). Blast (every 0620 figure box): 3 changes incl.
+    approved 2015 MJ 11 q1 (statements 1-4 now text, as Dhruv's round 41 rule) - never the '1' '2' numbers over structures.
+396. KNOWN (C3b, budget rule: single questions): 2019 MJ 52 q3 / 62 q4 merged MS table cells drawn split (words all there);
+    polymer MCQ figures 2018 FM 22 q40, 2018 ON 21-23 q40: left continuation bond short; 2018 ON 61 q2 label 'lumps of magnesium
+    carbonate' cut (ONE text line object with the left label, not split by 391); 2018 MJ 42 q5 long label cut; 2018 MJ 41 6(g)
+    drawing-task row split (grey box missing); 2018 ON 43 q6 struct4 (D+E) and struct5 (E) overlap; question-side text-letter
+    structures not cut (383 missed): 2018 ON 33 4(a), 2019 MJ 43 6(a)/6(b), 2018 ON 23 q12 - page view right, the editable copy
+    keeps the letters.

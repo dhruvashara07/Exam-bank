@@ -780,6 +780,9 @@ def fit_crop(pg, b, max_grow=50.0, maths=False, chem=False):
         if cut_edges(pg, b) or slant_:
             for d in GD_():
                 r = d['rect']
+                if chem and r.width < 0.5 and 4 <= r.height <= 60 and r.y0 < b0.y1 - 1 < r.y1 and b0.x0 < r.x0 < b0.x1:   # a straight line has an EMPTY box: intersects() is never true
+                    r = fitz.Rect(r.x0 - 0.3, r.y0 - 0.3, r.x1 + 0.3, r.y1 + 0.3)   # (short box sides under the crop, 2019 FM 32 q7(d), 391;
+                    #   never long table rules: 2005 MJ 05 tables grew)
                 if r.width > 0.9 * pg.rect.width or not r.intersects(b) or b.contains(r):
                     continue
                 if maths and not (r + (-0.5, -0.5, 0.5, 0.5)).intersects(b0) and (r.width < 1.5 or r.height < 1.5):
@@ -1178,13 +1181,17 @@ def _chem_trim_prose(pg, b):
         r = fitz.Rect(w[:4]) * m
         if b.contains(fitz.Point((r.x0 + r.x1) / 2, (r.y0 + r.y1) / 2)):
             lines.setdefault((w[5], w[6]), []).append((r, w[4]))
-    cut = None
+    cut, num_ = None, False
     for ws in sorted(lines.values(), key=lambda v: v[0][0].y0):
         y0, y1 = min(r.y0 for r, _ in ws), max(r.y1 for r, _ in ws)
         if y1 > top - 1:
             break
-        if sum(1 for _, t in ws if re.fullmatch(r'[a-z]{2,}[.,;:?]?', t)) >= 3:
-            cut = y1 + 1
+        if all(re.fullmatch(r'\d', t) for _, t in ws):
+            num_ = True
+            continue                              # the statement NUMBER is its own text line ('1' | 'In Group I, ...', 2018 FM 12 q20)
+        if sum(1 for _, t in ws if re.fullmatch(r'[a-z]{2,}[.,;:?]?', t)) >= (2 if num_ else 3):
+            cut = y1 + 1                          # (a numbered statement: 2 words do, the rest of it lies outside the box;
+            num_ = False                          #  never the '1' '2' numbers over drawn structures)
         elif cut is None:
             break                                 # a label above the drawing (not a sentence): keep the box as it is
     if cut is not None and cut < top:

@@ -1702,7 +1702,8 @@ def _cell_layout(u, h, e1, e2, L, M, has_marks, outer, rr, cov=(), force=None, g
                         v['text'].append(n)
                 tb = max([MP._bbox(l['d'])[3] for l in v['lines'][-len(lines_):] if MP._bbox(l['d'])] + [oy]) if lines_ else oy
                 for t in TT_out:                      # notes keep their place above/below the table, left-aligned
-                    n = dict(t); n['x'] = round(L + 5 + (t['x'] - e1b), 2)
+                    n = dict(t); n['x'] = round(L + 5 + (t['x'] - (e1b0 if getattr(MP, 'CHEM', False) else e1b)), 2)   # (chemistry: never
+                    #   the lead shift of an indented table - 2018 ON 43 4(b) notes went left out of the cell, 392)
                     n['y'] = round(cum + (t['y'] - b0) if t['y'] < tab_y0 else tb + (t['y'] - tab_y1), 2)
                     v['text'].append(n)
                 g_open(i, cum, b0)
@@ -2055,6 +2056,28 @@ def _chem_redraw(u, store):
             u['text'].append({'t': t_, 'x': round(x_, 2), 'y': round(base_ + dy_, 2), 'w': round(w_, 2), 's': sz_, 'f': 'sans'})
             x_ += w_
         u['images'] = [i for i in u['images'] if i is not im]
+    for im in [i for i in u['images'] if 'cover' in (_CHEM_SPECS.get(key0 + i.get('file', '')) or {})]:
+        # a structure printed in PIECES (2018 MJ 42 q7, 2019 MJ 42 4(c)(ii): vector cuts + letter strips + text letters + bond
+        # lines - ERROR_PATTERNS 389/390): 'cover' [dx0, dy0, dx1, dy1] (pt, from this picture's corner) is the whole printed
+        # structure; every other piece inside it goes, the drawing takes the whole box
+        c0, c1, c2, c3 = _CHEM_SPECS[key0 + im['file']]['cover']
+        X0, Y0, X1, Y1 = im['x'] + c0, im['y'] + c1, im['x'] + c2, im['y'] + c3
+        def inside(a, b, c, d, t=1.5):
+            return a >= X0 - t and c <= X1 + t and b >= Y0 - t and d <= Y1 + t
+        u['images'] = [i for i in u['images'] if i is im or not inside(i['x'], i['y'], i['x'] + i['w'], i['y'] + i['h'])]
+        u['text'] = [t for t in u['text'] if not inside(t['x'], t['y'] - 0.75 * t.get('s', 11), t['x'] + t.get('w', 0), t['y'])]
+        if u.get('glyphs'):
+            u['glyphs'] = [g for g in u['glyphs'] if not ('w' in g and inside(g['x'], g['y'], g['x'] + g['w'], g['y'] + g.get('h', 0)))]
+        keep = []
+        for ln in u.get('lines') or []:
+            nums = [float(v) for v in re.findall(r'-?\d+(?:\.\d+)?', ln.get('d', ''))]
+            if nums and inside(min(nums[0::2]), min(nums[1::2]), max(nums[0::2]), max(nums[1::2])):
+                continue
+            keep.append(ln)
+        if 'lines' in u:
+            u['lines'] = keep
+        im.update(x=round(X0, 2), y=round(Y0, 2), w=round(X1 - X0, 2), h=round(Y1 - Y0, 2))
+    bands = []
     for im in sorted([i for i in u['images'] if key0 + i.get('file', '') in _CHEM_SPECS], key=lambda i: -i['x']):
         sp = _CHEM_SPECS[key0 + im['file']]
         svg, w, h = chem_draw.draw(sp)
@@ -2088,7 +2111,11 @@ def _chem_redraw(u, store):
             for ln in u.get('lines') or []:
                 if 'd' in ln:
                     ln['d'] = move_pts(ln['d'], oy1 - 1, ddy)
-            grow = max(grow, ddy) if ddy > 0 else min(grow, ddy)
+            if all(oy1 <= b0 + 1 or oy0 >= b1 - 1 for b0, b1 in bands):   # stacked under / over the earlier redraws (2019 MJ 42 4(c)(ii)):
+                grow += ddy                                     # their moves add up, so does the row (390)
+            else:
+                grow = max(grow, ddy) if ddy > 0 else min(grow, ddy)
+        bands.append((ny, ny + h))
         im.update(file=name, w=round(w, 2), h=round(h, 2), y=round(ny, 2))
     if grow:
         u['h'] = round(u['h'] + grow, 2)
@@ -2206,7 +2233,13 @@ def build(q, store):
                         for x, _ in uniq):
             pm_ = next((p.get('marks') for p in q.get('parts') or [] if p.get('path') == r['label']), None)
             dig = [t for t in v['text'] if ne_[1] - 1 <= t['x'] < ne_[2] and re.fullmatch(r'\d{1,2}', t['t'].strip())]
-            if pm_ and not dig and v['text']:
+            par_ = r['label'].rsplit('(', 1)[0] if r['label'].endswith(')') else None
+            moved_ = par_ and any(p2.get('path', '').startswith(par_ + '(') and p2.get('path') != r['label'] and not p2.get('marks')
+                                  and sum(m_.get('marks') or 0 for m_ in p2.get('ms') or []) >= pm_
+                                  for p2 in q.get('parts') or [])
+            # (the MS prints the mark on a SIBLING the paper gives none - QP '(i) ... (ii) ... [2]', MS '2(b)(i) M1 ... 2' /
+            #  '2(b)(ii) M2 ...': the mark is there once already, 2018 ON 42 2(b)(ii), 393)
+            if pm_ and not dig and v['text'] and not moved_:
                 # chemistry: the mark scheme prints no mark for this part (2025 FM 42 5(d)(iii) M1-M3, 2026 MJ 63 2(h)):
                 # the question paper's [n] goes into the Marks column (Dhruv round 45, ERROR_PATTERNS 320)
                 y0_ = min((t['y'] for t in v['text'] if t['x'] < ne_[0] - 2), default=min(t['y'] for t in v['text']))

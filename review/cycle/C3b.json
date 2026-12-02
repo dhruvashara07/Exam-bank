@@ -16,7 +16,12 @@
     "end": "2026-12-01T16:09:43+00:00"
    }
   ],
-  "claude": [],
+  "claude": [
+   {
+    "start": "2026-12-02T19:21:34+00:00",
+    "end": null
+   }
+  ],
   "claude1": [],
   "claude2": [],
   "review": [],
@@ -34,7 +39,56 @@
   }
  ],
  "counts": {},
- "errors": [],
+ "errors": [
+  {
+   "pattern": null,
+   "kind": "new",
+   "what": "",
+   "fix": "",
+   "found_by": "claude",
+   "at": "2026-12-02T20:42:37+00:00"
+  },
+  {
+   "pattern": null,
+   "kind": "new",
+   "what": "",
+   "fix": "",
+   "found_by": "claude",
+   "at": "2026-12-02T20:42:37+00:00"
+  },
+  {
+   "pattern": null,
+   "kind": "new",
+   "what": "",
+   "fix": "",
+   "found_by": "claude",
+   "at": "2026-12-02T20:42:37+00:00"
+  },
+  {
+   "pattern": null,
+   "kind": "new",
+   "what": "",
+   "fix": "",
+   "found_by": "claude",
+   "at": "2026-12-02T20:42:37+00:00"
+  },
+  {
+   "pattern": null,
+   "kind": "new",
+   "what": "",
+   "fix": "",
+   "found_by": "claude",
+   "at": "2026-12-02T20:42:37+00:00"
+  },
+  {
+   "pattern": null,
+   "kind": "new",
+   "what": "",
+   "fix": "",
+   "found_by": "claude",
+   "at": "2026-12-02T20:42:37+00:00"
+  }
+ ],
  "tokens": [],
  "events": [
   {
@@ -64,6 +118,58 @@
   {
    "at": "2026-12-01T16:09:53+00:00",
    "task": "pass 1 done; stop here (round 56 pending)"
+  },
+  {
+   "at": "2026-12-02T19:21:34+00:00",
+   "task": "phase C3b claude"
+  },
+  {
+   "at": "2026-12-02T19:21:34+00:00",
+   "task": "1b: reasons classes"
+  },
+  {
+   "at": "2026-12-02T19:35:47+00:00",
+   "task": "specs written; blast ms_rebuild over spec sessions"
+  },
+  {
+   "at": "2026-12-02T19:38:44+00:00",
+   "task": "1b: figure classes sheets"
+  },
+  {
+   "at": "2026-12-02T19:40:52+00:00",
+   "task": "fig fix 391: fetch all 0620 QPs, fig_blast"
+  },
+  {
+   "at": "2026-12-02T20:08:08+00:00",
+   "task": "blasts: trim + parts (old/new)"
+  },
+  {
+   "at": "2026-12-02T20:42:37+00:00",
+   "task": "error C3b 390"
+  },
+  {
+   "at": "2026-12-02T20:42:37+00:00",
+   "task": "error C3b 391"
+  },
+  {
+   "at": "2026-12-02T20:42:37+00:00",
+   "task": "error C3b 392"
+  },
+  {
+   "at": "2026-12-02T20:42:37+00:00",
+   "task": "error C3b 393"
+  },
+  {
+   "at": "2026-12-02T20:42:37+00:00",
+   "task": "error C3b 394"
+  },
+  {
+   "at": "2026-12-02T20:42:37+00:00",
+   "task": "error C3b 395"
+  },
+  {
+   "at": "2026-12-02T20:42:37+00:00",
+   "task": "push fixes, dispatch pass 2"
   }
  ]
 }
