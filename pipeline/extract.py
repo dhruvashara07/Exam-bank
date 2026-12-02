@@ -537,8 +537,8 @@ def chem_structures(doc, seg, taken):
             (bonds if max(r.width, r.height) <= 40 else longs).append(ab)
     for a, b in longs:                                  # a long line counts as a bond only where it runs through 2+ atoms / boxes
         lr = fitz.Rect(min(a.x, b.x), min(a.y, b.y), max(a.x, b.x), max(a.y, b.y)) + (-0.8, -0.8, 0.8, 0.8)
-        if sum(1 for r in atoms + boxes if lr.intersects(r)) >= 2:
-            bonds.append((a, b))
+        if sum(1 for r in atoms + boxes if lr.intersects(r + (1.2, 1.2, -1.2, -1.2))) >= 2:     # THROUGH them (a table rule
+            bonds.append((a, b))                                                                  # only grazes them)
     if len(bonds) < 2 or len(atoms) < 2:
         return []
     def near(pt, r, d=4.0):
@@ -577,6 +577,22 @@ def chem_structures(doc, seg, taken):
                 vrules += [fitz.Rect(it[1].x0, it[1].y0, it[1].x0 + 0.5, it[1].y1), fitz.Rect(it[1].x1 - 0.5, it[1].y0, it[1].x1, it[1].y1)]
         if d['rect'].width < 1.6 and d['rect'].height > 20:
             vrules.append(fitz.Rect(d['rect']))
+    hrules = [fitz.Rect(it[1].x0, it[1].y0, it[1].x1, it[1].y1 + 0.1) for d in clipped_drawings(page) for it in
+              [(None, fitz.Rect(i[1].x, i[1].y, i[2].x, i[2].y + 0.1).normalize()) for i in d['items'] if i[0] == 'l']
+              if it[1].height < 0.8 and it[1].width > 40]
+    for d in clipped_drawings(page):                  # (rules drawn as thin filled rectangles / rectangle edges too)
+        if d['rect'].height < 1.6 and d['rect'].width > 40:
+            hrules.append(fitz.Rect(d['rect']))
+        for it in d['items']:
+            if it[0] == 're' and it[1].width > 40:
+                hrules += [fitz.Rect(it[1].x0, it[1].y0, it[1].x1, it[1].y0 + 0.1), fitz.Rect(it[1].x0, it[1].y1 - 0.1, it[1].x1, it[1].y1)]
+
+    def ruled(a, b):                                  # a table rule between two drawings: cells, never one picture
+        lo, hi = min(a.x1, b.x1), max(a.x0, b.x0)
+        if any(lo - 1 <= v.x0 <= hi + 1 and v.y0 < max(a.y1, b.y1) and v.y1 > min(a.y0, b.y0) for v in vrules):
+            return True
+        lo, hi = min(a.y1, b.y1), max(a.y0, b.y0)
+        return any(lo - 1 <= h.y0 <= hi + 1 and h.x0 < max(a.x1, b.x1) and h.x1 > min(a.x0, b.x0) for h in hrules)
     eqw = _FORMULA_W                                  # what may stand between / beside drawings of one equation row
     cand = []
     for g in groups.values():
@@ -597,7 +613,7 @@ def chem_structures(doc, seg, taken):
         merged = False
         for a in cand:
             for b in cand:
-                if a is b:
+                if a is b or ruled(a, b):
                     continue
                 ov = min(a.y1, b.y1) - max(a.y0, b.y0)
                 L_, R_ = (a, b) if a.x0 <= b.x0 else (b, a)
@@ -628,7 +644,7 @@ def chem_structures(doc, seg, taken):
         again = False
         for a in cand:
             for b in cand:
-                if a is not b and min(a.y1, b.y1) - max(a.y0, b.y0) > 0.8 * min(a.height, b.height) and \
+                if a is not b and not ruled(a, b) and min(a.y1, b.y1) - max(a.y0, b.y0) > 0.8 * min(a.height, b.height) and \
                         not any(re.search(r'[a-z]{3,}', t) for o, t in others
                                 if o.y0 >= min(a.y0, b.y0) and o.y1 <= max(a.y1, b.y1) and min(a.x1, b.x1) <= o.x0 and o.x1 <= max(a.x0, b.x0)):
                     cand[cand.index(a)] = a | b; cand.remove(b); again = True
@@ -655,10 +671,22 @@ def chem_structures(doc, seg, taken):
                 if b_ > end:
                     tot += b_ - max(a_, end); end = b_
             return tot
-        if cover([v for v in vrules if 0 <= r.x0 - v.x0 < 120]) > 0.7 * r.height and \
-                cover([v for v in vrules if 0 <= v.x0 - r.x1 < 120]) > 0.7 * r.height:
-            continue
-        if any((r + (-6, -6, 6, 6)).intersects(b) and not (r + (-3, -3, 3, 3)).contains(b) for b in bigs):
+        in_cell = cover([v for v in vrules if 0 <= r.x0 - v.x0 < 120]) > 0.7 * r.height and \
+            cover([v for v in vrules if 0 <= v.x0 - r.x1 < 120]) > 0.7 * r.height
+        # (inside a ruled table cell: a picture of its own, placed in the editable table's cell - Dhruv round 56),
+        # cut to its cell: never the header text or the rules around it
+        if in_cell:
+            cy_, cx_ = (r.y0 + r.y1) / 2, (r.x0 + r.x1) / 2
+            ups = [h.y0 for h in hrules if h.y0 < cy_ and h.x0 < cx_ < h.x1 and h.width > r.width]     # (rules span the cell;
+            dns = [h.y0 for h in hrules if h.y0 > cy_ and h.x0 < cx_ < h.x1 and h.width > r.width]     # a C-H-H bond line
+            lfs = [v.x0 for v in vrules if v.x0 < cx_ and v.y0 <= r.y0 + 1 and v.y1 >= r.y1 - 1]       # does not)
+            rts = [v.x0 for v in vrules if v.x0 > cx_ and v.y0 <= r.y0 + 1 and v.y1 >= r.y1 - 1]
+            cell_ = fitz.Rect(max(lfs) if lfs else r.x0 - 3, max(ups) if ups else r.y0 - 3,
+                              min(rts) if rts else r.x1 + 3, min(dns) if dns else r.y1 + 3) + (3, 2.5, -3, -2.5)
+            r = r & cell_
+            if r.is_empty or r.width < 15:
+                continue
+        if not in_cell and any((r + (-6, -6, 6, 6)).intersects(b) and not (r + (-3, -3, 3, 3)).contains(b) for b in bigs):
             continue                                  # (molecules drawn inside a vessel: the vessel's diagram)
         r = r + (-2, -2, 2, 2)
         if any((r & fitz.Rect(f['bbox'])).get_area() > 0.3 * r.get_area() for f in taken if f.get('page') in (seg['page'], None)):
@@ -667,7 +695,9 @@ def chem_structures(doc, seg, taken):
                and min(r.y1, f['bbox'][3]) - max(r.y0, f['bbox'][1]) > 0.5 * min(r.height, f['bbox'][3] - f['bbox'][1])
                and (0 <= r.x0 - f['bbox'][2] < 150 or 0 <= f['bbox'][0] - r.x1 < 150)]
         # beside an uncaptioned diagram on its row ('F' four methane molecules beside lattice 'E', 2020 FM 32 q8): joins it
-        out.append({'caption': None, 'page': seg['page'], 'bbox': [round(v, 1) for v in r], 'join': row[0] if row else None})
+        out.append({'caption': None, 'page': seg['page'], 'bbox': [round(v, 1) for v in r], 'join': None if in_cell or not row else row[0]})
+        if in_cell:
+            out[-1]['cell'] = True                    # (cut exactly: the store never grows it into the header row)
     return out
 
 
@@ -1595,7 +1625,7 @@ def extract(pdf_path, syllabus, year, session, pv):
                 f.update(id=f"{q['id']}{label}_diagram{n_}", page=f['page'] + 1, alt='', kind='diagram',
                          part='(' + ')('.join(str(x) for x in s['path'][1:]) + ')' if len(s['path']) > 1 else '')
                 q['figures'].append(f)
-        if subjects.is_chem(syllabus) and int(str(pv)[0]) not in subjects.subject(syllabus).get('mcq_papers', ()):
+        if subjects.is_chem(syllabus) and not meta['is_mcq']:
             # structures printed as text letters + drawn bonds: exact cuts of the print (CHEM_PLAN 14 S2)
             tk_ = [dict(g, page=g['page'] - 1) for g in q['figures']]
             for f in chem_structures(doc, s, tk_ + list(found)):
@@ -1616,10 +1646,36 @@ def extract(pdf_path, syllabus, year, session, pv):
                     g_['bbox'] = [round(v, 1) for v in u_]
                     continue
                 label = ''.join(str(x) for x in s['path'][1:])
-                n_ = sum(1 for g in q['figures'] if '_struct' in g.get('id', '')) + 1     # own numbering: the ids of the
+                n_ = sum(1 for g in q['figures'] if g.get('id', '').startswith(f"{q['id']}{label}_struct")) + 1     # own numbering: the ids of the
                 f.update(id=f"{q['id']}{label}_struct{n_}", page=f['page'] + 1, alt='', kind='diagram',   # other diagrams
                          part='(' + ')('.join(str(x) for x in s['path'][1:]) + ')' if len(s['path']) > 1 else '')   # stay as they were
                 q['figures'].append(f)
+            # uncaptioned diagrams of one part stacked with NOTHING printed between them ('C D' above 'E F', 2020 FM 32 q8):
+            # ONE picture (Dhruv round 56)
+            pw_ = [w_ for w_ in doc[s['page']].get_text('words')]
+            again_ = True
+            while again_:
+                again_ = False
+                ds_ = [g for g in q['figures'] if not g.get('caption') and g.get('page') == s['page'] + 1 and g.get('kind') == 'diagram'
+                       and '_struct' not in g['id']]
+                for a_ in ds_:
+                    for b_ in ds_:
+                        if a_ is b_ or a_.get('part') != b_.get('part'):
+                            continue
+                        A_, B_ = fitz.Rect(a_['bbox']), fitz.Rect(b_['bbox'])
+                        if A_.y0 > B_.y0:
+                            continue
+                        gap_ = B_.y0 - A_.y1
+                        xo_ = min(A_.x1, B_.x1) - max(A_.x0, B_.x0)
+                        mid_ = fitz.Rect(min(A_.x0, B_.x0), A_.y1, max(A_.x1, B_.x1), B_.y0)
+                        if 0 <= gap_ <= 30 and xo_ > 0.5 * min(A_.width, B_.width) and \
+                                not any(mid_.intersects(fitz.Rect(w_[:4])) for w_ in pw_):
+                            keep_, drop_ = (a_, b_) if q['figures'].index(a_) < q['figures'].index(b_) else (b_, a_)
+                            keep_['bbox'] = [round(v, 1) for v in A_ | B_]
+                            q['figures'].remove(drop_); again_ = True
+                            break
+                    if again_:
+                        break
         for f in found:
             num = ''.join(re.match(r'^(?:Fig\.?|Figure|Table)\s*([\d.]+)([a-d]?)', f['caption']).groups()).replace('.', '-')   # 'Fig. 2.1a' -> 2-1a
             kind = 'table' if f['caption'].startswith('Table') else 'fig'

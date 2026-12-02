@@ -187,7 +187,7 @@ function editableHtml(it) {
       if (b.type === 'text') part += `<p>${b.html}</p>`;
       else if (b.type === 'list') part += `<ul>${b.items.map(x => `<li>${x}</li>`).join('')}</ul>`;
       else if (b.type === 'figure') part += `<div class="fig">${figs[b.id] ? `<img loading="lazy" alt="${esc(b.caption || 'figure')}" src="${esc(base + figs[b.id])}">` : ''}${b.caption ? `<div class="cap">${esc(b.caption)}</div>` : ''}</div>`;
-      else if (b.type === 'table') part += `<table>${b.rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}</table>`;
+      else if (b.type === 'table') part += `<table>${b.rows.map(r => `<tr>${r.map(c => `<td>${String(c).replace(/<img data-fig="([^"]+)"[^>]*>/g, (m, id) => figs[id] ? `<img loading="lazy" alt="structure" style="max-width:100%" src="${esc(base + figs[id])}">` : '[structure]')}</td>`).join('')}</tr>`).join('')}</table>`;
       else if (b.type === 'answer') {
         if (b.kind === 'answer_line') part += `<div class="ans">${esc(b.prefix || '')} ………… ${esc(b.unit || '')}</div>`;
         else if (b.kind === 'lines') part += `<div class="ans">${'…………………………………………<br>'.repeat(b.lines || 1)}</div>`;

@@ -8,7 +8,7 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 | C1 | 2024-FM 2024-ON 2025-FM 2025-MJ 2025-ON 2026-FM | 70 | 15.5 | 0.2 | 88.1 | 0.0 | 0.4 | 104.0 | 10 | 8 | 2 | n/a |
 | C2a | 2022-ON 2023-FM 2023-MJ 2023-ON | 58 | 14.1 | 0.1 | 52.0 | 0.0 | 0.4 | 66.5 | 10 | 8 | 2 | n/a |
 | C2b | 2021-FM 2021-MJ 2021-ON 2022-FM 2022-MJ | 66 | 8.3 | 0.1 | 39.9 | 0.0 | 0.0 | 48.2 |  | 11 | 0 | n/a |
-| C3a | 2019-ON 2020-FM 2020-MJ 2020-ON | 59 | 0.0 | 0.2 | 37.9 | 0.0 | 0.0 | 37.9 | 20 | 10 | 1 | n/a |
+| C3a | 2019-ON 2020-FM 2020-MJ 2020-ON | 60 | 0.0 | 0.2 | 37.9 | 0.0 | 0.0 | 37.9 | 24 | 17 | 1 | n/a |
 | C3b | 2018-FM 2018-MJ 2018-ON 2019-FM 2019-MJ |  | 8.7 | 8.3 | 0.0 | 0.0 | 0.0 | 8.7 |  | 0 | 0 | n/a |
 | M0 | 2014-MJ 2019-ON 2021-FM 2025-MJ | 60 | 9.5 | 9.6 | 257.5 | 51.4 | 2766.0 | 3084.4 | 40 | 58 | 5 | n/a |
 | M1 | 2024-FM 2024-MJ 2024-ON 2025-FM 2025-ON 2026-FM 2026-MJ | 90 | 11.7 | 97.4 | 191.6 | 0.0 | 30.1 | 233.4 | 23 | 42 | 2 | n/a |
@@ -101,6 +101,13 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 - [new] pattern None:  →  (found by claude)
 - [new] pattern None:  →  (found by claude)
 - [new] pattern None:  →  (found by claude)
+- [new] pattern None:  →  (found by dhruv)
+- [new] pattern None:  →  (found by dhruv)
+- [new] pattern None:  →  (found by dhruv)
+- [new] pattern 386: table-cell structure pictures → see ERROR_PATTERNS 386 (found by claude)
+- [new] pattern 387: stacked diagrams one picture → see ERROR_PATTERNS 387 (found by claude)
+- [new] pattern 388: U+FFFD dots inside a text item → see ERROR_PATTERNS 388 (found by claude)
+- [new] pattern 389: MS picture rule: text / our drawing / crop → see ERROR_PATTERNS 389 (found by claude)
 
 ### M0
 - [new] pattern 64: equation-editor symbol fonts drew # for x etc. in print and text → store_text MATHS_GLYPHS/MATHS_WIDE by eye (found by claude)

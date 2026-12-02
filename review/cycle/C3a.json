@@ -34,7 +34,7 @@
    },
    {
     "start": "2026-12-01T15:55:25+00:00",
-    "end": null
+    "end": "2026-12-02T19:16:04+00:00"
    }
   ],
   "fix": []
@@ -69,9 +69,9 @@
   }
  ],
  "counts": {
-  "papers": 59,
+  "papers": 60,
   "flags": 121,
-  "round_items": 20
+  "round_items": 24
  },
  "errors": [
   {
@@ -161,6 +161,62 @@
    "fix": "",
    "found_by": "claude",
    "at": "2026-12-01T15:55:25+00:00"
+  },
+  {
+   "pattern": null,
+   "kind": "new",
+   "what": "",
+   "fix": "",
+   "found_by": "dhruv",
+   "at": "2026-12-02T19:16:04+00:00"
+  },
+  {
+   "pattern": null,
+   "kind": "new",
+   "what": "",
+   "fix": "",
+   "found_by": "dhruv",
+   "at": "2026-12-02T19:16:04+00:00"
+  },
+  {
+   "pattern": null,
+   "kind": "new",
+   "what": "",
+   "fix": "",
+   "found_by": "dhruv",
+   "at": "2026-12-02T19:16:04+00:00"
+  },
+  {
+   "pattern": "386",
+   "kind": "new",
+   "what": "table-cell structure pictures",
+   "fix": "see ERROR_PATTERNS 386",
+   "found_by": "claude",
+   "at": "2026-12-02T19:16:14+00:00"
+  },
+  {
+   "pattern": "387",
+   "kind": "new",
+   "what": "stacked diagrams one picture",
+   "fix": "see ERROR_PATTERNS 387",
+   "found_by": "claude",
+   "at": "2026-12-02T19:16:14+00:00"
+  },
+  {
+   "pattern": "388",
+   "kind": "new",
+   "what": "U+FFFD dots inside a text item",
+   "fix": "see ERROR_PATTERNS 388",
+   "found_by": "claude",
+   "at": "2026-12-02T19:16:14+00:00"
+  },
+  {
+   "pattern": "389",
+   "kind": "new",
+   "what": "MS picture rule: text / our drawing / crop",
+   "fix": "see ERROR_PATTERNS 389",
+   "found_by": "claude",
+   "at": "2026-12-02T19:16:14+00:00"
   }
  ],
  "tokens": [],
@@ -292,6 +348,42 @@
   {
    "at": "2026-12-01T15:55:25+00:00",
    "task": "phase C3a review"
+  },
+  {
+   "at": "2026-12-02T19:16:04+00:00",
+   "task": "phase C3a review"
+  },
+  {
+   "at": "2026-12-02T19:16:04+00:00",
+   "task": "error C3a 386"
+  },
+  {
+   "at": "2026-12-02T19:16:04+00:00",
+   "task": "error C3a 387"
+  },
+  {
+   "at": "2026-12-02T19:16:04+00:00",
+   "task": "error C3a 388"
+  },
+  {
+   "at": "2026-12-02T19:16:14+00:00",
+   "task": "error C3a --pattern"
+  },
+  {
+   "at": "2026-12-02T19:16:14+00:00",
+   "task": "error C3a --pattern"
+  },
+  {
+   "at": "2026-12-02T19:16:14+00:00",
+   "task": "error C3a --pattern"
+  },
+  {
+   "at": "2026-12-02T19:16:14+00:00",
+   "task": "error C3a --pattern"
+  },
+  {
+   "at": "2026-12-02T19:16:14+00:00",
+   "task": "count C3a papers=60"
   }
  ]
 }

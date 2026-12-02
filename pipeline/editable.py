@@ -197,12 +197,25 @@ def cell_lines(r, spans):
     return [x for x in out if x]
 
 
-def table_rows(t, spans):
+def cell_fig_lines(r, spans, figures):
+    """A cell holding a figure (a structure drawn in a table cell, chemistry - Dhruv round 56): the picture as
+    <img data-fig="id"> (the site fills its src) + the cell's text outside it."""
+    fs = [f for f in figures if r.contains(fitz.Point((f['bbox'][0] + f['bbox'][2]) / 2, (f['bbox'][1] + f['bbox'][3]) / 2))]
+    if not fs:
+        return cell_lines(r, spans)
+    fr = [fitz.Rect(f['bbox']) for f in fs]
+    rest = [s for s in spans if not any((x & s['bbox']).get_area() > 0.5 * s['bbox'].get_area() for x in fr)]
+    y0 = min(x.y0 for x in fr)
+    return cell_lines(r, [s for s in rest if s['oy'] < y0]) + [f'<img data-fig="{f["id"]}" alt="structure">' for f in fs] + \
+        cell_lines(r, [s for s in rest if s['oy'] >= y0])
+
+
+def table_rows(t, spans, figures=()):
     """Rows of a ruled table as HTML cells. Cambridge often rules only the columns, so one ruled row
     holds several printed rows: split it when every filled cell has the same number of lines."""
     rows = []
     for row in t.rows:
-        cells = [cell_lines(fitz.Rect(c), spans) if c else [] for c in row.cells]
+        cells = [(cell_fig_lines(fitz.Rect(c), spans, figures) if figures else cell_lines(fitz.Rect(c), spans)) if c else [] for c in row.cells]
         n = {len(c) for c in cells if c}
         if len(n) == 1 and (k := n.pop()) > 1:
             for i in range(k):
@@ -228,7 +241,7 @@ def build_segment(page, bbox, figures, tables_out):
             tr = fitz.Rect(t.bbox)
             if tr.height < 15 or tr.width < 60:
                 continue
-            rows = table_rows(t, spans)
+            rows = table_rows(t, spans, [f for f in figures if f.get('id') and '_struct' in f['id'] and tr.contains(fitz.Rect(f['bbox']))])
             cells = [c for r in rows for c in r if c]
             if len(cells) < 3 or len(rows) < 2 or max(len(r) for r in rows) < 2:
                 continue
@@ -236,7 +249,7 @@ def build_segment(page, bbox, figures, tables_out):
                 continue                                   # answer lines read as a table
             if any(re.fullmatch(r'\((?:[a-h]|[ivx]+)\)', c) for c in cells):
                 continue                                   # a part label column, not a real table
-            if any((tr & f).get_area() > 0.6 * tr.get_area() for f in fig_rects):
+            if any((tr & f).get_area() > 0.6 * tr.get_area() for f in fig_rects if not tr.contains(f)):
                 continue                                   # labels inside a diagram, not a table
             table_rects.append(tr)
             tables_out.append({'type': 'table', 'rows': rows, 'y': tr.y0, 'bbox': tr})

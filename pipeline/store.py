@@ -387,8 +387,8 @@ def unit(doc, pno, clip, figs, cstyle, store, docname, ctx=None):
                     x, y = tp(m, *chars[0]['origin'])
                     w = {'t': ''.join(unpua(c['c']) for c in chars), 'x': round(x - ox, 2), 'y': round(y - oy, 2),
                          'w': round(span_len(chars, l['dir']), 2), 's': round(s['size'], 2), 'f': FAM[family(font)]}
-                    if '\ufffd' in w['t'] and not w['t'].replace('\ufffd', '').replace('\x08', '').strip() and _is_chem_doc(doc):
-                        w['t'] = '.' * w['t'].count('\ufffd')   # chemistry: answer-line dots in an unmapped font (2019-2024: a
+                    if '\ufffd\ufffd\ufffd' in w['t'] and _is_chem_doc(doc):
+                        w['t'] = re.sub('\x08?\ufffd+', lambda m_: '.' * m_.group().count('\ufffd'), w['t'])   # chemistry: answer-line dots in an unmapped font (2019-2024: a
                         # backspace + U+FFFD per dot) are dots on the page - S3, CHEM_PLAN 14 (each glyph is one dot wide)
                     if MATHS and w['f'] == 'sans' and re.match(r'TT[0-9A-F]+o00$', font.split('+')[-1]) and (s['flags'] & 4):
                         w['f'] = 'serif'           # 2014 maths: nameless subset fonts are Times (the font's serif flag)
@@ -1204,7 +1204,7 @@ def save_figure(f, q, meta, qdoc, store):
             b_ = _chem_trim_prose(pg, b)          # question sentences above the drawn table are text, not picture (300)
             if b_ != b:                           # (the layout reads the figure's own box: keep it in step, round 42)
                 b = b_; f = dict(f, bbox=list(b), svg=None)
-        if subjects.is_chem(meta['syllabus']) and '_opt' in f['id']:
+        if subjects.is_chem(meta['syllabus']) and ('_opt' in f['id'] or f.get('cell')):   # (+ a structure cut to its table cell)
             nb = fitz.Rect(b)     # chemistry MCQ option pictures: diagram_options cut them exactly; growing pulled the NEXT
         else:                     # option's atoms in, row after row (2026 MJ 23 q36, ERROR_PATTERNS 299)
             nb = fit_crop(pg, b, maths=mx_, chem=subjects.is_chem(meta['syllabus']) and ('dia' if '_diagram' in f['id'] else True))

@@ -62,13 +62,13 @@ Read this first in every session. Update it before ending a session.
   (extract.chem_structures), U+FFFD answer dots -> dots (110 files), _chem_nocap cache bug. Rebuilt locally (= Action), golden 0,
   nothing under 0625/0607. Round 56 (24 items) on the shared page https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8.
   Known: structures in ruled table cells keep letters in the editable cells.
-- NEXT: read round 56 (db_list feedback_r56 on the shared page); fix what is wrong as classes; approve C3a (57 papers + 2020 MJ 63
-  question side) and RE-APPROVE the changed approved papers (review/claude/C3a_reapprove.txt, 58 papers - only the approved
-  ones need it); docs; push.
+- 2026-12-03: round 56 read (20 ok, 4 wrong) and fixed (ERROR_PATTERNS 386-388: table-cell structure pictures, stacked
+  diagrams one picture, last U+FFFD dots); MS picture rule written (389) and applied to approved papers (2023 ON 43 6(e)(ii)
+  handwritten structures redrawn). C3a APPROVED (60 papers incl. 2021 FM 42); 19 changed approved papers re-approved.
 - C3b (2018-FM 2018-MJ 2018-ON 2019-FM 2019-MJ, 66 papers): record pushed, GitHub pass 1 DONE (run 46686062092, 8.7 min, 91 open
   reasons: 20 ms_picture, 17 ms_table, 23 figure crop notes, 11 text %, 4 marksum ...; the new struct cuts already in it).
-  NEXT for C3b: step 1b (reasons.py classes / sheets / set), spec every new MS displayed-formula picture (CHEM_PLAN 14 'A NEW
-  batch'), pass 2, round.
+  NEXT for C3b: step 1b (reasons.py classes / sheets / set); MS pictures by rule 389: spec the 28 structure pictures
+  (2018 MJ 42 q7: pieces -> one spec), drop / astext the text-able ones, apparatus stays; pass 2; Claude check; round 57.
 - 2026-11-18: CHEM stored: 1599 of 1600 PDFs in Releases (only chemistry_0652_to_0620_mapping.pdf, not a Cambridge name,
   stays on branch store-chem). inbox.py now keeps gt/ci/ir/in/eq/one-digit/combined files (302 had been skipped).
   Branches store-chem and store-chem-rest: Dhruv deletes them (this session cannot delete branches).

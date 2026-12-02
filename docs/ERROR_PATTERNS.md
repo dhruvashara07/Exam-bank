@@ -1367,3 +1367,22 @@ KNOWN (budget rule, CHEM_PLAN 14): structures INSIDE ruled table cells (2021 ON 
     page view is right (vector), the editable table cells keep the letters - the editable table has no picture cells.
 Tool lessons: local run.py PNG re-encodes MS rasters (pixels identical) and re-writes a few 2025-2026 captioned SVGs
     (run-to-run noise): restore them with git checkout before a push; never 'git clean' store/ (it deletes new figures).
+386. Round 56 (Dhruv): structures INSIDE ruled table cells (2021 ON 31-33 q5, 2021 FM 42 q5 'compound / structure' tables) must
+    be pictures in their cells. -> extract.chem_structures keeps them (was: skipped), cut to the CELL (rules spanning the
+    cell, never a C-H-H bond line; long lines count as bonds only when they run THROUGH 2+ atoms, a table rule only grazes
+    them), flag 'cell' (the store never grows the crop into the header row); no merging across a table rule; editable
+    table_rows puts <img data-fig="id"> in the cell (site/index.html + site/review fill its src). 11 cell pictures.
+387. Round 56: 'C D' above 'E F' (2020 FM 32 q8) were two pictures. -> chemistry: uncaptioned diagrams of one part stacked with
+    NOTHING printed between them (gap <= 30 pt, x overlap) are ONE picture. Blast over all 0620: also 2024 MJ 32 q7 lost a
+    phantom 'diagram1' (from 384's cache bug in the Action's build).
+388. Round 56: 2022 FM 42 1(h) answer dots still U+FFFD: the dots and '[1]' were ONE text item (385 only took items made of
+    U+FFFD alone). -> any run of 3+ U+FFFD in a chemistry text item = dots. 0 U+FFFD left in 0620 store / bank.
+389. MS picture rule (Dhruv 2026-12-03, 'crop as image only what cannot be text, and draw right'): formulae / equations are
+    TEXT (sub / superscripts); structures (displayed formulae, polymers, dot-and-cross) are OUR drawings (specs); apparatus
+    sketches and graphs stay as printed crops. Spec kinds added: {'drop': true} (a picture that DUPLICATES text, e.g. 2018 MJ
+    42 'CO2' pasted over '3CO2'), {'astext': [[t, 'n'|'sub'|'sup'], ...]} (a formula pasted as a picture -> text items).
+    Inventory after C3a: 49 MS pictures without a spec = 18 apparatus (kept), 2 handwritten 2023 ON 43 6(e)(ii) structures
+    (now spec'd), 1 duplicate (dropped), 28 C3b structures (to spec in C3b; some 2018 MJ 42 structures are split into
+    pieces - rasters + vectors + text letters - and need one spec covering the pieces).
+KNOWN: 2005 MJ paper 1 (MCQ, old numbering '01') is treated as caption-less: duplicate 'diagram1' crops beside figA in some
+    questions (extract nocap test uses str(pv)[0]); left as approved (no change).

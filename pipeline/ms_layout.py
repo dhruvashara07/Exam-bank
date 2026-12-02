@@ -2044,6 +2044,17 @@ def _chem_redraw(u, store):
     drop = [i for i in u['images'] if (_CHEM_SPECS.get(key0 + i.get('file', '')) or {}).get('drop')]
     if drop:                                                      # junk crops (a stray letter cut from a structure; charges now drawn
         u['images'] = [i for i in u['images'] if i not in drop]  # inside their dot-and-cross redraw) - CHEM_PLAN 14
+    for im in [i for i in u['images'] if 'astext' in (_CHEM_SPECS.get(key0 + i.get('file', '')) or {})]:
+        # a picture that is only a formula ('CO2' pasted as an image): TEXT, our font, sub / superscripts (Dhruv 2026-12-03:
+        # 'crop as image only what cannot be text')
+        x_, base_ = im['x'], im['y'] + im['h'] * 0.78
+        for t_, kind_ in _CHEM_SPECS[key0 + im['file']]['astext']:
+            sz_ = 10.98 if kind_ == 'n' else 7.02
+            dy_ = 0 if kind_ == 'n' else (1.5 if kind_ == 'sub' else -4.0)
+            w_ = chem_draw.tw(t_, sz_)
+            u['text'].append({'t': t_, 'x': round(x_, 2), 'y': round(base_ + dy_, 2), 'w': round(w_, 2), 's': sz_, 'f': 'sans'})
+            x_ += w_
+        u['images'] = [i for i in u['images'] if i is not im]
     for im in sorted([i for i in u['images'] if key0 + i.get('file', '') in _CHEM_SPECS], key=lambda i: -i['x']):
         sp = _CHEM_SPECS[key0 + im['file']]
         svg, w, h = chem_draw.draw(sp)

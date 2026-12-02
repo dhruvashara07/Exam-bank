@@ -806,3 +806,7 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   (free layouts, dot-and-cross), question-side exact cuts (47), answer-dot glyphs, a cache bug that made phantom diagrams in
   local multi-paper runs. Round 56 (24 items) published. Slow parts: S2 detector tuning (6 blasts: Rect '|=' bug, table / vessel /
   label rules), and a 'git clean' of store/ that deleted new figures (one extra rebuild). Lesson written (383, tool lessons).
+- 2026-12-03: Dhruv: round 56 done; asked how MS pictures are chosen ('some reactions as image, some not') - rule now:
+  text if it can be text, our drawing for structures, crop only apparatus / graphs (389). Fixed his 4 round-56 notes.
+  C3a approved. Lesson: local rebuild of all papers re-encodes / re-fits some approved crops (2025 ON 62, 2015 MJ 61, 2005 MJ
+  01): restore unintended changes per question before pushing.

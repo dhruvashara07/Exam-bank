@@ -189,6 +189,7 @@ proportion')
 - Rebuilt LOCALLY (= Action: fonttools + PDFs; only intended changes, checked file by file); golden 0; nothing under 0625/0607.
 - Round 56 (24 items) on the shared page https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8. After it: approve C3a, re-approve
   the changed approved papers (list: review/claude/C3a_reapprove.txt).
+- 2026-12-03: round 56 done; C3a approved; MS picture rule = ERROR_PATTERNS 389.
 ### Dhruv's answers (2026-12-01, after round 55)
 - Question-side text-letter drawings (S2): EXACT CUTS of the print (vector figures), not redrawn.
 - MS dot-and-cross diagrams (4, 2025 ON 31/32/33): REDRAW them (circles, crosses, dots, brackets, charges sharp; layout as printed).
