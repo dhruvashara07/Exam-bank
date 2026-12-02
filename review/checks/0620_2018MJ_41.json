@@ -1,14 +1,20 @@
 {
  "paper": "0620_2018MJ_41",
  "pipeline_version": "2.1",
- "checked_at": "2026-12-01T16:04Z",
+ "checked_at": "2026-12-02T20:46Z",
  "clean": true,
- "warnings": 1,
+ "warnings": 2,
  "problems": [
   {
    "id": "0620_2018MJ_41_q06",
    "kind": "figure",
    "detail": "0620_2018MJ_41_q06g_struct1: crop cut: ink crosses the bottom edge",
+   "blocking": false
+  },
+  {
+   "id": "0620_2018MJ_41_q06",
+   "kind": "figure",
+   "detail": "0620_2018MJ_41_q06g_struct2: crop cut: ink crosses the left/bottom edge",
    "blocking": false
   }
  ],
