@@ -419,6 +419,10 @@ def _sentence(t, text, box=None):
         return False
     if re.match(r'^\(?[a-z]\)|^\((i|ii|iii|iv|v|vi)\)|^\d{1,2}\s+\(?[a-z]\)', whole.strip()):
         return True                                  # the line of a part label: question text
+    if _CHEM_LBL[0] and box is not None and not box.contains(fitz.Rect(t['x0'], t['y0'], t['x1'], t['y1'])):
+        # chemistry: a label sticking out of an apparatus drawing ('lumps of magnesium carbonate', 2018 ON 61 q2) is a sentence
+        # only with 6+ words or a full stop (407)
+        return len(words) >= 6 or bool(re.search(r'\S{2,}[.?]\s*$', whole.strip()))
     return (len(whole) > 26 and len(words) >= 4) or bool(re.search(r'\S{2,}[.?]\s*$', whole.strip())) and len(whole) > 6
 
 
@@ -525,13 +529,13 @@ def chem_structures(doc, seg, taken):
             hs = [it for it in its if abs(it[1].y - it[2].y) < 0.6 and abs(abs(it[1].x - it[2].x) - r.width) < 1.5]
             vs = [it for it in its if abs(it[1].x - it[2].x) < 0.6 and abs(abs(it[1].y - it[2].y) - r.height) < 1.5]
             return len(hs) == 2 and len(vs) == 2
-        if 8 <= r.width <= 60 and 4 <= r.height <= 20 and (len(its) == 1 and its[0][0] in ('re', 'qu') or _closed4(its)):
+        if 8 <= r.width <= 60 and 4 <= r.height <= 24 and (len(its) == 1 and its[0][0] in ('re', 'qu') or _closed4(its)):
             boxes.append(r)                                # a repeat-unit box (white / grey / black)
         elif all(it[0] in ('l', 're', 'qu') for it in its) and len(its) <= 40 and not d.get('fill'):
             for it in its:                          # (lines and boxes of a chain can be ONE path: 2020 ON 43 6(b))
                 if it[0] != 'l':
                     q_ = fitz.Rect(it[1].rect if it[0] == 'qu' else it[1])
-                    if 8 <= q_.width <= 60 and 4 <= q_.height <= 20:
+                    if 8 <= q_.width <= 60 and 4 <= q_.height <= 24:
                         boxes.append(q_)
                     continue
                 a, b = it[1], it[2]
@@ -583,10 +587,12 @@ def chem_structures(doc, seg, taken):
         groups.setdefault(find(i), []).append(i)
     vrules = []                                       # table column rules (a whole table may be one path of many lines)
     for d in clipped_drawings(page):
+        if d.get('color') is None and d.get('fill') is not None and min(d['fill'][:3]) > 0.98:
+            continue                                  # (an invisible white box is no rule: 2018 MJ 41 6(g), 403)
         for it in d['items']:
             if it[0] == 'l' and abs(it[1].x - it[2].x) < 0.6 and abs(it[1].y - it[2].y) > 20:
                 vrules.append(fitz.Rect(it[1].x - 0.3, min(it[1].y, it[2].y), it[1].x + 0.3, max(it[1].y, it[2].y)))
-            elif it[0] == 're' and it[1].height > 20:
+            elif it[0] == 're' and it[1].height > 20 and not (it[1].width <= 60 and it[1].height <= 24):   # (a 22 pt repeat-unit
                 vrules += [fitz.Rect(it[1].x0, it[1].y0, it[1].x0 + 0.5, it[1].y1), fitz.Rect(it[1].x1 - 0.5, it[1].y0, it[1].x1, it[1].y1)]
         if d['rect'].width < 1.6 and d['rect'].height > 20:
             vrules.append(fitz.Rect(d['rect']))
@@ -1534,7 +1540,7 @@ def extract(pdf_path, syllabus, year, session, pv):
         node['segments'].append(seg_rec)
         found = find_figures(doc, s, lines)
         if subjects.subject(syllabus)['maths_text'] or (_chem_nocap(doc, syllabus) and              # maths diagrams carry no 'Fig.' caption
-                                                        int(str(pv)[0]) not in subjects.subject(syllabus).get('mcq_papers', ())):
+                                                        int(str(pv)[0]) not in subjects.subject(syllabus).get('mcq_papers', ()) and str(pv) != '01'):   # (old '01' = MCQ paper 1, 405)
             # (ERROR_PATTERNS 68); nor do chemistry papers before 2023 (C2b, ERROR_PATTERNS 355: 0 figures in every theory /
             # practical paper of 2015 MJ and 2021-2022 - the diagrams were loose lines + text, rotated labels broken)
             dg_ = diagrams(doc, s, lines, found)

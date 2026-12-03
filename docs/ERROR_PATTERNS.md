@@ -1452,3 +1452,20 @@ KNOWN: 2005 MJ paper 1 (MCQ, old numbering '01') is treated as caption-less: dup
     'one-letter name above a drawing' rule took the 'A' / 'P' of the labels 'hydrocarbon A' / 'compound P', grew the box into
     the word and the sentence test then rejected the whole structure. -> a letter with a word right beside it (gap < 12 pt) is
     part of a label, never a name.
+
+## Chemistry known items cleared (2026-12-03, before C4)
+402. Two crops of ONE drawing in a question (extract cut it at a box, fit_crop grew both back: 2018 FM 42 5(d), 2018 ON 43 q6
+    struct4/5; approved 2022 ON 33 1(a)): store (chemistry) keeps the larger, grown to take the other's ink, and drops the other.
+403. Repeat-unit boxes 22 pt tall (2018 MJ 41 6(g)) were no 'box' (limit 20) and their sides counted as table rules, so the row of
+    the drawing task fell apart (grey box lost). -> box limit 24 pt; neither such boxes nor invisible white boxes are rules.
+405. 2005 MJ paper '01' (old numbering) was taken for a caption-less theory paper: duplicate 'diagram' crops beside figA. -> '01'
+    is the MCQ paper.
+407. A label sticking out of an apparatus drawing with 4-5 words ('lumps of magnesium carbonate' 2018 ON 61 q2, 'lumps of
+    copper(II) carbonate' 2018 ON 63 q1, 'aluminium oxide and cryolite' 2019 ON 43 3(b)) read as a sentence and was cut: for such
+    labels a sentence needs 6+ words or a full stop. fig_blast (all 638 QPs): 31 changes, all labels / merged rows / dropped
+    duplicates, looked at; C4 WATCH: 2015 FM 32 q5 crop now grows into the 'cambridge.com' watermark (not built yet).
+    Tried and reverted: structure cuts in MCQ stems (2018 ON 23 q12) - 400+ MCQ figures changed (option drawings too).
+STILL KNOWN after this (single questions / no wrong data): polymer continuation stub short in 4 MCQ figures (the stub is no
+    drawing or text the crop can see); 2019 MJ 52 q3 / 62 q4 merged MS cells drawn split; 2018 ON 23 q12 equation as text;
+    2024 MJ 12 q5 / 2026 MJ 12 q3 nuclide symbol missing in the editable text only; 2026 MJ 41 4(c)(i) / 63 2(a) overlap;
+    2025 ON 23 q36 options inside the picture; practical MS heading row at the end of q1 (2019 ON 51, 2020 ON 51-53, 2019 MJ 51).

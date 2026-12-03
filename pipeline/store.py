@@ -1409,6 +1409,33 @@ def build(pid):
             figs.append(save_figure(f, q, meta, qdoc, store))
         SIBLINGS[:] = []
         figs = merge_contained(figs, q['id'], store, lambda f: save_figure(f, q, meta, qdoc, store))   # Fig. 1.2 printed inside Fig. 1.3's crop: one picture, both names (Dhruv)
+        if subjects.is_chem(meta['syllabus']):     # two crops of ONE drawing (extract cut it at a box, fit_crop grew both back: 2018 FM
+            drop_ = set()                           # 42 5(d), 2018 ON 43 q6 struct4 / struct5): the one inside the other goes (402)
+            for x_ in figs:
+                for y_ in figs:
+                    if x_ is y_ or id(x_) in drop_ or id(y_) in drop_ or x_.get('caption') or y_.get('caption') \
+                            or '_opt' in x_['id'] or '_opt' in y_['id'] or x_['source']['page'] != y_['source']['page']:
+                        continue
+                    X, Y = fitz.Rect(x_['source']['box']), fitz.Rect(y_['source']['box'])
+                    if (X & Y).get_area() >= 0.9 * Y.get_area() and (X.get_area() > Y.get_area() or figs.index(x_) < figs.index(y_)):
+                        drop_.add(id(y_))
+            grow_ = {}
+            for x_ in figs:                         # the kept crop takes the other's ink too (E's CH3 under D+E, 2018 ON 43 q6)
+                for y_ in figs:
+                    if id(y_) in drop_ and id(x_) not in drop_ and x_ is not y_ and x_['source']['page'] == y_['source']['page'] \
+                            and (fitz.Rect(x_['source']['box']) & fitz.Rect(y_['source']['box'])).get_area() >= 0.9 * fitz.Rect(y_['source']['box']).get_area():
+                        U = fitz.Rect(grow_.get(id(x_), x_['source']['box'])) | fitz.Rect(y_['source']['box'])
+                        grow_[id(x_)] = U
+            for k_, x_ in enumerate(figs):
+                if id(x_) in grow_ and grow_[id(x_)] != fitz.Rect(x_['source']['box']):
+                    figs[k_] = save_figure({'id': x_['id'], 'page': x_['source']['page'], 'bbox': list(grow_[id(x_)]), 'caption': None},
+                                           q, meta, qdoc, store)
+            for y_ in [f_ for f_ in figs if id(f_) in drop_]:
+                try:
+                    os.remove(os.path.join(store, 'figures', y_['file']))
+                except Exception:
+                    pass
+            figs = [f_ for f_ in figs if id(f_) not in drop_]
         for lab in figs:                            # the caption line of each figure: layout words, tagged for renumbering
             cr = lab.pop('_cap', None)
             if cr is not None and lab.get('ref'):
