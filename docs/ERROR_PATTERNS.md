@@ -1424,3 +1424,12 @@ KNOWN: 2005 MJ paper 1 (MCQ, old numbering '01') is treated as caption-less: dup
     drawing-task row split (grey box missing); 2018 ON 43 q6 struct4 (D+E) and struct5 (E) overlap; question-side text-letter
     structures not cut (383 missed): 2018 ON 33 4(a), 2019 MJ 43 6(a)/6(b), 2018 ON 23 q12 - page view right, the editable copy
     keeps the letters.
+397. MCQ tick tables EMPTY in every chemistry paper rebuilt since C2b (2026-11-28): ticks / crosses are CONTROL CODES of symbol
+    fonts (MonotypeSorts 22 / 26 since 2016; nameless 2015 fonts 0x13 / 0x17), and 357 ('a control code is a space' - meant for
+    the BEL of 2021-2022) dropped them. Found because pass 2 rebuilt approved 2005-MJ / 2015-MJ (ticks vanished: picture
+    compare of every collateral question). -> store_text.odd: only BEL / backspace are spaces in chemistry. A scan (/tmp tool:
+    printed control-code glyphs inside a question piece vs ✓/✗/glyphs stored) found 65 questions: 7 C3b, 58 in approved
+    sessions (2005-MJ, 2015-MJ, 2019-ON, 2020-MJ, 2020-ON, 2021-MJ, 2021-ON, 2022-FM, 2022-MJ, 2022-ON, 2023-FM, 2023-MJ, 2023-ON,
+    2024-ON, 2025-ON). Dhruv 2026-12-03: fix C3b now (+ 2005-MJ / 2015-MJ, rebuilt in pass 2); the other approved sessions are
+    rebuilt in the rebuild owed before the MongoDB push. Lesson: a check round must compare the PRINTED symbols too - add the
+    tick scan to every chemistry check (claude_check has no such rule yet).

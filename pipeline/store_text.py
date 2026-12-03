@@ -152,8 +152,9 @@ def odd(ch, font):
     Chemistry: a control code (BEL before every line of 2021-2022 papers) is an invisible SPACE, never a glyph picture - its
     4 pt crop held the next letter's ink and, cached per font, laid that letter over every line start ('Ƭomplete', C2b 357)."""
     o = ord(ch[0])
-    if CHEM[0] and o < 32:
-        return False
+    if CHEM[0] and o in (7, 8):            # (only BEL / backspace: other control codes of symbol fonts are the printed ticks
+        return False                       #  and crosses - MonotypeSorts 22 / 26, 2015 nameless 0x13 / 0x17; 357 emptied every
+                                           #  MCQ tick table rebuilt since 2026-11-28, ERROR_PATTERNS 397)
     return (font.split('+')[-1], ch) in ODD_MATHS or o < 32 or any(k in font.lower() for k in DINGBAT) or (0xE000 <= o <= 0xF8FF and unpua(ch) == ch)
 
 

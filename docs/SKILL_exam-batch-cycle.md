@@ -185,3 +185,9 @@ MATHS_PLAN.md if the plan changed; docs/NEXT_CHAT.md prompt; `pipeline/push.sh`;
   a NOT DONE line can be stale. A blast with an old pipeline copy needs raw/ beside it (symlink), else every picture falls back.
 - (MR, 2026-12-01) Never revert figure files in bulk after a rebuild ('git checkout' of every modified figure undid real
   run.py output); revert by name only what a non-writing check touched.
+- (C3b, 2026-12-03) MS pictures (rule 389): inventory every MS picture of the batch (store ms_p images) and give EACH a spec
+  before pass 2 (structures, dot-and-cross, formulae as 'astext', duplicates 'drop'); a structure printed in pieces gets ONE spec
+  with 'cover' (390) - labels printed beside side-by-side structures go INTO the spec as bold shapes. Look at every redraw side
+  by side, and at stacked redraws in one row (empty bands, 390). A figure-rule change needs THREE blasts: fig_blast (extract +
+  fit_crop, run the old code twice if a change looks odd), the trim blast of store._chem_trim_prose on bank figure boxes, and a
+  part blast (marks + segments, keyed by question id + label path - parts carry no id) for a segmentation change.
