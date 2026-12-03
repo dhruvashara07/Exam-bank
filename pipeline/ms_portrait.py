@@ -299,7 +299,7 @@ def _subcolumns(ws, x0, ow, nw, pitch):
 def portrait_unit(u, W=523.0, widths=None, sizes=None, probe=False):
     """widths: {(ncol, column): width} for the fixed columns (see column_widths); sizes: {figure id: (w, h)};
     probe=True: only report the content width of the fixed columns -> (None, {'probe': {(ncol, c): width}, ...})."""
-    if u['w'] <= W + 2 and not FORCE_WRAP:
+    if u['w'] <= W + 2 and not FORCE_WRAP and not CHEM_RULED:
         return u, {'mode': 'same', 'why': 'portrait era', 'extra_lines': 0}
     if u.get('glyphs'):
         return _scaled(u, W, 'drawn symbol in the row')
@@ -607,6 +607,7 @@ def check(u, v):
 
 
 MIN_LABEL, MIN_MARKS, PAD = 40.0, 40.0, 12.0
+CHEM_RULED = False          # set by ms_layout.build: a chemistry portrait MS printed as a ruled table (2017 FM 32/42) is re-laid out
 FORCE_WRAP = False          # set by ms_layout.build: a portrait ruled table (2014 maths) is re-laid out like the landscape era
 EQUAL_FLEX = False          # set by ms_layout.build for maths: the two text columns get equal widths
 
@@ -617,7 +618,7 @@ def column_widths(units, W=523.0):
     need = collections.defaultdict(float)
     old = {}
     for u in units:
-        if u['w'] <= W + 2 and not FORCE_WRAP:
+        if u['w'] <= W + 2 and not FORCE_WRAP and not CHEM_RULED:
             continue
         _, info = portrait_unit(u, W, probe=True)
         if not info.get('probe'):

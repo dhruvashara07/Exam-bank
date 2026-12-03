@@ -482,6 +482,49 @@ def _merge_headings(out, L, M):
 
 
 
+def _chem_rule_bottom(u):
+    """(C4a, 2017 FM ruled portrait MS) A row whose box runs past the table's bottom rule (last row on a page: +6 pt) ends AT
+    that rule when nothing is printed below it - else our frame draws a second line under an empty band."""
+    hs = []
+    for l in u.get('lines', []):
+        m = re.fullmatch(r'M([\d.-]+) ([\d.-]+)H([\d.-]+)V([\d.-]+)H[\d.-]+Z', l.get('d', ''))
+        if m:
+            x0, y0, x1, y1 = map(float, m.groups())
+            if abs(y1 - y0) < 1.5 and abs(x1 - x0) > 20:
+                hs.append((max(y0, y1), abs(x1 - x0)))
+    ys = {}
+    for y, w in hs:
+        ys[round(y)] = ys.get(round(y), 0) + w
+    full = [y for y, w in ys.items() if w > 0.8 * u['w'] and 4 < y < u['h'] - 2]
+    if not full:
+        return u
+    yb = max(full) + 1
+    below = [t for t in u['text'] if t['y'] > yb - 2] + [f for f in u.get('figs', []) if f['y'] + f.get('h', 0) > yb]
+    if below:
+        return u
+    u = dict(u, h=float(yb))
+    u['lines'] = [l for l in u['lines'] if not any(float(v) > yb + 0.5 for v in re.findall(r'V([\d.-]+)', l.get('d', '')))]
+    return u
+
+
+def _chem_ruled(units):
+    """Chemistry (C4a, 2017 FM papers 32/42): a PORTRAIT mark scheme printed as a ruled table (label | Answer | Marks, thin filled
+    rects as column rules) fits our width, so it fell to the old text-MS path (_old_rows): the printed rules were copied beside
+    ours and multi-line answers got braces. A table with >= 3 column rules in most rows takes the normal table path."""
+    ruled = 0
+    for u in units:
+        xs = set()
+        for l in u.get('lines', []):
+            m = re.fullmatch(r'M([\d.-]+) ([\d.-]+)H([\d.-]+)V([\d.-]+)H[\d.-]+Z', l.get('d', ''))
+            if m and l.get('fill') not in (None, 'none'):
+                x0, y0, x1, y1 = map(float, m.groups())
+                if abs(x1 - x0) < 1.5 and abs(y1 - y0) > 4:
+                    xs.add(round(x0))
+        ruled += len(xs) >= 3
+    return ruled * 2 > len(units)
+
+
+
 def _old_rows(units, q, L=44.0, M=W - 44.0):
     """Old portrait mark schemes (up to 2016 FM: no table, 'n (a) answer ... B1'): put them in OUR table, like every
     other year (Dhruv 2026-11-06: 'we want each ms in our guideline layout, consistency in all ms').
@@ -1068,6 +1111,11 @@ def _cell_fallback(u, first):
         if hy[y] > 0.9 * u['w'] and 4 < y < h - 4 and ink_y and max(ink_y) < y:
             h = float(y); break
     full = sorted(x for x, c in cov.items() if c >= 0.6 * h and 20 < x < u['w'] - 8)
+    if MP.CHEM and first and first.get('edges'):     # (C4a 2017 MJ 41 1(c)) the Answer | Marks rule is missing beside an inner table
+        inner_ = [x for x, c in cov.items() if 20 < x and c < 0.6 * h and not any(abs(x - e) < 6 for e in first['edges'])]
+        if len(inner_) >= 2:                          # (only beside an inner table: its own rules; never a heading row, 2021 ON 63)
+            full = sorted(set(full) | {x for x, c in cov.items() if c >= 0.3 * h and 20 < x < u['w'] - 8 and x not in full
+                                       and any(abs(x - e) < 6 for e in first['edges'])})   # printed across both columns: still the column rule
     cx_ = [t['x'] + t['w'] / 2 for t in u['text']]
     four = bool(first) and len([w for w in first['new_w'] if w >= 20]) == 4
     while len(full) >= (4 if four else 2) and not any(c > full[-1] for c in cx_):
@@ -2188,6 +2236,7 @@ def build(q, store):
                 _close_brackets(v_)                   # (maths only: this branch; 0625 is frozen)
             return res
     MP.FORCE_WRAP = False
+    MP.CHEM_RULED = False
     if MP.EQUAL_FLEX and all(u['w'] <= W + 2 for _, u in uniq):
         ruled = _maths_ruled(uniq)                    # 2014 maths: a ruled table without a header, Q | Answer | Mark | Notes
         if ruled:
@@ -2196,7 +2245,12 @@ def build(q, store):
     uniq = [(r, _tighten(_under_images(_dedupe(_unshrink(_bottom_rule(u)))))) for r, u in uniq]
     uniq = _common_columns(uniq)
     units = [u for _, u in uniq]
-    if not MP.FORCE_WRAP and (all(u['w'] <= W + 2 for u in units) or int(q['id'].split('_')[1][:4]) < 2013):          # the old portrait era: our table too (no printed one to follow)
+    if MP.CHEM and int(q['id'].split('_')[1][:4]) >= 2013 and all(u['w'] <= W + 2 for u in units) and _chem_ruled(units):
+        MP.CHEM_RULED = True                          # (C4a) a ruled portrait table: re-laid out in our columns like the landscape era
+        units = [_chem_rule_bottom(u) for u in units]  # the row box runs 6 pt past the table's bottom rule at a page end
+        uniq = [(r, u) for (r, _), u in zip(uniq, units)]
+    if not MP.FORCE_WRAP and (all(u['w'] <= W + 2 for u in units) or int(q['id'].split('_')[1][:4]) < 2013) \
+            and not MP.CHEM_RULED:                    # the old portrait era: our table too (no printed one to follow)
         first = {'edges': [], 'new_edges': [44.0, W - 44.0], 'new_w': [44.0, W - 88.0, 44.0], 'default': True}
         out = _old_rows(units, q)
         if MP.CHEM:                                   # chemistry: the same proportion as its other tables (47 | 436 | 40)

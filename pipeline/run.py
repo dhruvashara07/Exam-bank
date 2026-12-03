@@ -438,7 +438,7 @@ def process(qp_path):
         q.update({'topic': None, 'subtopic': None, 'keywords': [], 'difficulty': None})
         q['pipeline_version'] = paths.PIPELINE_VERSION
         try:                                   # editable copy: text with bold/italic/sub/sup/maths, tables, figure refs
-            editable.build(doc, q)
+            editable.build(doc, q, msdoc)
         except Exception as e:                 # never lose a paper over it; the exact SVGs are the master copy
             q['review']['reasons'].append(f'editable content failed: {type(e).__name__}: {e}')
         OPT = 'options not found as text (likely in a table or diagrams)'

@@ -468,28 +468,82 @@ def _clean_chem(v):
     return re.sub(r'\x08?\ufffd+', lambda m_: '.' * m_.group().count('\ufffd'), v.replace('\x07', ''))
 
 
-def build(doc, q):
+_CODES = {}
+
+
+def _chem_codes(doc):
+    """(C4a, ERROR_PATTERNS 415) Control codes the editable copy kept as raw characters ('\\x16 \\x16 key' as MCQ option text,
+    'S + O \\x01 SO'): the printed symbol by its FONT, as the store draws them (398) - MonotypeSorts 22 / 26 = ✓ / ✗, the
+    nameless old fonts 'TT...o00' 19 / 23 / 1 = ✓ / ✗ / →; a narrow backspace (8) of a text font is invisible (removed).
+    One map per document; a code used by fonts that disagree is left alone."""
+    if doc is None:
+        return {}
+    k_ = (doc.name, len(doc))
+    if k_ in _CODES:
+        return _CODES[k_]
+    seen = {}
+    for page in doc:
+        for b in page.get_text('rawdict')['blocks']:
+            for l in b.get('lines', []):
+                for sp in l['spans']:
+                    fn = sp['font'].split('+')[-1]
+                    for ch in sp['chars']:
+                        o = ord(ch['c'][0])
+                        if o >= 32 or o in (7, 9, 10, 13):
+                            continue
+                        if 'sorts' in fn.lower():
+                            r = {22: '✓', 26: '✗'}.get(o)
+                        elif re.match(r'TT[0-9A-F]+o00$', fn):
+                            r = {19: '✓', 23: '✗', 1: '→'}.get(o)
+                        elif o == 8 and not any(x in fn.lower() for x in ('symbol', 'dingbat', 'wingding')) and \
+                                ch['bbox'][2] - ch['bbox'][0] < 6:
+                            r = ''
+                        else:
+                            r = None
+                        seen.setdefault(chr(o), set()).add(r)
+    out = {c: next(iter(v)) for c, v in seen.items() if len(v) == 1 and None not in v}
+    _CODES[k_] = out
+    if len(_CODES) > 64:
+        _CODES.clear(); _CODES[k_] = out
+    return out
+
+
+def build(doc, q, msdoc=None):
     global CHEM
     import subjects
     CHEM = subjects.is_chem(q.get('syllabus') or '')
     build_node(doc, q, q)
     if CHEM:                      # chemistry 2015+ PDFs put a BEL (\x07) before each paragraph: never in stored text (348)
+        cm_ = {}
+        try:
+            a_, b_ = _chem_codes(doc), _chem_codes(msdoc)
+            cm_ = {c: r for c, r in list(a_.items()) + list(b_.items()) if a_.get(c, r) == r and b_.get(c, r) == r}
+        except Exception:
+            cm_ = {}
+        tr_ = str.maketrans(cm_) if cm_ else None
+        def _fix(v):
+            if '\x07' in v or '\ufffd' in v:
+                v = _clean_chem(v)
+            if tr_ and any(c in v for c in cm_):
+                v = v.translate(tr_)
+            return v
         def _nobel(n):            # every string of the record (table cells in parts, answer lines too - C2b); layout / crops
             if isinstance(n, dict):   # still see the printed line as it is
                 for k, v in n.items():
                     if isinstance(v, str):
-                        if '\x07' in v or '\ufffd' in v:
-                            n[k] = _clean_chem(v)
+                        n[k] = _fix(v)
                     else:
                         _nobel(v)
             elif isinstance(n, list):
                 for i_, v in enumerate(n):
                     if isinstance(v, str):
-                        if '\x07' in v or '\ufffd' in v:
-                            n[i_] = _clean_chem(v)
+                        n[i_] = _fix(v)
                     else:
                         _nobel(v)
         _nobel(q)
+        for o_ in q.get('options') or []:     # (C4a, 416) the key beside an MCQ tick table read into the options:
+            if isinstance(o_.get('text'), str):   # 'A ✓ ✓ ✓ key', 'B ✓ ✗ ✗ ✓= gas is produced' -> 'A ✓ ✓ ✓', 'B ✓ ✗ ✗'
+                o_['text'] = re.sub(r'\s*\bkey$', '', re.sub(r'\s*[✓✗\x13\x16\x17\x1a]\s*=.*$', '', o_['text']))
 
 
 def node_html(node, depth=0):

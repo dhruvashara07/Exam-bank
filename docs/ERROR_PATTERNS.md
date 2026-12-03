@@ -1480,3 +1480,43 @@ STILL KNOWN after this (single questions / no wrong data): polymer continuation 
     space). Text-font codes differ by WIDTH: the printed '…' is >= 6 pt wide, the invisible ones (the 'About' code 3) are narrow.
     -> chemistry: a WIDE (>= 6 pt) text-font control code (not BEL / TAB / LF / CR) is drawn as a glyph; narrow ones stay spaces.
     Scan of every built chemistry question paper: only 2026-MJ has such codes (14). 'About' stays clean (2022 ON 62 q3(e)).
+
+## Chemistry C4a (2017-FM 2017-MJ 2017-ON 2016-ON, 60 papers, 2026-12-03, shared account)
+411. 2017 FM 32 / 42 mark schemes are PORTRAIT pages printed as a RULED table (label | Answer | Marks, thin filled rects); they fit
+    our width, so every row fell to the old text-MS path (_old_rows, meant for 2005 / 2013-2016 FM text schemes): the printed
+    rules were copied beside ours (double frames, an empty right strip), multi-line answers got '{' '}' braces, the printed label
+    column (74 pt) was kept. -> ms_layout._chem_ruled (>= 3 column rules in most rows) sets MP.CHEM_RULED: such tables take the
+    wrap path (portrait_unit / column_widths treat them like the landscape era) in our 47 | 436 | 40 columns; _chem_rule_bottom
+    ends a row at the table's bottom rule when nothing is printed below it (page-end rows ran 6 pt past it: a second line).
+    Blast (ms_layout old vs new on all 1489 chemistry MS questions): only the 14 FM 32/42 questions.
+412. 2016 ON 43 6(b)(ii) answer boxes 'C-[box]-C' / 'N-[box]-N': the four bonds of BOTH boxes are ONE stroked path 286 pt wide,
+    read by extract.chem_structures as a table rule through the cell -> the struct crops started at the bond line and cut the
+    C / N letters in half (the letters also stayed in the editable text). -> a horizontal line through the middle of an atom
+    word of the structure is a bond, never a cell rule. Blast (chem_structures old vs new on every page of the 53 papers with
+    structure crops): only the target page.
+413. '1(d)ii' (2017 ON 52, no brackets round the roman): the row lost its label, 1(d)(ii) had no mark scheme. -> ms.label_text
+    (chemistry) '1(d)ii' -> '1(d)(ii)'. Scan of every 0620 MS PDF: the only such label.
+414. 2017 MJ 41 1(c): an inner table (nuclide table) in a row whose Answer | Marks rule is printed only under the table (the top
+    part spans both columns) - _cell_fallback took the row's columns from rules covering >= 60 % of its height, found only the
+    outer ones and laid the row out shifted (text cut at the left, superscripts in the Marks column, 'Marks column adds up to
+    247'). -> chemistry: beside an inner table (>= 2 inner rules), a rule covering >= 30 % of the row at a column edge of the
+    scheme is the column rule. First try (no inner-table test) split the 'Tests on solid S' heading row of approved 2021 ON 63
+    q2 - caught by the blast, narrowed; blast after: only the target.
+415. Editable copy kept raw CONTROL CODES (scan of every chemistry bank string): MonotypeSorts ✓ / ✗ = '\x16' / '\x1a' in 99 MCQ
+    questions (options read '\x16 \x16 key'), old 2005/2015 fonts '\x13' / '\x17' (21) and '\x01' arrows ('S + O \x01 SO', 14),
+    a narrow ArialMT backspace '\x08' in 837 (invisible). The store drew them right (398); editable.build never mapped them.
+    -> editable._chem_codes: one map per QP / MS document from the FONT of each code (Sorts 22/26 = ✓/✗, TT..o00 19/23/1 =
+    ✓/✗/→, narrow text-font 8 = removed); a code whose fonts disagree stays. Tested on 2016 ON 11, 2016 ON 22, 2015 MJ 31.
+    APPROVED sessions get it at their next rebuild (owed before the MongoDB push: PROGRESS).
+416. The key beside an MCQ tick table ('key', '✓ = gas is produced', '✗ = true') was read into options A-D ('✓ ✗ ✗ ✓= gas is
+    produced'): 38 questions (15 in 2016 ON). -> editable.build (chemistry): a trailing 'key' and a '✓/✗ = ...' tail leave the
+    option text (the key stays as text in the content). Approved sessions: at their next rebuild.
+417. KNOWN (C4a, budget rule - page view right, only the editable copy): 2017 ON 31 7(b)(ii) structure INSIDE a sentence ('State
+    the name of the -COOH functional group': the crop holds the sentence start, a stray 'O' in (i)); 2016 ON 11-13 q9 / 21-23
+    q10 (one question, 6 variants) label 'aqueous copper(II) sulfate' inside the crop AND as a text line; 2016 ON 32 q2 bar
+    charts as axis numbers in the editable copy (no picture); 2017 ON 43 7(b)(iii) printed '7(b)(ii)' shown as printed (row with
+    a drawn box symbol: the relabel only runs in the re-wrap path; mapping right); editable '\x86' (box) 2017 ON 43 q7, '\x91' /
+    '\x93' quotes 2024 ON 53 / 63.
+Tool lessons: the claude_check / reasons page sheets draw 2017 MJ 31 / 62 crops with a page-box offset (wrong place on the page,
+    stored figures right) - judge those on the STORED sheet. A bank-string scan must walk the loaded strings: json.dumps escapes
+    control codes, so a regex over the dump finds none (my first scan missed 415).

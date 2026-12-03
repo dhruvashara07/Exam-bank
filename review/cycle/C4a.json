@@ -9,21 +9,170 @@
  ],
  "created": "2026-12-03T09:11:17+00:00",
  "phases": {
-  "build": [],
-  "claude": [],
+  "build": [
+   {
+    "start": "2026-12-03T09:11:43+00:00",
+    "end": "2026-12-03T09:24:45+00:00"
+   }
+  ],
+  "claude": [
+   {
+    "start": "2026-12-03T09:56:28+00:00",
+    "end": null
+   }
+  ],
   "claude1": [],
   "claude2": [],
   "review": [],
   "fix": []
  },
- "github_runs": [],
+ "github_runs": [
+  {
+   "id": 47073611503,
+   "name": "Question bank",
+   "branch": "main",
+   "conclusion": "success",
+   "start": "2026-12-03T09:11:45Z",
+   "end": "2026-12-03T09:24:36Z",
+   "minutes": 12.8
+  }
+ ],
  "counts": {},
- "errors": [],
+ "errors": [
+  {
+   "pattern": "411",
+   "kind": "new",
+   "what": "2017 FM 32/42 ruled portrait MS fell to the old text-MS path: printed rules copied beside ours, braces, wrong columns",
+   "fix": "ms_layout._chem_ruled / MP.CHEM_RULED: ruled portrait tables take the wrap path in our 47|436|40 columns; _chem_rule_bottom",
+   "found_by": "claude",
+   "at": "2026-12-03T09:33:00+00:00"
+  },
+  {
+   "pattern": "411",
+   "kind": "new",
+   "what": "2017 FM ruled portrait MS on the old text path",
+   "fix": "ms_layout._chem_ruled + CHEM_RULED, _chem_rule_bottom",
+   "found_by": "claude",
+   "at": "2026-12-03T09:56:13+00:00"
+  },
+  {
+   "pattern": "412",
+   "kind": "new",
+   "what": "bond path read as a cell rule cut struct letters (2016 ON 43)",
+   "fix": "extract.chem_structures: line through an atom is a bond",
+   "found_by": "claude",
+   "at": "2026-12-03T09:56:13+00:00"
+  },
+  {
+   "pattern": "413",
+   "kind": "new",
+   "what": "label slip 1(d)ii lost the row (2017 ON 52)",
+   "fix": "ms.label_text chemistry",
+   "found_by": "claude",
+   "at": "2026-12-03T09:56:13+00:00"
+  },
+  {
+   "pattern": "414",
+   "kind": "new",
+   "what": "inner-table row shifted (2017 MJ 41 1(c))",
+   "fix": "_cell_fallback column rule beside an inner table",
+   "found_by": "claude",
+   "at": "2026-12-03T09:56:13+00:00"
+  },
+  {
+   "pattern": "415",
+   "kind": "new",
+   "what": "raw control codes in the editable copy (99+ MCQ ticks)",
+   "fix": "editable._chem_codes per font",
+   "found_by": "claude",
+   "at": "2026-12-03T09:56:13+00:00"
+  },
+  {
+   "pattern": "416",
+   "kind": "new",
+   "what": "MCQ key read into options",
+   "fix": "editable: key tails stripped",
+   "found_by": "claude",
+   "at": "2026-12-03T09:56:13+00:00"
+  },
+  {
+   "pattern": "389",
+   "kind": "new",
+   "what": "8 MS pictures spec'd (covalent dot-and-cross: 'open' circles, pair distance)",
+   "fix": "chem_structs + chem_draw dotcross extension",
+   "found_by": "claude",
+   "at": "2026-12-03T09:56:13+00:00"
+  }
+ ],
  "tokens": [],
  "events": [
   {
    "at": "2026-12-03T09:11:17+00:00",
    "task": "start C4a --subject"
+  },
+  {
+   "at": "2026-12-03T09:11:43+00:00",
+   "task": "phase C4a build"
+  },
+  {
+   "at": "2026-12-03T09:11:43+00:00",
+   "task": "pass 1 dispatch"
+  },
+  {
+   "at": "2026-12-03T09:24:45+00:00",
+   "task": "gh C4a 47073611503"
+  },
+  {
+   "at": "2026-12-03T09:24:45+00:00",
+   "task": "phase C4a build"
+  },
+  {
+   "at": "2026-12-03T09:25:28+00:00",
+   "task": "step 1b: MS pictures + reasons"
+  },
+  {
+   "at": "2026-12-03T09:33:00+00:00",
+   "task": "error C4a --pattern"
+  },
+  {
+   "at": "2026-12-03T09:37:36+00:00",
+   "task": "step 1b: checks + ms reasons"
+  },
+  {
+   "at": "2026-12-03T09:55:42+00:00",
+   "task": "step 1b done: reasons 0 open"
+  },
+  {
+   "at": "2026-12-03T09:56:13+00:00",
+   "task": "error C4a --pattern"
+  },
+  {
+   "at": "2026-12-03T09:56:13+00:00",
+   "task": "error C4a --pattern"
+  },
+  {
+   "at": "2026-12-03T09:56:13+00:00",
+   "task": "error C4a --pattern"
+  },
+  {
+   "at": "2026-12-03T09:56:13+00:00",
+   "task": "error C4a --pattern"
+  },
+  {
+   "at": "2026-12-03T09:56:13+00:00",
+   "task": "error C4a --pattern"
+  },
+  {
+   "at": "2026-12-03T09:56:13+00:00",
+   "task": "error C4a --pattern"
+  },
+  {
+   "at": "2026-12-03T09:56:13+00:00",
+   "task": "error C4a --pattern"
+  },
+  {
+   "at": "2026-12-03T09:56:28+00:00",
+   "task": "phase C4a claude"
   }
  ]
 }

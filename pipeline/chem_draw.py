@@ -103,7 +103,9 @@ def draw_dotcross(spec):
     """Dot-and-cross diagram of ions (Dhruv 2026-12-01: 'redraw them, layout as printed'), coordinates in pt as printed:
     ions [{c: [x, y], r: [shell radii], label, e: [[shell, angle (0 top, clockwise), 'x' | 'o' | pair 'xx' / 'oo' / 'xo' / 'ox']]}],
     brackets [[x_line, y0, y1, serif (+ right / - left)]], charges [{t: '+' | '-', c: [x, y], s: half size}], dotlines
-    [[x0, x1, y]], dot (radius), cross (half size), pair (half distance of a pair), sw (line width)."""
+    [[x0, x1, y]], dot (radius), cross (half size), pair (half distance of a pair), sw (line width).
+    Covalent diagrams (2017 ON 41 4(c)(ii), C4a): an electron item may carry a 4th value = its distance from the centre in pt
+    (a shared pair in the overlap of two shells, not on a shell line); 'open': true draws 'o' as an open circle (as printed)."""
     dot, crs, pr, sw = spec.get('dot', 4.0), spec.get('cross', 2.8), spec.get('pair', 5.2), spec.get('sw', 0.75)
     W, H = spec['w'], spec['h']
     y_off = spec.get('top', 0.0)                           # room above the printed box (a charge printed above it)
@@ -130,14 +132,17 @@ def draw_dotcross(spec):
         else:
             t = lab; w_ = tw(lab, size)
         o.append(f'<text x="{cx - w_ / 2:.2f}" y="{cy + 0.36 * size:.2f}" font-family="{FAMILY}" font-size="{size}" fill="#000">{t}</text>')
-        for sh, ang, kind in ion['e']:
-            r = ion['r'][sh]
+        for item in ion['e']:
+            sh, ang, kind = item[:3]
+            r = item[3] if len(item) > 3 else ion['r'][sh]
             a = math.radians(ang)
             px, py = cx + r * math.sin(a), cy - r * math.cos(a)
             tx, ty = math.cos(a), math.sin(a)
             pts = [(px, py, kind)] if len(kind) == 1 else [(px - pr * tx, py - pr * ty, kind[0]), (px + pr * tx, py + pr * ty, kind[1])]
             for x, y, k in pts:
-                if k == 'o':
+                if k == 'o' and spec.get('open'):
+                    o.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="{dot}" fill="none" stroke="#000" stroke-width="{sw}"/>')
+                elif k == 'o':
                     o.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="{dot}" fill="#000"/>')
                 else:
                     o.append(f'<path d="M{x - crs:.2f},{y - crs:.2f}L{x + crs:.2f},{y + crs:.2f}M{x - crs:.2f},{y + crs:.2f}L{x + crs:.2f},{y - crs:.2f}" '

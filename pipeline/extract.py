@@ -697,8 +697,12 @@ def chem_structures(doc, seg, taken):
         # cut to its cell: never the header text or the rules around it
         if in_cell:
             cy_, cx_ = (r.y0 + r.y1) / 2, (r.x0 + r.x1) / 2
-            ups = [h.y0 for h in hrules if h.y0 < cy_ and h.x0 < cx_ < h.x1 and h.width > r.width]     # (rules span the cell;
-            dns = [h.y0 for h in hrules if h.y0 > cy_ and h.x0 < cx_ < h.x1 and h.width > r.width]     # a C-H-H bond line
+            # (C4a 2016 ON 43 6(b)(ii): the bonds of TWO answer boxes 'C-[box]-C', 'N-[box]-N' are ONE path 286 pt wide, read as
+            #  a cell rule through the letters: the crop cut the letters in half) - a line through the middle of an atom is a bond
+            hr_ = [h for h in hrules if not any(r.contains(o) and o.y0 + 2 < h.y0 < o.y1 - 2 and h.x0 - 20 < (o.x0 + o.x1) / 2 < h.x1 + 20
+                                                for o in atoms)]
+            ups = [h.y0 for h in hr_ if h.y0 < cy_ and h.x0 < cx_ < h.x1 and h.width > r.width]     # (rules span the cell;
+            dns = [h.y0 for h in hr_ if h.y0 > cy_ and h.x0 < cx_ < h.x1 and h.width > r.width]     # a C-H-H bond line
             lfs = [v.x0 for v in vrules if v.x0 < cx_ and v.y0 <= r.y0 + 1 and v.y1 >= r.y1 - 1]       # does not)
             rts = [v.x0 for v in vrules if v.x0 > cx_ and v.y0 <= r.y0 + 1 and v.y1 >= r.y1 - 1]
             cell_ = fitz.Rect(max(lfs) if lfs else r.x0 - 3, max(ups) if ups else r.y0 - 3,
