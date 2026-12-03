@@ -78,6 +78,18 @@ def paper_files():
     return sorted(glob.glob(os.path.join(BANK, '*', '*', '*', 'p*', 'paper.json')))
 
 
+def paper_json(pid):
+    """The bank paper.json of a paper id; files another process is rewriting at that moment are skipped (408)."""
+    import json as _j
+    for p in paper_files():
+        try:
+            if paper_id(_j.load(open(p))) == pid:
+                return p
+        except Exception:
+            continue
+    raise FileNotFoundError(pid)
+
+
 def svg_files():
     return sorted(glob.glob(os.path.join(BANK, '**', '*.svg'), recursive=True))
 

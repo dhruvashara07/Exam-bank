@@ -1309,7 +1309,7 @@ def plain(units):
 
 
 def build(pid):
-    pj = [p for p in paths.paper_files() if paths.paper_id(json.load(open(p))) == pid][0]
+    pj = paths.paper_json(pid)      # (race-tolerant: parallel builds rewrite other papers' paper.json, 408)
     meta = json.load(open(pj))
     raw = os.path.join(paths.ROOT, 'raw', meta['syllabus'], f"{meta['year']}-{meta['session']}")
     pv = meta['paper_code'].split('/')[1]
@@ -1946,7 +1946,7 @@ def verify(pids, show=12, repair=True):
         store = paths.store_dir(pid)
         if not os.path.isdir(store):
             build(pid)
-        pj = [p for p in paths.paper_files() if paths.paper_id(json.load(open(p))) == pid][0]
+        pj = paths.paper_json(pid)
         meta = json.load(open(pj))
         raw = os.path.join(paths.ROOT, 'raw', meta['syllabus'], f"{meta['year']}-{meta['session']}")
         pv = meta['paper_code'].split('/')[1]

@@ -21,7 +21,7 @@ for s in sess:
                             for c in sp['chars']:
                                 o=ord(c['c'][0]) if c['c'] else 99
                                 r=fitz.Rect(c['bbox'])
-                                if o<32 and o not in (7,8,9,10) and B.contains(fitz.Point((r.x0+r.x1)/2,(r.y0+r.y1)/2)) and not any(bx.contains(r) for bx in boxes) and r.width>2:
+                                if o<32 and o not in (7,8,9,10) and (('sorts' in sp['font'].lower()) or 'symbol' in sp['font'].lower() or re.match(r'TT[0-9A-F]+o00$', sp['font'].split('+')[-1])) and B.contains(fitz.Point((r.x0+r.x1)/2,(r.y0+r.y1)/2)) and not any(bx.contains(r) for bx in boxes) and r.width>2:
                                     n+=1
                 if n:
                     have=sum(1 for t in u['text'] if t['t'] in ('✓','✗','✔','✘'))+len(u.get('glyphs') or [])

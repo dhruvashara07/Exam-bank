@@ -403,7 +403,7 @@ def scale_note(page, fig_rect):
 
 
 def build(pid):
-    pj = [p for p in paths.paper_files() if paths.paper_id(json.load(open(p))) == pid][0]
+    pj = paths.paper_json(pid)
     meta = json.load(open(pj))
     qp_pdf, ms_pdf = paths.raw_pdfs(meta['question_ids'][0])[:2] if False else (None, None)
     raw = os.path.join(paths.ROOT, 'raw', meta['syllabus'], f"{meta['year']}-{meta['session']}")

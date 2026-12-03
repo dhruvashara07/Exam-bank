@@ -1469,3 +1469,10 @@ STILL KNOWN after this (single questions / no wrong data): polymer continuation 
     drawing or text the crop can see); 2019 MJ 52 q3 / 62 q4 merged MS cells drawn split; 2018 ON 23 q12 equation as text;
     2024 MJ 12 q5 / 2026 MJ 12 q3 nuclide symbol missing in the editable text only; 2026 MJ 41 4(c)(i) / 63 2(a) overlap;
     2025 ON 23 q36 options inside the picture; practical MS heading row at the end of q1 (2019 ON 51, 2020 ON 51-53, 2019 MJ 51).
+408. 'store build failed: FileNotFoundError' in the Action (2015 MJ 31, 2018 MJ 32, 2018 ON 51, 2019 ON 23, 2023 MJ 62, 2023 ON 23 /
+    31, 2025 ON 53 - random, never locally): store.build found its paper.json by READING EVERY paper.json of the bank while the
+    other pool processes were rewriting theirs. -> paths.paper_json(pid) skips files it cannot read (store.py, store_units.py).
+    Same cause as the old 'store build failed' entries of pattern 340.
+409. The '°' of '/°C' (and arrows) in 2021-2022 question papers are control codes of SymbolMT; 357 made them spaces ('temperature
+    / C'). -> symbol-font control codes are drawn like dingbats; TEXT-font codes (ArialMT 2 / 3 ...) stay spaces: they are
+    invisible and, drawn, mark the next letter (tried: 'About' got a dot). tick_scan counts symbol / dingbat codes only.
