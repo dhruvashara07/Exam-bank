@@ -818,3 +818,6 @@ the other open items (see earlier entries) still wait for approval; hourly task 
 - Round 57 (23 items) published. Slow / costly: three blasts for the label rule (fig_blast run twice to rule out noise),
   part-blast keys collided once (rerun), the first 397 fix made TAB a glyph (one extra GitHub run). Lesson: test a store_text
   change on a paper with TABs and ticks locally (run.py, then revert) before dispatching.
+- 2026-12-03 (later): Dhruv: round 57 done (4 wrong: arrows font size, nuclide notation, space under structures, compound C not
+  a picture). All fixed as classes (398-401); C3b approved. The Action failed to store 2 papers once (transient, pattern 340
+  class) - checked the queue after the run, which is now a fixed step.

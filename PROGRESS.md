@@ -73,9 +73,13 @@ Read this first in every session. Update it before ending a session.
   tick fix narrowed: TAB stays a space). Reasons: 0 open (59 passed, 26 verified, 15 known = ERROR_PATTERNS 396). checks.py
   66/66 0 blocking; golden 0; nothing under 0625/0607. Round 57 (23 items) on the shared page
   https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8.
-  NEXT for C3b: read round 57 (db collection feedback_r57), fix wrong items as classes, approve the 66 C3b papers, re-approve
-  changed approved papers (2005-MJ p01; 2015-MJ p11/p12/p31/p33; 2019-ON 41 q5; 2020-MJ 31 q7, 43 q8, 63 q1; 2020-ON 42 q4;
-  2021-FM 32 q5, 42 q5; 2022-MJ 62 q2; 2022-ON 32 q4, 43 q3; 2023-MJ 41 q7; 2024-ON 43 q6).
+  2026-12-03 (later): round 57 closed (19 ok, 4 wrong -> 398 old-font arrows / ticks as text, 399 nuclide notation, 400 6 pt
+  under every redraw (35 questions; approved 2025 ON 33 4(h) spec was wrong: O- -> O-H), 401 label letters ('hydrocarbon A')
+  are no names - 3 more question structures cut). Run 5 (47055698784); 2015 MJ 31 built locally (Action: transient 'store
+  build failed' for 2015 MJ 31 and 2018 MJ 32 - 2018 MJ 32 keeps its run-4 store, complete; its queue entry is stale).
+  C3b APPROVED (66 papers); 37 changed approved papers re-approved. Golden 0, nothing under 0625/0607.
+  NEXT chemistry: batch C4 (2015-FM 2015-ON 2016-FM 2016-MJ 2016-ON 2017-FM 2017-MJ 2017-ON, 104 papers: split C4a / C4b), or
+  first the OWED rebuild below if Dhruv prefers.
   OWED (Dhruv 2026-12-03, 397): rebuild on GitHub the approved sessions whose tick tables are empty (2019-ON 2020-MJ 2020-ON
   2021-MJ 2021-ON 2022-FM 2022-MJ 2022-ON 2023-FM 2023-MJ 2023-ON 2024-ON 2025-ON; check: pipeline/tick_scan.py <sessions> = 0
   missing) together with the C0/C1 rebuild owed before the MongoDB push; re-approve after a look at the changed questions.

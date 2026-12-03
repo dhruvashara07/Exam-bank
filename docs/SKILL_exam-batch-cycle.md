@@ -191,3 +191,5 @@ MATHS_PLAN.md if the plan changed; docs/NEXT_CHAT.md prompt; `pipeline/push.sh`;
   by side, and at stacked redraws in one row (empty bands, 390). A figure-rule change needs THREE blasts: fig_blast (extract +
   fit_crop, run the old code twice if a change looks odd), the trim blast of store._chem_trim_prose on bank figure boxes, and a
   part blast (marks + segments, keyed by question id + label path - parts carry no id) for a segmentation change.
+- (C3b round 57) After EVERY GitHub run: grep review/queue.json for 'store build failed' in the batch's papers (transient
+  Action failures happen: 2015 MJ 31 / 2018 MJ 32 in run 5) and `pipeline/tick_scan.py <sessions>` = 0 missing.

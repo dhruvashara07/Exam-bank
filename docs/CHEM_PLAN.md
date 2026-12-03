@@ -200,3 +200,4 @@ proportion')
 66 papers. Every MS picture spec'd (rule 389, 390 'cover'); fixes 390-395; 397 tick tables (control codes of symbol fonts are
 drawn, BEL / TAB are spaces). 4 GitHub runs (pass 1, pass 2, 2 for 397). Round 57 (23 items). Known: 396. Owed: rebuild of the
 approved sessions with empty tick tables (PROGRESS). Every chemistry check from now: pipeline/tick_scan.py <sessions> = 0.
+Round 57 closed (4 wrong -> 398-401); C3b APPROVED 2026-12-03. Next: C4 (split C4a / C4b) or the owed tick rebuild first.

@@ -37,7 +37,7 @@
   "fix": [
    {
     "start": "2026-12-03T06:46:53+00:00",
-    "end": null
+    "end": "2026-12-03T07:26:57+00:00"
    }
   ]
  },
@@ -77,11 +77,21 @@
    "start": "2026-12-03T05:35:25Z",
    "end": "2026-12-03T05:51:47Z",
    "minutes": 16.4
+  },
+  {
+   "id": 47055698784,
+   "name": "Question bank",
+   "branch": "main",
+   "conclusion": null,
+   "start": "2026-12-03T07:09:56Z",
+   "end": "2026-12-03T07:10:02Z",
+   "minutes": 0.1
   }
  ],
  "counts": {
   "papers": 66,
-  "round_items": 23
+  "round_items": 23,
+  "wrong_items": 4
  },
  "errors": [
   {
@@ -139,6 +149,38 @@
    "fix": "",
    "found_by": "claude",
    "at": "2026-12-03T05:23:37+00:00"
+  },
+  {
+   "pattern": null,
+   "kind": "new",
+   "what": "",
+   "fix": "",
+   "found_by": "dhruv",
+   "at": "2026-12-03T07:26:57+00:00"
+  },
+  {
+   "pattern": null,
+   "kind": "new",
+   "what": "",
+   "fix": "",
+   "found_by": "dhruv",
+   "at": "2026-12-03T07:26:57+00:00"
+  },
+  {
+   "pattern": null,
+   "kind": "new",
+   "what": "",
+   "fix": "",
+   "found_by": "dhruv",
+   "at": "2026-12-03T07:26:57+00:00"
+  },
+  {
+   "pattern": null,
+   "kind": "new",
+   "what": "",
+   "fix": "",
+   "found_by": "dhruv",
+   "at": "2026-12-03T07:26:57+00:00"
   }
  ],
  "tokens": [],
@@ -302,6 +344,34 @@
   {
    "at": "2026-12-03T07:09:48+00:00",
    "task": "push r57 fixes, run 5"
+  },
+  {
+   "at": "2026-12-03T07:10:20+00:00",
+   "task": "gh C3b 47055698784"
+  },
+  {
+   "at": "2026-12-03T07:26:57+00:00",
+   "task": "count C3b wrong_items=4"
+  },
+  {
+   "at": "2026-12-03T07:26:57+00:00",
+   "task": "error C3b 398"
+  },
+  {
+   "at": "2026-12-03T07:26:57+00:00",
+   "task": "error C3b 399"
+  },
+  {
+   "at": "2026-12-03T07:26:57+00:00",
+   "task": "error C3b 400"
+  },
+  {
+   "at": "2026-12-03T07:26:57+00:00",
+   "task": "error C3b 401"
+  },
+  {
+   "at": "2026-12-03T07:26:57+00:00",
+   "task": "phase C3b fix"
   }
  ]
 }
