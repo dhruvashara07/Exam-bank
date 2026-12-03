@@ -1476,3 +1476,7 @@ STILL KNOWN after this (single questions / no wrong data): polymer continuation 
 409. The '°' of '/°C' (and arrows) in 2021-2022 question papers are control codes of SymbolMT; 357 made them spaces ('temperature
     / C'). -> symbol-font control codes are drawn like dingbats; TEXT-font codes (ArialMT 2 / 3 ...) stay spaces: they are
     invisible and, drawn, mark the next letter (tried: 'About' got a dot). tick_scan counts symbol / dingbat codes only.
+410. 2026 MJ 12 q37 'formed by ……1…… of an ……2……' lost its ellipses (ArialMT control code 2 is a printed '…', 409 kept it a
+    space). Text-font codes differ by WIDTH: the printed '…' is >= 6 pt wide, the invisible ones (the 'About' code 3) are narrow.
+    -> chemistry: a WIDE (>= 6 pt) text-font control code (not BEL / TAB / LF / CR) is drawn as a glyph; narrow ones stay spaces.
+    Scan of every built chemistry question paper: only 2026-MJ has such codes (14). 'About' stays clean (2022 ON 62 q3(e)).

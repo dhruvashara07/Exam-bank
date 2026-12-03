@@ -312,7 +312,11 @@ def unit(doc, pno, clip, figs, cstyle, store, docname, ctx=None):
             dx, dy = l['dir'][0] * m.a + l['dir'][1] * m.c, l['dir'][0] * m.b + l['dir'][1] * m.d
             for s in l['spans']:
                 font = s['font']
-                if any(odd(c['c'], font) for c in s['chars']) or (MATHS and re.search(r'mt\s*extra', font.lower())
+                wide_cc = _is_chem_doc(doc) and any(c['c'] and ord(c['c'][0]) < 32 and ord(c['c'][0]) not in (7, 8, 9, 10, 13)
+                                                    and c['bbox'][2] - c['bbox'][0] >= 6 and 'allandnone' not in font.lower()
+                                                    for c in s['chars'])   # (a WIDE control code of a text font is a printed
+                #   symbol - the '…' of '……1……', 2026 MJ 12 q37; narrow ones are invisible and stay spaces, 410)
+                if wide_cc or any(odd(c['c'], font) for c in s['chars']) or (MATHS and re.search(r'mt\s*extra', font.lower())
                                                                     and any(c['c'].strip() for c in s['chars'])) \
                         or (MATHS and font.split('+')[-1] == 'MMEtc' and any(c['c'] == 'o' for c in s['chars'])) \
                         or (MATHS and any(cstyle.get((round(c['origin'][0], 1), round(c['origin'][1], 1))) == 'sym' for c in s['chars'])) \
@@ -327,6 +331,9 @@ def unit(doc, pno, clip, figs, cstyle, store, docname, ctx=None):
                     for c in s['chars']:
                         if not c['c'].strip() and ord(c['c'][0]) >= 32:
                             continue
+                        if wide_cc and ord(c['c'][0]) < 32 and not odd(c['c'], font) and \
+                                (ord(c['c'][0]) in (7, 8, 9, 10, 13) or c['bbox'][2] - c['bbox'][0] < 6):
+                            continue               # (BEL / narrow invisible codes beside it stay spaces, 410)
                         q = fitz.Rect(c['bbox']).quad * m
                         r = q.rect
                         if r.is_empty or not inside(r) or in_fig(r):
