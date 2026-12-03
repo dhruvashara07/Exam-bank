@@ -1984,6 +1984,33 @@ def _chem_left(rows, info):
 _CHEM_SPECS = None
 
 
+def _chem_nuclide(u):
+    """Chemistry (Dhruv round 57, 2018 MJ 31 6(d)): a nuclide printed on THREE lines in the mark scheme ('235' / 'U' / '92',
+    small numbers above and below the symbol, left-aligned with it) is set in standard notation: mass number up, proton number
+    down, both LEFT of the symbol (399)."""
+    T = u.get('text') or []
+    for s in T:
+        if not re.fullmatch(r'[A-Z][a-z]?', s['t']):
+            continue
+        sz = s.get('s', 11)
+        num = lambda t: re.fullmatch(r'\d{1,3}', t['t']) and t.get('s', 11) < 0.8 * sz and abs(t['x'] - s['x']) < 4
+        up = [t for t in T if num(t) and 8 <= s['y'] - t['y'] <= 15]
+        dn = [t for t in T if num(t) and 5 <= t['y'] - s['y'] <= 12]
+        if len(up) != 1 or len(dn) != 1 or any(t is not s and abs(t['y'] - s['y']) < 4 and 0 < t['x'] - s['x'] < 40 for t in T):
+            continue
+        a_, b_ = up[0], dn[0]
+        top = a_['y']
+        w = max(a_.get('w', 0), b_.get('w', 0))
+        for t, dy in ((a_, -0.42 * sz), (b_, 0.22 * sz)):
+            t['x'] = round(s['x'] + w - t.get('w', 0), 2)          # right-aligned before the symbol
+            t['y'] = round(s['y'] + dy, 2)
+        s['x'] = round(s['x'] + w + 0.5, 2)
+        lift = a_['y'] - top                                         # the group starts where the printed one did
+        for t in (a_, b_, s):
+            t['y'] = round(t['y'] - lift, 2)
+    return u
+
+
 def _chem_redraw(u, store):
     """Chemistry (Dhruv round 55, CHEM_PLAN 14): a mark-scheme picture that is a displayed formula with a spec in
     pipeline/chem_structs.json is replaced by OUR drawing (chem_draw: MS font 11 pt, clean bonds, printed colours); the row
@@ -2104,7 +2131,11 @@ def _chem_redraw(u, store):
         sid = {id(e) for _, e in side}
         under = [(k_, e) for k_, e, a_, b_ in items() if e is not im and id(e) not in sid and a_ >= oy1 - 1]
         busy = [e for k_, e, a_, b_ in items() if e is not im and id(e) not in sid and a_ < oy1 - 1 and b_ > oy0 + min(h, im['h']) + 1]
-        ddy = (dh + 1.5) if dh > 0 else (dh if (dh < -3 and not busy) else 0.0)
+        room_ = min([a_ for k_, e, a_, b_ in items() if e is not im and a_ >= oy1 - 1] + [u['h']]) - oy1   # printed space under it
+        need_ = max(0.0, 6.0 - room_)             # Dhruv round 57 ('empty space needed' under a drawing): keep 6 pt (400)
+        ddy = dh + max(1.5, need_) if dh > 0 else dh + need_
+        if dh <= 0 and (busy or -3 <= ddy <= 0):
+            ddy = 0.0
         if ddy:
             for k_, e in under:
                 e['y'] = round(e['y'] + ddy, 2)
@@ -2135,7 +2166,7 @@ def build(q, store):
     if not uniq:
         return None
     if MP.CHEM:                                       # chemistry: displayed formulae REDRAWN from their checked specs (CHEM_PLAN 14)
-        uniq = [(r, _chem_redraw(u, store)) for r, u in uniq]
+        uniq = [(r, _chem_redraw(_chem_nuclide(copy.deepcopy(u)), store)) for r, u in uniq]
     uniq.sort(key=lambda ru: (ru[1]['src']['page'], ru[1]['src']['box'][1]))   # the mark scheme's own order (2017 ON 41 q8: 8 Hydroelectric (a)(b)(c), 8 Tidal flow (a)(b)(c) ...)
     if MP.EQUAL_FLEX:                                 # maths: its own cell layout (pipeline/ms_maths.py, MS_TABLE_RULES 24)
         import ms_maths

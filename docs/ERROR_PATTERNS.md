@@ -1434,3 +1434,21 @@ KNOWN: 2005 MJ paper 1 (MCQ, old numbering '01') is treated as caption-less: dup
     2024-ON, 2025-ON). Dhruv 2026-12-03: fix C3b now (+ 2005-MJ / 2015-MJ, rebuilt in pass 2); the other approved sessions are
     rebuilt in the rebuild owed before the MongoDB push. Lesson: a check round must compare the PRINTED symbols too - add the
     tick scan to every chemistry check (claude_check has no such rule yet).
+
+## Chemistry round 57 (Dhruv, 2026-12-03: 23 items, 4 wrong)
+398. 2015 MJ 31 2(a) 'font size different': the arrows restored by 397 were glyph PICTURES, a picture in a text block stops the
+    re-wrap, so the whole Answer cell was scaled down. -> store (chemistry): the control-code symbols of old fonts are TEXT
+    (nameless TT...o00: 1 = '→', 19 = '✓', 23 = '✗'; MonotypeSorts 22 = '✓', 26 = '✗' - every code looked at on a contact
+    sheet of all 0620 PDFs). Takes effect at the next store build (pass of the session); tick_scan stays 0.
+399. 2018 MJ 31 6(d) (calibration item, mine): the MS prints the nuclide on three lines ('235' / 'U' / '92'); Dhruv: standard
+    notation. -> ms_layout._chem_nuclide: small numbers right above and below a symbol, left-aligned with it, nothing beside
+    -> mass number up, proton number down, LEFT of the symbol. MS blast over all 0620: only this question (other stacked
+    numbers are formula subscripts, looked at).
+400. 2018 MJ 42 7(c)(ii) / 7(d)(ii): no space under the redrawn structures (the row closed to the drawing). -> _chem_redraw keeps
+    6 pt under every redraw (adds what the printed space lacks). MS blast: 35 questions with redraws changed (spacing only, all
+    looked at on 5 sheets); found and fixed there: approved 2025 ON 33 4(h) spec drew 'O-' and left the print's '-H' (print:
+    O-H) - spec corrected with 'cover'.
+401. 2019 MJ 43 6(b) compound C (and 6(a), 2018 ON 33 4(a) - the 383 misses of 396) were letters in the editable text: the
+    'one-letter name above a drawing' rule took the 'A' / 'P' of the labels 'hydrocarbon A' / 'compound P', grew the box into
+    the word and the sentence test then rejected the whole structure. -> a letter with a word right beside it (gap < 12 pt) is
+    part of a label, never a name.

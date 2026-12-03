@@ -332,6 +332,13 @@ def unit(doc, pno, clip, figs, cstyle, store, docname, ctx=None):
                         if r.is_empty or not inside(r) or in_fig(r):
                             continue
                         mark = TICKS.get((dingbat_family(font), ord(c['c'][0])))
+                        if not mark and _is_chem_doc(doc) and ord(c['c'][0]) < 32:   # chemistry: the control-code symbols of
+                            fn_ = font.split('+')[-1]                                     # old fonts are TEXT (Dhruv r57: '2a font
+                            if 'sorts' in fn_.lower():                                    # size different' - a glyph picture stopped
+                                mark = {22: '✓', 26: '✗'}.get(ord(c['c'][0]))           # the re-wrap; 398)
+                            elif re.match(r'TT[0-9A-F]+o00$', fn_):
+                                mark = {19: '✓', 23: '✗'}.get(ord(c['c'][0])) or \
+                                    ('→' if ord(c['c'][0]) == 1 else None)
                         if mark:                      # Dhruv, rounds 19-20: a tick/cross is drawn as a real ✓ / ✗, centred where it was
                             sz = round(s['size'], 2)
                             tw_ = symbol_width(mark, sz)

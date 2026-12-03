@@ -649,7 +649,8 @@ def chem_structures(doc, seg, taken):
                 r = r | o
         for o, t in words:                            # one-letter names right above each drawing ('P', 'Q', ...: 2021 ON 33 5(c))
             if re.fullmatch(r'[A-Z]', t) and 0 <= r.y0 - o.y1 <= 12 and r.x0 <= o.x0 and o.x1 <= r.x1 and \
-                    not any(o2 is not o and abs(o2.y0 - o.y0) < 3 and abs(o2.x0 - o.x0) < 40 for o2, t2 in words):
+                    not any(o2 is not o and abs(o2.y0 - o.y0) < 3 and (abs(o2.x0 - o.x0) < 40 or 0 <= o.x0 - o2.x1 < 12 or 0 <= o2.x0 - o.x1 < 12)
+                            for o2, t2 in words):   # (nor the 'A' of a label 'hydrocarbon A' / 'compound P': 2019 MJ 43 q6, round 57, 401)
                 r = r | o                             # (alone on its line: never the bold 'X' of 'polymer X is shown')
         cand[k] = r
     again = True                                      # drawings of one row side by side: ONE picture (as the C2b rule)
