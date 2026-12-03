@@ -1,14 +1,20 @@
 {
  "paper": "0620_2023MJ_22",
  "pipeline_version": "2.1",
- "checked_at": "2026-11-28T12:26Z",
+ "checked_at": "2026-12-03T08:10Z",
  "clean": true,
- "warnings": 2,
+ "warnings": 3,
  "problems": [
   {
    "id": "0620_2023MJ_22_q06",
    "kind": "text",
    "detail": "editable text has 95% of the printed words",
+   "blocking": false
+  },
+  {
+   "id": "0620_2023MJ_22_q15",
+   "kind": "text",
+   "detail": "editable text has 91% of the printed words",
    "blocking": false
   },
   {
@@ -19,7 +25,7 @@
   }
  ],
  "flags": [],
- "text_score_min": 0.953,
+ "text_score_min": 0.909,
  "text_scores": {
   "0620_2023MJ_22_q01": 1.0,
   "0620_2023MJ_22_q02": 1.0,
@@ -35,7 +41,7 @@
   "0620_2023MJ_22_q12": 1.0,
   "0620_2023MJ_22_q13": 1.0,
   "0620_2023MJ_22_q14": 1.0,
-  "0620_2023MJ_22_q15": 0.977,
+  "0620_2023MJ_22_q15": 0.909,
   "0620_2023MJ_22_q16": 1.0,
   "0620_2023MJ_22_q17": 1.0,
   "0620_2023MJ_22_q18": 0.967,
