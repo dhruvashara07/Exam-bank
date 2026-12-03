@@ -1,6 +1,6 @@
 # C3b pass 2 (diff against pass 1)
 
-Reasons: 100; verified 5, NOT FIXED 3, NEW 5; changed questions 229 (211 collateral).
+Reasons: 100; verified 5, NOT FIXED 3, NEW 0; changed questions 222 (205 collateral).
 
 Look only at: NOT FIXED, NEW and COLLATERAL changes (each is set to fixed / passed / ask).
 
@@ -12,15 +12,9 @@ Look only at: NOT FIXED, NEW and COLLATERAL changes (each is set to fixed / pass
 
 ## NEW
 
-- de19550bb0 0620_2018MJ_31_q05 verify: 5(b): missing 0.0% extra 1.5%
-- 64a993ea4b 0620_2018MJ_31_q07 verify: 7(a)(i): missing 0.0% extra 2.8%
-- 73b777b5ec 0620_2018MJ_33_q08 verify: 8(d): missing 0.0% extra 1.1%
-- b0906785a5 0620_2018MJ_41_q02 verify: 2(a): missing 0.0% extra 1.1%
-- 77e9451d34 0620_2018MJ_41_q02 verify: 2(d)(ii) ms: missing 0.0% extra 1.4%
 
 ## Changed questions
 
-- 0620_2018FM_12_q20 [q] expected
 - 0620_2018FM_32_q01 [q] COLLATERAL
 - 0620_2018FM_32_q02 [q] COLLATERAL
 - 0620_2018FM_32_q03 [q] COLLATERAL
@@ -41,8 +35,6 @@ Look only at: NOT FIXED, NEW and COLLATERAL changes (each is set to fixed / pass
 - 0620_2018FM_62_q02 [q] COLLATERAL
 - 0620_2018FM_62_q03 [q] COLLATERAL
 - 0620_2018FM_62_q04 [q] COLLATERAL
-- 0620_2018MJ_12_q23 [q] COLLATERAL
-- 0620_2018MJ_13_q40 [q] COLLATERAL
 - 0620_2018MJ_31_q01 [q] COLLATERAL
 - 0620_2018MJ_31_q02 [q] COLLATERAL
 - 0620_2018MJ_31_q03 [q] COLLATERAL
@@ -105,9 +97,6 @@ Look only at: NOT FIXED, NEW and COLLATERAL changes (each is set to fixed / pass
 - 0620_2018MJ_63_q01 [q] COLLATERAL
 - 0620_2018MJ_63_q02 [q] COLLATERAL
 - 0620_2018MJ_63_q03 [q] COLLATERAL
-- 0620_2018ON_11_q04 [q] COLLATERAL
-- 0620_2018ON_11_q14 [q] COLLATERAL
-- 0620_2018ON_11_q38 [q] COLLATERAL
 - 0620_2018ON_31_q01 [q] COLLATERAL
 - 0620_2018ON_31_q02 [q] COLLATERAL
 - 0620_2018ON_31_q03 [q] COLLATERAL
@@ -186,7 +175,6 @@ Look only at: NOT FIXED, NEW and COLLATERAL changes (each is set to fixed / pass
 - 0620_2019FM_62_q02 [q] COLLATERAL
 - 0620_2019FM_62_q03 [q] COLLATERAL
 - 0620_2019FM_62_q04 [q] COLLATERAL
-- 0620_2019MJ_12_q39 [q] COLLATERAL
 - 0620_2019MJ_31_q01 [q] COLLATERAL
 - 0620_2019MJ_31_q02 [q] COLLATERAL
 - 0620_2019MJ_31_q03 [q] COLLATERAL
