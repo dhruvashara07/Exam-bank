@@ -112,6 +112,10 @@ Read this first in every session. Update it before ending a session.
   2022 ON 51 q2, 2023 ON 62 q2, 2025 MJ 61 q2 (labels / tree slots now inside the crop).
   Round 46 (19 items: 6 fixes, 4 decisions, 5 round-44 rechecks, 4 calibration) on the shared page
   https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8.
+- BIOLOGY 0610 STORED (2026-12-03, not processed - no 0610 pipeline yet): 1,616 PDFs 2002-ON .. 2026-MJ in Releases raw-0610-2002..2026,
+  checked: every manifest entry is in Releases with its size, every qp/ms's printed 0610/<paper> + session matches its folder
+  (2002-ON MS are scans, looked at). 0610_w08_qp_o3 (letter o) stored as 2008-ON/qp_03 via store-bio-2. Branch store-bio keeps 3
+  unneeded files (0610_y19_et / _sy syllabus docs, 2nd copy 0610_s15_ir_52_et); store-bio-2 can be deleted (Claude's git got 403).
 - MATHS NEXT: PAUSED by Dhruv 2026-12-01 (work moved to chemistry C3a). Later: Batch M3b when Dhruv uploads 2019 MJ
   (NEXT_CHAT 'Maths M3b'). Rounds 53 + 54 closed (all ok after 373). Every 0607 paper is approved; MongoDB push of maths not
   done (Dhruv's call). Small known (372): 2 standalone figure crops, 2018 ON 62 spiral grid as layout.
