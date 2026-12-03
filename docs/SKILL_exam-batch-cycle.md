@@ -193,3 +193,6 @@ MATHS_PLAN.md if the plan changed; docs/NEXT_CHAT.md prompt; `pipeline/push.sh`;
   part blast (marks + segments, keyed by question id + label path - parts carry no id) for a segmentation change.
 - (C3b round 57) After EVERY GitHub run: grep review/queue.json for 'store build failed' in the batch's papers (transient
   Action failures happen: 2015 MJ 31 / 2018 MJ 32 in run 5) and `pipeline/tick_scan.py <sessions>` = 0 missing.
+- Dispatching the bank workflow ('sessions' input, via REST: gh api -X POST .../actions/workflows/bank.yml/dispatches -f ref=main
+  -f 'inputs[sessions]=0620/2026-MJ'): ALWAYS give the syllabus prefix. A bare '2026-MJ' rebuilds physics too (frozen!).
+  A push touching bank/** also starts a 'push' run - poll the workflow_dispatch run id, not the newest run.

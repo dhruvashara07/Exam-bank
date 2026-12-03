@@ -16,4 +16,4 @@ check round (also: review/queue.json 'store build failed' = 0 for the batch, pat
 picture redraws in the batch itself, my review round, fix as classes (maths-gated), full MS blast after every ms.py change,
 golden 0, nothing under 0625/0620, approve, docs, push with pipeline/push.sh, write the NEXT line. Ask me with options only
 for real decisions. Keep messages short.
-
+Owed rebuild is DONE (PROGRESS 2026-12-03 end). GitHub dispatches: always 'sessions=0620/<session>' (a bare session rebuilds frozen physics).

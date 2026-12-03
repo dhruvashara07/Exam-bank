@@ -821,3 +821,9 @@ the other open items (see earlier entries) still wait for approval; hourly task 
 - 2026-12-03 (later): Dhruv: round 57 done (4 wrong: arrows font size, nuclide notation, space under structures, compound C not
   a picture). All fixed as classes (398-401); C3b approved. The Action failed to store 2 papers once (transient, pattern 340
   class) - checked the queue after the run, which is now a fixed step.
+- 2026-12-03 (end): Dhruv: 'complete still owed task and incomplete things before going to new batch'. Owed rebuild of all
+  built chemistry sessions done (C0/C1 345/346/348 + ticks 397); found and fixed on the way: duplicate figures (402), label /
+  box rules (403-407), the Action's paper.json read race (408), SymbolMT degree signs (409), ArialMT ellipsis (410). 62
+  changed approved questions compared old vs new; approvals refreshed. Slip: dispatched 'sessions=2026-MJ' without '0620/' -
+  the Action rebuilt FROZEN physics 2026-MJ; reverted exactly (no diff), golden 0, MongoDB sync off. Lesson: always
+  '0620/<session>' in a dispatch (written in PROGRESS and the skill file).

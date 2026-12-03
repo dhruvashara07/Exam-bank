@@ -78,11 +78,14 @@ Read this first in every session. Update it before ending a session.
   are no names - 3 more question structures cut). Run 5 (47055698784); 2015 MJ 31 built locally (Action: transient 'store
   build failed' for 2015 MJ 31 and 2018 MJ 32 - 2018 MJ 32 keeps its run-4 store, complete; its queue entry is stale).
   C3b APPROVED (66 papers); 37 changed approved papers re-approved. Golden 0, nothing under 0625/0607.
-  NEXT chemistry: batch C4 (2015-FM 2015-ON 2016-FM 2016-MJ 2016-ON 2017-FM 2017-MJ 2017-ON, 104 papers: split C4a / C4b), or
-  first the OWED rebuild below if Dhruv prefers.
-  OWED (Dhruv 2026-12-03, 397): rebuild on GitHub the approved sessions whose tick tables are empty (2019-ON 2020-MJ 2020-ON
-  2021-MJ 2021-ON 2022-FM 2022-MJ 2022-ON 2023-FM 2023-MJ 2023-ON 2024-ON 2025-ON; check: pipeline/tick_scan.py <sessions> = 0
-  missing) together with the C0/C1 rebuild owed before the MongoDB push; re-approve after a look at the changed questions.
+  2026-12-03 (end): OWED rebuild DONE (runs 47061665674, 47066561281, 47071232835): all 23 built chemistry sessions rebuilt
+  with 345/346/348 (C0/C1) and 397-410; tick_scan 0 missing; 62 changed approved questions compared old vs new, no
+  regression; approvals refreshed (pending 0). New: 402 duplicate figures, 403-407 label / box rules, 408 Action paper.json
+  race (0 failures since), 409 SymbolMT '°' / arrows, 410 wide ArialMT codes ('……' 2026 MJ 12 q37). Still-known list:
+  ERROR_PATTERNS after 407. Golden 0, physics untouched (one wrong dispatch '2026-MJ' rebuilt physics 2026-MJ - reverted
+  exactly, commit e68e1b961; nothing reached MongoDB, sync is off).
+  NEXT chemistry: batch C4a (C4 = 2015-FM 2015-ON 2016-FM 2016-MJ 2016-ON 2017-FM 2017-MJ 2017-ON, 104 papers: split C4a / C4b).
+  Dispatch sessions ALWAYS with the syllabus: '0620/2015-FM'. C4 WATCH: 2015 FM 32 q5 crop into the watermark.
 - 2026-11-18: CHEM stored: 1599 of 1600 PDFs in Releases (only chemistry_0652_to_0620_mapping.pdf, not a Cambridge name,
   stays on branch store-chem). inbox.py now keeps gt/ci/ir/in/eq/one-digit/combined files (302 had been skipped).
   Branches store-chem and store-chem-rest: Dhruv deletes them (this session cannot delete branches).
