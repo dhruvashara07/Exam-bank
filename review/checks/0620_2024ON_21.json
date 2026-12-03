@@ -1,7 +1,7 @@
 {
  "paper": "0620_2024ON_21",
  "pipeline_version": "2.1",
- "checked_at": "2026-11-27T09:18Z",
+ "checked_at": "2026-12-03T08:13Z",
  "clean": true,
  "warnings": 1,
  "problems": [
@@ -12,7 +12,13 @@
    "blocking": false
   }
  ],
- "flags": [],
+ "flags": [
+  {
+   "id": "0620_2024ON_21_q14",
+   "kind": "flag",
+   "detail": "options not found as text (likely in a table or diagrams)"
+  }
+ ],
  "text_score_min": 1.0,
  "text_scores": {
   "0620_2024ON_21_q01": 1.0,

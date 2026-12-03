@@ -1,12 +1,25 @@
 {
  "paper": "0620_2024ON_11",
  "pipeline_version": "2.1",
- "checked_at": "2026-11-27T09:18Z",
+ "checked_at": "2026-12-03T08:13Z",
  "clean": true,
- "warnings": 0,
- "problems": [],
- "flags": [],
- "text_score_min": 1.0,
+ "warnings": 1,
+ "problems": [
+  {
+   "id": "0620_2024ON_11_q26",
+   "kind": "text",
+   "detail": "editable text has 94% of the printed words",
+   "blocking": false
+  }
+ ],
+ "flags": [
+  {
+   "id": "0620_2024ON_11_q25",
+   "kind": "flag",
+   "detail": "options not found as text (likely in a table or diagrams)"
+  }
+ ],
+ "text_score_min": 0.941,
  "text_scores": {
   "0620_2024ON_11_q01": 1.0,
   "0620_2024ON_11_q02": 1.0,
@@ -33,7 +46,7 @@
   "0620_2024ON_11_q23": 1.0,
   "0620_2024ON_11_q24": 1.0,
   "0620_2024ON_11_q25": 1.0,
-  "0620_2024ON_11_q26": 1.0,
+  "0620_2024ON_11_q26": 0.941,
   "0620_2024ON_11_q27": 1.0,
   "0620_2024ON_11_q28": 1.0,
   "0620_2024ON_11_q29": 1.0,
