@@ -67,8 +67,18 @@ Read this first in every session. Update it before ending a session.
   handwritten structures redrawn). C3a APPROVED (60 papers incl. 2021 FM 42); 19 changed approved papers re-approved.
 - C3b (2018-FM 2018-MJ 2018-ON 2019-FM 2019-MJ, 66 papers): record pushed, GitHub pass 1 DONE (run 46686062092, 8.7 min, 91 open
   reasons: 20 ms_picture, 17 ms_table, 23 figure crop notes, 11 text %, 4 marksum ...; the new struct cuts already in it).
-  NEXT for C3b: step 1b (reasons.py classes / sheets / set); MS pictures by rule 389: spec the 28 structure pictures
-  (2018 MJ 42 q7: pieces -> one spec), drop / astext the text-able ones, apparatus stays; pass 2; Claude check; round 57.
+  2026-12-03: step 1b DONE. All 30 C3b MS pictures are specs (390 'cover' for structures in pieces; stacked-redraw empty bands
+  fixed in 6 approved questions too). Fixes 390-395, 397 (MCQ tick tables EMPTY in every chemistry paper rebuilt since C2b:
+  control codes of symbol fonts). GitHub runs: pass 1, pass 2 (46966414920), run 3 + 4 (47042260055 - tick fix, 47043690790 -
+  tick fix narrowed: TAB stays a space). Reasons: 0 open (59 passed, 26 verified, 15 known = ERROR_PATTERNS 396). checks.py
+  66/66 0 blocking; golden 0; nothing under 0625/0607. Round 57 (23 items) on the shared page
+  https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8.
+  NEXT for C3b: read round 57 (db collection feedback_r57), fix wrong items as classes, approve the 66 C3b papers, re-approve
+  changed approved papers (2005-MJ p01; 2015-MJ p11/p12/p31/p33; 2019-ON 41 q5; 2020-MJ 31 q7, 43 q8, 63 q1; 2020-ON 42 q4;
+  2021-FM 32 q5, 42 q5; 2022-MJ 62 q2; 2022-ON 32 q4, 43 q3; 2023-MJ 41 q7; 2024-ON 43 q6).
+  OWED (Dhruv 2026-12-03, 397): rebuild on GitHub the approved sessions whose tick tables are empty (2019-ON 2020-MJ 2020-ON
+  2021-MJ 2021-ON 2022-FM 2022-MJ 2022-ON 2023-FM 2023-MJ 2023-ON 2024-ON 2025-ON; check: pipeline/tick_scan.py <sessions> = 0
+  missing) together with the C0/C1 rebuild owed before the MongoDB push; re-approve after a look at the changed questions.
 - 2026-11-18: CHEM stored: 1599 of 1600 PDFs in Releases (only chemistry_0652_to_0620_mapping.pdf, not a Cambridge name,
   stays on branch store-chem). inbox.py now keeps gt/ci/ir/in/eq/one-digit/combined files (302 had been skipped).
   Branches store-chem and store-chem-rest: Dhruv deletes them (this session cannot delete branches).

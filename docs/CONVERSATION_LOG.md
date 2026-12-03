@@ -810,3 +810,11 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   text if it can be text, our drawing for structures, crop only apparatus / graphs (389). Fixed his 4 round-56 notes.
   C3a approved. Lesson: local rebuild of all papers re-encodes / re-fits some approved crops (2025 ON 62, 2015 MJ 61, 2005 MJ
   01): restore unintended changes per question before pushing.
+
+## 2026-12-03 - Chemistry C3b (shared account)
+- Dhruv: continue C3b at step 1b; MS pictures by rule 389. Done: 30 specs (split pieces -> one spec with 'cover'), fixes 390-395.
+- Found 397 (my compare of approved questions changed by pass 2): every MCQ tick table rebuilt since C2b was empty. Asked:
+  Dhruv chose 'C3b only now' - the other approved sessions are rebuilt later with the owed C0/C1 rebuild (PROGRESS).
+- Round 57 (23 items) published. Slow / costly: three blasts for the label rule (fig_blast run twice to rule out noise),
+  part-blast keys collided once (rerun), the first 397 fix made TAB a glyph (one extra GitHub run). Lesson: test a store_text
+  change on a paper with TABs and ticks locally (run.py, then revert) before dispatching.

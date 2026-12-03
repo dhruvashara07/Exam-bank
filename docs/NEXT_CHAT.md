@@ -1,11 +1,10 @@
 # Prompt for the next chat
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: git pull,
-then every file it lists (chemistry: docs/CHEM_PLAN.md, sections 13 and 14 first), PROGRESS.md NEXT line first. Section 5
-(usage budget) applies.
-Task: chemistry batch C3b (2018-FM 2018-MJ 2018-ON 2019-FM 2019-MJ): GitHub pass 1 is DONE (91 open reasons) - continue at
-step 1b (PLAYBOOK 1a.2). MS pictures follow rule ERROR_PATTERNS 389 (text if it can be text, our drawing for structures,
-crop only apparatus): spec the 28 structure pictures (2018 MJ 42 q7 is split into pieces). Pass 2, Claude check, ONE round on
-the shared page (https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8, round 57), approve, docs, push with pipeline/push.sh.
+then every file it lists (chemistry: docs/CHEM_PLAN.md sections 13-15 first), PROGRESS.md NEXT line first. Section 5 (usage
+budget) applies.
+Task: chemistry C3b round 57 on the shared page (https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8): read my answers
+(feedback_r57), fix wrong items as classes, approve the 66 C3b papers and re-approve the changed approved papers (list in
+PROGRESS), docs, push with pipeline/push.sh. Ask me with options only for real decisions. Keep messages short.
 
 # Maths M3b (only when Dhruv has uploaded 2019 MJ; separate chat, shared account)
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: git pull,

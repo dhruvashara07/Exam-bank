@@ -1421,7 +1421,8 @@ KNOWN: 2005 MJ paper 1 (MCQ, old numbering '01') is treated as caption-less: dup
 396. KNOWN (C3b, budget rule: single questions): 2019 MJ 52 q3 / 62 q4 merged MS table cells drawn split (words all there);
     polymer MCQ figures 2018 FM 22 q40, 2018 ON 21-23 q40: left continuation bond short; 2018 ON 61 q2 label 'lumps of magnesium
     carbonate' cut (ONE text line object with the left label, not split by 391); 2018 MJ 42 q5 long label cut; 2018 MJ 41 6(g)
-    drawing-task row split (grey box missing); 2018 ON 43 q6 struct4 (D+E) and struct5 (E) overlap; question-side text-letter
+    drawing-task row split (grey box missing); 2018 ON 43 q6 struct4 (D+E) and struct5 (E) overlap; 2018 FM 42 5(d) two
+    crops of one structure drawn on top of each other (looks right); question-side text-letter
     structures not cut (383 missed): 2018 ON 33 4(a), 2019 MJ 43 6(a)/6(b), 2018 ON 23 q12 - page view right, the editable copy
     keeps the letters.
 397. MCQ tick tables EMPTY in every chemistry paper rebuilt since C2b (2026-11-28): ticks / crosses are CONTROL CODES of symbol

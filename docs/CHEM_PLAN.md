@@ -195,3 +195,8 @@ proportion')
 - MS dot-and-cross diagrams (4, 2025 ON 31/32/33): REDRAW them (circles, crosses, dots, brackets, charges sharp; layout as printed).
 - MS apparatus sketches (~20): KEEP as printed pictures.
 
+
+## 15. C3b (2026-12-03, shared account)
+66 papers. Every MS picture spec'd (rule 389, 390 'cover'); fixes 390-395; 397 tick tables (control codes of symbol fonts are
+drawn, BEL / TAB are spaces). 4 GitHub runs (pass 1, pass 2, 2 for 397). Round 57 (23 items). Known: 396. Owed: rebuild of the
+approved sessions with empty tick tables (PROGRESS). Every chemistry check from now: pipeline/tick_scan.py <sessions> = 0.

@@ -23,12 +23,17 @@
   "claude": [
    {
     "start": "2026-12-02T19:21:34+00:00",
-    "end": null
+    "end": "2026-12-03T05:56:20+00:00"
    }
   ],
   "claude1": [],
   "claude2": [],
-  "review": [],
+  "review": [
+   {
+    "start": "2026-12-03T05:57:57+00:00",
+    "end": null
+   }
+  ],
   "fix": []
  },
  "github_runs": [
@@ -58,9 +63,21 @@
    "start": "2026-12-03T05:23:44Z",
    "end": "2026-12-03T05:23:49Z",
    "minutes": 0.1
+  },
+  {
+   "id": 47043690790,
+   "name": "Question bank",
+   "branch": "main",
+   "conclusion": "success",
+   "start": "2026-12-03T05:35:25Z",
+   "end": "2026-12-03T05:51:47Z",
+   "minutes": 16.4
   }
  ],
- "counts": {},
+ "counts": {
+  "papers": 66,
+  "round_items": 23
+ },
  "errors": [
   {
    "pattern": null,
@@ -232,6 +249,34 @@
   {
    "at": "2026-12-03T05:35:19+00:00",
    "task": "397 narrowed (TAB glyphs), run 4"
+  },
+  {
+   "at": "2026-12-03T05:51:54+00:00",
+   "task": "gh C3b 47043690790"
+  },
+  {
+   "at": "2026-12-03T05:54:05+00:00",
+   "task": "claude_check on 66 papers"
+  },
+  {
+   "at": "2026-12-03T05:56:20+00:00",
+   "task": "phase C3b claude"
+  },
+  {
+   "at": "2026-12-03T05:56:20+00:00",
+   "task": "round 57 build"
+  },
+  {
+   "at": "2026-12-03T05:57:57+00:00",
+   "task": "count C3b papers=66"
+  },
+  {
+   "at": "2026-12-03T05:57:57+00:00",
+   "task": "phase C3b review"
+  },
+  {
+   "at": "2026-12-03T05:58:17+00:00",
+   "task": "docs, push; round 57 out"
   }
  ]
 }
