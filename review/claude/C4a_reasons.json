@@ -700,9 +700,9 @@
 "part": "7(a)(ii)",
 "blocking": false,
 "rid": "a42abab7b1",
-"status": "open",
-"note": "",
-"pattern": null,
+"status": "fixed",
+"note": "spec'd redraws, looked at",
+"pattern": 389,
 "from": "pass2"
 },
 {
@@ -712,9 +712,9 @@
 "part": "7(b)(iii)",
 "blocking": false,
 "rid": "d5cf0df18f",
-"status": "open",
-"note": "",
-"pattern": null,
+"status": "fixed",
+"note": "spec'd redraws, looked at",
+"pattern": 389,
 "from": "pass2"
 },
 {
@@ -724,8 +724,8 @@
 "part": "",
 "blocking": false,
 "rid": "6bc862c842",
-"status": "verified",
-"note": "spec'd: redrawn structures / dot-and-cross (2017 ON 41 covalent, 412), looked at side by side",
+"status": "fixed",
+"note": "spec'd redraws, looked at",
 "pattern": 389,
 "from": "pass1",
 "pass2": "gone"
@@ -737,8 +737,8 @@
 "part": "",
 "blocking": false,
 "rid": "1e74e2c615",
-"status": "verified",
-"note": "spec'd: redrawn structures / dot-and-cross (2017 ON 41 covalent, 412), looked at side by side",
+"status": "fixed",
+"note": "spec'd redraws, looked at",
 "pattern": 389,
 "from": "pass1",
 "pass2": "gone"
@@ -815,8 +815,8 @@
 "part": "",
 "blocking": false,
 "rid": "6522bad459",
-"status": "not fixed",
-"note": "tick-table options were raw control codes + the key: now ✓/✗ without the key (416)",
+"status": "passed",
+"note": "options now ✓/✗ without the key text: fewer words is right",
 "pattern": 415,
 "from": "pass1",
 "pass2": "present"
@@ -984,8 +984,8 @@
 "part": "",
 "blocking": false,
 "rid": "f027885253",
-"status": "not fixed",
-"note": "the 247 came from the broken 1(c) layout; fixed",
+"status": "passed",
+"note": "hint reads the inner-table numbers; layout fixed (414), checks marks = total",
 "pattern": 414,
 "from": "pass1",
 "pass2": "present"
@@ -997,8 +997,8 @@
 "part": "1(c)",
 "blocking": false,
 "rid": "5a6f2f8bc6",
-"status": "open",
-"note": "",
+"status": "passed",
+"note": "1(c) nuclide table: lines + text, values = print",
 "pattern": null,
 "from": "pass2"
 },

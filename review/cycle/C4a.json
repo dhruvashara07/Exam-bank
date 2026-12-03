@@ -18,12 +18,17 @@
   "claude": [
    {
     "start": "2026-12-03T09:56:28+00:00",
-    "end": null
+    "end": "2026-12-03T10:11:58+00:00"
    }
   ],
   "claude1": [],
   "claude2": [],
-  "review": [],
+  "review": [
+   {
+    "start": "2026-12-03T10:11:58+00:00",
+    "end": null
+   }
+  ],
   "fix": []
  },
  "github_runs": [
@@ -35,9 +40,21 @@
    "start": "2026-12-03T09:11:45Z",
    "end": "2026-12-03T09:24:36Z",
    "minutes": 12.8
+  },
+  {
+   "id": 47081072271,
+   "name": "Question bank",
+   "branch": "main",
+   "conclusion": "success",
+   "start": "2026-12-03T09:56:40Z",
+   "end": "2026-12-03T10:08:31Z",
+   "minutes": 11.8
   }
  ],
- "counts": {},
+ "counts": {
+  "papers": 60,
+  "round_items": 15
+ },
  "errors": [
   {
    "pattern": "411",
@@ -173,6 +190,26 @@
   {
    "at": "2026-12-03T09:56:28+00:00",
    "task": "phase C4a claude"
+  },
+  {
+   "at": "2026-12-03T09:56:39+00:00",
+   "task": "pass 2 dispatch"
+  },
+  {
+   "at": "2026-12-03T10:08:47+00:00",
+   "task": "gh C4a 47081072271"
+  },
+  {
+   "at": "2026-12-03T10:11:58+00:00",
+   "task": "phase C4a claude"
+  },
+  {
+   "at": "2026-12-03T10:11:58+00:00",
+   "task": "count C4a papers=60"
+  },
+  {
+   "at": "2026-12-03T10:11:58+00:00",
+   "task": "phase C4a review"
   }
  ]
 }

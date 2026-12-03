@@ -84,7 +84,13 @@ Read this first in every session. Update it before ending a session.
   race (0 failures since), 409 SymbolMT '°' / arrows, 410 wide ArialMT codes ('……' 2026 MJ 12 q37). Still-known list:
   ERROR_PATTERNS after 407. Golden 0, physics untouched (one wrong dispatch '2026-MJ' rebuilt physics 2026-MJ - reverted
   exactly, commit e68e1b961; nothing reached MongoDB, sync is off).
-  NEXT chemistry: batch C4a (C4 = 2015-FM 2015-ON 2016-FM 2016-MJ 2016-ON 2017-FM 2017-MJ 2017-ON, 104 papers: split C4a / C4b).
+- 2026-12-03: C4a (2017-FM 2017-MJ 2017-ON 2016-ON, 60 papers) built: pass 1 (run 47073611503) + pass 2 (47081072271), reasons 0
+  open (42 fixed, 64 passed, 11 known), checks 60/60 0 blocking, tick_scan 0, queue clean. Fixes 411-416 (2017 FM ruled
+  portrait MS, struct cell cut, '1(d)ii', inner-table row, editable control codes + MCQ key), 8 MS pictures spec'd. Known 417.
+  OWED: 415/416 reach APPROVED sessions only at their next rebuild (99 MCQ tick options, 837 questions with '\x08') - rebuild
+  all chemistry before the MongoDB push. Round 58 (15 items) on the shared page https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8.
+  NEXT chemistry: read round 58, fix, approve C4a; then C4b (2016-FM 2016-MJ 2015-FM 2015-ON).
+  (old) NEXT chemistry: batch C4a (C4 = 2015-FM 2015-ON 2016-FM 2016-MJ 2016-ON 2017-FM 2017-MJ 2017-ON, 104 papers: split C4a / C4b).
   Dispatch sessions ALWAYS with the syllabus: '0620/2015-FM'. C4 WATCH: 2015 FM 32 q5 crop into the watermark.
 - 2026-11-18: CHEM stored: 1599 of 1600 PDFs in Releases (only chemistry_0652_to_0620_mapping.pdf, not a Cambridge name,
   stays on branch store-chem). inbox.py now keeps gt/ci/ir/in/eq/one-digit/combined files (302 had been skipped).
