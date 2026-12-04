@@ -84,6 +84,8 @@ def is_blank_page(page):
     top, bottom = page_bounds(page)
     rest = [l for l in visible_lines(page, top, bottom) if not re.search(r'BLANK\s+PAGE', l['text'])
             and not re.match(r'(Every reasonable effort|infringed\.|University of Cambridge|Permission to reproduce)', l['text'])]   # copyright note at the foot of a blank page
+    if rest and '/0620/' in (page.parent.name or '').replace('\\', '/'):   # chemistry 2016 MJ 33 p9: 'BLANK PAGE / TURN OVER TO
+        rest = [l for l in rest if not re.fullmatch(r'TURN OVER TO CONTINUE', l['text'].strip())]   # CONTINUE' went into 3(e) (428)
     return len(rest) == 0
 
 

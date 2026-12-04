@@ -105,7 +105,9 @@ def draw_dotcross(spec):
     brackets [[x_line, y0, y1, serif (+ right / - left)]], charges [{t: '+' | '-', c: [x, y], s: half size}], dotlines
     [[x0, x1, y]], dot (radius), cross (half size), pair (half distance of a pair), sw (line width).
     Covalent diagrams (2017 ON 41 4(c)(ii), C4a): an electron item may carry a 4th value = its distance from the centre in pt
-    (a shared pair in the overlap of two shells, not on a shell line); 'open': true draws 'o' as an open circle (as printed)."""
+    (a shared pair in the overlap of two shells, not on a shell line); 'open': true draws 'o' as an open circle (as printed).
+    texts [[t, x, baseline y, size]]: printed charges with a number ('2+', '2\u2212'; 2015 ON 32 6(h), C4b); r: [] = no shell
+    circles (every electron then carries its distance)."""
     dot, crs, pr, sw = spec.get('dot', 4.0), spec.get('cross', 2.8), spec.get('pair', 5.2), spec.get('sw', 0.75)
     W, H = spec['w'], spec['h']
     y_off = spec.get('top', 0.0)                           # room above the printed box (a charge printed above it)
@@ -121,6 +123,8 @@ def draw_dotcross(spec):
         o.append(f'<line x1="{x - s_:.2f}" y1="{y:.2f}" x2="{x + s_:.2f}" y2="{y:.2f}" stroke="#000" stroke-width="1.1"/>')
         if ch['t'] == '+':
             o.append(f'<line x1="{x:.2f}" y1="{y - s_:.2f}" x2="{x:.2f}" y2="{y + s_:.2f}" stroke="#000" stroke-width="1.1"/>')
+    for t_, x_, y_, s_ in spec.get('texts', []):
+        o.append(f'<text x="{x_:.2f}" y="{y_:.2f}" font-family="{FAMILY}" font-size="{s_}" fill="#000">{t_}</text>')
     for ion in spec['ions']:
         cx, cy = ion['c']
         for r in ion['r']:

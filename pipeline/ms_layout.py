@@ -716,7 +716,8 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
         # the printed total '[Total: 5]'
         drop = set()
         for t in ws:
-            if re.fullmatch(r'\[?Total:?', t['t']) or (pre09 and re.fullmatch(r'\[?(TOTAL|total):?', t['t'])):
+            if re.fullmatch(r'\[?Total:?', t['t']) or (pre09 and re.fullmatch(r'\[?(TOTAL|total):?', t['t'])) or (
+                    MP.CHEM and re.fullmatch(r'\[Total:\d+\]?', t['t'])):   # one token '[Total:9]' (2015 FM 32 FPDF copy, 424)
                 if MP.CHEM:                       # chemistry 2005: 'N.B. a total of [3] not [2]' is a note, not the total (296)
                     nxt = min((o for o in ws if abs(o['y'] - t['y']) < 2.5 and o['x'] > t['x']), key=lambda o: o['x'], default=None)
                     if nxt is not None and nxt['t'].lower() == 'of':

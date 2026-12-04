@@ -1535,3 +1535,35 @@ Tool lessons: the claude_check / reasons page sheets draw 2017 MJ 31 / 62 crops 
     printed diagrams, understand the chemistry and draw our own clear version.
 415b. After the owed rebuild 16 '\x01' were left in 7 questions: SymbolMT code 1 = '→' (wide, 2025 MJ 22 q19, 2025 ON 11/22/23)
     or '°' (narrow, 2022 ON 23 q24 '1000°C', 2023 FM/ON 22 q1 'temperature/°C') -> editable._chem_codes maps it by width.
+
+## Chemistry C4b (2016-FM 2016-MJ 2015-FM 2015-ON, 44 papers, 2026-12-04, shared account)
+Every 2015 FM / ON PDF in Releases is an FPDF 1.81 re-render (2017, papaCambridge, pages imported as templates; QP pages
+842 x 1191 scaled to A4 by clean.to_a4). 2015 ON qp_61 is BROKEN (16 identical blank pages): asked Dhruv.
+420. 2015 ON 33 (FPDF): 16 lines read as garbage ('Vêüê •ìê •ê£û' = 'Define the term', 'Ä=Ç' = '[1]': 3(b)(i) lost its mark,
+    q3 13/14) and the reaction arrows came out as raw '\x02': an ArialMT subset names its glyphs 'g39', 'g82' ... (Arial glyph
+    ids, gid = code - 29; g191 / g192 = fi / fl) and its ToUnicode skips / mis-maps codes; a 1-glyph SymbolMT subset ('g111' =
+    arrow) has no ToUnicode. -> clean.fix_gid_tounicode (0620 only): such a font's text map is rebuilt from its own glyph names
+    (drawing unchanged). Scan of all 1274 chemistry PDFs: 16 fonts files; text changes only in 2015 ON qp_33 (the garbage) and
+    arrows ('' or '\x01' -> '→') in approved 2021 MJ 42, 2022 ON 41-43, 2025 MJ 22, 2025 ON 11/22/23.
+    Tool: tick_scan now reads the CLEANED copy (FPDF page coordinates) and counts a stored '→' / '°'.
+421. 2015 ON 63 q5: letters (a)-(k) all printed in the question-number column; the 'wide letter' rule there refused letters that
+    are also romans, so '(i)' was dropped, (j) / (k) did not follow and (i)-(k) merged into (h) (MS rows 5(i)-(k) unmatched).
+    -> layout.label_tokens (chemistry): one-letter i / v / x allowed there; boundaries() takes it only as the NEXT letter.
+422. 2016 MJ 31-33: the romans sit at x 106.3 (roman column 84-104): ~100 roman parts never split (4(c)(i)-(iv) one part).
+    -> layout.label_tokens (chemistry): romans up to x 110. Part blast (all 638 QPs, old vs new): see C4b log.
+423. Graph crops lost the x-axis TITLE under the numbers ('total volume of water / cm3', 2015 FM 62 q4) or a second axis row
+    ('0 10 ... 50 volume of D / cm3', 2015 ON 63 q3): store.fit_crop takes label lines of <= 4 words only (non-maths).
+    -> chemistry (flag FIT_AXIS): a line ending in a unit ('... / cm3') with <= 7 words, or on a row of >= 3 numbers, is a label.
+    fig_blast (all 638 QPs): 16 crops grow, all axis titles; approved 2015 MJ 51 1(c), 52 1(g), 61 4(c), 2018 ON 33 4(b), 2019 MJ
+    51 1(b) had LOST their axis titles (rebuilt in pass 2, re-shown); 2010 / 2013 / 2014 not built yet.
+424. 2015 FM old-text MS: '[Total:9]' printed as ONE token stayed in the Answer column. -> ms_layout._old_rows (chemistry).
+425. KNOWN (budget rule, 1 question, values on their lines): 2015 FM 32 2(b) inner table in an old-text MS row: header words split
+    over two rule bands, braces added, '[Total:9]' kept, Na+ '(1)' pushed right.
+426. 2016 MJ 52 q3 had NO mark scheme: its MS page has no header row and a bare '3' (question without parts) in the Q column;
+    rule 287 only knew '6(b)'-type labels and took the '3' for the page header box. -> ms._table_area (chemistry).
+427. 2015 FM 32: '(h) (i)' on one printed row read as letters h then i -> rows 3(i), 3(i)(ii). -> ms.structured_rows_columns
+    (chemistry): a one-letter roman right after a letter on the same row is the roman under it.
+428. 2016 MJ 33 p9 'BLANK PAGE / TURN OVER TO CONTINUE' was no blank page: 3(e) took it. -> extract.is_blank_page (chemistry);
+    the only such page in all 638 QPs.
+Tool lessons: fig_blast's old run needs raw/0620 linked INSIDE the worktree's tracked raw/ folder and its keys carry the tree
+    path (normalise before diff). reasons.py sheets skips fig_cut items (no figure id in the detail): draw them by id.

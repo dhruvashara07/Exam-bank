@@ -9,16 +9,104 @@
  ],
  "created": "2026-12-04T10:11:27+00:00",
  "phases": {
-  "build": [],
+  "build": [
+   {
+    "start": "2026-12-04T10:12:47+00:00",
+    "end": "2026-12-04T10:20:56+00:00"
+   }
+  ],
   "claude": [],
   "claude1": [],
   "claude2": [],
   "review": [],
   "fix": []
  },
- "github_runs": [],
+ "github_runs": [
+  {
+   "id": 47313771270,
+   "name": "Question bank",
+   "branch": "main",
+   "conclusion": "success",
+   "start": "2026-12-04T10:12:49Z",
+   "end": "2026-12-04T10:20:32Z",
+   "minutes": 7.7
+  }
+ ],
  "counts": {},
- "errors": [],
+ "errors": [
+  {
+   "pattern": "420",
+   "kind": "new",
+   "what": "2015 ON 33 FPDF copy: lines read as garbage, '[1]' lost (3(b)(i) 0 marks), arrows raw codes",
+   "fix": "clean.py rebuilds the text map of gid-named fonts",
+   "found_by": "claude",
+   "at": "2026-12-04T11:02:04+00:00"
+  },
+  {
+   "pattern": "421",
+   "kind": "new",
+   "what": "2015 ON 63 q5: (i)-(k) in the number column dropped, parts merged into (h)",
+   "fix": "layout: letters i/v/x allowed there (chemistry)",
+   "found_by": "claude",
+   "at": "2026-12-04T11:02:04+00:00"
+  },
+  {
+   "pattern": "422",
+   "kind": "new",
+   "what": "2016 MJ 31-33: romans at x 106 not read, ~100 parts merged",
+   "fix": "layout: romans up to x 110 (chemistry)",
+   "found_by": "claude",
+   "at": "2026-12-04T11:02:04+00:00"
+  },
+  {
+   "pattern": "423",
+   "kind": "new",
+   "what": "graph crops lost axis title / second axis row (2015 FM 62, 2015 ON 63; approved 2015 MJ 51/52/61, 2018 ON 33, 2019 MJ 51)",
+   "fix": "fit_crop: axis title with unit is a label (chemistry)",
+   "found_by": "claude",
+   "at": "2026-12-04T11:02:04+00:00"
+  },
+  {
+   "pattern": "424",
+   "kind": "new",
+   "what": "one-token '[Total:9]' kept in 2015 FM MS",
+   "fix": "dropped (chemistry)",
+   "found_by": "claude",
+   "at": "2026-12-04T11:02:04+00:00"
+  },
+  {
+   "pattern": "425",
+   "kind": "new",
+   "what": "2015 FM 32 2(b) old-text MS inner table drawn broken",
+   "fix": "KNOWN (budget rule)",
+   "found_by": "claude",
+   "at": "2026-12-04T11:02:05+00:00"
+  },
+  {
+   "pattern": "426",
+   "kind": "new",
+   "what": "2016 MJ 52 q3 MS lost: header-less page with bare question number",
+   "fix": "ms._table_area accepts bare numbers (chemistry)",
+   "found_by": "claude",
+   "at": "2026-12-04T11:02:05+00:00"
+  },
+  {
+   "pattern": "427",
+   "kind": "new",
+   "what": "2015 FM 32 '(h) (i)' read as 3(i)",
+   "fix": "old MS reader: same-row (i) after a letter = roman (chemistry)",
+   "found_by": "claude",
+   "at": "2026-12-04T11:02:05+00:00"
+  },
+  {
+   "pattern": "428",
+   "kind": "new",
+   "what": "2016 MJ 33 3(e) took a 'BLANK PAGE / TURN OVER TO CONTINUE' page",
+   "fix": "blank page test allows that line (chemistry)",
+   "found_by": "claude",
+   "at": "2026-12-04T11:02:05+00:00"
+  }
+ ],
  "tokens": [],
  "events": [
   {
@@ -28,6 +116,78 @@
   {
    "at": "2026-12-04T10:12:39+00:00",
    "task": "push record, dispatch pass 1"
+  },
+  {
+   "at": "2026-12-04T10:12:47+00:00",
+   "task": "phase C4b build"
+  },
+  {
+   "at": "2026-12-04T10:20:56+00:00",
+   "task": "gh C4b 47313771270"
+  },
+  {
+   "at": "2026-12-04T10:20:56+00:00",
+   "task": "phase C4b build"
+  },
+  {
+   "at": "2026-12-04T10:21:40+00:00",
+   "task": "pass1 reasons local"
+  },
+  {
+   "at": "2026-12-04T10:31:06+00:00",
+   "task": "fix 420 FPDF text map, test 2015 ON 33"
+  },
+  {
+   "at": "2026-12-04T10:35:21+00:00",
+   "task": "fix 421/422 labels, test 2016MJ31 2015ON63"
+  },
+  {
+   "at": "2026-12-04T10:41:24+00:00",
+   "task": "fix 423 axis titles, test"
+  },
+  {
+   "at": "2026-12-04T11:02:04+00:00",
+   "task": "step 1b done, blasts"
+  },
+  {
+   "at": "2026-12-04T11:02:04+00:00",
+   "task": "error C4b --pattern"
+  },
+  {
+   "at": "2026-12-04T11:02:04+00:00",
+   "task": "error C4b --pattern"
+  },
+  {
+   "at": "2026-12-04T11:02:04+00:00",
+   "task": "error C4b --pattern"
+  },
+  {
+   "at": "2026-12-04T11:02:04+00:00",
+   "task": "error C4b --pattern"
+  },
+  {
+   "at": "2026-12-04T11:02:04+00:00",
+   "task": "error C4b --pattern"
+  },
+  {
+   "at": "2026-12-04T11:02:05+00:00",
+   "task": "error C4b --pattern"
+  },
+  {
+   "at": "2026-12-04T11:02:05+00:00",
+   "task": "error C4b --pattern"
+  },
+  {
+   "at": "2026-12-04T11:02:05+00:00",
+   "task": "error C4b --pattern"
+  },
+  {
+   "at": "2026-12-04T11:02:05+00:00",
+   "task": "error C4b --pattern"
+  },
+  {
+   "at": "2026-12-04T11:25:35+00:00",
+   "task": "push fixes, dispatch pass 2"
   }
  ]
 }

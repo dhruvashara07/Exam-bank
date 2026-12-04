@@ -24,12 +24,8 @@
  "marks": 11,
  "figures": [],
  "review": {
-  "reasons": [
-   "mark scheme row 5(i) has no matching part in the paper",
-   "mark scheme row 5(j) has no matching part in the paper",
-   "mark scheme row 5(k) has no matching part in the paper"
-  ],
-  "status": "flagged"
+  "reasons": [],
+  "status": "auto"
  },
  "parts": [
   {
@@ -56,7 +52,6 @@
    "text": "white crystals\n(a)  Appearance of solid P.",
    "marks": 0,
    "path": "5(a)",
-   "mark_scheme_on": "5",
    "content": [
     {
      "type": "text",
@@ -89,7 +84,6 @@
    "text": "Solid P was heated gently in a dry\ntest-tube.\ncondensation formed at the top of the test-tube\ntests on aqueous solution of P\nAn aqueous solution of P was divided\ninto three equal portions.\nThe following tests were carried out.",
    "marks": 0,
    "path": "5(b)",
-   "mark_scheme_on": "5",
    "content": [
     {
      "type": "text",
@@ -132,7 +126,6 @@
    "text": "The pH of the ﬁ rst portion of the\nsolution was tested.\npH 5",
    "marks": 0,
    "path": "5(c)",
-   "mark_scheme_on": "5",
    "content": [
     {
      "type": "text",
@@ -165,7 +158,6 @@
    "text": "Copper(II) oxide was added to the\nsecond portion of the solution. The\nmixture was boiled and the mixture\nblue solution formed\nleft to stand for one minute.",
    "marks": 0,
    "path": "5(d)",
-   "mark_scheme_on": "5",
    "content": [
     {
      "type": "text",
@@ -198,7 +190,6 @@
    "text": "Magnesium powder was added\nto the third portion of the solution.\nThe mixture was shaken and the\ngas evolved tested.\neffervescence, lighted splint popped",
    "marks": 0,
    "path": "5(e)",
-   "mark_scheme_on": "5",
    "content": [
     {
      "type": "text",
@@ -366,20 +357,20 @@
       30.0,
       120.2,
       570.0,
-      495.5
+      162.6
      ],
      "continued": false,
      "answer_space": {
       "kind": "lines",
-      "dotted_lines": 8,
+      "dotted_lines": 1,
       "answer_line": null,
-      "working_gap_pt": 30.1,
-      "height_pt": 375.3
+      "working_gap_pt": 3.6,
+      "height_pt": 42.4
      }
     }
    ],
-   "text": "Appearance of solid Q.\n......................................................................................  [1]\ntemperature change ...........................................................\n(i)  Solid Q was added to distilled water\nand stirred with a thermometer.\nThe temperature of the mixture\nother observations ..............................................................\nwas measured and recorded after\none minute.\n......................................................................................  [2]\nThe solution formed was divided into\ntwo equal portions.\n(j)  An equal volume of aqueous\nsodium hydroxide was added to\nthe ﬁ rst portion of the solution.\n......................................................................................  [2]\n(k)  Drops of aqueous ammonia were\nadded to the second portion of the\n............................................................................................\nsolution and shaken.\n............................................................................................\nExcess ammonia solution was then\nadded.\n......................................................................................  [3]\n[Total: 11]",
-   "marks": 8,
+   "text": "Appearance of solid Q.\n......................................................................................  [1]",
+   "marks": 1,
    "path": "5(h)",
    "mark_scheme": [
     {
@@ -408,6 +399,61 @@
      "text": "Appearance of solid Q. ……"
     },
     {
+     "type": "answer",
+     "kind": "lines"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "i",
+   "segments": [
+    {
+     "page": 10,
+     "bbox": [
+      30.0,
+      162.6,
+      570.0,
+      297.4
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 29.1,
+      "height_pt": 134.8
+     }
+    }
+   ],
+   "text": "temperature change ...........................................................\n(i)  Solid Q was added to distilled water\nand stirred with a thermometer.\nThe temperature of the mixture\nother observations ..............................................................\nwas measured and recorded after\none minute.\n......................................................................................  [2]\nThe solution formed was divided into\ntwo equal portions.",
+   "marks": 2,
+   "path": "5(i)",
+   "mark_scheme": [
+    {
+     "label": "5(i)",
+     "text": "temperature increase / rise;\nblue (solution);",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        41.419002532958984,
+        186.1,
+        800.4990234375,
+        230.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
      "type": "text",
      "html": "Solid <b>Q</b> was added to distilled water temperature change …… and stirred with a thermometer. The temperature of the mixture other observations …… was measured and recorded after",
      "text": "Solid Q was added to distilled water temperature change …… and stirred with a thermometer. The temperature of the mixture other observations …… was measured and recorded after"
@@ -423,10 +469,123 @@
      "text": "The solution formed was divided into two equal portions."
     },
     {
+     "type": "answer",
+     "kind": "lines"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "j",
+   "segments": [
+    {
+     "page": 10,
+     "bbox": [
+      30.0,
+      297.4,
+      570.0,
+      366.2
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 1,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 68.8
+     }
+    }
+   ],
+   "text": "An equal volume of aqueous\nsodium hydroxide was added to\nthe ﬁ rst portion of the solution.\n......................................................................................  [2]",
+   "marks": 2,
+   "path": "5(j)",
+   "mark_scheme": [
+    {
+     "label": "5(j)",
+     "text": "blue;\nprecipitate;",
+     "codes": [
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        41.419002532958984,
+        230.2,
+        800.4990234375,
+        261.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
      "type": "text",
      "html": "An equal volume of aqueous sodium hydroxide was added to the ﬁ rst portion of the solution. ……",
      "text": "An equal volume of aqueous sodium hydroxide was added to the ﬁ rst portion of the solution. ……"
     },
+    {
+     "type": "answer",
+     "kind": "lines"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "k",
+   "segments": [
+    {
+     "page": 10,
+     "bbox": [
+      30.0,
+      366.2,
+      570.0,
+      495.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 27.2,
+      "height_pt": 129.3
+     }
+    }
+   ],
+   "text": "Drops of aqueous ammonia were\nadded to the second portion of the\n............................................................................................\nsolution and shaken.\n............................................................................................\nExcess ammonia solution was then\nadded.\n......................................................................................  [3]\n[Total: 11]",
+   "marks": 3,
+   "path": "5(k)",
+   "mark_scheme": [
+    {
+     "label": "5(k)",
+     "text": "blue precipitate;\ndissolves / soluble / solution;\ndeep / dark / royal blue (solution);",
+     "codes": [
+      "1",
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        41.419002532958984,
+        261.7,
+        800.4990234375,
+        307.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
     {
      "type": "text",
      "html": "Drops of aqueous ammonia were added to the second portion of the …… solution and shaken.",
@@ -444,72 +603,13 @@
     },
     {
      "type": "marks",
-     "value": 8
+     "value": 3
     }
    ]
   }
  ],
  "total_marks": 11,
  "type": "structured",
- "mark_scheme": [
-  {
-   "label": "5(i)",
-   "text": "temperature increase / rise;\nblue (solution);",
-   "codes": [
-    "1"
-   ],
-   "segments": [
-    {
-     "page": 6,
-     "bbox": [
-      41.419002532958984,
-      186.1,
-      800.4990234375,
-      230.2
-     ]
-    }
-   ]
-  },
-  {
-   "label": "5(j)",
-   "text": "blue;\nprecipitate;",
-   "codes": [
-    "1",
-    "1"
-   ],
-   "segments": [
-    {
-     "page": 6,
-     "bbox": [
-      41.419002532958984,
-      230.2,
-      800.4990234375,
-      261.7
-     ]
-    }
-   ]
-  },
-  {
-   "label": "5(k)",
-   "text": "blue precipitate;\ndissolves / soluble / solution;\ndeep / dark / royal blue (solution);",
-   "codes": [
-    "1",
-    "1",
-    "1"
-   ],
-   "segments": [
-    {
-     "page": 6,
-     "bbox": [
-      41.419002532958984,
-      261.7,
-      800.4990234375,
-      307.8
-     ]
-    }
-   ]
-  }
- ],
  "syllabus": "0620",
  "subject": "Chemistry",
  "board": "CAIE",

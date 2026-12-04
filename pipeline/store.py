@@ -703,6 +703,7 @@ def _bond_end(pg, l, b):
 
 FIT_CUTLINE = True   # maths: trim a sentence the crop edge cuts through (pattern 363)
 FIT_M4 = {'dots', 'num'}   # M4 rules (pattern 324): tree answer slots, number labels - a flag so fig_blast can toggle it
+FIT_AXIS = True     # chemistry: axis titles with a unit under a grid are labels (423) - a flag so fig_blast can toggle it
 
 
 def fit_crop(pg, b, max_grow=50.0, maths=False, chem=False):
@@ -854,7 +855,11 @@ def fit_crop(pg, b, max_grow=50.0, maths=False, chem=False):
                     #                   the question number, which sits at the margin (2017 MJ 63 q3, 2016 MJ 51 q2; pattern 324)
             if half and re.match(r'(Fig|Table)\.?\s*\d', ' '.join(w[4] for w in lw)):
                 label_ok = False
-            if near and label_ok and (len(lw) <= (7 if maths else 4) or numeric(lw) or half):   # (maths: axis titles
+            axis_ = chem and FIT_AXIS and re.search(r'\s/\s*\S{1,8}$', lt_) and not half and (
+                len(lw) <= 7 or sum(1 for w in lw if NUM_.fullmatch(w[4])) >= 3)
+            # chemistry: an axis title with its unit under a grid ('total volume of water / cm3', 2015 FM 62 q4) or a second axis
+            # row '0 10 ... 50 volume of D / cm3' (2015 ON 63 q3) was cut off: > 4 words (ERROR_PATTERNS 423)
+            if near and label_ok and (len(lw) <= (7 if maths else 4) or numeric(lw) or half or axis_):   # (maths: axis titles
                 #                                   'Distance on busy roads (km)' were left out, 2024 FM 62 q8, M1)
                 nb = b | l
                 if ok(nb):

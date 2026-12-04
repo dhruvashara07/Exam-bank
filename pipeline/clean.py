@@ -278,8 +278,75 @@ def strip_tier_column(path):
     return len(hits)
 
 
+_ARIAL_GID = {191: 'fi', 192: 'fl'}      # Arial glyph ids past ASCII used by the 2015 FPDF re-renders
+_SYMBOL_GID = {111: '\u2192'}             # SymbolMT glyph ids seen (2015 ON 33: the reaction arrow, looked at on the page)
+
+
+def _gid_text(name, symbol=False):
+    """Glyph name -> text: standard names via the Adobe glyph list, Arial glyph-id names 'gNN' (ASCII: gid = code - 29),
+    SymbolMT glyph ids from _SYMBOL_GID (None if unknown: the font is then left alone)."""
+    import re as _re
+    m = _re.fullmatch(r'g(\d+)', name)
+    if m:
+        n = int(m.group(1))
+        if symbol:
+            return _SYMBOL_GID.get(n)
+        return chr(n + 29) if 3 <= n <= 93 else _ARIAL_GID.get(n)
+    from fontTools.agl import toUnicode
+    return toUnicode(name) or None
+
+
+def fix_gid_tounicode(pdf):
+    """Chemistry 2015 FPDF re-renders (ERROR_PATTERNS 420): a Type1 subset whose /Differences name glyphs 'g39', 'g82' ...
+    (Arial glyph ids) has a ToUnicode CMap that skips those codes, so text extraction returned 'Vêüê •ìê •ê£û' for
+    'Define the term' and 'Ä=Ç' for '[1]' (the CMap lacks codes 2-31 and is wrong for others), and a 1-glyph SymbolMT
+    subset ('g111' = arrow) has no ToUnicode at all (raw '\\x02' in the text). Such a font's text map is rebuilt from its
+    own glyph names, which are what the page draws. Drawing is unchanged (only the text map)."""
+    import re as _re
+    done = 0
+    seen = set()
+    for obj in pdf.objects:
+        if not isinstance(obj, pikepdf.Dictionary) or obj.get('/Type') != '/Font' or obj.objgen in seen:
+            continue
+        seen.add(obj.objgen)
+        enc, tu = obj.get('/Encoding'), obj.get('/ToUnicode')
+        if not isinstance(enc, pikepdf.Dictionary) or '/Differences' not in enc:
+            continue
+        symbol = 'Symbol' in str(obj.get('/BaseFont', ''))
+        names, code = {}, 0
+        for it in enc.Differences:
+            if isinstance(it, int):
+                code = int(it)
+            else:
+                names[code] = str(it)[1:]
+                code += 1
+        if not any(_re.fullmatch(r'g\d+', v) for v in names.values()):
+            continue
+        add = {c: _gid_text(n, symbol) for c, n in names.items() if n != '.notdef'}
+        if not add or None in add.values():
+            continue
+        items = sorted(add.items())
+        blocks = ''
+        for i in range(0, len(items), 100):                 # a bfchar block holds at most 100 entries
+            part = items[i:i + 100]
+            blocks += f'{len(part)} beginbfchar\n' + ''.join(
+                f'<{c:02X}> <{"".join(f"{ord(ch):04X}" for ch in t)}>\n' for c, t in part) + 'endbfchar\n'
+        cmap = ('/CIDInit /ProcSet findresource begin 12 dict begin begincmap\n/CIDSystemInfo << /Registry (Adobe) '
+                '/Ordering (UCS) /Supplement 0 >> def\n/CMapName /Adobe-Identity-UCS def\n/CMapType 2 def\n'
+                '1 begincodespacerange\n<00> <FF>\nendcodespacerange\n' + blocks +
+                'endcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n')
+        if tu is None:
+            obj.ToUnicode = pikepdf.Stream(pdf, cmap.encode('latin1'))
+        else:
+            tu.write(cmap.encode('latin1'))
+        done += 1
+    return done
+
+
 def clean(src, dst):
     pdf = pikepdf.open(src)
+    if '/0620/' in src.replace('\\', '/'):
+        fix_gid_tounicode(pdf)
     n = sum(clean_page(pdf, p) for p in pdf.pages)
     if '/qp_' in src.replace('\\', '/'):
         for p in pdf.pages:

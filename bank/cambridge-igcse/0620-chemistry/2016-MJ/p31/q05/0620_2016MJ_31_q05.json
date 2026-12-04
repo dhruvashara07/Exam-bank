@@ -112,98 +112,225 @@
       30.0,
       389.4,
       570.0,
-      685.5
+      438.5
      ],
      "continued": false,
      "answer_space": {
-      "kind": "lines",
-      "dotted_lines": 2,
+      "kind": "none",
+      "dotted_lines": 0,
       "answer_line": null,
-      "working_gap_pt": 29.3,
-      "height_pt": 296.1
-     }
-    },
-    {
-     "page": 12,
-     "bbox": [
-      30.0,
-      60.0,
-      570.0,
-      175.0
-     ],
-     "continued": true,
-     "answer_space": {
-      "kind": "lines",
-      "dotted_lines": 1,
-      "answer_line": null,
-      "working_gap_pt": 20.7,
-      "height_pt": 115.0
+      "working_gap_pt": 13.9,
+      "height_pt": 49.1
      }
     }
    ],
-   "text": "Iodine reacts with hot concentrated nitric acid.\nI2\n2HIO3\n10HNO3\n4H2O\n10NO2\n(i)\nExplain why this reaction could have an adverse effect on health if not carried out in a\nfume cupboard.\n................................................................................................................................\n................................................................................................................................\n[2]\n(ii)\nNitric acid is strongly acidic.\nWhich one of the following pH values represents a strongly acidic solution?\nPut a ring around the correct answer.\nA\npH 1\nB\npH 7\nC\npH 9\nD\npH 13\n[1]\n(iii)\nNitric acid reacts with zinc oxide.\nState the names of the products of this reaction.\n............................................ and ............................................\n[2]\n[Total: 10]",
-   "marks": 5,
+   "text": "Iodine reacts with hot concentrated nitric acid.\nI2\n2HIO3\n10HNO3\n4H2O\n10NO2",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        30.0,
+        445.8,
+        570.0,
+        533.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 14.6,
+        "height_pt": 87.7
+       }
+      }
+     ],
+     "text": "Explain why this reaction could have an adverse effect on health if not carried out in a\nfume cupboard.\n................................................................................................................................\n................................................................................................................................\n[2]",
+     "marks": 2,
+     "path": "5(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(i)",
+       "text": "nitrogen dioxide (formed) / NO (formed) / nitrogen oxide (formed) / gas (formed);\n2\ndamages lungs / irritates eyes / sore throat / skin burns / difficulty swallowing / persistent coughing / headache\n/ vomiting;",
+       "codes": [
+        "2",
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          241.4,
+          784.0,
+          298.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Explain why this reaction could have an adverse effect on health if not carried out in a fume cupboard.",
+       "text": "Explain why this reaction could have an adverse effect on health if not carried out in a fume cupboard."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        30.0,
+        553.4,
+        570.0,
+        685.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 17.9,
+        "height_pt": 132.1
+       }
+      }
+     ],
+     "text": "Nitric acid is strongly acidic.\nWhich one of the following pH values represents a strongly acidic solution?\nPut a ring around the correct answer.\nA\npH 1\nB\npH 7\nC\npH 9\nD\npH 13\n[1]",
+     "marks": 1,
+     "path": "5(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(ii)",
+       "text": "pH 1;",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          298.2,
+          784.0,
+          317.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Nitric acid is strongly acidic.",
+       "text": "Nitric acid is strongly acidic."
+      },
+      {
+       "type": "text",
+       "html": "Which one of the following pH values represents a strongly acidic solution?",
+       "text": "Which one of the following pH values represents a strongly acidic solution?"
+      },
+      {
+       "type": "text",
+       "html": "Put a ring around the correct answer.",
+       "text": "Put a ring around the correct answer."
+      },
+      {
+       "type": "text",
+       "html": "<b>A</b> pH 1 <b>B</b> pH 7 <b>C</b> pH 9 <b>D</b> pH 13",
+       "text": "A pH 1 B pH 7 C pH 9 D pH 13"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        30.0,
+        57.9,
+        570.0,
+        175.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 20.7,
+        "height_pt": 117.1
+       }
+      }
+     ],
+     "text": "Nitric acid reacts with zinc oxide.\nState the names of the products of this reaction.\n............................................ and ............................................\n[2]\n[Total: 10]",
+     "marks": 2,
+     "path": "5(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(iii)",
+       "text": "zinc nitrate;\nwater;",
+       "codes": [
+        "2",
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          317.0,
+          784.0,
+          363.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Nitric acid reacts with zinc oxide.",
+       "text": "Nitric acid reacts with zinc oxide."
+      },
+      {
+       "type": "text",
+       "html": "State the names of the products of this reaction.",
+       "text": "State the names of the products of this reaction."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
    "path": "5(b)",
-   "mark_scheme": [
-    {
-     "label": "5(b)",
-     "text": "nitrogen dioxide (formed) / NO (formed) / nitrogen oxide (formed) / gas (formed);\n2\ndamages lungs / irritates eyes / sore throat / skin burns / difficulty swallowing / persistent coughing / headache\n/ vomiting;",
-     "codes": [
-      "2",
-      "1",
-      "1"
-     ],
-     "segments": [
-      {
-       "page": 8,
-       "bbox": [
-        58.0,
-        241.4,
-        784.0,
-        298.2
-       ]
-      }
-     ]
-    },
-    {
-     "label": "5(b)",
-     "text": "pH 1;",
-     "codes": [
-      "1"
-     ],
-     "segments": [
-      {
-       "page": 8,
-       "bbox": [
-        58.0,
-        298.2,
-        784.0,
-        317.0
-       ]
-      }
-     ]
-    },
-    {
-     "label": "5(b)",
-     "text": "zinc nitrate;\nwater;",
-     "codes": [
-      "2",
-      "1",
-      "1"
-     ],
-     "segments": [
-      {
-       "page": 8,
-       "bbox": [
-        58.0,
-        317.0,
-        784.0,
-        363.1
-       ]
-      }
-     ]
-    }
-   ],
    "content": [
     {
      "type": "text",
@@ -214,59 +341,6 @@
      "type": "text",
      "html": "I<sub>2</sub> 10HNO<sub>3</sub> 2HIO<sub>3</sub> 4H<sub>2</sub>O 10NO<sub>2</sub>",
      "text": "I2 10HNO3 2HIO3 4H2O 10NO2"
-    },
-    {
-     "type": "text",
-     "html": "Explain why this reaction could have an adverse effect on health if not carried out in a fume cupboard.",
-     "text": "Explain why this reaction could have an adverse effect on health if not carried out in a fume cupboard."
-    },
-    {
-     "type": "text",
-     "html": "Nitric acid is strongly acidic.",
-     "text": "Nitric acid is strongly acidic."
-    },
-    {
-     "type": "text",
-     "html": "Which one of the following pH values represents a strongly acidic solution?",
-     "text": "Which one of the following pH values represents a strongly acidic solution?"
-    },
-    {
-     "type": "text",
-     "html": "Put a ring around the correct answer.",
-     "text": "Put a ring around the correct answer."
-    },
-    {
-     "type": "text",
-     "html": "<b>A</b> pH 1 <b>B</b> pH 7 <b>C</b> pH 9 <b>D</b> pH 13",
-     "text": "A pH 1 B pH 7 C pH 9 D pH 13"
-    },
-    {
-     "type": "answer",
-     "kind": "lines",
-     "lines": 2
-    },
-    {
-     "type": "marks",
-     "value": 3
-    },
-    {
-     "type": "text",
-     "html": "Nitric acid reacts with zinc oxide.",
-     "text": "Nitric acid reacts with zinc oxide."
-    },
-    {
-     "type": "text",
-     "html": "State the names of the products of this reaction.",
-     "text": "State the names of the products of this reaction."
-    },
-    {
-     "type": "answer",
-     "kind": "lines",
-     "lines": 1
-    },
-    {
-     "type": "marks",
-     "value": 2
     }
    ]
   }

@@ -121,8 +121,13 @@ def _table_area(page, lines):
     if not header and subjects.is_chem(subjects.path_syl(page.parent.name) or ''):
         # chemistry 2015: the table runs on to a page with no header row (ms_21 p9: 6(b), Q7 lost, ERROR_PATTERNS 287):
         # it starts under the page's header box ('Page 9 | Mark Scheme | Syllabus | Paper')
-        lab = [l for l in lines if re.match(r'\d{1,2}\([a-z]\)', l['text'].replace(' ', ''))]
-        box = [l for l in lines if l['y0'] < 130 and not re.match(r'\d{1,2}\(', l['text'].replace(' ', ''))
+        # (2016 MJ 52 p5: a question WITHOUT parts, bare '3' in the Q column, ERROR_PATTERNS 426)
+        vr_ = {round(d_['rect'].x0) for d_ in page.get_drawings() if d_['rect'].width < 2 and d_['rect'].height > 40
+               and 90 < d_['rect'].x0 < page.rect.width - 90}       # column rules INSIDE the table (Q | Answer | Marks)
+        qcol = lambda l: l['x0'] < 100 and re.fullmatch(r'\d{1,2}', l['text'].strip()) and len(vr_) >= 2
+        #   (a bare number only in a RULED table: never the numbered 'Generic marking principles' of 2020+ - caught by the blast)
+        lab = [l for l in lines if re.match(r'\d{1,2}\([a-z]\)', l['text'].replace(' ', '')) or qcol(l)]
+        box = [l for l in lines if l['y0'] < 130 and not re.match(r'\d{1,2}\(', l['text'].replace(' ', '')) and not qcol(l)
                and re.search(r'Page \d+|Mark Scheme|Syllabus|Paper|IGCSE|^\d{2,4}$', l['text'].strip())]
         if lab and box:
             top = max(l['y1'] for l in box) + 3
@@ -694,6 +699,7 @@ def structured_rows_columns(doc):
     CODE_X = 480 if cols == (globals()['OLD_Q'], globals()['OLD_L'], globals()['OLD_R']) else 420   # 2005: codes at 470
     rows, current, cur = [], None, [0, None, None]
     MATHS, mr, qoff = _maths(doc), None, 0
+    CHEM_ = subjects.is_chem(subjects.path_syl(doc.name) or "")   # chemistry-only label rules (427)
     doc_mr = None
     if MATHS:
         import collections as _c
@@ -778,6 +784,9 @@ def structured_rows_columns(doc):
                     continue
                 else:
                     continue
+            elif kind == 'l' and cur[0] and CHEM_ and val in ROMANS and cur[1] and len(cur) > 1 and cur[2] is None and \
+                    starts and abs(starts[-1][0] - y) < 3 and len(starts[-1][1]) == 2:
+                cur = [cur[0], cur[1], val]   # chemistry: '(h) (i)' on ONE row = 3(h)(i), not a letter (i) (2015 FM 32 q3, 427)
             elif kind == 'l' and cur[0]:
                 span = val if isinstance(val, tuple) else (val, val)
                 cur = [cur[0], span[0], None]

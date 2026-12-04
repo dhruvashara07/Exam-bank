@@ -194,7 +194,10 @@ def label_tokens(page, top, bottom):
             v = m.group(1)
             if LETTER_X[0] <= x0 <= LETTER_X[1] and v in LETTERS:
                 toks.append({'kind': 'l', 'val': v, 'x0': x0, 'y0': y0, 'y1': y1})
-            elif QNUM_X[0] <= x0 <= QNUM_X[1] and v in LETTERS and v not in ROMAN and w.startswith('('):
+            elif QNUM_X[0] <= x0 <= QNUM_X[1] and v in LETTERS and w.startswith('(') and (v not in ROMAN or (
+                    len(v) == 1 and _chem_page(page))):
+                # chemistry 2015 ON 63 q5: letters (a)-(k) all in the number column, so '(i)' after '(h)' was dropped and
+                # (i)-(k) went into (h) (ERROR_PATTERNS 421); boundaries() takes a letter only as the NEXT letter
                 # a part label printed in the number column (a page that opens with '(e)' beside a figure);
                 # boundaries() only takes it when it is the next letter of the current question
                 toks.append({'kind': 'l', 'val': v, 'x0': x0, 'y0': y0, 'y1': y1, 'wide': True})
@@ -208,6 +211,10 @@ def label_tokens(page, top, bottom):
             elif 76.0 <= x0 < ROMAN_X[0] and v in ROMAN and len(v) > 1 and w.startswith('(') and _chem_page(page):
                 # chemistry 2019-2021: romans RIGHT-aligned, the wide ones start left of 84 ('(iii)' at x 81.6, '(viii)' at 79.6,
                 # 2019 ON 31 q1; C3a): one-letter ones stay out (a letter (i) / (v) / (x))
+                toks.append({'kind': 'r', 'val': v, 'x0': x0, 'y0': y0, 'y1': y1})
+            elif ROMAN_X[1] < x0 <= 110 and v in ROMAN and w.startswith('(') and _chem_page(page):
+                # chemistry 2016 MJ 31-33: romans at x 106.3 (~100 of them) were no labels - 4(c)(i)-(iv) one part
+                # (ERROR_PATTERNS 422); boundaries() takes a roman only as the next one under a letter
                 toks.append({'kind': 'r', 'val': v, 'x0': x0, 'y0': y0, 'y1': y1})
             elif ROMAN_X[1] < x0 <= 122 and v in ROMAN and w.startswith('(') and _maths_page(page):
                 # maths 2015: romans indented under a diagram (2015 MJ 42/43 9(a)(i)-(iii) at x 112-119; M4, pattern 332)
