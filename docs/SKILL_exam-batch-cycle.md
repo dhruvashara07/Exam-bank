@@ -204,3 +204,7 @@ MATHS_PLAN.md if the plan changed; docs/NEXT_CHAT.md prompt; `pipeline/push.sh`;
   change: part blast (parts + marks of every QP) AND MS blast (structured_rows of every MS) old vs new - the MS blast caught
   my bare-number rule reading 2020+ 'Generic marking principles' as questions.
 
+- (C5, 2026-12-04) Old text-layout mark schemes (2012-2014): label slips go into ms_map.json (chemistry <= 2014 reads it).
+  A figure-rule change: fetch ALL 0620 QPs first, run fig_blast old vs new, then re-blast after every tightening; if pass 2 ran
+  before the final tightening, rebuild the touched papers locally (run.py) and diff store/. Scan store MCQ 'options' text for
+  chr < 32 (438) as well as tick_scan.
