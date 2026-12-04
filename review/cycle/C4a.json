@@ -26,7 +26,7 @@
   "review": [
    {
     "start": "2026-12-03T10:11:58+00:00",
-    "end": null
+    "end": "2026-12-04T09:14:14+00:00"
    }
   ],
   "fix": []
@@ -119,6 +119,22 @@
    "fix": "chem_structs + chem_draw dotcross extension",
    "found_by": "claude",
    "at": "2026-12-03T09:56:13+00:00"
+  },
+  {
+   "pattern": "418",
+   "kind": "new",
+   "what": "empty bands in MS rows (round 58)",
+   "fix": "ms_layout._chem_close_gaps",
+   "found_by": "claude",
+   "at": "2026-12-04T09:14:14+00:00"
+  },
+  {
+   "pattern": "419",
+   "kind": "new",
+   "what": "small low arrow (round 58)",
+   "fix": "symbol-font arrow",
+   "found_by": "claude",
+   "at": "2026-12-04T09:14:14+00:00"
   }
  ],
  "tokens": [],
@@ -209,6 +225,18 @@
   },
   {
    "at": "2026-12-03T10:11:58+00:00",
+   "task": "phase C4a review"
+  },
+  {
+   "at": "2026-12-04T09:14:14+00:00",
+   "task": "error C4a --pattern"
+  },
+  {
+   "at": "2026-12-04T09:14:14+00:00",
+   "task": "error C4a --pattern"
+  },
+  {
+   "at": "2026-12-04T09:14:14+00:00",
    "task": "phase C4a review"
   }
  ]

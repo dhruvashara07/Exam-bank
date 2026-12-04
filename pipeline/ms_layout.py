@@ -482,6 +482,55 @@ def _merge_headings(out, L, M):
 
 
 
+def _chem_close_gaps(v, ne):
+    """(C4a round 58, Dhruv) Empty bands inside a row: the Answer text printed a line BELOW the label (2016 ON 31 6(a),
+    2016 ON 43 6(a)(i)) moves up level with it; a row ends one padding under its last text line (page-end rows ran on
+    to the page's bottom rule or kept a printed stub of the next row: 2016 ON 31 6(c), 2016 ON 42 1(c)(ii), 2016 ON 43
+    6(b)(ii); a re-wrapped line left its printed height: 2017 FM 32 2(f)(ii)). Never with a picture or drawn symbol."""
+    if v.get('glyphs') or v.get('figs') or v.get('images') or not v.get('text'):
+        return
+    lab = [t for t in v['text'] if t['x'] < ne[0] - 1]
+    ans = [t for t in v['text'] if ne[0] - 1 <= t['x'] < ne[1] - 1]
+    if not ans:
+        return
+    def ys(l):
+        return [float(a) for a in re.findall(r'[ML]\s*[-\d.]+[ ,]([-\d.]+)', l['d'])]
+    inner = [l for l in v['lines'] if ys(l) and max(ys(l)) - min(ys(l)) < v['h'] - 1]   # not a full-height column rule
+    top = min(t['y'] for t in lab) if lab else None
+    b1 = min([t['y'] for t in ans if t.get('s', 11) >= 9] or [t['y'] for t in ans])   # (a superscript sits above its line)
+    guid = any(t['x'] >= ne[1] - 1 and not t['t'].strip().isdigit() for t in v['text'])   # a Guidance column: rows keep their lines level
+    if top is not None and not guid and b1 - top > 8 and not any(min(ys(l)) < b1 for l in inner if max(ys(l)) - min(ys(l)) < 2 and
+                                                       min(ys(l)) > 1):
+        d = b1 - top
+        d = min(d, min(t['y'] for t in ans) - 2)          # never above the row
+        for t in ans:
+            t['y'] = round(t['y'] - d, 2)
+        for j, l in enumerate(v['lines']):                # underlines / rules drawn under that text move with it
+            x_ = [float(a) for a in re.findall(r'[ML]\s*([-\d.]+)[ ,][-\d.]+', l['d'])]
+            if x_ and ys(l) and min(x_) > ne[0] + 1 and max(x_) < ne[1] - 1 and min(ys(l)) > b1 - 12:
+                v['lines'][j] = dict(l, d=re.sub(r'([ML]\s*[-\d.]+[ ,])([-\d.]+)',
+                                                 lambda m: m.group(1) + f'{float(m.group(2)) - d:.2f}', l['d']))
+    last = max(t['y'] for t in v['text'])
+    def xs(l):
+        return [float(a) for a in re.findall(r'[ML]\s*([-\d.]+)[ ,][-\d.]+', l['d'])]
+    body = [max(ys(l)) for l in inner if min(ys(l)) < last and max(ys(l)) < v['h'] - 1 and xs(l)
+            and min(xs(l)) > ne[0] + 2 and max(xs(l)) < ne[1] - 2]                   # an inner table (Answer column) running on
+    nh = round(max([last + 8.56] + [b + 6 for b in body]), 2)                         # below its last text line
+    if v['h'] - nh <= 3:
+        return
+    keep = []
+    for l in v['lines']:
+        y_ = ys(l)
+        if y_ and min(y_) >= nh - 1:
+            continue                                       # a rule / printed stub under the last line
+        if y_ and max(y_) > nh:
+            l = dict(l, d=re.sub(r'([ML]\s*[-\d.]+[ ,])([-\d.]+)',
+                                 lambda m: m.group(1) + (f'{nh:.2f}' if float(m.group(2)) > nh else m.group(2)), l['d']))
+        keep.append(l)
+    v['lines'] = keep
+    v['h'] = nh
+
+
 def _chem_rule_bottom(u):
     """(C4a, 2017 FM ruled portrait MS) A row whose box runs past the table's bottom rule (last row on a page: +6 pt) ends AT
     that rule when nothing is printed below it - else our frame draws a second line under an empty band."""
@@ -2422,6 +2471,13 @@ def build(q, store):
     def continues(v, prev):                           # the same cell carried over to the next page (2020 MJ 31 q11): one Q cell
         return ('src' in v and 'src' in prev and v['src']['page'] != prev['src']['page'] and v['text']
                 and not v.get('heading') and not any(t['x'] + t['w'] / 2 < Lq for t in v['text']))
+    if MP.CHEM and first and first.get('new_edges'):
+        for i, v in enumerate(out):
+            if not (i == 0 and os.path.exists(hdr_p)):
+                _chem_close_gaps(v, first['new_edges'])
+            for t in v['text']:                       # (C4a round 58) a lone '→' in the sans font draws small and low;
+                if t['t'] == '→' and t.get('f') == 'sans':   # the symbol font's arrow is full size, on the middle of the line
+                    t['f'] = 'symbol'
     for i, v in enumerate(out):
         _drop_slivers(v)
         _tidy_boxes(v)

@@ -68,7 +68,7 @@
  ],
  "syllabus": "0620",
  "subject": "Chemistry",
- "status": "open",
+ "status": "closed",
  "items": [
   {
    "id": "0620_2016ON_11_q17",
@@ -176,5 +176,65 @@
     "Mark scheme label printed 1(d)ii - the 1(d)(ii) rows were missing. Check"
    ]
   }
- ]
+ ],
+ "answers": {
+  "0620_2016ON_11_q17": {
+   "verdict": "ok"
+  },
+  "0620_2016ON_23_q33": {
+   "verdict": "ok"
+  },
+  "0620_2016ON_61_q01": {
+   "verdict": "ok"
+  },
+  "0620_2017FM_42_q07": {
+   "verdict": "ok"
+  },
+  "0620_2017MJ_41_q01": {
+   "verdict": "ok"
+  },
+  "0620_2017MJ_41_q06": {
+   "verdict": "ok"
+  },
+  "0620_2017MJ_42_q06": {
+   "verdict": "ok"
+  },
+  "0620_2017MJ_52_q03": {
+   "verdict": "ok"
+  },
+  "0620_2017ON_43_q06": {
+   "verdict": "ok"
+  },
+  "0620_2016ON_31_q06": {
+   "verdict": "wrong",
+   "note": "why is there empty space in 6a answer cell at above and 6c two bottom edge problem",
+   "fix": "fixed 418 (empty bands closed)"
+  },
+  "0620_2016ON_42_q01": {
+   "verdict": "wrong",
+   "note": "1cii extra bottom edge problem",
+   "fix": "fixed 418"
+  },
+  "0620_2016ON_43_q06": {
+   "verdict": "wrong",
+   "note": "6ai empty space above it in answer cell",
+   "fix": "fixed 418"
+  },
+  "0620_2017FM_32_q02": {
+   "verdict": "wrong",
+   "note": "2fii empty space below second cell",
+   "fix": "fixed 418"
+  },
+  "0620_2017ON_41_q04": {
+   "verdict": "wrong",
+   "note": "4cii redraw cleanly as our own; 4ai arrow at start vertically centred",
+   "fix": "fixed: dot-and-cross redrawn clean (own layout), arrow 419"
+  },
+  "0620_2017ON_52_q01": {
+   "verdict": "wrong",
+   "note": "graph grid is image or you made it",
+   "fix": "answer: drawn from the paper's own vector lines (not a picture)"
+  }
+ },
+ "closed": "2026-12-04T09:14Z"
 }

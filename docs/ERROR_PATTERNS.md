@@ -1520,3 +1520,16 @@ STILL KNOWN after this (single questions / no wrong data): polymer continuation 
 Tool lessons: the claude_check / reasons page sheets draw 2017 MJ 31 / 62 crops with a page-box offset (wrong place on the page,
     stored figures right) - judge those on the STORED sheet. A bank-string scan must walk the loaded strings: json.dumps escapes
     control codes, so a regex over the dump finds none (my first scan missed 415).
+418. (Round 58, Dhruv) EMPTY BANDS in mark-scheme rows: Answer text printed a line below the label (2016 ON 31 6(a), 43 6(a)(i),
+    42 2(f)) and page-end rows running on to the page's bottom rule or keeping a printed stub of the next row (2016 ON 31 6(c),
+    42 1(c)(ii), 43 6(b)(ii)); a re-wrapped line left its printed height (2017 FM 32 2(f)(ii)). -> ms_layout._chem_close_gaps
+    (chemistry, before the frames): Answer text moves level with the label (underlines go with it; not in rows with a Guidance
+    column, a picture, a drawn symbol, or a rule above the text; a superscript does not count as the first line); a row ends
+    8.56 pt under its last baseline (an inner table in the Answer column is kept whole; rules / stubs below are dropped).
+    Blast: 282 questions in all chemistry changed (with 419) - sampled 13 by eye; first tries caught: a redrawn picture row
+    collapsing (rows with 'images' skipped), an inner table cut (body kept), guidance rows misaligned (skipped).
+419. (Round 58) A lone '→' in the sans font draws small and sitting on the baseline (2017 ON 41 4(a)(i), ~400 arrows): drawn with
+    the symbol font (full size, middle of the line), as the 19 symbol-font arrows were.
+    Also round 58: the 2017 ON 41 4(c)(ii) ethanoic acid dot-and-cross is now OUR clean layout (equal shells, C=O shells closer
+    so the 4 shared electrons fit, O lone pairs on free sides), not a copy of the faint print. Dhruv: for faint / crowded
+    printed diagrams, understand the chemistry and draw our own clear version.
