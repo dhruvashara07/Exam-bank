@@ -75,6 +75,9 @@ def _shape_pts(sh, dx, dy):
     if 'ellipse' in sh:
         cx, cy, rx, ry = sh['ellipse']
         return [(cx * dx - rx - 1, cy * dy - ry - 1), (cx * dx + rx + 1, cy * dy + ry + 1)]
+    if 'line' in sh:                                  # a plain rule (2014 ON 33 7(a)(i): the line that splits the marks, C5)
+        x0, y0, x1, y1 = sh['line']
+        return [(x0 * dx, y0 * dy), (x1 * dx, y1 * dy)]
     if 'text' in sh:
         x, y = sh['at']; sz = sh.get('size', SIZE)
         return [(x * dx, y * dy - 0.75 * sz), (x * dx + tw(sh['text'], sz) * (1.06 if sh.get('bold') else 1), y * dy + 0.25 * sz)]
@@ -87,6 +90,9 @@ def _shape_svg(sh, dx, dy, mx, my):
         x0, y0, x1, y1, rad = sh['rrect']
         return (f'<rect x="{x0 * dx - mx:.2f}" y="{y0 * dy - my:.2f}" width="{(x1 - x0) * dx:.2f}" height="{(y1 - y0) * dy:.2f}" '
                 f'rx="{rad}" ry="{rad}" fill="none" stroke="#000" stroke-width="{sw}"/>')
+    if 'line' in sh:
+        x0, y0, x1, y1 = sh['line']
+        return f'<line x1="{x0 * dx - mx:.2f}" y1="{y0 * dy - my:.2f}" x2="{x1 * dx - mx:.2f}" y2="{y1 * dy - my:.2f}" stroke="#000" stroke-width="{sw}"/>'
     if 'ellipse' in sh:
         cx, cy, rx, ry = sh['ellipse']
         return f'<ellipse cx="{cx * dx - mx:.2f}" cy="{cy * dy - my:.2f}" rx="{rx}" ry="{ry}" fill="none" stroke="#000" stroke-width="{sw}"/>'

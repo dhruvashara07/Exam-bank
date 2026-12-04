@@ -484,7 +484,8 @@ def _cells(lab, box, page=None):
     above their drawings, just below the previous letter row when they sit underneath, else half-way."""
     cx = {k: (r.x0 + r.x1) / 2 for k, r in lab.items()}
     cy = {k: (r.y0 + r.y1) / 2 for k, r in lab.items()}
-    xs, ys = _cluster(cx.values()), _cluster(cy.values())
+    tol_ = 16 if CHEM_LETTERS else 12                 # chemistry: 'B' 12 pt right of 'D' over its structure (2014 MJ 12 q36, C5)
+    xs, ys = _cluster(cx.values(), tol_), _cluster(cy.values(), tol_)
     if len(xs) * len(ys) < 4 or len(xs) * len(ys) > 4 and not (len(xs) == 4 or len(ys) == 4):
         return None
     col = lambda x: min(range(len(xs)), key=lambda i: abs(xs[i] - x))

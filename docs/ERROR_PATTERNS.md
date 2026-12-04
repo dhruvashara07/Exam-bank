@@ -1592,3 +1592,42 @@ Round 59 (Dhruv, 2026-12-04): 17 ok, 6 wrong -> fixed as classes:
     SAME row): now roman when a letter was read in that row (chemistry). 2015 FM 32 3(h)(i)/(ii).
 433. checks.py flagged crops of pictures the STORE drops (tick tables kept as text, 2016 MJ 11-23 q17/q18): the round showed a
     'figure' reason with no figure (Dhruv). -> chemistry: crop flags only for pictures in the stored question (or its same_as).
+
+## Chemistry C5 (2012-MJ 2012-ON 2013-MJ 2013-ON 2014-MJ 2014-ON, 90 papers, 2026-12-04, shared account)
+Every C5 mark scheme takes the OLD text layout (ms_layout._old_rows): 2012 'pre09' rules, 2013-2014 text MS with '[1]' marks
+and '(1)' points. Only 3 MS pictures in the whole batch (all spec'd).
+434. Old-layout MS defects, fixed as one class in ms_layout (chemistry; blast = ms_rebuild over every old-layout session
+    2005-MJ 2012-2014 2015-FM, each changed question looked at):
+    - a part printed with NO '[n]' ('[Total: 6]' only, or '(1)' points without '[n]': 2012 ON 31 q1, 2014 ON 31 7(a)(i)) had an
+      empty Marks cell: rule 320 now also in the old layout (_chem_old_qp_marks) - QP marks, never pushing the Marks sum past
+      the question total (one printed '[5]' for 1(a)(i)-(v) stays as printed);
+    - digits at a line end were taken as marks: '9' of '9th' (superscript after it), '7' of '1, 2, 4. 5, 6, 7', '(1)' glued to
+      'rate of reaction' -> in_marks: a number glued (<= 7 pt) to the words before it, or with a small superscript after it, is
+      text (not after 'max');
+    - 'max 2 [2]' in the marks area showed '2 2': the bare number after 'max' is dropped when '[2]' follows;
+    - 'darkness)[1]' one token: split, the '[1]' is the mark (2013 ON 32 2(c));
+    - a page-header box edge of the next page sat ABOVE the row's top, struck through the last line (2013 MJ 33 7(d), 2014 MJ
+      62 q6): lines wholly above a row are dropped;
+    - straight table rules and the mark-divider of a structure were drawn as curly BRACES (2014 MJ 31 4(a)(i) / 7(a)(i), 2013
+      MJ 33 2(a)(iii), 2013 ON 32/33, 2014 ON 33 7(a)(i); also approved 2015 FM 32 q2 = known 425): a straight thin rule is
+      never a brace (as pre-2009);
+    - 419 (sans '→' small and low) for the old layout too (67 questions incl. approved 2005-MJ / 2015-FM);
+    - '(i)' alone after '(e)' where the paper has letter (i) and no (e)(i): letter i (2012 ON 62 q5, 2014 ON 62 q5 - practical
+      (f)-(h) are table rows);
+    - Cambridge label slips mapped by meaning in ms_map.json (now read for chemistry <= 2014): 2012 ON 51 q1 (MS letters one
+      behind the paper: every answer was on the wrong part), 2012 MJ 61 q4 ((d) inside (c), MS (e)(ii) = paper (f)),
+      2012 MJ 51 q1 ('(f)' after a printed backtick), 2014 MJ 52 q1 (the (e) table row printed without a label).
+435. 2014 MJ 31 7(a)(i): the tick table showed '→' for every ✓: a nameless 'TT...o00' subset holds 'checkbld' / 'xmarkbld' at
+    codes 1 / 2, and code 1 of such fonts was mapped to an arrow (2005 rule). -> store.glyph_name_mark: the CFF glyph NAME
+    decides (check -> ✓, xmark / cross -> ✗, arrow -> →), the code table only when the font has no names (store + editable).
+    Scan of the local chemistry PDFs: only this paper. Needs the Action (unit text is made at store build).
+436. Graph crops (question side): rotated y-axis titles are in no text line (visible_lines), so fit_crop never took them in
+    ('maximum temperature of solution / °C', 2012 ON 53 q1, 2012 ON 62 q4, 2013 ON 61 q2) -> fit_crop (chemistry) groups
+    rotated words and takes a title <= 24 pt left of the crop; an x title with a unit <= 34 pt under a grid printed without
+    numbers (2014 MJ 52 q1). extract: the C2b 355 'Experiment 1' heading rule cut a graph at its curve label (2014 ON 61 q2:
+    half the graph lost) -> only a line at the left margin; a numbered step ('3 Switch on the circuit for ten minutes.') under
+    a drawing is question text (2014 MJ 63 q3). 432 extended: the TOP row of name letters over stacked structures (2012 MJ
+    22/23 q6(e), 2014 ON 21 q1) is taken in. KNOWN: 2012 ON 31 6(b) second 'insert linkage' arrow + label 10 pt right of the
+    crop (1 question).
+437. 2014 MJ 12 q36: four structures A-D stayed ONE picture (end H clipped): letters B and D 12 pt apart made 3 columns.
+    -> store_options._cells cluster tolerance 16 for chemistry.

@@ -574,12 +574,71 @@ def _chem_ruled(units):
 
 
 
+def _chem_old_qp_marks(rows, q, M):
+    """Chemistry, old text mark schemes (C5, ERROR_PATTERNS 434): a part printed with NO mark ('[Total: 6]' only, or '(1)'
+    codes but no '[n]': 2012 ON 31 q1, 2014 ON 31 7(a)(i)) gets the question paper's [n] in the Marks column - rule 320
+    (Dhruv round 45: an empty Marks cell is never 'as printed') for the old layout too."""
+    parts = {p.get('path'): p for p in q.get('parts') or []}
+    groups, cur = [], None                            # a label row + its continuation rows ('cont')
+    for v in rows:
+        lb = [t for t in v['text'] if t.get('s') == 11.0 and t['x'] < M and t['y'] == 14.0 and re.match(r'\d', t['t'])
+              and t['x'] < 47]
+        if lb and not v.get('cont'):
+            cur = [lb[0]['t'], [v]]; groups.append(cur)
+        elif cur:
+            cur[1].append(v)
+    labels = {g[0] for g in groups}
+    rx = [t['x'] + t['w'] for v in rows for t in v['text'] if t['x'] >= M and re.fullmatch(r'\d{1,2}', t['t'])]
+    right = sorted(rx)[len(rx) // 2] if rx else M + 34.0
+    have = sum(int(t['t']) for v in rows for t in v['text'] if t['x'] >= M and re.fullmatch(r'\d{1,2}', t['t'].strip()))
+    for lab, vs in groups:
+        p = parts.get(lab)
+        pm = (p or {}).get('marks') or 0
+        if not pm or any(l_ != lab and l_.startswith(lab + '(') for l_ in labels):
+            continue                                  # a parent row with its own sub-part rows
+        if any(t['x'] >= M and re.fullmatch(r'\[?\d{1,2}\]?', t['t'].strip()) for v in vs for t in v['text']):
+            continue
+        par = lab.rsplit('(', 1)[0] if lab.endswith(')') else None
+        if par and any(k.startswith(par + '(') and k != lab and not pp.get('marks')
+                       and sum(m.get('marks') or 0 for m in pp.get('ms') or []) >= pm for k, pp in parts.items()):
+            continue                                  # the MS prints this mark on a sibling (393)
+        if have + pm > (q.get('marks') or 0):
+            continue                                  # one printed mark covers several parts ('(v) [5]' for 1(a)(i)-(v))
+        have += pm
+        w_ = round(fitz.get_text_length(str(pm), 'helv', 11.0), 2)
+        vs[0]['text'].append({'t': str(pm), 'x': round(right - w_, 2), 'y': 14.0, 'w': w_, 's': 11.0, 'f': 'sans', 'b': 0})
+
+
 def _old_rows(units, q, L=44.0, M=W - 44.0):
     """Old portrait mark schemes (up to 2016 FM: no table, 'n (a) answer ... B1'): put them in OUR table, like every
     other year (Dhruv 2026-11-06: 'we want each ms in our guideline layout, consistency in all ms').
     One row per question part; label 'n(a)(i)' in the Q column, answer at the normal size in the Answer column
     (re-wrapped when too wide), marks right-aligned in the Marks column; the printed '[Total: n]' goes (ours is drawn)."""
     A = M - L - 10
+    if MP.CHEM:                                   # 'max 2 [2]' (2012-2014): the bare 2 repeats the mark - 'max' + '[2]' (434)
+        def _nomax(u):
+            drop = set()
+            for a in u['text']:
+                if re.fullmatch(r'max\.?', a['t'].strip()) and a['x'] > 0.8 * u['w']:
+                    for b in u['text']:
+                        if re.fullmatch(r'\d', b['t'].strip()) and abs(b['y'] - a['y']) < 2 and 0 <= b['x'] - (a['x'] + a['w']) <= 8 \
+                                and any(c['t'].strip() == f"[{b['t'].strip()}]" and abs(c['y'] - a['y']) < 2 and c['x'] > b['x']
+                                        for c in u['text']):
+                            drop.add(id(b))
+            return dict(u, text=[t for t in u['text'] if id(t) not in drop]) if drop else u
+        units = [_nomax(u) for u in units]
+        def _unglue(u):                           # 'darkness)[1]' printed as one token at the line end (2013 ON 32 2(c), 434)
+            out_ = []
+            for t in u['text']:
+                m_ = re.fullmatch(r'(.*[^\s\[])(\[\d{1,2}\])', t['t'])
+                if m_ and t['x'] + t['w'] > 0.8 * u['w']:
+                    w2 = round(t['w'] * len(m_.group(2)) / len(t['t']), 2)
+                    out_ += [dict(t, t=m_.group(1), w=round(t['w'] - w2, 2)),
+                             dict(t, t=m_.group(2), x=round(u['w'] - w2 - 2, 2), w=w2)]
+                else:
+                    out_.append(t)
+            return dict(u, text=out_) if len(out_) != len(u['text']) else u
+        units = [_unglue(u) for u in units]
     qn = str(int(q['id'].rsplit('_q', 1)[1]))
     # 2002-2008 mark schemes (rules 16): codes in their own column (x ~0.8 of the width) and a running part total
     # ('6', '[8]', underlined) to the right of / under them; practical lists end with 'TOTAL 15'.
@@ -605,6 +664,12 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
         if MP.CHEM and t.get('s', 11) < 9 and any(o is not t and o.get('s', 11) >= 9 and abs(o['y'] - t['y']) < 5
                                                   and -1 <= t['x'] - (o['x'] + o['w']) <= 2 for o in u['text']):
             return False                          # chemistry: the subscript of 'V2O5' at the line end (2005 MJ 03 4(c)(i), 294)
+        if MP.CHEM and re.fullmatch(r'\(?\d{1,2}\)?,?', t['t']) and t['x'] > mk_x * u['w'] and (
+                any(o is not t and abs(o['y'] - t['y']) < 3 and 0 <= t['x'] - (o['x'] + o['w']) <= 7 and o['x'] < t['x']
+                    and not re.fullmatch(r'[\[(]?\d{1,2}[\])]?|max\.?', o['t'].strip()) for o in u['text']) or
+                any(o is not t and o.get('s', 11) < 9 and -1 <= o['x'] - (t['x'] + t['w']) <= 2 and abs(o['y'] - t['y']) < 6
+                    for o in u['text'])):
+            return False                          # chemistry: '... 6, 7' / '9th' / 'rate of reaction (1)' at a line end: words (434)
         if pre09 and JOINED.match(t['t']) and t['x'] > 0.5 * u['w']:
             return True
         return t['x'] > mk_x * u['w'] and (MARKISH(t['t']) or bool(code_xs and CODE.match(t['t'])))
@@ -685,7 +750,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
             merged.append(u)
     units = merged
     state = {'l': None, 'r': None}
-    MAPQ = MS_MAP.get(q['id']) if pre09 else None   # Dhruv round 24: rows assigned to the paper's parts by reading them
+    MAPQ = MS_MAP.get(q['id']) if (pre09 or MP.CHEM) else None   # Dhruv round 24: rows assigned to the paper's parts by reading them
     if MAPQ is not None:                             # '@original': Cambridge's own grouping kept on purpose (round 26)
         MAPQ = [e for e in MAPQ if not e[0].startswith('@')]
     map_i = [0]
@@ -784,8 +849,8 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
             if len(pts_) >= 4:
                 bb_ = (min(pts_[0::2]), min(pts_[1::2]), max(pts_[0::2]), max(pts_[1::2]))
                 if bb_[2] - bb_[0] < 14 and bb_[0] > 0.1 * u['w'] and bb_[3] - bb_[1] > 4 and not (
-                        pre09 and not re.search(r'[CcQqSs]', l['d']) and bb_[2] - bb_[0] < 1.5):
-                    pieces_.append(bb_)               # (pre-2009: a straight thin rule is a column line, not a brace)
+                        (pre09 or MP.CHEM) and not re.search(r'[CcQqSs]', l['d']) and bb_[2] - bb_[0] < 1.5):
+                    pieces_.append(bb_)               # (pre-2009, chemistry: a straight thin rule is a column line, not a brace)
         pieces_.sort(key=lambda b_: b_[1])
         braces = []
         for b_ in pieces_:                            # a brace drawn in pieces (top, middle, bottom): one brace
@@ -891,6 +956,11 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                     if pc == 'i' and state['l'] == 'h' and k_ == 0 and not (MP.CHEM and seg_letter):
                         state['l'], state['r'] = 'i', None    # '(i)' after '(h)' is the letter i
                         continue
+                    if MP.CHEM and pc == 'i' and k_ == 0 and len(pieces) == 1 and len(sg['labs']) == 1 and not seg_letter \
+                            and state['l'] and f'{qn}(i)' in qparts \
+                            and f"{qn}({state['l']})(i)" not in qparts:
+                        state['l'], state['r'] = 'i', None    # '(i)' after '(e)' where the paper has letter (i), no (e)(i):
+                        continue                              # practical '(f)-(h)' are table rows (2012 ON 62 q5, 434)
                     if re.fullmatch(r'[a-hj-p]', pc):
                         if extra_lab or (k_ and re.fullmatch(r'[a-hj-p]', pieces[k_ - 1])):
                             extra_lab += f'({pc})'           # '(b)(c)': one answer for both
@@ -1116,6 +1186,9 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
         rows.sort(key=lambda v: v['_k'])
     for v in rows:
         v.pop('_lab', None); v.pop('_k', None)
+        if MP.CHEM:                               # a page-header box edge of the next page, placed ABOVE the row's top and
+            v['lines'] = [l for l in v['lines']   # drawn through the last line of the row before (2013 MJ 33 7(d), 434)
+                          if not ((MP._bbox(l['d']) or (0, 0, 0, 1))[3] <= 0)]
     # one part printed in several units ('(c)' continued): no new label for a row that repeats the previous label
     shown_ = None                                # the label last shown (a row between may already have lost its repeat: round 25)
     for b_ in rows:
@@ -2356,6 +2429,8 @@ def build(q, store):
             M_, R_ = first['new_edges'][1], first['new_w'][2]     # (44 | 44 physics / maths, 47 | 40 chemistry: unchanged there)
             first = {'edges': [], 'new_edges': [Lq_, M_], 'new_w': [Lq_, M_ - Lq_, R_], 'default': True}
             out = _old_rows(units, q, L=Lq_, M=M_)
+        if MP.CHEM:
+            _chem_old_qp_marks(out, q, first['new_edges'][1])
         old_ = int(q['id'].split('_')[1][:4]) < 2013          # round-26 fixes: old papers only (final years never move)
         if old_:
             out = _merge_headings(out, first['new_edges'][0], first['new_edges'][1])
@@ -2373,6 +2448,10 @@ def build(q, store):
                    bottom_to=first['new_edges'][1] if v.get('mjoin') else None)
         if MP.CHEM:
             _chem_left(out, first)
+            for v in out:                             # 419 for the old layout too: a lone sans '→' draws small and low (C5, 434)
+                for t in v['text']:
+                    if t['t'] == '→' and t.get('f') == 'sans':
+                        t['f'] = 'symbol'
         return {'w': W, 'h': round(sum(v['h'] for v in out), 2), 'rows': out, 'problems': [], 'modes': modes,
                 'printed_total': None, 'info': {k: first[k] for k in ('edges', 'new_edges', 'new_w')}, 'has_header': True}
     widths = MP.column_widths(units)

@@ -11,21 +11,130 @@
  ],
  "created": "2026-12-04T17:18:30+00:00",
  "phases": {
-  "build": [],
-  "claude": [],
+  "build": [
+   {
+    "start": "2026-12-04T17:18:42+00:00",
+    "end": "2026-12-04T17:29:48+00:00"
+   }
+  ],
+  "claude": [
+   {
+    "start": "2026-12-04T17:30:49+00:00",
+    "end": null
+   }
+  ],
   "claude1": [],
   "claude2": [],
   "review": [],
   "fix": []
  },
- "github_runs": [],
+ "github_runs": [
+  {
+   "id": 47385613584,
+   "name": "Question bank",
+   "branch": "main",
+   "conclusion": null,
+   "start": "2026-12-04T17:18:44Z",
+   "end": "2026-12-04T17:18:48Z",
+   "minutes": 0.1
+  }
+ ],
  "counts": {},
- "errors": [],
+ "errors": [
+  {
+   "pattern": null,
+   "kind": "new",
+   "what": "",
+   "fix": "",
+   "found_by": "claude",
+   "at": "2026-12-04T17:34:21+00:00"
+  },
+  {
+   "pattern": "434",
+   "kind": "new",
+   "what": "2012-2014 old-text MS: empty Marks cells (no QP marks), '9th'/'6, 7' digits and '(1)' taken as marks, 'max 2 [2]' doubled, '[1]' glued to a word, page-header edge struck through text, straight rules drawn as braces, sans arrows small, '(i)' after (e) = letter i, Cambridge label slips",
+   "fix": "ms_layout old path (chemistry) + ms_map rows by meaning (chemistry <= 2014)",
+   "found_by": "claude",
+   "at": "2026-12-04T17:51:34+00:00"
+  },
+  {
+   "pattern": "435",
+   "kind": "new",
+   "what": "2014 MJ 31 tick table: nameless TT..o00 font holds checkbld/xmarkbld at codes 1/2 - code 1 read as an arrow",
+   "fix": "store/editable: glyph names decide (glyph_name_mark)",
+   "found_by": "claude",
+   "at": "2026-12-04T17:51:34+00:00"
+  },
+  {
+   "pattern": "436",
+   "kind": "new",
+   "what": "graph crops lost rotated y-axis titles / x title under a grid without numbers; a graph cut at its 'Experiment 1' label; '3 Switch on ...' step inside a crop; 432 top name row of stacked structures",
+   "fix": "fit_crop rotated-title pass + x title; extract Experiment heading only at the left margin; numbered steps are text; 432 top row",
+   "found_by": "claude",
+   "at": "2026-12-04T17:51:34+00:00"
+  },
+  {
+   "pattern": "437",
+   "kind": "new",
+   "what": "MCQ with four structures A-D kept as one picture: option letters 12 pt apart did not cluster",
+   "fix": "store_options._cells tolerance 16 (chemistry)",
+   "found_by": "claude",
+   "at": "2026-12-04T17:51:34+00:00"
+  }
+ ],
  "tokens": [],
  "events": [
   {
    "at": "2026-12-04T17:18:30+00:00",
    "task": "start C5 --subject"
+  },
+  {
+   "at": "2026-12-04T17:18:42+00:00",
+   "task": "phase C5 build"
+  },
+  {
+   "at": "2026-12-04T17:19:04+00:00",
+   "task": "gh C5 47385613584"
+  },
+  {
+   "at": "2026-12-04T17:29:48+00:00",
+   "task": "phase C5 build"
+  },
+  {
+   "at": "2026-12-04T17:30:49+00:00",
+   "task": "phase C5 claude"
+  },
+  {
+   "at": "2026-12-04T17:30:49+00:00",
+   "task": "pass1 reasons triage"
+  },
+  {
+   "at": "2026-12-04T17:34:21+00:00",
+   "task": "error C5 434"
+  },
+  {
+   "at": "2026-12-04T17:51:27+00:00",
+   "task": "reasons resolved; waiting for QP fetch for fig_blast"
+  },
+  {
+   "at": "2026-12-04T17:51:34+00:00",
+   "task": "error C5 --pattern"
+  },
+  {
+   "at": "2026-12-04T17:51:34+00:00",
+   "task": "error C5 --pattern"
+  },
+  {
+   "at": "2026-12-04T17:51:34+00:00",
+   "task": "error C5 --pattern"
+  },
+  {
+   "at": "2026-12-04T17:51:34+00:00",
+   "task": "error C5 --pattern"
+  },
+  {
+   "at": "2026-12-04T18:18:44+00:00",
+   "task": "fixes 434-437 done, blasts clean; pass 2 dispatch"
   }
  ]
 }

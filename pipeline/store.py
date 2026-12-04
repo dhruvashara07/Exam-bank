@@ -82,6 +82,32 @@ def _st(span):
     return ''.join(c['c'] for c in span['chars']).strip()
 
 
+_GNAMES = {}
+
+
+def glyph_name_mark(doc, page, font, code):
+    """Chemistry (C5, ERROR_PATTERNS 435): a nameless 'TT...o00' subset can hold ticks ('checkbld' / 'xmarkbld', 2014 MJ
+    ms_31) at the codes other such fonts use for an arrow (code 1): the glyph NAME decides. None when the font has no names."""
+    k_ = (doc.name, page.number, font)
+    if k_ not in _GNAMES:
+        names = None
+        try:
+            import io
+            from fontTools.cffLib import CFFFontSet
+            xr = next(x[0] for x in page.get_fonts() if x[3].split('+')[-1] == font.split('+')[-1])
+            buf = doc.extract_font(xr)[3]
+            c = CFFFontSet(); c.decompile(io.BytesIO(buf), None)
+            names = list(c.topDictIndex[0].charset)
+        except Exception:
+            names = None
+        _GNAMES[k_] = names
+    names = _GNAMES[k_]
+    if not names or code >= len(names):
+        return None
+    n = names[code].lower()
+    return '✓' if 'check' in n else '✗' if ('xmark' in n or 'cross' in n) else '→' if 'arrow' in n else None
+
+
 def _is_chem_doc(doc):
     import subjects
     return subjects.is_chem(subjects.path_syl(doc.name) or '')
@@ -344,7 +370,7 @@ def unit(doc, pno, clip, figs, cstyle, store, docname, ctx=None):
                             if 'sorts' in fn_.lower():                                    # size different' - a glyph picture stopped
                                 mark = {22: '✓', 26: '✗'}.get(ord(c['c'][0]))           # the re-wrap; 398)
                             elif re.match(r'TT[0-9A-F]+o00$', fn_):
-                                mark = {19: '✓', 23: '✗'}.get(ord(c['c'][0])) or \
+                                mark = glyph_name_mark(doc, page, font, ord(c['c'][0])) or {19: '✓', 23: '✗'}.get(ord(c['c'][0])) or \
                                     ('→' if ord(c['c'][0]) == 1 else None)
                         if mark:                      # Dhruv, rounds 19-20: a tick/cross is drawn as a real ✓ / ✗, centred where it was
                             sz = round(s['size'], 2)
@@ -761,6 +787,12 @@ def fit_crop(pg, b, max_grow=50.0, maths=False, chem=False):
                 or re.match(r'^\(?([a-h]|[ivx]{1,4})\)|^[•\u2022]', txt) or re.fullmatch(r'\[\d+\]|\d{1,2}', txt.strip())
                 or re.search(r'\.{4,}|…|\[\d+\]', txt))             # an answer line '..........[1]'
     caps = [l for l in lines if re.match(r'(Fig|Table)\.?\s*\d', ' '.join(w[4] for w in words_of(l)))]
+    def _centred_under(l, b_):                         # (436) an x title sits centred under the graph's own ink
+        ink_ = [d_['rect'] for d_ in GD_() if b_.contains(d_['rect']) and d_['rect'].width < 0.9 * pg.rect.width]
+        if not ink_:
+            return False
+        x0_, x1_ = min(r_.x0 for r_ in ink_), max(r_.x1 for r_ in ink_)
+        return abs((l.x0 + l.x1) / 2 - (x0_ + x1_) / 2) < 0.15 * (x1_ - x0_)
     b0 = fitz.Rect(b)
     drw = [d_['rect'] for d_ in GD_()]
     D = None
@@ -819,6 +851,14 @@ def fit_crop(pg, b, max_grow=50.0, maths=False, chem=False):
                     _bond_end(pg, l, b):
                 near = True   # (a bond must reach the atom: an option letter 'C' beside a chain is no atom, 2024 ON 23 q37)   # chemistry: a lone end atom beside a displayed formula, level with it (2025 ON 23 q37 'H—C',
                 #               2025 FM 12 q10 'O—H': the atom became question text far from its bond, ERROR_PATTERNS 315)
+            if chem and FIT_AXIS and not near and ov == 0 and lw:
+                lt0_ = ' '.join(w[4] for w in lw)
+                if re.search(r'\s/\s*\S{1,8}$', lt0_) and 0 <= l.y0 - b.y1 < 34 and l.x0 >= b.x0 - 10 and l.x1 <= b.x1 + 10 \
+                        and len(lw) <= 7 and _centred_under(l, b) and not (any(r_.width < 1.6 and r_.y0 - 1 <= (l.y0 + l.y1) / 2 <= r_.y1 + 1 and
+                                                      r_.x0 <= l.x0 + 1 and l.x0 - r_.x0 < 80 for r_ in drw) and
+                                                  any(r_.width < 1.6 and r_.y0 - 1 <= (l.y0 + l.y1) / 2 <= r_.y1 + 1 and
+                                                      r_.x0 >= l.x1 - 1 for r_ in drw)):   # (never a table header cell, 2011 ON 62)
+                    near = True   # an x-axis title under a grid printed without numbers (2014 MJ 52 q1; 436)
             half = ov > 0.15
             label_ok = (not sentence(lw, l)) if half else not bad_label(lw, l)
             if maths and re.fullmatch(r'\d{1,2}', ' '.join(w[4] for w in lw).strip()) and l.x0 < 62:
@@ -866,6 +906,19 @@ def fit_crop(pg, b, max_grow=50.0, maths=False, chem=False):
                     b = nb; changed = True
         if not changed:
             break
+    if chem and FIT_AXIS:       # a ROTATED y-axis title just left of a graph ('maximum temperature of solution / °C', 2012 ON 53
+        rot_ = sorted(((fitz.Rect(w[:4]), w[4]) for w in ws if (w[3] - w[1]) > 1.8 * (w[2] - w[0]) and len(w[4]) > 1   # q1, 2013 ON
+                       or ((w[3] - w[1]) > (w[2] - w[0]) and w[4] in ('/', '°C', 'of'))), key=lambda r_: r_[0].y0)  # 61 q2; C5, 436):
+        grp_ = []                                       # rotated words are in no text line (visible_lines)
+        for r_, t_ in rot_:
+            if grp_ and abs(r_.x0 - grp_[-1][0].x0) < 3 and r_.y0 - grp_[-1][0].y1 < 8:
+                grp_[-1] = (grp_[-1][0] | r_, grp_[-1][1] + [t_])
+            else:
+                grp_.append((fitz.Rect(r_), [t_]))
+        for R, tw_ in grp_:                             # (an axis title carries its unit '/ °C'; the 'DO NOT WRITE IN THIS MARGIN'
+            if not any(t_.upper() in ('MARGIN', 'WRITE') for t_ in tw_) and R.x0 > 18 and R.height > 30 and 0 <= b.x0 - R.x1 < 24 and R.y0 >= b.y0 - 5 \
+                    and R.y1 <= b.y1 + 5 and ok(b | R):   # strip of 2026 papers has none, 2026 MJ 63)
+                b = b | R
     if maths and FIT_HEAD:      # two column headings on one baseline just above the drawing ('Wears a sweatshirt' / 'Goes for a
         #                         walk' over a tree diagram) are part of it (2022 FM 42 q10, round 34, pattern 238)
         heads = [l for l in lines if not b.contains(l) and l.y1 <= b.y0 + 1 and b.y0 - l.y1 <= 34 and l.x0 >= b.x0 - 10 and l.x1 <= b.x1 + 10

@@ -1634,8 +1634,10 @@ def extract(pdf_path, syllabus, year, session, pv):
                     for k_ in sorted(lns_):
                         ws_ = sorted(lns_[k_], key=lambda t: t[0].x0); txt_ = ' '.join(t[1] for t in ws_)
                         gaps_ = [b_[0].x0 - a_[0].x1 for a_, b_ in zip(ws_, ws_[1:])]
-                        if ws_[0][1] in ('●', '•') or re.match(r'Experiment \d', txt_) or \
+                        if ws_[0][1] in ('●', '•') or (re.match(r'Experiment \d', txt_) and ws_[0][0].x0 <= fb_.x0 + 0.3 * fb_.width) or \
                                 (len(ws_) >= 3 and txt_[-1:] in '.?' and ws_[0][1][:1].isupper() and ws_[0][0].x0 <= fb_.x0 + 8) or \
+                                (len(ws_) >= 4 and re.fullmatch(r'\d{1,2}', ws_[0][1]) and ws_[1][1][:1].isupper() and txt_[-1:] in '.?'
+                                 and ws_[0][0].x0 <= fb_.x0 + 8) or \
                                 (len(ws_) >= 8 and max(gaps_ or [0]) < 15):     # (labels of three drawings side by side: no)
                             fb_.y1 = min(fb_.y1, min(t[0].y0 for t in ws_) - 1)
                             break
@@ -1706,6 +1708,25 @@ def extract(pdf_path, syllabus, year, session, pv):
                             break
                     if again_:
                         break
+            if subjects.is_chem(syllabus):         # (C5, 432 extended) the TOP name row of stacked structures ('A B' over the first
+                for g_ in q['figures']:              # row, 2012 MJ 22 q6, 2014 ON 21 q1): single capitals just above, over the picture
+                    if g_.get('caption') or g_.get('page') != s['page'] + 1 or g_.get('kind') != 'diagram':
+                        continue
+                    G_ = fitz.Rect(g_['bbox'])
+                    inner_ = [w_ for w_ in pw_ if G_.contains(fitz.Rect(w_[:4])) and re.fullmatch(r'[A-Z]', w_[4])
+                              and not any(o_ is not w_ and abs(o_[1] - w_[1]) < 3 and 0 < abs(o_[0] - w_[2]) < 12 for o_ in pw_)]
+                    row_ = [w_ for w_ in pw_ if 0 <= G_.y0 - w_[3] <= 20 and G_.x0 - 10 <= w_[0] and w_[2] <= G_.x1 + 10]
+                    dr_ = [x_['rect'] for x_ in doc[s['page']].get_drawings() if x_['rect'].width < 300]
+                    bond_ = lambda w_: any((r_.x0 <= w_[2] + 1 and r_.x1 >= w_[0] - 1 and (-1 <= r_.y0 - w_[3] <= 5 or -1 <= w_[1] - r_.y1 <= 5))
+                                           or (r_.y0 - 1 <= (w_[1] + w_[3]) / 2 <= r_.y1 + 1 and r_.x0 <= w_[2] + 5 and r_.x1 >= w_[0] - 5)
+                                           for r_ in dr_)         # an ATOM has a bond line beside / under / over it; a name stands free
+                    xs_ = sorted(w_[0] for w_ in row_)
+                    if len(inner_) >= 2 and len(row_) >= 2 and all(re.fullmatch(r'[A-GI-Z]', w_[4]) for w_ in row_) \
+                            and max(w_[1] for w_ in row_) - min(w_[1] for w_ in row_) < 3 and not any(bond_(w_) for w_ in row_) \
+                            and all(b2_ - a2_ >= 50 for a2_, b2_ in zip(xs_, xs_[1:])):
+                        for w_ in row_:
+                            G_ = G_ | fitz.Rect(w_[:4])
+                        g_['bbox'] = [round(v, 1) for v in G_]
         for f in found:
             num = ''.join(re.match(r'^(?:Fig\.?|Figure|Table)\s*([\d.]+)([a-d]?)', f['caption']).groups()).replace('.', '-')   # 'Fig. 2.1a' -> 2-1a
             kind = 'table' if f['caption'].startswith('Table') else 'fig'
