@@ -63,7 +63,8 @@
 "status": "known",
 "note": "old-text MS inner table: rules through header words, braces; values on their lines (budget rule, 1 question)",
 "pattern": 425,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2015FM_32_q03",
@@ -72,10 +73,11 @@
 "part": "3(i)",
 "blocking": false,
 "rid": "ac21498fd6",
-"status": "fixed",
+"status": "not fixed",
 "note": "'(h) (i)' on one row = 3(h)(i)",
 "pattern": 427,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2015FM_32_q04",
@@ -87,7 +89,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2015FM_32_q05",
@@ -99,7 +102,8 @@
 "status": "passed",
 "note": "stored crop checked: whole drawing, labels inside (page sheet offset for the 2015 FPDF copies)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2015FM_32_q05",
@@ -111,7 +115,8 @@
 "status": "passed",
 "note": "rows follow the MS print (parent row 'Allow: multiples in (i) to (iv)', 1(i)(i)-(iii) as printed)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2015FM_52_q01",
@@ -123,7 +128,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2015FM_62_q02",
@@ -135,7 +141,8 @@
 "status": "passed",
 "note": "stored crop checked: whole drawing, labels inside (page sheet offset for the 2015 FPDF copies)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2015FM_62_q04",
@@ -144,10 +151,11 @@
 "part": "",
 "blocking": false,
 "rid": "dacfd31ca5",
-"status": "fixed",
+"status": "not fixed",
 "note": "axis title / second axis row under the grid now inside the crop",
 "pattern": 423,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2015FM_62_q04",
@@ -159,7 +167,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2015ON_11_q19",
@@ -171,7 +180,8 @@
 "status": "passed",
 "note": "stored crop checked: whole drawing, labels inside (page sheet offset for the 2015 FPDF copies)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2015ON_12_q10",
@@ -183,7 +193,8 @@
 "status": "passed",
 "note": "stored crop checked: whole drawing, labels inside (page sheet offset for the 2015 FPDF copies)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2015ON_12_q10",
@@ -195,7 +206,8 @@
 "status": "passed",
 "note": "text complete: the missing count is the MCQ option / tick table words",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2015ON_31_q07",
@@ -204,10 +216,11 @@
 "part": "7(c)(iii)",
 "blocking": false,
 "rid": "bf7ae7f1a6",
-"status": "fixed",
+"status": "verified",
 "note": "spec'd: our drawing (structures / dot-and-cross), checked side by side",
 "pattern": 389,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2015ON_32_q03",
@@ -219,7 +232,8 @@
 "status": "passed",
 "note": "stored crop checked: whole drawing, labels inside (page sheet offset for the 2015 FPDF copies)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2015ON_32_q03",
@@ -231,7 +245,8 @@
 "status": "passed",
 "note": "stored crop checked: whole drawing, labels inside (page sheet offset for the 2015 FPDF copies)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2015ON_32_q06",
@@ -240,10 +255,11 @@
 "part": "6(h)",
 "blocking": false,
 "rid": "47c7498780",
-"status": "fixed",
+"status": "verified",
 "note": "spec'd: our drawing (structures / dot-and-cross), checked side by side",
 "pattern": 389,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2015ON_33",
@@ -252,10 +268,11 @@
 "part": "",
 "blocking": true,
 "rid": "a823012463",
-"status": "fixed",
+"status": "verified",
 "note": "FPDF text map: '[1]' of 3(b)(i) read; 79/80 = Cambridge discounted 4(c)(iii)",
 "pattern": 420,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "0620_2015ON_33_q03",
@@ -267,7 +284,8 @@
 "status": "passed",
 "note": "stored crop checked: whole drawing, labels inside (page sheet offset for the 2015 FPDF copies)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2015ON_33_q03",
@@ -279,7 +297,8 @@
 "status": "passed",
 "note": "stored crop checked: whole drawing, labels inside (page sheet offset for the 2015 FPDF copies)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2015ON_33_q03",
@@ -288,10 +307,11 @@
 "part": "",
 "blocking": false,
 "rid": "d17e486bc5",
-"status": "fixed",
+"status": "verified",
 "note": "FPDF text map: '[1]' of 3(b)(i) read; 79/80 = Cambridge discounted 4(c)(iii)",
 "pattern": 420,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "0620_2015ON_33_q03",
@@ -303,7 +323,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "0620_2015ON_33_q04",
@@ -315,7 +336,8 @@
 "status": "passed",
 "note": "4(c)(iii) printed 'This question was discounted' (paper 79/80 by Cambridge)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2015ON_33_q05",
@@ -327,7 +349,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2015ON_33_q07",
@@ -339,7 +362,8 @@
 "status": "passed",
 "note": "stored crop checked: whole drawing, labels inside (page sheet offset for the 2015 FPDF copies)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2015ON_33_q07",
@@ -351,7 +375,8 @@
 "status": "passed",
 "note": "stored crop checked: whole drawing, labels inside (page sheet offset for the 2015 FPDF copies)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2015ON_51_q01",
@@ -363,7 +388,8 @@
 "status": "passed",
 "note": "rows follow the MS print (parent row 'Allow: multiples in (i) to (iv)', 1(i)(i)-(iii) as printed)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2015ON_52_q01",
@@ -375,7 +401,8 @@
 "status": "passed",
 "note": "rows follow the MS print (1(i)(i)-(iii) as printed)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2015ON_61",
@@ -387,7 +414,8 @@
 "status": "ask",
 "note": "2015 ON qp_61 in Releases is a broken FPDF file (16 blank pages): Dhruv to upload or skip",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2015ON_62_q01",
@@ -399,7 +427,8 @@
 "status": "passed",
 "note": "stored crop checked: whole drawing, labels inside (page sheet offset for the 2015 FPDF copies)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2015ON_62_q01",
@@ -411,7 +440,8 @@
 "status": "passed",
 "note": "stored crop checked: whole drawing, labels inside (page sheet offset for the 2015 FPDF copies)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2015ON_62_q02",
@@ -423,7 +453,8 @@
 "status": "passed",
 "note": "stored crop checked: whole drawing, labels inside (page sheet offset for the 2015 FPDF copies)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2015ON_62_q03",
@@ -435,7 +466,8 @@
 "status": "passed",
 "note": "stored crop checked: whole drawing, labels inside (page sheet offset for the 2015 FPDF copies)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2015ON_62_q03",
@@ -447,7 +479,8 @@
 "status": "passed",
 "note": "stored crop checked: whole drawing, labels inside (page sheet offset for the 2015 FPDF copies)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2015ON_62_q03",
@@ -459,7 +492,8 @@
 "status": "passed",
 "note": "stored crop checked: whole drawing, labels inside (page sheet offset for the 2015 FPDF copies)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2015ON_62_q03",
@@ -471,7 +505,8 @@
 "status": "passed",
 "note": "stored crop checked: whole drawing, labels inside (page sheet offset for the 2015 FPDF copies)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2015ON_63_q01",
@@ -483,7 +518,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2015ON_63_q03",
@@ -492,10 +528,11 @@
 "part": "",
 "blocking": false,
 "rid": "87a34492be",
-"status": "fixed",
+"status": "not fixed",
 "note": "axis title / second axis row under the grid now inside the crop",
 "pattern": 423,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2015ON_63_q03",
@@ -504,10 +541,11 @@
 "part": "",
 "blocking": false,
 "rid": "326a795796",
-"status": "fixed",
+"status": "verified",
 "note": "axis title / second axis row under the grid now inside the crop",
 "pattern": 423,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "0620_2015ON_63_q04",
@@ -519,7 +557,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2015ON_63_q05",
@@ -528,10 +567,11 @@
 "part": "5(i)",
 "blocking": false,
 "rid": "99606c443b",
-"status": "fixed",
+"status": "verified",
 "note": "(i)-(k) in the number column now parts",
 "pattern": 421,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "0620_2015ON_63_q05",
@@ -540,10 +580,11 @@
 "part": "5(j)",
 "blocking": false,
 "rid": "b0f061b5db",
-"status": "fixed",
+"status": "verified",
 "note": "(i)-(k) in the number column now parts",
 "pattern": 421,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "0620_2015ON_63_q05",
@@ -552,10 +593,11 @@
 "part": "5(k)",
 "blocking": false,
 "rid": "5eb20e1bcd",
-"status": "fixed",
+"status": "verified",
 "note": "(i)-(k) in the number column now parts",
 "pattern": 421,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "0620_2015ON_63_q05",
@@ -564,10 +606,11 @@
 "part": "5(i)",
 "blocking": false,
 "rid": "c23a781df5",
-"status": "fixed",
+"status": "verified",
 "note": "(i)-(k) in the number column now parts",
 "pattern": 421,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "0620_2015ON_63_q05",
@@ -579,7 +622,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2015ON_63_q06",
@@ -591,7 +635,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016FM_12_q20",
@@ -603,7 +648,8 @@
 "status": "passed",
 "note": "MCQ options printed in a table / as diagrams: in the figure (stored figure checked)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016FM_12_q37",
@@ -615,7 +661,8 @@
 "status": "passed",
 "note": "MCQ options printed in a table / as diagrams: in the figure (stored figure checked)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016FM_22_q22",
@@ -627,7 +674,8 @@
 "status": "passed",
 "note": "MCQ options printed in a table / as diagrams: in the figure (stored figure checked)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016FM_32_q05",
@@ -639,7 +687,8 @@
 "status": "passed",
 "note": "stored crop checked: whole drawing, labels inside (page sheet offset for the 2015 FPDF copies)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016FM_32_q05",
@@ -651,7 +700,8 @@
 "status": "passed",
 "note": "stored crop checked: whole drawing, labels inside (page sheet offset for the 2015 FPDF copies)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016FM_42_q01",
@@ -663,7 +713,8 @@
 "status": "passed",
 "note": "inner tables drawn as lines + text, match the print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016FM_42_q03",
@@ -675,7 +726,8 @@
 "status": "passed",
 "note": "inner tables drawn as lines + text, match the print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016FM_42_q05",
@@ -684,10 +736,11 @@
 "part": "5(b)",
 "blocking": false,
 "rid": "f9a935ac4c",
-"status": "fixed",
+"status": "verified",
 "note": "spec'd: our drawing (structures / dot-and-cross), checked side by side",
 "pattern": 389,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016FM_42_q05",
@@ -696,10 +749,11 @@
 "part": "5(b)",
 "blocking": false,
 "rid": "122e99aeb2",
-"status": "fixed",
+"status": "not fixed",
 "note": "spec'd: our drawing (structures / dot-and-cross), checked side by side",
 "pattern": 389,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016FM_42_q07",
@@ -711,7 +765,8 @@
 "status": "passed",
 "note": "inner tables drawn as lines + text, match the print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_11_q12",
@@ -723,7 +778,8 @@
 "status": "passed",
 "note": "MCQ options printed in a table / as diagrams: in the figure (stored figure checked)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_11_q17",
@@ -735,7 +791,8 @@
 "status": "passed",
 "note": "tick table stored as text (no picture); the flagged box is the extract box",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_12_q02",
@@ -747,7 +804,8 @@
 "status": "passed",
 "note": "MCQ options printed in a table / as diagrams: in the figure (stored figure checked)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_12_q12",
@@ -759,7 +817,8 @@
 "status": "passed",
 "note": "MCQ options printed in a table / as diagrams: in the figure (stored figure checked)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_12_q17",
@@ -771,7 +830,8 @@
 "status": "passed",
 "note": "tick table stored as text (no picture); the flagged box is the extract box",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_13_q12",
@@ -783,7 +843,8 @@
 "status": "passed",
 "note": "MCQ options printed in a table / as diagrams: in the figure (stored figure checked)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_13_q17",
@@ -795,7 +856,8 @@
 "status": "passed",
 "note": "tick table stored as text (no picture); the flagged box is the extract box",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_21_q11",
@@ -807,7 +869,8 @@
 "status": "passed",
 "note": "MCQ options printed in a table / as diagrams: in the figure (stored figure checked)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_21_q18",
@@ -819,7 +882,8 @@
 "status": "passed",
 "note": "tick table stored as text (no picture); the flagged box is the extract box",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_22_q02",
@@ -831,7 +895,8 @@
 "status": "passed",
 "note": "MCQ options printed in a table / as diagrams: in the figure (stored figure checked)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_22_q11",
@@ -843,7 +908,8 @@
 "status": "passed",
 "note": "MCQ options printed in a table / as diagrams: in the figure (stored figure checked)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_22_q18",
@@ -855,7 +921,8 @@
 "status": "passed",
 "note": "tick table stored as text (no picture); the flagged box is the extract box",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_23_q11",
@@ -867,7 +934,8 @@
 "status": "passed",
 "note": "MCQ options printed in a table / as diagrams: in the figure (stored figure checked)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_23_q18",
@@ -879,7 +947,8 @@
 "status": "passed",
 "note": "tick table stored as text (no picture); the flagged box is the extract box",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_23_q26",
@@ -891,7 +960,8 @@
 "status": "passed",
 "note": "tick table stored as text (no picture); the flagged box is the extract box",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_31_q01",
@@ -903,7 +973,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_31_q02",
@@ -915,7 +986,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_31_q03",
@@ -927,7 +999,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_31_q04",
@@ -936,10 +1009,11 @@
 "part": "",
 "blocking": false,
 "rid": "896c25c217",
-"status": "fixed",
+"status": "not fixed",
 "note": "romans at x 106 now labels: 4(c)(i)-(iv) split (recheck in pass 2)",
 "pattern": 422,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_31_q04",
@@ -948,10 +1022,11 @@
 "part": "4(c)(i)",
 "blocking": false,
 "rid": "64c94a6614",
-"status": "fixed",
+"status": "verified",
 "note": "romans now labels",
 "pattern": 422,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "0620_2016MJ_31_q04",
@@ -963,7 +1038,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_31_q04",
@@ -972,10 +1048,11 @@
 "part": "4(c)(i)",
 "blocking": false,
 "rid": "179267dd60",
-"status": "fixed",
+"status": "verified",
 "note": "spec'd: our drawing (structures / dot-and-cross), checked side by side",
 "pattern": 389,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_31_q05",
@@ -987,7 +1064,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_31_q06",
@@ -999,7 +1077,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_31_q07",
@@ -1011,7 +1090,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_31_q08",
@@ -1023,7 +1103,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_32_q01",
@@ -1035,7 +1116,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_32_q02",
@@ -1047,7 +1129,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_32_q03",
@@ -1059,7 +1142,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_32_q04",
@@ -1071,7 +1155,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_32_q05",
@@ -1083,7 +1168,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_32_q06",
@@ -1095,7 +1181,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_32_q07",
@@ -1107,7 +1194,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_33_q01",
@@ -1119,7 +1207,8 @@
 "status": "passed",
 "note": "stored crop checked: whole drawing, labels inside (page sheet offset for the 2015 FPDF copies)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_33_q02",
@@ -1131,7 +1220,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_33_q03",
@@ -1140,10 +1230,11 @@
 "part": "3(e)",
 "blocking": true,
 "rid": "9cc316c482",
-"status": "fixed",
+"status": "verified",
 "note": "'BLANK PAGE / TURN OVER TO CONTINUE' page skipped (only page of its kind)",
 "pattern": 428,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "0620_2016MJ_33_q03",
@@ -1155,7 +1246,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_33_q05",
@@ -1167,7 +1259,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_33_q06",
@@ -1179,7 +1272,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_33_q07",
@@ -1191,7 +1285,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_33_q08",
@@ -1203,7 +1298,20 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
+},
+{
+"qid": "0620_2016MJ_33_q08",
+"check": "verify",
+"detail": "8(c): missing 0.5% extra 1.2%",
+"part": "8(c)",
+"blocking": false,
+"rid": "ddcc8a2ab2",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "0620_2016MJ_41_q01",
@@ -1215,7 +1323,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_41_q01",
@@ -1227,7 +1336,8 @@
 "status": "passed",
 "note": "inner tables drawn as lines + text, match the print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_41_q01",
@@ -1239,7 +1349,8 @@
 "status": "passed",
 "note": "inner tables drawn as lines + text, match the print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_41_q02",
@@ -1251,7 +1362,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_41_q02",
@@ -1263,7 +1375,8 @@
 "status": "passed",
 "note": "energy level diagram = graph: stays a print crop (rule 389)",
 "pattern": 389,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_41_q03",
@@ -1275,7 +1388,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_41_q04",
@@ -1287,7 +1401,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_41_q05",
@@ -1299,7 +1414,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_41_q06",
@@ -1311,7 +1427,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_41_q06",
@@ -1320,10 +1437,11 @@
 "part": "6(b)(iii)",
 "blocking": false,
 "rid": "e4050d6428",
-"status": "fixed",
+"status": "verified",
 "note": "spec'd: our drawing (structures / dot-and-cross), checked side by side",
 "pattern": 389,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_41_q06",
@@ -1332,10 +1450,11 @@
 "part": "6(c)",
 "blocking": false,
 "rid": "972a2bc151",
-"status": "fixed",
+"status": "verified",
 "note": "spec'd: our drawing (structures / dot-and-cross), checked side by side",
 "pattern": 389,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_41_q06",
@@ -1344,10 +1463,11 @@
 "part": "6(d)(iii)",
 "blocking": false,
 "rid": "5b4043b17d",
-"status": "fixed",
+"status": "verified",
 "note": "spec'd: our drawing (structures / dot-and-cross), checked side by side",
 "pattern": 389,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_42_q02",
@@ -1359,7 +1479,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_42_q02",
@@ -1371,7 +1492,8 @@
 "status": "passed",
 "note": "inner tables drawn as lines + text, match the print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_42_q03",
@@ -1383,7 +1505,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_42_q04",
@@ -1395,7 +1518,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_42_q05",
@@ -1407,7 +1531,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_42_q06",
@@ -1419,7 +1544,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_43_q01",
@@ -1431,7 +1557,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_43_q02",
@@ -1443,7 +1570,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_43_q02",
@@ -1452,10 +1580,11 @@
 "part": "2(f)",
 "blocking": false,
 "rid": "79ed17b388",
-"status": "fixed",
+"status": "verified",
 "note": "spec'd: our drawing (structures / dot-and-cross), checked side by side",
 "pattern": 389,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_43_q04",
@@ -1467,7 +1596,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_43_q05",
@@ -1479,7 +1609,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_43_q06",
@@ -1491,7 +1622,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_43_q06",
@@ -1500,10 +1632,11 @@
 "part": "6(e)",
 "blocking": false,
 "rid": "4a5d0c2049",
-"status": "fixed",
+"status": "verified",
 "note": "spec'd: our drawing (structures / dot-and-cross), checked side by side",
 "pattern": 389,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_51_q01",
@@ -1515,7 +1648,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_51_q02",
@@ -1527,7 +1661,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_52_q01",
@@ -1539,7 +1674,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_52_q02",
@@ -1551,7 +1687,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_52_q03",
@@ -1560,10 +1697,11 @@
 "part": "",
 "blocking": false,
 "rid": "4bdfc30674",
-"status": "fixed",
+"status": "verified",
 "note": "header-less page with a bare question number: MS row found",
 "pattern": 426,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "0620_2016MJ_53_q01",
@@ -1575,7 +1713,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_53_q02",
@@ -1587,7 +1726,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_53_q03",
@@ -1599,7 +1739,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_61_q01",
@@ -1611,7 +1752,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_61_q02",
@@ -1623,7 +1765,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_61_q03",
@@ -1635,7 +1778,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_62_q01",
@@ -1647,7 +1791,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_62_q02",
@@ -1659,7 +1804,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_62_q03",
@@ -1671,7 +1817,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_63_q01",
@@ -1683,7 +1830,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_63_q02",
@@ -1695,7 +1843,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "0620_2016MJ_63_q03",
@@ -1707,7 +1856,8 @@
 "status": "passed",
 "note": "Marks column as printed: 2016 MJ prints each part total AND the per-point marks (2 / 1 / 1), 2015 OR / max rows; checks.py marks = total",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 }
 ]
 }
