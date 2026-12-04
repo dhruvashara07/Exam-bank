@@ -91,8 +91,10 @@ Read this first in every session. Update it before ending a session.
   all chemistry before the MongoDB push. Round 58 (15 items) on the shared page https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8.
   Round 58 closed 2026-12-04 (6 wrong -> 418 empty MS bands, 419 arrows, own clean dot-and-cross; 282 chemistry MS layouts
   rewritten locally). C4a APPROVED 2026-12-04 (60 papers).
-  NEXT chemistry: batch C4b (2016-FM 2016-MJ 2015-FM 2015-ON); C4 watch: 2015 FM 32 q5 crop into the watermark. Still owed
-  before MongoDB: rebuild all approved chemistry for 415/416 (editable control codes, MCQ key).
+  NEXT chemistry: batch C4b (2016-FM 2016-MJ 2015-FM 2015-ON); C4 watch: 2015 FM 32 q5 crop into the watermark. 
+  2026-12-04: OWED rebuild DONE (runs 47305038396, 47306431422, 47308384312): 28 approved chemistry sessions rebuilt with 415/416;
+  then SymbolMT code 1 ('→' wide / '°' narrow, 7 questions) mapped too and those 8 papers built locally. Bank scan: 0 raw tick /
+  arrow / backspace codes, 0 MCQ options with the key; approvals pending 0; tick_scan 0; golden 0. Nothing owed.
   (old) NEXT chemistry: batch C4a (C4 = 2015-FM 2015-ON 2016-FM 2016-MJ 2016-ON 2017-FM 2017-MJ 2017-ON, 104 papers: split C4a / C4b).
   Dispatch sessions ALWAYS with the syllabus: '0620/2015-FM'. C4 WATCH: 2015 FM 32 q5 crop into the watermark.
 - 2026-11-18: CHEM stored: 1599 of 1600 PDFs in Releases (only chemistry_0652_to_0620_mapping.pdf, not a Cambridge name,

@@ -1533,3 +1533,5 @@ Tool lessons: the claude_check / reasons page sheets draw 2017 MJ 31 / 62 crops 
     Also round 58: the 2017 ON 41 4(c)(ii) ethanoic acid dot-and-cross is now OUR clean layout (equal shells, C=O shells closer
     so the 4 shared electrons fit, O lone pairs on free sides), not a copy of the faint print. Dhruv: for faint / crowded
     printed diagrams, understand the chemistry and draw our own clear version.
+415b. After the owed rebuild 16 '\x01' were left in 7 questions: SymbolMT code 1 = '→' (wide, 2025 MJ 22 q19, 2025 ON 11/22/23)
+    or '°' (narrow, 2022 ON 23 q24 '1000°C', 2023 FM/ON 22 q1 'temperature/°C') -> editable._chem_codes maps it by width.

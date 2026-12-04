@@ -202,4 +202,4 @@ drawn, BEL / TAB are spaces). 4 GitHub runs (pass 1, pass 2, 2 for 397). Round 5
 approved sessions with empty tick tables (PROGRESS). Every chemistry check from now: pipeline/tick_scan.py <sessions> = 0.
 Round 57 closed (4 wrong -> 398-401); C3b APPROVED 2026-12-03.
 C4a (2017-FM 2017-MJ 2017-ON 2016-ON, 60 papers): fixes 411-416, round 58 (6 wrong -> 418, 419, own dot-and-cross); APPROVED
-2026-12-04. Next: C4b (2016-FM 2016-MJ 2015-FM 2015-ON). Owed: rebuild approved chemistry for 415/416 before MongoDB.
+2026-12-04. Next: C4b (2016-FM 2016-MJ 2015-FM 2015-ON). Owed rebuild for 415/416 DONE 2026-12-04.
