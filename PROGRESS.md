@@ -101,8 +101,10 @@ Read this first in every session. Update it before ending a session.
   Round 59 (23 items incl. approved 2018 ON 33 q4 / 2019 MJ 51 q1 axis titles, 4 calibration) on the shared page
   https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8.
   OWED before the MongoDB push: approved 2021-MJ (42), 2022-ON (41-43), 2025-MJ (22), 2025-ON (11/22/23) - arrows as text (420).
+  OWED (Dhruv 2026-12-04 'skip now, I will upload later'): 2015 ON qp_61 - when Dhruv uploads a good 0620_w15_qp_61.pdf,
+  store it and build 0620/2015-ON/61 (one paper), check, approve.
   NEXT chemistry: read round 59 (feedback_r59), fix as classes, approve C4b (43 papers; + re-approve 2018 ON 33, 2019 MJ 51),
-  2015 ON 61 per Dhruv's answer. Then C5 (2012-MJ .. 2014-ON).
+  2015 ON 61 skipped (owed above). Then C5 (2012-MJ .. 2014-ON).
   2026-12-04: OWED rebuild DONE (runs 47305038396, 47306431422, 47308384312): 28 approved chemistry sessions rebuilt with 415/416;
   then SymbolMT code 1 ('→' wide / '°' narrow, 7 questions) mapped too and those 8 papers built locally. Bank scan: 0 raw tick /
   arrow / backspace codes, 0 MCQ options with the key; approvals pending 0; tick_scan 0; golden 0. Nothing owed.
