@@ -1,0 +1,33 @@
+{
+ "batch": "C4b",
+ "subject": "0620",
+ "sessions": [
+  "2016-FM",
+  "2016-MJ",
+  "2015-FM",
+  "2015-ON"
+ ],
+ "created": "2026-12-04T10:11:27+00:00",
+ "phases": {
+  "build": [],
+  "claude": [],
+  "claude1": [],
+  "claude2": [],
+  "review": [],
+  "fix": []
+ },
+ "github_runs": [],
+ "counts": {},
+ "errors": [],
+ "tokens": [],
+ "events": [
+  {
+   "at": "2026-12-04T10:11:27+00:00",
+   "task": "start C4b --subject"
+  },
+  {
+   "at": "2026-12-04T10:12:39+00:00",
+   "task": "push record, dispatch pass 1"
+  }
+ ]
+}
