@@ -134,68 +134,137 @@
       "working_gap_pt": 25.0,
       "height_pt": 317.5
      }
-    },
-    {
-     "page": 17,
-     "bbox": [
-      30.0,
-      60.0,
-      570.0,
-      240.0
-     ],
-     "continued": true,
-     "answer_space": {
-      "kind": "lines",
-      "dotted_lines": 2,
-      "answer_line": null,
-      "working_gap_pt": 29.3,
-      "height_pt": 180.0
-     }
     }
    ],
-   "text": "The student conducted two experiments using the same mass of magnesium in each experiment\nand two different concentrations of hydrochloric acid. The hydrochloric acid was in excess. All\nother conditions were kept constant.\nThe student measured the volume of hydrogen produced over a period of time. The graph\nshows the results.\n1.0mol/dm3 HCl\n50\n45\n40\n35\n30\nvolume of\nhydrogen\n25\n/cm3\n0.5mol/dm3 HCl\n20\n15\n10\n5\n0\n0\n60\n120\n180\n240\n300\n360\n420\n480\ntime/s\n(i)\nWhich concentration of hydrochloric acid gave the faster initial rate of reaction?\nUse the graph to explain your answer.\n................................................................................................................................\n................................................................................................................................\n[1]\n(ii)\nDraw a curve on the graph on page 16 to show how the volume of hydrogen would\nchange if a third experiment was carried out using 1.5mol/dm3hydrochloric acid and\nthe same mass of magnesium.\n[2]",
-   "marks": 3,
+   "text": "The student conducted two experiments using the same mass of magnesium in each experiment\nand two different concentrations of hydrochloric acid. The hydrochloric acid was in excess. All\nother conditions were kept constant.\nThe student measured the volume of hydrogen produced over a period of time. The graph\nshows the results.\n1.0mol/dm3 HCl\n50\n45\n40\n35\n30\nvolume of\nhydrogen\n25\n/cm3\n0.5mol/dm3 HCl\n20\n15\n10\n5\n0\n0\n60\n120\n180\n240\n300\n360\n420\n480\ntime/s",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        57.9,
+        570.0,
+        159.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 14.6,
+        "height_pt": 101.1
+       }
+      }
+     ],
+     "text": "Which concentration of hydrochloric acid gave the faster initial rate of reaction?\nUse the graph to explain your answer.\n................................................................................................................................\n................................................................................................................................\n[1]",
+     "marks": 1,
+     "path": "7(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(i)",
+       "text": "3\n1.0 (mol / dm ) because the initial gradient is steeper / initial slope is steeper;",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          148.7,
+          784.0,
+          167.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Which concentration of hydrochloric acid gave the faster initial rate of reaction?",
+       "text": "Which concentration of hydrochloric acid gave the faster initial rate of reaction?"
+      },
+      {
+       "type": "text",
+       "html": "Use the graph to explain your answer.",
+       "text": "Use the graph to explain your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        179.1,
+        570.0,
+        240.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 60.9
+       }
+      }
+     ],
+     "text": "Draw a curve on the graph on page 16 to show how the volume of hydrogen would\nchange if a third experiment was carried out using 1.5mol/dm3hydrochloric acid and\nthe same mass of magnesium.\n[2]",
+     "marks": 2,
+     "path": "7(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(ii)",
+       "text": "3\nsteeper gradient than curve for 1.0 mol / dm ;\nsame final volume;",
+       "codes": [
+        "2",
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          167.6,
+          784.0,
+          211.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw a curve<b> on the graph on page 16</b> to show how the volume of hydrogen would change if a third experiment was carried out using 1.5mol/dm<sup>3</sup> hydrochloric acid and the same mass of magnesium.",
+       "text": "Draw a curve on the graph on page 16 to show how the volume of hydrogen would change if a third experiment was carried out using 1.5mol/dm3 hydrochloric acid and the same mass of magnesium."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
    "path": "7(b)",
-   "mark_scheme": [
-    {
-     "label": "7(b)",
-     "text": "3\n1.0 (mol / dm ) because the initial gradient is steeper / initial slope is steeper;",
-     "codes": [
-      "1"
-     ],
-     "segments": [
-      {
-       "page": 8,
-       "bbox": [
-        58.0,
-        148.7,
-        784.0,
-        167.6
-       ]
-      }
-     ]
-    },
-    {
-     "label": "7(b)",
-     "text": "3\nsteeper gradient than curve for 1.0 mol / dm ;\nsame final volume;",
-     "codes": [
-      "2",
-      "1",
-      "1"
-     ],
-     "segments": [
-      {
-       "page": 8,
-       "bbox": [
-        58.0,
-        167.6,
-        784.0,
-        211.9
-       ]
-      }
-     ]
-    }
-   ],
    "content": [
     {
      "type": "text",
@@ -206,30 +275,6 @@
      "type": "figure",
      "id": "0620_2016MJ_32_q07b_diagram2",
      "caption": null
-    },
-    {
-     "type": "text",
-     "html": "Which concentration of hydrochloric acid gave the faster initial rate of reaction?",
-     "text": "Which concentration of hydrochloric acid gave the faster initial rate of reaction?"
-    },
-    {
-     "type": "text",
-     "html": "Use the graph to explain your answer.",
-     "text": "Use the graph to explain your answer."
-    },
-    {
-     "type": "text",
-     "html": "Draw a curve<b> on the graph on page 16</b> to show how the volume of hydrogen would change if a third experiment was carried out using 1.5mol/dm<sup>3</sup> hydrochloric acid and the same mass of magnesium.",
-     "text": "Draw a curve on the graph on page 16 to show how the volume of hydrogen would change if a third experiment was carried out using 1.5mol/dm3 hydrochloric acid and the same mass of magnesium."
-    },
-    {
-     "type": "answer",
-     "kind": "lines",
-     "lines": 2
-    },
-    {
-     "type": "marks",
-     "value": 3
     }
    ]
   },

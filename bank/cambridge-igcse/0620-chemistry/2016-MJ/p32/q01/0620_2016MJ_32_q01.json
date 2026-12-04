@@ -52,113 +52,218 @@
       30.0,
       358.7,
       570.0,
-      623.5
+      380.0
      ],
      "continued": false,
      "answer_space": {
-      "kind": "lines",
-      "dotted_lines": 5,
+      "kind": "none",
+      "dotted_lines": 0,
       "answer_line": null,
-      "working_gap_pt": 29.3,
-      "height_pt": 264.8
+      "working_gap_pt": 4.0,
+      "height_pt": 21.3
      }
     }
    ],
-   "text": "Answer the following questions about these substances.\n(i)\nWhich two of these substances are ionic?\n.......................................................\nand\n.......................................................\n[1]\n(ii)\nWhich one of these substances is an element?\nExplain your answer.\n................................................................................................................................\n................................................................................................................................\n[2]\n(iii)\nDetermine the simplest formula for substance D.\n................................................................................................................................\n[1]",
-   "marks": 4,
-   "path": "1(a)",
-   "mark_scheme": [
+   "text": "Answer the following questions about these substances.",
+   "marks": 0,
+   "parts": [
     {
-     "label": "1(a)",
-     "text": "B and D;",
-     "codes": [
-      "1"
-     ],
+     "label": "i",
      "segments": [
       {
        "page": 2,
        "bbox": [
-        58.0,
-        104.6,
-        784.0,
-        123.5
+        30.0,
+        385.6,
+        570.0,
+        434.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 14.6,
+        "height_pt": 48.4
+       }
+      }
+     ],
+     "text": "Which two of these substances are ionic?\n.......................................................\nand\n.......................................................\n[1]",
+     "marks": 1,
+     "path": "1(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "1(a)(i)",
+       "text": "B and D;",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 2,
+         "bbox": [
+          58.0,
+          104.6,
+          784.0,
+          123.5
+         ]
+        }
        ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Which<b> two</b> of these substances are ionic?",
+       "text": "Which two of these substances are ionic?"
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
       }
      ]
     },
     {
-     "label": "1(a)",
-     "text": "C;\nhas only one type of atom;",
-     "codes": [
-      "2",
-      "1",
-      "1"
-     ],
+     "label": "ii",
      "segments": [
       {
        "page": 2,
        "bbox": [
-        58.0,
-        123.5,
-        784.0,
-        167.8
+        30.0,
+        454.0,
+        570.0,
+        555.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 14.6,
+        "height_pt": 101.0
+       }
+      }
+     ],
+     "text": "Which one of these substances is an element?\nExplain your answer.\n................................................................................................................................\n................................................................................................................................\n[2]",
+     "marks": 2,
+     "path": "1(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "1(a)(ii)",
+       "text": "C;\nhas only one type of atom;",
+       "codes": [
+        "2",
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 2,
+         "bbox": [
+          58.0,
+          123.5,
+          784.0,
+          167.8
+         ]
+        }
        ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Which<b> one</b> of these substances is an element?",
+       "text": "Which one of these substances is an element?"
+      },
+      {
+       "type": "text",
+       "html": "Explain your answer.",
+       "text": "Explain your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 2
       }
      ]
     },
     {
-     "label": "1(a)",
-     "text": "Na P;\n3",
-     "codes": [
-      "1"
-     ],
+     "label": "iii",
      "segments": [
       {
        "page": 2,
        "bbox": [
-        58.0,
-        167.8,
-        784.0,
-        186.7
+        30.0,
+        575.2,
+        570.0,
+        623.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 14.6,
+        "height_pt": 48.3
+       }
+      }
+     ],
+     "text": "Determine the simplest formula for substance D.\n................................................................................................................................\n[1]",
+     "marks": 1,
+     "path": "1(a)(iii)",
+     "mark_scheme": [
+      {
+       "label": "1(a)(iii)",
+       "text": "Na P;\n3",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 2,
+         "bbox": [
+          58.0,
+          167.8,
+          784.0,
+          186.7
+         ]
+        }
        ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the simplest formula for substance<b> D</b>.",
+       "text": "Determine the simplest formula for substance D."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
       }
      ]
     }
    ],
+   "path": "1(a)",
    "content": [
     {
      "type": "text",
      "html": "Answer the following questions about these substances.",
      "text": "Answer the following questions about these substances."
-    },
-    {
-     "type": "text",
-     "html": "Which<b> two</b> of these substances are ionic?",
-     "text": "Which two of these substances are ionic?"
-    },
-    {
-     "type": "text",
-     "html": "Which<b> one</b> of these substances is an element?",
-     "text": "Which one of these substances is an element?"
-    },
-    {
-     "type": "text",
-     "html": "Explain your answer.",
-     "text": "Explain your answer."
-    },
-    {
-     "type": "text",
-     "html": "Determine the simplest formula for substance<b> D</b>.",
-     "text": "Determine the simplest formula for substance D."
-    },
-    {
-     "type": "answer",
-     "kind": "lines",
-     "lines": 4
-    },
-    {
-     "type": "marks",
-     "value": 4
     }
    ]
   },
@@ -171,106 +276,211 @@
       30.0,
       57.9,
       570.0,
-      273.5
+      79.5
      ],
      "continued": false,
      "answer_space": {
-      "kind": "lines",
-      "dotted_lines": 3,
+      "kind": "none",
+      "dotted_lines": 0,
       "answer_line": null,
-      "working_gap_pt": 29.3,
-      "height_pt": 215.6
+      "working_gap_pt": 4.0,
+      "height_pt": 21.6
      }
     }
    ],
-   "text": "Phosphorus has one naturally occurring isotope.\n(i)\nDetermine the number of neutrons present in one atom of the isotope\nP.\n................................................................................................................................\n[1]\n(ii)\nHow many electrons are there in the outer shell of one phosphorus atom?\n................................................................................................................................\n[1]\n(iii)\nDetermine the total number of electrons present in a phosphorus molecule, P4.\n................................................................................................................................\n[1]",
-   "marks": 3,
-   "path": "1(b)",
-   "mark_scheme": [
+   "text": "Phosphorus has one naturally occurring isotope.",
+   "marks": 0,
+   "parts": [
     {
-     "label": "1(b)",
-     "text": "16;",
-     "codes": [
-      "1"
-     ],
+     "label": "i",
      "segments": [
       {
-       "page": 2,
+       "page": 3,
        "bbox": [
-        58.0,
-        186.7,
-        784.0,
-        205.7
+        30.0,
+        86.1,
+        570.0,
+        137.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 16.9,
+        "height_pt": 50.9
+       }
+      }
+     ],
+     "text": "Determine the number of neutrons present in one atom of the isotope\nP.\n................................................................................................................................\n[1]",
+     "marks": 1,
+     "path": "1(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(i)",
+       "text": "16;",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 2,
+         "bbox": [
+          58.0,
+          186.7,
+          784.0,
+          205.7
+         ]
+        }
        ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the number of neutrons present in one atom of the isotope P.",
+       "text": "Determine the number of neutrons present in one atom of the isotope P."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
       }
      ]
     },
     {
-     "label": "1(b)",
-     "text": "5;",
-     "codes": [
-      "1"
-     ],
+     "label": "ii",
      "segments": [
       {
-       "page": 2,
+       "page": 3,
        "bbox": [
-        58.0,
-        205.7,
-        784.0,
-        224.6
+        30.0,
+        156.9,
+        570.0,
+        205.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 14.6,
+        "height_pt": 48.1
+       }
+      }
+     ],
+     "text": "How many electrons are there in the outer shell of one phosphorus atom?\n................................................................................................................................\n[1]",
+     "marks": 1,
+     "path": "1(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(ii)",
+       "text": "5;",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 2,
+         "bbox": [
+          58.0,
+          205.7,
+          784.0,
+          224.6
+         ]
+        }
        ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "How many electrons are there in the outer shell of one phosphorus atom?",
+       "text": "How many electrons are there in the outer shell of one phosphorus atom?"
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
       }
      ]
     },
     {
-     "label": "1(b)",
-     "text": "60;",
-     "codes": [
-      "1"
-     ],
+     "label": "iii",
      "segments": [
       {
-       "page": 2,
+       "page": 3,
        "bbox": [
-        58.0,
-        224.6,
-        784.0,
-        243.6
+        30.0,
+        225.3,
+        570.0,
+        273.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 12.3,
+        "height_pt": 48.2
+       }
+      }
+     ],
+     "text": "Determine the total number of electrons present in a phosphorus molecule, P4.\n................................................................................................................................\n[1]",
+     "marks": 1,
+     "path": "1(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(iii)",
+       "text": "60;",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 2,
+         "bbox": [
+          58.0,
+          224.6,
+          784.0,
+          243.6
+         ]
+        }
        ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the<b> total</b> number of electrons present in a phosphorus molecule, P<sub>4</sub>.",
+       "text": "Determine the total number of electrons present in a phosphorus molecule, P4."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
       }
      ]
     }
    ],
+   "path": "1(b)",
    "content": [
     {
      "type": "text",
      "html": "Phosphorus has one naturally occurring isotope.",
      "text": "Phosphorus has one naturally occurring isotope."
-    },
-    {
-     "type": "text",
-     "html": "Determine the number of neutrons present in one atom of the isotope P.",
-     "text": "Determine the number of neutrons present in one atom of the isotope P."
-    },
-    {
-     "type": "text",
-     "html": "How many electrons are there in the outer shell of one phosphorus atom?",
-     "text": "How many electrons are there in the outer shell of one phosphorus atom?"
-    },
-    {
-     "type": "text",
-     "html": "Determine the<b> total</b> number of electrons present in a phosphorus molecule, P<sub>4</sub>.",
-     "text": "Determine the total number of electrons present in a phosphorus molecule, P4."
-    },
-    {
-     "type": "answer",
-     "kind": "lines",
-     "lines": 3
-    },
-    {
-     "type": "marks",
-     "value": 3
     }
    ]
   },
