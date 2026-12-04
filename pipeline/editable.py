@@ -495,6 +495,8 @@ def _chem_codes(doc):
                             r = {22: '✓', 26: '✗'}.get(o)
                         elif re.match(r'TT[0-9A-F]+o00$', fn):
                             r = {19: '✓', 23: '✗', 1: '→'}.get(o)
+                        elif fn == 'SymbolMT' and o == 1:      # (409) wide = '→', narrow = '°' (2022 ON 23 '1000°C')
+                            r = '→' if ch['bbox'][2] - ch['bbox'][0] >= 6 else '°'
                         elif o == 8 and not any(x in fn.lower() for x in ('symbol', 'dingbat', 'wingding')) and \
                                 ch['bbox'][2] - ch['bbox'][0] < 6:
                             r = ''
