@@ -221,6 +221,9 @@ def table_options(rows):
         return None
     head = [r for r in rows if r and r[0] not in LETTERS]
     columns = head[0][1:] if head else []
+    if CHEM_LETTERS:      # chemistry (C5, 438): ticks / crosses of the nameless 'TT...o00' and Sorts fonts are control codes in the
+        TK_ = {19: '✓', 23: '✗', 22: '✓', 26: '✗'}        # words: the cells showed '\x13 | \x17' (44 MCQs, 2005-2017)
+        opts = [[r[0]] + [''.join(TK_.get(ord(ch), ch) for ch in c) for c in r[1:]] for r in opts]
     return columns, [{'label': r[0], 'cells': r[1:], 'text': ' | '.join(c for c in r[1:])} for r in opts]
 
 

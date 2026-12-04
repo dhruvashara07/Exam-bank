@@ -1631,3 +1631,12 @@ and '(1)' points. Only 3 MS pictures in the whole batch (all spec'd).
     crop (1 question).
 437. 2014 MJ 12 q36: four structures A-D stayed ONE picture (end H clipped): letters B and D 12 pt apart made 3 columns.
     -> store_options._cells cluster tolerance 16 for chemistry.
+438. MCQ tick-table OPTIONS in the store kept raw control codes ('\x13 | \x17' for ✓ | ✗): 415 mapped the editable copy and 397
+    the layout units, not store_options.table_options (cells / text students see). 44 questions in 20 papers 2005-2017,
+    approved 2005-MJ, 2015-MJ/ON, 2016-FM/MJ, 2017-FM included. -> table_options (chemistry): codes 19 / 23 (TT...o00) and
+    22 / 26 (Sorts) -> ✓ / ✗. Rebuilt locally (run.py, the 20 MCQ papers): only the options changed. Scan for the future:
+    every store 'options' text free of chr < 32. OWED (not this batch): bank editable text still holds control codes in
+    2022 ON 62 q2, 2024 MJ 42 q3, 2026 MJ 12 q37 (check at their next rebuild).
+439. 2014 MJ 62 5(c)(i)/(ii): the MS splits a part the paper keeps whole (5(c) [4]): the empty Marks cells take the nearest
+    paper part's marks, on its last row (434 extended). KNOWN: 2012 ON 62 q4 graph x title shares its baseline with '[6]'
+    (read as an answer line): title outside the crop (1 question).

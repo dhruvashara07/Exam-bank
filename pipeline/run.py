@@ -26,6 +26,8 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 CACHE = os.path.join(ROOT, 'out', 'clean')
 
 
+MS_TOTAL_SLIPS = {'0620_2012ON_32': 80}   # 'maximum raw mark 50' printed on the MS cover; paper 3 parts add to 80 (C5)
+
 def cleaned(path):
     rel = os.path.relpath(path, os.path.join(ROOT, 'raw'))
     dst = os.path.join(CACHE, rel)
@@ -182,7 +184,9 @@ def process(qp_path):
         # total: the mark scheme does. Chemistry: any year (2015 ATP = 60, not the standard 40; 'maximum raw mark 60')
         mm = re.search(r'MAXIMUM\s+(?:RAW\s+)?MARK:?\s*(\d+)' if subjects.is_chem(syl) else r'MAXIMUM\s+MARK:?\s*(\d+)',
                        ' '.join(pg.get_text() for pg in msdoc[:4]), re.I)
-        if mm:
+        if mm and f'{syl}_{year}{session}_{pv}' in MS_TOTAL_SLIPS:     # the MS cover misprints the total (C5)
+            meta['total_marks'], meta['total_marks_source'] = MS_TOTAL_SLIPS[f'{syl}_{year}{session}_{pv}'], 'standard (MS cover slip)'
+        elif mm:
             meta['total_marks'], meta['total_marks_source'] = int(mm.group(1)), 'mark scheme'
         elif f'{year}{session}_{pv}' in SCAN_TOTALS:    # mark scheme cover is a picture: read by eye
             meta['total_marks'], meta['total_marks_source'] = SCAN_TOTALS[f'{year}{session}_{pv}'], 'mark scheme (scan)'

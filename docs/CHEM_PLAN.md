@@ -212,3 +212,10 @@ arrows as text at their next rebuild (420).
 C4b approved 2026-12-04 after round 59 (fixes 427, 430-433). Mark-scheme rule (Dhruv): a part total printed on its own line
 above per-point marks (2016 MJ only) is dropped; each mark sits beside its answer; 'max N' when the points add up to more.
 
+
+## 16. C5 (2012-MJ .. 2014-ON, 90 papers, 2026-12-04, shared account)
+Every C5 mark scheme is an OLD text layout (ms_layout._old_rows): 2012 the 'pre09' rules, 2013-2014 '[1]' marks with '(1)'
+points; only 3 MS pictures (spec'd). Pass 1 (11 min, 144 reasons), fixes 434-437 (old-layout MS class, tick glyph names, graph
+axis titles / name rows / 'Experiment 1' label crops, MCQ option split), pass 2 with 2015-FM/MJ/ON (approved; structure name
+rows). ms_map.json (rows by meaning) is now read for chemistry up to 2014 too: use it for Cambridge MS label slips. Known: 2012
+ON 31 6(b) second 'insert linkage' label outside its crop. 2015 ON 61 still owed (qp_61 not uploaded).

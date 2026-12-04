@@ -12,6 +12,7 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 | C3b | 2018-FM 2018-MJ 2018-ON 2019-FM 2019-MJ | 66 | 25.1 | 25.0 | 139.1 | 0.0 | 40.1 | 204.3 | 23 | 11 | 0 | n/a |
 | C4a | 2017-FM 2017-MJ 2017-ON 2016-ON | 60 | 13.0 | 24.6 | 15.5 | 0.0 | 0.0 | 28.5 | 15 | 10 | 0 | n/a |
 | C4b | 2016-FM 2016-MJ 2015-FM 2015-ON | 43 | 8.2 | 25.1 | 2.5 | 0.0 | 0.0 | 10.7 | 23 | 9 | 0 | n/a |
+| C5 | 2012-MJ 2012-ON 2013-MJ 2013-ON 2014-MJ 2014-ON | 90 | 11.1 | 0.2 | 88.0 | 0.0 | 0.0 | 99.1 | 27 | 6 | 0 | n/a |
 | CX | 2019-ON |  | 0.0 | 0 | 0.0 | 0.0 | 0.0 | 0.0 |  | 0 | 0 | n/a |
 | M0 | 2014-MJ 2019-ON 2021-FM 2025-MJ | 60 | 9.5 | 9.6 | 257.5 | 51.4 | 2766.0 | 3084.4 | 40 | 58 | 5 | n/a |
 | M1 | 2024-FM 2024-MJ 2024-ON 2025-FM 2025-ON 2026-FM 2026-MJ | 90 | 11.7 | 97.4 | 191.6 | 0.0 | 30.1 | 233.4 | 23 | 42 | 2 | n/a |
@@ -148,6 +149,14 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 - [new] pattern 426: 2016 MJ 52 q3 MS lost: header-less page with bare question number → ms._table_area accepts bare numbers (chemistry) (found by claude)
 - [new] pattern 427: 2015 FM 32 '(h) (i)' read as 3(i) → old MS reader: same-row (i) after a letter = roman (chemistry) (found by claude)
 - [new] pattern 428: 2016 MJ 33 3(e) took a 'BLANK PAGE / TURN OVER TO CONTINUE' page → blank page test allows that line (chemistry) (found by claude)
+
+### C5
+- [new] pattern None:  →  (found by claude)
+- [new] pattern 434: 2012-2014 old-text MS: empty Marks cells (no QP marks), '9th'/'6, 7' digits and '(1)' taken as marks, 'max 2 [2]' doubled, '[1]' glued to a word, page-header edge struck through text, straight rules drawn as braces, sans arrows small, '(i)' after (e) = letter i, Cambridge label slips → ms_layout old path (chemistry) + ms_map rows by meaning (chemistry <= 2014) (found by claude)
+- [new] pattern 435: 2014 MJ 31 tick table: nameless TT..o00 font holds checkbld/xmarkbld at codes 1/2 - code 1 read as an arrow → store/editable: glyph names decide (glyph_name_mark) (found by claude)
+- [new] pattern 436: graph crops lost rotated y-axis titles / x title under a grid without numbers; a graph cut at its 'Experiment 1' label; '3 Switch on ...' step inside a crop; 432 top name row of stacked structures → fit_crop rotated-title pass + x title; extract Experiment heading only at the left margin; numbered steps are text; 432 top row (found by claude)
+- [new] pattern 437: MCQ with four structures A-D kept as one picture: option letters 12 pt apart did not cluster → store_options._cells tolerance 16 (chemistry) (found by claude)
+- [new] pattern 438: store MCQ option cells kept raw tick codes (44 questions 2005-2017, approved too) → store_options.table_options maps codes; 20 papers rebuilt locally (found by claude)
 
 ### M0
 - [new] pattern 64: equation-editor symbol fonts drew # for x etc. in print and text → store_text MATHS_GLYPHS/MATHS_WIDE by eye (found by claude)

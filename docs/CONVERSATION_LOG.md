@@ -851,3 +851,13 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   (151 rows). He chose: drop the total, marks beside answers; 'max N' for the 8 OR / max rows. Fixed with the 6 wrong round
   items (427, 430-433), rebuilt, C4b approved (43). 2015 ON 61 owed (Dhruv uploads later).
 
+
+## 2026-12-04 - chemistry C5 (shared account, page 8YDJDKJCXfURh5QFLnpTw8, round 60)
+- Dhruv: C5 full cycle; watch 432, old MS layouts, 2015 ON 61 (not uploaded - still owed).
+- Every C5 MS is the old text layout: one big class (434: empty Marks cells, digits/(1) taken as marks, 'max 2 [2]', header
+  strike, braces for straight rules, arrows, label slips via ms_map). Others: 435 tick glyph names, 436 graph/structure crops,
+  437 MCQ option split, 438 store MCQ option cells with raw tick codes (44 MCQs, approved ones too), 439.
+- Slow / costly: fig_blast needed all 638 QPs fetched (~25 min); my first figure rules were too wide (atom rows read as names,
+  table header as x title, margin strip as y title) - caught by the blast, tightened in 3 reruns; pass 2 ran before the last
+  tightening, so 12 papers were rebuilt locally (only intended diffs, checked).
+- Round 60 (27 items) published; waiting for Dhruv.

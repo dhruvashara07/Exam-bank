@@ -106,7 +106,14 @@ Read this first in every session. Update it before ending a session.
   2026-12-04 later: round 59 read (17 ok, 6 wrong) -> fixed as classes 427, 430 (2016 MJ part-total line: Dhruv chose 'drop
   the total, marks beside their answers'; 'max N' where points > total; survey of all 48 sessions: only 2016 MJ), 431, 432,
   433; GitHub rebuild 47378230525; checks 43/43 0 blocking, tick_scan 0. C4b APPROVED (43 papers); 2015 ON 61 pending (owed).
-  NEXT chemistry: batch C5 (2012-MJ .. 2014-ON) - old layouts; watch 432 name rows above stacked structures (2012 MJ 22/23
+  2026-12-04 C5 (2012-MJ .. 2014-ON, 90 papers): pass 1 (run 47385613584, 144 reasons) -> fixes 434-439 (old-layout MS class,
+  tick glyph names, graph axis titles / structure name rows / 'Experiment 1' crops, MCQ option split, store MCQ option cells kept
+  raw tick codes - 44 MCQs 2005-2017 incl. approved, rebuilt locally); pass 2 (run 47396386242, + 2015-FM/MJ/ON); local run.py for
+  12 papers after it (approved 2015-MJ/ON, 2016-FM/MJ, 2017-FM, 2019-MJ 52, 2005-MJ 01 changed: re-approve after round 60).
+  Round 60 (27 items, 5 calibration) on the shared page https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8.
+  NEXT chemistry: read round 60 (db feedback_r60), fix wrong items as classes, approve C5 (90) + re-approve the approved papers
+  approve.py --pending lists, docs, push. Then C6 (2009-MJ .. 2011-ON; old_papers.py first for 2009). 2015 ON 61 still owed.
+  (old) NEXT chemistry: batch C5 (2012-MJ .. 2014-ON) - old layouts; watch 432 name rows above stacked structures (2012 MJ 22/23
   q6(e), 2014 ON 21 q1, 2011 MJ 21 q4).
   2026-12-04: OWED rebuild DONE (runs 47305038396, 47306431422, 47308384312): 28 approved chemistry sessions rebuilt with 415/416;
   then SymbolMT code 1 ('→' wide / '°' narrow, 7 questions) mapped too and those 8 papers built locally. Bank scan: 0 raw tick /

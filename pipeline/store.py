@@ -854,7 +854,7 @@ def fit_crop(pg, b, max_grow=50.0, maths=False, chem=False):
             if chem and FIT_AXIS and not near and ov == 0 and lw:
                 lt0_ = ' '.join(w[4] for w in lw)
                 if re.search(r'\s/\s*\S{1,8}$', lt0_) and 0 <= l.y0 - b.y1 < 34 and l.x0 >= b.x0 - 10 and l.x1 <= b.x1 + 10 \
-                        and len(lw) <= 7 and _centred_under(l, b) and not (any(r_.width < 1.6 and r_.y0 - 1 <= (l.y0 + l.y1) / 2 <= r_.y1 + 1 and
+                        and len(lw) <= 9 and _centred_under(l, b) and not (any(r_.width < 1.6 and r_.y0 - 1 <= (l.y0 + l.y1) / 2 <= r_.y1 + 1 and
                                                       r_.x0 <= l.x0 + 1 and l.x0 - r_.x0 < 80 for r_ in drw) and
                                                   any(r_.width < 1.6 and r_.y0 - 1 <= (l.y0 + l.y1) / 2 <= r_.y1 + 1 and
                                                       r_.x0 >= l.x1 - 1 for r_ in drw)):   # (never a table header cell, 2011 ON 62)
@@ -896,7 +896,7 @@ def fit_crop(pg, b, max_grow=50.0, maths=False, chem=False):
             if half and re.match(r'(Fig|Table)\.?\s*\d', ' '.join(w[4] for w in lw)):
                 label_ok = False
             axis_ = chem and FIT_AXIS and re.search(r'\s/\s*\S{1,8}$', lt_) and not half and (
-                len(lw) <= 7 or sum(1 for w in lw if NUM_.fullmatch(w[4])) >= 3)
+                len(lw) <= 9 or sum(1 for w in lw if NUM_.fullmatch(w[4])) >= 3)
             # chemistry: an axis title with its unit under a grid ('total volume of water / cm3', 2015 FM 62 q4) or a second axis
             # row '0 10 ... 50 volume of D / cm3' (2015 ON 63 q3) was cut off: > 4 words (ERROR_PATTERNS 423)
             if near and label_ok and (len(lw) <= (7 if maths else 4) or numeric(lw) or half or axis_):   # (maths: axis titles

@@ -591,6 +591,22 @@ def _chem_old_qp_marks(rows, q, M):
     rx = [t['x'] + t['w'] for v in rows for t in v['text'] if t['x'] >= M and re.fullmatch(r'\d{1,2}', t['t'])]
     right = sorted(rx)[len(rx) // 2] if rx else M + 34.0
     have = sum(int(t['t']) for v in rows for t in v['text'] if t['x'] >= M and re.fullmatch(r'\d{1,2}', t['t'].strip()))
+    anc = {}                                          # MS rows the paper does not split ('5(c)(i)', '5(c)(ii)' for one 5(c) [4],
+    for lab, vs in groups:                            # 2014 MJ 62): their marks come from the nearest part the paper has
+        if lab not in parts:
+            a_ = lab
+            while a_.endswith(')') and a_ not in parts:
+                a_ = a_.rsplit('(', 1)[0]
+            if a_ in parts and a_ != lab and a_ not in labels:
+                anc.setdefault(a_, []).append(vs)
+    for a_, vss in anc.items():
+        pm = parts[a_].get('marks') or 0
+        if pm and not any(t['x'] >= M and re.fullmatch(r'\[?\d{1,2}\]?', t['t'].strip()) for vs in vss for v in vs for t in v['text']) \
+                and have + pm <= (q.get('marks') or 0):
+            have += pm
+            w_ = round(fitz.get_text_length(str(pm), 'helv', 11.0), 2)
+            vss[-1][-1]['text'].append({'t': str(pm), 'x': round(right - w_, 2), 'y': round(vss[-1][-1]['h'] - 6.0, 2), 'w': w_,
+                                        's': 11.0, 'f': 'sans', 'b': 0})   # (at the bottom of the last row, as the printed '[4]')
     for lab, vs in groups:
         p = parts.get(lab)
         pm = (p or {}).get('marks') or 0

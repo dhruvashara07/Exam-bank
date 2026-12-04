@@ -345,3 +345,11 @@ row (317).
 - (C1 round 45) An empty Marks cell takes the question paper's marks for that part (320). A Guidance note stays level with the
   Answer line it was printed beside, also after the Answer column re-wraps (321).
 - (Chemistry, round 50) Structure pictures in the Answer cell are left-aligned at the text margin, even when printed centred (ERROR_PATTERNS 367).
+
+## Chemistry old text layout (C5, 2012-2014; ERROR_PATTERNS 434)
+- An empty Marks cell takes the question paper's [n] (rule 320) in the old layout too - never pushing the sum past the question
+  total (a printed '[5]' for several parts stays as printed).
+- Numbers that end an answer line ('9th', '1, 2, 4, 5, 6, 7', 'rate of reaction (1)') are answer text; 'max 2 [2]' shows 'max 2';
+  a '[1]' glued to its word is split off as the mark.
+- Straight rules are never braces; a page-header edge above a row is dropped; arrows in the symbol font (419).
+- Cambridge label slips (letters one behind the paper, a part inside another, an unlabelled table row) go into ms_map.json.

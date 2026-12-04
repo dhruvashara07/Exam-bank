@@ -1,10 +1,11 @@
 # Prompt for the next chat
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: git pull,
-then every file it lists (chemistry: docs/CHEM_PLAN.md sections 6, 14, 15 first), PROGRESS.md NEXT line first. Section 5
+then every file it lists (chemistry: docs/CHEM_PLAN.md sections 6, 14, 15, 16 first), PROGRESS.md NEXT line first. Section 5
 (usage budget) applies.
-Task: chemistry batch C5 (2012-MJ 2012-ON 2013-MJ 2013-ON 2014-MJ 2014-ON). Watch: 432 (name letters above stacked
-structures), old MS layouts, 2015 ON 61 still owed (build it if Dhruv uploaded qp_61). Full cycle as C4b, one round on the shared
-page, approve, docs, push with pipeline/push.sh. Ask me with options only for real decisions. Keep messages short.
+Task: finish chemistry C5: read round 60 on the shared page (feedback_r60), fix what I marked wrong as classes, approve the 90 C5
+papers and re-approve the approved papers listed by approve.py --pending, docs, push with pipeline/push.sh. Then batch C6
+(2009-MJ .. 2011-ON; old_papers.py first for 2009). 2015 ON 61 still owed (build it if I uploaded qp_61).
+Ask me with options only for real decisions. Keep messages short.
 
 # Maths M3b (only when Dhruv has uploaded 2019 MJ; separate chat, shared account)
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: git pull,

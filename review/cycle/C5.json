@@ -20,12 +20,17 @@
   "claude": [
    {
     "start": "2026-12-04T17:30:49+00:00",
-    "end": null
+    "end": "2026-12-04T18:58:51+00:00"
    }
   ],
   "claude1": [],
   "claude2": [],
-  "review": [],
+  "review": [
+   {
+    "start": "2026-12-04T19:01:30+00:00",
+    "end": null
+   }
+  ],
   "fix": []
  },
  "github_runs": [
@@ -37,9 +42,23 @@
    "start": "2026-12-04T17:18:44Z",
    "end": "2026-12-04T17:18:48Z",
    "minutes": 0.1
+  },
+  {
+   "id": 47396386242,
+   "name": "Question bank",
+   "branch": "main",
+   "conclusion": null,
+   "start": "2026-12-04T18:18:54Z",
+   "end": "2026-12-04T18:19:00Z",
+   "minutes": 0.1
   }
  ],
- "counts": {},
+ "counts": {
+  "papers": 90,
+  "questions": 0,
+  "flags": 144,
+  "round_items": 27
+ },
  "errors": [
   {
    "pattern": null,
@@ -80,6 +99,14 @@
    "fix": "store_options._cells tolerance 16 (chemistry)",
    "found_by": "claude",
    "at": "2026-12-04T17:51:34+00:00"
+  },
+  {
+   "pattern": "438",
+   "kind": "new",
+   "what": "store MCQ option cells kept raw tick codes (44 questions 2005-2017, approved too)",
+   "fix": "store_options.table_options maps codes; 20 papers rebuilt locally",
+   "found_by": "claude",
+   "at": "2026-12-04T18:56:55+00:00"
   }
  ],
  "tokens": [],
@@ -135,6 +162,26 @@
   {
    "at": "2026-12-04T18:18:44+00:00",
    "task": "fixes 434-437 done, blasts clean; pass 2 dispatch"
+  },
+  {
+   "at": "2026-12-04T18:19:24+00:00",
+   "task": "gh C5 47396386242"
+  },
+  {
+   "at": "2026-12-04T18:56:55+00:00",
+   "task": "error C5 --pattern"
+  },
+  {
+   "at": "2026-12-04T18:58:51+00:00",
+   "task": "phase C5 claude"
+  },
+  {
+   "at": "2026-12-04T19:01:30+00:00",
+   "task": "count C5 papers=90"
+  },
+  {
+   "at": "2026-12-04T19:01:30+00:00",
+   "task": "phase C5 review"
   }
  ]
 }
