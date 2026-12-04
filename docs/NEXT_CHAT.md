@@ -2,7 +2,7 @@
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: git pull,
 then every file it lists (chemistry: docs/CHEM_PLAN.md sections 6, 14, 15 first), PROGRESS.md NEXT line first. Section 5
 (usage budget) applies.
-Task: chemistry batch C4a (2017-FM 2017-MJ 2017-ON 2016-ON; C4b = 2016-FM 2016-MJ 2015-FM 2015-ON later). Full cycle:
+Task: chemistry batch C4b (2016-FM 2016-MJ 2015-FM 2015-ON). C4 watch: 2015 FM 32 q5 crop into the watermark.
 record + GitHub pass 1, step 1b, every MS picture spec'd (rule 389/390), tick_scan = 0 and review/queue.json without 'store
 build failed' for the batch, pass 2, Claude check, ONE round on the shared page
 (https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8, round 58), approve, docs, push with pipeline/push.sh. Ask me with

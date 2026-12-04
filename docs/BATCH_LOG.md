@@ -10,6 +10,7 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 | C2b | 2021-FM 2021-MJ 2021-ON 2022-FM 2022-MJ | 66 | 8.3 | 0.1 | 39.9 | 0.0 | 0.0 | 48.2 |  | 11 | 0 | n/a |
 | C3a | 2019-ON 2020-FM 2020-MJ 2020-ON | 60 | 0.0 | 0.2 | 37.9 | 0.0 | 0.0 | 37.9 | 24 | 17 | 1 | n/a |
 | C3b | 2018-FM 2018-MJ 2018-ON 2019-FM 2019-MJ | 66 | 25.1 | 25.0 | 139.1 | 0.0 | 40.1 | 204.3 | 23 | 11 | 0 | n/a |
+| C4a | 2017-FM 2017-MJ 2017-ON 2016-ON | 60 | 13.0 | 24.6 | 15.5 | 0.0 | 0.0 | 28.5 | 15 | 10 | 0 | n/a |
 | CX | 2019-ON |  | 0.0 | 0 | 0.0 | 0.0 | 0.0 | 0.0 |  | 0 | 0 | n/a |
 | M0 | 2014-MJ 2019-ON 2021-FM 2025-MJ | 60 | 9.5 | 9.6 | 257.5 | 51.4 | 2766.0 | 3084.4 | 40 | 58 | 5 | n/a |
 | M1 | 2024-FM 2024-MJ 2024-ON 2025-FM 2025-ON 2026-FM 2026-MJ | 90 | 11.7 | 97.4 | 191.6 | 0.0 | 30.1 | 233.4 | 23 | 42 | 2 | n/a |
@@ -122,6 +123,18 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 - [new] pattern None:  →  (found by dhruv)
 - [new] pattern None:  →  (found by dhruv)
 - [new] pattern None:  →  (found by dhruv)
+
+### C4a
+- [new] pattern 411: 2017 FM 32/42 ruled portrait MS fell to the old text-MS path: printed rules copied beside ours, braces, wrong columns → ms_layout._chem_ruled / MP.CHEM_RULED: ruled portrait tables take the wrap path in our 47|436|40 columns; _chem_rule_bottom (found by claude)
+- [new] pattern 411: 2017 FM ruled portrait MS on the old text path → ms_layout._chem_ruled + CHEM_RULED, _chem_rule_bottom (found by claude)
+- [new] pattern 412: bond path read as a cell rule cut struct letters (2016 ON 43) → extract.chem_structures: line through an atom is a bond (found by claude)
+- [new] pattern 413: label slip 1(d)ii lost the row (2017 ON 52) → ms.label_text chemistry (found by claude)
+- [new] pattern 414: inner-table row shifted (2017 MJ 41 1(c)) → _cell_fallback column rule beside an inner table (found by claude)
+- [new] pattern 415: raw control codes in the editable copy (99+ MCQ ticks) → editable._chem_codes per font (found by claude)
+- [new] pattern 416: MCQ key read into options → editable: key tails stripped (found by claude)
+- [new] pattern 389: 8 MS pictures spec'd (covalent dot-and-cross: 'open' circles, pair distance) → chem_structs + chem_draw dotcross extension (found by claude)
+- [new] pattern 418: empty bands in MS rows (round 58) → ms_layout._chem_close_gaps (found by claude)
+- [new] pattern 419: small low arrow (round 58) → symbol-font arrow (found by claude)
 
 ### M0
 - [new] pattern 64: equation-editor symbol fonts drew # for x etc. in print and text → store_text MATHS_GLYPHS/MATHS_WIDE by eye (found by claude)

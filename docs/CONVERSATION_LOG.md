@@ -827,3 +827,14 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   changed approved questions compared old vs new; approvals refreshed. Slip: dispatched 'sessions=2026-MJ' without '0620/' -
   the Action rebuilt FROZEN physics 2026-MJ; reverted exactly (no diff), golden 0, MongoDB sync off. Lesson: always
   '0620/<session>' in a dispatch (written in PROGRESS and the skill file).
+
+## 2026-12-03/04 - chemistry C4a (shared account, page 8YDJDKJCXfURh5QFLnpTw8, round 58)
+- Dhruv: C4a full cycle; listed 7 'still not fixed' known items (no wrong data) - kept known under the budget rule.
+- Pass 1 + pass 2 (2 dispatches). Found: 2017 FM ruled portrait MS on the old text path (411), bond path as cell rule (412),
+  '1(d)ii' (413), inner-table row shift (414), raw control codes in the editable copy in ~950 questions and MCQ key in
+  options (415/416; approved sessions owed a rebuild), 8 MS pictures spec'd (covalent dot-and-cross support added).
+- Round 58: 15 items, 6 wrong - empty bands in MS rows (418, applied to all chemistry: 282 layouts), small low arrow (419),
+  'make the faint dot-and-cross your own clean drawing' (done), 'is the graph grid an image?' (no: the paper's vector lines).
+- Slow parts: first control-char scan missed codes (json.dumps escapes them); the gap-closing rule needed 4 rounds of blast
+  to stop collateral (picture rows, inner tables, guidance columns, superscripts).
+- C4a approved 2026-12-04.
