@@ -847,4 +847,7 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   setup errors (old tree raw link, key paths) cost one rerun; my bare-number MS rule hit 2020+ 'Generic marking principles'
   pages - caught by the MS blast, narrowed. A bulk tick of the check list was refused: tick only what was looked at.
 - Round 59 (23 items) published.
+- (later) Dhruv: round 59 done; asked about MS 'total + individual marks' lines. Survey of every chemistry MS: only 2016 MJ
+  (151 rows). He chose: drop the total, marks beside answers; 'max N' for the 8 OR / max rows. Fixed with the 6 wrong round
+  items (427, 430-433), rebuilt, C4b approved (43). 2015 ON 61 owed (Dhruv uploads later).
 

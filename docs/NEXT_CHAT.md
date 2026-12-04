@@ -2,10 +2,9 @@
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: git pull,
 then every file it lists (chemistry: docs/CHEM_PLAN.md sections 6, 14, 15 first), PROGRESS.md NEXT line first. Section 5
 (usage budget) applies.
-Task: chemistry C4b finish: read round 59 on the shared page (https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8,
-feedback_r59), fix every 'wrong' as a class, rebuild (GitHub: sessions=0620/<session>, reasons input with BARE sessions),
-approve C4b (43 papers) + re-approve 2018 ON 33 and 2019 MJ 51, 2015 ON 61 is SKIPPED until Dhruv uploads a good qp_61 (PROGRESS owed line), docs, push with
-pipeline/push.sh. Then batch C5 (2012-MJ .. 2014-ON) in a new chat. Ask me with options only for real decisions. Keep messages short.
+Task: chemistry batch C5 (2012-MJ 2012-ON 2013-MJ 2013-ON 2014-MJ 2014-ON). Watch: 432 (name letters above stacked
+structures), old MS layouts, 2015 ON 61 still owed (build it if Dhruv uploaded qp_61). Full cycle as C4b, one round on the shared
+page, approve, docs, push with pipeline/push.sh. Ask me with options only for real decisions. Keep messages short.
 
 # Maths M3b (only when Dhruv has uploaded 2019 MJ; separate chat, shared account)
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: git pull,

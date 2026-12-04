@@ -209,4 +209,6 @@ gid-named fonts, letters / romans in odd columns, graph axis titles, header-less
 'TURN OVER TO CONTINUE'); 10 MS pictures spec'd (dot-and-cross 'texts' for '2+' / '2-', no-shell ions). Known: 425.
 Owed (before the MongoDB push): approved 2021-MJ (42), 2022-ON (41-43), 2025-MJ (22), 2025-ON (11/22/23) get their reaction
 arrows as text at their next rebuild (420).
+C4b approved 2026-12-04 after round 59 (fixes 427, 430-433). Mark-scheme rule (Dhruv): a part total printed on its own line
+above per-point marks (2016 MJ only) is dropped; each mark sits beside its answer; 'max N' when the points add up to more.
 
