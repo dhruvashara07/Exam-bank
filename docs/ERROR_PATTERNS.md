@@ -1567,3 +1567,8 @@ Every 2015 FM / ON PDF in Releases is an FPDF 1.81 re-render (2017, papaCambridg
     the only such page in all 638 QPs.
 Tool lessons: fig_blast's old run needs raw/0620 linked INSIDE the worktree's tracked raw/ folder and its keys carry the tree
     path (normalise before diff). reasons.py sheets skips fig_cut items (no figure id in the detail): draw them by id.
+429. KNOWN (C4b, cosmetic, words complete): bullet items in 2015 mark schemes (old text 2015 FM, 4-column 2015 ON) re-wrap with
+    an orphan word on its own line ('solid' in 2015 FM 32 6(a), 'same' in 2015 ON 63 q6): the printed line break inside a
+    bullet is kept and the re-flow wraps again before it.
+427 note: pass 2 on GitHub built 3(h)(i)/(ii) right; the local old code also reads them right - the Action's pass-1 '3(i)' came
+    from another step; the guard stays (no blast change).

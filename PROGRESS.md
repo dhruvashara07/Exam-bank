@@ -91,7 +91,18 @@ Read this first in every session. Update it before ending a session.
   all chemistry before the MongoDB push. Round 58 (15 items) on the shared page https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8.
   Round 58 closed 2026-12-04 (6 wrong -> 418 empty MS bands, 419 arrows, own clean dot-and-cross; 282 chemistry MS layouts
   rewritten locally). C4a APPROVED 2026-12-04 (60 papers).
-  NEXT chemistry: batch C4b (2016-FM 2016-MJ 2015-FM 2015-ON); C4 watch: 2015 FM 32 q5 crop into the watermark. 
+  2026-12-04: C4b (2016-FM 2016-MJ 2015-FM 2015-ON, 43 of 44 papers built) - pass 1 (run 47313771270; reasons run locally:
+  the dispatch passed '0620/' in the reasons input) + pass 2 (47325198238, also rebuilt approved 2015-MJ / 2018-ON / 2019-MJ).
+  All 2015 FM / ON PDFs are FPDF re-renders; 2015 ON qp_61 is BROKEN (blank pages) - asked Dhruv (upload or skip).
+  Fixes 420-428 (FPDF text maps, letters / romans in odd columns - 2016 MJ 31-33 had ~100 parts merged, graph axis titles,
+  [Total:n], header-less MS page with bare question number, (h)(i), blank 'turn over' page); 10 MS pictures spec'd.
+  Reasons: 0 open (115 passed, 22 verified, 1 ask, 1 known 425; 429 known). checks 43/43 0 blocking, tick_scan 0, queue clean,
+  golden 0, nothing under 0625/0607. C4 watch item: 2015 FM 32 q5 stored crop is clean (no watermark).
+  Round 59 (23 items incl. approved 2018 ON 33 q4 / 2019 MJ 51 q1 axis titles, 4 calibration) on the shared page
+  https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8.
+  OWED before the MongoDB push: approved 2021-MJ (42), 2022-ON (41-43), 2025-MJ (22), 2025-ON (11/22/23) - arrows as text (420).
+  NEXT chemistry: read round 59 (feedback_r59), fix as classes, approve C4b (43 papers; + re-approve 2018 ON 33, 2019 MJ 51),
+  2015 ON 61 per Dhruv's answer. Then C5 (2012-MJ .. 2014-ON).
   2026-12-04: OWED rebuild DONE (runs 47305038396, 47306431422, 47308384312): 28 approved chemistry sessions rebuilt with 415/416;
   then SymbolMT code 1 ('→' wide / '°' narrow, 7 questions) mapped too and those 8 papers built locally. Bank scan: 0 raw tick /
   arrow / backspace codes, 0 MCQ options with the key; approvals pending 0; tick_scan 0; golden 0. Nothing owed.

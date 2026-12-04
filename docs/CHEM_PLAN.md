@@ -203,3 +203,10 @@ approved sessions with empty tick tables (PROGRESS). Every chemistry check from 
 Round 57 closed (4 wrong -> 398-401); C3b APPROVED 2026-12-03.
 C4a (2017-FM 2017-MJ 2017-ON 2016-ON, 60 papers): fixes 411-416, round 58 (6 wrong -> 418, 419, own dot-and-cross); APPROVED
 2026-12-04. Next: C4b (2016-FM 2016-MJ 2015-FM 2015-ON). Owed rebuild for 415/416 DONE 2026-12-04.
+C4b (2016-FM 2016-MJ 2015-FM 2015-ON, 44 papers, 2026-12-04): all 2015 FM / ON PDFs are FPDF re-renders (papaCambridge,
+watermark banner, QP pages 842 x 1191); 2015 ON qp_61 is broken (blank) - Dhruv's decision. Fixes 420-428 (text maps of
+gid-named fonts, letters / romans in odd columns, graph axis titles, header-less bare-number MS page, blank page with
+'TURN OVER TO CONTINUE'); 10 MS pictures spec'd (dot-and-cross 'texts' for '2+' / '2-', no-shell ions). Known: 425.
+Owed (before the MongoDB push): approved 2021-MJ (42), 2022-ON (41-43), 2025-MJ (22), 2025-ON (11/22/23) get their reaction
+arrows as text at their next rebuild (420).
+

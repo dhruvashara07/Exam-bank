@@ -196,3 +196,11 @@ MATHS_PLAN.md if the plan changed; docs/NEXT_CHAT.md prompt; `pipeline/push.sh`;
 - Dispatching the bank workflow ('sessions' input, via REST: gh api -X POST .../actions/workflows/bank.yml/dispatches -f ref=main
   -f 'inputs[sessions]=0620/2026-MJ'): ALWAYS give the syllabus prefix. A bare '2026-MJ' rebuilds physics too (frozen!).
   A push touching bank/** also starts a 'push' run - poll the workflow_dispatch run id, not the newest run.
+- (C4b, 2026-12-04) Dispatch: the REASONS input takes BARE sessions ('pass1 C4b 2016-FM ...'); only 'sessions' carries '0620/'
+  (with '0620/' in reasons, pass 1 collected 0 papers - rerun reasons.py pass1 locally with --skip-checks, same result).
+  Check the papers' PDFs before the build: producer FPDF = a re-render (2015 FM / ON); a QP with no text at all is broken
+  (2015 ON qp_61) - ask Dhruv. Romans / letters printed in unusual columns: list the x of every '(i)'..'(viii)' per paper
+  before pass 1 (2016 MJ 31-33 at x 106 lost ~100 parts silently: checks.py totals stay right). After any extract / ms.py
+  change: part blast (parts + marks of every QP) AND MS blast (structured_rows of every MS) old vs new - the MS blast caught
+  my bare-number rule reading 2020+ 'Generic marking principles' as questions.
+

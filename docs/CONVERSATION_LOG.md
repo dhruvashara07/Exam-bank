@@ -838,3 +838,13 @@ the other open items (see earlier entries) still wait for approval; hourly task 
 - Slow parts: first control-char scan missed codes (json.dumps escapes them); the gap-closing rule needed 4 rounds of blast
   to stop collateral (picture rows, inner tables, guidance columns, superscripts).
 - C4a approved 2026-12-04.
+
+## 2026-12-04 - chemistry C4b (shared account, page 8YDJDKJCXfURh5QFLnpTw8, round 59)
+- Dhruv: C4b full cycle, watch 2015 FM 32 q5 (clean in store). Found: every 2015 FM / ON PDF is an FPDF re-render; 2015 ON
+  qp_61 is blank (asked). Fixes 420-428; biggest silent one: 2016 MJ 31-33 romans at x 106 (~100 parts merged, totals right,
+  so no check fired) - found only by looking at a sheet's Q column.
+- Slow / costly: my first dispatch put '0620/' in the reasons input (pass 1 collected 0 papers; rerun locally, 4 min); blast
+  setup errors (old tree raw link, key paths) cost one rerun; my bare-number MS rule hit 2020+ 'Generic marking principles'
+  pages - caught by the MS blast, narrowed. A bulk tick of the check list was refused: tick only what was looked at.
+- Round 59 (23 items) published.
+

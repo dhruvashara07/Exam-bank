@@ -11,6 +11,7 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 | C3a | 2019-ON 2020-FM 2020-MJ 2020-ON | 60 | 0.0 | 0.2 | 37.9 | 0.0 | 0.0 | 37.9 | 24 | 17 | 1 | n/a |
 | C3b | 2018-FM 2018-MJ 2018-ON 2019-FM 2019-MJ | 66 | 25.1 | 25.0 | 139.1 | 0.0 | 40.1 | 204.3 | 23 | 11 | 0 | n/a |
 | C4a | 2017-FM 2017-MJ 2017-ON 2016-ON | 60 | 13.0 | 24.6 | 15.5 | 0.0 | 0.0 | 28.5 | 15 | 10 | 0 | n/a |
+| C4b | 2016-FM 2016-MJ 2015-FM 2015-ON | 43 | 8.2 | 25.1 | 2.5 | 0.0 | 0.0 | 10.7 | 23 | 9 | 0 | n/a |
 | CX | 2019-ON |  | 0.0 | 0 | 0.0 | 0.0 | 0.0 | 0.0 |  | 0 | 0 | n/a |
 | M0 | 2014-MJ 2019-ON 2021-FM 2025-MJ | 60 | 9.5 | 9.6 | 257.5 | 51.4 | 2766.0 | 3084.4 | 40 | 58 | 5 | n/a |
 | M1 | 2024-FM 2024-MJ 2024-ON 2025-FM 2025-ON 2026-FM 2026-MJ | 90 | 11.7 | 97.4 | 191.6 | 0.0 | 30.1 | 233.4 | 23 | 42 | 2 | n/a |
@@ -136,6 +137,17 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 - [new] pattern 389: 8 MS pictures spec'd (covalent dot-and-cross: 'open' circles, pair distance) → chem_structs + chem_draw dotcross extension (found by claude)
 - [new] pattern 418: empty bands in MS rows (round 58) → ms_layout._chem_close_gaps (found by claude)
 - [new] pattern 419: small low arrow (round 58) → symbol-font arrow (found by claude)
+
+### C4b
+- [new] pattern 420: 2015 ON 33 FPDF copy: lines read as garbage, '[1]' lost (3(b)(i) 0 marks), arrows raw codes → clean.py rebuilds the text map of gid-named fonts (found by claude)
+- [new] pattern 421: 2015 ON 63 q5: (i)-(k) in the number column dropped, parts merged into (h) → layout: letters i/v/x allowed there (chemistry) (found by claude)
+- [new] pattern 422: 2016 MJ 31-33: romans at x 106 not read, ~100 parts merged → layout: romans up to x 110 (chemistry) (found by claude)
+- [new] pattern 423: graph crops lost axis title / second axis row (2015 FM 62, 2015 ON 63; approved 2015 MJ 51/52/61, 2018 ON 33, 2019 MJ 51) → fit_crop: axis title with unit is a label (chemistry) (found by claude)
+- [new] pattern 424: one-token '[Total:9]' kept in 2015 FM MS → dropped (chemistry) (found by claude)
+- [new] pattern 425: 2015 FM 32 2(b) old-text MS inner table drawn broken → KNOWN (budget rule) (found by claude)
+- [new] pattern 426: 2016 MJ 52 q3 MS lost: header-less page with bare question number → ms._table_area accepts bare numbers (chemistry) (found by claude)
+- [new] pattern 427: 2015 FM 32 '(h) (i)' read as 3(i) → old MS reader: same-row (i) after a letter = roman (chemistry) (found by claude)
+- [new] pattern 428: 2016 MJ 33 3(e) took a 'BLANK PAGE / TURN OVER TO CONTINUE' page → blank page test allows that line (chemistry) (found by claude)
 
 ### M0
 - [new] pattern 64: equation-editor symbol fonts drew # for x etc. in print and text → store_text MATHS_GLYPHS/MATHS_WIDE by eye (found by claude)

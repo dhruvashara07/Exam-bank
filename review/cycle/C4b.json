@@ -15,10 +15,20 @@
     "end": "2026-12-04T10:20:56+00:00"
    }
   ],
-  "claude": [],
+  "claude": [
+   {
+    "start": "2026-12-04T11:45:35+00:00",
+    "end": "2026-12-04T11:48:05+00:00"
+   }
+  ],
   "claude1": [],
   "claude2": [],
-  "review": [],
+  "review": [
+   {
+    "start": "2026-12-04T11:51:08+00:00",
+    "end": null
+   }
+  ],
   "fix": []
  },
  "github_runs": [
@@ -30,9 +40,23 @@
    "start": "2026-12-04T10:12:49Z",
    "end": "2026-12-04T10:20:32Z",
    "minutes": 7.7
+  },
+  {
+   "id": 47325198238,
+   "name": "Question bank",
+   "branch": "main",
+   "conclusion": "success",
+   "start": "2026-12-04T11:26:07Z",
+   "end": "2026-12-04T11:43:29Z",
+   "minutes": 17.4
   }
  ],
- "counts": {},
+ "counts": {
+  "papers": 43,
+  "questions": 0,
+  "flags": 138,
+  "round_items": 23
+ },
  "errors": [
   {
    "pattern": "420",
@@ -188,6 +212,26 @@
   {
    "at": "2026-12-04T11:25:35+00:00",
    "task": "push fixes, dispatch pass 2"
+  },
+  {
+   "at": "2026-12-04T11:43:56+00:00",
+   "task": "gh C4b 47325198238"
+  },
+  {
+   "at": "2026-12-04T11:45:35+00:00",
+   "task": "phase C4b claude"
+  },
+  {
+   "at": "2026-12-04T11:48:05+00:00",
+   "task": "phase C4b claude"
+  },
+  {
+   "at": "2026-12-04T11:51:08+00:00",
+   "task": "count C4b papers=43"
+  },
+  {
+   "at": "2026-12-04T11:51:08+00:00",
+   "task": "phase C4b review"
   }
  ]
 }

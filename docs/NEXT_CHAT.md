@@ -2,11 +2,10 @@
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: git pull,
 then every file it lists (chemistry: docs/CHEM_PLAN.md sections 6, 14, 15 first), PROGRESS.md NEXT line first. Section 5
 (usage budget) applies.
-Task: chemistry batch C4b (2016-FM 2016-MJ 2015-FM 2015-ON). C4 watch: 2015 FM 32 q5 crop into the watermark. Full cycle:
-record + GitHub pass 1, step 1b, every MS picture spec'd (rule 389/390), tick_scan = 0 and review/queue.json without 'store
-build failed' for the batch, pass 2, Claude check, ONE round on the shared page
-(https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8, round 59), approve, docs, push with pipeline/push.sh. GitHub dispatches ALWAYS with the syllabus: sessions=0620/<session>. Ask me with
-options only for real decisions. Keep messages short.
+Task: chemistry C4b finish: read round 59 on the shared page (https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8,
+feedback_r59), fix every 'wrong' as a class, rebuild (GitHub: sessions=0620/<session>, reasons input with BARE sessions),
+approve C4b (43 papers) + re-approve 2018 ON 33 and 2019 MJ 51, handle 2015 ON 61 as Dhruv decided, docs, push with
+pipeline/push.sh. Then batch C5 (2012-MJ .. 2014-ON) in a new chat. Ask me with options only for real decisions. Keep messages short.
 
 # Maths M3b (only when Dhruv has uploaded 2019 MJ; separate chat, shared account)
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: git pull,
