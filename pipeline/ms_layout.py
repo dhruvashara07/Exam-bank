@@ -876,6 +876,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
         for sg in segs:
             extra_lab = ''
             rng = None
+            seg_letter = False                           # chemistry 2015 FM 32 q3: '(h) (i)' on ONE row = 3(h)(i) (round 59, 427)
             for t in sg['labs']:
                 if RANGE_RE.match(t['t']):
                     rng = RANGE_RE.match(t['t']).groups()
@@ -887,7 +888,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                                                                          and not any(re.fullmatch(r'[a-h]', o) for o in pieces[:k_]) and False)
                     if pc.isdigit():
                         continue
-                    if pc == 'i' and state['l'] == 'h' and k_ == 0:
+                    if pc == 'i' and state['l'] == 'h' and k_ == 0 and not (MP.CHEM and seg_letter):
                         state['l'], state['r'] = 'i', None    # '(i)' after '(h)' is the letter i
                         continue
                     if re.fullmatch(r'[a-hj-p]', pc):
@@ -895,6 +896,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                             extra_lab += f'({pc})'           # '(b)(c)': one answer for both
                         else:
                             state['l'], state['r'] = pc, None
+                            seg_letter = True
                     elif roman:
                         if state['r'] is not None and k_ and re.fullmatch(r'[ivx]{1,4}', pieces[k_ - 1]):
                             extra_lab += f'({pc})'           # '(iii)(iv)(v)'
@@ -2109,6 +2111,45 @@ def _chem_nuclide(u):
     return u
 
 
+def _chem_total(u):
+    """Chemistry 2016 MJ (Dhruv, after round 59): the mark scheme prints the PART TOTAL alone on the label line (bold, right of
+    the column) and a mark beside each answer line below it, so our row had an empty-looking first line and every point mark
+    one line below its answer. The total is dropped and the rows below move up one line; when the point marks add up to MORE
+    than the total (OR alternatives, 'max'), the total is kept as 'max N' on the line that frees up (430)."""
+    T = u.get('text') or []
+    lab = [t for t in T if t.get('role') == 'mslabel']
+    if not lab:
+        return u
+    ly = min(t['y'] for t in lab)
+    num = lambda t: re.fullmatch(r'\d{1,2}', t['t']) and t['x'] > 0.8 * u['w']
+    tot = [t for t in T if num(t) and t.get('b') and abs(t['y'] - ly) < 2]
+    pts = [t for t in T if num(t) and not t.get('b') and t['y'] > ly + 4]
+    if len(tot) != 1 or not pts or tot[0]['x'] < max(p['x'] for p in pts) + 15:
+        return u
+    if any(abs(t['y'] - ly) < 2 and t is not tot[0] and t not in lab for t in T):
+        return u                                      # answer text on the label line: not this layout
+    t0 = tot[0]; total = int(t0['t']); s = sum(int(p['t']) for p in pts)
+    if s < total:
+        return u
+    d = min(t['y'] for t in T if t not in lab and t is not t0) - ly
+    if d <= 0:
+        return u
+    last = max(p['y'] for p in pts)
+    T.remove(t0)
+    for t in T:
+        if t not in lab:
+            t['y'] = round(t['y'] - d, 2)
+    for im in u.get('images') or []:
+        im['y'] = round(im['y'] - d, 2)
+    if s > total:                                     # 'max N' on the freed line, under the point marks
+        T.append({**pts[0], 't': f'max {total}', 'y': round(last, 2), 'w': round(5.6 * (4 + len(str(total))), 2)})
+        x1 = max(p['x'] + p.get('w', 6) for p in pts)
+        T[-1]['x'] = round(x1 - T[-1]['w'], 2)
+    else:
+        u['h'] = round(u['h'] - d, 2)
+    return u
+
+
 def _chem_redraw(u, store):
     """Chemistry (Dhruv round 55, CHEM_PLAN 14): a mark-scheme picture that is a displayed formula with a spec in
     pipeline/chem_structs.json is replaced by OUR drawing (chem_draw: MS font 11 pt, clean bonds, printed colours); the row
@@ -2244,6 +2285,9 @@ def _chem_redraw(u, store):
                 grow += ddy                                     # their moves add up, so does the row (390)
             else:
                 grow = max(grow, ddy) if ddy > 0 else min(grow, ddy)
+        if not ddy and dh < -4 and not side and sp.get('anchor') != 'bottom':
+            ny = oy0 - dh / 2                     # smaller than the printed picture, text below stays: CENTRED in that space, not
+            #                                       touching the line above (Dhruv round 59, 2015 ON 31 7(c)(iii); 431)
         bands.append((ny, ny + h))
         im.update(file=name, w=round(w, 2), h=round(h, 2), y=round(ny, 2))
     if grow:
@@ -2264,7 +2308,7 @@ def build(q, store):
     if not uniq:
         return None
     if MP.CHEM:                                       # chemistry: displayed formulae REDRAWN from their checked specs (CHEM_PLAN 14)
-        uniq = [(r, _chem_redraw(_chem_nuclide(copy.deepcopy(u)), store)) for r, u in uniq]
+        uniq = [(r, _chem_redraw(_chem_total(_chem_nuclide(copy.deepcopy(u))), store)) for r, u in uniq]
     uniq.sort(key=lambda ru: (ru[1]['src']['page'], ru[1]['src']['box'][1]))   # the mark scheme's own order (2017 ON 41 q8: 8 Hydroelectric (a)(b)(c), 8 Tidal flow (a)(b)(c) ...)
     if MP.EQUAL_FLEX:                                 # maths: its own cell layout (pipeline/ms_maths.py, MS_TABLE_RULES 24)
         import ms_maths

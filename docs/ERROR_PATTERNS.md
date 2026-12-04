@@ -1572,3 +1572,23 @@ Tool lessons: fig_blast's old run needs raw/0620 linked INSIDE the worktree's tr
     bullet is kept and the re-flow wraps again before it.
 427 note: pass 2 on GitHub built 3(h)(i)/(ii) right; the local old code also reads them right - the Action's pass-1 '3(i)' came
     from another step; the guard stays (no blast change).
+Round 59 (Dhruv, 2026-12-04): 17 ok, 6 wrong -> fixed as classes:
+430. 2016 MJ mark schemes (theory 31-33 / 41-43 AND practical 51-53 / 61-63; ONLY this session in all 48 chemistry sessions -
+    survey of every MS) print the PART TOTAL alone on the label line (bold, right of the column) and a mark beside each answer
+    line; our layout lifted the answers onto the label line but not the marks: every point mark one line too low, the first
+    line showed the total (Dhruv: '4(a)(i) the 2 line should align with 1'). Practical papers of other years print '2 / 1 / 1'
+    as real separate points (not this). Dhruv chose: drop the total, marks beside their answers, no blank line; where the points
+    add up to MORE than the total (OR alternatives / max, 8 rows) the total stays as 'max N' on the freed line.
+    -> ms_layout._chem_total (chemistry; detection: bold total on the label line, x > point marks + 15, no answer text there,
+    points sum >= total). Blast over the whole stored bank: 151 rows, all 2016 MJ (143 + 8 'max').
+431. A redrawn structure SMALLER than the printed picture sat at the top of the printed space (touching the line above, gap
+    below; 2015 ON 31 7(c)(iii) starch). -> _chem_redraw: when the text below does not move, the drawing is centred in it.
+    MgO 6(h) (2015 ON 32): spec re-measured from the PDF glyph boxes (side pairs 11.5 pt apart, in line).
+432. 2016 MJ 31 q4: rows of structures P Q R / S T U were two pictures (diagram + struct) with the name letters S T U printed
+    between as text. -> extract (chemistry): stacked uncaptioned pictures of one part with only single capital letters between
+    (gap <= 60 pt) are ONE picture; structure crops take part. fig_blast: only this question among built sessions (2011 MJ 21 q4,
+    2012 MJ 22/23 q6(e), 2014 ON 21 q1 when built: same, check their top name row).
+427 (closed): the Q column of old-layout MS re-parses labels in ms_layout._old_rows ('(i)' after '(h)' = letter i, even on the
+    SAME row): now roman when a letter was read in that row (chemistry). 2015 FM 32 3(h)(i)/(ii).
+433. checks.py flagged crops of pictures the STORE drops (tick tables kept as text, 2016 MJ 11-23 q17/q18): the round showed a
+    'figure' reason with no figure (Dhruv). -> chemistry: crop flags only for pictures in the stored question (or its same_as).

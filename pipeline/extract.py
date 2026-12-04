@@ -1683,8 +1683,7 @@ def extract(pdf_path, syllabus, year, session, pv):
             again_ = True
             while again_:
                 again_ = False
-                ds_ = [g for g in q['figures'] if not g.get('caption') and g.get('page') == s['page'] + 1 and g.get('kind') == 'diagram'
-                       and '_struct' not in g['id']]
+                ds_ = [g for g in q['figures'] if not g.get('caption') and g.get('page') == s['page'] + 1 and g.get('kind') == 'diagram']
                 for a_ in ds_:
                     for b_ in ds_:
                         if a_ is b_ or a_.get('part') != b_.get('part'):
@@ -1695,8 +1694,12 @@ def extract(pdf_path, syllabus, year, session, pv):
                         gap_ = B_.y0 - A_.y1
                         xo_ = min(A_.x1, B_.x1) - max(A_.x0, B_.x0)
                         mid_ = fitz.Rect(min(A_.x0, B_.x0), A_.y1, max(A_.x1, B_.x1), B_.y0)
-                        if 0 <= gap_ <= 30 and xo_ > 0.5 * min(A_.width, B_.width) and \
-                                not any(mid_.intersects(fitz.Rect(w_[:4])) for w_ in pw_):
+                        between_ = [w_ for w_ in pw_ if mid_.intersects(fitz.Rect(w_[:4]))]
+                        st_ = '_struct' in a_['id'] or '_struct' in b_['id']
+                        # (round 59, 2016 MJ 31 q4: rows P Q R / S T U, the name letters S T U printed between: ONE picture, 432)
+                        names_ = between_ and all(re.fullmatch(r'[A-Z]', w_[4]) for w_ in between_)
+                        if xo_ > 0.5 * min(A_.width, B_.width) and (
+                                (0 <= gap_ <= 30 and not between_ and not st_) or (0 <= gap_ <= 60 and names_)):
                             keep_, drop_ = (a_, b_) if q['figures'].index(a_) < q['figures'].index(b_) else (b_, a_)
                             keep_['bbox'] = [round(v, 1) for v in A_ | B_]
                             q['figures'].remove(drop_); again_ = True

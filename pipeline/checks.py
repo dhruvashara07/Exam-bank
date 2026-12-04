@@ -171,7 +171,21 @@ def check_paper(pj):
                 if r.height < 8:
                     problems.append({'id': qid, 'kind': 'piece', 'detail': f'{where}: sliver piece {r.height:.1f} pt'})
                 pieces.append((qid, where, s['page'], r))
+        stored_ = None
+        if '_0620_' in '_' + qid:                    # chemistry (round 59, 2016 MJ 21 q18): a crop the STORE dropped (a tick table kept
+            _, s_, p_, n_ = qid.split('_')          # as text) is not shown anywhere: no flag for it (433)
+            sf_ = glob.glob(os.path.join('store', 'cambridge-igcse', '0620*', f'{s_[:4]}-{s_[4:]}', f'p{p_}', f'{n_}.json'))
+            if sf_:
+                sq_ = json.load(open(sf_[0]))
+                for t_ in sq_.get('same_as') or []:
+                    _, s2, p2, n2 = t_.split('_')
+                    sf2 = glob.glob(os.path.join('store', 'cambridge-igcse', '0620*', f'{s2[:4]}-{s2[4:]}', f'p{p2}', f'{n2}.json'))
+                    if sf2:
+                        sq_ = json.load(open(sf2[0]))
+                stored_ = {g['id'].rsplit('_', 1)[-1] for g in sq_.get('figures') or []}
         for f in q.get('figures', []):
+            if stored_ is not None and f['id'].rsplit('_', 1)[-1] not in stored_:
+                continue
             r = fitz.Rect(f['bbox'])
             _, dr, ln = page_info(f['page'])
             edges = cut_edges(doc[f['page'] - 1], r)
