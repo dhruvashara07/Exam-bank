@@ -153,7 +153,8 @@ def _paragraphs(lines, x1, x0=None, guidance=False):
             paras[-1]['lines'].append(ln)
         else:
             paras.append({'lines': [ln], 'soft': False})
-        paras[-1]['soft'] = ln[-1]['x'] + ln[-1]['w'] >= x1 - tol
+        paras[-1]['soft'] = ln[-1]['x'] + ln[-1]['w'] >= x1 - tol and not (
+            globals().get('CHEM') and ln[-1]['ws'][-1]['t'].rstrip().endswith(';'))   # chemistry: ';' ends a marking point (C5 r60)
         paras[-1]['end'] = ln[-1]['x'] + ln[-1]['w']
     return paras
 

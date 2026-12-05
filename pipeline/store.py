@@ -662,6 +662,14 @@ def unit(doc, pno, clip, figs, cstyle, store, docname, ctx=None):
             t['role'] = 'total'
         if docname == 'ms' and t['x'] < 70 and re.match(r'^\d{1,2}(\(|$)', t['t']):
             t['role'] = 'mslabel'
+    yr0_ = re.search(r'/(\d{4})-[A-Z]{2}/', doc.name or '')
+    if _is_chem_doc(doc) and yr0_ and int(yr0_.group(1)) < 2016:   # an ion's charge printed as a small en dash ('SO3–'): a
+        for t in u['text']:               # real minus, raised to the superscript line (Dhruv r60, 2013 ON 33 4(b): it read as a
+            #                               hyphen). Old layouts only: in the 2016+ MS table it moved words (2026 MJ 43 q3)
+            if t['t'] in ('–', '-') and t.get('s', 11) < 8 and any(
+                    o is not t and o.get('s', 11) >= 9.5 and 0 < o['y'] - t['y'] < 6 and 0 <= t['x'] - (o['x'] + o['w']) <= 12
+                    and re.search(r'[A-Z]', o['t']) for o in u['text']):
+                t['t'] = '−'; t['y'] = round(t['y'] - 1.0, 2)
     if not u['glyphs']:
         del u['glyphs']
     ctx = ctx or {}
@@ -767,6 +775,8 @@ def fit_crop(pg, b, max_grow=50.0, maths=False, chem=False):
             return True           # chemistry practical: '● Use a 25 cm3 ...' and its 'Experiment 1' heading (C2b 355)
         long_ = len(real) >= 5 or (len(real) >= 3 and lw and lw[-1][4][-1:] in '.?:')
         at_margin = l is None or l.x0 <= body_x0 + 25
+        if chem and len(real) >= 6 and lw and lw[-1][4][-1:] in '.?':
+            return True           # (C5 r60 check, 2013 MJ 21 q7a) a sentence of the question indented under its '(a)': text
         return (not numeric(lw) and long_ and at_margin) or (l is not None and (continues(l) or bulleted(l)))
     def bulleted(l):
         # a bullet-list item of the question ('•  metre ruler.', 2023 ON 51 q4): text, however short
@@ -795,6 +805,22 @@ def fit_crop(pg, b, max_grow=50.0, maths=False, chem=False):
         return abs((l.x0 + l.x1) / 2 - (x0_ + x1_) / 2) < 0.15 * (x1_ - x0_)
     b0 = fitz.Rect(b)
     drw = [d_['rect'] for d_ in GD_()]
+    vr_ = []                                           # chemistry: vertical rules (path pieces too) outside the original crop
+    if chem:
+        for d_ in pg.get_drawings():
+            for it_ in d_['items']:
+                if it_[0] == 'l' and abs(it_[1].x - it_[2].x) < 0.6 and 8 < abs(it_[1].y - it_[2].y) < 300:   # (not the examiner column)
+                    R_ = fitz.Rect(it_[1].x - 0.3, min(it_[1].y, it_[2].y), it_[1].x + 0.3, max(it_[1].y, it_[2].y))
+                    if not R_.intersects(b0):
+                        vr_.append(R_)
+    def in_rules_(l):                                  # a text line in a cell: a rule left and right of it at its height
+        my_ = (l.y0 + l.y1) / 2
+        if sum(1 for r_ in vr_ if r_.y0 <= my_ <= r_.y1 and l.x0 + 2 < r_.x0 < l.x1 - 2) >= 2:
+            return True                                # (a row of cells read as one line: 'time/minutes 0 1 2 ...', 2012 MJ 21 q5)
+        if len({round(r_.x0) for r_ in vr_ if r_.y0 <= my_ <= r_.y1}) < 3:
+            return False                               # (a table has >= 3 column rules; a box / a balance has 2: 2013 ON 31 q4)
+        return any(r_.y0 <= my_ <= r_.y1 and r_.x1 <= l.x0 + 1 for r_ in vr_) and any(r_.y0 <= my_ <= r_.y1 and r_.x0 >= l.x1 - 1 for r_ in vr_)
+    half_in_ = lambda l: (l & b0).get_area() > 0.15 * max(l.get_area(), 1)
     D = None
     if maths:                                          # the drawing's own ink (lines have empty boxes: widened)
         for r_ in drw:
@@ -835,6 +861,9 @@ def fit_crop(pg, b, max_grow=50.0, maths=False, chem=False):
                 if maths and not (r + (-0.5, -0.5, 0.5, 0.5)).intersects(b0) and (r.width < 1.5 or r.height < 1.5):
                     continue          # maths: only drawings crossing the ORIGINAL edge - no chain into a table (2019 ON 62 q3)
                 nb = b | r
+                if chem and any(nb.contains(l) and not b.intersects(l) and in_rules_(l) for l in lines):
+                    continue  # (C5 r60 blast) never grow over a row of a ruled table (a grid of big clipped squares
+                    #           reached up into the results table, 2012 MJ 21 q5)
                 if ok(nb):
                     b = nb; changed = True
         for l in lines:
@@ -859,6 +888,9 @@ def fit_crop(pg, b, max_grow=50.0, maths=False, chem=False):
                                                   any(r_.width < 1.6 and r_.y0 - 1 <= (l.y0 + l.y1) / 2 <= r_.y1 + 1 and
                                                       r_.x0 >= l.x1 - 1 for r_ in drw)):   # (never a table header cell, 2011 ON 62)
                     near = True   # an x-axis title under a grid printed without numbers (2014 MJ 52 q1; 436)
+            if chem and near and not half_in_(l) and in_rules_(l):
+                near = False  # (C5 r60 blast, 2012 ON 21 q3) a row of a ruled TABLE above / below the picture is no label:
+                #               the crop climbed the table row by row
             half = ov > 0.15
             label_ok = (not sentence(lw, l)) if half else not bad_label(lw, l)
             if maths and re.fullmatch(r'\d{1,2}', ' '.join(w[4] for w in lw).strip()) and l.x0 < 62:

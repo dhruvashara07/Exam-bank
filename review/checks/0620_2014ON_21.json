@@ -1,15 +1,22 @@
 {
  "paper": "0620_2014ON_21",
  "pipeline_version": "2.1",
- "checked_at": "2026-12-04T18:57Z",
+ "checked_at": "2026-12-05T08:21Z",
  "clean": true,
- "warnings": 0,
- "problems": [],
+ "warnings": 1,
+ "problems": [
+  {
+   "id": "0620_2014ON_21_q02",
+   "kind": "text",
+   "detail": "editable text has 96% of the printed words",
+   "blocking": false
+  }
+ ],
  "flags": [],
- "text_score_min": 0.971,
+ "text_score_min": 0.963,
  "text_scores": {
   "0620_2014ON_21_q01": 1.0,
-  "0620_2014ON_21_q02": 0.971,
+  "0620_2014ON_21_q02": 0.963,
   "0620_2014ON_21_q03": 1.0,
   "0620_2014ON_21_q04": 1.0,
   "0620_2014ON_21_q05": 1.0,

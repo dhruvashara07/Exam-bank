@@ -4,7 +4,36 @@
  "segments": [],
  "text": "",
  "marks": 6,
- "figures": [],
+ "figures": [
+  {
+   "caption": null,
+   "page": 10,
+   "bbox": [
+    55.5,
+    270.3,
+    513.5,
+    305.5
+   ],
+   "id": "0620_2013MJ_22_q06a_diagram1",
+   "alt": "",
+   "kind": "diagram",
+   "part": "(a)"
+  },
+  {
+   "caption": null,
+   "page": 10,
+   "bbox": [
+    241.0,
+    600.6,
+    328.0,
+    680.1
+   ],
+   "id": "0620_2013MJ_22_q06ci_diagram2",
+   "alt": "",
+   "kind": "diagram",
+   "part": "(c)(i)"
+  }
+ ],
  "review": {
   "reasons": [],
   "status": "auto"
@@ -94,6 +123,11 @@
      "type": "text",
      "html": "least reactive most reactive",
      "text": "least reactive most reactive"
+    },
+    {
+     "type": "figure",
+     "id": "0620_2013MJ_22_q06a_diagram1",
+     "caption": null
     },
     {
      "type": "marks",
@@ -258,9 +292,9 @@
        "text": "Complete the diagram below to show the electronic structure of an atom of magnesium."
       },
       {
-       "type": "text",
-       "html": "Mg",
-       "text": "Mg"
+       "type": "figure",
+       "id": "0620_2013MJ_22_q06ci_diagram2",
+       "caption": null
       },
       {
        "type": "answer",

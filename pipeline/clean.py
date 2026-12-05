@@ -150,7 +150,7 @@ def strip_examiner_rule_drawn(path):
     return n
 
 
-def strip_examiner_column(path):
+def strip_examiner_column(path, chem=False):
     """Older question papers (2013 and before) have a 'For Examiner's Use' column: a thin vertical rule
     near the page edge running down most of the page, headed by 'For / Examiner's / Use'. It is page
     furniture, not part of any question (figure crops took the rule as drawing ink). Removed only where
@@ -170,7 +170,7 @@ def strip_examiner_column(path):
         if not rules and any(w[4].startswith('Examiner') for w in corner):
             hits += [('text', fitz.Rect(w[:4])) for w in corner]
         for r in rules:
-            near = [w for w in words if w[1] < r.y0 + 40 and w[3] > r.y0 - 15
+            near = [w for w in words if w[1] < r.y0 + (60 if chem else 40) and w[3] > r.y0 - 15   # chemistry: 'Use' 3rd line (C5 r60)
                     and min(abs(w[0] - r.x0), abs(w[2] - r.x0)) < 45]
             head = [w for w in near if w[4].replace('’', "'") in ('For', "Examiner's", 'Use', "Examiners'")]
             if not any(w[4].startswith('Examiner') for w in head):
@@ -358,7 +358,7 @@ def clean(src, dst):
     if '/qp_' in src.replace('\\', '/'):
         strip_corner_marks(dst)
         strip_examiner_rule_drawn(dst)
-        strip_examiner_column(dst)
+        strip_examiner_column(dst, chem='/0620/' in src.replace('\\', '/'))
         drop_answer_booklet(dst)
     if '/ms_' in src.replace('\\', '/'):
         strip_tier_column(dst)

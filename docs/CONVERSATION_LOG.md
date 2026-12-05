@@ -861,3 +861,16 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   table header as x title, margin strip as y title) - caught by the blast, tightened in 3 reruns; pass 2 ran before the last
   tightening, so 12 papers were rebuilt locally (only intended diffs, checked).
 - Round 60 (27 items) published; waiting for Dhruv.
+
+
+## 2026-12-05 - chemistry C5 round 60 closed (shared account)
+- Dhruv: 'review is done'. Round 60: 10 ok, 17 wrong - the 5 calibration items were all wrong (stray 'Use' of the examiner
+  column in 2012 pieces: my passes never noticed it).
+- Fixed as classes 440-443 (ERROR_PATTERNS). The question-side fix (search uncaptioned drawings in old paper 2) added pictures to
+  329 pages; every one looked at. First rules were too wide three times (approved 2015-2020 tables of drawings became pictures,
+  2005 tests table sliced, practical tables cut) - each gated back to the batch years after a blast showed it.
+- Slow / costly: 8 full figure blasts (~10 min each) and 4 local rebuilds of 80+ papers; store_view crops the MS right column
+  (checked token positions instead). Lesson: gate a new figure rule to the batch's years from the start; run the blast on
+  approved years first.
+- C5 approved (90); 33 approved papers re-approved after inspecting each diff. Owed: hatching tiles grow 3 crops; 2017 ON 61 axis
+  title; 2015 ON 33 6(e); 2015 ON 61.

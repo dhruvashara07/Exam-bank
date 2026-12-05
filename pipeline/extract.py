@@ -853,6 +853,29 @@ def diagrams(doc, seg, lines, captioned):
                     and (0 <= c_['r'].x0 - b['r'].x1 < 40 or 0 <= b['r'].x0 - c_['r'].x1 < 40)]
             if big_ and c_ in cl:
                 b = big_[0]; b['r'] |= c_['r']; b['n'] += c_['n']; b['rs'] += c_['rs']; cl.remove(c_)
+    if chem_doc(doc):         # (C5 r60 blast, 2012 MJ 21 q4) a MATCHING exercise (boxes of words, the example joined by a
+        again_ = True         # drawn line): the cluster of the line took only its two rows - the whole exercise is the picture
+        while again_:         # (Dhruv round 40: a partial picture is very bad)
+            again_ = False
+            wbox_ = lambda x: getattr(x, 'aligned', False) and x.width > 40 and 10 < x.height < 40 and \
+                any(x.contains(fitz.Point((t.x0 + t.x1) / 2, (t.y0 + t.y1) / 2)) for t in tboxes)
+            for a_ in cl:
+                bx_ = [x for x in a_['rs'] if wbox_(x)]
+                ln_ = [x for x in a_['rs'] if not getattr(x, 'aligned', False)]
+                if not (a_.get('match') or len(bx_) >= 2 and 1 <= len(ln_) <= 2 and len(bx_) + len(ln_) == len(a_['rs'])):
+                    continue
+                a_['match'] = True
+                for b_ in cl:
+                    B_ = b_['r']
+                    if b_ is a_ or len(b_['rs']) != 1 or not wbox_(b_['rs'][0]) or \
+                            min(B_.x1, a_['r'].x1) - max(B_.x0, a_['r'].x0) < 0.6 * B_.width or \
+                            not (B_.y0 < a_['r'].y1 + 32 and B_.y1 > a_['r'].y0 - 32):
+                        continue
+                    a_['r'] |= B_; a_['n'] += b_['n']; a_['rs'] += b_['rs']; a_['g'] = a_['r'] + (-10, -10, 10, 10)
+                    cl.remove(b_); again_ = True
+                    break
+                if again_:
+                    break
     out, tables = [], list(pre_tables)
     boxes_ = []
     dots_ = [d_['rect'] for d_ in drs_all if d_.get('fill') is not None and d_['rect'].width <= 4 and d_['rect'].height <= 4
@@ -1545,8 +1568,8 @@ def extract(pdf_path, syllabus, year, session, pv):
                    'answer_space': answer_space(lines, s)}
         node['segments'].append(seg_rec)
         found = find_figures(doc, s, lines)
-        if subjects.subject(syllabus)['maths_text'] or (_chem_nocap(doc, syllabus) and              # maths diagrams carry no 'Fig.' caption
-                                                        int(str(pv)[0]) not in subjects.subject(syllabus).get('mcq_papers', ()) and str(pv) != '01'):   # (old '01' = MCQ paper 1, 405)
+        if subjects.subject(syllabus)['maths_text'] or ((_chem_nocap(doc, syllabus) or (subjects.is_chem(syllabus) and int(str(year)[:4]) < 2015)) and   # maths diagrams carry no 'Fig.' caption; chemistry < 2015: also papers with SOME captions (2014 MJ 22 q4 graph, C5 r60; 2015+ approved without: a wider gate made tables of drawings pictures, against round 41, and half pictures in 2015)
+                                                        (not meta.get('is_mcq') if int(str(year)[:4]) < 2015 else int(str(pv)[0]) not in subjects.subject(syllabus).get('mcq_papers', ())) and str(pv) != '01'):   # (C5 r60: paper 2 before 2016 is theory, not MCQ)   # (old '01' = MCQ paper 1, 405)
             # (ERROR_PATTERNS 68); nor do chemistry papers before 2023 (C2b, ERROR_PATTERNS 355: 0 figures in every theory /
             # practical paper of 2015 MJ and 2021-2022 - the diagrams were loose lines + text, rotated labels broken)
             dg_ = diagrams(doc, s, lines, found)
@@ -1592,8 +1615,12 @@ def extract(pdf_path, syllabus, year, session, pv):
                     vx7_ = {x_ for x_, sg in vseg_.items() if fb_.x0 + 10 < x_ < fb_.x1 - 10 and _cov(sg, fb_.y0, fb_.y1) > 0.7 * fb_.height}
                     side_ = [x_ for x_, sg in vseg_.items() if (abs(x_ - fb_.x0) < 8 or abs(x_ - fb_.x1) < 8)
                              and _cov(sg, fb_.y0, fb_.y1) > 0.9 * fb_.height]
-                    if len(hy_) <= 25 and (1 <= len(vx_) <= 8 and (len(hy_) >= 2 or len(side_) >= 2)
-                                           or len(hy_) >= 4 and 1 <= len(vx7_) <= 12):   # (columns: a framed
+                    wds_ = [w_ for w_ in doc[f['page']].get_text('words') if fb_.contains(fitz.Rect(w_[:4])) and len(w_[4]) >= 3]
+                    its0_ = [it_ for d_ in doc[f['page']].get_drawings() if fb_.intersects(d_['rect']) for it_ in d_['items']]
+                    ink0_ = any(it_[0] in ('c', 'qu') for it_ in its0_) or \
+                        sum(1 for it_ in its0_ if it_[0] == 'l' and 3 < abs(it_[1] - it_[2]) < 25) >= 6   # drawn ink (tube bottoms)
+                    if (len(wds_) >= 4 or not ink0_ or int(str(year)[:4]) >= 2015) and len(hy_) <= 25 and (1 <= len(vx_) <= 8 and (len(hy_) >= 2 or len(side_) >= 2)
+                                           or len(hy_) >= 4 and 1 <= len(vx7_) <= 12):   # (C5 r60: a test-tube RACK has no words in 'cells' - before 2016 only; columns: a framed
                                                      # chromatogram with its two lines is a drawing, 2015 MJ 61 q3; a grid has many)
                         continue                     # a ruled TABLE (thermometers in its cells, 2022 FM 62 q2): stays a table (round 41)
                     for w_ in doc[f['page']].get_text('words'):
@@ -1638,7 +1665,12 @@ def extract(pdf_path, syllabus, year, session, pv):
                                 (len(ws_) >= 3 and txt_[-1:] in '.?' and ws_[0][1][:1].isupper() and ws_[0][0].x0 <= fb_.x0 + 8) or \
                                 (len(ws_) >= 4 and re.fullmatch(r'\d{1,2}', ws_[0][1]) and ws_[1][1][:1].isupper() and txt_[-1:] in '.?'
                                  and ws_[0][0].x0 <= fb_.x0 + 8) or \
-                                (len(ws_) >= 8 and max(gaps_ or [0]) < 15):     # (labels of three drawings side by side: no)
+                                (len(ws_) >= 8 and max(gaps_ or [0]) < 15) or \
+                                (int(str(year)[:4]) < 2015 and len(ws_) >= 3 and re.fullmatch(r'\((?:[a-h]|[ivx]{1,4})\)', ws_[0][1])
+                                 and ws_[0][0].x0 <= fb_.x0 + 0.3 * fb_.width) or \
+                                (int(str(year)[:4]) < 2015 and len(ws_) == 1 and re.fullmatch(r'[A-Z][a-z]+:', ws_[0][1])):
+                            # (labels of three drawings side by side: no; C5 r60 check: '(i) Suggest ...' under the
+                            #  apparatus, 2014 ON 23 q6b; 'Deduce:' under a table, 2014 MJ 21 q2c)
                             fb_.y1 = min(fb_.y1, min(t[0].y0 for t in ws_) - 1)
                             break
                     if fb_.height < 8:

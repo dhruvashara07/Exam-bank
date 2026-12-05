@@ -28,10 +28,15 @@
   "review": [
    {
     "start": "2026-12-04T19:01:30+00:00",
-    "end": null
+    "end": "2026-12-05T05:56:40+00:00"
    }
   ],
-  "fix": []
+  "fix": [
+   {
+    "start": "2026-12-05T05:56:40+00:00",
+    "end": null
+   }
+  ]
  },
  "github_runs": [
   {
@@ -107,6 +112,38 @@
    "fix": "store_options.table_options maps codes; 20 papers rebuilt locally",
    "found_by": "claude",
    "at": "2026-12-04T18:56:55+00:00"
+  },
+  {
+   "pattern": "440",
+   "kind": "new",
+   "what": "old MS lines spilled single words, marks drifted, underlines struck words (round 60)",
+   "fix": "old-row reflow + table/marks rules",
+   "found_by": "claude",
+   "at": "2026-12-05T06:15:35+00:00"
+  },
+  {
+   "pattern": "441",
+   "kind": "new",
+   "what": "stray 'Use' (examiner column) in 2012 question pieces",
+   "fix": "clean: heading search 60 pt",
+   "found_by": "claude",
+   "at": "2026-12-05T06:15:35+00:00"
+  },
+  {
+   "pattern": "442",
+   "kind": "new",
+   "what": "uncaptioned drawings missed (paper 2 pre-2016, captioned papers), rack as table",
+   "fix": "extract gates",
+   "found_by": "claude",
+   "at": "2026-12-05T06:15:35+00:00"
+  },
+  {
+   "pattern": "443",
+   "kind": "new",
+   "what": "astext arrow high, ion dash as hyphen",
+   "fix": "baseline snap, raised minus",
+   "found_by": "claude",
+   "at": "2026-12-05T06:15:35+00:00"
   }
  ],
  "tokens": [],
@@ -182,6 +219,30 @@
   {
    "at": "2026-12-04T19:01:30+00:00",
    "task": "phase C5 review"
+  },
+  {
+   "at": "2026-12-05T05:56:40+00:00",
+   "task": "phase C5 review"
+  },
+  {
+   "at": "2026-12-05T05:56:40+00:00",
+   "task": "phase C5 fix"
+  },
+  {
+   "at": "2026-12-05T06:15:35+00:00",
+   "task": "error C5 --pattern"
+  },
+  {
+   "at": "2026-12-05T06:15:35+00:00",
+   "task": "error C5 --pattern"
+  },
+  {
+   "at": "2026-12-05T06:15:35+00:00",
+   "task": "error C5 --pattern"
+  },
+  {
+   "at": "2026-12-05T06:15:35+00:00",
+   "task": "error C5 --pattern"
   }
  ]
 }

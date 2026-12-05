@@ -111,7 +111,16 @@ Read this first in every session. Update it before ending a session.
   raw tick codes - 44 MCQs 2005-2017 incl. approved, rebuilt locally); pass 2 (run 47396386242, + 2015-FM/MJ/ON); local run.py for
   12 papers after it (approved 2015-MJ/ON, 2016-FM/MJ, 2017-FM, 2019-MJ 52, 2005-MJ 01 changed: re-approve after round 60).
   Round 60 (27 items, 5 calibration) on the shared page https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8.
-  NEXT chemistry: read round 60 (db feedback_r60), fix wrong items as classes, approve C5 (90) + re-approve the approved papers
+  2026-12-05: round 60 read (10 ok, 17 wrong; all 5 calibration items wrong: the 2012 'Use' I never saw) -> classes 440 (old MS
+  reflow: carried words, marks where the text ends, redrawn underlines, scaled wide tables, ';' ends a point), 441 (examiner
+  'Use' 60 pt), 442 (uncaptioned drawings in paper 2 and captioned papers BEFORE 2015, rack = drawn ink, whole matching
+  exercises, table rows never crop labels, indented question sentences), 443 (astext baseline, charge minus < 2016). Every new
+  picture of 329 pages looked at; each first rule that moved approved 2015+ papers was gated back. Local run.py (84 papers),
+  tick_scan 0, golden 0, checks 0 blocking. C5 APPROVED (90) + 33 approved papers re-approved after their diffs were inspected.
+  Owed: hatching-tile crop growth (3 C5 crops take a question line), 2017 ON 61 q2(b) axis title words left of x 30, 2015 ON 33
+  6(e) piece in columns, 2015 ON 61.
+  NEXT chemistry: batch C6 (2009-MJ .. 2011-ON; old_papers.py first for 2009). 2015 ON 61 still owed (build if uploaded).
+  (old) NEXT chemistry: read round 60 (db feedback_r60), fix wrong items as classes, approve C5 (90) + re-approve the approved papers
   approve.py --pending lists, docs, push. Then C6 (2009-MJ .. 2011-ON; old_papers.py first for 2009). 2015 ON 61 still owed.
   (old) NEXT chemistry: batch C5 (2012-MJ .. 2014-ON) - old layouts; watch 432 name rows above stacked structures (2012 MJ 22/23
   q6(e), 2014 ON 21 q1, 2011 MJ 21 q4).

@@ -25,6 +25,20 @@
  "figures": [
   {
    "caption": null,
+   "page": 7,
+   "bbox": [
+    48.4,
+    427.1,
+    548.8,
+    728.3
+   ],
+   "id": "0620_2014ON_63_q04c_diagram1",
+   "alt": "",
+   "kind": "diagram",
+   "part": "(c)"
+  },
+  {
+   "caption": null,
    "page": 8,
    "bbox": [
     132.6,
@@ -32,7 +46,7 @@
     464.6,
     583.0
    ],
-   "id": "0620_2014ON_63_q04e_diagram1",
+   "id": "0620_2014ON_63_q04e_diagram2",
    "alt": "",
    "kind": "diagram",
    "part": "(e)"
@@ -173,49 +187,24 @@
      "text": "Experiment 1 was repeated, using solid K and then solid L. Use the thermometer diagrams to record the temperatures in the table. Complete the table. A little of the solution from Experiment 4 was kept for Experiment 5."
     },
     {
-     "type": "table",
-     "rows": [
-      [
-       "experiment",
-       "thermometer diagram",
-       "initial temperature / °C",
-       "thermometer diagram",
-       "final temperature / °C",
-       "temperature difference / °C"
-      ],
-      [
-       "1",
-       "25 20 15",
-       "",
-       "45 40 35",
-       "",
-       ""
-      ],
-      [
-       "2",
-       "25 20 15",
-       "",
-       "20 15 10",
-       "",
-       ""
-      ],
-      [
-       "3",
-       "25 20 15",
-       "",
-       "15 10 5",
-       "",
-       ""
-      ],
-      [
-       "4",
-       "25 20 15",
-       "",
-       "35 30 25",
-       "",
-       ""
-      ]
-     ]
+     "type": "text",
+     "html": "thermometer initial thermometer final temperature",
+     "text": "thermometer initial thermometer final temperature"
+    },
+    {
+     "type": "text",
+     "html": "experiment",
+     "text": "experiment"
+    },
+    {
+     "type": "text",
+     "html": "diagram temperature / °C diagram temperature / °C difference / °C",
+     "text": "diagram temperature / °C diagram temperature / °C difference / °C"
+    },
+    {
+     "type": "figure",
+     "id": "0620_2014ON_63_q04c_diagram1",
+     "caption": null
     },
     {
      "type": "marks",
@@ -317,7 +306,7 @@
     },
     {
      "type": "figure",
-     "id": "0620_2014ON_63_q04e_diagram1",
+     "id": "0620_2014ON_63_q04e_diagram2",
      "caption": null
     },
     {

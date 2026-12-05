@@ -1640,3 +1640,46 @@ and '(1)' points. Only 3 MS pictures in the whole batch (all spec'd).
 439. 2014 MJ 62 5(c)(i)/(ii): the MS splits a part the paper keeps whole (5(c) [4]): the empty Marks cells take the nearest
     paper part's marks, on its last row (434 extended). KNOWN: 2012 ON 62 q4 graph x title shares its baseline with '[6]'
     (read as an answer line): title outside the crop (1 question).
+
+## Chemistry C5 round 60 (Dhruv, 2026-12-05: 10 ok, 17 wrong; all 5 calibration items wrong - my passes missed 441)
+440. Old-layout MS (2012-2014, 2005-MJ, 2015-FM) line breaking: the print's justified lines are a little wider than our
+    Answer column, so every line spilled a word onto its own line ('to', 'with', 'or'), marks drifted (placed at the print's
+    line, not where the text ended), underlines stayed at the old place and struck through words (2012 MJ 32 4(b)(i)).
+    -> ms_layout._old_rows (chemistry): REFLOW - the overflow of a justified line carries into the next printed line of the same
+    paragraph; a line of only subscripts / arrows joins the line above; words placed left to right; underlines redrawn under
+    their words; a mark sits on the line where its text ends. Also: '+' is text unless it joins codes ('B1 + B1'); a token
+    with a table rule to its right is a cell, never a mark; '[11 marks]' dropped, '[max 2]' -> 'max 2', '[2' -> mark 2;
+    unsplit parts share the paper's marks equally when it divides (2014 MJ 62 5(c) 2 + 2); a structure picture that opens a
+    row starts at the top; inner tables clear the column line by 6 pt, whole-cell crosses and a stray 'X' before '✗' dropped;
+    a ruled table wider than the column is SCALED, never wrapped (2015 FM 32 2(b), known 425 fixed). Table path (ms_portrait
+    _paragraphs, chemistry): a line ending ';' ends a marking point - never joined with the next (2015 ON 51 1(d)).
+    Blast: every old-layout session, word/mark/overflow auto-check over 160 changed questions + sheets.
+441. 2012 question papers: the 'Use' of the 'For Examiner's Use' heading stayed at the right of 185 pieces (20 papers): the
+    heading search took words only 40 pt below the column rule's top, 'Use' is the 3rd line. -> clean.strip_examiner_column
+    (chemistry: 60 pt). Every cleaned chemistry QP: 0 left. (The 5 calibration items all had it: I did not see it.)
+442. Uncaptioned drawings were never searched in chemistry paper 2 before 2016 (mcq_papers (1, 2) - but paper 2 was THEORY
+    then) and in pre-2023 papers that print SOME 'Fig.'/'Table' caption (2014 MJ 22 4(b) graph, 2014 MJ 23 5(b)/(c)); a
+    test-tube rack read as a ruled table (2012 MJ 61 4(a): tubes laid out stroke by stroke, 'distorted'). -> extract: the
+    paper's own is_mcq, chemistry < 2023 always, a ruled table needs >= 4 words in it.
+    Blast of the new pictures (329 pages, every one looked at) found two more classes, fixed:
+    - a MATCHING exercise (word boxes, the example joined by a drawn line) became a picture of only the two rows the line
+      touches -> extract (chemistry): the line's cluster takes every single word box of the exercise (rows 24 pt apart).
+    - fit_crop (chemistry) climbed a ruled table row by row as 'labels' (2012 ON 21 q3 scale took the results table) and a
+      grid drawn as big clipped squares grew into the table above (2012 MJ 21 q5) -> a text line with >= 3 column rules at
+      its height, rules outside the crop, is never a label and no drawing growth may swallow it. (A box / a balance has 2.)
+    - fit_crop (chemistry): a line of >= 6 real words ending '.'/'?' is a question sentence even indented under '(a)'
+      (2013 MJ 21 q7a, practical papers; 2023 ON 43 Fig 3.1 lost 'Show the outer shell electrons only.' - text now).
+    GATES (approved papers must not move): the wider search (papers with some captions) and the rack rule apply BEFORE
+    2016 only - at < 2023 they turned approved 2016-2020 tables of drawings into pictures (against round 41). The rack
+    rule is 'drawn ink' (a curve or >= 6 short strokes), not a word count: a word count split the 2005 MJ 05 tests table
+    into slices. The charge minus (443) is before 2016 only: in the 2016+ MS table the converted dash moved a word.
+    Tried and dropped (blast showed damage): splitting one-path tables into rules (cut the practical tests tables into
+    pieces), clip paths in chemistry fit_crop (cut a balance, labels), a 'table of text' rule (removed graphs, bar charts,
+    approved tables). Approved papers changed: 2021 FM 42, 2021 ON 31-33 q5 (table header out of the structure crops),
+    2023 ON 43 q3 - re-approved after the visual check. Also re-laid out by committed code (round 59 431, centred small
+    redraws): MS pictures in 2017 ON 41, 2021 ON 41, 2023 ON 43, 2026 MJ 41-43.
+    OWED (found, not fixed, approved): 2017 ON 61 q2(b) y-axis title loses 'time', 'for', 'from' (words left of x 30 are
+    dropped from the text) - a class to fix in layout; 2015 ON 33 6(e) continuation piece laid out as columns.
+443. 2013 ON 33: '⇌' pictured as text sat high (placed from the picture box) -> astext snaps to the words' baseline, arrows in
+    the symbol font; a small en dash after a formula ('SO3–') read as a hyphen -> store (chemistry): a real minus, raised.
+    KNOWN (approved, 1 question): 2015 ON 33 6(e) second piece (next page) laid out as columns.

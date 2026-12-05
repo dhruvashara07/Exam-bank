@@ -12,7 +12,7 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 | C3b | 2018-FM 2018-MJ 2018-ON 2019-FM 2019-MJ | 66 | 25.1 | 25.0 | 139.1 | 0.0 | 40.1 | 204.3 | 23 | 11 | 0 | n/a |
 | C4a | 2017-FM 2017-MJ 2017-ON 2016-ON | 60 | 13.0 | 24.6 | 15.5 | 0.0 | 0.0 | 28.5 | 15 | 10 | 0 | n/a |
 | C4b | 2016-FM 2016-MJ 2015-FM 2015-ON | 43 | 8.2 | 25.1 | 2.5 | 0.0 | 0.0 | 10.7 | 23 | 9 | 0 | n/a |
-| C5 | 2012-MJ 2012-ON 2013-MJ 2013-ON 2014-MJ 2014-ON | 90 | 11.1 | 0.2 | 88.0 | 0.0 | 0.0 | 99.1 | 27 | 6 | 0 | n/a |
+| C5 | 2012-MJ 2012-ON 2013-MJ 2013-ON 2014-MJ 2014-ON | 90 | 11.1 | 0.2 | 88.0 | 0.0 | 0.0 | 99.1 | 27 | 10 | 0 | n/a |
 | CX | 2019-ON |  | 0.0 | 0 | 0.0 | 0.0 | 0.0 | 0.0 |  | 0 | 0 | n/a |
 | M0 | 2014-MJ 2019-ON 2021-FM 2025-MJ | 60 | 9.5 | 9.6 | 257.5 | 51.4 | 2766.0 | 3084.4 | 40 | 58 | 5 | n/a |
 | M1 | 2024-FM 2024-MJ 2024-ON 2025-FM 2025-ON 2026-FM 2026-MJ | 90 | 11.7 | 97.4 | 191.6 | 0.0 | 30.1 | 233.4 | 23 | 42 | 2 | n/a |
@@ -157,6 +157,10 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 - [new] pattern 436: graph crops lost rotated y-axis titles / x title under a grid without numbers; a graph cut at its 'Experiment 1' label; '3 Switch on ...' step inside a crop; 432 top name row of stacked structures → fit_crop rotated-title pass + x title; extract Experiment heading only at the left margin; numbered steps are text; 432 top row (found by claude)
 - [new] pattern 437: MCQ with four structures A-D kept as one picture: option letters 12 pt apart did not cluster → store_options._cells tolerance 16 (chemistry) (found by claude)
 - [new] pattern 438: store MCQ option cells kept raw tick codes (44 questions 2005-2017, approved too) → store_options.table_options maps codes; 20 papers rebuilt locally (found by claude)
+- [new] pattern 440: old MS lines spilled single words, marks drifted, underlines struck words (round 60) → old-row reflow + table/marks rules (found by claude)
+- [new] pattern 441: stray 'Use' (examiner column) in 2012 question pieces → clean: heading search 60 pt (found by claude)
+- [new] pattern 442: uncaptioned drawings missed (paper 2 pre-2016, captioned papers), rack as table → extract gates (found by claude)
+- [new] pattern 443: astext arrow high, ion dash as hyphen → baseline snap, raised minus (found by claude)
 
 ### M0
 - [new] pattern 64: equation-editor symbol fonts drew # for x etc. in print and text → store_text MATHS_GLYPHS/MATHS_WIDE by eye (found by claude)

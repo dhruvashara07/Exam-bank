@@ -604,9 +604,14 @@ def _chem_old_qp_marks(rows, q, M):
         if pm and not any(t['x'] >= M and re.fullmatch(r'\[?\d{1,2}\]?', t['t'].strip()) for vs in vss for v in vs for t in v['text']) \
                 and have + pm <= (q.get('marks') or 0):
             have += pm
-            w_ = round(fitz.get_text_length(str(pm), 'helv', 11.0), 2)
-            vss[-1][-1]['text'].append({'t': str(pm), 'x': round(right - w_, 2), 'y': round(vss[-1][-1]['h'] - 6.0, 2), 'w': w_,
-                                        's': 11.0, 'f': 'sans', 'b': 0})   # (at the bottom of the last row, as the printed '[4]')
+            k_ = len(vss)                             # Dhruv r60 (2014 MJ 62 5(c)): split equally over its rows when it divides
+            share_ = [pm // k_] * k_ if k_ > 1 and pm % k_ == 0 else None
+            for j_, vs_ in enumerate(vss if share_ else vss[-1:]):
+                m_ = share_[j_] if share_ else pm
+                w_ = round(fitz.get_text_length(str(m_), 'helv', 11.0), 2)
+                yy_ = 14.0 if share_ else round(vs_[-1]['h'] - 6.0, 2)
+                (vs_[0] if share_ else vs_[-1])['text'].append({'t': str(m_), 'x': round(right - w_, 2), 'y': yy_, 'w': w_,
+                                                                's': 11.0, 'f': 'sans', 'b': 0})
     for lab, vs in groups:
         p = parts.get(lab)
         pm = (p or {}).get('marks') or 0
@@ -655,6 +660,23 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                     out_.append(t)
             return dict(u, text=out_) if len(out_) != len(u['text']) else u
         units = [_unglue(u) for u in units]
+        def _brk(u):                              # '[11 marks]' (a total: our Total row has it) dropped; '[max 2]' -> 'max' '[2]' (r60)
+            tx_ = u['text']; out_ = []; skip_ = set()
+            for i_, t in enumerate(tx_):
+                if id(t) in skip_:
+                    continue
+                nx_ = next((o for o in tx_ if o is not t and abs(o['y'] - t['y']) < 2 and 0 <= o['x'] - (t['x'] + t['w']) <= 8), None)
+                if re.fullmatch(r'\[\d{1,2}', t['t']) and nx_ is not None and nx_['t'] in ('marks]', 'mark]'):
+                    skip_.add(id(nx_)); continue
+                if re.fullmatch(r'\[\d{1,2}', t['t']) and nx_ is None and t['x'] + t['w'] > 0.8 * u['w']:
+                    out_.append(dict(t, t=t['t'] + ']')); skip_.add(-1); continue     # '[2' (the print lost its ']', 2012 ON 62 5(j))
+                if t['t'] in ('[max', '[max.') and nx_ is not None and re.fullmatch(r'\d{1,2}\]', nx_['t']):
+                    out_.append(dict(t, t='max', w=round(t['w'] * 3 / len(t['t']), 2), x=round(t['x'] + t['w'] / len(t['t']), 2)))
+                    out_.append(dict(nx_, t='[' + nx_['t']))
+                    skip_.add(id(nx_)); continue
+                out_.append(t)
+            return dict(u, text=out_) if skip_ else u
+        units = [_brk(u) for u in units]
     qn = str(int(q['id'].rsplit('_q', 1)[1]))
     # 2002-2008 mark schemes (rules 16): codes in their own column (x ~0.8 of the width) and a running part total
     # ('6', '[8]', underlined) to the right of / under them; practical lists end with 'TOTAL 15'.
@@ -686,6 +708,11 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                 any(o is not t and o.get('s', 11) < 9 and -1 <= o['x'] - (t['x'] + t['w']) <= 2 and abs(o['y'] - t['y']) < 6
                     for o in u['text'])):
             return False                          # chemistry: '... 6, 7' / '9th' / 'rate of reaction (1)' at a line end: words (434)
+        if MP.CHEM and any((lambda b_: b_ is not None and b_[2] - b_[0] < 1.6 and b_[3] - b_[1] > 8 and b_[0] > t['x'] + t['w']
+                            and b_[1] - 2 <= t['y'] <= b_[3] + 2)(MP._bbox(l['d'])) for l in u['lines']):
+            return False                          # chemistry: inside a ruled table (a column rule to its right): a cell, never a mark (r60)
+        if MP.CHEM and t['t'] == '+' and not any(o is not t and abs(o['y'] - t['y']) < 3 and CODE.match(o['t']) for o in u['text']):
+            return False                          # chemistry: 'Na+ + e -> Na': the '+' between terms (C5 r60)
         if pre09 and JOINED.match(t['t']) and t['x'] > 0.5 * u['w']:
             return True
         return t['x'] > mk_x * u['w'] and (MARKISH(t['t']) or bool(code_xs and CODE.match(t['t'])))
@@ -1036,9 +1063,22 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                 xf_ = [t['x'] for t in sg['lines'][0] if not in_marks(t, u)]
                 first_sh = max(0.0, (min(xf_) if xf_ else ax0) - ax0)
             gaps_ = []; prev_ly = None                 # pre-2013 double-spaced lines inside one row: closed up (round 25)
+            carry_ = []; newpos_ = {}; consumed_ = set()
+            tk_ = 1.0                                 # chemistry: a ruled table in this segment is never wrapped - scaled to fit (r60,
+            if MP.CHEM:                               # 2015 FM 32 2(b): its rows drifted one line below the cells)
+                sy0_ = min(t['y'] for lw_ in sg['lines'] for t in lw_) - 12; sy1_ = max(t['y'] for lw_ in sg['lines'] for t in lw_) + 6
+                vb_ = [MP._bbox(l['d']) for l in u['lines']]
+                vb_ = [b_ for b_ in vb_ if b_ and b_[2] - b_[0] < 1.6 and b_[3] - b_[1] > 8 and b_[1] < sy1_ and b_[3] > sy0_
+                       and b_[0] < u['w'] - 3]
+                if len({round(b_[0]) for b_ in vb_}) >= 3:
+                    tw_ = max(b_[2] for b_ in vb_) - ax0
+                    if tw_ > A - 6:
+                        tk_ = round((A - 6) / tw_, 3)
             def ysh(y_):
                 return -sum(c_ for ly_, c_ in gaps_ if y_ >= ly_ - 10)
             for lw in sg['lines']:
+                if MP.CHEM and id(lw) in consumed_:
+                    continue                          # its subscripts / arrows went onto the line above (C5 r60)
                 ly0_ = max(lw, key=lambda t: t.get('s', 11))['y']
                 if pre09 and prev_ly is not None and ly0_ - prev_ly > 15.5:
                     busy_ = any(prev_ly + 4 < (MP._bbox(l['d']) or (0, -1e9, 0, -1e9))[3] and (MP._bbox(l['d']) or (0, 1e9))[1] < ly0_ - 10
@@ -1063,7 +1103,56 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                 ly = max(lw, key=lambda t: t.get('s', 11))['y']
                 y = ly - top + extra
                 dx = 0.0; start = None
-                for t in body_l:
+                sh_l = (first_sh if lw is sg['lines'][0] else seg_sh)
+                if MP.CHEM:                           # C5 round 60: reflow (carry the overflow into the next printed line)
+                    li_ = sg['lines'].index(lw)
+                    small_ = lambda t: t.get('s', 11) < 9.5 or t['t'] in ('→', '⇌', '←') or (len(t['t']) <= 1 and not t['t'].isalpha())
+                    while li_ + 1 < len(sg['lines']) and sg['lines'][li_ + 1] and all(small_(t) for t in sg['lines'][li_ + 1]) \
+                            and 0 < max(sg['lines'][li_ + 1], key=lambda t: t.get('s', 11))['y'] - ly < 7:
+                        body_l = body_l + [t for t in sg['lines'][li_ + 1] if not in_marks(t, u)]
+                        consumed_.add(id(sg['lines'][li_ + 1])); li_ += 1
+                    nat_ = sorted([(t if tk_ == 1.0 else dict(t, s=round(t.get('s', 11) * tk_, 2), w=round(t['w'] * tk_, 2)),
+                                    L + 5 + tk_ * (t['x'] - ax0) - sh_l, t['y'] - ly) for t in body_l], key=lambda e_: e_[1])
+                    if carry_ and nat_:
+                        x0c_ = nat_[0][1]; cx_ = x0c_; seq_ = []
+                        for (ct_, rel_, dyr_) in carry_:
+                            seq_.append((ct_, x0c_ + rel_, dyr_)); cx_ = x0c_ + rel_ + ct_['w']
+                        shift_ = cx_ + 3.0 - x0c_
+                        nat_ = seq_ + [(t, xx_ + shift_, dyr_) for (t, xx_, dyr_) in nat_]
+                    elif carry_:
+                        nat_ = [(ct_, L + 5 + rel_, dyr_) for (ct_, rel_, dyr_) in carry_]
+                    carry_ = []
+                    nxt_ = sg['lines'][li_ + 1] if li_ + 1 < len(sg['lines']) else None
+                    def _cont(lw_a, lw_b):            # lw_b goes on the paragraph of lw_a (a justified line that wrapped)
+                        if lw_b is None or marks_l:
+                            return False
+                        ba_ = [t for t in lw_a if t not in sg['labs'] and not in_marks(t, u)]
+                        bb_ = [t for t in lw_b if t not in sg['labs'] and not in_marks(t, u)]
+                        if not ba_ or not bb_ or bb_[0]['t'] in ('•', '-', '–') or re.match(r'\(?[a-z]{1,4}\)$|\d+$', bb_[0]['t']):
+                            return False
+                        lya_ = max(lw_a, key=lambda t: t.get('s', 11))['y']; lyb_ = max(lw_b, key=lambda t: t.get('s', 11))['y']
+                        if not (0 < lyb_ - lya_ < 1.6 * ba_[0].get('s', 11)) or abs(bb_[0]['x'] - ba_[0]['x']) > 4:
+                            return False
+                        rmax_ = max(t['x'] + t['w'] for lw_ in sg['lines'] for t in lw_ if not in_marks(t, u))
+                        return ba_[-1]['x'] + ba_[-1]['w'] > rmax_ - 15
+                    for k3_, (t, x, dyr_) in enumerate(nat_):
+                        n = dict(t); x = x + dx
+                        if start is None:
+                            start = x
+                        if x + t['w'] > L + 5 + A and x > start + 1 and tk_ == 1.0:
+                            if _cont(lw, nxt_):
+                                b0_ = x
+                                carry_ = [(c_[0], c_[1] + dx - b0_, c_[2]) for c_ in nat_[k3_:]]
+                                break
+                            dx = start - x + dx; x = start
+                            extra += t.get('s', 11) * 1.25; y += t.get('s', 11) * 1.25
+                        n['x'] = round(x, 2); n['y'] = round(y + dyr_, 2); v['text'].append(n); newpos_[id(t)] = n
+                        if tk_ != 1.0:
+                            for o_ in body_l:
+                                if o_['x'] == t['x'] and o_['y'] == t['y'] and o_['t'] == t['t']:
+                                    newpos_[id(o_)] = n
+                else:
+                  for t in body_l:
                     n = dict(t); x = L + 5 + (t['x'] - ax0) + dx - (first_sh if lw is sg['lines'][0] else seg_sh)
                     if start is None:
                         start = x
@@ -1111,6 +1200,8 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                     for t in marks_l:
                         n = dict(t, b=1 if re.fullmatch(r'\(?[ABCMP]\d{1,2}\)?', t['t']) else 0)   # only mark codes bold
                         n['x'] = round(W - 6 - (c_ - a_) + pos[id(t)], 2); n['y'] = round(max(lw, key=lambda t: t.get('s', 11))['y'] - top + ysh(ly), 2)
+                        if MP.CHEM:
+                            n['y'] = round(y, 2)              # (C5 round 60) beside the line where its text ends, after any wrap
                         v['text'].append(n)                   # mark codes in bold, like the later years
             # drawings and pictures (underlines, braces, fraction bars, symbols) go with the segment they are printed in
             si = segs.index(sg)
@@ -1150,8 +1241,22 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                     continue                          # the stubs of old column rules cut at a page end
                 if any(b_[0] - 1 <= bb[0] and bb[2] <= b_[2] + 1 and b_[1] - 1 <= bb[1] and bb[3] <= b_[3] + 1 for b_ in braces):
                     continue                          # a piece of a brace: ours is drawn instead (below)
+                if MP.CHEM and bb[3] - bb[1] < 2 and bb[2] - bb[0] < 0.6 * u['w']:
+                    und_ = [t for lw_ in sg['lines'] for t in lw_ if id(t) in newpos_ and 0 <= bb[1] - t['y'] <= 5
+                            and t['x'] < bb[2] - 0.5 and bb[0] < t['x'] + t['w'] - 0.5]
+                    if und_:                          # an underline under words that moved (reflow): redrawn under them (C5 r60)
+                        grp_ = {}
+                        for t in und_:
+                            n_ = newpos_[id(t)]
+                            grp_.setdefault(round(n_['y'] - (t['y'] - (bb[1])), 1), []).append((t, n_))
+                        for yy_, tn_ in grp_.items():
+                            xa_ = min(max(n_['x'], n_['x'] + (bb[0] - t['x'])) for t, n_ in tn_)
+                            xb_ = max(min(n_['x'] + n_['w'], n_['x'] + (bb[2] - t['x'])) for t, n_ in tn_)
+                            v['lines'].append({**l, 'd': f'M{xa_:.2f} {yy_:.2f}L{xb_:.2f} {yy_:.2f}',
+                                               'stroke': l.get('stroke') or l.get('fill') or '#000000', 'sw': l.get('sw') or 0.6, 'fill': 'none'})
+                        continue
                 sh_ = seg_sh
-                v['lines'].append({**l, 'd': _map_path(l['d'], lambda x, sh_=sh_: L + 5 + (x - ax0) - sh_, lambda y: y - top + ysh(y))})
+                v['lines'].append({**l, 'd': _map_path(l['d'], lambda x, sh_=sh_: L + 5 + tk_ * (x - ax0) - sh_, lambda y: y - top + ysh(y))})
             # Dhruv, round 21: braces drawn clean - one '}' (or '{') from the first to the last line it groups, inside the row
             for b_ in braces:
                 if not mine(b_[1], b_[3]):
@@ -2304,11 +2409,16 @@ def _chem_redraw(u, store):
         # a picture that is only a formula ('CO2' pasted as an image): TEXT, our font, sub / superscripts (Dhruv 2026-12-03:
         # 'crop as image only what cannot be text')
         x_, base_ = im['x'], im['y'] + im['h'] * 0.78
+        nb_ = [t for t in u['text'] if t.get('s', 11) >= 9.5 and im['y'] - 2 <= t['y'] <= im['y'] + im['h'] + 6
+               and (0 <= im['x'] - (t['x'] + t.get('w', 0)) <= 12 or 0 <= t['x'] - (im['x'] + im['w']) <= 12)]
+        if nb_:                                       # on the baseline of the words beside it (r60: 2013 ON 33 '⇌' sat high)
+            base_ = min(nb_, key=lambda t: min(abs(im['x'] - t['x'] - t.get('w', 0)), abs(t['x'] - im['x'] - im['w'])))['y']
         for t_, kind_ in _CHEM_SPECS[key0 + im['file']]['astext']:
             sz_ = 10.98 if kind_ == 'n' else 7.02
             dy_ = 0 if kind_ == 'n' else (1.5 if kind_ == 'sub' else -4.0)
             w_ = chem_draw.tw(t_, sz_)
-            u['text'].append({'t': t_, 'x': round(x_, 2), 'y': round(base_ + dy_, 2), 'w': round(w_, 2), 's': sz_, 'f': 'sans'})
+            u['text'].append({'t': t_, 'x': round(x_, 2), 'y': round(base_ + dy_, 2), 'w': round(w_, 2), 's': sz_,
+                              'f': 'symbol' if t_ in ('→', '⇌', '←') else 'sans'})
             x_ += w_
         u['images'] = [i for i in u['images'] if i is not im]
     for im in [i for i in u['images'] if 'cover' in (_CHEM_SPECS.get(key0 + i.get('file', '')) or {})]:
@@ -2464,6 +2574,52 @@ def build(q, store):
                    bottom_to=first['new_edges'][1] if v.get('mjoin') else None)
         if MP.CHEM:
             _chem_left(out, first)
+            for v in out:                             # a row that opens with a structure picture: it starts at the top (r60, 2014 MJ 23 5(b))
+                ims_ = [im for im in (v.get('images') or []) if im['x'] >= first['new_edges'][0] - 1]
+                if not ims_:
+                    continue
+                y0_ = min(im['y'] for im in ims_)
+                txt_above_ = [t for t in v['text'] if first['new_edges'][0] <= t['x'] < first['new_edges'][1] and t['y'] < y0_ + 4]
+                d_ = round(y0_ - 5.0, 2)
+                if txt_above_ or d_ < 4:
+                    continue
+                for im in v.get('images') or []:
+                    im['y'] = round(im['y'] - d_, 2)
+                for t in v['text']:
+                    if t['x'] >= first['new_edges'][0] - 1:
+                        t['y'] = round(max(14.0, t['y'] - d_), 2)
+                v['h'] = round(v['h'] - d_, 2)
+                v['lines'] = [dict(l, d=_map_path(l['d'], lambda x: x, lambda y, h0_=v['h'] + d_: v['h'] if y >= h0_ - 1 else y))
+                              for l in v['lines']]
+            L_, M_ = first['new_edges'][0], first['new_edges'][1]
+            for v in out:                             # an inner table / box printed left of the answer text lands ON the column line:
+                inner_ = []                           # moved clear of it (Dhruv r60, 2014 MJ 31 4(a)(i), 7(a)(i))
+                for l in v['lines']:
+                    b_ = MP._bbox(l['d'])
+                    if b_ and L_ - 2 <= b_[0] and b_[2] <= M_ - 1 and not (b_[1] <= 0.5 and b_[3] >= v['h'] - 0.5):
+                        inner_.append((l, b_))
+                if not inner_:
+                    continue
+                vx_ = [b_ for l, b_ in inner_ if b_[2] - b_[0] < 1.6 and b_[3] - b_[1] > 5]
+                if not vx_ or min(b_[0] for b_ in vx_) > L_ + 3:
+                    continue
+                cells_ = sorted({round(b_[0], 0) for b_ in vx_})
+                diag_ = [l for l, b_ in inner_ if re.fullmatch(r'M[\d. ]+L[\d. ]+M[\d. ]+L[\d. ]+', l['d'].strip())
+                         and b_[2] - b_[0] > 20 and b_[3] - b_[1] > 15
+                         and any(abs(b_[0] - c) < 2 for c in cells_) and any(abs(b_[2] - c) < 2 for c in cells_)]
+                v['lines'] = [l for l in v['lines'] if l not in diag_]   # a cross over a whole cell (Dhruv r60: removed)
+                v['text'] = [t for t in v['text'] if not (t['t'] in ('X', 'x') and any(
+                    o['t'] == '✗' and abs(o['y'] - t['y']) < 3 and -3 <= o['x'] - (t['x'] + t['w']) <= 6 for o in v['text']))]
+                d_ = round(L_ + 6 - min(b_[0] for b_ in vx_), 2)
+                ids_ = {id(l) for l, _ in inner_}
+                v['lines'] = [dict(l, d=_map_path(l['d'], lambda x, d_=d_: x + d_, lambda y: y)) if id(l) in ids_ else l
+                              for l in v['lines']]
+                for t in v['text']:
+                    if L_ <= t['x'] < M_ - 2:
+                        t['x'] = round(t['x'] + d_, 2)
+                for im in v.get('images') or []:
+                    if L_ <= im['x'] < M_:
+                        im['x'] = round(im['x'] + d_, 2)
             for v in out:                             # 419 for the old layout too: a lone sans '→' draws small and low (C5, 434)
                 for t in v['text']:
                     if t['t'] == '→' and t.get('f') == 'sans':
