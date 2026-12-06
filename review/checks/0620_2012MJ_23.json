@@ -1,10 +1,16 @@
 {
  "paper": "0620_2012MJ_23",
  "pipeline_version": "2.1",
- "checked_at": "2026-12-04T18:57Z",
+ "checked_at": "2026-12-06T19:04Z",
  "clean": true,
- "warnings": 1,
+ "warnings": 2,
  "problems": [
+  {
+   "id": "0620_2012MJ_23_q01",
+   "kind": "figure",
+   "detail": "0620_2012MJ_23_q01a_diagram1: crop cut: ink crosses the top edge",
+   "blocking": false
+  },
   {
    "id": "0620_2012MJ_23_q06",
    "kind": "text",
@@ -13,14 +19,14 @@
   }
  ],
  "flags": [],
- "text_score_min": 0.963,
+ "text_score_min": 0.96,
  "text_scores": {
   "0620_2012MJ_23_q01": 1.0,
   "0620_2012MJ_23_q02": 1.0,
   "0620_2012MJ_23_q03": 1.0,
   "0620_2012MJ_23_q04": 1.0,
   "0620_2012MJ_23_q05": 1.0,
-  "0620_2012MJ_23_q06": 0.963,
+  "0620_2012MJ_23_q06": 0.96,
   "0620_2012MJ_23_q07": 1.0
  }
 }
