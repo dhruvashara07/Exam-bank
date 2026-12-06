@@ -14,7 +14,7 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 | C4b | 2016-FM 2016-MJ 2015-FM 2015-ON | 43 | 8.2 | 25.1 | 2.5 | 0.0 | 0.0 | 10.7 | 23 | 9 | 0 | n/a |
 | C5 | 2012-MJ 2012-ON 2013-MJ 2013-ON 2014-MJ 2014-ON | 90 | 11.1 | 0.2 | 88.0 | 0.0 | 0.0 | 99.1 | 27 | 10 | 0 | n/a |
 | C6 | 2009-MJ 2009-ON 2010-MJ 2010-ON 2011-MJ 2011-ON | 72 | 0.0 | 30.7 | 0.0 | 0.0 | 41.7 | 41.7 | 36 | 12 | 0 | n/a |
-| C7 |  |  | 0.0 | 0 | 0.0 | 0.0 | 0.0 | 0.0 |  | 0 | 0 | n/a |
+| C7 | 2005-ON 2006-MJ 2006-ON 2007-MJ 2007-ON 2008-MJ 2008-ON | 34 | 10.7 | 10.2 | 0.0 | 0.0 | 0.0 | 10.7 |  | 1 | 0 | n/a |
 | CX | 2019-ON |  | 0.0 | 0 | 0.0 | 0.0 | 0.0 | 0.0 |  | 0 | 0 | n/a |
 | M0 | 2014-MJ 2019-ON 2021-FM 2025-MJ | 60 | 9.5 | 9.6 | 257.5 | 51.4 | 2766.0 | 3084.4 | 40 | 58 | 5 | n/a |
 | M1 | 2024-FM 2024-MJ 2024-ON 2025-FM 2025-ON 2026-FM 2026-MJ | 90 | 11.7 | 97.4 | 191.6 | 0.0 | 30.1 | 233.4 | 23 | 42 | 2 | n/a |
@@ -177,6 +177,9 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 - [new] pattern 453: bold MS words regular in 2010-2016 MS (nameless bold subset fonts) → store_units._metric_bold (advance widths) (found by claude)
 - [new] pattern 454: named structure set A-E split into pieces, some structures lost → extract._chem_named_set (found by claude)
 - [new] pattern None: rebuild dispatched with reasons input 'r61 C6' (not a reasons.py command): last Action step failed, builds fine → reasons input only 'pass1 ...' / 'pass2 ...' or empty (found by claude)
+
+### C7
+- [new] pattern None: batch_log start C7 without --subject: record said 0607, Action pass 1 listed no papers → C7.json subject 0620; pass 1 run locally (found by claude)
 
 ### M0
 - [new] pattern 64: equation-editor symbol fonts drew # for x etc. in print and text → store_text MATHS_GLYPHS/MATHS_WIDE by eye (found by claude)

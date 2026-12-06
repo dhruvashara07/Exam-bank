@@ -1,13 +1,21 @@
 {
  "batch": "C7",
- "subject": "0607",
- "sessions": [],
+ "subject": "0620",
+ "sessions": [
+  "2005-ON",
+  "2006-MJ",
+  "2006-ON",
+  "2007-MJ",
+  "2007-ON",
+  "2008-MJ",
+  "2008-ON"
+ ],
  "created": "2026-12-06T19:36:01+00:00",
  "phases": {
   "build": [
    {
     "start": "2026-12-06T19:36:01+00:00",
-    "end": null
+    "end": "2026-12-06T19:46:45+00:00"
    }
   ],
   "claude": [],
@@ -16,9 +24,31 @@
   "review": [],
   "fix": []
  },
- "github_runs": [],
- "counts": {},
- "errors": [],
+ "github_runs": [
+  {
+   "id": 47692442182,
+   "name": "Question bank",
+   "branch": "main",
+   "conclusion": "success",
+   "start": "2026-12-06T19:36:00Z",
+   "end": "2026-12-06T19:46:10Z",
+   "minutes": 10.2
+  }
+ ],
+ "counts": {
+  "papers": 34,
+  "flags": 133
+ },
+ "errors": [
+  {
+   "pattern": null,
+   "kind": "new",
+   "what": "batch_log start C7 without --subject: record said 0607, Action pass 1 listed no papers",
+   "fix": "C7.json subject 0620; pass 1 run locally",
+   "found_by": "claude",
+   "at": "2026-12-06T19:47:02+00:00"
+  }
+ ],
  "tokens": [],
  "events": [
   {
@@ -28,6 +58,22 @@
   {
    "at": "2026-12-06T19:36:01+00:00",
    "task": "phase C7 build"
+  },
+  {
+   "at": "2026-12-06T19:46:45+00:00",
+   "task": "phase C7 build"
+  },
+  {
+   "at": "2026-12-06T19:46:45+00:00",
+   "task": "gh C7 47692442182"
+  },
+  {
+   "at": "2026-12-06T19:47:02+00:00",
+   "task": "error C7 --kind"
+  },
+  {
+   "at": "2026-12-06T19:49:47+00:00",
+   "task": "count C7 papers=34"
   }
  ]
 }

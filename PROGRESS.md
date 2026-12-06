@@ -131,7 +131,12 @@ Read this first in every session. Update it before ending a session.
   papers re-approved after their diffs (462 bold-only, rest viewed bank vs print). Pending: the 10 missing MS + 2015 ON 61.
   C7 setup (455): 2008 qp_03 / ms_31 hold 31 + 32 -> split, cleaned copy keeps its own pages; listings 31/32.
   C7 pass 1 dispatched 2026-12-06 (0620/2005-ON .. 2008-ON, reasons pass1 C7). 2007 ON qp_6 is not in Releases (ms_6 is).
-  NEXT chemistry: C7 - wait for the pass-1 run, reasons classes, fixes, pass 2, Claude check, round 62. Owed uploads above.
+  C7 pass 1 built (run 47692442182, 34 papers, 10 min); its reasons step ran as maths (review/cycle/C7.json said 0607 -
+  start C7 lacked --subject) -> fixed, pass 1 re-run locally: 133 open reasons (SYL=0620 reasons.py classes C7).
+  Seen at a glance: 2005 ON paper 3 MS not read ('no table (scan?)', q1-q7 no mark scheme), 2008 MJ 32 q2(b) no MS rows,
+  practical MS rows 'no matching part' (2006-2008 papers 5/6 - likely label slips / old layout), crop-cut figures.
+  NEXT chemistry: C7 - resolve the 133 reasons as classes (reasons.py classes / sheets), fixes, pass 2 (dispatch
+  'pass2 C7 --skip-checks'), Claude check of every page, round 62. Owed uploads above.
   (old) NEXT chemistry: read round 61 (feedback_r61), fix wrong items as classes, approve C6 (papers with a mark scheme) and
   re-approve 2012 MJ 61, 2012 MJ 51-53, 2012 ON 51, 2013 MJ 53/61-63, 2013 ON 23, 2014 MJ 23 (approve.py --pending). 2015 ON 61 owed.
   (old) NEXT chemistry: batch C6 (2009-MJ .. 2011-ON; old_papers.py first for 2009). 2015 ON 61 still owed (build if uploaded).
