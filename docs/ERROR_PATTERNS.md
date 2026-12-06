@@ -1728,3 +1728,9 @@ and '(1)' points. Only 3 MS pictures in the whole batch (all spec'd).
 454. (Dhruv r61) 2011 MJ 21 q1: structures A-E came out as three pieces (A as text atoms + bonds, B C one picture, D E one).
     -> extract._chem_named_set (chemistry): rows of 2+ free single capitals 50+ pt apart over the drawings = a named set:
     the pictures of that part, the names, and the atoms/bonds under each name become ONE picture; never with prose inside.
+455. (C7 setup) Chemistry 2008: one download holds both paper-3 variants under a misleading name - 2008 ON qp_03 = 0620/31
+    + /32, 2008 MJ ms_31 = 31 + 32 (and qp_3 = 31 + 32); the session listing built '03'. -> old_papers: a 2002-2009 two-digit
+    file with several printed codes is split like qp_3 (a part named like the file stays the untouched original);
+    run.cleaned (chemistry <= 2009): the cleaned copy keeps only its own paper's pages; session_papers COMBINED 2008-MJ /
+    2008-ON 3 -> 31, 32; raw_store.wanted: a 31/32 selector fetches the session's two-digit paper-3 files. Local build:
+    2008 MJ 31/32 and ON 31/32 80/80 each. Golden 0.

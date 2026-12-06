@@ -106,6 +106,13 @@ def wanted(r, sels):
         if (len(parts) == 3 and syl != '0625' and parts[0] == syl and parts[1] == folder and parts[2][:1] != '0'
                 and re.fullmatch(r'(qp|ms)_(\d)\.pdf', name) and parts[2][:1] == name[3]):
             return True
+        # chemistry 2008: qp_03 (2008 ON) and ms_31 (2008 MJ) hold BOTH 31 and 32: a 31/32 selector fetches every two-digit
+        # paper-3 file of the session (fetch() splits them, old_papers.py)
+        if (len(parts) == 3 and syl != '0625' and parts[0] == syl and parts[1] == folder and folder[:4] <= '2009'
+                and parts[2][:1] != '0' and pv and pv.group(1)[:1] in ('0', parts[2][:1]) and pv.group(1)[-1] == parts[2][:1]
+                or len(parts) == 3 and syl != '0625' and parts[0] == syl and parts[1] == folder and folder[:4] <= '2009'
+                and parts[2][:1] != '0' and pv and pv.group(1)[:1] == parts[2][:1]):
+            return True
         if len(parts) == 2 and parts[0] == folder and pv and parts[1] == pv.group(1):
             return True
         if len(parts) == 1 and parts[0] in (folder, folder[:4], syl):

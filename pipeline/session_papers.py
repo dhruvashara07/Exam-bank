@@ -4,7 +4,8 @@
 import json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-COMBINED = {'0620/2009-MJ': {'1': ('11', '12'), '3': ('31', '32')}}   # one-digit download -> its variants
+COMBINED = {'0620/2009-MJ': {'1': ('11', '12'), '3': ('31', '32')},   # one-digit download -> its variants
+            '0620/2008-MJ': {'3': ('31', '32')}, '0620/2008-ON': {'3': ('31', '32')}}   # (C7: qp_3 / qp_03 hold 31 + 32)
 m = json.load(open(os.path.join(ROOT, 'raw', 'manifest.json')))
 arg = sys.argv[1]
 syl, ses = arg.split('/') if '/' in arg else ('0625', arg)

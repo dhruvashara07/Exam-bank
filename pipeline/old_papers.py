@@ -50,9 +50,12 @@ def write_pages(doc, pages, dst, dry):
 def main(dry=False, syl='0625', only=None):
     for path in sorted(only or glob.glob(os.path.join(ROOT, 'raw', syl, '200[0-9]-*', '*.pdf'))):
         d, name = os.path.split(path)
-        m = re.fullmatch(r'(qp|ms)_(\d|all)\.pdf', name)
-        if not m:
+        m = re.fullmatch(r'(qp|ms)_(\d|all|\d\d)\.pdf', name)
+        if not m or (len(m.group(2)) == 2 and m.group(2) != 'all' and not re.search(r'[/\\]200[0-9]-', path)):
             continue
+        # (C7) chemistry 2008: a two-digit download holding several papers - qp_03 = 0620/31 + /32 (2008 ON), ms_31 =
+        # 31 + 32 (2008 MJ): split like qp_3; a part named like the file itself stays the original (never changed:
+        # run.cleaned keeps only that paper's pages)
         kind = m.group(1)
         doc = fitz.open(path)
         groups = split_by_code(doc, syl)
@@ -63,6 +66,8 @@ def main(dry=False, syl='0625', only=None):
                 print(write_pages(doc, pages, os.path.join(d, f'{kind}_{c}.pdf'), dry))
             if '?' in groups:
                 print(f'  {os.path.relpath(path, ROOT)}: pages {groups["?"]} without a paper code (before the first one)')
+        elif len(m.group(2)) == 2:
+            continue                                         # a two-digit file of one paper: already its own name
         else:
             c = next(iter(real), None) or '0' + m.group(2)
             print(write_pages(doc, list(range(len(doc))), os.path.join(d, f'{kind}_{c}.pdf'), dry))

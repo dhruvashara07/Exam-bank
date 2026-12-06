@@ -26,7 +26,12 @@
     "end": null
    }
   ],
-  "fix": []
+  "fix": [
+   {
+    "start": "2026-12-06T18:56:10+00:00",
+    "end": null
+   }
+  ]
  },
  "github_runs": [
   {
@@ -109,6 +114,38 @@
    "fix": "ms_layout chemistry details",
    "found_by": "claude",
    "at": "2026-12-06T07:13:30+00:00"
+  },
+  {
+   "pattern": "451",
+   "kind": "new",
+   "what": "MS 4(g) printed without its label, glued to 4(f) (2010 MJ 62)",
+   "fix": "ms_layout._chem_split_unlabelled",
+   "found_by": "dhruv",
+   "at": "2026-12-06T18:56:10+00:00"
+  },
+  {
+   "pattern": "452",
+   "kind": "new",
+   "what": "bold 'tests on solution' headings glued to the previous part; MS (c)/(d) for (f)/(g)",
+   "fix": "ms_layout._chem_trailing_heads + _merge_headings; ms_map",
+   "found_by": "claude",
+   "at": "2026-12-06T18:56:10+00:00"
+  },
+  {
+   "pattern": "453",
+   "kind": "new",
+   "what": "bold MS words regular in 2010-2016 MS (nameless bold subset fonts)",
+   "fix": "store_units._metric_bold (advance widths)",
+   "found_by": "claude",
+   "at": "2026-12-06T18:56:10+00:00"
+  },
+  {
+   "pattern": "454",
+   "kind": "new",
+   "what": "named structure set A-E split into pieces, some structures lost",
+   "fix": "extract._chem_named_set",
+   "found_by": "claude",
+   "at": "2026-12-06T18:56:10+00:00"
   }
  ],
  "tokens": [],
@@ -164,6 +201,26 @@
   {
    "at": "2026-12-06T07:17:51+00:00",
    "task": "count C6 papers=72"
+  },
+  {
+   "at": "2026-12-06T18:56:10+00:00",
+   "task": "phase C6 fix"
+  },
+  {
+   "at": "2026-12-06T18:56:10+00:00",
+   "task": "error C6 --pattern"
+  },
+  {
+   "at": "2026-12-06T18:56:10+00:00",
+   "task": "error C6 --pattern"
+  },
+  {
+   "at": "2026-12-06T18:56:10+00:00",
+   "task": "error C6 --pattern"
+  },
+  {
+   "at": "2026-12-06T18:56:10+00:00",
+   "task": "error C6 --pattern"
   }
  ]
 }

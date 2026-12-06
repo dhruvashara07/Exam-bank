@@ -35,7 +35,26 @@ def cleaned(path):
     if not os.path.exists(dst) or os.path.getmtime(dst) < max(os.path.getmtime(path), os.path.getmtime(code)):
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         clean(path, dst)
+        _own_pages(path, dst)
     return dst
+
+
+def _own_pages(path, dst):
+    """(C7) chemistry 2008 MJ ms_31.pdf holds the mark schemes of 0620/31 AND /32 (the original keeps its name): the
+    cleaned copy keeps only the pages of its own paper (a page without a code goes with the page before it)."""
+    m_ = re.search(r'[/\\](\d{4})[/\\](200[0-9])-\w\w[/\\](?:qp|ms)_(\d\d)\.pdf$', path)
+    if not m_ or not subjects.is_chem(m_.group(1)):
+        return
+    import old_papers
+    doc = fitz.open(dst)
+    groups = old_papers.split_by_code(doc, m_.group(1))
+    real = {c: p for c, p in groups.items() if c != '?' and len(c) == 2}
+    if len(real) > 1 and m_.group(3) in real:
+        keep = sorted(set(real[m_.group(3)]) | (set(groups.get('?', [])) if min(real[m_.group(3)]) == min(
+            p for ps in real.values() for p in ps) else set()))
+        doc.select(keep)
+        doc.save(dst + '.tmp', garbage=3, deflate=True)
+        os.replace(dst + '.tmp', dst)
 
 
 def label_of(path):
