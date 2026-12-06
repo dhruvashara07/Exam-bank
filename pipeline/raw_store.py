@@ -101,6 +101,11 @@ def wanted(r, sels):
         if (len(parts) == 3 and syl != '0625' and parts[0] == syl and parts[1] == folder and parts[2][:1] == '0'
                 and re.fullmatch(r'(qp|ms)_(\d|all|[\d-]+)\.pdf', name) and parts[2][1] in re.sub(r'\D', '', name)):
             return True
+        # chemistry May/June 2009: qp_1 / qp_3 hold BOTH variants (11 + 12, 31 + 32): selector 0620/2009-MJ/31 fetches qp_3
+        # (and ms_3), fetch() splits them (old_papers.py)
+        if (len(parts) == 3 and syl != '0625' and parts[0] == syl and parts[1] == folder and parts[2][:1] != '0'
+                and re.fullmatch(r'(qp|ms)_(\d)\.pdf', name) and parts[2][:1] == name[3]):
+            return True
         if len(parts) == 2 and parts[0] == folder and pv and parts[1] == pv.group(1):
             return True
         if len(parts) == 1 and parts[0] in (folder, folder[:4], syl):

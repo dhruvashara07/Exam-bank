@@ -4,6 +4,7 @@
 import json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+COMBINED = {'0620/2009-MJ': {'1': ('11', '12'), '3': ('31', '32')}}   # one-digit download -> its variants
 m = json.load(open(os.path.join(ROOT, 'raw', 'manifest.json')))
 arg = sys.argv[1]
 syl, ses = arg.split('/') if '/' in arg else ('0625', arg)
@@ -18,4 +19,9 @@ sel = {s for s in sel if not (re.search(r'/\d$', s) and any(o != s and re.fullma
 # writes the qp_01 copy, old_papers.py). Physics is unchanged.
 if syl != '0625':
     sel = {re.sub(r'/(\d)$', r'/0\1', s) for s in sel}
+    # chemistry May/June 2009: the one-digit downloads qp_1 / qp_3 hold two variants each (old_papers.py splits them by the
+    # code printed on every page): build 11 + 12 and 31 + 32, never 01 / 03 (C6, 2026-12-06)
+    for one, two in COMBINED.get(f'{syl}/{ses}', {}).items():
+        if f'{pre}{ses}/0{one}' in sel:
+            sel = (sel - {f'{pre}{ses}/0{one}'}) | {f'{pre}{ses}/{v}' for v in two}
 print(' '.join(sorted(sel)))
