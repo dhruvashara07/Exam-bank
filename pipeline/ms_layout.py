@@ -654,6 +654,20 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                 u = dict(u, text=[dict(t, x=moved[id(t)]) if id(t) in moved else t for t in u['text']])
             return dict(u, text=[t for t in u['text'] if id(t) not in drop]) if drop else u
         units = [_nomax(u) for u in units]
+        def _join_lab(u):                         # '(a' + ')' printed as two words (font change inside the label, 2010 MJ 21
+            tx_ = sorted(u['text'], key=lambda t: (round(t['y']), t['x']))   # 4(a), C6): one label '(a)'
+            out_, skip_ = [], set()
+            for i_, t in enumerate(tx_):
+                if id(t) in skip_:
+                    continue
+                n_ = tx_[i_ + 1] if i_ + 1 < len(tx_) else None
+                if n_ is not None and re.fullmatch(r'\((?:[a-h]|[ivx]{1,4})', t['t']) and n_['t'] == ')' and abs(n_['y'] - t['y']) < 1 \
+                        and -0.5 <= n_['x'] - (t['x'] + t['w']) <= 1.5:
+                    out_.append(dict(t, t=t['t'] + ')', w=round(n_['x'] + n_['w'] - t['x'], 2))); skip_.add(id(n_))
+                else:
+                    out_.append(t)
+            return dict(u, text=out_) if skip_ else u
+        units = [_join_lab(u) for u in units]
         def _unglue(u):                           # 'darkness)[1]' printed as one token at the line end (2013 ON 32 2(c), 434)
             out_ = []
             for t in u['text']:
@@ -721,6 +735,10 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
             return False                          # chemistry: 'Na+ + e -> Na': the '+' between terms (C5 r60)
         if pre09 and JOINED.match(t['t']) and t['x'] > 0.5 * u['w']:
             return True
+        if MP.CHEM and t['t'] == 'or' and t['x'] > mk_x * u['w'] and all(any(
+                o is not t and abs(o['y'] - t['y']) < 3 and re.fullmatch(r'\[\d{1,2}\]', o['t']) and 0 <= sg_ * (o['x'] - t['x']) <= 25
+                for o in u['text']) for sg_ in (-1, 1)):
+            return True                           # chemistry: '[2] or [0]' (2010 MJ 32 7(b)(ii)): not '2 0' (C6)
         return t['x'] > mk_x * u['w'] and (MARKISH(t['t']) or bool(code_xs and CODE.match(t['t'])))
 
     def side_note(t, u):                          # right of the codes: the part maximum 'M2' and notes 'mark along- side diagram'
@@ -885,6 +903,9 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
         def lead_labels(lw):                          # 'n', '(a)', '(i)' at the start of a line: bold, or left of the answer text
             out_ = []                                 # (2013 MJ 51: labels printed in a plain font)
             for t in lw:
+                if MP.CHEM and re.fullmatch(r'\d{1,2}', t['t']) and any(o is not t and o.get('s', 11) < 9 and re.fullmatch(r'st|nd|rd|th', o['t'])
+                                                                    and -1 <= o['x'] - (t['x'] + t['w']) <= 2 for o in lw):
+                    break                             # chemistry: '3rd box down ticked' - an ordinal, not the label 3 (C6)
                 if cand(t) and (t.get('b') or t['x'] + t['w'] <= indent + 1 or (out_ == [] and t['x'] < indent - 8 and COMBO_RE.match(t['t']))):
                     out_.append(t)
                 else:

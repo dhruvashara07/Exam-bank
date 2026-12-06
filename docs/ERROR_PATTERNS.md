@@ -1705,3 +1705,11 @@ and '(1)' points. Only 3 MS pictures in the whole batch (all spec'd).
     (build 11/12, 31/32, never 01/03); session_papers' dedupe dropped 2009 ON qp_2 (it matched qp_12 / qp_32) -> it only
     matches the renamed qp_02 copy. Physics / maths listings unchanged (diffed over every session).
     MISSING UPLOADS (Dhruv): mark schemes 2010 MJ 23, 53; 2011 ON 11, 12, 13, 21, 22, 23, 31, 32.
+449. 2009 ON 05 q2(d): one cell of the tests table (drawn as many thin rectangles, dotted answer lines) became a picture: the
+    ruled-table rule needs column rules over 90% of the box height; a table cut by a part boundary has less. -> extract
+    (chemistry < 2015): >= 4 words, ink only thin rectangles / straight lines, no curve, two side rules over 60%: a table.
+    Blast on the CLEANED PDFs (fig_blast reads raw: watermark-era raw pages give pictures the build never sees): 1 change.
+450. Old-layout MS details (Claude check, every sheet read): '3rd box down ticked' lost its 3 (a bold number at a line start
+    read as the question label; 2010 ON 21 3(b)(ii), 2011 MJ 22 1(b)(ii), approved 2013 ON 23 4(e)(iii), 2014 MJ 23 2(d))
+    -> a number followed by a small st/nd/rd/th is text. '[2] or [0]' shown '2 0' (2010 MJ 32 7(b)(ii)) -> 'or' between two
+    marks stays in Marks. '(a' + ')' as two words (font change, 2010 MJ 21 4(a)) -> joined, row 4(a).

@@ -1623,6 +1623,13 @@ def extract(pdf_path, syllabus, year, session, pv):
                                            or len(hy_) >= 4 and 1 <= len(vx7_) <= 12):   # (C5 r60: a test-tube RACK has no words in 'cells' - before 2016 only; columns: a framed
                                                      # chromatogram with its two lines is a drawing, 2015 MJ 61 q3; a grid has many)
                         continue                     # a ruled TABLE (thermometers in its cells, 2022 FM 62 q2): stays a table (round 41)
+                    if int(str(year)[:4]) < 2015 and len(wds_) >= 4 and its0_ and not ink0_ and all(
+                            (it_[0] == 're' and min(it_[1].width, it_[1].height) < 1.5) or
+                            (it_[0] == 'l' and (abs(it_[1].x - it_[2].x) < 0.6 or abs(it_[1].y - it_[2].y) < 0.6)) for it_ in its0_) and \
+                            len([x_ for x_, sg in vseg_.items() if (abs(x_ - fb_.x0) < 8 or abs(x_ - fb_.x1) < 8)
+                                 and _cov(sg, fb_.y0, fb_.y1) > 0.6 * fb_.height]) >= 2:
+                        continue                     # (C6, 2009 ON 05 q2) cells of a tests table drawn as thin rectangles only:
+                        #                              text between two column rules, no drawn ink - a table, never a picture
                     for w_ in doc[f['page']].get_text('words'):
                         wr_ = fitz.Rect(w_[:4])
                         if re.fullmatch(r'\[(?:Total:)?\d*\]?|\d+\]', w_[4]) and fb_.intersects(wr_) and wr_.y0 > fb_.y0 + 0.5 * fb_.height:
