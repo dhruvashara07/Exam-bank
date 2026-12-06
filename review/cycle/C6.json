@@ -11,21 +11,105 @@
  ],
  "created": "2026-12-06T06:06:06+00:00",
  "phases": {
-  "build": [],
+  "build": [
+   {
+    "start": "2026-12-06T06:07:19+00:00",
+    "end": null
+   }
+  ],
   "claude": [],
   "claude1": [],
   "claude2": [],
   "review": [],
   "fix": []
  },
- "github_runs": [],
+ "github_runs": [
+  {
+   "id": 47616326040,
+   "name": "Question bank",
+   "branch": "main",
+   "conclusion": null,
+   "start": "2026-12-06T06:07:20Z",
+   "end": "2026-12-06T06:07:24Z",
+   "minutes": 0.1
+  }
+ ],
  "counts": {},
- "errors": [],
+ "errors": [
+  {
+   "pattern": "444",
+   "kind": "new",
+   "what": "old MS 'total ...' line read as the Total, words + mark lost",
+   "fix": "chemistry: total + words = text",
+   "found_by": "claude",
+   "at": "2026-12-06T06:34:40+00:00"
+  },
+  {
+   "pattern": "445",
+   "kind": "new",
+   "what": "'max 2 [2]' mid-line: max lifted a row, '2 2'",
+   "fix": "Marks 'max 2' on its line",
+   "found_by": "claude",
+   "at": "2026-12-06T06:34:40+00:00"
+  },
+  {
+   "pattern": "446",
+   "kind": "new",
+   "what": "indented question number: 6 of 40 MCQs",
+   "fix": "own-font number at x<=72",
+   "found_by": "claude",
+   "at": "2026-12-06T06:34:40+00:00"
+  },
+  {
+   "pattern": "447",
+   "kind": "new",
+   "what": "only [Total: 6] printed: 0 marks",
+   "fix": "1 mark per part",
+   "found_by": "claude",
+   "at": "2026-12-06T06:34:40+00:00"
+  },
+  {
+   "pattern": "448",
+   "kind": "new",
+   "what": "matching exercise cut by long-line rule",
+   "fix": "boxed words are not question text",
+   "found_by": "claude",
+   "at": "2026-12-06T06:34:40+00:00"
+  }
+ ],
  "tokens": [],
  "events": [
   {
    "at": "2026-12-06T06:06:06+00:00",
    "task": "start C6 --subject"
+  },
+  {
+   "at": "2026-12-06T06:07:19+00:00",
+   "task": "phase C6 build"
+  },
+  {
+   "at": "2026-12-06T06:07:47+00:00",
+   "task": "gh C6 47616326040"
+  },
+  {
+   "at": "2026-12-06T06:34:40+00:00",
+   "task": "error C6 --pattern"
+  },
+  {
+   "at": "2026-12-06T06:34:40+00:00",
+   "task": "error C6 --pattern"
+  },
+  {
+   "at": "2026-12-06T06:34:40+00:00",
+   "task": "error C6 --pattern"
+  },
+  {
+   "at": "2026-12-06T06:34:40+00:00",
+   "task": "error C6 --pattern"
+  },
+  {
+   "at": "2026-12-06T06:34:40+00:00",
+   "task": "error C6 --pattern"
   }
  ]
 }

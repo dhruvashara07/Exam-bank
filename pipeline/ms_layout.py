@@ -638,14 +638,20 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
     A = M - L - 10
     if MP.CHEM:                                   # 'max 2 [2]' (2012-2014): the bare 2 repeats the mark - 'max' + '[2]' (434)
         def _nomax(u):
-            drop = set()
+            drop = set(); moved = {}
             for a in u['text']:
-                if re.fullmatch(r'max\.?', a['t'].strip()) and a['x'] > 0.8 * u['w']:
+                if re.fullmatch(r'max\.?', a['t'].strip()) and (a['x'] > 0.8 * u['w'] or MP.CHEM):   # (chemistry: 'max 2 [2]' anywhere, C6)
                     for b in u['text']:
                         if re.fullmatch(r'\d', b['t'].strip()) and abs(b['y'] - a['y']) < 2 and 0 <= b['x'] - (a['x'] + a['w']) <= 8 \
                                 and any(c['t'].strip() == f"[{b['t'].strip()}]" and abs(c['y'] - a['y']) < 2 and c['x'] > b['x']
                                         for c in u['text']):
                             drop.add(id(b))
+                            if a['x'] <= 0.8 * u['w']:     # (C6) 'max 2' mid-line: 'max' goes beside its '[2]' (Marks: 'max 2')
+                                c_ = min((c for c in u['text'] if c['t'].strip() == f"[{b['t'].strip()}]" and abs(c['y'] - a['y']) < 2
+                                          and c['x'] > b['x']), key=lambda c: c['x'])
+                                moved[id(a)] = round(c_['x'] - a['w'] - 3, 2)
+            if moved:
+                u = dict(u, text=[dict(t, x=moved[id(t)]) if id(t) in moved else t for t in u['text']])
             return dict(u, text=[t for t in u['text'] if id(t) not in drop]) if drop else u
         units = [_nomax(u) for u in units]
         def _unglue(u):                           # 'darkness)[1]' printed as one token at the line end (2013 ON 32 2(c), 434)
@@ -830,6 +836,9 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                     nxt = min((o for o in ws if abs(o['y'] - t['y']) < 2.5 and o['x'] > t['x']), key=lambda o: o['x'], default=None)
                     if nxt is not None and nxt['t'].lower() == 'of':
                         continue
+                    if any(abs(o['y'] - t['y']) < 2.5 and o['x'] > t['x'] and re.search(r'[a-z]{2}', o['t'])
+                           and o['t'].lower() not in ('marks', 'mark') for o in ws):
+                        continue                  # (C6) '(when total volume is same in all ...) [2]': words, not the total
                 drop.add(id(t))
                 for o in ws:
                     if abs(o['y'] - t['y']) < 2.5 and o['x'] > t['x'] and re.fullmatch(r'[\d\]\[:]+' if not MP.CHEM else r'[\d\]\[:=]+', o['t']):
@@ -1180,7 +1189,8 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                     a_ = min(t['x'] for t in marks_l); c_ = max(t['x'] + t['w'] for t in marks_l)
                     pos = {id(t): t['x'] - a_ for t in marks_l}
                     stack = [t for t in marks_l if re.fullmatch(r'max\.?', t['t'])]
-                    if stack and c_ - a_ > (W - M) - 8:       # 'max. B2': 'max.' on the line above its code
+                    if stack and c_ - a_ > (W - M) - 8 and not MP.CHEM:   # 'max. B2': 'max.' on the line above its code
+                        #   (chemistry: 'max 2' stays on its line - above, it fell into the row before, 2009 MJ 05 2(g), C6)
                         for t in stack:
                             n = dict(t, b=0); n['x'] = round(W - 6 - t['w'], 2)
                             n['y'] = round(max(lw, key=lambda t: t.get('s', 11))['y'] - top + ysh(ly) - 0.9 * t.get('s', 11), 2)

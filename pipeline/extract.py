@@ -1658,8 +1658,12 @@ def extract(pdf_path, syllabus, year, session, pv):
                         wr_ = fitz.Rect(w_[:4])
                         if fb_.intersects(wr_) and (wr_.y0 + wr_.y1) / 2 > fb_.y0 + 0.4 * fb_.height:
                             lns_.setdefault(round((wr_.y0 + wr_.y1) / 2 / 3), []).append((wr_, w_[4]))
+                    bx_ = [it_[1] for d_ in doc[f['page']].get_drawings() if fb_.intersects(d_['rect'])
+                           for it_ in d_['items'] if it_[0] == 're' and it_[1].width > 40 and 10 < it_[1].height < 60]
                     for k_ in sorted(lns_):
                         ws_ = sorted(lns_[k_], key=lambda t: t[0].x0); txt_ = ' '.join(t[1] for t in ws_)
+                        if any(all(B_.contains(t[0]) for t in ws_) for B_ in bx_):
+                            continue                 # words in a drawn box (a matching exercise, 2011 ON 22 q5a; C6)
                         gaps_ = [b_[0].x0 - a_[0].x1 for a_, b_ in zip(ws_, ws_[1:])]
                         if ws_[0][1] in ('●', '•') or (re.match(r'Experiment \d', txt_) and ws_[0][0].x0 <= fb_.x0 + 0.3 * fb_.width) or \
                                 (len(ws_) >= 3 and txt_[-1:] in '.?' and ws_[0][1][:1].isupper() and ws_[0][0].x0 <= fb_.x0 + 8) or \
@@ -1785,6 +1789,19 @@ def extract(pdf_path, syllabus, year, session, pv):
             q['marks'] = sum_marks(q)
             if q['marks'] == 0 and not q.get('parts') and q.get('total_marks'):
                 q['marks'] = q['total_marks']        # single-part question marked only by '[Total: n]'
+            if q['marks'] == 0 and q.get('parts') and q.get('total_marks') and subjects.subject(syllabus).get('chem'):
+                # (C6, 2011 MJ 21 q1) six one-line parts (a)-(f), no '[1]' printed, only '[Total: 6]': one mark each
+                leaves_ = []
+                def _lv(n_):
+                    for k_ in n_.get('parts', []):
+                        (_lv(k_) if k_.get('parts') else leaves_.append(k_))
+                _lv(q)
+                if len(leaves_) == q['total_marks']:
+                    for k_ in leaves_:
+                        k_['marks'] = 1
+                else:
+                    q['marks_own'] = q['total_marks']
+                q['marks'] = sum_marks(q) or q['total_marks']
             if 'total_marks' in q and q['total_marks'] != q['marks']:
                 if q['id'] not in TOTAL_SLIPS:
                     q['review']['reasons'].append(f"marks found {q['marks']} but [Total: {q['total_marks']}]")

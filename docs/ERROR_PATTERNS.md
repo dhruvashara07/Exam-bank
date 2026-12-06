@@ -1683,3 +1683,25 @@ and '(1)' points. Only 3 MS pictures in the whole batch (all spec'd).
 443. 2013 ON 33: '⇌' pictured as text sat high (placed from the picture box) -> astext snaps to the words' baseline, arrows in
     the symbol font; a small en dash after a formula ('SO3–') read as a hyphen -> store (chemistry): a real minus, raised.
     KNOWN (approved, 1 question): 2015 ON 33 6(e) second piece (next page) laid out as columns.
+
+## Chemistry C6 (2009-MJ .. 2011-ON) pass 1, Claude check (2026-12-06)
+444. Old-layout MS: a line starting with lowercase 'total' ('(when total volume is same ...) [2]', 2011 MJ 32 3(a)(i);
+    2010 ON 61 q4 'total volume of water boxes ...') was read as the printed Total: the word AND its mark '[2]' vanished.
+    -> ms_layout (chemistry): 'total' followed by a word on its line is text. Cambridge label slip 2011 MJ 32 q1 (MS (i)-(v),
+    paper (a)-(e)) -> ms_map.json rows by meaning.
+445. Old-layout MS 'copper (1) oxide (1) ... (1) max 2 [2]' with 'max' mid-line: the bare 2 stayed ('2 2') and the 'max. B2'
+    rule lifted 'max' into the row above (2009 MJ 05 2(g)). -> chemistry: _nomax anywhere on the line, 'max' moves beside its
+    '[N]' (Marks 'max 2', the C5 look), never stacked. Also corrects 11 approved C5 questions (2012-2013 practical MS where
+    'max' had gone up a row) - re-approved after the round.
+446. 2009 MJ 11: question 7 alone printed at x 68 (the rest at x 50): numbering stopped -> 6 of 40 MCQs. -> layout.label_tokens
+    (chemistry): a number at x 58-72 counts when it is set in its OWN font (bold) and a capitalised word follows; boundaries()
+    takes it only as the next question. A numbered procedure step '3 Investigate ...' (same font as its sentence, 2010 MJ 62)
+    is not. Blast: boundaries() of every 0620 QP old vs new: only 2009 MJ 11 changes.
+447. 2011 MJ 21 q1: six one-line parts (a)-(f), no '[1]' printed, only '[Total: 6]' -> question had 0 marks. -> extract
+    (chemistry): a lone '[Total: N]' over N unmarked leaf parts = 1 mark each (else the total on the question).
+448. 2011 ON 22 q5(a): a matching exercise cut after its 2nd row - the 'long line of 8 words' rule read the words in a box
+    ('which can take part in a chemical change') as question text. -> extract: words inside a drawn box are never question text.
+    Tool: May/June 2009 one-digit downloads qp_1 / qp_3 hold two variants each -> session_papers COMBINED map + raw_store.wanted
+    (build 11/12, 31/32, never 01/03); session_papers' dedupe dropped 2009 ON qp_2 (it matched qp_12 / qp_32) -> it only
+    matches the renamed qp_02 copy. Physics / maths listings unchanged (diffed over every session).
+    MISSING UPLOADS (Dhruv): mark schemes 2010 MJ 23, 53; 2011 ON 11, 12, 13, 21, 22, 23, 31, 32.

@@ -176,6 +176,14 @@ def _chem_page(page):
     return subjects.subject(subjects.path_syl(page.parent.name or '') or '').get('chem', False)
 
 
+def _own_font(page, x0, y0, w):
+    """A question number is set in its own (bold) font; a numbered step ('3 Investigate ...', 2010 MJ 62) is not."""
+    spans = [s_ for b_ in page.get_text('dict')['blocks'] for l_ in b_.get('lines', []) for s_ in l_['spans'] if s_['text'].strip()]
+    num = [s_ for s_ in spans if s_['text'].strip() == w and abs(s_['bbox'][0] - x0) < 1.5 and abs(s_['bbox'][1] - y0) < 3]
+    nxt = [s_ for s_ in spans if abs(s_['bbox'][1] - y0) < 3 and s_['bbox'][0] > x0 + 3 and re.match(r'[A-Z]', s_['text'].strip())]
+    return bool(num and nxt) and num[0]['font'] != min(nxt, key=lambda s_: s_['bbox'][0])['font']
+
+
 def label_tokens(page, top, bottom):
     """Candidate structural labels on a page: ('q', n) / ('l', 'a') / ('r', 'ii'), with y and x."""
     toks = []
@@ -188,6 +196,11 @@ def label_tokens(page, top, bottom):
             if nxt:
                 toks.append({'kind': 'q', 'val': int(nxt[0][4]), 'x0': x0, 'y0': y0, 'y1': y1})
         if QNUM_X[0] <= x0 <= QNUM_X[1] and re.fullmatch(r'\d{1,2}', w):
+            toks.append({'kind': 'q', 'val': int(w), 'x0': x0, 'y0': y0, 'y1': y1})
+        elif QNUM_X[1] < x0 <= 72 and re.fullmatch(r'\d{1,2}', w) and _chem_page(page) and any(
+                abs(v[1] - y0) < 3 and x1 < v[0] < x1 + 25 and re.match(r'[A-Z]', v[4]) for v in words) and _own_font(page, x0, y0, w):
+            # chemistry 2009 MJ 11: question 7 alone printed at x 68 (the rest at 50) - numbering stopped at 6 (C6);
+            # boundaries() takes it only as the NEXT question number
             toks.append({'kind': 'q', 'val': int(w), 'x0': x0, 'y0': y0, 'y1': y1})
         m = re.fullmatch(r'[a-z]?\(([a-z]{1,4})\)', w)   # some PDFs carry a stray hidden char: 'i(i)'
         if m:
