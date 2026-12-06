@@ -460,8 +460,12 @@ def _merge_headings(out, L, M):
         labs = [t for t in v['text'] if t['x'] <= L]
         n_labs = [t for t in n_['text'] if t['x'] <= L]
         txt = ' '.join(t['t'] for t in sorted(ans, key=lambda t: t['x']))
-        if ans and not marks and len({round(t['y']) for t in ans}) == 1 and re.fullmatch(r'[A-Za-z][A-Za-z ]{1,24}:', txt) \
-                and not v.get('lines_extra') and (not n_labs or [t['t'] for t in n_labs] == [t['t'] for t in labs]):
+        chead_ = MP.CHEM and ans and not labs and not marks and n_labs and len(ans) <= 6 and all(t.get('b') for t in ans) \
+            and len({round(t['y']) for t in ans}) == 1    # (Dhruv r61, 2009 ON 05 q2) 'tests on solution K': heading of the next part
+        if chead_:
+            labs = n_labs
+        if ans and not marks and len({round(t['y']) for t in ans}) == 1 and (chead_ or re.fullmatch(r'[A-Za-z][A-Za-z ]{1,24}:', txt)) \
+                and not v.get('lines_extra') and (chead_ or not n_labs or [t['t'] for t in n_labs] == [t['t'] for t in labs]):
             y0 = ans[0]['y']
             m_ = {'src': n_['src'], 'w': n_['w'], 'h': round(n_['h'] + LH, 2),
                   'text': labs + [dict(t, y=round(t['y'] - y0 + 14.0, 2)) for t in ans]
@@ -572,6 +576,68 @@ def _chem_ruled(units):
         ruled += len(xs) >= 3
     return ruled * 2 > len(units)
 
+
+
+def _chem_trailing_heads(rows, L, M):
+    """(Dhruv r61, 2009 ON 05 q2) A bold heading line printed under a part's mark ('tests on solution L' after 2(c)(iii) [1])
+    heads the NEXT part: it leaves the row as a row of its own (no label, no mark) and _merge_headings puts it on top of
+    the next row."""
+    out = []
+    for i, v in enumerate(rows):
+        mk = [t for t in v['text'] if t['x'] >= M]
+        last = max((t['y'] for t in mk), default=None)
+        tail = [t for t in v['text'] if last is not None and t['y'] > last + 1 and L < t['x'] < M]
+        if not (tail and i + 1 < len(rows) and len(tail) <= 6 and all(t.get('b') for t in tail)
+                and len({round(t['y']) for t in tail}) == 1 and not v.get('figs') and not v.get('glyphs')
+                and all(t['y'] <= last + 1 or t in tail for t in v['text'])):
+            out.append(v); continue
+        y_ = tail[0]['y']; h1 = round(last + 6.0, 2); h0 = v['h']
+        fix_ = lambda ls, h: [dict(l_, d=re.sub(r'(?<=[ L M])([\d.]+) ([\d.]+)', lambda m_: m_.group(1) + ' ' + (
+            f'{h:.2f}' if abs(float(m_.group(2)) - h0) < 0.01 else m_.group(2)), l_['d'])) for l_ in ls]
+        out.append(dict(v, h=h1, text=[t for t in v['text'] if t not in tail], lines=fix_(v.get('lines', []), h1)))
+        out.append(dict(v, h=20.0, text=[dict(t, y=14.0) for t in tail], lines=fix_(v.get('lines', []), 20.0), cont=False))
+    return out
+
+
+def _chem_split_unlabelled(rows, q, M):
+    """Chemistry, old text MS (Dhruv r61, 2010 MJ 62/63 4(f)): the print leaves out a part label - '(f) ... [1]' then
+    '... [2]' that answers (g). A row with two marked groups is split after its first mark when the paper's NEXT part at
+    the same level has no MS row and the two marks are exactly the paper's marks of the two parts."""
+    parts = {p.get('path'): p for p in q.get('parts') or []}
+    order = [p.get('path') for p in q.get('parts') or []]
+    labs = {t['path'] for v in rows for t in v['text'] if t.get('path')}
+    out = []
+    for v in rows:
+        lt = [t for t in v['text'] if t.get('path') and t['x'] < M]
+        mk = sorted((t for t in v['text'] if t['x'] >= M and re.fullmatch(r'\d{1,2}', t['t'].strip())), key=lambda t: t['y'])
+        lab = lt[0]['path'] if lt else None
+        nxt = None
+        if lab in order and lab.endswith(')'):
+            par_ = lab.rsplit('(', 1)[0]
+            sib = [o_ for o_ in order[order.index(lab) + 1:] if o_.rsplit('(', 1)[0] == par_ and o_.endswith(')')]
+            nxt = sib[0] if sib else None
+        if not (nxt and nxt not in labs and len(mk) == 2 and mk[0]['y'] < mk[1]['y']
+                and int(mk[0]['t']) == (parts[lab].get('marks') or -1) and int(mk[1]['t']) == (parts[nxt].get('marks') or -1)):
+            out.append(v); continue
+        cut = mk[0]['y']
+        below = [t for t in v['text'] if t['y'] > cut + 1]
+        if not below:
+            out.append(v); continue
+        y0 = min(t['y'] for t in below); dy = round(y0 - 14.0, 2); h0 = v['h']
+        h1 = round(cut + 6.0, 2); h2 = round(h0 - dy, 2)
+        def _lines(ls, h):
+            o_ = []
+            for l_ in ls:
+                d_ = re.sub(r'(?<=[ L M])([\d.]+) ([\d.]+)', lambda m_: m_.group(1) + ' ' + (f'{h:.2f}' if abs(float(m_.group(2)) - h0) < 0.01 else m_.group(2)), l_['d'])
+                o_.append(dict(l_, d=d_))
+            return o_
+        a = dict(v, h=h1, text=[t for t in v['text'] if t['y'] <= cut + 1], lines=_lines(v.get('lines', []), h1))
+        lw_ = round(fitz.get_text_length(nxt, 'helv', 11.0), 2)
+        b = dict(v, h=h2, text=[dict(t, y=round(t['y'] - dy, 2)) for t in below] +
+                 [dict(lt[0], t=nxt, path=nxt, w=lw_)], lines=_lines(v.get('lines', []), h2))
+        a.pop('own_total', None); b.pop('own_total', None)
+        out += [a, b]; labs.add(nxt)
+    return out
 
 
 def _chem_old_qp_marks(rows, q, M):
@@ -2587,8 +2653,11 @@ def build(q, store):
             first = {'edges': [], 'new_edges': [Lq_, M_], 'new_w': [Lq_, M_ - Lq_, R_], 'default': True}
             out = _old_rows(units, q, L=Lq_, M=M_)
         if MP.CHEM:
+            out = _chem_split_unlabelled(out, q, first['new_edges'][1])
             _chem_old_qp_marks(out, q, first['new_edges'][1])
         old_ = int(q['id'].split('_')[1][:4]) < 2013          # round-26 fixes: old papers only (final years never move)
+        if old_ and MP.CHEM:
+            out = _chem_trailing_heads(out, first['new_edges'][0], first['new_edges'][1])
         if old_:
             out = _merge_headings(out, first['new_edges'][0], first['new_edges'][1])
         modes = {'old': len(out)}

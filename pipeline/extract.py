@@ -499,6 +499,82 @@ _ATOM_W = re.compile(r'^\(?(?:(?:H|C|O|N|S|P|F|Cl|Br|I|R)\d*)+\)?(?:\d*[+–−-
 _FORMULA_W = re.compile(r'^(?:\d{0,2}(?:[A-Z][a-z]?\d*)+(?:\d*[+–−-])?|[+→➔⟶⇌\d]+|\((?:g|l|s|aq)\)|n)$')
 
 
+def _chem_named_set(doc, s, q):
+    """(Dhruv r61, 2011 MJ 21 q1 'A B C D E whole as one image') Structures printed as a NAMED SET - single capitals
+    standing free in rows over the drawings ('A  B  C' / 'D  E') - are one picture: the uncaptioned pictures of one part
+    under those names, plus a structure under a name that was no picture (A = 'N H H H' text with drawn bonds), from the
+    top name row to the last drawing. Never when other words (prose) would fall inside."""
+    pg = doc[s['page']]
+    pw = [w for w in pg.get_text('words') if s['y0'] - 2 <= w[1] and w[3] <= s['y1'] + 2]
+    for part in {g.get('part') for g in q['figures'] if not g.get('caption') and g.get('page') == s['page'] + 1}:
+        ds = [g for g in q['figures'] if not g.get('caption') and g.get('page') == s['page'] + 1
+              and g.get('kind') == 'diagram' and g.get('part') == part]
+        if not ds:
+            continue
+        U = fitz.Rect(ds[0]['bbox'])
+        for g in ds[1:]:
+            U |= fitz.Rect(g['bbox'])
+        dr = []                                      # every segment on its own (bonds + boxes of a chain are ONE path, 2016 FM 42)
+        for x in clipped_drawings(pg):
+            for it in x['items']:
+                if it[0] == 'l':
+                    r_ = fitz.Rect(min(it[1].x, it[2].x), min(it[1].y, it[2].y), max(it[1].x, it[2].x), max(it[1].y, it[2].y))
+                elif it[0] in ('re', 'qu'):
+                    r_ = fitz.Rect(it[1].rect if it[0] == 'qu' else it[1])
+                else:
+                    r_ = fitz.Rect(x['rect'])
+                if r_.width < 200 and r_.height < 200:
+                    dr.append(r_)
+        near = lambda d, r, t: not (d.x1 < r.x0 - t or d.x0 > r.x1 + t or d.y1 < r.y0 - t or d.y0 > r.y1 + t)
+        inbox = lambda d, R: R.x0 - 0.5 <= d.x0 and d.x1 <= R.x1 + 0.5 and R.y0 - 0.5 <= d.y0 and d.y1 <= R.y1 + 0.5
+        def free(w):     # (a bond line's rect has zero height: fitz intersects() never sees it, 2016 FM 42 'C-[]-C')
+            r = fitz.Rect(w[:4])
+            return not any(o is not w and abs(o[1] - w[1]) < 3 and (0 <= o[0] - w[2] < 14 or 0 <= w[0] - o[2] < 14) for o in pw) \
+                and not any(near(d, r, 3) for d in dr)
+        names = [w for w in pw if re.fullmatch(r'[A-Z]', w[4]) and U.y0 - 25 <= w[1] <= U.y1 and U.x0 - 160 <= w[0] <= U.x1 + 160 and free(w)]
+        rows = []
+        for w in sorted(names, key=lambda w: w[1]):
+            if rows and abs(rows[-1][0][1] - w[1]) < 3:
+                rows[-1].append(w)
+            else:
+                rows.append([w])
+        rows = [r for r in rows if len(r) >= 2 and all(b[0] - a[2] >= 50 for a, b in zip(sorted(r), sorted(r)[1:]))]
+        names = [w for r in rows for w in r]          # (a lone free 'H' / 'N' is an atom of a structure, not a name row)
+        if len(names) < 3:
+            continue
+        B = fitz.Rect(U)
+        for k, r in enumerate(rows):
+            nxt = rows[k + 1][0][1] if k + 1 < len(rows) else max(U.y1, r[0][3] + 80)
+            for w in r:
+                B |= fitz.Rect(w[:4])
+                band = fitz.Rect((w[0] + w[2]) / 2 - 50, w[3], (w[0] + w[2]) / 2 + 50, nxt - 1)
+                for d in dr:
+                    if inbox(d, band):
+                        B |= d
+                for o in pw:
+                    if band.contains(fitz.Rect(o[:4])) and (_ATOM_W.match(o[4]) or _FORMULA_W.match(o[4])):
+                        B |= fitz.Rect(o[:4])
+        for _ in range(10):                          # a drawing that runs over the edge is taken whole (2015 FM 22 D, 2015 MJ 21 F)
+            grown = False
+            for d in dr:
+                if near(d, B, 2) and not inbox(d, B) and s['y0'] <= d.y0 and d.y1 <= s['y1']:
+                    B |= d; grown = True
+            for o in pw:
+                r = fitz.Rect(o[:4])
+                if B.intersects(r + (-2, -2, 2, 2)) and not B.contains(r) and (_ATOM_W.match(o[4]) or _FORMULA_W.match(o[4])):
+                    B |= r; grown = True
+            if not grown:
+                break
+        inside = [o for o in pw if B.intersects(fitz.Rect(o[:4]) + (1, 1, -1, -1))]
+        if any(not (o in names or _ATOM_W.match(o[4]) or _FORMULA_W.match(o[4]) or re.fullmatch(r'[a-z]{1,2}|[A-Z][a-z]?\d*[+–−-]?|\d?[+–−-]|[=≡]', o[4]))
+               for o in inside) or B == U and len(ds) == 1:
+            continue
+        keep = ds[0]
+        keep['bbox'] = [round(v, 1) for v in B]
+        for g in ds[1:]:
+            q['figures'].remove(g)
+
+
 def chem_structures(doc, seg, taken):
     """Chemistry (CHEM_PLAN 14 S2, Dhruv 2026-12-01 'exact cuts of the print'): a structure printed as TEXT letters joined by
     drawn bond lines (2019 ON 43 7(b) polymer, 2022 MJ 42 q6 '-C-O-[box]-', 2024 MJ 32 7(d)) is no figure for the other rules
@@ -1770,6 +1846,7 @@ def extract(pdf_path, syllabus, year, session, pv):
                         for w_ in row_:
                             G_ = G_ | fitz.Rect(w_[:4])
                         g_['bbox'] = [round(v, 1) for v in G_]
+                _chem_named_set(doc, s, q)
         for f in found:
             num = ''.join(re.match(r'^(?:Fig\.?|Figure|Table)\s*([\d.]+)([a-d]?)', f['caption']).groups()).replace('.', '-')   # 'Fig. 2.1a' -> 2-1a
             kind = 'table' if f['caption'].startswith('Table') else 'fig'

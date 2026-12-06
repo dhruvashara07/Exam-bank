@@ -1713,3 +1713,18 @@ and '(1)' points. Only 3 MS pictures in the whole batch (all spec'd).
     read as the question label; 2010 ON 21 3(b)(ii), 2011 MJ 22 1(b)(ii), approved 2013 ON 23 4(e)(iii), 2014 MJ 23 2(d))
     -> a number followed by a small st/nd/rd/th is text. '[2] or [0]' shown '2 0' (2010 MJ 32 7(b)(ii)) -> 'or' between two
     marks stays in Marks. '(a' + ')' as two words (font change, 2010 MJ 21 4(a)) -> joined, row 4(a).
+451. (Dhruv r61) 2010 MJ 62 q4: the MS printed 4(g)'s two lines under 4(f) with no '(g)' label -> one row 4(f) [1][2]. ->
+    ms_layout._chem_split_unlabelled (chemistry, old layout): a row with two marks [a] [b] whose next QP sibling part has no
+    MS row, and a/b = the paper's marks of the two parts: split after the first mark's line, the 2nd half labelled the sibling.
+    (2010 MJ 63 q4 is stored once as 62 q4.)
+452. (Dhruv r61) 2009 ON 05 q2: bold headings 'tests on solution K / L / M' printed under a part's mark were glued to that
+    part (2(b), 2(c)(iii), 2(d)(iii)). -> ms_layout._chem_trailing_heads: a bold one-line tail under the last mark leaves
+    the row; _merge_headings (chemistry) puts a bold mark-less heading on top of the NEXT row (2(c)(i), 2(d)(i), 2(e)).
+    2009 ON 06 q5: the MS prints (c)/(d) for the paper's (f)/(g) (Cambridge slip) -> ms_map.json by meaning.
+453. (Dhruv r61) 2010 ON 31 q7: bold MS words ('not', 'or') shown regular. The old MS fonts are nameless one-style subsets
+    ('TT286Bo00'); their rendered stroke is only 1.10x the regular (threshold 1.15). -> store_units._metric_bold
+    (chemistry): advance widths equal to Arial Bold's (Liberation Sans metrics) = bold, Arial regular's = regular; other
+    fonts keep the render decision. Scan: changes only MARK SCHEMES 2010-2014 (80+ PDFs, one bold font each); QPs unchanged.
+454. (Dhruv r61) 2011 MJ 21 q1: structures A-E came out as three pieces (A as text atoms + bonds, B C one picture, D E one).
+    -> extract._chem_named_set (chemistry): rows of 2+ free single capitals 50+ pt apart over the drawings = a named set:
+    the pictures of that part, the names, and the atoms/bonds under each name become ONE picture; never with prose inside.

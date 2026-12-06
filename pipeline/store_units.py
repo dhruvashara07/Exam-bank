@@ -39,6 +39,41 @@ def anonymous(font):
     return not KNOWN.search(font)
 
 
+_LIBF = {}
+
+
+def _metric_bold(doc, pages, fonts):
+    """(Dhruv r61, 2010 ON 31 q7) A nameless one-style subset font ('TT286Bo00') whose characters' advance widths are
+    Arial Bold's (Liberation Sans has the same metrics) is bold, Arial's regular widths regular: exact where the rendered
+    stroke weight (1.10x here) sits under the 1.15 threshold. A font matching neither (Times-like) is left to the render."""
+    for v in ('Regular', 'Bold'):
+        if v not in _LIBF:
+            _LIBF[v] = fitz.Font(fontfile=LIB % v)
+    out, seen = {}, set()
+    for pno in pages:
+        for f in doc[pno].get_fonts(full=True):
+            name = f[3].split('+')[-1]
+            if name not in fonts or name in seen:
+                continue
+            seen.add(name)
+            try:
+                fo = fitz.Font(fontbuffer=doc.extract_font(f[0])[3])
+            except Exception:
+                continue
+            dr = db = 0.0; n = 0
+            for ch in 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789':
+                if not fo.has_glyph(ord(ch)):
+                    continue
+                a = fo.glyph_advance(ord(ch))
+                r_, b_ = _LIBF['Regular'].glyph_advance(ord(ch)), _LIBF['Bold'].glyph_advance(ord(ch))
+                if a <= 0 or abs(r_ - b_) < 0.02:
+                    continue                             # same width in both weights: says nothing
+                dr += abs(a - r_); db += abs(a - b_); n += 1
+            if n >= 4 and min(dr, db) / n < 0.006:
+                out[name] = db < dr
+    return out
+
+
 def glyph_styles(doc, pages, feats_out=None):
     """2025+ Cambridge PDFs merge regular/bold/italic glyphs into one nameless font ('AllAndNone'), so
     text extraction says 'regular' for everything. Each style still has its own glyph id. For every glyph id
@@ -134,9 +169,12 @@ def glyph_styles(doc, pages, feats_out=None):
         if font not in multi:
             rw, rs = lib(ch, 'r')
             perfont[font].append((lst[0][2] / max(rw, 1e-6), lst[0][3] - rs, lst[0][1]))
+    metric = _metric_bold(doc, pages, perfont) if subjects.is_chem(subjects.path_syl(doc.name)) else {}
     for font, vals in perfont.items():
         ratio = float(np.median([v[0] for v in vals])); sl = float(np.median([v[1] for v in vals]))
         b, i = ratio > 1.15, sl > 0.15 and len(vals) >= 3
+        if font in metric:
+            b = metric[font]                     # (chemistry, Dhruv r61) advance widths decide exactly
         st = 'bi' if (b and i) else 'b' if b else 'i' if i else 'r'
         for v in vals:
             style[v[2]] = st
