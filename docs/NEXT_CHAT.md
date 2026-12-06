@@ -2,9 +2,10 @@
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: git pull,
 then every file it lists (chemistry: docs/CHEM_PLAN.md sections 6, 14, 15, 16 first), PROGRESS.md NEXT line first. Section 5
 (usage budget) applies.
-Task: finish chemistry C6: read round 61 on the shared page (feedback_r61), fix what I marked wrong as classes, approve C6
-and re-approve the approved papers listed by approve.py --pending, docs, push with pipeline/push.sh. If I uploaded the missing
-mark schemes (2010 MJ 23, 53; 2011 ON 11-13, 21-23, 31, 32) or 2015 ON qp_61, build and check them too. Then batch C7.
+Task: chemistry batch C7 (2005-ON .. 2008-ON, 34 papers): pass 1 was dispatched 2026-12-06 (PROGRESS NEXT line) - read
+its reasons (classes), fix as classes, pass 2, Claude check of every page, round 62 on the shared page, then my answers.
+If I uploaded the missing mark schemes (2010 MJ 23, 53; 2011 ON 11-13, 21-23, 31, 32), 2015 ON qp_61 or 2007 ON qp_6, build
+and check them too.
 Ask me with options only for real decisions. Keep messages short.
 
 # Maths M3b (only when Dhruv has uploaded 2019 MJ; separate chat, shared account)

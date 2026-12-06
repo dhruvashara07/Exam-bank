@@ -882,3 +882,14 @@ the other open items (see earlier entries) still wait for approval; hourly task 
 - Classes 444-450 (ERROR_PATTERNS). The question-number fix (446) was blasted over every 0620 question paper's boundaries
   (only the target changed after a font test); figure rules blasted on cleaned PDFs (fig_blast's raw reading misled).
 - 10 mark schemes are not in the repo: asked Dhruv to upload. Round 61: fixes, approved-paper changes, 5 calibration.
+
+## 2026-12-06 - chemistry C6 round 61 closed, C7 started (shared account)
+- Dhruv: 'review is done and fix that ... start new batch ... check c5 is it finished or i interrupted it'. C5 was finished:
+  90 approved, only 2015 ON 61 pending (needs its qp upload).
+- Round 61: 8 wrong -> classes 451-454. The bold fix (453) touches every old MS 2010-2016 (462 questions, bold flags only);
+  the named-set rule (454) also restored structures lost in approved 2005-2022 papers (2011 MJ 21 q4 E, 2011 MJ 22 F, 2016 ON
+  31 / 2017 MJ 32 alloy diagrams that kept only their names). First version joined table cells (bond rects of zero height);
+  fixed before any push.
+- Slow: run.py session selectors without a paper number match nothing (lost ~10 min); 3 full blasts (~10 min each); waiting
+  for the 26-session rebuild (~75 min). My reasons input 'r61 C6' failed the Action's last step (logged).
+- C6 approved (62) + 80 re-approved. C7 setup: 2008 combined paper-3 files (455). C7 pass 1 dispatched.

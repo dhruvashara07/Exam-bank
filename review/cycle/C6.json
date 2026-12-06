@@ -29,7 +29,7 @@
   "fix": [
    {
     "start": "2026-12-06T18:56:10+00:00",
-    "end": null
+    "end": "2026-12-06T19:37:54+00:00"
    }
   ]
  },
@@ -51,6 +51,15 @@
    "start": "2026-12-06T06:49:42Z",
    "end": "2026-12-06T06:49:46Z",
    "minutes": 0.1
+  },
+  {
+   "id": 47688205385,
+   "name": "Question bank",
+   "branch": "main",
+   "conclusion": "failure",
+   "start": "2026-12-06T18:55:25Z",
+   "end": "2026-12-06T19:25:54Z",
+   "minutes": 30.5
   }
  ],
  "counts": {
@@ -146,6 +155,14 @@
    "fix": "extract._chem_named_set",
    "found_by": "claude",
    "at": "2026-12-06T18:56:10+00:00"
+  },
+  {
+   "pattern": null,
+   "kind": "new",
+   "what": "rebuild dispatched with reasons input 'r61 C6' (not a reasons.py command): last Action step failed, builds fine",
+   "fix": "reasons input only 'pass1 ...' / 'pass2 ...' or empty",
+   "found_by": "claude",
+   "at": "2026-12-06T19:36:12+00:00"
   }
  ],
  "tokens": [],
@@ -221,6 +238,18 @@
   {
    "at": "2026-12-06T18:56:10+00:00",
    "task": "error C6 --pattern"
+  },
+  {
+   "at": "2026-12-06T19:36:01+00:00",
+   "task": "gh C6 47688205385"
+  },
+  {
+   "at": "2026-12-06T19:36:12+00:00",
+   "task": "error C6 --kind"
+  },
+  {
+   "at": "2026-12-06T19:37:54+00:00",
+   "task": "phase C6 fix"
   }
  ]
 }

@@ -123,7 +123,16 @@ Read this first in every session. Update it before ending a session.
   11+12 / 31+32; 2009 ON 02 was dropped by session_papers), pass 2 (run 47619843399), Claude check (every sheet read) ->
   449, 450; golden 0, 72/72 no blocking. Round 61 (36 items) on https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8.
   MISSING mark schemes (Dhruv uploads): 2010 MJ 23, 53; 2011 ON 11, 12, 13, 21, 22, 23, 31, 32.
-  NEXT chemistry: read round 61 (feedback_r61), fix wrong items as classes, approve C6 (papers with a mark scheme) and
+  Round 61 closed (34 answers, 8 wrong) -> 451-454: unlabelled MS 4(g) split; bold MS headings go to the next part + ms_map
+  2009 ON 06 q5; bold MS words from advance widths (nameless subset fonts, MS 2010-2016 MJ); named structure sets (A B C / D E)
+  one picture (also restored lost structures in 2005-2022 approved papers). Blasts on CLEANED PDFs incl. qp_0x, every change
+  drawn and looked at; table cells (2016 FM 42, ON 43) kept apart (zero-height bond rects). Rebuild of 26 sessions (run
+  47688205385; its last step failed on my bad reasons input, builds fine). C6 APPROVED (62 with a mark scheme) + 80 approved
+  papers re-approved after their diffs (462 bold-only, rest viewed bank vs print). Pending: the 10 missing MS + 2015 ON 61.
+  C7 setup (455): 2008 qp_03 / ms_31 hold 31 + 32 -> split, cleaned copy keeps its own pages; listings 31/32.
+  C7 pass 1 dispatched 2026-12-06 (0620/2005-ON .. 2008-ON, reasons pass1 C7). 2007 ON qp_6 is not in Releases (ms_6 is).
+  NEXT chemistry: C7 - wait for the pass-1 run, reasons classes, fixes, pass 2, Claude check, round 62. Owed uploads above.
+  (old) NEXT chemistry: read round 61 (feedback_r61), fix wrong items as classes, approve C6 (papers with a mark scheme) and
   re-approve 2012 MJ 61, 2012 MJ 51-53, 2012 ON 51, 2013 MJ 53/61-63, 2013 ON 23, 2014 MJ 23 (approve.py --pending). 2015 ON 61 owed.
   (old) NEXT chemistry: batch C6 (2009-MJ .. 2011-ON; old_papers.py first for 2009). 2015 ON 61 still owed (build if uploaded).
   (old) NEXT chemistry: read round 60 (db feedback_r60), fix wrong items as classes, approve C5 (90) + re-approve the approved papers
