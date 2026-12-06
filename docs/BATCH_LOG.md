@@ -13,6 +13,7 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 | C4a | 2017-FM 2017-MJ 2017-ON 2016-ON | 60 | 13.0 | 24.6 | 15.5 | 0.0 | 0.0 | 28.5 | 15 | 10 | 0 | n/a |
 | C4b | 2016-FM 2016-MJ 2015-FM 2015-ON | 43 | 8.2 | 25.1 | 2.5 | 0.0 | 0.0 | 10.7 | 23 | 9 | 0 | n/a |
 | C5 | 2012-MJ 2012-ON 2013-MJ 2013-ON 2014-MJ 2014-ON | 90 | 11.1 | 0.2 | 88.0 | 0.0 | 0.0 | 99.1 | 27 | 10 | 0 | n/a |
+| C6 | 2009-MJ 2009-ON 2010-MJ 2010-ON 2011-MJ 2011-ON | 72 | 0.0 | 0.2 | 0.0 | 0.0 | 0.0 | 0.0 | 36 | 7 | 0 | n/a |
 | CX | 2019-ON |  | 0.0 | 0 | 0.0 | 0.0 | 0.0 | 0.0 |  | 0 | 0 | n/a |
 | M0 | 2014-MJ 2019-ON 2021-FM 2025-MJ | 60 | 9.5 | 9.6 | 257.5 | 51.4 | 2766.0 | 3084.4 | 40 | 58 | 5 | n/a |
 | M1 | 2024-FM 2024-MJ 2024-ON 2025-FM 2025-ON 2026-FM 2026-MJ | 90 | 11.7 | 97.4 | 191.6 | 0.0 | 30.1 | 233.4 | 23 | 42 | 2 | n/a |
@@ -161,6 +162,15 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 - [new] pattern 441: stray 'Use' (examiner column) in 2012 question pieces → clean: heading search 60 pt (found by claude)
 - [new] pattern 442: uncaptioned drawings missed (paper 2 pre-2016, captioned papers), rack as table → extract gates (found by claude)
 - [new] pattern 443: astext arrow high, ion dash as hyphen → baseline snap, raised minus (found by claude)
+
+### C6
+- [new] pattern 444: old MS 'total ...' line read as the Total, words + mark lost → chemistry: total + words = text (found by claude)
+- [new] pattern 445: 'max 2 [2]' mid-line: max lifted a row, '2 2' → Marks 'max 2' on its line (found by claude)
+- [new] pattern 446: indented question number: 6 of 40 MCQs → own-font number at x<=72 (found by claude)
+- [new] pattern 447: only [Total: 6] printed: 0 marks → 1 mark per part (found by claude)
+- [new] pattern 448: matching exercise cut by long-line rule → boxed words are not question text (found by claude)
+- [new] pattern 449: tests-table cell taken as a picture → thin-rule table rule (found by claude)
+- [new] pattern 450: ordinal 3rd lost; [2] or [0] as 2 0; (a split → ms_layout chemistry details (found by claude)
 
 ### M0
 - [new] pattern 64: equation-editor symbol fonts drew # for x etc. in print and text → store_text MATHS_GLYPHS/MATHS_WIDE by eye (found by claude)

@@ -20,7 +20,12 @@
   "claude": [],
   "claude1": [],
   "claude2": [],
-  "review": [],
+  "review": [
+   {
+    "start": "2026-12-06T07:17:51+00:00",
+    "end": null
+   }
+  ],
   "fix": []
  },
  "github_runs": [
@@ -43,7 +48,11 @@
    "minutes": 0.1
   }
  ],
- "counts": {},
+ "counts": {
+  "papers": 72,
+  "questions": 978,
+  "round_items": 36
+ },
  "errors": [
   {
    "pattern": "444",
@@ -147,6 +156,14 @@
   {
    "at": "2026-12-06T07:13:30+00:00",
    "task": "error C6 --pattern"
+  },
+  {
+   "at": "2026-12-06T07:17:51+00:00",
+   "task": "phase C6 review"
+  },
+  {
+   "at": "2026-12-06T07:17:51+00:00",
+   "task": "count C6 papers=72"
   }
  ]
 }

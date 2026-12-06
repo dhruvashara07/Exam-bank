@@ -874,3 +874,11 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   approved years first.
 - C5 approved (90); 33 approved papers re-approved after inspecting each diff. Owed: hatching tiles grow 3 crops; 2017 ON 61 axis
   title; 2015 ON 33 6(e); 2015 ON 61.
+
+## 2026-12-06 - chemistry C6 (shared account, round 61)
+- Dhruv: 'continue' (after the pause). C5 had finished and pushed; started C6.
+- Tool gaps first: May/June 2009 one-digit downloads hold two variants; 2009 ON paper 2 was never listed (session_papers
+  dedupe). Both fixed without touching physics/maths listings.
+- Classes 444-450 (ERROR_PATTERNS). The question-number fix (446) was blasted over every 0620 question paper's boundaries
+  (only the target changed after a font test); figure rules blasted on cleaned PDFs (fig_blast's raw reading misled).
+- 10 mark schemes are not in the repo: asked Dhruv to upload. Round 61: fixes, approved-paper changes, 5 calibration.

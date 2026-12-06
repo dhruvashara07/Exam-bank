@@ -119,7 +119,13 @@ Read this first in every session. Update it before ending a session.
   tick_scan 0, golden 0, checks 0 blocking. C5 APPROVED (90) + 33 approved papers re-approved after their diffs were inspected.
   Owed: hatching-tile crop growth (3 C5 crops take a question line), 2017 ON 61 q2(b) axis title words left of x 30, 2015 ON 33
   6(e) piece in columns, 2015 ON 61.
-  NEXT chemistry: batch C6 (2009-MJ .. 2011-ON; old_papers.py first for 2009). 2015 ON 61 still owed (build if uploaded).
+  2026-12-06 C6 (2009-MJ .. 2011-ON, 72 papers): pass 1 (run 47616326040), fixes 444-448 + tools (2009 MJ qp_1/qp_3 hold
+  11+12 / 31+32; 2009 ON 02 was dropped by session_papers), pass 2 (run 47619843399), Claude check (every sheet read) ->
+  449, 450; golden 0, 72/72 no blocking. Round 61 (36 items) on https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8.
+  MISSING mark schemes (Dhruv uploads): 2010 MJ 23, 53; 2011 ON 11, 12, 13, 21, 22, 23, 31, 32.
+  NEXT chemistry: read round 61 (feedback_r61), fix wrong items as classes, approve C6 (papers with a mark scheme) and
+  re-approve 2012 MJ 61, 2012 MJ 51-53, 2012 ON 51, 2013 MJ 53/61-63, 2013 ON 23, 2014 MJ 23 (approve.py --pending). 2015 ON 61 owed.
+  (old) NEXT chemistry: batch C6 (2009-MJ .. 2011-ON; old_papers.py first for 2009). 2015 ON 61 still owed (build if uploaded).
   (old) NEXT chemistry: read round 60 (db feedback_r60), fix wrong items as classes, approve C5 (90) + re-approve the approved papers
   approve.py --pending lists, docs, push. Then C6 (2009-MJ .. 2011-ON; old_papers.py first for 2009). 2015 ON 61 still owed.
   (old) NEXT chemistry: batch C5 (2012-MJ .. 2014-ON) - old layouts; watch 432 name rows above stacked structures (2012 MJ 22/23
