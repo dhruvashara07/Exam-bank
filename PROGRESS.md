@@ -154,8 +154,15 @@ Read this first in every session. Update it before ending a session.
   golden 0, nothing under 0625/0607. Known (457): 2006 MJ 02 q1(f)(ii) / 2006 ON 02 q5(e) crops 2-4 pt short at the bottom;
   2006 MJ 05 q1 'Experiment 5' block inside 1(e).
   Round 62 (18 items: 13 fixes/approved changes, 5 calibration) on the shared page https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8.
-  NEXT chemistry: read round 62 (db feedback_r62), fix wrong items as classes, approve C7 (35) (approve.py --pending), docs,
-  push. Then C8 (2002-ON .. 2004-ON; combined MS files split first - CHEM_PLAN 6; the < 2009 rules of 457 apply).
+  Round 62 answered (11 ok, 7 wrong) -> class 458 (prompt words in one-word answers, flowchart top box in the picture,
+  'Fraction | Use' drawn as a ruled table, 'Experiment 1(a)' labels, table top margin, Q-column rule after a merged
+  heading, 2006 ON 05 2(b) back in 2(a)); GitHub run 4 (47887793446): 0 not fixed, 0 new; C7 APPROVED (35 + re-touched,
+  pending 0). Round 62 closed.
+  2026-12-07 C8 started (2002-ON .. 2004-ON, 25 papers). Dhruv: scanned mark schemes (2002 ON 2/3/5/6, 2003 ON all) get
+  NO mark scheme, like physics Nov 2002; totals and the 2003 ON MCQ key read by eye (run.SCAN_TOTALS / SCAN_KEYS, keyed
+  with the syllabus); 2002 ON paper 1 has no MS file (no key). Combined MS files split by old_papers.py (2003 MJ
+  ms_1-2-3-5-6, 2004 MJ ms.pdf by code; 2003 ON scan by page map SCAN_SPLIT).
+  NEXT chemistry: C8 pass 1 (GitHub, reasons pass1 C8), resolve reasons as classes, pass 2, Claude check, round 63.
   (old) NEXT chemistry: C7 - resolve the 133 reasons as classes (reasons.py classes / sheets), fixes, pass 2 (dispatch
   'pass2 C7 --skip-checks'), Claude check of every page, round 62.
   (old) NEXT chemistry: read round 61 (feedback_r61), fix wrong items as classes, approve C6 (papers with a mark scheme) and

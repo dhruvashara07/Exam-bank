@@ -16,6 +16,11 @@ sys.path.insert(0, os.path.dirname(__file__))
 from paths import ROOT
 
 
+SCAN_SPLIT = {   # (C8) 'raw/0620/2003-ON/ms_1-2-3-5-6.pdf' is page pictures: components by eye (0-based pages, covers included)
+    'raw/0620/2003-ON/ms_1-2-3-5-6.pdf': {'01': [2, 3], '02': [4, 5, 6, 7, 8, 9], '03': [10, 11, 12, 13, 14, 15],
+                                          '05': [16, 17, 18], '06': [19, 20, 21]}}
+
+
 def codes(page, syl='0625'):
     """Component codes printed on a page: '31', '03', ..."""
     t = page.get_text()
@@ -50,7 +55,10 @@ def write_pages(doc, pages, dst, dry):
 def main(dry=False, syl='0625', only=None):
     for path in sorted(only or glob.glob(os.path.join(ROOT, 'raw', syl, '200[0-9]-*', '*.pdf'))):
         d, name = os.path.split(path)
-        m = re.fullmatch(r'(qp|ms)_(\d|all|\d\d)\.pdf', name)
+        m = re.fullmatch(r'(qp|ms)_(\d|all|\d\d|\d(?:-\d)+)\.pdf', name) or \
+            (re.fullmatch(r'(ms)()\.pdf', name) if syl != '0625' else None)   # (C8) chemistry 2003: ms_1-2-3-5-6, 2004 MJ: ms.pdf
+        if m and (m.group(2) == '' or '-' in m.group(2)):
+            m = re.fullmatch(r'(ms)_?(all)?.*', 'ms_all.pdf')                 # every component in one file: split by code
         if not m or (len(m.group(2)) == 2 and m.group(2) != 'all' and not re.search(r'[/\\]200[0-9]-', path)):
             continue
         # (C7) chemistry 2008: a two-digit download holding several papers - qp_03 = 0620/31 + /32 (2008 ON), ms_31 =
@@ -59,6 +67,9 @@ def main(dry=False, syl='0625', only=None):
         kind = m.group(1)
         doc = fitz.open(path)
         groups = split_by_code(doc, syl)
+        rel_ = os.path.relpath(path, ROOT).replace('\\', '/')
+        if rel_ in SCAN_SPLIT:                               # a scanned combined file has no text codes: pages read by eye
+            groups = SCAN_SPLIT[rel_]
         real = {c: p for c, p in groups.items() if c != '?' and len(c) == 2}
         if m.group(2) == 'all' or len(real) > 1:            # several papers in one file
             # a mark-scheme page naming another paper only in passing must not open a new group

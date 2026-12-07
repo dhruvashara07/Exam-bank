@@ -910,3 +910,5 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   GitHub only (pass 2 + one run 3).
 - Slow: two local full rebuilds (~15 min each) before the first GitHub pass; one-paper fix after run 3 (double count).
 - Round 62 (18 items) published on the shared page. Approved 2005-MJ changed by the gated rules: in the round.
+- (same day) Round 62 answered: 7 wrong -> class 458, run 4 clean, C7 approved. Dhruv: 'start next batch here'.
+  C8 decision (asked): scanned mark schemes get NO mark scheme, like physics Nov 2002 (keys / totals read by eye).

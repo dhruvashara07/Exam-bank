@@ -20,6 +20,11 @@ import subjects
 
 SCAN_QMARKS = {'2002ON_05': {1: 15, 2: 15, 3: 15, 4: 15}}    # 'TOTAL 15' under each question of the scanned mark scheme
 SCAN_TOTALS = {'2002ON_05': 60}    # 'MAXIMUM MARK : 60' on the scanned cover of the Nov 2002 practical mark scheme
+# (C8) chemistry scans, read by eye: the covers' MAXIMUM MARK and the Nov 2003 MCQ key (keys carry the syllabus: physics'
+# bare keys never apply to chemistry)
+SCAN_TOTALS.update({'0620_2002ON_02': 80, '0620_2002ON_03': 80, '0620_2002ON_05': 40, '0620_2002ON_06': 60,
+                    '0620_2003ON_01': 40, '0620_2003ON_02': 80, '0620_2003ON_03': 80, '0620_2003ON_05': 40, '0620_2003ON_06': 60})
+SCAN_KEYS = {'0620_2003ON_01': 'ADBCBDACBBBDADDBCCCCDACABBBADDDBACBACABB'}
 import paths
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
@@ -207,9 +212,13 @@ def process(qp_path):
             meta['total_marks'], meta['total_marks_source'] = MS_TOTAL_SLIPS[f'{syl}_{year}{session}_{pv}'], 'standard (MS cover slip)'
         elif mm:
             meta['total_marks'], meta['total_marks_source'] = int(mm.group(1)), 'mark scheme'
-        elif f'{year}{session}_{pv}' in SCAN_TOTALS:    # mark scheme cover is a picture: read by eye
+        elif f'{syl}_{year}{session}_{pv}' in SCAN_TOTALS:
+            meta['total_marks'], meta['total_marks_source'] = SCAN_TOTALS[f'{syl}_{year}{session}_{pv}'], 'mark scheme (scan)'
+        elif f'{year}{session}_{pv}' in SCAN_TOTALS and not subjects.is_chem(syl):    # mark scheme cover is a picture: read by eye
             meta['total_marks'], meta['total_marks_source'] = SCAN_TOTALS[f'{year}{session}_{pv}'], 'mark scheme (scan)'
     key = mcq_key(msdoc) if (msdoc and meta['is_mcq']) else {}
+    if meta['is_mcq'] and not key and f'{syl}_{year}{session}_{pv}' in SCAN_KEYS:   # (C8) key read by eye from the scan
+        key = {i + 1: c for i, c in enumerate(SCAN_KEYS[f'{syl}_{year}{session}_{pv}'])}
     ms_rows = structured_rows(msdoc, meta['paper_type'] == 'practical_test' and pv[0] == '0') if (msdoc and not meta['is_mcq']) else []
     ms_qtotals = [int(x) for x in re.findall(r'\[\s*Total:?\s*(\d+)\s*\]', ' '.join(pg.get_text() for pg in msdoc[1:]), re.I)] \
         if (msdoc and pv[0] == '0' and meta['paper_type'] == 'practical_test') else []
@@ -439,7 +448,7 @@ def process(qp_path):
                 elif any(r['path'][0] == q['number'] for r in ms_rows):      # else the '[1]' per point, summed
                     q['marks'] = sum(int(m_.group(1)) for r in ms_rows if r['path'][0] == q['number']
                                      for c in r['marks_codes'] for m_ in [re.fullmatch(r'\[?(\d{1,2})\]?', str(c))] if m_)
-                elif q['number'] in SCAN_QMARKS.get(f'{year}{session}_{pv}', {}):
+                elif q['number'] in (SCAN_QMARKS.get(f'{year}{session}_{pv}', {}) if not subjects.is_chem(syl) else {}):
                     q['marks'] = SCAN_QMARKS[f'{year}{session}_{pv}'][q['number']]
             with_ms = {str(q['number'])} if q.get('mark_scheme') else set()
             def collect(n):
