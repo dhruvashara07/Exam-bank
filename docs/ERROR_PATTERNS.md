@@ -1739,3 +1739,31 @@ and '(1)' points. Only 3 MS pictures in the whole batch (all spec'd).
     text) - the Releases copy of 2015 ON qp_61 was that scan (why 2015 ON 61 never built). -> clean.strip_text_stamp
     (chemistry): an exact 'PMT' span above y 20, right of x 540, on 60 % of the pages (all of a 1-2 page file) is removed.
     No PDF already stored had the stamp. papers.gceguide.cc redirects to a gambling site: never use it.
+
+## Chemistry C7 (2005-ON .. 2008-ON, 35 papers, 2026-12-07)
+457. Old 2005-2008 layouts, fixed as classes (all gated to chemistry < 2009; C8 2002-2004 gets them too):
+    - practical papers 5/6: the tests table prints its letters at x 111-120 and romans at x 130-140 INSIDE the 'tests'
+      column -> question 2 (and 2006 MJ / 2008 ON paper 6 q5) had NO parts, every MS row 'no matching part', Marks empty.
+      -> layout.label_tokens (_chem_old_tests): letters at x 105-125 (wide: boundaries takes only the next letter, so the
+      repeated '(c)' beside '(iii)' of 2006 ON 05 is ignored) and romans at x 125-145.
+    - romans right under the question number, no letter ('2 ... (i) ... (vi)', 2006 ON 03 q1/q2, 2007 MJ 03 q3): QP parts
+      2(i)-2(vi) (extract.boundaries 'qrom', at least two of them - a lone '(i)' before the letters is no list) and MS rows
+      (ms.structured_rows_columns: romans and '(v)' in the letter column under the number).
+    - 2005 ON 03 MS: 'Question 1' heading lines and '(a)(i)' printed as ONE word -> no row was found ('no table (scan?)' on
+      all 7 questions). -> the heading gives the question number (row starts at its first label), '(a)(i)' = letter + roman,
+      the heading line is dropped.
+    - '[Sub total = 18]', 'sub total [22]', '[Total for paper: 40]', 'Total for paper = 60' stayed in the Answer cell
+      ('[Sub' / 'sub' left after the 'total' rule) -> a line that is only such a total is dropped (pre-2009 chemistry).
+    - 'tests on solution K' / 'Tests on solid V' headings (NOT bold before 2009) were glued under the previous part's mark
+      -> 452 (_chem_trailing_heads / _merge_headings) takes them by their words too: on top of the next part.
+    - ruled tables that FIT the Answer column (2008 ON 31/32 6(a)(i) metals x nitrates with grey cells, 2008 MJ 31 2(a)):
+      the round-25 'far-right note' gap closing pulled every cell after a wide gap 70 pt left (R / NR under the wrong metal),
+      the reflow (440) and the 'old column-rule stub' rule dropped the rules -> no gap closing across a column rule, no
+      reflow inside the table's height, every rule / shaded cell of the table kept.
+    - 2005 ON ms_03 draws '⇌' with code 'º' of a one-glyph subset ('ordmasculine'): glyph_remap compared it with '←' only
+      -> '⇌' is a candidate (chemistry < 2009).
+    - Cambridge MS label slips -> ms_map.json: 2008 MJ 32 q2 (MS (ii)-(iv) under (a) = paper (b)(ii)-(iv), (b)(i) unlabelled),
+      2008 MJ 06 q6 (second '(a)' = (b)), 2007 ON 06 q5 (MS (a)(i)/(a)(ii) = paper (a) / (b)(ii)).
+    KNOWN (budget rule, 2 questions, no data lost): question-side crops ending 2-4 pt above the drawing's bottom (2006 MJ 02
+    q1(f)(ii) matching-exercise box bottoms, 2006 ON 02 q5(e) flask base); 2006 MJ 05 q1 'Experiment 5' block (own [3])
+    shown inside the 1(e) row.

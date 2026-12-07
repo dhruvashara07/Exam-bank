@@ -5,7 +5,7 @@ for example question 4's stem, 4(a)'s stem, or 4(a)(ii). Printing the segments o
 question (or of a chosen part plus its parent stems) in order reproduces the original
 layout, answer space included.
 """
-import math, os, re
+import collections, math, os, re
 import subjects
 import pymupdf as fitz
 from layout import _maths_page, page_bounds, visible_lines, ink_boxes, label_tokens, ROMAN, LETTERS, CONTENT_X0, CONTENT_X1, row_ink, ink_extent, ZOOM, tight_ink, grow_to_ink
@@ -145,6 +145,9 @@ def boundaries(doc):
     """Walk pages in order and accept labels that continue the numbering sequence."""
     out, q, letter, roman = [], 0, None, None
     maths, pq, bhead = maths_doc(doc), None, False
+    m_ = re.search(r'/(\d{4})-[A-Z]{2}/qp_0?(\d)', (doc.name or '').replace('\\', '/'))
+    old_rom = chem_doc(doc) and bool(m_) and int(m_.group(1)) < 2009 and m_.group(2) != '1'   # (C7 457) romans right under
+    #   the question number, no letter ('2 ... (i) ... (vi)', 2006 ON 03 q1/q2): parts 2(i)-2(vi)
     for pno in range(1, len(doc)):
         page = doc[pno]
         if skipped_page(page):
@@ -174,10 +177,16 @@ def boundaries(doc):
             elif t['kind'] == 'l' and q and t['val'] == (LETTERS[LETTERS.index(letter) + 1] if letter else 'a'):
                 letter, roman = t['val'], None
                 out.append({'page': pno, 'y': t['y0'], 'path': (q, letter)})
+            elif t['kind'] == 'r' and old_rom and q and not letter and t['val'] == (ROMAN[ROMAN.index(roman) + 1] if roman else 'i'):
+                roman = t['val']
+                out.append({'page': pno, 'y': t['y0'], 'path': (q, roman), 'qrom': True})
             elif t['kind'] == 'r' and letter and t['val'] == (ROMAN[ROMAN.index(roman) + 1] if roman else 'i'):
                 roman = t['val']
                 out.append({'page': pno, 'y': t['y0'], 'path': (q, letter, roman)})
         bhead = bool(heads) and maths and pq is None
+    if old_rom:                   # one lone '(i)' before the letters is no list of parts (2007 ON 05 q2, 2008 MJ 05 q1)
+        n_ = collections.Counter(b_['path'][0] for b_ in out if b_.get('qrom'))
+        out = [b_ for b_ in out if not (b_.get('qrom') and n_[b_['path'][0]] < 2)]
     return out
 
 

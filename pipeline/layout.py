@@ -176,6 +176,15 @@ def _chem_page(page):
     return subjects.subject(subjects.path_syl(page.parent.name or '') or '').get('chem', False)
 
 
+def _chem_old_tests(page):
+    """Chemistry practical papers 5 / 6 before 2009 (labels inside the tests table, C7 457)."""
+    if not _chem_page(page):
+        return False
+    m = re.search(r'/((?:19|20)\d\d)-[A-Z]{2}/(?:qp_)?0?([56])\b', page.parent.name or '') or \
+        re.search(r'/((?:19|20)\d\d)-[A-Z]{2}/.*?qp_0?([56])\.pdf', page.parent.name or '')
+    return bool(m) and int(m.group(1)) < 2009
+
+
 def _own_font(page, x0, y0, w):
     """A question number is set in its own (bold) font; a numbered step ('3 Investigate ...', 2010 MJ 62) is not."""
     spans = [s_ for b_ in page.get_text('dict')['blocks'] for l_ in b_.get('lines', []) for s_ in l_['spans'] if s_['text'].strip()]
@@ -228,6 +237,12 @@ def label_tokens(page, top, bottom):
             elif ROMAN_X[1] < x0 <= 110 and v in ROMAN and w.startswith('(') and _chem_page(page):
                 # chemistry 2016 MJ 31-33: romans at x 106.3 (~100 of them) were no labels - 4(c)(i)-(iv) one part
                 # (ERROR_PATTERNS 422); boundaries() takes a roman only as the next one under a letter
+                toks.append({'kind': 'r', 'val': v, 'x0': x0, 'y0': y0, 'y1': y1})
+            elif _chem_old_tests(page) and 105 <= x0 <= 125 and v in LETTERS and w.startswith('('):
+                # chemistry 2005-2008 practical (C7, 457): the tests table prints its letters at x 111-120 and romans at
+                # x 130-140 inside the 'tests' column - question 2 had no parts at all; boundaries() takes only the NEXT label
+                toks.append({'kind': 'l', 'val': v, 'x0': x0, 'y0': y0, 'y1': y1, 'wide': True})
+            elif _chem_old_tests(page) and 125 < x0 <= 145 and v in ROMAN and w.startswith('('):
                 toks.append({'kind': 'r', 'val': v, 'x0': x0, 'y0': y0, 'y1': y1})
             elif ROMAN_X[1] < x0 <= 122 and v in ROMAN and w.startswith('(') and _maths_page(page):
                 # maths 2015: romans indented under a diagram (2015 MJ 42/43 9(a)(i)-(iii) at x 112-119; M4, pattern 332)

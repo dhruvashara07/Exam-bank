@@ -528,7 +528,10 @@ def glyph_remap(page, font, ch, bbox, size):
             '/usr/share/fonts/truetype/liberation/LiberationSerif-Italic.ttf', '/usr/share/fonts/truetype/liberation/LiberationSans-Italic.ttf')
             if __import__('os').path.exists(f_)]
         best, bd, d_self = ch, None, None
-        for c, F_ in [(ch, f_) for f_ in fonts_ch] + [(c_, F) for c_ in _CANDS]:
+        cands_ = _CANDS
+        if CHEM[0] and re.search(r'/(?:200[0-8])-', page.parent.name or ''):
+            cands_ = _CANDS + '⇌'       # (C7 457) 2005 ON ms_03: the 'º' glyph draws an equilibrium arrow, read as '←'
+        for c, F_ in [(ch, f_) for f_ in fonts_ch] + [(c_, F) for c_ in cands_]:
             ref = Image.new('L', (120, 120), 255); ImageDraw.Draw(ref).text((10, 0), c, font=F_, fill=0)
             b2 = ImageChops.invert(ref).getbbox()
             if not b2:

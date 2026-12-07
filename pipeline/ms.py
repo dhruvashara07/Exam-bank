@@ -700,6 +700,7 @@ def structured_rows_columns(doc):
     rows, current, cur = [], None, [0, None, None]
     MATHS, mr, qoff = _maths(doc), None, 0
     CHEM_ = subjects.is_chem(subjects.path_syl(doc.name) or "")   # chemistry-only label rules (427)
+    old09_ = int((re.search(r'/((?:19|20)\d\d)-', doc.name or '') or [0, '9999'])[1]) < 2009
     doc_mr = None
     if MATHS:
         import collections as _c
@@ -732,6 +733,18 @@ def structured_rows_columns(doc):
                 continue
             m = re.fullmatch(r'(\d{1,2})\(([a-p])\)[–-]\(([a-p])\)', w)         # '4(a)–(g)'
             m2 = re.fullmatch(r'\(([a-p])\)[–-]?\(([a-p])\)', w)                # '(h)(l)' = (h) to (l)
+            m3 = re.fullmatch(r'\(([a-p])\)\(((?:i|ii|iii|iv|v|vi|vii|viii))\)', w) if CHEM_ and pre09_l else None
+            if CHEM_ and pre09_l and w == 'Question' and x0 <= OLD_L[1]:
+                # chemistry 2005 ON 03 (C7, 457): 'Question 1' heading lines, labels '(a)(i)' as one word
+                nq = [v for v in words if abs(v[1] - y0) < 3 and x1 < v[0] < x1 + 60 and re.fullmatch(r'\d{1,2}', v[4])]
+                if nq:            # the row starts at the first label under the heading (the heading line is dropped)
+                    lab = [v[1] for v in words if 0 < v[1] - y0 < 45 and OLD_L[0] <= v[0] <= OLD_L[1] and v[4].startswith('(')]
+                    toks.append((min(lab) if lab else y0, 'q', int(nq[0][4])))
+                continue
+            if m3 and OLD_L[0] <= x0 <= OLD_L[1]:
+                toks.append((y0, 'l', m3.group(1)))
+                toks.append((y0 + 0.01, 'r', m3.group(2)))
+                continue
             if OLD_Q[0] <= x0 <= OLD_Q[1] and re.fullmatch(r'\d{1,2}\.?', w):
                 toks.append((y0, 'q', int(w.rstrip('.'))))   # 2011 MJ 52/61 print '1.' for the question number
             elif OLD_Q[0] <= x0 <= OLD_L[1] and m:
@@ -745,7 +758,7 @@ def structured_rows_columns(doc):
                 toks.append((y0, 'l', (m2.group(1), m2.group(2))))
             elif 44 <= x0 <= (pre09_l if pre09_l and w[1:-1] not in ROMANS else OLD_L[1]) and re.fullmatch(r'\([a-p]\)', w):
                 toks.append((y0, 'l', w[1:-1]))
-            elif OLD_L[0] <= x0 <= OLD_L[1] and re.fullmatch(r'\((?:ii|iii|iv|vi|vii)\)', w):
+            elif OLD_L[0] <= x0 <= OLD_L[1] and (re.fullmatch(r'\((?:ii|iii|iv|vi|vii)\)', w) or (CHEM_ and old09_ and w == '(v)')):
                 toks.append((y0, 'r', w[1:-1]))                          # a roman part printed in the letter column
             elif OLD_R[0] <= x0 <= OLD_R[1] and re.fullmatch(r'\([ivx]+\)', w):
                 toks.append((y0, 'r', w[1:-1]))
@@ -780,6 +793,8 @@ def structured_rows_columns(doc):
                     not (cur[1] and (cur[1] == chr(ord(val) - 1) or (lastrng and lastrng[-1] >= chr(ord(val) - 1)))):
                 if val in ROMANS and cur[1]:                 # '(i)' in the letter column: a roman part
                     cur = [cur[0], cur[1], val]
+                elif val in ROMANS and CHEM_ and old09_ and (val == 'i' or cur[2]):
+                    cur = [cur[0], None, val]                # (C7 457) '2 (i) ... (vi)': romans under the number
                 elif val in ROMANS:
                     continue
                 else:
@@ -794,6 +809,8 @@ def structured_rows_columns(doc):
                 lastrng = rng or lastrng
             elif kind == 'r' and cur[1]:
                 cur = [cur[0], cur[1], val]
+            elif kind == 'r' and CHEM_ and cur[0] and not cur[1] and old09_:
+                cur = [cur[0], None, val]          # (C7 457) romans right under the question number: 3(i), 3(ii)
             else:
                 continue
             path = tuple(x for x in cur if x is not None)

@@ -447,7 +447,7 @@ def _mnorm(t):
         toks = toks[1:]
     return re.sub(r'\s+', ' ', ' '.join(toks)).strip()
 
-def _merge_headings(out, L, M):
+def _merge_headings(out, L, M, pre09=False):
     """A heading without a mark ('trace:', 'Table:', 'Graph:') printed as a row of its own, above the row of the same
     part (Cambridge prints '4  trace:' and '(a) normal at 90°' on two rows): it goes on top of that row - never a row
     with an empty Marks cell (Dhruv, round 26, MS_TABLE_RULES 20)."""
@@ -460,7 +460,8 @@ def _merge_headings(out, L, M):
         labs = [t for t in v['text'] if t['x'] <= L]
         n_labs = [t for t in n_['text'] if t['x'] <= L]
         txt = ' '.join(t['t'] for t in sorted(ans, key=lambda t: t['x']))
-        chead_ = MP.CHEM and ans and not labs and not marks and n_labs and len(ans) <= 6 and all(t.get('b') for t in ans) \
+        chead_ = MP.CHEM and ans and not labs and not marks and n_labs and len(ans) <= 6 and (all(t.get('b') for t in ans) or (pre09 and re.fullmatch(
+            r'(?i)tests? on (?:the )?(?:solution|solid|residue|filtrate|mixture|liquid)(?: [A-Z])?', txt.strip()))) \
             and len({round(t['y']) for t in ans}) == 1    # (Dhruv r61, 2009 ON 05 q2) 'tests on solution K': heading of the next part
         if chead_:
             labs = n_labs
@@ -578,7 +579,7 @@ def _chem_ruled(units):
 
 
 
-def _chem_trailing_heads(rows, L, M):
+def _chem_trailing_heads(rows, L, M, pre09=False):
     """(Dhruv r61, 2009 ON 05 q2) A bold heading line printed under a part's mark ('tests on solution L' after 2(c)(iii) [1])
     heads the NEXT part: it leaves the row as a row of its own (no label, no mark) and _merge_headings puts it on top of
     the next row."""
@@ -587,7 +588,10 @@ def _chem_trailing_heads(rows, L, M):
         mk = [t for t in v['text'] if t['x'] >= M]
         last = max((t['y'] for t in mk), default=None)
         tail = [t for t in v['text'] if last is not None and t['y'] > last + 1 and L < t['x'] < M]
-        if not (tail and i + 1 < len(rows) and len(tail) <= 6 and all(t.get('b') for t in tail)
+        head_ = all(t.get('b') for t in tail) or (pre09 and re.fullmatch(   # (C7 457) 2005-2008: not bold
+            r'(?i)tests? on (?:the )?(?:solution|solid|residue|filtrate|mixture|liquid)(?: [A-Z])?',
+            ' '.join(t['t'] for t in sorted(tail, key=lambda t: t['x'])).strip()))
+        if not (tail and i + 1 < len(rows) and len(tail) <= 6 and head_
                 and len({round(t['y']) for t in tail}) == 1 and not v.get('figs') and not v.get('glyphs')
                 and all(t['y'] <= last + 1 or t in tail for t in v['text'])):
             out.append(v); continue
@@ -844,6 +848,10 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                     gap_ = b_['x'] - (a_['x'] + a_['w'])
                     if gap_ <= 40 or a_['x'] < 0.12 * u['w']:
                         continue
+                    if MP.CHEM and int(q['id'].split('_')[1][:4]) < 2009 and any(
+                            (bv_ := MP._bbox(l['d'])) and bv_[2] - bv_[0] < 1.6 and bv_[3] - bv_[1] > 8
+                            and a_['x'] + a_['w'] <= bv_[0] <= b_['x'] and bv_[1] - 2 <= b_['y'] <= bv_[3] + 10 for l in u['lines']):
+                        continue                  # (C7 457) cells of a ruled table: a column rule between them, no note
                     d_ = gap_ - 8.0; x0_ = b_['x'] - 0.5; ly_ = b_['y']
                     for t in u['text']:
                         if t['x'] >= x0_ and ly_ - 8 <= t['y'] <= ly_ + 4 and not in_marks(t, u) and not part_total(t, u):
@@ -927,6 +935,14 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                 for o in ws:
                     if abs(o['y'] - t['y']) < 2.5 and o['x'] > t['x'] and re.fullmatch(r'[\d\]\[:]+' if not MP.CHEM else r'[\d\]\[:=]+', o['t']):
                         drop.add(id(o))
+        if pre09 and MP.CHEM:          # (C7 457) 2005-2008 practical / theory: '[Sub total = 18]', 'sub total [22]',
+            for y_ in {round(t['y']) for t in ws}:       # '[Total for paper: 40]', 'Total for paper = 60' on a line of their own
+                line_ = [t for t in ws if abs(t['y'] - y_) < 2.5]
+                txt_ = ' '.join(t['t'] for t in sorted(line_, key=lambda t: t['x']))
+                if line_ and (re.fullmatch(r'\[?\s*(?:sub\s*)?total(?:\s+for\s+paper)?\s*[:=]?\s*\[?\s*\d{0,3}\s*\]?\s*\]?', txt_, re.I)
+                              and re.search(r'sub|paper', txt_, re.I) or re.fullmatch(r'\[?\s*\d{1,2}(?:\s*\+\s*\d{1,2}){2,}\s*=\s*\d{0,3}\s*\]?', txt_)):
+                    #   (also the paper's sum '[6+6+9+9+11+13+11+15 = 80]' under the last question, 2006 ON 03 q8)
+                    drop |= {id(t) for t in line_}
         ws = [t for t in ws if id(t) not in drop and not part_total(t, u) and not (pre09 and side_note(t, u))]
         if pre09:
             ws = [t for t in ws if not (t['t'] == qn + '.' and t['x'] < 0.1 * u['w'])]
@@ -935,6 +951,9 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                 line_ = [t for t in ws if abs(t['y'] - y_) < 2.5]
                 if line_ and all(t['t'] in HEAD for t in line_):
                     ws = [t for t in ws if t not in line_]   # '1.' heading of a practical question
+                elif MP.CHEM and len(line_) == 2 and sorted(t['t'] for t in line_)[1] == 'Question' and \
+                        sorted(t['t'] for t in line_)[0].isdigit():
+                    ws = [t for t in ws if t not in line_]   # 'Question 2' heading (2005 ON 03, C7 457)
         if not ws:
             continue
         ws = [t for t in ws if t['t'].strip()]          # pieces blanked by the merges above
@@ -966,13 +985,18 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                           and (not t['t'].isdigit() or t['t'] == qn))   # an answer '92' is not a label (2013 MJ 23 q12)
         plain = [t for lw in lines.values() for t in lw if not cand(t) and not in_marks(t, u)]
         indent = min([t['x'] for t in plain] + [u['w']])
+        first_lw_ = next(iter(lines.values()), None) if (MP.CHEM and int(q['id'].split('_')[1][:4]) < 2009) else None
         def lead_labels(lw):                          # 'n', '(a)', '(i)' at the start of a line: bold, or left of the answer text
             out_ = []                                 # (2013 MJ 51: labels printed in a plain font)
+            indent_ = indent
+            if lw is first_lw_ and lw and cand(lw[0]) and not (lw[0].get('b') or lw[0]['x'] + lw[0]['w'] <= indent + 1):
+                indent_ = max(indent, max(t['x'] + t['w'] for t in lw if cand(t)) + 1)                      # (C7 457) the unit's own label on its first line, even when a line below
+            #                                           starts further left ('Experiments 4 and 5' under '(iii)', 2006 ON 05 q1)
             for t in lw:
                 if MP.CHEM and re.fullmatch(r'\d{1,2}', t['t']) and any(o is not t and o.get('s', 11) < 9 and re.fullmatch(r'st|nd|rd|th', o['t'])
                                                                     and -1 <= o['x'] - (t['x'] + t['w']) <= 2 for o in lw):
                     break                             # chemistry: '3rd box down ticked' - an ordinal, not the label 3 (C6)
-                if cand(t) and (t.get('b') or t['x'] + t['w'] <= indent + 1 or (out_ == [] and t['x'] < indent - 8 and COMBO_RE.match(t['t']))):
+                if cand(t) and (t.get('b') or t['x'] + t['w'] <= indent_ + 1 or (out_ == [] and t['x'] < indent_ - 8 and COMBO_RE.match(t['t']))):
                     out_.append(t)
                 else:
                     break
@@ -1160,12 +1184,17 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                 first_sh = max(0.0, (min(xf_) if xf_ else ax0) - ax0)
             gaps_ = []; prev_ly = None                 # pre-2013 double-spaced lines inside one row: closed up (round 25)
             carry_ = []; newpos_ = {}; consumed_ = set()
+            ruled_ = False
             tk_ = 1.0                                 # chemistry: a ruled table in this segment is never wrapped - scaled to fit (r60,
             if MP.CHEM:                               # 2015 FM 32 2(b): its rows drifted one line below the cells)
                 sy0_ = min(t['y'] for lw_ in sg['lines'] for t in lw_) - 12; sy1_ = max(t['y'] for lw_ in sg['lines'] for t in lw_) + 6
                 vb_ = [MP._bbox(l['d']) for l in u['lines']]
                 vb_ = [b_ for b_ in vb_ if b_ and b_[2] - b_[0] < 1.6 and b_[3] - b_[1] > 8 and b_[1] < sy1_ and b_[3] > sy0_
                        and b_[0] < u['w'] - 3]
+                ruled_ = (min(b_[1] for b_ in vb_) - 2, max(b_[3] for b_ in vb_) + 2) if len({round(b_[0]) for b_ in vb_}) >= 3 \
+                    and int(q['id'].split('_')[1][:4]) < 2009 else False
+                #   (C7 457, 2008 ON 31/32 6(a)(i)): a ruled table that FITS is not re-flowed either - cells keep their
+                #   columns, its rules are no underlines (the R / NR cells moved under other metals)
                 if len({round(b_[0]) for b_ in vb_}) >= 3:
                     tw_ = max(b_[2] for b_ in vb_) - ax0
                     if tw_ > A - 6:
@@ -1235,7 +1264,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                         n = dict(t); x = x + dx
                         if start is None:
                             start = x
-                        if x + t['w'] > L + 5 + A and x > start + 1 and tk_ == 1.0:
+                        if x + t['w'] > L + 5 + A and x > start + 1 and tk_ == 1.0 and not (ruled_ and ruled_[0] <= ly <= ruled_[1]):
                             if _cont(lw, nxt_):
                                 b0_ = x
                                 carry_ = [(c_[0], c_[1] + dx - b0_, c_[2]) for c_ in nat_[k3_:]]
@@ -1327,6 +1356,10 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                         continue
                 elif not mine(bb[1], bb[3]):
                     continue
+                if ruled_ and ruled_[0] - 1 <= bb[1] and bb[3] <= ruled_[1] + 1 and mine(bb[1], bb[3]):
+                    v['lines'].append({**l, 'd': _map_path(l['d'], lambda x, sh_=seg_sh: L + 5 + tk_ * (x - ax0) - sh_,
+                                                           lambda y: y - top + ysh(y))})
+                    continue                          # (C7 457) the rules / shaded cells of a ruled table: all of them
                 if pre09 and code_xs and bb[0] > (mk_x - 0.03) * u['w'] and bb[3] - bb[1] < 2 and bb[2] - bb[0] < 40:
                     continue                          # the underline that ends a part (its total is dropped too)
                 if pre09 and code_xs and bb[0] > (code_med + 0.03) * u['w']:
@@ -1338,7 +1371,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                     continue                          # the stubs of old column rules cut at a page end
                 if any(b_[0] - 1 <= bb[0] and bb[2] <= b_[2] + 1 and b_[1] - 1 <= bb[1] and bb[3] <= b_[3] + 1 for b_ in braces):
                     continue                          # a piece of a brace: ours is drawn instead (below)
-                if MP.CHEM and bb[3] - bb[1] < 2 and bb[2] - bb[0] < 0.6 * u['w']:
+                if MP.CHEM and not (ruled_ and ruled_[0] <= bb[1] <= ruled_[1]) and bb[3] - bb[1] < 2 and bb[2] - bb[0] < 0.6 * u['w']:
                     und_ = [t for lw_ in sg['lines'] for t in lw_ if id(t) in newpos_ and 0 <= bb[1] - t['y'] <= 5
                             and t['x'] < bb[2] - 0.5 and bb[0] < t['x'] + t['w'] - 0.5]
                     if und_:                          # an underline under words that moved (reflow): redrawn under them (C5 r60)
@@ -2657,9 +2690,11 @@ def build(q, store):
             _chem_old_qp_marks(out, q, first['new_edges'][1])
         old_ = int(q['id'].split('_')[1][:4]) < 2013          # round-26 fixes: old papers only (final years never move)
         if old_ and MP.CHEM:
-            out = _chem_trailing_heads(out, first['new_edges'][0], first['new_edges'][1])
+            out = _chem_trailing_heads(out, first['new_edges'][0], first['new_edges'][1],
+                                       pre09=int(q['id'].split('_')[1][:4]) < 2009)
         if old_:
-            out = _merge_headings(out, first['new_edges'][0], first['new_edges'][1])
+            out = _merge_headings(out, first['new_edges'][0], first['new_edges'][1],
+                                  pre09=MP.CHEM and int(q['id'].split('_')[1][:4]) < 2009)
         modes = {'old': len(out)}
         hdr = _header_unit({'src': units[0]['src'], 'text': []}, first)
         total_row = _own_total(q['marks'], first, out) if q.get('marks') else None
