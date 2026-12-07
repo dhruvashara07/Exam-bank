@@ -30,7 +30,12 @@
   ],
   "claude1": [],
   "claude2": [],
-  "review": [],
+  "review": [
+   {
+    "start": "2026-12-07T09:41:06+00:00",
+    "end": null
+   }
+  ],
   "fix": []
  },
  "github_runs": [
@@ -63,8 +68,10 @@
   }
  ],
  "counts": {
-  "papers": 34,
-  "flags": 133
+  "papers": 35,
+  "flags": 0,
+  "questions": 37,
+  "round_items": 18
  },
  "errors": [
   {
@@ -177,6 +184,14 @@
   {
    "at": "2026-12-07T09:40:42+00:00",
    "task": "phase C7 claude"
+  },
+  {
+   "at": "2026-12-07T09:41:06+00:00",
+   "task": "phase C7 review"
+  },
+  {
+   "at": "2026-12-07T09:42:41+00:00",
+   "task": "count C7 papers=35"
   }
  ]
 }

@@ -143,7 +143,20 @@ Read this first in every session. Update it before ending a session.
   2015 ON qp_61 in Releases is an image-only FPDF scan (why 61 never built); a genuine PMT copy is verified (in Dhruv's
   Downloads + /tmp). Dhruv: replace -> stored (old scan byte-identical in his Downloads), 2015-ON rebuilt (only p61 changed),
   all 6 questions viewed -> 2015 ON 61 APPROVED. 2007 ON 06 joined C7 (35 papers). No owed uploads left.
-  NEXT chemistry: C7 - resolve the 133 reasons as classes (reasons.py classes / sheets), fixes, pass 2 (dispatch
+  2026-12-07 C7 (2005-ON .. 2008-ON, 35 papers): pass 1 re-run with 2007 ON 06 (138 reasons) -> ONE class 457 (old 2005-2008
+  layouts, all gated chemistry < 2009): practical tests-table labels inside the table, romans under the question number,
+  2005 ON 03 'Question N' MS (was unread), sub/grand/paper total lines, fitting ruled MS tables (2008 ON 31/32 R/NR grid),
+  unruled table columns, stem-row marks, physics MS_RELABEL leaking into chemistry (2006 ON 06 q4), MS slips in ms_map
+  (2006 ON 05 q2, 2007 ON 06 q5, 2008 MJ 06 q6, 2008 MJ 32 q2), '⇌' glyph. GitHub pass 2 (47786601195) + run 3
+  (47789751789) with approved 2005-MJ (changes: structure D restored in 02 q1, stray 'Sub' gone, 03 q2/q4 columns; approval
+  kept - shown in the round); 2006 ON 03 rebuilt locally after a one-mark-each fix (80/80). Reasons: 0 open (72 passed,
+  72 verified, 2 fixed, 3 known). Every MS sheet + figure read (claude_check, review/claude/C7_check.md). 35/35 exact marks,
+  golden 0, nothing under 0625/0607. Known (457): 2006 MJ 02 q1(f)(ii) / 2006 ON 02 q5(e) crops 2-4 pt short at the bottom;
+  2006 MJ 05 q1 'Experiment 5' block inside 1(e).
+  Round 62 (18 items: 13 fixes/approved changes, 5 calibration) on the shared page https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8.
+  NEXT chemistry: read round 62 (db feedback_r62), fix wrong items as classes, approve C7 (35) (approve.py --pending), docs,
+  push. Then C8 (2002-ON .. 2004-ON; combined MS files split first - CHEM_PLAN 6; the < 2009 rules of 457 apply).
+  (old) NEXT chemistry: C7 - resolve the 133 reasons as classes (reasons.py classes / sheets), fixes, pass 2 (dispatch
   'pass2 C7 --skip-checks'), Claude check of every page, round 62.
   (old) NEXT chemistry: read round 61 (feedback_r61), fix wrong items as classes, approve C6 (papers with a mark scheme) and
   re-approve 2012 MJ 61, 2012 MJ 51-53, 2012 ON 51, 2013 MJ 53/61-63, 2013 ON 23, 2014 MJ 23 (approve.py --pending). 2015 ON 61 owed.

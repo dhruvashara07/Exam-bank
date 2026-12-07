@@ -1,12 +1,10 @@
 # Prompt for the next chat
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: git pull,
-then every file it lists (chemistry: docs/CHEM_PLAN.md sections 6, 14, 15, 16 first), PROGRESS.md NEXT line first. Section 5
+then every file it lists (chemistry: docs/CHEM_PLAN.md sections 6, 14-17 first), PROGRESS.md NEXT line first. Section 5
 (usage budget) applies.
-Task: chemistry batch C7 (2005-ON .. 2008-ON, 35 papers): pass 1 is built and its reasons are in review/claude/C7_reasons.json
-(133 open, PROGRESS NEXT line; re-run 'SYL=0620 reasons.py pass1 C7 ...' first so 2007 ON 06 is included) - resolve them as classes, fix as classes, pass 2, Claude check of every page, round 62 on the shared page, then my answers.
-The missing files are all done and approved (PROGRESS 2026-12-07); copies are in my Desktop\chem folders.
-Ask me with options only for real decisions. Keep messages short.
-
+Task: chemistry C7 round 62 is answered on the shared page (db feedback_r62): read it, fix wrong items as classes (gated
+chemistry < 2009, ERROR_PATTERNS 457), approve C7 (35 papers; approve.py --pending), docs, push. Then start C8 (2002-ON ..
+2004-ON; combined MS files split first). Ask me with options only for real decisions. Keep messages short.
 # Maths M3b (only when Dhruv has uploaded 2019 MJ; separate chat, shared account)
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: git pull,
 then every file it lists, PROGRESS.md MATHS NEXT line first. Section 5 (usage budget) applies.

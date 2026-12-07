@@ -900,3 +900,13 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   staged here. PapaCambridge: 2011 ON files all zero bytes, 2015 qp_61 image-only. gceguide.cc: gambling redirect (left).
   PMT: genuine Distiller originals with a 'PMT' corner stamp -> clean.strip_text_stamp (456).
 - 2010 MJ ms_23 / ms_53 are not published anywhere: the papers are copies of 22 / 52 (already stored as stubs) - approved.
+
+## 2026-12-07 - chemistry C7 (shared account, round 62)
+- Dhruv: 'C7: re-run pass 1 with 2007 ON 06, resolve as classes, pass 2, Claude check of every page, round 62'.
+- 138 reasons were nearly all ONE cause: 2005-2008 print their own layouts (labels inside practical tests tables, romans
+  under the number, 'Question N' mark scheme, total lines, fitting ruled tables). Fixed as class 457, gated < 2009.
+- Found in the check of every sheet: physics' MS_RELABEL bare keys leaked into chemistry (2006 ON 06 q4), unruled table
+  columns squeezed, stem marks empty -> same class. Local builds add 'patch' glyphs the Action does not: official builds on
+  GitHub only (pass 2 + one run 3).
+- Slow: two local full rebuilds (~15 min each) before the first GitHub pass; one-paper fix after run 3 (double count).
+- Round 62 (18 items) published on the shared page. Approved 2005-MJ changed by the gated rules: in the round.
