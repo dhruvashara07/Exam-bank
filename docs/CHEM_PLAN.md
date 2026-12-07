@@ -219,3 +219,12 @@ points; only 3 MS pictures (spec'd). Pass 1 (11 min, 144 reasons), fixes 434-437
 axis titles / name rows / 'Experiment 1' label crops, MCQ option split), pass 2 with 2015-FM/MJ/ON (approved; structure name
 rows). ms_map.json (rows by meaning) is now read for chemistry up to 2014 too: use it for Cambridge MS label slips. Known: 2012
 ON 31 6(b) second 'insert linkage' label outside its crop. 2015 ON 61 still owed (qp_61 not uploaded).
+
+
+## 17. C7 (2005-ON .. 2008-ON, 35 papers, 2026-12-07)
+2005-2008 print their own layouts: practical tests tables with the part labels INSIDE the table (letters x 111-120,
+romans x 130-140), romans right under a question number, 2005 ON 03 MS with 'Question N' headings and '(a)(i)' as one
+word, sub-total / total-for-paper lines, fitting ruled MS tables. All fixed as ONE class (ERROR_PATTERNS 457), gated to
+chemistry < 2009 (so C8 2002-2004 gets them; approved 2005-MJ rebuilt with C7 and compared). Cambridge MS label slips in
+ms_map.json (2006 ON 05 q2, 2007 ON 06 q5, 2008 MJ 06 q6, 2008 MJ 32 q2). Local builds add 'patch' glyphs the Action does
+not: build C7 on GitHub (pass 2), use local runs only to try fixes.

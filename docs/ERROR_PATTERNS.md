@@ -1767,3 +1767,16 @@ and '(1)' points. Only 3 MS pictures in the whole batch (all spec'd).
     KNOWN (budget rule, 2 questions, no data lost): question-side crops ending 2-4 pt above the drawing's bottom (2006 MJ 02
     q1(f)(ii) matching-exercise box bottoms, 2006 ON 02 q5(e) flask base); 2006 MJ 05 q1 'Experiment 5' block (own [3])
     shown inside the 1(e) row.
+    Claude check of every C7 sheet (after pass 2) - same class 457, more members (all < 2009):
+    - a stem row ('Table of results' under the question number, '(1)' points, no '[n]') had an empty Marks cell -> it takes
+      what the paper gives the question beyond its parts (2006 ON 05 q1: 9, 2006 ON 06 q3: 2);
+    - ms.MS_RELABEL's bare keys ('2006ON_06', '2003ON_03') are PHYSICS slips and were applied to chemistry: 2006 ON 06 q4
+      lost its (c) / (d) rows -> chemistry reads only syllabus-keyed entries (run.py + ms_layout);
+    - 'GRAND TOTAL 80', '[For paper 12+10+...+13' + '= 80]' (two lines) dropped like the sub totals;
+    - unruled tables ('liquid | colour | pH', 'time/minutes | volume') lost their columns to the round-25 far-right-note gap
+      closing -> no gap closing at a column that two other lines share (left, right or centre aligned);
+    - a mapped (ms_map) row that opens with a ruled table shifted its first cell to the margin; a mapped line starting with a
+      superscript minus ('e⁻') lost it as a label connector;
+    - after a 'tests on solution K' heading leaves a row, the answer lines move back to the margin;
+    - '1 (i) ... (vi) [6]' (one printed total for six one-word answers): 1 mark each (extract).
+    Known (cosmetic, as printed): MS printed at 10 pt in 2007 MJ paper 6 stays 10 pt; a few first lines indented as printed.

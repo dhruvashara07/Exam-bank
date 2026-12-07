@@ -228,7 +228,8 @@ def process(qp_path):
                                               'segments': c['segments']})
                 comm_marks += mk
     for r in ms_rows:                  # Cambridge numbered a mark scheme differently from its paper (read by eye, Dhruv round 22)
-        fix = (MS_RELABEL.get(f'{syl}_{year}{session}_{pv}') or MS_RELABEL.get(f'{year}{session}_{pv}', {})).get(r['label'])
+        fix = (MS_RELABEL.get(f'{syl}_{year}{session}_{pv}') or (MS_RELABEL.get(f'{year}{session}_{pv}', {})
+               if not subjects.is_chem(syl) else {})).get(r['label'])   # bare keys = physics slips (C7 457)
         if fix:
             r['label'], r['path'] = fix[0], fix[1]
     if not msdoc:

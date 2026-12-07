@@ -733,8 +733,8 @@ def structured_rows_columns(doc):
                 continue
             m = re.fullmatch(r'(\d{1,2})\(([a-p])\)[–-]\(([a-p])\)', w)         # '4(a)–(g)'
             m2 = re.fullmatch(r'\(([a-p])\)[–-]?\(([a-p])\)', w)                # '(h)(l)' = (h) to (l)
-            m3 = re.fullmatch(r'\(([a-p])\)\(((?:i|ii|iii|iv|v|vi|vii|viii))\)', w) if CHEM_ and pre09_l else None
-            if CHEM_ and pre09_l and w == 'Question' and x0 <= OLD_L[1]:
+            m3 = re.fullmatch(r'\(([a-p])\)\(((?:i|ii|iii|iv|v|vi|vii|viii))\)', w) if CHEM_ and pre09_l and old09_ else None
+            if CHEM_ and pre09_l and old09_ and w == 'Question' and x0 <= OLD_L[1]:
                 # chemistry 2005 ON 03 (C7, 457): 'Question 1' heading lines, labels '(a)(i)' as one word
                 nq = [v for v in words if abs(v[1] - y0) < 3 and x1 < v[0] < x1 + 60 and re.fullmatch(r'\d{1,2}', v[4])]
                 if nq:            # the row starts at the first label under the heading (the heading line is dropped)

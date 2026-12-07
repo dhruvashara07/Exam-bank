@@ -598,7 +598,13 @@ def _chem_trailing_heads(rows, L, M, pre09=False):
         y_ = tail[0]['y']; h1 = round(last + 6.0, 2); h0 = v['h']
         fix_ = lambda ls, h: [dict(l_, d=re.sub(r'(?<=[ L M])([\d.]+) ([\d.]+)', lambda m_: m_.group(1) + ' ' + (
             f'{h:.2f}' if abs(float(m_.group(2)) - h0) < 0.01 else m_.group(2)), l_['d'])) for l_ in ls]
-        out.append(dict(v, h=h1, text=[t for t in v['text'] if t not in tail], lines=fix_(v.get('lines', []), h1)))
+        keep_ = [t for t in v['text'] if t not in tail]
+        ans_ = [t for t in keep_ if L < t['x'] < M]
+        sh_ = round(min(t['x'] for t in ans_) - (L + 5), 2) if (pre09 and ans_) else 0.0
+        if sh_ > 3 and tail and min(t['x'] for t in tail) < min(t['x'] for t in ans_) - 3:
+            #   (C7 457) the heading was the row's leftmost line: the answer lines it leaves move back to the margin
+            keep_ = [dict(t, x=round(t['x'] - sh_, 2)) if L < t['x'] < M else t for t in keep_]
+        out.append(dict(v, h=h1, text=keep_, lines=fix_(v.get('lines', []), h1)))
         out.append(dict(v, h=20.0, text=[dict(t, y=14.0) for t in tail], lines=fix_(v.get('lines', []), 20.0), cont=False))
     return out
 
@@ -698,6 +704,19 @@ def _chem_old_qp_marks(rows, q, M):
         have += pm
         w_ = round(fitz.get_text_length(str(pm), 'helv', 11.0), 2)
         vs[0]['text'].append({'t': str(pm), 'x': round(right - w_, 2), 'y': 14.0, 'w': w_, 's': 11.0, 'f': 'sans', 'b': 0})
+    qn_ = str(q.get('number') or q['id'].split('_q')[-1].lstrip('0'))
+    if int(q['id'].split('_')[1][:4]) < 2009 and q.get('marks'):
+        # (C7 457) practical 'Table of results' printed under the question number with '(1)' points and no '[n]': the
+        # stem row takes what the paper gives the question beyond its parts (2006 ON 05 q1: 9 of 22)
+        stem_ = [vs for lab, vs in groups if lab == qn_]
+        stem_m = q['marks'] - sum(p.get('marks') or 0 for k, p in parts.items() if k != qn_ and not any(
+            k2 != k and k2.startswith(k + '(') and (parts[k2].get('marks') or 0) for k2 in parts))
+        if stem_ and stem_m > 0 and have + stem_m <= q['marks'] and not any(
+                t['x'] >= M and re.fullmatch(r'\[?\d{1,2}\]?', t['t'].strip()) for v in stem_[0] for t in v['text']):
+            vs = stem_[0]
+            w_ = round(fitz.get_text_length(str(stem_m), 'helv', 11.0), 2)
+            vs[-1]['text'].append({'t': str(stem_m), 'x': round(right - w_, 2), 'y': round(vs[-1]['h'] - 6.0, 2), 'w': w_,
+                                   's': 11.0, 'f': 'sans', 'b': 0})
 
 
 def _old_rows(units, q, L=44.0, M=W - 44.0):
@@ -852,6 +871,11 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                             (bv_ := MP._bbox(l['d'])) and bv_[2] - bv_[0] < 1.6 and bv_[3] - bv_[1] > 8
                             and a_['x'] + a_['w'] <= bv_[0] <= b_['x'] and bv_[1] - 2 <= b_['y'] <= bv_[3] + 10 for l in u['lines']):
                         continue                  # (C7 457) cells of a ruled table: a column rule between them, no note
+                    if MP.CHEM and int(q['id'].split('_')[1][:4]) < 2009 and sum(
+                            1 for lw2_ in lines_ if lw2_ is not lw_ and any(abs(o['x'] - b_['x']) < 3 or abs(
+                                o['x'] + o['w'] - b_['x'] - b_['w']) < 3 or abs(o['x'] + o['w'] / 2 - b_['x'] - b_['w'] / 2) < 4
+                                for o in lw2_)) >= 2:
+                        continue                  # (C7 457) a column of an unruled table ('liquid | colour | pH', 2007 ON 05 2(a))
                     d_ = gap_ - 8.0; x0_ = b_['x'] - 0.5; ly_ = b_['y']
                     for t in u['text']:
                         if t['x'] >= x0_ and ly_ - 8 <= t['y'] <= ly_ + 4 and not in_marks(t, u) and not part_total(t, u):
@@ -935,12 +959,14 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                 for o in ws:
                     if abs(o['y'] - t['y']) < 2.5 and o['x'] > t['x'] and re.fullmatch(r'[\d\]\[:]+' if not MP.CHEM else r'[\d\]\[:=]+', o['t']):
                         drop.add(id(o))
-        if pre09 and MP.CHEM:          # (C7 457) 2005-2008 practical / theory: '[Sub total = 18]', 'sub total [22]',
-            for y_ in {round(t['y']) for t in ws}:       # '[Total for paper: 40]', 'Total for paper = 60' on a line of their own
+        if pre09 and MP.CHEM and int(q['id'].split('_')[1][:4]) < 2009:   # (C7 457) '[Sub total = 18]', 'sub total [22]',
+            for y_ in sorted({round(t['y']) for t in ws}):       # '[Total for paper: 40]', 'Total for paper = 60' on a line of their own
                 line_ = [t for t in ws if abs(t['y'] - y_) < 2.5]
                 txt_ = ' '.join(t['t'] for t in sorted(line_, key=lambda t: t['x']))
-                if line_ and (re.fullmatch(r'\[?\s*(?:sub\s*)?total(?:\s+for\s+paper)?\s*[:=]?\s*\[?\s*\d{0,3}\s*\]?\s*\]?', txt_, re.I)
-                              and re.search(r'sub|paper', txt_, re.I) or re.fullmatch(r'\[?\s*\d{1,2}(?:\s*\+\s*\d{1,2}){2,}\s*=\s*\d{0,3}\s*\]?', txt_)):
+                if line_ and (re.fullmatch(r'\[?\s*(?:sub\s*|grand\s+)?total(?:\s+for\s+paper)?\s*[:=]?\s*\[?\s*\d{0,3}\s*\]?\s*\]?', txt_, re.I)
+                              and re.search(r'sub|paper|grand', txt_, re.I)
+                              or re.fullmatch(r'\[?\s*(?:for\s+paper\s*)?\d{1,2}(?:\s*\+\s*\d{1,2}){2,}(?:\s*=\s*\d{0,3})?\s*\]?', txt_, re.I)
+                              or (re.fullmatch(r'=\s*\d{1,3}\s*\]', txt_) and any(id(o) in drop and 0 < y_ - o['y'] < 16 for o in ws))):
                     #   (also the paper's sum '[6+6+9+9+11+13+11+15 = 80]' under the last question, 2006 ON 03 q8)
                     drop |= {id(t) for t in line_}
         ws = [t for t in ws if id(t) not in drop and not part_total(t, u) and not (pre09 and side_note(t, u))]
@@ -1032,7 +1058,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
             labs = lead_labels(lw)
             if MAPQ is not None:                      # mapped question: printed labels ignored, rows start where the map says
                 body_l = [t for t in lw if t not in labs]
-                while body_l and (body_l[0]['t'] in ('&', '–', '-', 'and', 'to', ',') or re.fullmatch(r'\((?:[a-hj-p]|[ivx]{1,4})\)([–-]\((?:[a-hj-p]|[ivx]{1,4})\))?', body_l[0]['t'])) \
+                while body_l and not (MP.CHEM and body_l[0].get('s', 11) < 9 and int(q['id'].split('_')[1][:4]) < 2009) and (body_l[0]['t'] in ('&', '–', '-', 'and', 'to', ',') or re.fullmatch(r'\((?:[a-hj-p]|[ivx]{1,4})\)([–-]\((?:[a-hj-p]|[ivx]{1,4})\))?', body_l[0]['t'])) \
                         and len(body_l) > 1 and (body_l[0]['t'] not in ('and', 'to') or re.fullmatch(r'\(.*\)', body_l[1]['t'])):   # '(b) to (d)' (round 26)
                     body_l = body_l[1:]               # '& (ii) h value': the rest of a printed label
                 txt_ = norm(' '.join(t['t'] for t in body_l if t.get('s', 11) >= 9 or not re.fullmatch(r'[\d\w]{1,2}', t['t'])))   # sub/superscripts out
@@ -1161,7 +1187,8 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                     if nxt_ in qparts and nxt_ not in used:
                         state['r'] = ROM_[ROM_.index(state['r']) + 1]; label = nxt_
             relab = (MS_RELABEL.get('_'.join(q['id'].split('_')[:3])) or
-                     MS_RELABEL.get(q['id'].split('_')[1] + '_' + q['id'].split('_')[2], {})).get(label)
+                     (MS_RELABEL.get(q['id'].split('_')[1] + '_' + q['id'].split('_')[2], {}) if not MP.CHEM else {})).get(label)
+            #   (the bare keys are PHYSICS slips: chemistry 2006 ON 06 q4 took physics' '4(c)' -> '4(b)(ii)', C7 457)
             if relab:                                   # Cambridge's own numbering slip (ms.MS_RELABEL)
                 label = relab[0]
             if sg['labs']:
@@ -1195,6 +1222,8 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                     and int(q['id'].split('_')[1][:4]) < 2009 else False
                 #   (C7 457, 2008 ON 31/32 6(a)(i)): a ruled table that FITS is not re-flowed either - cells keep their
                 #   columns, its rules are no underlines (the R / NR cells moved under other metals)
+                if ruled_ and MAPQ is not None:
+                    seg_sh = first_sh = 0.0           # (C7 457) a mapped row that opens with a table keeps the cells in place
                 if len({round(b_[0]) for b_ in vb_}) >= 3:
                     tw_ = max(b_[2] for b_ in vb_) - ax0
                     if tw_ > A - 6:
