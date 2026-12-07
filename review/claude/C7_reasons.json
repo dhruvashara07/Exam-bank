@@ -82,11 +82,11 @@
 "part": "1(a)(i)",
 "blocking": false,
 "rid": "3f7a81b53a",
-"status": "fixed",
+"status": "verified",
 "note": "2005 ON 03 'Question N' MS read",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2005ON_03_q01",
@@ -95,7 +95,7 @@
 "part": "",
 "blocking": false,
 "rid": "2ff77b829e",
-"status": "fixed",
+"status": "verified",
 "note": "'Question N' MS layout read (2005 ON 03); sub-total / total-for-paper lines dropped",
 "pattern": 457,
 "from": "pass1",
@@ -108,11 +108,23 @@
 "part": "2(a)(i)",
 "blocking": false,
 "rid": "6473d883b7",
-"status": "fixed",
+"status": "verified",
 "note": "2005 ON 03 'Question N' MS read",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
+},
+{
+"qid": "0620_2005ON_03_q02",
+"check": "ms_align",
+"detail": "2(b)(i) 2(b)(ii)",
+"part": "2(b)(i)",
+"blocking": false,
+"rid": "dc78fa322e",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "0620_2005ON_03_q02",
@@ -121,7 +133,7 @@
 "part": "",
 "blocking": false,
 "rid": "76505fccc2",
-"status": "fixed",
+"status": "verified",
 "note": "'Question N' MS layout read (2005 ON 03); sub-total / total-for-paper lines dropped",
 "pattern": 457,
 "from": "pass1",
@@ -134,11 +146,11 @@
 "part": "3(a)(i)",
 "blocking": false,
 "rid": "c978ef0543",
-"status": "fixed",
+"status": "verified",
 "note": "2005 ON 03 'Question N' MS read",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2005ON_03_q03",
@@ -147,7 +159,7 @@
 "part": "",
 "blocking": false,
 "rid": "0c3e9fa05a",
-"status": "fixed",
+"status": "verified",
 "note": "'Question N' MS layout read (2005 ON 03); sub-total / total-for-paper lines dropped",
 "pattern": 457,
 "from": "pass1",
@@ -160,11 +172,11 @@
 "part": "4(a)(i)",
 "blocking": false,
 "rid": "b53505705e",
-"status": "fixed",
+"status": "verified",
 "note": "2005 ON 03 'Question N' MS read",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2005ON_03_q04",
@@ -173,7 +185,7 @@
 "part": "",
 "blocking": false,
 "rid": "48ee44e22a",
-"status": "fixed",
+"status": "verified",
 "note": "'Question N' MS layout read (2005 ON 03); sub-total / total-for-paper lines dropped",
 "pattern": 457,
 "from": "pass1",
@@ -186,11 +198,11 @@
 "part": "5(a)(i)",
 "blocking": false,
 "rid": "c615b7299a",
-"status": "fixed",
+"status": "verified",
 "note": "2005 ON 03 'Question N' MS read",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2005ON_03_q05",
@@ -199,11 +211,23 @@
 "part": "",
 "blocking": false,
 "rid": "b24f5548aa",
-"status": "fixed",
+"status": "verified",
 "note": "'Question N' MS layout read (2005 ON 03); sub-total / total-for-paper lines dropped",
 "pattern": 457,
 "from": "pass1",
 "pass2": "gone"
+},
+{
+"qid": "0620_2005ON_03_q05",
+"check": "verify",
+"detail": "5(a)(iii) ms: missing 0.0% extra 1.1%",
+"part": "5(a)(iii)",
+"blocking": false,
+"rid": "b50af08dd9",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "0620_2005ON_03_q06",
@@ -212,11 +236,11 @@
 "part": "6(a)(i)",
 "blocking": false,
 "rid": "ff855f0ecc",
-"status": "fixed",
+"status": "verified",
 "note": "2005 ON 03 'Question N' MS read",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2005ON_03_q06",
@@ -225,7 +249,7 @@
 "part": "",
 "blocking": false,
 "rid": "01471b66b2",
-"status": "fixed",
+"status": "verified",
 "note": "'Question N' MS layout read (2005 ON 03); sub-total / total-for-paper lines dropped",
 "pattern": 457,
 "from": "pass1",
@@ -238,11 +262,11 @@
 "part": "7(a)",
 "blocking": false,
 "rid": "95849c3691",
-"status": "fixed",
+"status": "verified",
 "note": "2005 ON 03 'Question N' MS read",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2005ON_03_q07",
@@ -251,7 +275,7 @@
 "part": "",
 "blocking": false,
 "rid": "fc18cf2b0b",
-"status": "fixed",
+"status": "verified",
 "note": "'Question N' MS layout read (2005 ON 03); sub-total / total-for-paper lines dropped",
 "pattern": 457,
 "from": "pass1",
@@ -281,7 +305,7 @@
 "note": "1-2% extra = stray dots / tick boxes / codes; words complete (sheets read, C7)",
 "pattern": null,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2006MJ_01_q33",
@@ -359,7 +383,7 @@
 "note": "1-2% extra = stray dots / tick boxes / codes; words complete (sheets read, C7)",
 "pattern": null,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2006MJ_02_q03",
@@ -476,7 +500,7 @@
 "note": "1-2% extra = stray dots / tick boxes / codes; words complete (sheets read, C7)",
 "pattern": null,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2006MJ_05_q02",
@@ -485,11 +509,11 @@
 "part": "2(c)(i)",
 "blocking": false,
 "rid": "6d357a9dc5",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2006MJ_05_q02",
@@ -498,11 +522,11 @@
 "part": "2(c)(ii)",
 "blocking": false,
 "rid": "ec21cc16f5",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2006MJ_05_q02",
@@ -511,11 +535,11 @@
 "part": "2(c)(iii)",
 "blocking": false,
 "rid": "1c8a912114",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2006MJ_05_q02",
@@ -524,11 +548,11 @@
 "part": "2(c)(iv)",
 "blocking": false,
 "rid": "b022c429cb",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2006MJ_05_q02",
@@ -580,7 +604,7 @@
 "note": "1-2% extra = stray dots / tick boxes / codes; words complete (sheets read, C7)",
 "pattern": null,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2006MJ_06_q05",
@@ -589,11 +613,11 @@
 "part": "5(b)(i)",
 "blocking": false,
 "rid": "462f95c975",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2006MJ_06_q05",
@@ -602,11 +626,11 @@
 "part": "5(b)(ii)",
 "blocking": false,
 "rid": "049ed867c9",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2006MJ_06_q06",
@@ -615,7 +639,7 @@
 "part": "",
 "blocking": false,
 "rid": "d41b70a71a",
-"status": "fixed",
+"status": "verified",
 "note": "practical / roman parts found in the paper (tests-table labels, romans under the number) and total lines dropped: Marks from the paper parts",
 "pattern": 457,
 "from": "pass1",
@@ -687,6 +711,42 @@
 "pass2": "present"
 },
 {
+"qid": "0620_2006ON_02_q01",
+"check": "verify",
+"detail": "1(a) ms: missing 0.0% extra 2.2%",
+"part": "1(a)",
+"blocking": false,
+"rid": "05e6e90250",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
+},
+{
+"qid": "0620_2006ON_02_q01",
+"check": "verify",
+"detail": "1(d)(iii) ms: missing 0.0% extra 1.6%",
+"part": "1(d)(iii)",
+"blocking": false,
+"rid": "7ff4fc9111",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
+},
+{
+"qid": "0620_2006ON_02_q03",
+"check": "verify",
+"detail": "3(e)(ii) ms: missing 0.0% extra 1.1%",
+"part": "3(e)(ii)",
+"blocking": false,
+"rid": "0db40bf372",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
+},
+{
 "qid": "0620_2006ON_02_q05",
 "check": "fig_cut",
 "detail": "diagram1 bottom",
@@ -706,11 +766,23 @@
 "part": "",
 "blocking": false,
 "rid": "cd2e4dd1e0",
-"status": "fixed",
+"status": "verified",
 "note": "practical / roman parts found in the paper (tests-table labels, romans under the number) and total lines dropped: Marks from the paper parts",
 "pattern": 457,
 "from": "pass1",
 "pass2": "gone"
+},
+{
+"qid": "0620_2006ON_03_q06",
+"check": "ms_table",
+"detail": "6(a): table / graph drawn as lines",
+"part": "6(a)",
+"blocking": false,
+"rid": "90eb1433da",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "0620_2006ON_03_q08",
@@ -745,7 +817,7 @@
 "part": "",
 "blocking": false,
 "rid": "656dee7282",
-"status": "fixed",
+"status": "not fixed",
 "note": "practical / roman parts found in the paper (tests-table labels, romans under the number) and total lines dropped: Marks from the paper parts",
 "pattern": 457,
 "from": "pass1",
@@ -758,11 +830,11 @@
 "part": "2(c)(i)",
 "blocking": false,
 "rid": "6c35f7c979",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2006ON_05_q02",
@@ -771,11 +843,11 @@
 "part": "2(c)(ii)",
 "blocking": false,
 "rid": "7da53ce8bd",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2006ON_05_q02",
@@ -784,11 +856,11 @@
 "part": "2(c)(iii)",
 "blocking": false,
 "rid": "6fc0072fad",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2006ON_05_q02",
@@ -797,11 +869,11 @@
 "part": "2(c)(iv)",
 "blocking": false,
 "rid": "6d927b63a5",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2006ON_05_q02",
@@ -810,11 +882,11 @@
 "part": "2(d)(ii)",
 "blocking": false,
 "rid": "6c626d3aa5",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2006ON_05_q02",
@@ -823,11 +895,11 @@
 "part": "2(d)(iii)",
 "blocking": false,
 "rid": "e20c59e538",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2006ON_05_q02",
@@ -836,7 +908,7 @@
 "part": "",
 "blocking": false,
 "rid": "cdcf468958",
-"status": "fixed",
+"status": "verified",
 "note": "'Question N' MS layout read (2005 ON 03); sub-total / total-for-paper lines dropped",
 "pattern": 457,
 "from": "pass1",
@@ -849,7 +921,7 @@
 "part": "",
 "blocking": false,
 "rid": "ebe4bfb783",
-"status": "fixed",
+"status": "not fixed",
 "note": "practical / roman parts found in the paper (tests-table labels, romans under the number) and total lines dropped: Marks from the paper parts",
 "pattern": 457,
 "from": "pass1",
@@ -875,7 +947,7 @@
 "part": "",
 "blocking": false,
 "rid": "2e984d4989",
-"status": "fixed",
+"status": "not fixed",
 "note": "practical / roman parts found in the paper (tests-table labels, romans under the number) and total lines dropped: Marks from the paper parts",
 "pattern": 457,
 "from": "pass1",
@@ -888,11 +960,11 @@
 "part": "5(a)(ii)",
 "blocking": false,
 "rid": "a45433d0af",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2007MJ_01_q05",
@@ -1031,11 +1103,11 @@
 "part": "2(e)(i)",
 "blocking": false,
 "rid": "cc8581bbce",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2007MJ_05_q02",
@@ -1044,11 +1116,11 @@
 "part": "2(e)(ii)",
 "blocking": false,
 "rid": "513ec75818",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2007MJ_05_q02",
@@ -1057,11 +1129,11 @@
 "part": "2(e)(iii)",
 "blocking": false,
 "rid": "a94282d6fb",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2007MJ_06_q06",
@@ -1075,6 +1147,18 @@
 "pattern": null,
 "from": "pass1",
 "pass2": "present"
+},
+{
+"qid": "0620_2007MJ_06_q06",
+"check": "ms_table",
+"detail": "6: table / graph drawn as lines",
+"part": "",
+"blocking": false,
+"rid": "8b2ace8bfd",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "0620_2007ON_01_q05",
@@ -1148,11 +1232,11 @@
 "part": "2(b)(i)",
 "blocking": false,
 "rid": "a2d26dc1b0",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2007ON_05_q02",
@@ -1161,11 +1245,11 @@
 "part": "2(b)(ii)",
 "blocking": false,
 "rid": "70576c79f3",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2007ON_06_q05",
@@ -1174,11 +1258,11 @@
 "part": "5(a)(i)",
 "blocking": false,
 "rid": "6db22087c5",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2007ON_06_q05",
@@ -1187,11 +1271,11 @@
 "part": "5(a)(ii)",
 "blocking": false,
 "rid": "80027374b6",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2007ON_06_q06",
@@ -1304,11 +1388,11 @@
 "part": "2(c)(i)",
 "blocking": false,
 "rid": "c145014d31",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2008MJ_05_q02",
@@ -1317,11 +1401,11 @@
 "part": "2(c)(ii)",
 "blocking": false,
 "rid": "2d3682a63f",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2008MJ_05_q02",
@@ -1330,11 +1414,11 @@
 "part": "2(c)(iii)",
 "blocking": false,
 "rid": "bce8fcaf24",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2008MJ_05_q02",
@@ -1343,11 +1427,11 @@
 "part": "2(f)(i)",
 "blocking": false,
 "rid": "868f6bade2",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2008MJ_05_q02",
@@ -1356,11 +1440,11 @@
 "part": "2(f)(ii)",
 "blocking": false,
 "rid": "64fd8bacfb",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2008MJ_05_q02",
@@ -1369,11 +1453,23 @@
 "part": "2(f)(iii)",
 "blocking": false,
 "rid": "31a992945d",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
+},
+{
+"qid": "0620_2008MJ_05_q02",
+"check": "ms_align",
+"detail": "2(f)(parent)",
+"part": "2(f)",
+"blocking": false,
+"rid": "b6ee1072e6",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "0620_2008MJ_05_q02",
@@ -1382,7 +1478,7 @@
 "part": "",
 "blocking": false,
 "rid": "cf158ffe11",
-"status": "fixed",
+"status": "verified",
 "note": "'Question N' MS layout read (2005 ON 03); sub-total / total-for-paper lines dropped",
 "pattern": 457,
 "from": "pass1",
@@ -1408,11 +1504,11 @@
 "part": "5(b)(ii)",
 "blocking": false,
 "rid": "798ada5b84",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2008MJ_06_q05",
@@ -1421,11 +1517,11 @@
 "part": "5(b)(iii)",
 "blocking": false,
 "rid": "5c7dee40b0",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2008MJ_06_q06",
@@ -1434,7 +1530,7 @@
 "part": "6(b)",
 "blocking": false,
 "rid": "4ced8fa5b6",
-"status": "fixed",
+"status": "verified",
 "note": "Cambridge MS label slips -> ms_map.json rows by meaning",
 "pattern": 457,
 "from": "pass1",
@@ -1447,11 +1543,23 @@
 "part": "",
 "blocking": false,
 "rid": "ddc0bdead3",
-"status": "fixed",
+"status": "verified",
 "note": "'Question N' MS layout read (2005 ON 03); sub-total / total-for-paper lines dropped",
 "pattern": 457,
 "from": "pass1",
 "pass2": "gone"
+},
+{
+"qid": "0620_2008MJ_31_q02",
+"check": "ms_table",
+"detail": "2(a): table / graph drawn as lines",
+"part": "2(a)",
+"blocking": false,
+"rid": "05275e7ef9",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "0620_2008MJ_31_q08",
@@ -1460,7 +1568,7 @@
 "part": "",
 "blocking": false,
 "rid": "688cbd8c9a",
-"status": "fixed",
+"status": "verified",
 "note": "'Question N' MS layout read (2005 ON 03); sub-total / total-for-paper lines dropped",
 "pattern": 457,
 "from": "pass1",
@@ -1486,11 +1594,23 @@
 "part": "2(a)(ii)",
 "blocking": false,
 "rid": "f083ea5b6d",
-"status": "fixed",
+"status": "verified",
 "note": "Cambridge MS label slips -> ms_map.json rows by meaning",
 "pattern": 457,
 "from": "pass1",
 "pass2": "gone"
+},
+{
+"qid": "0620_2008MJ_32_q02",
+"check": "ms_table",
+"detail": "2(a): table / graph drawn as lines",
+"part": "2(a)",
+"blocking": false,
+"rid": "1a752bd406",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "0620_2008MJ_32_q08",
@@ -1499,7 +1619,7 @@
 "part": "",
 "blocking": false,
 "rid": "ef3dba28df",
-"status": "fixed",
+"status": "verified",
 "note": "'Question N' MS layout read (2005 ON 03); sub-total / total-for-paper lines dropped",
 "pattern": 457,
 "from": "pass1",
@@ -1538,11 +1658,11 @@
 "part": "2(c)(i)",
 "blocking": false,
 "rid": "0afeb74de7",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2008ON_05_q02",
@@ -1551,11 +1671,11 @@
 "part": "2(c)(ii)",
 "blocking": false,
 "rid": "2bded8d01a",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2008ON_05_q02",
@@ -1564,11 +1684,11 @@
 "part": "2(c)(iii)",
 "blocking": false,
 "rid": "72a0252f3d",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2008ON_05_q02",
@@ -1577,11 +1697,11 @@
 "part": "2(c)(iv)",
 "blocking": false,
 "rid": "fb2509d0a5",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2008ON_05_q02",
@@ -1590,11 +1710,11 @@
 "part": "2(d)(i)",
 "blocking": false,
 "rid": "52424ecb1b",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2008ON_05_q02",
@@ -1603,11 +1723,11 @@
 "part": "2(d)(ii)",
 "blocking": false,
 "rid": "3d0870b3d8",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2008ON_05_q02",
@@ -1616,11 +1736,11 @@
 "part": "2(d)(iii)",
 "blocking": false,
 "rid": "54e133673e",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2008ON_05_q02",
@@ -1629,11 +1749,11 @@
 "part": "2(d)(iv)",
 "blocking": false,
 "rid": "5bafe0210c",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2008ON_05_q02",
@@ -1642,11 +1762,11 @@
 "part": "2(g)(i)",
 "blocking": false,
 "rid": "c9c1b35e2b",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2008ON_05_q02",
@@ -1655,11 +1775,11 @@
 "part": "2(g)(ii)",
 "blocking": false,
 "rid": "7a7425d5b3",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2008ON_05_q02",
@@ -1668,7 +1788,7 @@
 "part": "",
 "blocking": false,
 "rid": "afc01706a7",
-"status": "fixed",
+"status": "verified",
 "note": "'Question N' MS layout read (2005 ON 03); sub-total / total-for-paper lines dropped",
 "pattern": 457,
 "from": "pass1",
@@ -1694,11 +1814,11 @@
 "part": "5(c)(i)",
 "blocking": false,
 "rid": "a9179c67af",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2008ON_06_q05",
@@ -1707,11 +1827,11 @@
 "part": "5(c)(ii)",
 "blocking": false,
 "rid": "1ca267239f",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2008ON_06_q05",
@@ -1720,11 +1840,11 @@
 "part": "5(c)(iii)",
 "blocking": false,
 "rid": "a722c901ad",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2008ON_06_q05",
@@ -1733,11 +1853,11 @@
 "part": "5(c)(iv)",
 "blocking": false,
 "rid": "f6b06c62b3",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2008ON_06_q05",
@@ -1746,11 +1866,11 @@
 "part": "5(d)(iii)",
 "blocking": false,
 "rid": "febac49bce",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2008ON_06_q05",
@@ -1759,11 +1879,23 @@
 "part": "5(d)(iv)",
 "blocking": false,
 "rid": "2bd15f544c",
-"status": "fixed",
+"status": "verified",
 "note": "practical tests-table labels (x 111-140) are parts now; 2007 ON 06 q5 MS slip via ms_map",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
+},
+{
+"qid": "0620_2008ON_06_q05",
+"check": "ms_align",
+"detail": "5(c)(parent) 5(d)(parent)",
+"part": "5(c)",
+"blocking": false,
+"rid": "a337e0127e",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "0620_2008ON_06_q06",
@@ -1785,7 +1917,7 @@
 "part": "",
 "blocking": false,
 "rid": "e16f4f016f",
-"status": "fixed",
+"status": "verified",
 "note": "'Question N' MS layout read (2005 ON 03); sub-total / total-for-paper lines dropped",
 "pattern": 457,
 "from": "pass1",
@@ -1811,7 +1943,7 @@
 "part": "6(a)(i)",
 "blocking": false,
 "rid": "d754457861",
-"status": "fixed",
+"status": "not fixed",
 "note": "a ruled table that fits the column keeps its cells and rules (no gap closing / reflow): metals x nitrates grid with grey cells",
 "pattern": 457,
 "from": "pass1",
@@ -1837,7 +1969,7 @@
 "part": "6(a)(i)",
 "blocking": false,
 "rid": "b00448ee6e",
-"status": "fixed",
+"status": "not fixed",
 "note": "a ruled table that fits the column keeps its cells and rules (no gap closing / reflow): metals x nitrates grid with grey cells",
 "pattern": 457,
 "from": "pass1",
