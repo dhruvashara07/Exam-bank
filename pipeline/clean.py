@@ -117,6 +117,31 @@ def strip_stamp_images(path):
     return len(stamps)
 
 
+def strip_text_stamp(path):
+    """(C7) A download site's TEXT stamp: physicsandmathstutor.com writes 'PMT' (Arial Italic 11) in the top-right
+    corner of every page. A span that is exactly 'PMT', above y 20 and right of x 540, on 60 % or more of the pages
+    (every page of a 1-2 page file) is removed. Returns the number of pages changed."""
+    import pymupdf as fitz
+    doc = fitz.open(path)
+    hits = {}
+    for i, page in enumerate(doc):
+        for b in page.get_text('dict')['blocks']:
+            for l in b.get('lines', []):
+                for sp in l['spans']:
+                    r = fitz.Rect(sp['bbox'])
+                    if sp['text'].strip() == 'PMT' and r.y1 < 20 and r.x0 > 540:
+                        hits.setdefault(i, []).append(r)
+    if not hits or len(hits) < (len(doc) if len(doc) < 3 else 0.6 * len(doc)):
+        return 0
+    for i, rs in hits.items():
+        for r in rs:
+            doc[i].add_redact_annot(r, fill=False)
+        doc[i].apply_redactions(images=fitz.PDF_REDACT_IMAGE_NONE, graphics=fitz.PDF_REDACT_LINE_ART_NONE,
+                                text=fitz.PDF_REDACT_TEXT_REMOVE)
+    doc.save(path, incremental=True, encryption=fitz.PDF_ENCRYPT_KEEP)
+    return len(hits)
+
+
 def strip_examiner_rule_drawn(path):
     """2002-2004 papers: the rule of the 'For Examiner's Use' column is not a vector path (no rule for
     strip_examiner_column to find) but a thin line in the page's drawing: it would sit inside every piece. Found by
@@ -355,6 +380,8 @@ def clean(src, dst):
     pdf.save(dst)
     unrotate(dst)
     strip_stamp_images(dst)
+    if '/0620/' in src.replace('\\', '/'):
+        strip_text_stamp(dst)
     if '/qp_' in src.replace('\\', '/'):
         strip_corner_marks(dst)
         strip_examiner_rule_drawn(dst)

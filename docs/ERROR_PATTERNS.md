@@ -1734,3 +1734,8 @@ and '(1)' points. Only 3 MS pictures in the whole batch (all spec'd).
     run.cleaned (chemistry <= 2009): the cleaned copy keeps only its own paper's pages; session_papers COMBINED 2008-MJ /
     2008-ON 3 -> 31, 32; raw_store.wanted: a 31/32 selector fetches the session's two-digit paper-3 files. Local build:
     2008 MJ 31/32 and ON 31/32 80/80 each. Golden 0.
+456. (C7 downloads) PDFs from physicsandmathstutor.com carry a TEXT stamp 'PMT' (Arial Italic 11) in the top-right corner of
+    every page; PapaCambridge's 2011 ON copies were all zero bytes and its 2015 ON qp_61 an image-only FPDF rebuild (no
+    text) - the Releases copy of 2015 ON qp_61 was that scan (why 2015 ON 61 never built). -> clean.strip_text_stamp
+    (chemistry): an exact 'PMT' span above y 20, right of x 540, on 60 % of the pages (all of a 1-2 page file) is removed.
+    No PDF already stored had the stamp. papers.gceguide.cc redirects to a gambling site: never use it.
