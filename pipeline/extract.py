@@ -1898,9 +1898,10 @@ def extract(pdf_path, syllabus, year, session, pv):
             if subjects.subject(syllabus).get('chem') and int(year) < 2009 and q.get('parts') and \
                     all(not k_.get('parts') for k_ in q['parts']) and len(q['parts']) >= 3 and \
                     not any(k_.get('marks') for k_ in q['parts'][:-1]) and q['parts'][-1].get('marks') == len(q['parts']):
+                own_ = q['marks'] - sum(sum_marks(k_) for k_ in q['parts'])
                 for k_ in q['parts']:              # (C7 457) '1 (i) ... (vi) [6]' (2006 ON 03 q1): one mark each, the one
                     k_['marks'] = 1                # printed [6] closes the list of six one-word answers
-                q['marks'] = sum_marks(q)
+                q['marks'] = own_ + sum(sum_marks(k_) for k_ in q['parts'])
             if 'total_marks' in q and q['total_marks'] != q['marks']:
                 if q['id'] not in TOTAL_SLIPS:
                     q['review']['reasons'].append(f"marks found {q['marks']} but [Total: {q['total_marks']}]")

@@ -771,9 +771,9 @@
 "part": "",
 "blocking": true,
 "rid": "005302724d",
-"status": "open",
-"note": "",
-"pattern": null,
+"status": "fixed",
+"note": "one-mark-each counted the question's own marks twice (86/80) -> fixed, 2006 ON 03 rebuilt: 80/80",
+"pattern": 457,
 "from": "pass2"
 },
 {
@@ -783,9 +783,9 @@
 "part": "",
 "blocking": false,
 "rid": "88f7fa9403",
-"status": "open",
-"note": "",
-"pattern": null,
+"status": "fixed",
+"note": "question 1 = 6 (1 each for (i)-(vi)); Marks column 6",
+"pattern": 457,
 "from": "pass2"
 },
 {
@@ -1978,8 +1978,8 @@
 "part": "6(a)(i)",
 "blocking": false,
 "rid": "d754457861",
-"status": "not fixed",
-"note": "metals x nitrates grid: cells in their columns, all rules and grey cells kept (sheet read after pass 2)",
+"status": "passed",
+"note": "the check flags every ruled table; sheet after run 3: cells in their columns, all rules and grey cells as printed (fixed by 457)",
 "pattern": 457,
 "from": "pass1",
 "pass2": "present"
@@ -2004,8 +2004,8 @@
 "part": "6(a)(i)",
 "blocking": false,
 "rid": "b00448ee6e",
-"status": "not fixed",
-"note": "metals x nitrates grid: cells in their columns, all rules and grey cells kept (sheet read after pass 2)",
+"status": "passed",
+"note": "the check flags every ruled table; sheet after run 3: cells in their columns, all rules and grey cells as printed (fixed by 457)",
 "pattern": 457,
 "from": "pass1",
 "pass2": "present"
