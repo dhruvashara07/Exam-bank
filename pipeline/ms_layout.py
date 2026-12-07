@@ -479,7 +479,8 @@ def _merge_headings(out, L, M, pre09=False):
             for k in n_:
                 if k not in m_:
                     m_[k] = n_[k]
-            m_['cont'] = v.get('cont', False)
+            m_['cont'] = v.get('cont', False) if not (chead_ and pre09) else n_.get('cont', False)
+            #   (C7 r62, 2008 ON 05 2(d)(i)): a heading split off the row above kept that row's 'cont' - no line in the Q column
             out[i:i + 2] = [m_]
             continue
         i += 1
@@ -577,6 +578,86 @@ def _chem_ruled(units):
         ruled += len(xs) >= 3
     return ruled * 2 > len(units)
 
+
+
+def _chem_drop_prompt(rows, q, L, M):
+    """(Dhruv r62, 2006 ON 03 q1) '1 (i) noble gas  argon': the mark scheme repeats the paper's prompt before the answer
+    in a list of one-word answers right under the question number. The prompt words go; the answer stays."""
+    ptxt = {p.get('path'): set(re.findall(r'[a-z]+', (p.get('text') or '').lower())) for p in q.get('parts') or []}
+    for v in rows:
+        lab = next((t.get('path') or t['t'] for t in v['text'] if t['x'] <= L), None)
+        if not (lab and re.fullmatch(r'\d+\((?:i|ii|iii|iv|v|vi|vii|viii|ix|x)\)', lab) and lab in ptxt):
+            continue
+        ans = sorted((t for t in v['text'] if L < t['x'] < M), key=lambda t: t['x'])
+        if len({round(t['y']) for t in ans}) != 1:
+            continue
+        k = 0
+        while k < len(ans) - 1 and re.fullmatch(r'[a-z]+', ans[k]['t'].lower()) and ans[k]['t'].lower() in ptxt[lab]:
+            k += 1
+        if k < 2:
+            continue
+        dx = ans[k]['x'] - ans[0]['x']
+        drop = {id(t) for t in ans[:k]}
+        v['text'] = [dict(t, x=round(t['x'] - dx, 2)) if (L < t['x'] < M) else t for t in v['text'] if id(t) not in drop]
+
+
+def _chem_grid_table(rows, L, M):
+    """(Dhruv r62, 2007 MJ 02 3(c)) An unruled two- or three-column table in the Answer cell ('Fraction | Use' under a bold
+    header, every line starting at the header's columns): drawn with rules - a box, a rule between the columns, a rule
+    under the header and between the rows (a row starts where the first column has a new entry; 'NOT:' / 'ALLOW:' lines
+    stay in their row). 3 pt more space at each rule."""
+    NOTE_ = re.compile(r'(?:NOT|ALLOW|IGNORE|REJECT|ACCEPT|OR|COND)\b:?')
+    for v in rows:
+        ans = [t for t in v['text'] if L < t['x'] < M]
+        ys = sorted({round(t['y'], 1) for t in ans})
+        byy = {y: sorted([t for t in ans if abs(t['y'] - y) < 0.6], key=lambda t: t['x']) for y in ys}
+        for hi, hy in enumerate(ys):
+            hd = byy[hy]
+            if not (2 <= len(hd) <= 3 and all(t.get('b') for t in hd)):
+                continue
+            xs = [t['x'] for t in hd]
+            if min(b_['x'] - (a_['x'] + a_['w']) for a_, b_ in zip(hd, hd[1:])) < 40:
+                continue                                 # column headings stand apart ('Experiment 1' is one heading)
+            body = []
+            for y in ys[hi + 1:]:
+                lw = byy[y]
+                if all(any(abs(t['x'] - x) < 2.5 for x in xs) or any(o['x'] < t['x'] and abs(o['x'] + o['w'] - t['x']) < 40 and o in lw for o in lw)
+                       for t in lw[:1]) and any(abs(t['x'] - x) < 2.5 for t in lw for x in xs[1:] + xs[:1]) and lw[0]['x'] >= xs[0] - 2.5:
+                    body.append(y)
+                else:
+                    break
+            starts = [y for y in body if abs(byy[y][0]['x'] - xs[0]) < 2.5 and not NOTE_.match(byy[y][0]['t'])]
+            if len(body) < 3 or len(starts) < 2 or any(t['x'] < xs[0] - 2.5 for y in body for t in byy[y]):
+                continue
+            PAD = 3.0
+            shift = {}; off = 0.0
+            for y in ys:
+                if y in starts or (body and y == body[0]):
+                    off += PAD
+                shift[y] = off if y > hy else 0.0
+            tail_ = off
+            for t in v['text']:
+                k = min(ys, key=lambda y: abs(y - t['y'])) if L < t['x'] < M else None
+                if k is not None and abs(k - t['y']) < 0.6:
+                    t['y'] = round(t['y'] + shift[k], 2)
+                elif t['x'] >= M and t['y'] > hy:
+                    t['y'] = round(t['y'] + tail_, 2)
+            top_ = hy - 11.0
+            x0_ = xs[0] - 4; x1_ = min(M - 4, max(t['x'] + t['w'] for y in body for t in byy[y]) + 6)
+            ends = [hy + 4.0 + PAD / 2]
+            for y in body[1:]:
+                if y in starts:
+                    ends.append(y + shift[y] - 11.0 + 0.5)
+            bot_ = body[-1] + shift[body[-1]] + 4.5
+            T = 0.6
+            v['lines'] += [_rect(x0_, top_, x1_, top_ + T), _rect(x0_, bot_ - T, x1_, bot_), _rect(x0_, top_, x0_ + T, bot_),
+                           _rect(x1_ - T, top_, x1_, bot_)] + [_rect(x - 6, top_, x - 6 + T, bot_) for x in xs[1:]] \
+                + [_rect(x0_, e_ - T / 2, x1_, e_ + T / 2) for e_ in ends]
+            h_old = v['h']; v['h'] = round(h_old + tail_, 2)
+            v['lines'] = [(_rect(b_[0], b_[1], b_[2], v['h'], l.get('fill', FRAME)) if (b_ := MP._bbox(l['d'])) and b_[2] - b_[0] < 2
+                           and abs(b_[3] - h_old) < 0.6 else l) for l in v['lines']]
+            break
+    return rows
 
 
 def _chem_trailing_heads(rows, L, M, pre09=False):
@@ -1073,6 +1154,8 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                     print('LINE', repr(_mnorm(txt_)[:55]), '| hit', hit_)
                 if hit_ is not None:                  # (an entry for a lone superscript line may never match: skip it)
                     ent = MAPQ[hit_]
+                    if len(ent) == 3 and isinstance(ent[2], list):   # [prefix, label, [words to drop]]: a label printed
+                        body_l = [t for t in body_l if t['t'] not in ent[2]]   # inside the text ('Experiment 1(a)', C7 r62)
                     segs.append({'y0': y, 'labs': [], 'lines': [], 'forced': ent[1],
                                  'shift': max(0.0, body_l[0]['x'] - min([t['x'] for t in ws if not cand(t)] or [body_l[0]['x']]))}); map_i[0] = max(map_i[0], hit_ + 1); map_used.add(hit_)
                     if len(ent) >= 4:                 # [prefix, label, word, next label(, words to drop)]: two parts on one line
@@ -1439,10 +1522,20 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                    'k': 5.5, 's': 5.5, 'c': 5.5, 'm': 9.16, 'w': 7.94}   # Arial 11 pt widths (a wrong width stretches the label)
             cw = sum(CW_.get(c, 6.12) for c in label) if pre09 else sum(3.7 if c in '()' else 2.4 if c == 'i' else 5.5 if c in 'vx' else 6.1 for c in label)
             # (2013-2016 keep the old estimate until their layout is rebuilt: ERROR_PATTERNS 39)
+            tb_ = [b_ for l in v['lines'] if (b_ := MP._bbox(l['d']))] if ruled_ else []
+            if tb_ and min(b_[1] for b_ in tb_) < 4:     # (C7 r62, 2008 MJ 32 2(a)) a table at the top of its cell: a margin
+                d_ = round(5 - min(b_[1] for b_ in tb_), 2)
+                v['text'] = [dict(t, y=round(t['y'] + d_, 2)) for t in v['text']]
+                v['lines'] = [dict(l, d=_map_path(l['d'], lambda x: x, lambda y, d_=d_: y + d_)) for l in v['lines']]
+                for k_ in ('figs', 'images', 'glyphs'):
+                    if v.get(k_):
+                        v[k_] = [dict(f, y=round(f['y'] + d_, 2)) for f in v[k_]]
+                tb_ = [b_ for l in v['lines'] if (b_ := MP._bbox(l['d']))]
             lab = dict(tpl, t=label, b=0, s=11.0, w=round(cw, 2))
             lab['x'] = round((L - lab['w']) / 2, 2); lab['y'] = 14.0
             v['text'].append(lab)
-            bot = [t['y'] + 6 for t in v['text']] + [f['y'] + f.get('h', 0) + 4 for k_ in ('figs', 'images', 'glyphs') for f in v.get(k_) or []]
+            bot = [t['y'] + 6 for t in v['text']] + [f['y'] + f.get('h', 0) + 4 for k_ in ('figs', 'images', 'glyphs') for f in v.get(k_) or []] \
+                + [b_[3] + 4 for b_ in tb_]
             v['h'] = round(max(bot + [20.0]), 2)
             v['lines'] += [_rect(L - 0.3, 0, L + 0.3, v['h']), _rect(M - 0.3, 0, M + 0.3, v['h'])]
             v['_lab'] = label
@@ -2718,6 +2811,9 @@ def build(q, store):
             out = _chem_split_unlabelled(out, q, first['new_edges'][1])
             _chem_old_qp_marks(out, q, first['new_edges'][1])
         old_ = int(q['id'].split('_')[1][:4]) < 2013          # round-26 fixes: old papers only (final years never move)
+        if MP.CHEM and int(q['id'].split('_')[1][:4]) < 2009:
+            _chem_drop_prompt(out, q, first['new_edges'][0], first['new_edges'][1])
+            _chem_grid_table(out, first['new_edges'][0], first['new_edges'][1])
         if old_ and MP.CHEM:
             out = _chem_trailing_heads(out, first['new_edges'][0], first['new_edges'][1],
                                        pre09=int(q['id'].split('_')[1][:4]) < 2009)

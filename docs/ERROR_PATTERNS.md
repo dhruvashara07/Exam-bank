@@ -1780,3 +1780,16 @@ and '(1)' points. Only 3 MS pictures in the whole batch (all spec'd).
     - after a 'tests on solution K' heading leaves a row, the answer lines move back to the margin;
     - '1 (i) ... (vi) [6]' (one printed total for six one-word answers): 1 mark each (extract).
     Known (cosmetic, as printed): MS printed at 10 pt in 2007 MJ paper 6 stays 10 pt; a few first lines indented as printed.
+458. Round 62 (Dhruv, C7), chemistry < 2009, fixed:
+    - '1 (i) noble gas  argon': the MS repeats the paper's prompt before a one-word answer (romans right under the number)
+      -> the leading words that are the paper part's own words go; only the answer stays (ms_layout _chem_drop_prompt).
+    - 2006 ON 05 q2: 'indicator paper turned blue / red' belongs to 2(a) (3 marks in the MS) - ms_map entry for 2(b) removed.
+    - a flowchart's first question box ('Does it bend or break easily?') printed just above the chart, centred on it,
+      away from the text margin, is part of the picture (store.fit_crop; 2007 MJ 01 q27).
+    - an unruled table under a bold two/three-column header ('Fraction | Use', 2007 MJ 02 3(c)) is drawn with rules: box,
+      column rule, a rule under the header and between rows ('NOT:' / 'ALLOW:' lines stay in their row), 3 pt per rule.
+    - 2008 MJ 05 q1: 'Experiment 1(a)' / 'Experiment 2(d)' are the labels 1(a) / 1(d) (words dropped), the Table of
+      results is a second cell of 1(d) (ms_map: [prefix, label, [words to drop]]).
+    - a ruled table at the top of its cell gets a 5 pt margin; its bottom rule counts for the row height (2008 MJ 32 2(a)).
+    - a heading merged on top of the next row kept the previous row's 'continued' flag: no Q-column rule above 2(d)(i)
+      (2008 ON 05 q2) -> the merged row keeps the next row's flag.

@@ -89,6 +89,14 @@
    "fix": "gated chemistry <2009 rules in layout/extract/ms/ms_layout + ms_map",
    "found_by": "claude",
    "at": "2026-12-07T08:46:50+00:00"
+  },
+  {
+   "pattern": "458",
+   "kind": "new",
+   "what": "round 62: prompt words in one-word answers, flowchart top box, unruled table rules, labels inside 'Experiment 1(a)', table top margin, Q-column rule after a merged heading",
+   "fix": "ms_layout / store.fit_crop / ms_map, chemistry < 2009",
+   "found_by": "dhruv",
+   "at": "2026-12-07T18:11:50+00:00"
   }
  ],
  "tokens": [],
@@ -192,6 +200,14 @@
   {
    "at": "2026-12-07T09:42:41+00:00",
    "task": "count C7 papers=35"
+  },
+  {
+   "at": "2026-12-07T18:06:17+00:00",
+   "task": "round 62 read: 11 ok, 7 wrong - fixing as classes"
+  },
+  {
+   "at": "2026-12-07T18:11:50+00:00",
+   "task": "error C7 --pattern"
   }
  ]
 }

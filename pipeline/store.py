@@ -835,6 +835,7 @@ def fit_crop(pg, b, max_grow=50.0, maths=False, chem=False):
                                    and r.width < 0.9 * pg.rect.width for r in drw)
                        for c in caps)                    # never grow past the figure's caption (unless the drawing itself goes
                                                          # on beside and below it: 2021 ON 63 q1 magnified scale)
+    flow_keep = set()
     for _ in range(3):
         changed = False
         if maths and cut_edges(pg, b):                 # maths: a pasted picture crossing an edge is taken in whole (the
@@ -893,6 +894,14 @@ def fit_crop(pg, b, max_grow=50.0, maths=False, chem=False):
                 #               the crop climbed the table row by row
             half = ov > 0.15
             label_ok = (not sentence(lw, l)) if half else not bad_label(lw, l)
+            flow_ = False
+            if chem and not label_ok and not half and 0 <= b.y0 - l.y1 < 6 and l.x0 >= b.x0 and l.x1 <= b.x1 \
+                    and l.x0 > body_x0 + 60 and abs((l.x0 + l.x1) / 2 - (b.x0 + b.x1) / 2) < 0.15 * b.width \
+                    and lw and lw[-1][4].endswith('?') and re.search(r'/(?:19|20)\d\d-', '/' + (pg.parent.name or '').split('/')[-2] + '-') \
+                    and int(re.search(r'((?:19|20)\d\d)-', pg.parent.name or '2099-').group(1)) < 2009:
+                label_ok = flow_ = True   # (C7 r62, 2007 MJ 01 q27) the first question box of a flowchart, centred on the chart
+                flow_keep.add(tuple(round(v_, 1) for v_ in l))
+                #                       just above it, away from the text margin: part of the picture
             if maths and re.fullmatch(r'\d{1,2}', ' '.join(w[4] for w in lw).strip()) and l.x0 < 62:
                 label_ok = False      # maths: the question number at the margin is never in a diagram (round 29)
             lt_ = ' '.join(w[4] for w in lw)
@@ -931,7 +940,7 @@ def fit_crop(pg, b, max_grow=50.0, maths=False, chem=False):
                 len(lw) <= 9 or sum(1 for w in lw if NUM_.fullmatch(w[4])) >= 3)
             # chemistry: an axis title with its unit under a grid ('total volume of water / cm3', 2015 FM 62 q4) or a second axis
             # row '0 10 ... 50 volume of D / cm3' (2015 ON 63 q3) was cut off: > 4 words (ERROR_PATTERNS 423)
-            if near and label_ok and (len(lw) <= (7 if maths else 4) or numeric(lw) or half or axis_):   # (maths: axis titles
+            if near and label_ok and (len(lw) <= (7 if maths else 4) or numeric(lw) or half or axis_ or flow_):   # (maths: axis titles
                 #                                   'Distance on busy roads (km)' were left out, 2024 FM 62 q8, M1)
                 nb = b | l
                 if ok(nb):
@@ -1038,7 +1047,7 @@ def fit_crop(pg, b, max_grow=50.0, maths=False, chem=False):
                 b.x1 = min(b.x1, l.x0 - 0.5)
     for l in sorted(lines, key=lambda l: l.y0):
         ov = (l & b).get_area() / max(l.get_area(), 1)
-        if ov <= 0.15 or not sentence(words_of(l), l):
+        if ov <= 0.15 or not sentence(words_of(l), l) or tuple(round(v_, 1) for v_ in l) in flow_keep:
             continue
         lw_ = sorted(words_of(l), key=lambda w: w[0])
         side_ = beside(l) if maths and ov < 0.85 and not (lw_ and re.fullmatch(r'\((?:[a-h]|[ivx]+)\)', lw_[0][4])) else None
