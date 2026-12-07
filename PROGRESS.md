@@ -141,9 +141,10 @@ Read this first in every session. Update it before ending a session.
   viewed -> 2011 ON 11-13, 21-23, 31, 32 APPROVED. 2010 MJ 23 / 53 = 22 / 52 word for word (their MS apply; ms_23 / ms_53 were
   never published) -> APPROVED. PapaCambridge's 2011 ON files are zero bytes; gceguide.cc redirects to a gambling site.
   2015 ON qp_61 in Releases is an image-only FPDF scan (why 61 never built); a genuine PMT copy is verified (in Dhruv's
-  Downloads + /tmp) - replacing it overwrites a stored original: Dhruv's call. 2007 ON 06 joined C7 (35 papers).
+  Downloads + /tmp). Dhruv: replace -> stored (old scan byte-identical in his Downloads), 2015-ON rebuilt (only p61 changed),
+  all 6 questions viewed -> 2015 ON 61 APPROVED. 2007 ON 06 joined C7 (35 papers). No owed uploads left.
   NEXT chemistry: C7 - resolve the 133 reasons as classes (reasons.py classes / sheets), fixes, pass 2 (dispatch
-  'pass2 C7 --skip-checks'), Claude check of every page, round 62. Owed: 2015 ON qp_61 replacement (Dhruv's answer).
+  'pass2 C7 --skip-checks'), Claude check of every page, round 62.
   (old) NEXT chemistry: read round 61 (feedback_r61), fix wrong items as classes, approve C6 (papers with a mark scheme) and
   re-approve 2012 MJ 61, 2012 MJ 51-53, 2012 ON 51, 2013 MJ 53/61-63, 2013 ON 23, 2014 MJ 23 (approve.py --pending). 2015 ON 61 owed.
   (old) NEXT chemistry: batch C6 (2009-MJ .. 2011-ON; old_papers.py first for 2009). 2015 ON 61 still owed (build if uploaded).

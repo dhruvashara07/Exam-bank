@@ -4,7 +4,7 @@ then every file it lists (chemistry: docs/CHEM_PLAN.md sections 6, 14, 15, 16 fi
 (usage budget) applies.
 Task: chemistry batch C7 (2005-ON .. 2008-ON, 34 papers): pass 1 is built and its reasons are in review/claude/C7_reasons.json
 (133 open, PROGRESS NEXT line) - resolve them as classes, fix as classes, pass 2, Claude check of every page, round 62 on the shared page, then my answers.
-The missing mark schemes are done (PROGRESS 2026-12-07). 2015 ON qp_61: see PROGRESS (replace the scan only if I said yes).
+The missing files are all done and approved (PROGRESS 2026-12-07).
 Ask me with options only for real decisions. Keep messages short.
 
 # Maths M3b (only when Dhruv has uploaded 2019 MJ; separate chat, shared account)
