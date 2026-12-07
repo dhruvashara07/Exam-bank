@@ -124,7 +124,8 @@
 "status": "passed",
 "note": "as printed: a Cambridge MS row for a part the paper splits (or a stem / heading row) stays under the parent (C5/C6 rule); sheets read",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "0620_2005ON_03_q02",
@@ -227,7 +228,8 @@
 "status": "passed",
 "note": "1-2% extra = stray dots / codes; words complete (sheets read, C7)",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "0620_2005ON_03_q06",
@@ -720,7 +722,8 @@
 "status": "passed",
 "note": "1-2% extra = stray dots / codes; words complete (sheets read, C7)",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "0620_2006ON_02_q01",
@@ -732,7 +735,8 @@
 "status": "passed",
 "note": "1-2% extra = stray dots / codes; words complete (sheets read, C7)",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "0620_2006ON_02_q03",
@@ -744,7 +748,8 @@
 "status": "passed",
 "note": "1-2% extra = stray dots / codes; words complete (sheets read, C7)",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "0620_2006ON_02_q05",
@@ -758,6 +763,30 @@
 "pattern": 457,
 "from": "pass1",
 "pass2": "present"
+},
+{
+"qid": "0620_2006ON_03",
+"check": "checks.marks",
+"detail": "marks found 86, cover 80",
+"part": "",
+"blocking": true,
+"rid": "005302724d",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
+},
+{
+"qid": "0620_2006ON_03_q01",
+"check": "ms_marksum",
+"detail": "Marks column adds up to 6, question has 12 (hint: Guidance / max / OR rows give false hits)",
+"part": "",
+"blocking": false,
+"rid": "88f7fa9403",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "0620_2006ON_03_q02",
@@ -782,7 +811,8 @@
 "status": "passed",
 "note": "ruled table drawn as lines + text, cells and shading as printed (sheet read; 457 keeps fitting tables in place)",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "0620_2006ON_03_q08",
@@ -817,11 +847,11 @@
 "part": "",
 "blocking": false,
 "rid": "656dee7282",
-"status": "fixed",
+"status": "verified",
 "note": "stem row 'Table of results' takes the paper's marks beyond its parts; 2006 ON 06 q4 no longer takes physics' MS_RELABEL slip (c)->(b)(ii)",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2006ON_05_q02",
@@ -921,11 +951,11 @@
 "part": "",
 "blocking": false,
 "rid": "ebe4bfb783",
-"status": "fixed",
+"status": "verified",
 "note": "stem row 'Table of results' takes the paper's marks beyond its parts; 2006 ON 06 q4 no longer takes physics' MS_RELABEL slip (c)->(b)(ii)",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2006ON_06_q04",
@@ -947,11 +977,11 @@
 "part": "",
 "blocking": false,
 "rid": "2e984d4989",
-"status": "fixed",
+"status": "verified",
 "note": "stem row 'Table of results' takes the paper's marks beyond its parts; 2006 ON 06 q4 no longer takes physics' MS_RELABEL slip (c)->(b)(ii)",
 "pattern": 457,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2006ON_06_q05",
@@ -1158,7 +1188,8 @@
 "status": "passed",
 "note": "ruled table drawn as lines + text, cells and shading as printed (sheet read; 457 keeps fitting tables in place)",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "0620_2007ON_01_q05",
@@ -1469,7 +1500,8 @@
 "status": "passed",
 "note": "as printed: a Cambridge MS row for a part the paper splits (or a stem / heading row) stays under the parent (C5/C6 rule); sheets read",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "0620_2008MJ_05_q02",
@@ -1559,7 +1591,8 @@
 "status": "passed",
 "note": "ruled table drawn as lines + text, cells and shading as printed (sheet read; 457 keeps fitting tables in place)",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "0620_2008MJ_31_q08",
@@ -1610,7 +1643,8 @@
 "status": "passed",
 "note": "ruled table drawn as lines + text, cells and shading as printed (sheet read; 457 keeps fitting tables in place)",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "0620_2008MJ_32_q08",
@@ -1895,7 +1929,8 @@
 "status": "passed",
 "note": "as printed: a Cambridge MS row for a part the paper splits (or a stem / heading row) stays under the parent (C5/C6 rule); sheets read",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "0620_2008ON_06_q06",
@@ -1943,7 +1978,7 @@
 "part": "6(a)(i)",
 "blocking": false,
 "rid": "d754457861",
-"status": "fixed",
+"status": "not fixed",
 "note": "metals x nitrates grid: cells in their columns, all rules and grey cells kept (sheet read after pass 2)",
 "pattern": 457,
 "from": "pass1",
@@ -1969,7 +2004,7 @@
 "part": "6(a)(i)",
 "blocking": false,
 "rid": "b00448ee6e",
-"status": "fixed",
+"status": "not fixed",
 "note": "metals x nitrates grid: cells in their columns, all rules and grey cells kept (sheet read after pass 2)",
 "pattern": 457,
 "from": "pass1",
