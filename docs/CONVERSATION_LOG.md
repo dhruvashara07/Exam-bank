@@ -893,3 +893,10 @@ the other open items (see earlier entries) still wait for approval; hourly task 
 - Slow: run.py session selectors without a paper number match nothing (lost ~10 min); 3 full blasts (~10 min each); waiting
   for the 26-session rebuild (~75 min). My reasons input 'r61 C6' failed the Action's last step (logged).
 - C6 approved (62) + 80 re-approved. C7 setup: 2008 combined paper-3 files (455). C7 pass 1 dispatched.
+
+## 2026-12-07 - missing past papers fetched from the web (shared account)
+- Dhruv: find the missing PDFs online, check they are genuine (MS must match the QP), upload them.
+- The workspace cannot reach the sites; the built-in browser on Dhruv's PC fetched them into his Downloads (one folder grant),
+  staged here. PapaCambridge: 2011 ON files all zero bytes, 2015 qp_61 image-only. gceguide.cc: gambling redirect (left).
+  PMT: genuine Distiller originals with a 'PMT' corner stamp -> clean.strip_text_stamp (456).
+- 2010 MJ ms_23 / ms_53 are not published anywhere: the papers are copies of 22 / 52 (already stored as stubs) - approved.

@@ -135,8 +135,15 @@ Read this first in every session. Update it before ending a session.
   start C7 lacked --subject) -> fixed, pass 1 re-run locally: 133 open reasons (SYL=0620 reasons.py classes C7).
   Seen at a glance: 2005 ON paper 3 MS not read ('no table (scan?)', q1-q7 no mark scheme), 2008 MJ 32 q2(b) no MS rows,
   practical MS rows 'no matching part' (2006-2008 papers 5/6 - likely label slips / old layout), crop-cut figures.
+  2026-12-07 missing files: downloaded (Dhruv: 'use any website, check it against the QP') - PMT copies of 0620 w11 ms 11-13,
+  21-23, 31, 32 and w07 qp 6, each verified (printed code/session/headers, Cambridge print codes, MCQ keys = examiner report,
+  totals = our QPs, 2007 qp 6 / 2015 qp 61 = our MS) -> store_pdfs.sh, built (2011-ON all 80/80, 40/40), every 2011 ON MS
+  viewed -> 2011 ON 11-13, 21-23, 31, 32 APPROVED. 2010 MJ 23 / 53 = 22 / 52 word for word (their MS apply; ms_23 / ms_53 were
+  never published) -> APPROVED. PapaCambridge's 2011 ON files are zero bytes; gceguide.cc redirects to a gambling site.
+  2015 ON qp_61 in Releases is an image-only FPDF scan (why 61 never built); a genuine PMT copy is verified (in Dhruv's
+  Downloads + /tmp) - replacing it overwrites a stored original: Dhruv's call. 2007 ON 06 joined C7 (35 papers).
   NEXT chemistry: C7 - resolve the 133 reasons as classes (reasons.py classes / sheets), fixes, pass 2 (dispatch
-  'pass2 C7 --skip-checks'), Claude check of every page, round 62. Owed uploads above.
+  'pass2 C7 --skip-checks'), Claude check of every page, round 62. Owed: 2015 ON qp_61 replacement (Dhruv's answer).
   (old) NEXT chemistry: read round 61 (feedback_r61), fix wrong items as classes, approve C6 (papers with a mark scheme) and
   re-approve 2012 MJ 61, 2012 MJ 51-53, 2012 ON 51, 2013 MJ 53/61-63, 2013 ON 23, 2014 MJ 23 (approve.py --pending). 2015 ON 61 owed.
   (old) NEXT chemistry: batch C6 (2009-MJ .. 2011-ON; old_papers.py first for 2009). 2015 ON 61 still owed (build if uploaded).
