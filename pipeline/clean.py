@@ -62,6 +62,8 @@ def strip_corner_marks(path):
     """Delete the crop/corner marks in the four page corners (question papers only)."""
     import pymupdf as fitz
     doc = fitz.open(path)
+    m_ = re.search(r'[/\\](\d{4})[/\\]((?:19|20)\d\d)-', str(path))
+    chem_old_ = bool(m_) and m_.group(1) == '0620' and int(m_.group(2)) < 2005
     for page in doc:
         W, H = page.rect.width, page.rect.height
         if W > H:
@@ -79,8 +81,9 @@ def strip_corner_marks(path):
                 continue
             for l in b['lines']:
                 for sp in l['spans']:
-                    if is_barcode_span(sp):
-                        hits.append(fitz.Rect(sp['bbox']))
+                    if is_barcode_span(sp) and not (chem_old_ and re.fullmatch(r'\x01{3,}\x02', sp['text'].strip())):
+                        hits.append(fitz.Rect(sp['bbox']))   # (C8: chemistry before 2005 sets arrows '\x01\x01\x01\x02' in a
+                        #                                      symbol font, 2002 ON 02 q1 - an arrow of the picture, no barcode)
         if hits:
             for r in hits:
                 page.add_redact_annot(r, fill=False)

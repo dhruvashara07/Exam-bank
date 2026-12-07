@@ -176,11 +176,14 @@ def _columns(lines, maths=False):
 
 MS_RELABEL = {'2006ON_06': {'4(b)': ('4(b)(i)', (4, 'b', 'i')), '4(c)': ('4(b)(ii)', (4, 'b', 'ii')), '4(d)': ('4(b)(iii)', (4, 'b', 'iii'))},
               '2003ON_03': {'11(a)': ('11(a)(i)', (11, 'a', 'i')), '11(b)': ('11(a)(ii)', (11, 'a', 'ii')),
-                            '11(c)(i)': ('11(b)(i)', (11, 'b', 'i')), '11(c)(ii)': ('11(b)(ii)', (11, 'b', 'ii'))}}
+                            '11(c)(i)': ('11(b)(i)', (11, 'b', 'i')), '11(c)(ii)': ('11(b)(ii)', (11, 'b', 'ii'))},
+              # chemistry (C8): the '(iv)' printed after 3(c) is the third mark of 3(d)(iii) (the paper has no (d)(iv))
+              '0620_2003MJ_03': {'3(d)(iv)': ('3(d)(iii)', (3, 'd', 'iii'))}}
 # (maths entries are keyed WITH the syllabus, '0607_2016ON_31': run.py and ms_layout look that key up first - M4)
 # a part the mark scheme does not label: (text the line starts with, label) - read by eye (Dhruv, round 23)
 MS_SPLIT = {'0625_2005MJ_02_q07': [('sound ticked', '7(b)')],
-            '0625_2005ON_06_q03': [('well judged', '3(c)')]}
+            '0625_2005ON_06_q03': [('well judged', '3(c)')],
+            '0620_2004ON_03_q07': [('blue (solid)', '7(b)'), ('Mark consequentially', '7(c)')]}   # (C8) printed under 7(a)(iii)
 
 
 QHEAD = re.compile(r'^(\d{1,2})\.?$')
@@ -701,6 +704,7 @@ def structured_rows_columns(doc):
     MATHS, mr, qoff = _maths(doc), None, 0
     CHEM_ = subjects.is_chem(subjects.path_syl(doc.name) or "")   # chemistry-only label rules (427)
     old09_ = int((re.search(r'/((?:19|20)\d\d)-', doc.name or '') or [0, '9999'])[1]) < 2009
+    old05_ = int((re.search(r'/((?:19|20)\d\d)-', doc.name or '') or [0, '9999'])[1]) < 2005
     doc_mr = None
     if MATHS:
         import collections as _c
@@ -762,6 +766,8 @@ def structured_rows_columns(doc):
                 toks.append((y0, 'r', w[1:-1]))                          # a roman part printed in the letter column
             elif OLD_R[0] <= x0 <= OLD_R[1] and re.fullmatch(r'\([ivx]+\)', w):
                 toks.append((y0, 'r', w[1:-1]))
+            elif CHEM_ and old05_ and OLD_R[0] <= x0 <= OLD_R[1] + 25 and re.fullmatch(r'\((ii|iii|iv|v|vi|vii)\)[A-Za-z]\w*', w):
+                toks.append((y0, 'r', re.match(r'\(([ivx]+)\)', w).group(1)))   # (C8) '(iii)from' as one word (2004 ON 03 4(b))
         if MATHS:
             toks += [(l['y0'], 'c', None) for l in lines if l['x0'] < 160 and (COMM.match(l['text']) or COMMX.match(l['text'].strip()))
                      and top <= l['y0'] <= bottom]   # 'Communication in two of 3(a), ...' in the Answer column (2014 ON 51: 329 in the
@@ -829,6 +835,10 @@ def structured_rows_columns(doc):
                     continue
                 st_.append((y_, p_, a_)); ly_ = y_
             starts = st_
+        if CHEM_ and old05_:      # (C8) 'Grade thresholds taken for Syllabus 0620 ...' + its table after the last question
+            gt_ = [l['y0'] for l in lines if l['x0'] < 200 and l['text'].strip().startswith('Grade thresholds') and top <= l['y0'] <= bottom]
+            if gt_:                                       # (2003 MJ 06): no part of any row
+                starts = sorted([s_ for s_ in starts if s_[0] < min(gt_) - 2] + [(min(gt_), ('STOP',), [])], key=lambda s_: s_[0])
         cuts = [(y - 4, p, a) for y, p, a in starts]
         if re.search(r'/(?:200\d|201[012])-', doc.name or '') or _maths(doc):   # (maths too: 2014 MJ 21 q5(b), round 28)
             # a fraction's numerators ('1/u' printed as a fraction, 2012 ON 63 q4(b), round 26) stand above the
@@ -847,6 +857,9 @@ def structured_rows_columns(doc):
             cuts.insert(0, (top, None, []))
         for i, (y, path, also) in enumerate(cuts):
             y_end = cuts[i + 1][0] if i + 1 < len(cuts) else bottom
+            if path == ('STOP',):
+                current = None
+                continue
             if path == ('C',):
                 current = {'label': 'C', 'path': path, 'segments': [], 'text': '', 'marks_codes': [], 'also': []}
                 rows.append(current)
@@ -865,6 +878,8 @@ def structured_rows_columns(doc):
                          if y - 1 <= w[1] < y_end - 1 and mr[2] - 2 <= w[0] < mr[3] and re.fullmatch(r'\d{1,2}(?:FT|ft)?|C\d|D?[ABM]\d(?:FT|ft)?|FT\d', w[4])]
             else:
                 codes = [l['text'] for l in band if l['x0'] >= CODE_X and re.fullmatch(r'\(?[ABCM]\d\)?|\d|\[\d\]', l['text'])]
+                if CHEM_ and old05_ and not codes:     # (C8) 2004 ON 05/06: the part's mark '(2)' at the right edge ('(1)'s are inline)
+                    codes = ['[' + l['text'].strip()[1:-1] + ']' for l in band if l['x0'] >= 480 and re.fullmatch(r'\(\d{1,2}\)', l['text'].strip())]
             drawn = []
             if _maths(doc):                           # vector drawings in the row count too (2014 MJ 31 q10: the Venn
                 for d_ in page.get_drawings():        # diagram's lower half was cut off at the last text line, round 28)

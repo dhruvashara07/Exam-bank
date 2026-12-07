@@ -153,7 +153,8 @@ def fetch(sels=()):
                 os.remove(dst + '.part'); print('download failed:', r)
     print(f'{got} PDFs fetched from Releases')
     old = [os.path.join(ROOT, 'raw', r) for r in m if r.split('/')[0] != '0625' and wanted(r, sels)
-           and re.fullmatch(r'(qp|ms)_(\d|all|[\d-]+)\.pdf', r.split('/')[2]) and os.path.exists(os.path.join(ROOT, 'raw', r))]
+           and (re.fullmatch(r'(qp|ms)_(\d|all|[\d-]+)\.pdf', r.split('/')[2]) or r.split('/')[2] == 'ms.pdf')
+           and os.path.exists(os.path.join(ROOT, 'raw', r))]          # ('ms.pdf': 2004 MJ chemistry, every component, C8)
     if old:                                    # one-digit old papers of another syllabus -> qp_01 ... (old_papers.py)
         import old_papers
         for syl in sorted({os.path.relpath(p, os.path.join(ROOT, 'raw')).split(os.sep)[0] for p in old}):

@@ -15,7 +15,7 @@ from extract import extract, segment_text_all
 import editable
 from golden import cut_hash
 from layout import page_bounds, visible_lines, ink_boxes, tight_ink, grow_to_ink, split_prose_rows, CONTENT_X0, CONTENT_X1
-from ms import mcq_key, structured_rows, MS_RELABEL, fold_communication
+from ms import mcq_key, structured_rows, MS_RELABEL, MS_SPLIT, fold_communication
 import subjects
 
 SCAN_QMARKS = {'2002ON_05': {1: 15, 2: 15, 3: 15, 4: 15}}    # 'TOTAL 15' under each question of the scanned mark scheme
@@ -31,7 +31,8 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 CACHE = os.path.join(ROOT, 'out', 'clean')
 
 
-MS_TOTAL_SLIPS = {'0620_2012ON_32': 80}   # 'maximum raw mark 50' printed on the MS cover; paper 3 parts add to 80 (C5)
+MS_TOTAL_SLIPS = {'0620_2012ON_32': 80,   # 'maximum raw mark 50' printed on the MS cover; paper 3 parts add to 80 (C5)
+                  '0620_2004ON_03': 80}   # 'MAXIMUM MARK: 150' on the Nov 2004 paper 3 MS cover; parts add to 80 (C8)
 
 def cleaned(path):
     rel = os.path.relpath(path, os.path.join(ROOT, 'raw'))
@@ -423,6 +424,35 @@ def process(qp_path):
                                         t_ = t_[:-len(w_)].rstrip()
                                 r0['text'] = t_
                                 ms_rows.insert(ms_rows.index(r0) + 1, new_)
+            if q['id'].startswith('0620_') and MS_SPLIT.get(q['id']) and msdoc is not None:
+                # (C8) chemistry: unlabelled parts printed inside another part's row (2004 ON 03: 7(b) and 7(c) under
+                # 7(a)(iii)) - a row whose answer starts with the text takes the label; else the row is cut at that line
+                for pre_, lab_ in MS_SPLIT[q['id']]:
+                    pth_ = (q['number'],) + tuple(re.findall(r'\(([a-z]+)\)', lab_))
+                    for r0 in [r for r in ms_rows if r['path'][0] == q['number']]:
+                        lines_ = [l_ for l_ in r0['text'].split('\n') if l_.strip() and not re.fullmatch(r'\([a-z]+\)', l_.strip())]
+                        if lines_ and lines_[0].startswith(pre_):
+                            r0['path'], r0['label'] = pth_, lab_
+                            break
+                        if not any(l_.startswith(pre_) for l_ in lines_) or len(r0['segments']) != 1:
+                            continue
+                        sg = r0['segments'][0]; pg_ = msdoc[sg['page'] - 1]; x0, y0, x1, y1 = sg['bbox']
+                        hit_ = [b_ for b_ in pg_.get_text('blocks', clip=fitz.Rect(x0, y0, x1, y1)) if b_[4].strip().startswith(pre_)] or \
+                               [l_ for l_ in pg_.search_for(pre_, clip=fitz.Rect(x0, y0, x1, y1))]
+                        if not hit_:
+                            continue
+                        cut = (hit_[0][1] if not isinstance(hit_[0], fitz.Rect) else hit_[0].y0) - 2
+                        CD_ = re.compile(r'\(?[ABCM]\d\)?|\[\d{1,2}\]|\d')
+                        up_ = [w[4] for w in pg_.get_text('words', clip=fitz.Rect(420, y0, x1, cut)) if CD_.fullmatch(w[4])]
+                        k_ = min(len(up_), len(r0['marks_codes']))
+                        i_ = next(i for i, l_ in enumerate(r0['text'].split('\n')) if l_.startswith(pre_))
+                        tl_ = r0['text'].split('\n')
+                        new_ = dict(r0, path=pth_, label=lab_, segments=[dict(sg, bbox=[x0, cut, x1, y1])],
+                                    marks_codes=r0['marks_codes'][k_:], text='\n'.join(tl_[i_:]))
+                        r0['segments'] = [dict(sg, bbox=[x0, y0, x1, cut])]; r0['marks_codes'] = r0['marks_codes'][:k_]
+                        r0['text'] = '\n'.join(tl_[:i_])
+                        ms_rows.insert(ms_rows.index(r0) + 1, new_)
+                        break
             for row in [r for r in ms_rows if r['path'][0] == q['number']]:
                 node, exact = find_node(q, row['path'])
                 segs = []

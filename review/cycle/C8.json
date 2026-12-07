@@ -13,18 +13,42 @@
   "build": [
    {
     "start": "2026-12-07T18:29:13+00:00",
+    "end": "2026-12-07T18:39:03+00:00"
+   }
+  ],
+  "claude": [
+   {
+    "start": "2026-12-07T18:40:50+00:00",
     "end": null
    }
   ],
-  "claude": [],
   "claude1": [],
   "claude2": [],
   "review": [],
   "fix": []
  },
- "github_runs": [],
+ "github_runs": [
+  {
+   "id": 47891218781,
+   "name": "Question bank",
+   "branch": "main",
+   "conclusion": "success",
+   "start": "2026-12-07T18:29:25Z",
+   "end": "2026-12-07T18:38:30Z",
+   "minutes": 9.1
+  }
+ ],
  "counts": {},
- "errors": [],
+ "errors": [
+  {
+   "pattern": "459",
+   "kind": "new",
+   "what": "pre-2005 layouts: dot-image answer lines, examiner rule, symbol-font arrows, label/total variants",
+   "fix": "chemistry < 2005 gated rules",
+   "found_by": "claude",
+   "at": "2026-12-07T19:13:44+00:00"
+  }
+ ],
  "tokens": [],
  "events": [
   {
@@ -34,6 +58,34 @@
   {
    "at": "2026-12-07T18:29:13+00:00",
    "task": "phase C8 build"
+  },
+  {
+   "at": "2026-12-07T18:39:03+00:00",
+   "task": "gh C8 47891218781"
+  },
+  {
+   "at": "2026-12-07T18:39:03+00:00",
+   "task": "phase C8 build"
+  },
+  {
+   "at": "2026-12-07T18:40:50+00:00",
+   "task": "phase C8 claude"
+  },
+  {
+   "at": "2026-12-07T18:40:50+00:00",
+   "task": "fixes: 2004 MJ ms.pdf split on fetch, 2004 ON 03 cover slip, list numbers as questions; local test build"
+  },
+  {
+   "at": "2026-12-07T19:13:37+00:00",
+   "task": "tick"
+  },
+  {
+   "at": "2026-12-07T19:13:44+00:00",
+   "task": "pass1 classes resolved: 63 fixed (459), 28 passed, 46 open for pass 2"
+  },
+  {
+   "at": "2026-12-07T19:13:44+00:00",
+   "task": "error C8 --pattern"
   }
  ]
 }

@@ -123,6 +123,28 @@ def visible_lines(page, top, bottom):
             base = min(s['origin'][1] for s in spans)          # main baseline (subscripts sit lower)
             if y0 < top - 2 or (y1 > bottom + 2 and base > bottom + 0.5) or x1 < CONTENT_X0 or x0 > CONTENT_X1:
                 continue
+            if ''.join(s['text'] for s in spans).strip() == '.' and y0 > page.rect.height - 70 and _chem_pre05(page):
+                continue          # (C8) a stray '.' at the foot of 2004 ON 03 pages: the next part's text began '. (b) (i)'
+            if _chem_pre05(page) and any(s['text'].strip() and set(s['text'].strip()) <= set('\x01\x02\x03\x04') for s in spans):
+                runs_, cur_ = [], []      # (C8) an arrow set in a symbol font ('methane ---> hydrogen', 2002 ON 02 q1): the
+                for s in spans:           # words either side are separate labels of the scheme, the arrow is no text
+                    if s['text'].strip() and set(s['text'].strip()) <= set('\x01\x02\x03\x04'):
+                        if cur_:
+                            runs_.append(cur_); cur_ = []
+                    else:
+                        cur_.append(s)
+                if cur_:
+                    runs_.append(cur_)
+                for r_ in runs_:
+                    t_ = norm(''.join(s['text'] for s in r_)).strip()
+                    if not t_:
+                        continue
+                    bx_ = fitz.Rect(r_[0]['bbox'])
+                    for s in r_[1:]:
+                        bx_ |= fitz.Rect(s['bbox'])
+                    out.append({'x0': bx_.x0, 'y0': bx_.y0, 'x1': bx_.x1, 'y1': bx_.y1, 'text': t_,
+                                'bold': any('Bold' in s['font'] or s['flags'] & 16 for s in r_)})
+                continue
             out.append({'x0': x0, 'y0': y0, 'x1': x1, 'y1': y1,
                         'text': norm(''.join(s['text'] for s in spans)).strip(),
                         'bold': any('Bold' in s['font'] or s['flags'] & 16 for s in spans)})
@@ -159,7 +181,17 @@ def ink_boxes(page, top, bottom):
             if q.y1 < top - 1 or q.y0 > bottom + 1:
                 continue
             boxes.append(fitz.Rect(max(q.x0, CONTENT_X0), max(q.y0, top), min(q.x1, CONTENT_X1), min(q.y1, bottom)))
-    for img in page.get_image_info():
+    imgs_ = page.get_image_info()
+    if _chem_pre05(page):    # (C8) 2002-2003 answer lines are rows of tiny dot images (4 x 1 pt): no drawing
+        ys_ = {}                 # (a short row is an arrow of the scheme, 2002 ON 02 q1: kept)
+        for img in imgs_:
+            r = fitz.Rect(img['bbox'])
+            if r.width < 8 and r.height < 4:
+                ys_.setdefault(round(r.y0), []).append(r)
+        dots_ = {k for k, v in ys_.items() if len(v) >= 10 and max(r.x1 for r in v) - min(r.x0 for r in v) > 150}
+        imgs_ = [img for img in imgs_ if not (fitz.Rect(img['bbox']).width < 8 and fitz.Rect(img['bbox']).height < 4
+                                               and round(fitz.Rect(img['bbox']).y0) in dots_)]
+    for img in imgs_:
         r = fitz.Rect(img['bbox'])
         if r.y1 > top and r.y0 < bottom:
             boxes.append(r & fitz.Rect(CONTENT_X0, top, CONTENT_X1, bottom))
@@ -185,6 +217,14 @@ def _chem_old_tests(page):
     return bool(m) and int(m.group(1)) < 2009
 
 
+def _chem_pre05(page):
+    """Chemistry papers before 2005 (C8 rules: never move an approved paper)."""
+    if not _chem_page(page):
+        return False
+    m = re.search(r'/((?:19|20)\d\d)-[A-Z]{2}/', (page.parent.name or '').replace('\\', '/'))
+    return bool(m) and int(m.group(1)) < 2005
+
+
 def _own_font(page, x0, y0, w):
     """A question number is set in its own (bold) font; a numbered step ('3 Investigate ...', 2010 MJ 62) is not."""
     spans = [s_ for b_ in page.get_text('dict')['blocks'] for l_ in b_.get('lines', []) for s_ in l_['spans'] if s_['text'].strip()]
@@ -207,15 +247,24 @@ def label_tokens(page, top, bottom):
         if QNUM_X[0] <= x0 <= QNUM_X[1] and re.fullmatch(r'\d{1,2}', w):
             toks.append({'kind': 'q', 'val': int(w), 'x0': x0, 'y0': y0, 'y1': y1})
         elif QNUM_X[1] < x0 <= 72 and re.fullmatch(r'\d{1,2}', w) and _chem_page(page) and any(
-                abs(v[1] - y0) < 3 and x1 < v[0] < x1 + 25 and re.match(r'[A-Z]', v[4]) for v in words) and _own_font(page, x0, y0, w):
+                abs(v[1] - y0) < 3 and x1 < v[0] < x1 + 25 and re.match(r'[A-Z]', v[4]) for v in words) and _own_font(page, x0, y0, w) \
+                and not any(v[4] != w and re.fullmatch(r'\d{1,2}', v[4]) and abs(v[0] - x0) < 2 and 0 < abs(v[1] - y0) < 80 for v in words):
+            #   (a numbered list '1 ... 5' at x 71 inside question 3 is no question number: 2004 ON 02 took '4', '5', C8)
             # chemistry 2009 MJ 11: question 7 alone printed at x 68 (the rest at 50) - numbering stopped at 6 (C6);
             # boundaries() takes it only as the NEXT question number
             toks.append({'kind': 'q', 'val': int(w), 'x0': x0, 'y0': y0, 'y1': y1})
+        if re.fullmatch(r'\(I[iv]{1,3}\)', w) and _chem_pre05(page):
+            w = w.lower()                                  # (C8) '(Ii)' for '(ii)' (2004 ON 03 q6(b))
         m = re.fullmatch(r'[a-z]?\(([a-z]{1,4})\)', w)   # some PDFs carry a stray hidden char: 'i(i)'
         if m:
             v = m.group(1)
-            if LETTER_X[0] <= x0 <= LETTER_X[1] and v in LETTERS:
+            if LETTER_X[0] <= x0 <= LETTER_X[1] and v in LETTERS and not (v == 'i' and _chem_pre05(page) and any(
+                    QNUM_X[0] <= o[0] <= QNUM_X[1] and abs(o[1] - y0) < 2.5 and re.fullmatch(r'\([a-h]\)', o[4]) for o in words)):
                 toks.append({'kind': 'l', 'val': v, 'x0': x0, 'y0': y0, 'y1': y1})
+            elif LETTER_X[0] <= x0 <= LETTER_X[1] and v in ROMAN and w.startswith('(') and _chem_pre05(page) and (len(v) > 1 or any(
+                    QNUM_X[0] <= o[0] <= QNUM_X[1] and abs(o[1] - y0) < 2.5 and re.fullmatch(r'\([a-h]\)', o[4]) for o in words)):
+                # (C8) 2004 ON 03 q6: '(b) (i)' printed one column left, its '(ii)', '(iii)' in the letter column
+                toks.append({'kind': 'r', 'val': v, 'x0': x0, 'y0': y0, 'y1': y1})
             elif QNUM_X[0] <= x0 <= QNUM_X[1] and v in LETTERS and w.startswith('(') and (v not in ROMAN or (
                     len(v) == 1 and _chem_page(page))):
                 # chemistry 2015 ON 63 q5: letters (a)-(k) all in the number column, so '(i)' after '(h)' was dropped and

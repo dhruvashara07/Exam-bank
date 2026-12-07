@@ -1793,3 +1793,20 @@ and '(1)' points. Only 3 MS pictures in the whole batch (all spec'd).
     - a ruled table at the top of its cell gets a 5 pt margin; its bottom rule counts for the row height (2008 MJ 32 2(a)).
     - a heading merged on top of the next row kept the previous row's 'continued' flag: no Q-column rule above 2(d)(i)
       (2008 ON 05 q2) -> the merged row keeps the next row's flag.
+459. C8 (chemistry 2002-2004) pass 1, fixed as classes (all gated to chemistry < 2005 so approved papers never move;
+   approved 2005-2009 sample rebuilt locally: no diff):
+    - answer lines of 2002-2003 are rows of tiny 4 x 1 pt dot images: not drawings (rows > 150 pt wide only).
+    - the examiner-column rule down the right of each page (one path, sometimes with a stray arrow) made question text a
+      'diagram' (2002 ON 02 q1, 2003 ON 03 q1); one path holding an equation arrow and a table 230 pt lower is split at
+      vertical gaps > 12 pt.
+    - arrows set as glyphs of a symbol font ('\x01' x 6 + '\x02', 2002 ON 02 q1) were deleted by clean.py as a 1D barcode:
+      kept; the text either side splits into labels; the arrow is a diagram item.
+    - a numbered list '1 ... 5' at x 71 is no question number (2004 ON 02); a stray '.' at the page foot (2004 ON 03).
+    - QP labels: '(b) (i)' printed one column left (its (i) is a roman), '(Ii)' typo, romans (ii)/(iii) in the letter column.
+    - MS: '1.' question numbers at x 90 (2004 MJ 03); '(' + 'b)' and '[1' + ']' split in two fonts; '(iii)from' glued;
+      'Grade thresholds' block after the last question dropped; 'TOTAL for PAPER = [11] + ...', '[Question total: 22]',
+      'Total marks for paper 60' dropped; practical '1' per line + '[3]' part total (the [3] is the total);
+      '(2)' at the right edge is the part mark, inline '(1)' are words; a row of numbers ('Time/Min 0 0.5 ... 4 4.5 5')
+      is no mark; unlabelled 7(b)/7(c) printed under 7(a)(iii) (MS_SPLIT, now also applied in run.py for chemistry);
+      '(iv)' after 3(c) = third mark of 3(d)(iii) (MS_RELABEL 0620_2003MJ_03).
+    - 2004 MJ: the combined ms.pdf was not split on the Action (fetch regex); 2004 ON 03 MS cover prints 150 (slip, 80).

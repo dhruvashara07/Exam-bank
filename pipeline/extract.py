@@ -826,6 +826,38 @@ def diagrams(doc, seg, lines, captioned):
     tboxes = [fitz.Rect(l['x0'], l['y0'], l['x1'], l['y1']) for l in text]
     items = []
     drs_all = clipped_drawings(page)
+    m_y = re.search(r'/(\d{4})-[A-Z]{2}/', (doc.name or '').replace('\\', '/'))
+    if chem_doc(doc) and m_y and int(m_y.group(1)) < 2005:     # (C8) the examiner-column rule down the right of the page
+        drs_ = []                                              # (2002 ON 02, 2003 ON 03): page furniture, not a diagram -
+        for d_ in drs_all:                                     # one drawing held it with a stray arrow: the box spanned
+            its_ = [it for it in d_['items'] if not (it[0] == 'l' and abs(it[1].x - it[2].x) < 3 and min(it[1].x, it[2].x) > 480
+                                                     and abs(it[1].y - it[2].y) > 0.6 * page.rect.height)]
+            if not its_:
+                continue
+            def box_(it):
+                if it[0] == 're':
+                    return fitz.Rect(it[1])
+                if it[0] == 'qu':
+                    return it[1].rect
+                pts_ = [pt for pt in it[1:] if hasattr(pt, 'x')]
+                return fitz.Rect(min(p_.x for p_ in pts_), min(p_.y for p_ in pts_), max(p_.x for p_ in pts_), max(p_.y for p_ in pts_))
+            grp_ = []                                          # one path held the equation's arrow and a table 230 pt
+            for it in sorted(its_, key=lambda it: box_(it).y0):    # lower (2003 ON 03 q1): split at vertical gaps > 12 pt
+                b_ = box_(it)
+                if grp_ and b_.y0 - grp_[-1][1].y1 <= 12:
+                    grp_[-1][0].append(it); grp_[-1][1] |= b_
+                else:
+                    grp_.append([[it], fitz.Rect(b_)])
+            if len(grp_) == 1 and len(its_) == len(d_['items']):
+                drs_.append(d_)
+                continue
+            for g_its, g_r in grp_:
+                if g_r.width < 0.6:
+                    g_r.x0 -= 0.3; g_r.x1 += 0.3
+                if g_r.height < 0.6:
+                    g_r.y0 -= 0.3; g_r.y1 += 0.3
+                drs_.append(dict(d_, items=g_its, rect=g_r))
+        drs_all = drs_
     verts_ = [d_['rect'] for d_ in drs_all if d_['rect'].width < 1.6 and d_['rect'].height > 5]
     for d in drs_all:
         r = d['rect']
@@ -859,6 +891,17 @@ def diagrams(doc, seg, lines, captioned):
         r = fitz.Rect(im['bbox'])
         if y0s - 1 <= r.y0 and r.y1 <= y1s + 1 and r.width > 8 and r.height > 8 and CONTENT_X0 - 2 <= r.x0:
             items.append(r)
+    if chem_doc(doc) and m_y and int(m_y.group(1)) < 2005:    # (C8) arrows set as glyphs of a symbol font ('\x01' x 6 + '\x02',
+        for b_ in page.get_text('rawdict')['blocks']:             # 2002 ON 02 q1): no word, no drawing - an item of the scheme
+            for l_ in b_.get('lines', []):
+                for s_ in l_['spans']:
+                    cs_ = ''.join(c_['c'] for c_ in s_['chars'])
+                    r = fitz.Rect(s_['bbox'])
+                    if len(cs_) >= 3 and set(cs_) <= {'\x01', '\x02', '\x03', '\x04'} and y0s - 1 <= r.y0 and r.y1 <= y1s + 1:
+                        r.y0 = r.y1 = (r.y0 + r.y1) / 2
+                        r.y0 -= 2; r.y1 += 2
+                        r.aligned = True
+                        items.append(r)
     items = [r for r in items if not any(t.intersects(r) for t in taken)]
     # ruled tables of text found BEFORE clustering (a table 15 pt under a diagram joined its cluster and the crop took
     # it, round 28 2019 ON 62 q3): >= 3 horizontal rules with the same ends, vertical rules inside, text between

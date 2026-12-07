@@ -806,6 +806,42 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
     One row per question part; label 'n(a)(i)' in the Q column, answer at the normal size in the Answer column
     (re-wrapped when too wide), marks right-aligned in the Marks column; the printed '[Total: n]' goes (ours is drawn)."""
     A = M - L - 10
+    if MP.CHEM and int(q['id'].split('_')[1][:4]) < 2005:   # (C8) '(iii)from the more reactive' printed as one word (2004 ON 03 4(b))
+        def _unglue(u):
+            out_ = []
+            tx_ = [dict(t) for t in u['text']]
+            for a_ in tx_:                        # '(' + 'b)' in two fonts (2004 MJ 03 5(b)): one label
+                if a_['t'] == '(':
+                    b_ = next((o for o in tx_ if o is not a_ and abs(o['y'] - a_['y']) < 1 and -0.5 <= o['x'] - (a_['x'] + a_['w']) <= 1
+                               and re.fullmatch(r'[a-h]\)|(?:i|ii|iii|iv|v|vi|vii)\)', o['t'])), None)
+                    if b_ is not None:
+                        a_['t'] = '(' + b_['t']; a_['w'] = round(b_['x'] + b_['w'] - a_['x'], 2)
+                        if b_.get('b'):
+                            a_['b'] = b_['b']
+                        b_['t'] = ''
+            for a_ in tx_:                        # '[1' + ']' in two sizes (2004 ON 03 1(d)(i)): one mark
+                if re.fullmatch(r'\[\d{1,2}', a_['t']):
+                    b_ = next((o for o in tx_ if o is not a_ and o['t'] == ']' and abs(o['y'] - a_['y']) < 1.5
+                               and -0.5 <= o['x'] - (a_['x'] + a_['w']) <= 1.5), None)
+                    if b_ is not None:
+                        a_['t'] += ']'; a_['w'] = round(b_['x'] + b_['w'] - a_['x'], 2); b_['t'] = ''
+            for t_ in tx_:                        # (C8) 2004 ON 05/06: '(2)' at the right edge is the part's mark ('[2]')
+                if re.fullmatch(r'\(\d{1,2}\)', t_['t']) and t_['x'] > 0.88 * u['w'] and not any(
+                        o is not t_ and o['t'] and abs(o['y'] - t_['y']) < 2.5 and o['x'] > t_['x'] for o in tx_):
+                    t_['t'] = '[' + t_['t'][1:-1] + ']'
+            for t_ in tx_:                        # an inline '(1)' after its words is part of the answer, never a mark
+                if re.fullmatch(r'\(\d{1,2}\)', t_['t']) and any(o is not t_ and abs(o['y'] - t_['y']) < 2.5 and re.search(r'[A-Za-z]', o['t'])
+                                                                and 0 <= t_['x'] - (o['x'] + o['w']) <= 30 for o in tx_):
+                    t_['nomark'] = True
+            for t in [t_ for t_ in tx_ if t_['t']]:
+                m_ = re.fullmatch(r'(\((?:i|ii|iii|iv|v|vi|vii)\))([A-Za-z].*)', t['t'])
+                if m_ and t['x'] < 0.3 * u['w']:
+                    w1_ = round(t['w'] * len(m_.group(1)) / len(t['t']), 2)
+                    out_ += [dict(t, t=m_.group(1), w=w1_), dict(t, t=m_.group(2), x=round(t['x'] + w1_ + 3, 2), w=round(t['w'] - w1_, 2))]
+                else:
+                    out_.append(t)
+            return dict(u, text=out_)
+        units = [_unglue(u) for u in units]
     if MP.CHEM:                                   # 'max 2 [2]' (2012-2014): the bare 2 repeats the mark - 'max' + '[2]' (434)
         def _nomax(u):
             drop = set(); moved = {}
@@ -889,6 +925,8 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
             mk_x, tot_x = nx[0] - 0.01, nx[-1] - 0.02
 
     def in_marks(t, u):
+        if t.get('nomark'):
+            return False
         if MP.CHEM and t.get('s', 11) < 9 and any(o is not t and o.get('s', 11) >= 9 and abs(o['y'] - t['y']) < 5
                                                   and -1 <= t['x'] - (o['x'] + o['w']) <= 2 for o in u['text']):
             return False                          # chemistry: the subscript of 'V2O5' at the line end (2005 MJ 03 4(c)(i), 294)
@@ -901,6 +939,9 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
         if MP.CHEM and any((lambda b_: b_ is not None and b_[2] - b_[0] < 1.6 and b_[3] - b_[1] > 8 and b_[0] > t['x'] + t['w']
                             and b_[1] - 2 <= t['y'] <= b_[3] + 2)(MP._bbox(l['d'])) for l in u['lines']):
             return False                          # chemistry: inside a ruled table (a column rule to its right): a cell, never a mark (r60)
+        if MP.CHEM and re.fullmatch(r'\d{1,2}', t['t']) and int(q['id'].split('_')[1][:4]) < 2005 and sum(
+                1 for o in u['text'] if o is not t and abs(o['y'] - t['y']) < 2.5 and o['x'] < t['x'] and re.fullmatch(r'\d+(?:\.\d+)?', o['t'])) >= 4:
+            return False                          # (C8) the last values of a row of numbers ('Time/Min 0 0.5 1 ... 4 4.5 5', 2004 MJ 06 q4)
         if MP.CHEM and t['t'] == '+' and not any(o is not t and abs(o['y'] - t['y']) < 3 and CODE.match(o['t']) for o in u['text']):
             return False                          # chemistry: 'Na+ + e -> Na': the '+' between terms (C5 r60)
         if pre09 and JOINED.match(t['t']) and t['x'] > 0.5 * u['w']:
@@ -914,7 +955,16 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
     def side_note(t, u):                          # right of the codes: the part maximum 'M2' and notes 'mark along- side diagram'
         return bool(code_xs) and t['x'] > (code_med + 0.04) * u['w'] and not re.fullmatch(r'[\[(]?\d{1,2}[\])]?', t['t'])
 
+    ctot_x = None                                 # (C8) chemistry 2004 practicals: a '1' per line and the part total '[3]'
+    if MP.CHEM and pre09 and not code_xs and int(q['id'].split('_')[1][:4]) < 2005:   # in a column right of them (2004 MJ 05/06)
+        bx_ = [t['x'] / u['w'] for u in units for t in u['text'] if re.fullmatch(r'\[\d{1,2}\]', t['t']) and t['x'] > 0.72 * u['w']]
+        nx_ = [t['x'] / u['w'] for u in units for t in u['text'] if re.fullmatch(r'\d{1,2}', t['t']) and t['x'] > 0.72 * u['w']]
+        if bx_ and len(nx_) >= 2 and sorted(nx_)[len(nx_) // 2] < min(bx_) - 0.03:
+            ctot_x = min(bx_) - 0.01
+
     def part_total(t, u):                         # pre-2009 with codes: a bare number in the marks area is the part total
+        if ctot_x is not None:
+            return t['x'] > ctot_x * u['w'] and bool(re.fullmatch(r'\[\d{1,2}\]', t['t']))
         if MP.CHEM and not code_xs:               # chemistry 2005 prints no codes: '[1]' per line is a mark (295)
             return False
         if br_r is not None and re.fullmatch(r'\[\d{1,2}\]', t['t']) and abs(t['x'] + t['w'] - br_r) < 3:
@@ -1047,12 +1097,20 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                 if line_ and (re.fullmatch(r'\[?\s*(?:sub\s*|grand\s+)?total(?:\s+for\s+paper)?\s*[:=]?\s*\[?\s*\d{0,3}\s*\]?\s*\]?', txt_, re.I)
                               and re.search(r'sub|paper|grand', txt_, re.I)
                               or re.fullmatch(r'\[?\s*(?:for\s+paper\s*)?\d{1,2}(?:\s*\+\s*\d{1,2}){2,}(?:\s*=\s*\d{0,3})?\s*\]?', txt_, re.I)
-                              or (re.fullmatch(r'=\s*\d{1,3}\s*\]', txt_) and any(id(o) in drop and 0 < y_ - o['y'] < 16 for o in ws))):
+                              or (re.fullmatch(r'=\s*\d{1,3}\s*\]', txt_) and any(id(o) in drop and 0 < y_ - o['y'] < 16 for o in ws))
+                              or (int(q['id'].split('_')[1][:4]) < 2005 and (
+                                  re.fullmatch(r'total\s+for\s+paper\s*=\s*(?:\[\d{1,2}\]\s*\+?\s*)+=\s*\[?\d{1,3}\]?', txt_, re.I)
+                                  or re.fullmatch(r'\[?\s*question(?:\s+total\s*[:=]?\s*\d{0,3}\s*\]?)?', txt_, re.I)
+                                  or re.fullmatch(r'total\s+marks\s+for\s+paper\s*\d{0,3}', txt_, re.I)))
+                              or (int(q['id'].split('_')[1][:4]) < 2005 and re.fullmatch(r'\d{2,3}', txt_) and any(id(o) in drop and 0 < y_ - o['y'] < 16 and abs(o['x'] - line_[0]['x']) < 80
+                                                                       and o['t'].lower() == 'paper' for o in ws))):
+                    #   (C8: 'TOTAL for PAPER = [11] + [14] + ... = [80]' 2004 MJ 03; '[Question' + 'total: 22]' 2003 MJ 05)
                     #   (also the paper's sum '[6+6+9+9+11+13+11+15 = 80]' under the last question, 2006 ON 03 q8)
                     drop |= {id(t) for t in line_}
         ws = [t for t in ws if id(t) not in drop and not part_total(t, u) and not (pre09 and side_note(t, u))]
         if pre09:
-            ws = [t for t in ws if not (t['t'] == qn + '.' and t['x'] < 0.1 * u['w'])]
+            qx_ = 0.15 if (MP.CHEM and int(q['id'].split('_')[1][:4]) < 2005) else 0.1   # (C8) 2004 MJ 03: '1.' at x 90
+            ws = [t for t in ws if not (t['t'] == qn + '.' and t['x'] < qx_ * u['w'])]
             HEAD = {'QU.', 'QUESTION', 'MARK', 'MARKS', 'SCHEME', 'TARGET', 'GRADE', 'QU', 'NO.'}
             for y_ in {round(t['y']) for t in ws}:      # the column heads repeated at a page top ('QU. SCHEME MARK')
                 line_ = [t for t in ws if abs(t['y'] - y_) < 2.5]
@@ -1093,6 +1151,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
         plain = [t for lw in lines.values() for t in lw if not cand(t) and not in_marks(t, u)]
         indent = min([t['x'] for t in plain] + [u['w']])
         first_lw_ = next(iter(lines.values()), None) if (MP.CHEM and int(q['id'].split('_')[1][:4]) < 2009) else None
+        pre05_ = MP.CHEM and int(q['id'].split('_')[1][:4]) < 2005
         def lead_labels(lw):                          # 'n', '(a)', '(i)' at the start of a line: bold, or left of the answer text
             out_ = []                                 # (2013 MJ 51: labels printed in a plain font)
             indent_ = indent
@@ -1103,8 +1162,10 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                 if MP.CHEM and re.fullmatch(r'\d{1,2}', t['t']) and any(o is not t and o.get('s', 11) < 9 and re.fullmatch(r'st|nd|rd|th', o['t'])
                                                                     and -1 <= o['x'] - (t['x'] + t['w']) <= 2 for o in lw):
                     break                             # chemistry: '3rd box down ticked' - an ordinal, not the label 3 (C6)
-                if cand(t) and (t.get('b') or t['x'] + t['w'] <= indent_ + 1 or (out_ == [] and t['x'] < indent_ - 8 and COMBO_RE.match(t['t']))):
-                    out_.append(t)
+                if cand(t) and (t.get('b') or t['x'] + t['w'] <= indent_ + 1 or (out_ == [] and t['x'] < indent_ - 8 and COMBO_RE.match(t['t']))
+                                or (pre05_ and out_ and re.fullmatch(r'\((?:i|ii|iii|iv|v|vi|vii)\)', t['t']) and re.fullmatch(r'\([a-h]\)', out_[-1]['t'])
+                                    and t['x'] - (out_[-1]['x'] + out_[-1]['w']) < 40)):
+                    out_.append(t)                    # (C8) '(b) (i) Cu2+ ...' with its '(i)' at the answer indent (2004 MJ 03 q5)
                 else:
                     break
             return out_
@@ -1178,7 +1239,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
             forced = next((lab_ for pre_, lab_ in MS_SPLIT.get(q['id'], []) if body_txt.startswith(pre_)), None)
             if forced:
                 segs.append({'y0': y, 'labs': [], 'lines': [], 'forced': forced})
-                segs[-1]['lines'].append(lw)
+                segs[-1]['lines'].append([t for t in lw if t not in labs] if MP.CHEM else lw)   # (C8) the printed '(iii)' goes
                 continue
             # parts joined by one brace share one answer and one mark ('(d)(i) ... } both B1 (ii)', 2014 ON 21 q10): one row
             joined = labs and segs and any(b_[1] < y - 9 and y - 4 < b_[3] and b_[1] < segs[-1]['y0'] + 4 for b_ in braces)
