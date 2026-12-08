@@ -162,7 +162,12 @@ Read this first in every session. Update it before ending a session.
   NO mark scheme, like physics Nov 2002; totals and the 2003 ON MCQ key read by eye (run.SCAN_TOTALS / SCAN_KEYS, keyed
   with the syllabus); 2002 ON paper 1 has no MS file (no key). Combined MS files split by old_papers.py (2003 MJ
   ms_1-2-3-5-6, 2004 MJ ms.pdf by code; 2003 ON scan by page map SCAN_SPLIT).
-  NEXT chemistry: C8 pass 1 (GitHub, reasons pass1 C8), resolve reasons as classes, pass 2, Claude check, round 63.
+  2026-12-08 C8: pass-1 reasons resolved as classes (ERROR_PATTERNS 459, all gated chemistry < 2005; approved 2005-2009
+  sample rebuilt: no diff), GitHub pass 2 x4 (runs 47994651354, 47997574683, 48001413295, 48003189943), Claude check of
+  every page (25 overviews, 17 MS sheets): reasons 85 passed, 61 verified, 5 fixed, 0 open. Round 63 (25 items: 9 fixes to
+  confirm, 4 calibration, 1 question, 11 flagged) published on the shared page. Known: 2003 MJ 06 q5 grid under 5(c).
+  NEXT chemistry: read round 63 answers (db feedback_r63), fix wrong items as classes (gated < 2005), pass 2, approve C8
+  (approve.py --pending), docs, push.
   (old) NEXT chemistry: C7 - resolve the 133 reasons as classes (reasons.py classes / sheets), fixes, pass 2 (dispatch
   'pass2 C7 --skip-checks'), Claude check of every page, round 62.
   (old) NEXT chemistry: read round 61 (feedback_r61), fix wrong items as classes, approve C6 (papers with a mark scheme) and

@@ -912,3 +912,8 @@ the other open items (see earlier entries) still wait for approval; hourly task 
 - Round 62 (18 items) published on the shared page. Approved 2005-MJ changed by the gated rules: in the round.
 - (same day) Round 62 answered: 7 wrong -> class 458, run 4 clean, C7 approved. Dhruv: 'start next batch here'.
   C8 decision (asked): scanned mark schemes get NO mark scheme, like physics Nov 2002 (keys / totals read by eye).
+- 2026-12-08 C8 (2002-ON .. 2004-ON): pass-1 classes fixed (459: dot-image answer lines, examiner rule/boxes, symbol-font
+  arrows and Type 3 labels kept out of the barcode rule, page printed 15 pt left, path split only for small symbols, MS
+  label/total/part-mark variants, MS_SPLIT/MS_RELABEL entries). GitHub was down ~10 h (Actions outage: a ghost run stays
+  'queued' and push.sh waits on it - SKIP_WAIT=1 when nothing really runs). Claude check of every page found 4 more classes
+  (vertical lines lost in a path split, examiner boxes, left-shifted page, slanted rule). Round 63 published (25 items).
