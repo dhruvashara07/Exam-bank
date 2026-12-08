@@ -19,10 +19,11 @@ E3 2730 (11972 questions, 25668 answerable parts).
 Files: `syllabus/0625/sources.json` (where each PDF came from), `syllabus/0625/manifest.json` (stored copies),
 `pipeline/syllabus_fetch.py` (`... 0625` in the Action 'Syllabus'; `... 0625 --get` downloads them to out/syllabus/0625).
 
-## 2. The official names (to confirm with Dhruv)
+## 2. The official names (levels confirmed by Dhruv 2026-12-08)
 
 Cambridge's own levels in E3: **unit** 1-6, **topic** x.y, **subtopic** x.y.z (some topics have none), then numbered
-learning objectives (Core / Supplement) under each. Full list: `syllabus/0625/taxonomy.json` (77 nodes, DRAFT).
+learning objectives (Core / Supplement) under each. Full list: `syllabus/0625/taxonomy.json` (77 nodes, Cambridge's wording; FINAL). Tags use the finest level
+(subtopic where one exists); filters can show unit, topic or subtopic.
 
 1 Motion, forces and energy · 2 Thermal physics · 3 Waves · 4 Electricity and magnetism · 5 Nuclear physics ·
 6 Space physics.
@@ -47,9 +48,10 @@ off-syllabus ones left out. We never delete a question: off-syllabus is a filter
 - Each part: 1-3 codes, the first is the **main** one; a code is a subtopic where one exists, else the topic. The
   unit follows from the code.
 - MCQ (papers 1 / 2): one part, one or two codes.
-- **Topic page**: a question appears under every topic one of its parts has. Sorted: questions where this topic is
-  the main code of most marks first, then newest first. The matching parts are highlighted, the other parts stay
-  visible (the stem and earlier parts are often needed) but greyed / collapsed.
+- **Topic page** (Dhruv 2026-12-08): a question appears under every topic one of its parts has, always as the **whole
+  question exactly as printed** - no greying, no hiding, no reordering of parts (a part depends on the parts before
+  it). Only the list order of questions is ours: questions whose main code (most marks) is this topic first, then
+  newest first.
 - **Worksheet from a topic** (later): whole question by default; option 'only matching parts' keeps the stem and the
   matched parts and renumbers nothing (Cambridge labels stay).
 - **Current-syllabus filter**: a question shows when at least one part is in E3; its off-syllabus parts are marked
@@ -91,5 +93,6 @@ The same files per syllabus: `syllabus/<code>/sources.json` + taxonomy.json, `to
 maths 0607 follow 0625 once the method is settled.
 
 ## 9. Log
-- 2026-12-08: syllabi found and stored (12 PDFs; E1 only 2011). Draft taxonomy. Plan written; waiting for Dhruv to
-  confirm the unit / topic list (section 2) and the display rules (section 4).
+- 2026-12-08: syllabi found and stored (12 PDFs; E1 only 2011). Taxonomy written. Dhruv: unit / topic / subtopic as
+  Cambridge's levels (FINAL); a topic page shows whole questions as printed (no greying / reordering).
+  Next: the pilot (section 6.2).

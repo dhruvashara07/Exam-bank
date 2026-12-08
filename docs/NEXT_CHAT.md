@@ -6,7 +6,7 @@ Task: PROGRESS 'TOPICS NEXT'. Ask me with options only for real decisions. Keep 
 # Pipeline track: AS / A level (its own chat)
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly (you
 are the PIPELINE track), PROGRESS 'PIPELINE NEXT' first. Section 5 (usage budget) applies.
-Task: the AS / A level subject I picked (9702 physics or 9709 maths; PDFs uploaded per docs/UPLOAD.md): analysis and
+Task: AS / A level Physics 9702 (PDFs uploaded per docs/UPLOAD.md): analysis and
 docs/ALEVEL_PLAN.md like CHEM_PLAN (layouts, decisions for me, pilot sessions), then the pilot batch with the full cycle.
 Everything new is gated to that syllabus; 0625 / 0607 / 0620 must not move (golden 0). Ask me with options only for real
 decisions. Keep messages short.

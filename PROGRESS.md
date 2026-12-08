@@ -3,10 +3,10 @@
 Read this first in every session. Update it before ending a session.
 
 ## Two tracks (from 2026-12-08) - each chat edits only its own NEXT line
-- TOPICS NEXT (topics track, docs/TOPICS_PLAN.md): 0625 syllabi found and stored (release syllabus-0625, 12 PDFs:
-  E2 2016-2022 and E3 2023-2029 complete, E1 only 2011). Draft list syllabus/0625/taxonomy.json. Waiting for Dhruv to
-  confirm the unit / topic list and the display rules (TOPICS_PLAN 2 + 4); then the pilot (TOPICS_PLAN 6.2).
-- PIPELINE NEXT (pipeline track): AS / A level - Dhruv picks the subject (9702 physics or 9709 maths) and uploads the
+- TOPICS NEXT (topics track, docs/TOPICS_PLAN.md): syllabi stored (release syllabus-0625; E1 only 2011),
+  taxonomy FINAL (unit / topic / subtopic, Dhruv 2026-12-08), topic pages show whole questions as printed. Next: the
+  pilot - tag ~4 papers per era (all paper types), Dhruv's review page, docs/TOPIC_RULES.md (TOPICS_PLAN 6.2).
+- PIPELINE NEXT (pipeline track): AS / A level 9702 Physics (Dhruv 2026-12-08) - Dhruv uploads the
   PDFs (docs/UPLOAD.md, bulk: GitHub Desktop branch upload-*); then write docs/ALEVEL_PLAN.md like CHEM_PLAN (analysis,
   decisions, pilot) and run the batches. Chemistry is closed (owed work in the chemistry section below).
 
