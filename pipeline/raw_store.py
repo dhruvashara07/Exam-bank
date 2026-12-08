@@ -1,3 +1,4 @@
+import time
 """Original PDFs live in GitHub Releases, not in git (keeps the repo small and fast).
 
 One release per syllabus and year:  tag  raw-0625-2015  holds  0625_2015-MJ_qp_11.pdf, 0625_2015-MJ_ms_11.pdf, ...
@@ -37,8 +38,19 @@ def asset_of(r):
     return f'raw-{syl}-{folder[:4]}', f'{syl}_{folder}_{name}'
 
 
-def gh(*args, check=True):
-    return subprocess.run(['gh', *args], capture_output=True, text=True, check=check)
+def gh(*args, check=True, tries=4):
+    """gh with retries: a long upload (9702: 1700 PDFs) meets GitHub's secondary rate limit; a failed call is tried
+    again after 30 / 90 / 270 s before it counts (2026-12-08)."""
+    for i in range(tries):
+        r = subprocess.run(['gh', *args], capture_output=True, text=True)
+        if r.returncode == 0 or i == tries - 1:
+            break
+        if args[:2] == ('release', 'view') and 'not found' in (r.stderr or '').lower():
+            break                                   # a missing release is an answer, not a failure
+        time.sleep(30 * 3 ** i)
+    if check and r.returncode != 0:
+        raise subprocess.CalledProcessError(r.returncode, ['gh', *args], r.stdout, r.stderr)
+    return r
 
 
 def sha256(path):
