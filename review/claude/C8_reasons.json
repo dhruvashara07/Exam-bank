@@ -110,7 +110,8 @@
 "status": "open",
 "note": "",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "0620_2002ON_02_q01",
@@ -218,16 +219,40 @@
 },
 {
 "qid": "0620_2002ON_02_q05",
+"check": "checks.piece",
+"detail": "5 p10: barcode inside",
+"part": "",
+"blocking": true,
+"rid": "cbb28ee521",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
+},
+{
+"qid": "0620_2002ON_02_q05",
+"check": "checks.piece",
+"detail": "5(f) p12: barcode inside",
+"part": "5(f)",
+"blocking": true,
+"rid": "dbe47dcbc6",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
+},
+{
+"qid": "0620_2002ON_02_q05",
 "check": "fig_cut",
 "detail": "diagram1 top/left",
 "part": "",
 "blocking": false,
 "rid": "e9d0a6bfe4",
-"status": "not fixed",
+"status": "verified",
 "note": "examiner-column rule down the page no diagram; one path split at gaps; symbol-font arrows kept",
 "pattern": 459,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "0620_2002ON_03_q01",
@@ -694,7 +719,8 @@
 "status": "open",
 "note": "",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "0620_2003ON_02_q06",
@@ -1031,7 +1057,8 @@
 "status": "open",
 "note": "",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "gone"
 },
 {
 "qid": "0620_2004MJ_02_q02",
@@ -1043,7 +1070,8 @@
 "status": "open",
 "note": "",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "0620_2004MJ_02_q04",
@@ -1068,7 +1096,8 @@
 "status": "open",
 "note": "",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "0620_2004MJ_03_q01",
@@ -1132,7 +1161,8 @@
 "status": "open",
 "note": "",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "0620_2004MJ_03_q05",
@@ -1157,7 +1187,8 @@
 "status": "open",
 "note": "",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "0620_2004MJ_03_q06",
@@ -1195,7 +1226,8 @@
 "status": "open",
 "note": "",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "0620_2004MJ_05_q01",
@@ -1324,7 +1356,8 @@
 "status": "open",
 "note": "",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "0620_2004MJ_06_q04",
@@ -1336,7 +1369,8 @@
 "status": "open",
 "note": "",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "0620_2004MJ_06_q04",
@@ -1413,7 +1447,8 @@
 "status": "open",
 "note": "",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "0620_2004MJ_06_q08",
@@ -1934,6 +1969,18 @@
 "pattern": null,
 "from": "pass1",
 "pass2": "present"
+},
+{
+"qid": "0620_2004ON_06_q05",
+"check": "ms_marksum",
+"detail": "Marks column adds up to 13, question has 11 (hint: Guidance / max / OR rows give false hits)",
+"part": "",
+"blocking": false,
+"rid": "190ec2903d",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "0620_2004ON_06_q07",
