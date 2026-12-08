@@ -67,10 +67,20 @@ off-syllabus ones left out. We never delete a question: off-syllabus is a filter
 - **Current-syllabus filter**: a question shows when at least one part is in E3; its off-syllabus parts are marked
   'not in the current syllabus' and left out of marks totals / worksheets.
 
+## 4b. Decisions (Dhruv, 2026-12-08, before the pilot)
+- **Practical papers (5 / 6)**: each part gets its physics topic code(s) AND a **practical skills** code `PS.*`. The PS
+  list is built from the syllabus 'Practical assessment' section (experimental contexts + AO3 skills: measuring,
+  planning, tables / graphs, analysis, evaluation / precautions), official wording, in taxonomy.json before the pilot.
+  A theory-paper part that describes an experiment can carry a PS code too.
+- **Core / Extended per part**: every part gets `level: core | extended` (extended = it needs a Supplement objective of
+  the current syllabus). Off-syllabus parts take the level of their old syllabus objective.
+- **Default view = current syllabus**; questions whose every part is off-syllabus are not shown there, a filter can show
+  them. No advance decision needed beyond storing the tags (any view is a filter on the same tags).
+
 ## 5. Where the tags live (safe with the pipeline running in parallel)
 
 - Tags are **not** written into bank/ (the pipeline rebuilds those files). They live in `topics/0625/<paper>.json`:
-  `{qid: {"<part path>": {"codes": [...], "by": "claude|dhruv", "conf": 0-1}}}` and are merged into the question
+  `{qid: {"<part path>": {"codes": [...], "ps": [...], "level": "core|extended", "kw": [...candidates], "by": "claude|dhruv", "conf": 0-1}}}` and are merged into the question
   documents at publish (MongoDB sync; schema 5 adds `topics` per node, STORE_DESIGN rule 10).
 - A rebuild that changes a question's parts is caught: the merge reports parts with tags but no node (and nodes without
   tags) -> re-tag only those.
@@ -108,4 +118,5 @@ maths 0607 follow 0625 once the method is settled.
   Next: the pilot (section 6.2).
 - 2026-12-08: era mapping (eras.json), current objectives (objectives_E3.json), removed codes (8), demo of 3 questions
   shown to Dhruv (filter current / 2016-2022 / all, topic picker).
+- 2026-12-08: decisions 4b (practical skills codes, core / extended per part, current syllabus by default).
 - 2026-12-08: removed content renamed from invented X codes to official old names / numbers (E2-4.4 ...).

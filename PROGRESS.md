@@ -3,12 +3,16 @@
 Read this first in every session. Update it before ending a session.
 
 ## Two tracks (from 2026-12-08) - each chat edits only its own NEXT line
-- TOPICS NEXT (topics track, docs/TOPICS_PLAN.md): syllabi stored (release syllabus-0625; E1 only 2011),
-  taxonomy FINAL (unit / topic / subtopic, Dhruv 2026-12-08), topic pages show whole questions as printed. Next: the
-  pilot - tag ~4 papers per era (all paper types), Dhruv's review page, docs/TOPIC_RULES.md (TOPICS_PLAN 6.2).
-- PIPELINE NEXT (pipeline track): AS / A level 9702 Physics (Dhruv 2026-12-08) - Dhruv uploads the
-  PDFs (docs/UPLOAD.md, bulk: GitHub Desktop branch upload-*); then write docs/ALEVEL_PLAN.md like CHEM_PLAN (analysis,
-  decisions, pilot) and run the batches. Chemistry is closed (owed work in the chemistry section below).
+- TOPICS NEXT (topics track, docs/TOPICS_PLAN.md): ready for the pilot. Done: syllabi stored (release syllabus-0625),
+  taxonomy FINAL (unit / topic / subtopic + 8 removed codes with official old names E2-/E1-), eras.json (old headings ->
+  current codes), objectives_E3.json (332 objectives), demo tags (topics/0625/demo.json), decisions 4b (practical
+  skills PS codes, core / extended per part, current syllabus default). Next: build the PS list from the syllabus
+  'Practical assessment' section, then the pilot T0 (TOPICS_PLAN 6.2): ~4 papers per era (MCQ, theory, practical /
+  ATP), topics review page, Dhruv's review, docs/TOPIC_RULES.md. Track with batch_log.py (batches T0, T1 ...).
+- PIPELINE NEXT (pipeline track, docs/ALEVEL_PLAN.md): 9702 AS & A Level Physics. PDFs uploaded (store-as-phy, 1758
+  files -> Releases by the 'Upload batch' Action). Next: ALEVEL_PLAN section 3 - analysis of every paper type and its
+  ms, the 0607 / 0620 lessons to adopt early, the IGCSE-path refactor first (subjects.py board_exam), plan sections
+  4-6 with Dhruv's decisions, then pilot A0. Gaps to tell Dhruv: ALEVEL_PLAN 1.
 
 ## Chemistry 0620 (started 2026-11-25) - plan: docs/CHEM_PLAN.md, entry: docs/START_HERE.md, steps: docs/PLAYBOOK.md
 - 2026-11-25: analysis + CHEM_PLAN.md (Dhruv's decisions D1-D4: Unicode like physics + LaTeX only where needed; MS columns
