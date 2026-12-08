@@ -1,0 +1,42 @@
+name: Syllabus
+
+# Downloads a subject's official syllabus PDFs (syllabus/<code>/sources.json) into the release syllabus-<code>
+# and saves syllabus/<code>/manifest.json on main. Run by hand: Actions -> Syllabus -> Run workflow.
+on:
+  workflow_dispatch:
+    inputs:
+      code:
+        description: 'syllabus code, e.g. 0625'
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: syllabus
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - name: Download into Releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 pipeline/syllabus_fetch.py "${{ inputs.code }}"
+      - name: Save the manifest on main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp "syllabus/${{ inputs.code }}/manifest.json" /tmp/syl_manifest.json
+          git config user.name "exam-bank bot"
+          git config user.email "actions@users.noreply.github.com"
+          git fetch -q origin main
+          git checkout -q -f -B main origin/main
+          cp /tmp/syl_manifest.json "syllabus/${{ inputs.code }}/manifest.json"
+          git add "syllabus/${{ inputs.code }}/manifest.json"
+          SKIP_WAIT=1 pipeline/push.sh "Syllabus ${{ inputs.code }}: manifest"
