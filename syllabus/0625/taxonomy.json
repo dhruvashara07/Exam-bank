@@ -401,53 +401,61 @@
  ],
  "removed": [
   {
-   "code": "X.digital",
-   "name": "Digital electronics (logic gates)",
-   "not_in": "E3",
-   "valid": "E1 E2"
+   "code": "E2-4.4",
+   "name": "Digital electronics",
+   "official_source": "2016-2022 syllabus 4.4 (2002-2015: 4.3(d))",
+   "valid_in": "E1 E2",
+   "in_current": false
   },
   {
-   "code": "X.thermometry",
-   "name": "Measurement of temperature (thermometer design, thermocouple)",
-   "not_in": "E3",
-   "valid": "E1 E2"
+   "code": "E2-2.2.2",
+   "name": "Measurement of temperature",
+   "official_source": "2016-2022 syllabus 2.2.2 (2002-2015: 2.2(b))",
+   "valid_in": "E1 E2",
+   "in_current": false
   },
   {
-   "code": "X.thermalcap",
-   "name": "Thermal capacity (heat capacity C of an object)",
-   "not_in": "E3",
-   "valid": "E1 E2"
+   "code": "E2-2.2.3",
+   "name": "Thermal capacity (heat capacity)",
+   "official_source": "2016-2022 syllabus 2.2.3, the thermal capacity part (specific heat capacity is current 2.2.2)",
+   "valid_in": "E1 E2",
+   "in_current": false
   },
   {
-   "code": "X.gaslaws",
-   "name": "Gas laws beyond pV = constant (pressure / temperature laws)",
-   "not_in": "E3",
-   "valid": "E1 E2"
+   "code": "E2-2.1.4",
+   "name": "Pressure changes (gas laws other than pV = constant)",
+   "official_source": "2016-2022 syllabus 2.1.4, the part not in current 2.1.3",
+   "valid_in": "E1 E2",
+   "in_current": false
   },
   {
-   "code": "X.baro",
-   "name": "Barometers and manometers",
-   "not_in": "E3",
-   "valid": "E1 E2"
+   "code": "E2-1.8",
+   "name": "Pressure (barometers and manometers)",
+   "official_source": "2016-2022 syllabus 1.8, the barometer / manometer objectives",
+   "valid_in": "E1 E2",
+   "in_current": false
   },
   {
-   "code": "X.induction-charging",
-   "name": "Charging by induction (objective, not a heading)",
-   "not_in": "E3",
-   "valid": "E1 E2"
+   "code": "E2-4.2.1",
+   "name": "Electric charge (charging by induction)",
+   "official_source": "2016-2022 syllabus 4.2.1, one objective",
+   "valid_in": "E1 E2",
+   "in_current": false
   },
   {
-   "code": "X.capacitor-transistor",
-   "name": "Capacitors and transistors in circuits",
-   "not_in": "E2 E3",
-   "valid": "E1"
+   "code": "E1-4.3(c)",
+   "name": "Action and use of circuit components (capacitors and transistors)",
+   "official_source": "2002-2015 syllabus 4.3(c), removed 2016",
+   "valid_in": "E1",
+   "in_current": false
   },
   {
-   "code": "X.cro",
-   "name": "Cathode rays and the oscilloscope",
-   "not_in": "E2 E3",
-   "valid": "E1"
+   "code": "E1-4.6",
+   "name": "Cathode-ray oscilloscopes",
+   "official_source": "2002-2015 syllabus 4.6, removed 2016",
+   "valid_in": "E1",
+   "in_current": false
   }
  ],
- "note_objectives": "A part can also be off-syllabus below heading level (an objective removed in 2023); decide against objectives_E3.json and add an X code."
+ "removed_note": "Content not in the current syllabus keeps its OFFICIAL name and number from the old syllabus it came from (prefix E2- = 2016-2022 numbering, E1- = 2002-2015 numbering). Shown as e.g. 'Digital electronics - 2016-2022 syllabus 4.4'. Never deleted: the current-syllabus filter hides these parts, the 'all' view shows them."
 }

@@ -30,7 +30,7 @@ learning objectives (Core / Supplement) under each. Full list: `syllabus/0625/ta
 
 ## 2b. Old syllabuses mapped onto the current list (checked 2026-12-08)
 `syllabus/0625/eras.json`: every heading of the 2016-2022 booklet (59) and of the 2011 booklet (60) -> the current code
-its content now sits under, or an X code. `syllabus/0625/objectives_E3.json`: the 332 current learning objectives
+its content now sits under, or an old-syllabus code (E2-x.y / E1-x.y, section 3). `syllabus/0625/objectives_E3.json`: the 332 current learning objectives
 (Core / Supplement) per subtopic - the reference when tagging. Found while checking: Cambridge's 2023 list of removals
 is not complete. Single objectives went too (charging by induction is in 2016-2022 but not in 2023+), and 'gas laws'
 removed means the pressure / temperature laws (pV = constant stays, 2.1.3). So off-syllabus is decided per part
@@ -39,7 +39,9 @@ against the objectives, not only by heading. Demo: topics/0625/demo.json (3 real
 ## 3. One master list for every year (the key decision)
 
 Every question of every year is tagged with codes from the **current (E3) list**, plus a few extra codes for content
-that is not in E3 any more (`removed` in taxonomy.json: digital electronics, thermal capacity, gas laws, barometers,
+that is not in E3 any more. Those keep their **official name and number from the old syllabus** (Dhruv 2026-12-08):
+`E2-4.4 Digital electronics` (2016-2022 numbering), `E1-4.6 Cathode-ray oscilloscopes` (2002-2015 numbering); shown as
+'Digital electronics - 2016-2022 syllabus 4.4'. Nothing is discarded: they are only filtered (`removed` in taxonomy.json: digital electronics, thermal capacity, gas laws, barometers,
 measurement of temperature; capacitors / transistors and the oscilloscope before 2016). Each code knows the eras it is
 valid in. So one tagging pass gives every view:
 - **current syllabus** (default): every year's questions, but only parts whose codes are all valid in E3;
@@ -106,3 +108,4 @@ maths 0607 follow 0625 once the method is settled.
   Next: the pilot (section 6.2).
 - 2026-12-08: era mapping (eras.json), current objectives (objectives_E3.json), removed codes (8), demo of 3 questions
   shown to Dhruv (filter current / 2016-2022 / all, topic picker).
+- 2026-12-08: removed content renamed from invented X codes to official old names / numbers (E2-4.4 ...).
