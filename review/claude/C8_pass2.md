@@ -1,6 +1,6 @@
 # C8 pass 2 (diff against pass 1)
 
-Reasons: 151; verified 61, NOT FIXED 2, NEW 3; changed questions 5 (4 collateral).
+Reasons: 151; verified 61, NOT FIXED 2, NEW 0; changed questions 34 (27 collateral).
 
 Look only at: NOT FIXED, NEW and COLLATERAL changes (each is set to fixed / passed / ask).
 
@@ -11,26 +11,53 @@ Look only at: NOT FIXED, NEW and COLLATERAL changes (each is set to fixed / pass
 
 ## NEW
 
-- cbb28ee521 0620_2002ON_02_q05 checks.piece: 5 p10: barcode inside
-- dbe47dcbc6 0620_2002ON_02_q05 checks.piece: 5(f) p12: barcode inside
-- 190ec2903d 0620_2004ON_06_q05 ms_marksum: Marks column adds up to 13, question has 11 (hint: Guidance / max / OR rows give false hits)
 
 ## Changed questions
 
+- 0620_2002ON_02_q01 [q] expected
+- 0620_2002ON_02_q02 [q] COLLATERAL
+- 0620_2002ON_02_q03 [q] COLLATERAL
+- 0620_2002ON_02_q04 [q] COLLATERAL
 - 0620_2002ON_02_q05 [q] expected
-- 0620_2003MJ_02_q02 [ms] COLLATERAL
-- 0620_2004MJ_02_q01 [ms] COLLATERAL
-- 0620_2004ON_06_q04 [ms] COLLATERAL
+- 0620_2002ON_02_q06 [added] COLLATERAL
+- 0620_2002ON_05_q01 [q] COLLATERAL
+- 0620_2002ON_06_q01 [q] COLLATERAL
+- 0620_2002ON_06_q02 [q] COLLATERAL
+- 0620_2002ON_06_q03 [q] COLLATERAL
+- 0620_2002ON_06_q04 [q] COLLATERAL
+- 0620_2003MJ_02_q01 [q] COLLATERAL
+- 0620_2003MJ_03_q02 [q] COLLATERAL
+- 0620_2003MJ_06_q01 [q] COLLATERAL
+- 0620_2003MJ_06_q02 [q] COLLATERAL
+- 0620_2003MJ_06_q03 [ms] COLLATERAL
+- 0620_2003MJ_06_q05 [q] COLLATERAL
+- 0620_2003ON_02_q01 [q] COLLATERAL
+- 0620_2003ON_02_q02 [q] COLLATERAL
+- 0620_2003ON_02_q05 [q] COLLATERAL
+- 0620_2003ON_03_q03 [q] COLLATERAL
+- 0620_2003ON_05_q01 [q] COLLATERAL
+- 0620_2003ON_06_q01 [q] COLLATERAL
+- 0620_2004MJ_02_q02 [q] COLLATERAL
+- 0620_2004MJ_02_q04 [q] COLLATERAL
+- 0620_2004MJ_03_q03 [q] expected
+- 0620_2004MJ_06_q01 [q] expected
+- 0620_2004MJ_06_q02 [q] expected
+- 0620_2004MJ_06_q04 [q] expected
+- 0620_2004ON_02_q02 [q] COLLATERAL
+- 0620_2004ON_02_q06 [q] COLLATERAL
+- 0620_2004ON_03_q02 [q] COLLATERAL
+- 0620_2004ON_03_q04 [q] expected
 - 0620_2004ON_06_q05 [ms] COLLATERAL
 
 ## gone (open)
 
 - 0620_2003MJ_02_q01 fig_text: diagram7: (c) The structures of some halogen compo
 - 0620_2003MJ_06_q06 ms_table: row 2: table / graph drawn as lines
-- 0620_2003ON_03_q03 checks.figure: 0620_2003ON_03_q03ci_diagram1: crop cut: ink crosses the right edge
+- 0620_2003ON_02_q01 checks.figure: 0620_2003ON_02_q01c_diagram3: crop cut: 1 text line(s) half inside
 - 0620_2004MJ_02_q01 ms_marksum: Marks column adds up to 10, question has 17 (hint: Guidance / max / OR rows give false hits)
 - 0620_2004MJ_02_q04 fig_cut: diagram1 top
-- 0620_2004MJ_06_q03 checks.figure: 0620_2004MJ_06_q03_diagram1: crop cut: ink crosses the top edge
+- 0620_2004MJ_06_q04 checks.figure: 0620_2004MJ_06_q04_diagram2: crop cut: ink crosses the top edge
+- 0620_2004MJ_06_q04 fig_cut: diagram2 top
 - 0620_2004ON_02_q02 checks.figure: 0620_2004ON_02_q02_diagram1: crop cut: ink crosses the top edge
 - 0620_2004ON_03_q03 ms_align: 3(b)(i) 3(b)(ii) 3(b)(iii)
 
