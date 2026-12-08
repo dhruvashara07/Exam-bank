@@ -81,9 +81,10 @@ def strip_corner_marks(path):
                 continue
             for l in b['lines']:
                 for sp in l['spans']:
-                    if is_barcode_span(sp) and not (chem_old_ and re.fullmatch(r'\x01{3,}\x02', sp['text'].strip())):
-                        hits.append(fitz.Rect(sp['bbox']))   # (C8: chemistry before 2005 sets arrows '\x01\x01\x01\x02' in a
-                        #                                      symbol font, 2002 ON 02 q1 - an arrow of the picture, no barcode)
+                    if is_barcode_span(sp) and not (chem_old_ and 60 < sp['bbox'][1] and sp['bbox'][3] < H - 60):
+                        hits.append(fitz.Rect(sp['bbox']))   # (C8: chemistry before 2005 has no barcodes; its arrows
+                        #   '\x01\x01\x01\x02' in a symbol font (2002 ON 02 q1) and diagram labels in a Type 3 font with no
+                        #   text map ('waste gases', 2002 ON 02 q5) read as control characters - parts of the picture)
         if hits:
             for r in hits:
                 page.add_redact_annot(r, fill=False)

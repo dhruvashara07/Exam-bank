@@ -1810,3 +1810,7 @@ and '(1)' points. Only 3 MS pictures in the whole batch (all spec'd).
       is no mark; unlabelled 7(b)/7(c) printed under 7(a)(iii) (MS_SPLIT, now also applied in run.py for chemistry);
       '(iv)' after 3(c) = third mark of 3(d)(iii) (MS_RELABEL 0620_2003MJ_03).
     - 2004 MJ: the combined ms.pdf was not split on the Action (fetch regex); 2004 ON 03 MS cover prints 150 (slip, 80).
+    - (claude check after pass 2) diagram labels in a Type 3 font with no text map ('waste gases', 'firebrick lining',
+      2002 ON 02 q5) read as control characters: clean.py deleted spans wider than 60 pt as barcodes -> no barcode rule inside
+      pre-2005 chemistry pages (they have none). The '1 ... [3]' part-total rule needs a real column of >= 3 lone '1's (it
+      fired on '= 2' in 2004 MJ 02 q1 and dropped every [1]). '2 (HCl)' in question 2's answer column is no label.

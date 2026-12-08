@@ -958,8 +958,12 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
     ctot_x = None                                 # (C8) chemistry 2004 practicals: a '1' per line and the part total '[3]'
     if MP.CHEM and pre09 and not code_xs and int(q['id'].split('_')[1][:4]) < 2005:   # in a column right of them (2004 MJ 05/06)
         bx_ = [t['x'] / u['w'] for u in units for t in u['text'] if re.fullmatch(r'\[\d{1,2}\]', t['t']) and t['x'] > 0.72 * u['w']]
-        nx_ = [t['x'] / u['w'] for u in units for t in u['text'] if re.fullmatch(r'\d{1,2}', t['t']) and t['x'] > 0.72 * u['w']]
-        if bx_ and len(nx_) >= 2 and sorted(nx_)[len(nx_) // 2] < min(bx_) - 0.03:
+        nx_ = [t['x'] / u['w'] for u in units for t in u['text'] if re.fullmatch(r'\d{1,2}', t['t']) and t['x'] > 0.72 * u['w']
+               and not any(o is not t and abs(o['y'] - t['y']) < 2.5 and o['x'] > t['x'] and not re.fullmatch(r'\[\d{1,2}\]', o['t'])
+                           for o in u['text'])
+               and not any(o is not t and abs(o['y'] - t['y']) < 2.5 and 0 <= t['x'] - (o['x'] + o['w']) < 25 for o in u['text'])]
+        md_ = sorted(nx_)[len(nx_) // 2] if nx_ else None     # a COLUMN of lone '1's (>= 3, one x) left of the '[n]' column
+        if bx_ and len(nx_) >= 3 and sum(1 for v in nx_ if abs(v - md_) < 0.015) >= 3 and md_ < min(bx_) - 0.03:
             ctot_x = min(bx_) - 0.01
 
     def part_total(t, u):                         # pre-2009 with codes: a bare number in the marks area is the part total
@@ -1147,7 +1151,9 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                 lines = collections.OrderedDict((k_, v_) for k_, v_ in lines.items() if v_)
         cand = lambda t: ((LABEL_RE.match(t['t']) or COMBO_RE.match(t['t']) or (pre09 and (NUMLAB_RE.match(t['t']) or RANGE_RE.match(t['t']))))
                           and t['x'] < 0.3 * u['w']
-                          and (not t['t'].isdigit() or t['t'] == qn))   # an answer '92' is not a label (2013 MJ 23 q12)
+                          and (not t['t'].isdigit() or t['t'] == qn)    # an answer '92' is not a label (2013 MJ 23 q12)
+                          and not (t['t'].isdigit() and MP.CHEM and int(q['id'].split('_')[1][:4]) < 2005 and t['x'] > 0.12 * u['w']))
+        #   (C8: '2 (HCl)' in the answer column of question 2 is the answer's coefficient, 2003 MJ 02 2(d)(i))
         plain = [t for lw in lines.values() for t in lw if not cand(t) and not in_marks(t, u)]
         indent = min([t['x'] for t in plain] + [u['w']])
         first_lw_ = next(iter(lines.values()), None) if (MP.CHEM and int(q['id'].split('_')[1][:4]) < 2009) else None

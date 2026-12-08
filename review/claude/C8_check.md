@@ -1,0 +1,340 @@
+# Claude check C8
+
+Papers: 25. Doubtful questions: 303 (+0 random).
+
+## Rules
+
+- [ ] checks.py: 0 blocking problems on every paper
+- [ ] maths_check content: 0 hits or each passed below
+- [ ] maths_check appearance: 0 hits or each passed below
+- [ ] golden.py: 0 changed cuts, nothing under 0625-physics
+- [ ] every side-by-side sheet read (list below)
+
+## Doubtful (tick = matches the print; write the reason, or the pattern number if fixed)
+
+- [ ] 0620_2002ON_01_q01: q_font: 34 words in sans - reason:
+- [ ] 0620_2002ON_01_q02: q_font: 18 words in sans - reason:
+- [ ] 0620_2002ON_01_q03: q_font: 22 words in sans - reason:
+- [ ] 0620_2002ON_01_q04: q_font: 30 words in sans - reason:
+- [ ] 0620_2002ON_01_q05: q_font: 39 words in sans - reason:
+- [ ] 0620_2002ON_01_q06: q_font: 26 words in sans - reason:
+- [ ] 0620_2002ON_01_q07: q_font: 32 words in sans - reason:
+- [ ] 0620_2002ON_01_q08: q_font: 34 words in sans - reason:
+- [ ] 0620_2002ON_01_q09: q_font: 68 words in sans - reason:
+- [ ] 0620_2002ON_01_q10: q_font: 18 words in sans - reason:
+- [ ] 0620_2002ON_01_q11: q_font: 38 words in sans - reason:
+- [ ] 0620_2002ON_01_q12: q_font: 37 words in sans - reason:
+- [ ] 0620_2002ON_01_q13: q_font: 33 words in sans - reason:
+- [ ] 0620_2002ON_01_q14: q_font: 40 words in sans - reason:
+- [ ] 0620_2002ON_01_q15: q_font: 68 words in sans - reason:
+- [ ] 0620_2002ON_01_q16: q_font: 27 words in sans - reason:
+- [ ] 0620_2002ON_01_q17: q_font: 23 words in sans - reason:
+- [ ] 0620_2002ON_01_q18: q_font: 19 words in sans - reason:
+- [ ] 0620_2002ON_01_q19: q_font: 30 words in sans - reason:
+- [ ] 0620_2002ON_01_q20: q_font: 19 words in sans - reason:
+- [ ] 0620_2002ON_01_q21: q_font: 28 words in sans - reason:
+- [ ] 0620_2002ON_01_q22: q_font: 34 words in sans - reason:
+- [ ] 0620_2002ON_01_q23: q_font: 39 words in sans - reason:
+- [ ] 0620_2002ON_01_q24: q_font: 51 words in sans - reason:
+- [ ] 0620_2002ON_01_q25: q_font: 22 words in sans - reason:
+- [ ] 0620_2002ON_01_q26: q_font: 29 words in sans - reason:
+- [ ] 0620_2002ON_01_q27: q_font: 22 words in sans - reason:
+- [ ] 0620_2002ON_01_q28: q_font: 60 words in sans - reason:
+- [ ] 0620_2002ON_01_q29: q_font: 21 words in sans - reason:
+- [ ] 0620_2002ON_01_q30: q_font: 25 words in sans - reason:
+- [ ] 0620_2002ON_01_q31: q_font: 17 words in sans - reason:
+- [ ] 0620_2002ON_01_q32: q_font: 46 words in sans - reason:
+- [ ] 0620_2002ON_01_q33: q_font: 46 words in sans - reason:
+- [ ] 0620_2002ON_01_q34: q_font: 33 words in sans - reason:
+- [ ] 0620_2002ON_01_q35: q_font: 32 words in sans - reason:
+- [ ] 0620_2002ON_01_q36: q_font: 47 words in sans - reason:
+- [ ] 0620_2002ON_01_q37: q_font: 40 words in sans - reason:
+- [ ] 0620_2002ON_01_q38: q_font: 18 words in sans - reason:
+- [ ] 0620_2002ON_01_q39: q_font: 27 words in sans - reason:
+- [ ] 0620_2002ON_01_q40: q_font: 36 words in sans - reason:
+- [ ] 0620_2002ON_02_q01: q_font: 229 words in sans - reason:
+- [ ] 0620_2002ON_02_q02: q_font: 264 words in sans - reason:
+- [ ] 0620_2002ON_02_q03: q_font: 164 words in sans - reason:
+- [ ] 0620_2002ON_02_q04: q_font: 191 words in sans - reason:
+- [ ] 0620_2002ON_02_q05: q_font: 573 words in sans; fig_cut: diagram1 top/left - reason:
+- [ ] 0620_2002ON_03_q01: q_font: 249 words in sans - reason:
+- [ ] 0620_2002ON_03_q02: q_font: 261 words in sans - reason:
+- [ ] 0620_2002ON_03_q03: q_font: 275 words in sans - reason:
+- [ ] 0620_2002ON_03_q04: q_font: 209 words in sans - reason:
+- [ ] 0620_2002ON_03_q05: q_font: 199 words in sans - reason:
+- [ ] 0620_2002ON_05_q01: q_font: 398 words in sans - reason:
+- [ ] 0620_2002ON_05_q02: q_font: 244 words in sans - reason:
+- [ ] 0620_2002ON_06_q01: q_font: 82 words in sans; fig_cut: diagram2 top - reason:
+- [ ] 0620_2002ON_06_q02: q_font: 78 words in sans - reason:
+- [ ] 0620_2002ON_06_q03: q_font: 148 words in sans - reason:
+- [ ] 0620_2002ON_06_q04: q_font: 318 words in sans; fig_text: diagram1: maximum temperature reached after magnes - reason:
+- [ ] 0620_2002ON_06_q05: q_font: 196 words in sans - reason:
+- [ ] 0620_2002ON_06_q06: q_font: 119 words in sans - reason:
+- [ ] 0620_2002ON_06_q07: q_font: 51 words in sans - reason:
+- [ ] 0620_2003MJ_01_q01: q_font: 17 words in sans - reason:
+- [ ] 0620_2003MJ_01_q02: q_font: 33 words in sans - reason:
+- [ ] 0620_2003MJ_01_q03: q_font: 32 words in sans - reason:
+- [ ] 0620_2003MJ_01_q04: q_font: 36 words in sans - reason:
+- [ ] 0620_2003MJ_01_q05: q_font: 21 words in sans - reason:
+- [ ] 0620_2003MJ_01_q06: q_font: 33 words in sans - reason:
+- [ ] 0620_2003MJ_01_q07: q_font: 38 words in sans - reason:
+- [ ] 0620_2003MJ_01_q08: q_font: 69 words in sans - reason:
+- [ ] 0620_2003MJ_01_q09: q_font: 59 words in sans - reason:
+- [ ] 0620_2003MJ_01_q10: q_font: 43 words in sans - reason:
+- [ ] 0620_2003MJ_01_q11: q_font: 35 words in sans - reason:
+- [ ] 0620_2003MJ_01_q12: q_font: 32 words in sans - reason:
+- [ ] 0620_2003MJ_01_q13: q_font: 38 words in sans - reason:
+- [ ] 0620_2003MJ_01_q14: q_font: 28 words in sans - reason:
+- [ ] 0620_2003MJ_01_q15: q_font: 41 words in sans - reason:
+- [ ] 0620_2003MJ_01_q16: q_font: 63 words in sans - reason:
+- [ ] 0620_2003MJ_01_q17: q_font: 60 words in sans - reason:
+- [ ] 0620_2003MJ_01_q18: q_font: 41 words in sans - reason:
+- [ ] 0620_2003MJ_01_q19: q_font: 24 words in sans - reason:
+- [ ] 0620_2003MJ_01_q20: q_font: 30 words in sans - reason:
+- [ ] 0620_2003MJ_01_q21: q_font: 31 words in sans - reason:
+- [ ] 0620_2003MJ_01_q22: q_font: 44 words in sans - reason:
+- [ ] 0620_2003MJ_01_q23: q_font: 45 words in sans - reason:
+- [ ] 0620_2003MJ_01_q24: q_font: 54 words in sans - reason:
+- [ ] 0620_2003MJ_01_q25: q_font: 19 words in sans - reason:
+- [ ] 0620_2003MJ_01_q26: q_font: 85 words in sans - reason:
+- [ ] 0620_2003MJ_01_q27: q_font: 51 words in sans - reason:
+- [ ] 0620_2003MJ_01_q28: q_font: 27 words in sans - reason:
+- [ ] 0620_2003MJ_01_q29: q_font: 42 words in sans - reason:
+- [ ] 0620_2003MJ_01_q30: q_font: 44 words in sans - reason:
+- [ ] 0620_2003MJ_01_q31: q_font: 43 words in sans - reason:
+- [ ] 0620_2003MJ_01_q32: q_font: 29 words in sans - reason:
+- [ ] 0620_2003MJ_01_q33: q_font: 52 words in sans - reason:
+- [ ] 0620_2003MJ_01_q34: q_font: 53 words in sans - reason:
+- [ ] 0620_2003MJ_01_q35: q_font: 31 words in sans - reason:
+- [ ] 0620_2003MJ_01_q36: q_font: 26 words in sans - reason:
+- [ ] 0620_2003MJ_01_q37: q_font: 42 words in sans - reason:
+- [ ] 0620_2003MJ_01_q38: q_font: 63 words in sans - reason:
+- [ ] 0620_2003MJ_01_q39: q_font: 13 words in sans - reason:
+- [ ] 0620_2003MJ_01_q40: q_font: 25 words in sans - reason:
+- [ ] 0620_2003MJ_02_q01: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 172 words in sans - reason:
+- [ ] 0620_2003MJ_02_q02: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 230 words in sans - reason:
+- [ ] 0620_2003MJ_02_q03: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 350 words in sans; fig_text: diagram2: cotton wool soaked in cotton wool soaked - reason:
+- [ ] 0620_2003MJ_02_q04: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 204 words in sans - reason:
+- [ ] 0620_2003MJ_02_q05: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 149 words in sans - reason:
+- [ ] 0620_2003MJ_02_q06: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 354 words in sans - reason:
+- [ ] 0620_2003MJ_03_q01: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 248 words in sans - reason:
+- [ ] 0620_2003MJ_03_q02: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 280 words in sans - reason:
+- [ ] 0620_2003MJ_03_q03: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 208 words in sans - reason:
+- [ ] 0620_2003MJ_03_q04: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 186 words in sans - reason:
+- [ ] 0620_2003MJ_03_q05: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 273 words in sans - reason:
+- [ ] 0620_2003MJ_05_q01: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 379 words in sans - reason:
+- [ ] 0620_2003MJ_05_q02: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 310 words in sans; q_rule: part None: full-width rule at the bottom; q_rule: part a: full-width rule at the bottom - reason:
+- [ ] 0620_2003MJ_06_q01: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 52 words in sans - reason:
+- [ ] 0620_2003MJ_06_q02: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 290 words in sans - reason:
+- [ ] 0620_2003MJ_06_q03: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 310 words in sans; fig_text: diagram1: initial burette reading/cm3 final burett - reason:
+- [ ] 0620_2003MJ_06_q04: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 310 words in sans; q_rule: part None: full-width rule at the bottom; q_rule: part a: full-width rule at the bottom - reason:
+- [ ] 0620_2003MJ_06_q05: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 117 words in sans - reason:
+- [ ] 0620_2003MJ_06_q06: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 53 words in sans - reason:
+- [ ] 0620_2003ON_01_q01: q_font: 38 words in sans - reason:
+- [ ] 0620_2003ON_01_q02: q_font: 36 words in sans - reason:
+- [ ] 0620_2003ON_01_q03: q_font: 32 words in sans - reason:
+- [ ] 0620_2003ON_01_q04: q_font: 43 words in sans - reason:
+- [ ] 0620_2003ON_01_q05: q_font: 36 words in sans - reason:
+- [ ] 0620_2003ON_01_q06: q_font: 33 words in sans - reason:
+- [ ] 0620_2003ON_01_q07: q_font: 21 words in sans - reason:
+- [ ] 0620_2003ON_01_q08: q_font: 32 words in sans - reason:
+- [ ] 0620_2003ON_01_q09: q_font: 35 words in sans - reason:
+- [ ] 0620_2003ON_01_q10: q_font: 41 words in sans - reason:
+- [ ] 0620_2003ON_01_q11: q_font: 26 words in sans - reason:
+- [ ] 0620_2003ON_01_q12: q_font: 18 words in sans - reason:
+- [ ] 0620_2003ON_01_q13: q_font: 33 words in sans - reason:
+- [ ] 0620_2003ON_01_q14: q_font: 28 words in sans - reason:
+- [ ] 0620_2003ON_01_q15: q_font: 36 words in sans - reason:
+- [ ] 0620_2003ON_01_q16: q_font: 22 words in sans - reason:
+- [ ] 0620_2003ON_01_q17: q_font: 55 words in sans - reason:
+- [ ] 0620_2003ON_01_q18: q_font: 42 words in sans - reason:
+- [ ] 0620_2003ON_01_q19: q_font: 39 words in sans - reason:
+- [ ] 0620_2003ON_01_q20: q_font: 27 words in sans - reason:
+- [ ] 0620_2003ON_01_q21: q_font: 45 words in sans - reason:
+- [ ] 0620_2003ON_01_q22: q_font: 39 words in sans - reason:
+- [ ] 0620_2003ON_01_q23: q_font: 39 words in sans - reason:
+- [ ] 0620_2003ON_01_q24: q_font: 40 words in sans - reason:
+- [ ] 0620_2003ON_01_q25: q_font: 38 words in sans - reason:
+- [ ] 0620_2003ON_01_q26: q_font: 38 words in sans - reason:
+- [ ] 0620_2003ON_01_q27: q_font: 35 words in sans - reason:
+- [ ] 0620_2003ON_01_q28: q_font: 60 words in sans - reason:
+- [ ] 0620_2003ON_01_q29: q_font: 17 words in sans - reason:
+- [ ] 0620_2003ON_01_q30: q_font: 34 words in sans - reason:
+- [ ] 0620_2003ON_01_q31: q_font: 24 words in sans - reason:
+- [ ] 0620_2003ON_01_q32: q_font: 24 words in sans - reason:
+- [ ] 0620_2003ON_01_q33: q_font: 40 words in sans - reason:
+- [ ] 0620_2003ON_01_q34: q_font: 33 words in sans - reason:
+- [ ] 0620_2003ON_01_q35: q_font: 36 words in sans - reason:
+- [ ] 0620_2003ON_01_q36: q_font: 16 words in sans - reason:
+- [ ] 0620_2003ON_01_q37: q_font: 22 words in sans - reason:
+- [ ] 0620_2003ON_01_q38: q_font: 41 words in sans - reason:
+- [ ] 0620_2003ON_01_q39: q_font: 24 words in sans - reason:
+- [ ] 0620_2003ON_01_q40: q_font: 23 words in sans - reason:
+- [ ] 0620_2003ON_02_q01: q_font: 241 words in sans - reason:
+- [ ] 0620_2003ON_02_q02: q_font: 315 words in sans - reason:
+- [ ] 0620_2003ON_02_q03: q_font: 216 words in sans - reason:
+- [ ] 0620_2003ON_02_q04: q_font: 280 words in sans - reason:
+- [ ] 0620_2003ON_02_q05: q_font: 242 words in sans - reason:
+- [ ] 0620_2003ON_02_q06: q_font: 258 words in sans - reason:
+- [ ] 0620_2003ON_03_q01: q_font: 278 words in sans - reason:
+- [ ] 0620_2003ON_03_q02: q_font: 324 words in sans - reason:
+- [ ] 0620_2003ON_03_q03: q_font: 240 words in sans - reason:
+- [ ] 0620_2003ON_03_q04: q_font: 245 words in sans - reason:
+- [ ] 0620_2003ON_03_q05: q_font: 277 words in sans - reason:
+- [ ] 0620_2003ON_05_q01: q_font: 469 words in sans - reason:
+- [ ] 0620_2003ON_05_q02: q_font: 203 words in sans; q_rule: part None: full-width rule at the bottom; q_rule: part a: full-width rule at the bottom; q_rule: part ii: full-width rule at the bottom; q_rule: part c: full-width rule at the bottom; q_rule: part d: full-width rule at the bottom - reason:
+- [ ] 0620_2003ON_06_q01: q_font: 39 words in sans - reason:
+- [ ] 0620_2003ON_06_q02: q_font: 180 words in sans - reason:
+- [ ] 0620_2003ON_06_q03: q_font: 438 words in sans - reason:
+- [ ] 0620_2003ON_06_q04: q_font: 241 words in sans - reason:
+- [ ] 0620_2003ON_06_q05: q_font: 101 words in sans - reason:
+- [ ] 0620_2003ON_06_q06: q_font: 73 words in sans - reason:
+- [ ] 0620_2004MJ_01_q01: q_font: 53 words in sans - reason:
+- [ ] 0620_2004MJ_01_q02: q_font: 34 words in sans - reason:
+- [ ] 0620_2004MJ_01_q03: q_font: 41 words in sans - reason:
+- [ ] 0620_2004MJ_01_q04: q_font: 45 words in sans - reason:
+- [ ] 0620_2004MJ_01_q05: q_font: 23 words in sans - reason:
+- [ ] 0620_2004MJ_01_q06: q_font: 30 words in sans - reason:
+- [ ] 0620_2004MJ_01_q07: q_font: 24 words in sans - reason:
+- [ ] 0620_2004MJ_01_q08: q_font: 39 words in sans - reason:
+- [ ] 0620_2004MJ_01_q09: q_font: 87 words in sans - reason:
+- [ ] 0620_2004MJ_01_q10: q_font: 29 words in sans - reason:
+- [ ] 0620_2004MJ_01_q11: q_font: 45 words in sans - reason:
+- [ ] 0620_2004MJ_01_q12: q_font: 52 words in sans - reason:
+- [ ] 0620_2004MJ_01_q13: q_font: 42 words in sans - reason:
+- [ ] 0620_2004MJ_01_q14: q_font: 24 words in sans - reason:
+- [ ] 0620_2004MJ_01_q15: q_font: 52 words in sans - reason:
+- [ ] 0620_2004MJ_01_q16: q_font: 47 words in sans - reason:
+- [ ] 0620_2004MJ_01_q17: q_font: 53 words in sans - reason:
+- [ ] 0620_2004MJ_01_q18: q_font: 31 words in sans - reason:
+- [ ] 0620_2004MJ_01_q19: q_font: 34 words in sans - reason:
+- [ ] 0620_2004MJ_01_q20: q_font: 34 words in sans - reason:
+- [ ] 0620_2004MJ_01_q21: q_font: 46 words in sans - reason:
+- [ ] 0620_2004MJ_01_q22: q_font: 36 words in sans - reason:
+- [ ] 0620_2004MJ_01_q23: q_font: 25 words in sans - reason:
+- [ ] 0620_2004MJ_01_q24: q_font: 47 words in sans - reason:
+- [ ] 0620_2004MJ_01_q25: q_font: 38 words in sans - reason:
+- [ ] 0620_2004MJ_01_q26: q_font: 40 words in sans - reason:
+- [ ] 0620_2004MJ_01_q27: q_font: 27 words in sans - reason:
+- [ ] 0620_2004MJ_01_q28: q_font: 23 words in sans - reason:
+- [ ] 0620_2004MJ_01_q29: q_font: 53 words in sans - reason:
+- [ ] 0620_2004MJ_01_q30: q_font: 61 words in sans - reason:
+- [ ] 0620_2004MJ_01_q31: q_font: 44 words in sans - reason:
+- [ ] 0620_2004MJ_01_q32: q_font: 75 words in sans - reason:
+- [ ] 0620_2004MJ_01_q33: q_font: 22 words in sans - reason:
+- [ ] 0620_2004MJ_01_q34: q_font: 25 words in sans - reason:
+- [ ] 0620_2004MJ_01_q35: q_font: 25 words in sans - reason:
+- [ ] 0620_2004MJ_01_q36: q_font: 29 words in sans - reason:
+- [ ] 0620_2004MJ_01_q37: q_font: 14 words in sans - reason:
+- [ ] 0620_2004MJ_01_q38: q_font: 40 words in sans - reason:
+- [ ] 0620_2004MJ_01_q39: q_font: 47 words in sans - reason:
+- [ ] 0620_2004MJ_01_q40: q_font: 51 words in sans - reason:
+- [ ] 0620_2004MJ_02_q01: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 281 words in sans - reason:
+- [ ] 0620_2004MJ_02_q02: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 179 words in sans - reason:
+- [ ] 0620_2004MJ_02_q03: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 132 words in sans - reason:
+- [ ] 0620_2004MJ_02_q04: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 206 words in sans - reason:
+- [ ] 0620_2004MJ_02_q05: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 263 words in sans - reason:
+- [ ] 0620_2004MJ_02_q06: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 342 words in sans - reason:
+- [ ] 0620_2004MJ_03_q01: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 172 words in sans - reason:
+- [ ] 0620_2004MJ_03_q02: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 310 words in sans - reason:
+- [ ] 0620_2004MJ_03_q03: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 134 words in sans - reason:
+- [ ] 0620_2004MJ_03_q04: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 186 words in sans - reason:
+- [ ] 0620_2004MJ_03_q05: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 218 words in sans - reason:
+- [ ] 0620_2004MJ_03_q06: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 211 words in sans - reason:
+- [ ] 0620_2004MJ_03_q07: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 215 words in sans - reason:
+- [ ] 0620_2004MJ_05_q01: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 359 words in sans - reason:
+- [ ] 0620_2004MJ_05_q02: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 256 words in sans; q_rule: part None: full-width rule at the bottom; q_rule: part b: full-width rule at the bottom - reason:
+- [ ] 0620_2004MJ_06_q01: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 63 words in sans - reason:
+- [ ] 0620_2004MJ_06_q02: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 39 words in sans - reason:
+- [ ] 0620_2004MJ_06_q03: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 85 words in sans - reason:
+- [ ] 0620_2004MJ_06_q04: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 362 words in sans; fig_cut: diagram2 top - reason:
+- [ ] 0620_2004MJ_06_q05: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 200 words in sans; q_rule: part None: full-width rule at the bottom - reason:
+- [ ] 0620_2004MJ_06_q06: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 48 words in sans - reason:
+- [ ] 0620_2004MJ_06_q07: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 89 words in sans - reason:
+- [ ] 0620_2004MJ_06_q08: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 79 words in sans; q_rule: part None: full-width rule at the bottom - reason:
+- [ ] 0620_2004ON_01_q01: q_font: 48 words in sans - reason:
+- [ ] 0620_2004ON_01_q02: q_font: 41 words in sans - reason:
+- [ ] 0620_2004ON_01_q03: q_font: 46 words in sans - reason:
+- [ ] 0620_2004ON_01_q04: q_font: 65 words in sans - reason:
+- [ ] 0620_2004ON_01_q05: q_font: 39 words in sans - reason:
+- [ ] 0620_2004ON_01_q06: q_font: 16 words in sans - reason:
+- [ ] 0620_2004ON_01_q07: q_font: 16 words in sans - reason:
+- [ ] 0620_2004ON_01_q08: q_font: 16 words in sans - reason:
+- [ ] 0620_2004ON_01_q09: q_font: 49 words in sans - reason:
+- [ ] 0620_2004ON_01_q10: q_font: 21 words in sans - reason:
+- [ ] 0620_2004ON_01_q11: q_font: 48 words in sans - reason:
+- [ ] 0620_2004ON_01_q12: q_font: 49 words in sans - reason:
+- [ ] 0620_2004ON_01_q13: q_font: 55 words in sans - reason:
+- [ ] 0620_2004ON_01_q14: q_font: 29 words in sans - reason:
+- [ ] 0620_2004ON_01_q15: q_font: 18 words in sans - reason:
+- [ ] 0620_2004ON_01_q16: q_font: 46 words in sans - reason:
+- [ ] 0620_2004ON_01_q17: q_font: 37 words in sans - reason:
+- [ ] 0620_2004ON_01_q18: q_font: 18 words in sans - reason:
+- [ ] 0620_2004ON_01_q19: q_font: 42 words in sans - reason:
+- [ ] 0620_2004ON_01_q20: q_font: 49 words in sans - reason:
+- [ ] 0620_2004ON_01_q21: q_font: 32 words in sans - reason:
+- [ ] 0620_2004ON_01_q22: q_font: 38 words in sans - reason:
+- [ ] 0620_2004ON_01_q23: q_font: 35 words in sans - reason:
+- [ ] 0620_2004ON_01_q24: q_font: 53 words in sans - reason:
+- [ ] 0620_2004ON_01_q25: q_font: 51 words in sans - reason:
+- [ ] 0620_2004ON_01_q26: q_font: 24 words in sans - reason:
+- [ ] 0620_2004ON_01_q27: q_font: 26 words in sans - reason:
+- [ ] 0620_2004ON_01_q28: q_font: 41 words in sans - reason:
+- [ ] 0620_2004ON_01_q29: q_font: 28 words in sans - reason:
+- [ ] 0620_2004ON_01_q30: q_font: 37 words in sans - reason:
+- [ ] 0620_2004ON_01_q31: q_font: 48 words in sans - reason:
+- [ ] 0620_2004ON_01_q32: q_font: 15 words in sans - reason:
+- [ ] 0620_2004ON_01_q33: q_font: 50 words in sans - reason:
+- [ ] 0620_2004ON_01_q34: q_font: 69 words in sans - reason:
+- [ ] 0620_2004ON_01_q35: q_font: 36 words in sans - reason:
+- [ ] 0620_2004ON_01_q36: q_font: 10 words in sans - reason:
+- [ ] 0620_2004ON_01_q37: q_font: 23 words in sans - reason:
+- [ ] 0620_2004ON_01_q38: q_font: 49 words in sans - reason:
+- [ ] 0620_2004ON_01_q39: q_font: 25 words in sans - reason:
+- [ ] 0620_2004ON_01_q40: q_font: 50 words in sans - reason:
+- [ ] 0620_2004ON_02_q01: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 251 words in sans - reason:
+- [ ] 0620_2004ON_02_q02: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 350 words in sans - reason:
+- [ ] 0620_2004ON_02_q03: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 306 words in sans - reason:
+- [ ] 0620_2004ON_02_q04: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 290 words in sans - reason:
+- [ ] 0620_2004ON_02_q05: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 143 words in sans - reason:
+- [ ] 0620_2004ON_02_q06: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 330 words in sans - reason:
+- [ ] 0620_2004ON_03_q01: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 189 words in sans; fig_cut: diagram1 right; fig_cut: diagram2 top - reason:
+- [ ] 0620_2004ON_03_q02: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 63 words in sans; fig_text: diagram1: 2 to remove the unreacted copper(II) oxi - reason:
+- [ ] 0620_2004ON_03_q03: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 128 words in sans - reason:
+- [ ] 0620_2004ON_03_q04: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 134 words in sans - reason:
+- [ ] 0620_2004ON_03_q05: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 149 words in sans - reason:
+- [ ] 0620_2004ON_03_q06: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 162 words in sans - reason:
+- [ ] 0620_2004ON_03_q07: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 139 words in sans - reason:
+- [ ] 0620_2004ON_03_q08: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 164 words in sans - reason:
+- [ ] 0620_2004ON_05_q01: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 347 words in sans; fig_cut: diagram1 top - reason:
+- [ ] 0620_2004ON_05_q02: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 218 words in sans - reason:
+- [ ] 0620_2004ON_06_q01: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 40 words in sans - reason:
+- [ ] 0620_2004ON_06_q02: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 66 words in sans - reason:
+- [ ] 0620_2004ON_06_q03: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 58 words in sans - reason:
+- [ ] 0620_2004ON_06_q04: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 304 words in sans - reason:
+- [ ] 0620_2004ON_06_q05: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 193 words in sans - reason:
+- [ ] 0620_2004ON_06_q06: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 89 words in sans - reason:
+- [ ] 0620_2004ON_06_q07: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 59 words in sans - reason:
+
+## Random
+
+
+## Sheets
+
+/home/claude/exam-bank/out/claude_check/C8/ms_0.png (900, 1399)
+/home/claude/exam-bank/out/claude_check/C8/ms_1.png (900, 1748)
+/home/claude/exam-bank/out/claude_check/C8/ms_2.png (900, 1451)
+/home/claude/exam-bank/out/claude_check/C8/ms_3.png (900, 943)
+/home/claude/exam-bank/out/claude_check/C8/ms_4.png (900, 902)
+/home/claude/exam-bank/out/claude_check/C8/ms_5.png (900, 1337)
+/home/claude/exam-bank/out/claude_check/C8/ms_6.png (900, 1463)
+/home/claude/exam-bank/out/claude_check/C8/ms_7.png (900, 1410)
+/home/claude/exam-bank/out/claude_check/C8/ms_8.png (900, 1052)
+/home/claude/exam-bank/out/claude_check/C8/ms_9.png (900, 837)
+/home/claude/exam-bank/out/claude_check/C8/ms_10.png (900, 1084)
+/home/claude/exam-bank/out/claude_check/C8/ms_11.png (900, 1632)
+/home/claude/exam-bank/out/claude_check/C8/ms_12.png (900, 1102)
+/home/claude/exam-bank/out/claude_check/C8/ms_13.png (900, 1098)
+/home/claude/exam-bank/out/claude_check/C8/ms_14.png (900, 854)
+/home/claude/exam-bank/out/claude_check/C8/ms_15.png (900, 886)
+/home/claude/exam-bank/out/claude_check/C8/ms_16.png (900, 129)
