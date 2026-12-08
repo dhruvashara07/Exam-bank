@@ -39,11 +39,8 @@
   }
  ],
  "review": {
-  "reasons": [
-   "mark scheme row 6(b)(ii) has no matching part in the paper",
-   "mark scheme row 6(b)(iii) has no matching part in the paper"
-  ],
-  "status": "flagged"
+  "reasons": [],
+  "status": "auto"
  },
  "parts": [
   {
@@ -217,27 +214,10 @@
         "working_gap_pt": 133.9,
         "height_pt": 300.4
        }
-      },
-      {
-       "page": 11,
-       "bbox": [
-        30.0,
-        60.5,
-        570.0,
-        210.0
-       ],
-       "continued": true,
-       "answer_space": {
-        "kind": "none",
-        "dotted_lines": 0,
-        "answer_line": null,
-        "working_gap_pt": 47.9,
-        "height_pt": 149.5
-       }
       }
      ],
-     "text": "A polyester can be formed from the monomers HO-CH2CH2-OH and\nHOOC-C6H4-COOH. Draw the structure of this polyester.\n[2]\n.\n(Ii)\nName a naturally occurring class of compounds that contains the ester linkage.\n[1]\n(iii)\nSuggest what is meant by the term thermal stability.\n[1]",
-     "marks": 4,
+     "text": "A polyester can be formed from the monomers HO-CH2CH2-OH and\nHOOC-C6H4-COOH. Draw the structure of this polyester.\n[2]",
+     "marks": 2,
      "path": "6(b)(i)",
      "mark_scheme": [
       {
@@ -284,12 +264,110 @@
       {
        "type": "marks",
        "value": 2
-      },
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        30.0,
+        60.4,
+        570.0,
+        119.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 21.5,
+        "height_pt": 59.1
+       }
+      }
+     ],
+     "text": "(Ii)\nName a naturally occurring class of compounds that contains the ester linkage.\n[1]",
+     "marks": 1,
+     "path": "6(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(ii)",
+       "text": "(ii)\nfats or lipids",
+       "codes": [
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          36.0,
+          247.4,
+          559.0,
+          268.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
       {
        "type": "text",
        "html": "(Ii) Name a naturally occurring class of compounds that contains the ester linkage.",
        "text": "(Ii) Name a naturally occurring class of compounds that contains the ester linkage."
       },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        30.0,
+        124.9,
+        570.0,
+        210.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 47.9,
+        "height_pt": 85.1
+       }
+      }
+     ],
+     "text": "Suggest what is meant by the term thermal stability.\n[1]",
+     "marks": 1,
+     "path": "6(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(iii)",
+       "text": "(iii)\ndoes not decompose easily when heated\naccept similar statements",
+       "codes": [
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          36.0,
+          272.7,
+          559.0,
+          306.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
       {
        "type": "text",
        "html": "Suggest what is meant by the term thermal stability.",
@@ -302,50 +380,12 @@
       },
       {
        "type": "marks",
-       "value": 2
+       "value": 1
       }
      ]
     }
    ],
-   "path": "6(b)",
-   "mark_scheme": [
-    {
-     "label": "6(b)(ii)",
-     "text": "(ii)\nfats or lipids",
-     "codes": [
-      "[1]"
-     ],
-     "segments": [
-      {
-       "page": 6,
-       "bbox": [
-        36.0,
-        247.4,
-        559.0,
-        268.2
-       ]
-      }
-     ]
-    },
-    {
-     "label": "6(b)(iii)",
-     "text": "(iii)\ndoes not decompose easily when heated\naccept similar statements",
-     "codes": [
-      "[1]"
-     ],
-     "segments": [
-      {
-       "page": 6,
-       "bbox": [
-        36.0,
-        272.7,
-        559.0,
-        306.2
-       ]
-      }
-     ]
-    }
-   ]
+   "path": "6(b)"
   },
   {
    "label": "c",

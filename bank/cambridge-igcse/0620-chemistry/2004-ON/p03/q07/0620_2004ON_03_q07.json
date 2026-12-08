@@ -6,11 +6,8 @@
  "marks": 11,
  "figures": [],
  "review": {
-  "reasons": [
-   "mark scheme row 7(a)(iii) has no matching part in the paper",
-   "no mark scheme for 7(b), 7(c)"
-  ],
-  "status": "flagged"
+  "reasons": [],
+  "status": "auto"
  },
  "parts": [
   {
@@ -137,30 +134,7 @@
      ]
     }
    ],
-   "path": "7(a)",
-   "mark_scheme": [
-    {
-     "label": "7(a)(iii)",
-     "text": "(iii)\nblue (solid)\nto black (solid)\nbrown gas\nMark consequentially to any error but not involving simple integers\nThere has to be some evidence that the candidate has attempted to work\nthrough the calculation and not merely inserted whole numbers.\nFor example 2, 1, 160 or 1, 0.5, 80\nnumber of moles of Fe (SO )\n= 1/40 or 0.025\n2\n4 3\nnumber of moles of Fe O formed = 1/40 or 0.025\n2\n3\nmass of iron(III) oxide formed\n= 0.025 x 160 = 4g\nnumber of moles of SO produced = 3/40 or 0.075\n3\nvolume of sulphur trioxide at r.t.p. = 0.075 x 25\n3\n= 1.8dm",
-     "codes": [
-      "[1]",
-      "[1]",
-      "[1]",
-      "[5]"
-     ],
-     "segments": [
-      {
-       "page": 6,
-       "bbox": [
-        36.0,
-        538.6,
-        559.0,
-        749.1
-       ]
-      }
-     ]
-    }
-   ]
+   "path": "7(a)"
   },
   {
    "label": "b",
@@ -186,6 +160,28 @@
    "text": "What would be observed when copper(II) nitrate is heated?\n[3]",
    "marks": 3,
    "path": "7(b)",
+   "mark_scheme": [
+    {
+     "label": "7(b)",
+     "text": "(iii)\nblue (solid)\nto black (solid)\nbrown gas",
+     "codes": [
+      "[1]",
+      "[1]",
+      "[1]"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        36.0,
+        538.6,
+        559.0,
+        591.1724853515625
+       ]
+      }
+     ]
+    }
+   ],
    "content": [
     {
      "type": "text",
@@ -219,14 +215,34 @@
       "kind": "none",
       "dotted_lines": 0,
       "answer_line": null,
-      "working_gap_pt": 238.7,
+      "working_gap_pt": 28.5,
       "height_pt": 483.1
      }
     }
    ],
-   "text": "Iron(III) sulphate decomposes when heated. Calculate the mass of iron(III) oxide\nformed and the volume of sulphur trioxide produced when 10.0g of iron(III) sulphate\nwas heated.\nMass of one mole of Fe2(SO4)3 is 400g.\nFe2(SO4)3 (s)\nFe2O3 (s) + 3SO3 (g)\nNumber of moles of Fe2(SO4)3 =\nNumber of moles of Fe2O3 formed =\ng\nMass of iron(III) oxide formed =\nNumber of moles of SO3 produced =\ndm3\nVolume of sulphur trioxide at r.t.p. =\n[5]\n.",
+   "text": "Iron(III) sulphate decomposes when heated. Calculate the mass of iron(III) oxide\nformed and the volume of sulphur trioxide produced when 10.0g of iron(III) sulphate\nwas heated.\nMass of one mole of Fe2(SO4)3 is 400g.\nFe2(SO4)3 (s)\nFe2O3 (s) + 3SO3 (g)\nNumber of moles of Fe2(SO4)3 =\nNumber of moles of Fe2O3 formed =\ng\nMass of iron(III) oxide formed =\nNumber of moles of SO3 produced =\ndm3\nVolume of sulphur trioxide at r.t.p. =\n[5]",
    "marks": 5,
    "path": "7(c)",
+   "mark_scheme": [
+    {
+     "label": "7(c)",
+     "text": "Mark consequentially to any error but not involving simple integers\nThere has to be some evidence that the candidate has attempted to work\nthrough the calculation and not merely inserted whole numbers.\nFor example 2, 1, 160 or 1, 0.5, 80\nnumber of moles of Fe (SO )\n= 1/40 or 0.025\n2\n4 3\nnumber of moles of Fe O formed = 1/40 or 0.025\n2\n3\nmass of iron(III) oxide formed\n= 0.025 x 160 = 4g\nnumber of moles of SO produced = 3/40 or 0.075\n3\nvolume of sulphur trioxide at r.t.p. = 0.075 x 25\n3\n= 1.8dm",
+     "codes": [
+      "[5]"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        36.0,
+        591.1724853515625,
+        559.0,
+        749.1
+       ]
+      }
+     ]
+    }
+   ],
    "content": [
     {
      "type": "text",
@@ -272,11 +288,6 @@
      "type": "text",
      "html": ".",
      "text": "."
-    },
-    {
-     "type": "answer",
-     "kind": "space",
-     "height_pt": 238.7
     },
     {
      "type": "marks",
