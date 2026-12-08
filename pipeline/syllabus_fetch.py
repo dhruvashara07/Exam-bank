@@ -61,7 +61,11 @@ def get(code):
     cfg = json.load(open(os.path.join(ROOT, 'syllabus', code, 'sources.json')))
     out = os.path.join(ROOT, 'out', 'syllabus', code)
     os.makedirs(out, exist_ok=True)
-    gh('release', 'download', cfg['release'], '-R', REPO, '-D', out, '--clobber')
+    rel = json.loads(gh('api', f'repos/{REPO}/releases/tags/{cfg["release"]}').stdout)   # REST only (no GraphQL here)
+    for a in rel['assets']:
+        with open(os.path.join(out, a['name']), 'wb') as f:
+            subprocess.run(['gh', 'api', '-H', 'Accept: application/octet-stream',
+                            f'repos/{REPO}/releases/assets/{a["id"]}'], stdout=f, check=True)
     print(out, sorted(os.listdir(out)))
 
 
