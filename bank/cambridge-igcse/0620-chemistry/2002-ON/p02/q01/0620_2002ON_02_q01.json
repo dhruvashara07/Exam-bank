@@ -27,57 +27,15 @@
    "caption": null,
    "page": 2,
    "bbox": [
-    67.0,
-    75.2,
-    539.8,
-    256.1
+    81.0,
+    113.3,
+    432.0,
+    166.5
    ],
    "id": "0620_2002ON_02_q01_diagram1",
    "alt": "",
    "kind": "diagram",
    "part": ""
-  },
-  {
-   "caption": null,
-   "page": 2,
-   "bbox": [
-    85.8,
-    289.9,
-    539.8,
-    419.4
-   ],
-   "id": "0620_2002ON_02_q01aii_diagram2",
-   "alt": "",
-   "kind": "diagram",
-   "part": "(a)(ii)"
-  },
-  {
-   "caption": null,
-   "page": 2,
-   "bbox": [
-    85.8,
-    454.4,
-    539.8,
-    495.3
-   ],
-   "id": "0620_2002ON_02_q01aiii_diagram3",
-   "alt": "",
-   "kind": "diagram",
-   "part": "(a)(iii)"
-  },
-  {
-   "caption": null,
-   "page": 2,
-   "bbox": [
-    68.9,
-    519.1,
-    539.8,
-    767.0
-   ],
-   "id": "0620_2002ON_02_q01bi_diagram4",
-   "alt": "",
-   "kind": "diagram",
-   "part": "(b)(i)"
   },
   {
    "caption": null,
@@ -88,7 +46,7 @@
     339.8,
     439.6
    ],
-   "id": "0620_2002ON_02_q01e_diagram5",
+   "id": "0620_2002ON_02_q01e_diagram2",
    "alt": "",
    "kind": "diagram",
    "part": "(e)"
@@ -177,9 +135,9 @@
      "path": "1(a)(ii)",
      "content": [
       {
-       "type": "figure",
-       "id": "0620_2002ON_02_q01aii_diagram2",
-       "caption": null
+       "type": "text",
+       "html": "Draw the formula for methane, showing all atoms and bonds.",
+       "text": "Draw the formula for methane, showing all atoms and bonds."
       },
       {
        "type": "answer",
@@ -218,9 +176,9 @@
      "path": "1(a)(iii)",
      "content": [
       {
-       "type": "figure",
-       "id": "0620_2002ON_02_q01aiii_diagram3",
-       "caption": null
+       "type": "text",
+       "html": "State the most likely source of methane.",
+       "text": "State the most likely source of methane."
       },
       {
        "type": "marks",
@@ -437,54 +395,94 @@
   },
   {
    "label": "d",
-   "segments": [
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
     {
-     "page": 3,
-     "bbox": [
-      30.0,
-      60.9,
-      570.0,
-      188.9
+     "label": "i",
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        30.0,
+        60.9,
+        570.0,
+        124.2
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 15.1,
+        "height_pt": 63.2
+       }
+      }
      ],
-     "continued": false,
-     "answer_space": {
-      "kind": "none",
-      "dotted_lines": 0,
-      "answer_line": null,
-      "working_gap_pt": 15.1,
-      "height_pt": 128.0
-     }
+     "text": "Complete the following equation which shows the synthesis of ammonia from\nhydrogen and nitrogen.\n3H2       +        N2\n… NH3\n[1]",
+     "marks": 1,
+     "path": "1(d)(i)",
+     "content": [
+      {
+       "type": "text",
+       "html": "Complete the following equation which shows the synthesis of ammonia from",
+       "text": "Complete the following equation which shows the synthesis of ammonia from"
+      },
+      {
+       "type": "text",
+       "html": "hydrogen and nitrogen.",
+       "text": "hydrogen and nitrogen."
+      },
+      {
+       "type": "text",
+       "html": "3H<sub>2</sub> + N<sub>2</sub> … NH<sub>3</sub>",
+       "text": "3H2 + N2 … NH3"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        30.0,
+        124.2,
+        570.0,
+        188.9
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 15.1,
+        "height_pt": 64.7
+       }
+      }
+     ],
+     "text": "What does the sign               mean?\n[1]",
+     "marks": 1,
+     "path": "1(d)(ii)",
+     "content": [
+      {
+       "type": "text",
+       "html": "What does the sign mean?",
+       "text": "What does the sign mean?"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
     }
    ],
-   "text": "Complete the following equation which shows the synthesis of ammonia from\nhydrogen and nitrogen.\n3H2       +        N2\n… NH3\n[1]\n(ii)\nWhat does the sign               mean?\n[1]",
-   "marks": 2,
-   "path": "1(d)",
-   "content": [
-    {
-     "type": "text",
-     "html": "Complete the following equation which shows the synthesis of ammonia from",
-     "text": "Complete the following equation which shows the synthesis of ammonia from"
-    },
-    {
-     "type": "text",
-     "html": "hydrogen and nitrogen.",
-     "text": "hydrogen and nitrogen."
-    },
-    {
-     "type": "text",
-     "html": "3H<sub>2</sub> + N<sub>2</sub> … NH<sub>3</sub>",
-     "text": "3H2 + N2 … NH3"
-    },
-    {
-     "type": "text",
-     "html": "What does the sign mean?",
-     "text": "What does the sign mean?"
-    },
-    {
-     "type": "marks",
-     "value": 2
-    }
-   ]
+   "path": "1(d)"
   },
   {
    "label": "e",
@@ -528,7 +526,7 @@
     },
     {
      "type": "figure",
-     "id": "0620_2002ON_02_q01e_diagram5",
+     "id": "0620_2002ON_02_q01e_diagram2",
      "caption": null
     },
     {
@@ -626,7 +624,7 @@
      }
     }
    ],
-   "text": "Ammonia is used to make fertilizers.\n(i)\nWhy are fertilizers used in agriculture?\n[1]\n(ii)\nSome fertilizers contain ammonium sulphate.\nComplete the word equation to show how ammonium sulphate is formed.\nammonia   +\n\u0001\u0002 ammonium sulphate\n[1]",
+   "text": "Ammonia is used to make fertilizers.\n(i)\nWhy are fertilizers used in agriculture?\n[1]\n(ii)\nSome fertilizers contain ammonium sulphate.\nComplete the word equation to show how ammonium sulphate is formed.\nammonia   +\nammonium sulphate\n[1]",
    "marks": 2,
    "path": "1(g)",
    "content": [
@@ -685,6 +683,11 @@
    "type": "text",
    "html": "Ammonia, NH<sub>3</sub>, is synthesised by the following route.",
    "text": "Ammonia, NH3, is synthesised by the following route."
+  },
+  {
+   "type": "text",
+   "html": "methane \u0001\u0001\u0001\u0001\u0001\u0001\u0002 hydrogen",
+   "text": "methane \u0001\u0001\u0001\u0001\u0001\u0001\u0002 hydrogen"
   },
   {
    "type": "figure",
