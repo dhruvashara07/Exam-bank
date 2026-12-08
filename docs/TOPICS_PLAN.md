@@ -1,0 +1,95 @@
+# Topics, units and keywords (physics 0625 first)
+
+Started 2026-12-08 (Dhruv). Read this before any topic or keyword work. Every chat that touches topics updates this
+file (section 9 log + whatever changed) before it ends.
+
+## 1. The syllabus versions of 0625 (checked online 2026-12-08)
+
+Cambridge prints a new syllabus booklet every 1-3 years, but the **content** changed only twice in our range:
+
+| Era | Exam years | Booklets we have (release `syllabus-0625`) | Content |
+| --- | --- | --- | --- |
+| E1 | 2002-2015 | 2011 only (yearly booklets; 2002-2010 and 2012-2015 not found online) | 5 sections, 'Core / Supplement' bullets |
+| E2 | 2016-2022 | 2016-2018, 2019 (v3) + update, 2020-2021 (v2), 2022 (v1), 2016 changes outline | revised 2016: coursework paper withdrawn; capacitors / transistors and cathode rays / oscilloscope removed; momentum added. 2019-2022: wording only |
+| E3 | 2023-2029 | 2023-2025 (v2) + update, 2026-2028 (v2) + update, 2029 (v1) | revised 2023: 6 units, numbered objectives; removed digital electronics, gas laws, measurement of temperature, barometers / manometers, thermal capacity; added absolute temperature, EM-spectrum communications, kWh, space physics. 2026 and 2029: same content (word diff checked) |
+
+So there are 3 syllabus eras, and **E3 is the current one** (2023-2029). Our papers: E1 3892 questions, E2 5350,
+E3 2730 (11972 questions, 25668 answerable parts).
+
+Files: `syllabus/0625/sources.json` (where each PDF came from), `syllabus/0625/manifest.json` (stored copies),
+`pipeline/syllabus_fetch.py` (`... 0625` in the Action 'Syllabus'; `... 0625 --get` downloads them to out/syllabus/0625).
+
+## 2. The official names (to confirm with Dhruv)
+
+Cambridge's own levels in E3: **unit** 1-6, **topic** x.y, **subtopic** x.y.z (some topics have none), then numbered
+learning objectives (Core / Supplement) under each. Full list: `syllabus/0625/taxonomy.json` (77 nodes, DRAFT).
+
+1 Motion, forces and energy · 2 Thermal physics · 3 Waves · 4 Electricity and magnetism · 5 Nuclear physics ·
+6 Space physics.
+
+## 3. One master list for every year (the key decision)
+
+Every question of every year is tagged with codes from the **current (E3) list**, plus a few extra codes for content
+that is not in E3 any more (`removed` in taxonomy.json: digital electronics, thermal capacity, gas laws, barometers,
+measurement of temperature; capacitors / transistors and the oscilloscope before 2016). Each code knows the eras it is
+valid in. So one tagging pass gives every view:
+- **current syllabus** (default): every year's questions, but only parts whose codes are all valid in E3;
+- **an old syllabus** (later, if wanted): filter by era E2 or E1 validity;
+- **all**: everything, removed-topic parts marked 'not in the current syllabus'.
+
+This is how Save My Exams / Revision Village work too: one current course, old past-paper questions sorted into it,
+off-syllabus ones left out. We never delete a question: off-syllabus is a filter, not a removal.
+
+## 4. Tag at the part, list the question
+
+- Tags go on each **answerable part** (leaf: 3(b)(ii)), not only on the question: one question often spans 2-3 topics
+  (e.g. a circuit part, then a power / energy cost part). The question gets the union of its parts.
+- Each part: 1-3 codes, the first is the **main** one; a code is a subtopic where one exists, else the topic. The
+  unit follows from the code.
+- MCQ (papers 1 / 2): one part, one or two codes.
+- **Topic page**: a question appears under every topic one of its parts has. Sorted: questions where this topic is
+  the main code of most marks first, then newest first. The matching parts are highlighted, the other parts stay
+  visible (the stem and earlier parts are often needed) but greyed / collapsed.
+- **Worksheet from a topic** (later): whole question by default; option 'only matching parts' keeps the stem and the
+  matched parts and renumbers nothing (Cambridge labels stay).
+- **Current-syllabus filter**: a question shows when at least one part is in E3; its off-syllabus parts are marked
+  'not in the current syllabus' and left out of marks totals / worksheets.
+
+## 5. Where the tags live (safe with the pipeline running in parallel)
+
+- Tags are **not** written into bank/ (the pipeline rebuilds those files). They live in `topics/0625/<paper>.json`:
+  `{qid: {"<part path>": {"codes": [...], "by": "claude|dhruv", "conf": 0-1}}}` and are merged into the question
+  documents at publish (MongoDB sync; schema 5 adds `topics` per node, STORE_DESIGN rule 10).
+- A rebuild that changes a question's parts is caught: the merge reports parts with tags but no node (and nodes without
+  tags) -> re-tag only those.
+
+## 6. How the tagging is done
+
+1. Confirm the list (section 2) with Dhruv. Freeze `taxonomy.json` (status FINAL).
+2. Pilot: Claude tags ~4 papers of each era (all paper types: MCQ, theory, practical / ATP) from text + mark scheme,
+   with a confidence per part. Dhruv reviews every pilot question on a review page (topic chips, accept / change).
+   Every disagreement becomes a rule in `docs/TOPIC_RULES.md` (like ERROR_PATTERNS).
+3. Batches by year, newest first (E3, then E2, then E1). Per batch: Claude tags, re-reads low-confidence parts, checks
+   counts (every leaf tagged, codes valid, practical questions tagged by the physics they test, not 'practical').
+   Dhruv's round per batch: all low-confidence parts + a random sample (like the paper rounds).
+4. Duplicates (same question in two variants) share tags (stub `same_as`).
+5. Dhruv's corrections always win (`by: dhruv`); Claude never overwrites them.
+
+## 7. Keywords (after topics)
+
+Decision (Claude, Dhruv left it open): **topics first, keywords second**. During the topic pass Claude also writes
+candidate keywords per part (method names, apparatus, laws / equations, named effects: 'ray diagram', 'half-life',
+'principle of moments', 'terminal velocity', 'specific heat capacity experiment'), stored but not shown. After the
+topic pass Claude merges them into one controlled list (synonyms joined, rare ones dropped); Dhruv reviews **the list
+once**, then Claude applies it to every part on its own. Clicking a keyword lists every question that has it.
+Why this order: topics are the backbone of filtering and must be right first; a keyword list built after reading every
+question once is consistent, a list built question by question drifts.
+
+## 8. Other subjects later
+
+The same files per syllabus: `syllabus/<code>/sources.json` + taxonomy.json, `topics/<code>/`. Chemistry 0620 and
+maths 0607 follow 0625 once the method is settled.
+
+## 9. Log
+- 2026-12-08: syllabi found and stored (12 PDFs; E1 only 2011). Draft taxonomy. Plan written; waiting for Dhruv to
+  confirm the unit / topic list (section 2) and the display rules (section 4).

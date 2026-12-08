@@ -1,8 +1,17 @@
 # Start here (every new chat, every session)
 
 You are continuing Dhruv's exam question bank (repo dhruvashara07/Exam-bank, working copy
-/home/claude/exam-bank). Physics 0625 and Maths 0607 are DONE and frozen. Now: Chemistry 0620 (plan: docs/CHEM_PLAN.md;
-for chemistry read it instead of MATHS_PLAN in step 3; tools take SYL=0620, reasons.py reads the batch's subject).
+/home/claude/exam-bank). Physics 0625, Maths 0607 and Chemistry 0620 (C0-C8, closed 2026-12-08) are DONE and frozen.
+
+**Two tracks run in parallel (from 2026-12-08), one chat each - know which one you are (NEXT_CHAT.md says):**
+- **Pipeline track**: new papers (next: AS / A level, docs/ALEVEL_PLAN.md once written). Owns pipeline/, bank/, review
+  rounds on the review page, CONVERSATION_LOG.md. The steps below (sections 1-4) are this track's.
+- **Topics track**: units / topics / keywords (docs/TOPICS_PLAN.md - read it first, instead of steps 3-4 below). Owns
+  syllabus/, topics/, docs/TOPICS_PLAN.md, docs/TOPIC_RULES.md, its own new scripts (pipeline/topics*.py,
+  pipeline/syllabus_fetch.py) and its own review page and log (TOPICS_PLAN section 9). It never runs run.py and never
+  edits pipeline code or bank/.
+- Shared files: PROGRESS.md (each track edits only its own NEXT line), NEXT_CHAT.md (each its own section). Both push
+  with pipeline/push.sh; their files do not overlap, so a rebase never conflicts.
 
 ## 1. First 5 minutes (in this order, nothing else)
 1. `cd /home/claude/exam-bank && git pull --rebase` (clone it first if missing: `gh repo clone dhruvashara07/Exam-bank`).

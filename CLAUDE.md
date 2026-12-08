@@ -9,7 +9,8 @@
   pushes its own new `store-*` branch (PDFs to Releases, never main).
 - Writers to this repo: Dhruv (uploads to `inbox/`), the "Question bank" GitHub Action (bot commits
   processing papers), and Claude sessions. Only one Claude session should work on the pipeline at a
-  time; if `push.sh` reports a real conflict, look at both sides and merge by hand — never discard.
+  time; a second session may run the TOPICS track at the same time (docs/START_HERE.md top: it never touches
+  pipeline code or bank/). If `push.sh` reports a real conflict, look at both sides and merge by hand — never discard.
 - Layout and file roles: `README.md`, `pipeline/README.md`, `pipeline/paths.py`.
 - Flow: upload (`docs/UPLOAD.md`) → Actions (store in Releases, process, `checks.py`, batch) → scheduled Claude
   check (`docs/DAILY_CHECK.md`: overview of every page, review round for Dhruv, approve) → MongoDB.

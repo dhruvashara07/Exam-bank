@@ -2,6 +2,14 @@
 
 Read this first in every session. Update it before ending a session.
 
+## Two tracks (from 2026-12-08) - each chat edits only its own NEXT line
+- TOPICS NEXT (topics track, docs/TOPICS_PLAN.md): 0625 syllabi found and stored (release syllabus-0625, 12 PDFs:
+  E2 2016-2022 and E3 2023-2029 complete, E1 only 2011). Draft list syllabus/0625/taxonomy.json. Waiting for Dhruv to
+  confirm the unit / topic list and the display rules (TOPICS_PLAN 2 + 4); then the pilot (TOPICS_PLAN 6.2).
+- PIPELINE NEXT (pipeline track): AS / A level - Dhruv picks the subject (9702 physics or 9709 maths) and uploads the
+  PDFs (docs/UPLOAD.md, bulk: GitHub Desktop branch upload-*); then write docs/ALEVEL_PLAN.md like CHEM_PLAN (analysis,
+  decisions, pilot) and run the batches. Chemistry is closed (owed work in the chemistry section below).
+
 ## Chemistry 0620 (started 2026-11-25) - plan: docs/CHEM_PLAN.md, entry: docs/START_HERE.md, steps: docs/PLAYBOOK.md
 - 2026-11-25: analysis + CHEM_PLAN.md (Dhruv's decisions D1-D4: Unicode like physics + LaTeX only where needed; MS columns
   follow print; Periodic Table once per paper; pilot 2005-MJ 2015-MJ 2024-MJ 2026-MJ). Shared code: the 12 'not 0625 = maths'

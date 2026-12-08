@@ -924,3 +924,11 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   batches done. Slow phase: the GitHub outage (~10 h) earlier; ghost queued run blocks push.sh -> SKIP_WAIT=1.
 - 2026-12-08 C8 close: Dhruv on the 2003 MJ 06 q5 grid: 'do what you think is good, we will close chem for now'. Grid moved
   to 5(a)(i), the part that asks to draw on it (gated rule, only that question changed). Chemistry closed.
+- 2026-12-08 new direction (Dhruv): (1) topics: get every 0625 syllabus version, official unit / topic names, tag
+  questions (a question can span topics), a current-syllabus filter like Revision Village (off-syllabus old questions
+  left out) - plan first, keep it in the docs, he confirms the list; keywords later (clickable, lists questions) -
+  topics first or together was left to Claude: topics first, keyword candidates harvested in the same pass
+  (TOPICS_PLAN 7). (2) AS / A level physics or maths in parallel with the topic work, PDFs on his laptop. Done:
+  syllabi via a new GitHub workflow 'Syllabus' (the session shell cannot reach Cambridge): 3 content eras (<=2015,
+  2016-2022, 2023-2029 current; 2026 and 2029 booklets = 2023 content). Two-track rules in START_HERE / CLAUDE.md.
+

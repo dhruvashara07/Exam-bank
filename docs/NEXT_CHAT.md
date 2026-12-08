@@ -1,3 +1,16 @@
+# Topics track (0625 units / topics) - its own chat, can run beside the pipeline track
+Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md (you are the
+TOPICS track: read docs/TOPICS_PLAN.md first, never touch pipeline code or bank/). Section 5 (usage budget) applies.
+Task: PROGRESS 'TOPICS NEXT'. Ask me with options only for real decisions. Keep messages short.
+
+# Pipeline track: AS / A level (its own chat)
+Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly (you
+are the PIPELINE track), PROGRESS 'PIPELINE NEXT' first. Section 5 (usage budget) applies.
+Task: the AS / A level subject I picked (9702 physics or 9709 maths; PDFs uploaded per docs/UPLOAD.md): analysis and
+docs/ALEVEL_PLAN.md like CHEM_PLAN (layouts, decisions for me, pilot sessions), then the pilot batch with the full cycle.
+Everything new is gated to that syllabus; 0625 / 0607 / 0620 must not move (golden 0). Ask me with options only for real
+decisions. Keep messages short.
+
 # Prompt for the next chat
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: git pull,
 then every file it lists (chemistry: docs/CHEM_PLAN.md sections 6, 15, 18 first), PROGRESS.md NEXT line first. Section 5
