@@ -1,6 +1,7 @@
 # AS & A Level Physics 9702 (pipeline track, started 2026-12-08)
 
-Status: PDFs uploaded (branch store-as-phy, 1758 files -> Releases). Sections 1-2 are facts found on 2026-12-08;
+Status: PDFs stored: 1753 of 1758 files in Releases (raw-9702-<year>, raw/manifest.json); the 'Upload batch' run hit
+GitHub's rate limit once (raw_store.py now retries) and finished on rerun. Sections 1-2 are facts found on 2026-12-08;
 section 3 is the first chat's job (analysis); nothing built yet.
 
 ## 1. What was uploaded (count from the branch, 2026-12-08)
@@ -14,7 +15,9 @@ section 3 is the first chat's job (analysis); nothing built yet.
     51-53 Planning, Analysis and Evaluation. s26 adds variants 14, 24, 37, 38, 44, 54.
 - Gaps (qp without ms or the reverse): s02 / w02 ms_1 missing (MCQ keys); s05 has only ms_2, ms_4, ms_6 (no qp at all);
   s26 qp_21 missing (ms_21 there); combined ms in 2003-2004 (fine). Dhruv said some PDFs were missed: this list is what
-  to look for. Odd names left on the branch by the filer, if any: see the 'Upload batch' run warning.
+  to look for. Left on branch store-as-phy (names the filer does not understand): `9702_s10_ir_34-1`,
+  `9702_w09_ir_et_33/34`, `9702_w09_qp_et_33/34` ('et' versions of w09 papers 33/34: look at them in the analysis; ir are
+  never processed). The branch stays until those are decided.
 
 ## 2. Different from IGCSE (known before the analysis)
 - **Level**: Cambridge International AS & A Level, not IGCSE. 'cambridge-igcse' is written into 11 pipeline files
