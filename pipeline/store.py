@@ -459,6 +459,8 @@ def unit(doc, pno, clip, figs, cstyle, store, docname, ctx=None):
                     if abs(dy) > 0.01: w['dir'] = [round(dx, 3), round(dy, 3)]
                     u['text'].append(w)
     stack = []
+    import layout as _lay
+    _pre05_ = _lay._chem_pre05(page)
     for dr in page.get_drawings(extended=True):
         lvl = dr.get('level', 0)
         while stack and stack[-1][0] >= lvl:
@@ -492,6 +494,13 @@ def unit(doc, pno, clip, figs, cstyle, store, docname, ctx=None):
         if dr['type'] == 's': fill = None
         if fill is None and stroke is None:
             continue
+        if _pre05_ and any(it[0] == 'l' and abs(it[1].x - it[2].x) < 3 and min(it[1].x, it[2].x) > 480
+                           and abs(it[1].y - it[2].y) > 0.6 * page.rect.height for it in dr['items']):
+            its_ = [it for it in dr['items'] if not (it[0] == 'l' and abs(it[1].x - it[2].x) < 3 and min(it[1].x, it[2].x) > 480
+                                                      and abs(it[1].y - it[2].y) > 0.6 * page.rect.height)]
+            if not its_:                  # (C8) the examiner rule sharing a path with a scheme's arrow (2002 ON 02 q1): not
+                continue                  # content - the arrow stays
+            dr = dict(dr, items=its_)
         cbox = clip + (-tol, -tol, tol, tol)
         if scissor is not None:
             cbox = cbox & (scissor + (-.5, -.5, .5, .5))
