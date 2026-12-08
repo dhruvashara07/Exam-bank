@@ -1,7 +1,7 @@
 {
  "paper": "0620_2002ON_02",
  "pipeline_version": "2.1",
- "checked_at": "2026-12-08T05:32Z",
+ "checked_at": "2026-12-08T05:54Z",
  "clean": false,
  "warnings": 0,
  "problems": [
@@ -15,6 +15,18 @@
    "id": "0620_2002ON_02_q01",
    "kind": "piece",
    "detail": "1 p2: barcode inside",
+   "blocking": true
+  },
+  {
+   "id": "0620_2002ON_02_q05",
+   "kind": "piece",
+   "detail": "5 p10: barcode inside",
+   "blocking": true
+  },
+  {
+   "id": "0620_2002ON_02_q05",
+   "kind": "piece",
+   "detail": "5(f) p12: barcode inside",
    "blocking": true
   }
  ],
