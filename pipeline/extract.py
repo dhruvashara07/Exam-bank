@@ -910,17 +910,33 @@ def diagrams(doc, seg, lines, captioned):
         r = fitz.Rect(im['bbox'])
         if y0s - 1 <= r.y0 and r.y1 <= y1s + 1 and r.width > 8 and r.height > 8 and CONTENT_X0 - 2 <= r.x0:
             items.append(r)
+    gl_ = []
     if chem_doc(doc) and m_y and int(m_y.group(1)) < 2005:    # (C8) arrows set as glyphs of a symbol font ('\x01' x 6 + '\x02',
         for b_ in page.get_text('rawdict')['blocks']:             # 2002 ON 02 q1): no word, no drawing - an item of the scheme
             for l_ in b_.get('lines', []):
                 for s_ in l_['spans']:
-                    cs_ = ''.join(c_['c'] for c_ in s_['chars'])
+                    cs_ = ''.join(c_['c'] for c_ in s_['chars']).strip()
                     r = fitz.Rect(s_['bbox'])
-                    if len(cs_) >= 3 and set(cs_) <= {'\x01', '\x02', '\x03', '\x04'} and y0s - 1 <= r.y0 and r.y1 <= y1s + 1:
-                        r.y0 = r.y1 = (r.y0 + r.y1) / 2
-                        r.y0 -= 2; r.y1 += 2
-                        r.aligned = True
-                        items.append(r)
+                    if cs_ and set(cs_) <= {'\x01', '\x02', '\x03', '\x04'} and y0s - 1 <= r.y0 and r.y1 <= y1s + 1:
+                        if len(cs_) >= 3 and r.width > 2 * r.height:    # an arrow: its line, not the font's box
+                            r.y0 = r.y1 = (r.y0 + r.y1) / 2
+                            r.y0 -= 2; r.y1 += 2
+                        r.aligned = True              # (round 63: bonds '|' and the polymer's brackets in MathematicalPi,
+                        gl_.append(r)                 #  2003 MJ 03 q3(d)(i), are drawing too: the structure is a picture)
+        mg_ = True                                    # glyphs of one structure (bonds and brackets 50 pt apart) are ONE item
+        while mg_:
+            mg_ = False
+            for a_ in range(len(gl_)):
+                for b_ in range(a_ + 1, len(gl_)):
+                    A_, B_ = gl_[a_], gl_[b_]
+                    if min(A_.y1, B_.y1) - max(A_.y0, B_.y0) > 0 and max(A_.x0, B_.x0) - min(A_.x1, B_.x1) < 60 and \
+                            not (A_.height < 6 and B_.height < 6):
+                        U_ = fitz.Rect(A_) | B_; U_.aligned = False
+                        gl_[a_] = U_; del gl_[b_]; mg_ = True
+                        break
+                if mg_:
+                    break
+        items += gl_
     items = [r for r in items if not any(t.intersects(r) for t in taken)]
     # ruled tables of text found BEFORE clustering (a table 15 pt under a diagram joined its cluster and the crop took
     # it, round 28 2019 ON 62 q3): >= 3 horizontal rules with the same ends, vertical rules inside, text between

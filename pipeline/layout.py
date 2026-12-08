@@ -68,8 +68,13 @@ def page_bounds(page):
         for l in b['lines']:
             t = ''.join(s['text'] for s in l['spans']).strip()
             y0, y1 = l['bbox'][1], l['bbox'][3]
-            if y0 > 700 and ('©' in t or 'UCLES' in t or 'Turn over' in t or re.search(r'\d{4}/\d{1,2}/[A-Z]/[A-Z]/\d\d', t)):
+            if y0 > 700 and ('©' in t or 'UCLES' in t or 'Turn over' in t or re.search(r'\d{4}/\d{1,2}/[A-Z]/[A-Z]/\d\d', t)
+                             or (re.fullmatch(r'0620/0?\d\s*(?:Nov|Jun|O/N|M/J)\s*/?\s*0?\d{1,4}|0620/0?\d/[A-Z]/?[A-Z]?/?\d\d', t)
+                                 and _chem_pre05(page))):   # (C8 round 63) '0620/2 Nov02' at the foot: the strip above it
+                #                                             was ink down to the page end - an empty band under the last part
                 bottom = min(bottom, footer_ink_top(page, l) - 1.0)
+            if t == '.' and y0 > page.rect.height - 70 and l['bbox'][0] < 60 and _chem_pre05(page):
+                bottom = min(bottom, y0 - 1.0)          # (C8 round 63) the stray '.' over the 2004 ON 03 footer
             if y0 > 560 and re.match(r'(Permission to reproduce|To avoid the issue of disclosure|Copyright Acknowledgements)', t):
                 rules = [d['rect'].y0 for d in page.get_drawings()
                          if d['rect'].width > 300 and d['rect'].height < 2 and y0 - 30 < d['rect'].y0 < y0]
@@ -225,6 +230,34 @@ def _chem_pre05(page):
     return bool(m) and int(m.group(1)) < 2005
 
 
+_SHIFT = {}
+
+
+def page_shift(page, top=None, bottom=None):
+    """Chemistry before 2005: a page printed ~15 pt left of the others (2002 ON 02 p13: question number at x 35, letters
+    at 56) -> the pt to add to its x (0 for a normal page)."""
+    k = (page.parent.name, page.number)
+    if k in _SHIFT:
+        return _SHIFT[k]
+    sh_ = 0.0
+    if _chem_pre05(page):
+        if top is None:
+            top, bottom = page_bounds(page)
+        words = page.get_text('words')
+        lx_ = sorted(w_[0] for w_ in words if re.fullmatch(r'\([a-h]\)', w_[4]) and top <= w_[1] <= bottom)
+        rx_ = sorted(w_[0] for w_ in words if re.fullmatch(r'\((?:i|ii|iii|iv|v)\)', w_[4]) and top <= w_[1] <= bottom)
+        if lx_ and 50 <= lx_[len(lx_) // 2] <= 60 and not any(LETTER_X[0] <= v <= LETTER_X[1] for v in lx_) and (any(
+                28 <= w_[0] < QNUM_X[0] and re.fullmatch(r'\d{1,2}', w_[4]) and top <= w_[1] <= bottom and any(
+                    abs(v_[1] - w_[1]) < 3 and w_[2] < v_[0] < w_[2] + 30 and re.match(r'[A-Z]', v_[4]) for v_ in words) for w_ in words)
+                or (len(rx_) >= 2 and 74 <= rx_[len(rx_) // 2] <= 82)) and not any(
+                QNUM_X[0] <= w_[0] <= QNUM_X[1] and re.fullmatch(r'\d{1,2}', w_[4]) and top <= w_[1] <= bottom and any(
+                    abs(v_[1] - w_[1]) < 3 and w_[2] < v_[0] < w_[2] + 30 and re.match(r'[A-Z]', v_[4]) for v_ in words) for w_ in words):
+            #   (romans 14 pt left too: 2002 ON 02 p15, round 63; never a page whose question number is in its place)
+            sh_ = 71.0 - lx_[len(lx_) // 2]
+    _SHIFT[k] = sh_
+    return sh_
+
+
 def _own_font(page, x0, y0, w):
     """A question number is set in its own (bold) font; a numbered step ('3 Investigate ...', 2010 MJ 62) is not."""
     spans = [s_ for b_ in page.get_text('dict')['blocks'] for l_ in b_.get('lines', []) for s_ in l_['spans'] if s_['text'].strip()]
@@ -237,13 +270,9 @@ def label_tokens(page, top, bottom):
     """Candidate structural labels on a page: ('q', n) / ('l', 'a') / ('r', 'ii'), with y and x."""
     toks = []
     words = page.get_text('words')
-    if _chem_pre05(page):     # (C8) a page printed 15 pt left (2002 ON 02 p13: '6' at x 35, letters at 56): shift it back
-        lx_ = sorted(w_[0] for w_ in words if re.fullmatch(r'\([a-h]\)', w_[4]) and top <= w_[1] <= bottom)
-        if len(lx_) >= 2 and 50 <= lx_[len(lx_) // 2] <= 60 and not any(LETTER_X[0] <= v <= LETTER_X[1] for v in lx_) and any(
-                28 <= w_[0] < QNUM_X[0] and re.fullmatch(r'\d{1,2}', w_[4]) and top <= w_[1] <= bottom and any(
-                    abs(v_[1] - w_[1]) < 3 and w_[2] < v_[0] < w_[2] + 30 and re.match(r'[A-Z]', v_[4]) for v_ in words) for w_ in words):
-            sh_ = 71.0 - lx_[len(lx_) // 2]
-            words = [(w_[0] + sh_, w_[1], w_[2] + sh_) + tuple(w_[3:]) for w_ in words]
+    sh_ = page_shift(page, top, bottom)
+    if sh_:                   # (C8) a page printed 15 pt left (2002 ON 02 p13: '6' at x 35, letters at 56): shift it back
+        words = [(w_[0] + sh_, w_[1], w_[2] + sh_) + tuple(w_[3:]) for w_ in words]
     for x0, y0, x1, y1, w, *_ in words:
         if y0 < top - 2 or y1 > bottom + 2:
             continue

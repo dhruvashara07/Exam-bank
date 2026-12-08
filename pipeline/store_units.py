@@ -288,7 +288,7 @@ def clip_seg(a, b, r):
     return (x0 + t0 * dx, y0 + t0 * dy), (x0 + t1 * dx, y0 + t1 * dy)
 
 
-def drawing_d(dr, m, clip, ox, oy, maths=False):
+def drawing_d(dr, m, clip, ox, oy, maths=False, open_cut=False):
     """SVG path data of a drawing in visible coordinates, clipped to `clip`, relative to (ox, oy).
     Straight lines and rectangles are clipped exactly; curves are kept when their box touches the clip."""
     out = []
@@ -313,7 +313,18 @@ def drawing_d(dr, m, clip, ox, oy, maths=False):
             r = q.rect & clip
             if not r.is_empty or (q.rect.width < .01 or q.rect.height < .01):
                 r = fitz.Rect(max(q.rect.x0, clip.x0), max(q.rect.y0, clip.y0), min(q.rect.x1, clip.x1), min(q.rect.y1, clip.y1))
-                if r.x1 >= r.x0 and r.y1 >= r.y0:
+                if r.x1 >= r.x0 and r.y1 >= r.y0 and open_cut and (q.rect.y0 < clip.y0 - .01 or q.rect.y1 > clip.y1 + .01):
+                    # (C8 round 63) a stroked frame cut by the piece: only its own edges, no line along the cut (the
+                    # table frame drew a rule at every cut - double lines between the parts of 2003 MJ 05 q2)
+                    if q.rect.x0 >= clip.x0 - .01:
+                        out.append(f'M{f(r.x0, r.y0)}V{r.y1 - oy:.2f}')
+                    if q.rect.x1 <= clip.x1 + .01:
+                        out.append(f'M{f(r.x1, r.y0)}V{r.y1 - oy:.2f}')
+                    if q.rect.y0 >= clip.y0 - .01:
+                        out.append(f'M{f(r.x0, r.y0)}H{r.x1 - ox:.2f}')
+                    if q.rect.y1 <= clip.y1 + .01:
+                        out.append(f'M{f(r.x0, r.y1)}H{r.x1 - ox:.2f}')
+                elif r.x1 >= r.x0 and r.y1 >= r.y0:
                     out.append(f'M{f(r.x0, r.y0)}H{r.x1 - ox:.2f}V{r.y1 - oy:.2f}H{r.x0 - ox:.2f}Z')
         elif k == 'qu':
             cur = None

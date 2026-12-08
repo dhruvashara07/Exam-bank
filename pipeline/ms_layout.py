@@ -829,6 +829,11 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                 if re.fullmatch(r'\(\d{1,2}\)', t_['t']) and t_['x'] > 0.88 * u['w'] and not any(
                         o is not t_ and o['t'] and abs(o['y'] - t_['y']) < 2.5 and o['x'] > t_['x'] for o in tx_):
                     t_['t'] = '[' + t_['t'][1:-1] + ']'
+            for t_ in tx_:                        # (round 63) '2 max (2)' (2004 ON 06 5(c)(iii)): the 2 before 'max' repeats the
+                if re.fullmatch(r'\d', t_['t']) and any(   # mark -> 'max 2'
+                        o['t'] == 'max' and abs(o['y'] - t_['y']) < 2.5 and 0 <= o['x'] - (t_['x'] + t_['w']) < 15 for o in tx_) and any(
+                        re.fullmatch(r'\[\d{1,2}\]', o['t']) and abs(o['y'] - t_['y']) < 2.5 and o['x'] > t_['x'] for o in tx_):
+                    t_['t'] = ''
             for t_ in tx_:                        # an inline '(1)' after its words is part of the answer, never a mark
                 if re.fullmatch(r'\(\d{1,2}\)', t_['t']) and any(o is not t_ and abs(o['y'] - t_['y']) < 2.5 and o['t']
                                                                 and not re.fullmatch(r'[\[(]\d{1,2}[\])]|max\.?', o['t'])
@@ -997,6 +1002,10 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                     lines_[-1].append(t)
                 else:
                     lines_.append([t])
+            ox_ = {id(t): (t['x'], t['w']) for t in u['text']} if (MP.CHEM and int(q['id'].split('_')[1][:4]) < 2005) else None
+            gx_ = (lambda t: ox_.get(id(t), (t['x'], t['w']))) if ox_ is not None else (lambda t: (t['x'], t['w']))
+            #   (C8 round 63) columns are matched on the PRINTED positions: closing one line's gap first moved '2nd' and
+            #   then 16.3 no longer lined up with it (2003 MJ 05 2(f))
             for lw_ in lines_:
                 lw_.sort(key=lambda t: t['x'])
                 for a_, b_ in zip(lw_, lw_[1:]):
@@ -1008,9 +1017,9 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                             and a_['x'] + a_['w'] <= bv_[0] <= b_['x'] and bv_[1] - 2 <= b_['y'] <= bv_[3] + 10 for l in u['lines']):
                         continue                  # (C7 457) cells of a ruled table: a column rule between them, no note
                     if MP.CHEM and int(q['id'].split('_')[1][:4]) < 2009 and sum(
-                            1 for lw2_ in lines_ if lw2_ is not lw_ and any(abs(o['x'] - b_['x']) < 3 or abs(
-                                o['x'] + o['w'] - b_['x'] - b_['w']) < 3 or abs(o['x'] + o['w'] / 2 - b_['x'] - b_['w'] / 2) < 4
-                                for o in lw2_)) >= 2:
+                            1 for lw2_ in lines_ if lw2_ is not lw_ and any(abs(gx_(o)[0] - gx_(b_)[0]) < 3 or abs(
+                                gx_(o)[0] + gx_(o)[1] - gx_(b_)[0] - gx_(b_)[1]) < 3 or abs(gx_(o)[0] + gx_(o)[1] / 2 - gx_(b_)[0] - gx_(b_)[1] / 2) < 4
+                                for o in lw2_)) >= (1 if ox_ is not None else 2):
                         continue                  # (C7 457) a column of an unruled table ('liquid | colour | pH', 2007 ON 05 2(a))
                     d_ = gap_ - 8.0; x0_ = b_['x'] - 0.5; ly_ = b_['y']
                     for t in u['text']:

@@ -303,9 +303,14 @@ def _chem_cell_pictures(doc, pno, clip, store):
 
 def unit(doc, pno, clip, figs, cstyle, store, docname, ctx=None):
     page = doc[pno]
+    import layout as _lay_t
+    _pre05_t = _lay_t._chem_pre05(page)
+    _t3_ = {f_[3] for f_ in page.get_fonts() if f_[2] == 'Type3'} if _pre05_t else set()
     m = page.rotation_matrix
     MATHS = maths_doc(doc)
     ox, oy = clip.x0, clip.y0
+    if _pre05_t and docname == 'qp':
+        ox -= _lay_t.page_shift(page)     # (C8 round 63) a page printed 15 pt left is drawn where the others are
     boxes = [fitz.Rect(f['source']['box']) for f in figs]
     chem_pics = (_chem_structures(doc, pno, clip, store) if docname == 'ms' else _chem_cell_pictures(doc, pno, clip, store)) \
         if _is_chem_doc(doc) else []
@@ -338,6 +343,20 @@ def unit(doc, pno, clip, figs, cstyle, store, docname, ctx=None):
             dx, dy = l['dir'][0] * m.a + l['dir'][1] * m.c, l['dir'][0] * m.b + l['dir'][1] * m.d
             for s in l['spans']:
                 font = s['font']
+                ctl_ = ''.join(c_['c'] for c_ in s['chars']).strip()
+                if ctl_ and _pre05_t and (set(ctl_) <= set('\x01\x02\x03\x04') or (
+                        any(ord(c_) < 32 for c_ in ctl_) and font in _t3_)):
+                    #   (also a label in a Type 3 font with no text map, 'amoun o  o on' for 'amount of corrosion', 2002 ON 02 5(f))
+                    # (C8 round 63) an arrow set in a symbol font ('\x01\x02' = shaft + head, 2002 ON 02 q1(g)(ii)): the
+                    # shaft came out as one arrow and the head as another ('→→') -> the whole arrow as drawn
+                    r = (fitz.Rect(s['bbox']).quad * m).rect
+                    if inside(r) and not in_fig_c(r):
+                        name = f"txt_{docname}{pno + 1}_{int(r.x0)}_{int(r.y0)}.svg"
+                        from render import region_svg
+                        open(os.path.join(store, 'glyphs', name), 'w').write(region_svg(doc, pno, [r.x0 - .5, r.y0 - .5, r.x1 + .5, r.y1 + .5]))
+                        u['glyphs'].append({'file': name, 'x': round(r.x0 - .5 - ox, 2), 'y': round(r.y0 - .5 - oy, 2),
+                                            'w': round(r.width + 1, 2), 'h': round(r.height + 1, 2)})
+                    continue
                 wide_cc = _is_chem_doc(doc) and any(c['c'] and ord(c['c'][0]) < 32 and ord(c['c'][0]) not in (7, 8, 9, 10, 13)
                                                     and c['bbox'][2] - c['bbox'][0] >= 6 and 'allandnone' not in font.lower()
                                                     for c in s['chars'])   # (a WIDE control code of a text font is a printed
@@ -494,6 +513,10 @@ def unit(doc, pno, clip, figs, cstyle, store, docname, ctx=None):
         if dr['type'] == 's': fill = None
         if fill is None and stroke is None:
             continue
+        if _pre05_ and docname == 'qp' and r.height < 1.5 and r.width > 100 and clip.y1 - tol <= r.y0 <= clip.y1 + tol and \
+                len(dr['items']) == 1:
+            continue                      # (C8 round 63) a table row rule ON the cut between two parts: the part below draws
+            #                               it at its top - drawn by both, it showed as a double line (2003 MJ 05 q2)
         if _pre05_ and any(it[0] == 'l' and abs(it[1].x - it[2].x) < 3 and min(it[1].x, it[2].x) > 480
                            and abs(it[1].y - it[2].y) > 0.6 * page.rect.height for it in dr['items']):
             its_ = [it for it in dr['items'] if not (it[0] == 'l' and abs(it[1].x - it[2].x) < 3 and min(it[1].x, it[2].x) > 480
@@ -506,7 +529,7 @@ def unit(doc, pno, clip, figs, cstyle, store, docname, ctx=None):
             cbox = cbox & (scissor + (-.5, -.5, .5, .5))
             if cbox.is_empty:
                 continue
-        d = drawing_d(dr, m, cbox, ox, oy, maths=MATHS)   # table rules on the piece's edge belong to it; clipped like the PDF
+        d = drawing_d(dr, m, cbox, ox, oy, maths=MATHS, open_cut=_pre05_ and dr['type'] == 's')   # table rules on the piece's edge belong to it; clipped like the PDF
         if not d:
             continue
         rec = {'d': d}
@@ -514,6 +537,8 @@ def unit(doc, pno, clip, figs, cstyle, store, docname, ctx=None):
         if dr.get('even_odd'): rec['eo'] = 1
         if stroke:
             rec['stroke'] = stroke; rec['sw'] = round(dr.get('width') or 1, 2)
+            if _pre05_ and rec['sw'] < 0.4:
+                rec['sw'] = 0.5           # (C8 round 63) hairlines (width 0.03: the equilibrium arrows) printed as thin lines
             mm = re.match(r'\[([^\]]*)\]', dr.get('dashes') or '')
             if mm and mm.group(1).strip():
                 rec['dash'] = mm.group(1).strip()

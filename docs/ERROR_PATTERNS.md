@@ -1822,3 +1822,15 @@ and '(1)' points. Only 3 MS pictures in the whole batch (all spec'd).
       '(1)' after any answer token ('pH 9 -> 12 (1)') is a word.
     - known, not fixed: a graph printed on the page after the last part goes with that part (2003 MJ 06 q5: the grid of 5(a)
       sits under 5(c)).
+460. Round 63 (Dhruv, C8), chemistry < 2005, fixed:
+    - equilibrium arrows drawn as hairlines (width 0.03) showed grey: stored strokes < 0.4 pt drawn at 0.5 pt.
+    - a symbol-font arrow '\x01\x02' became '→' + a glyph ('→→'): the whole span is one drawn glyph; a label in a Type 3
+      font without a text map ('amount of corrosion') too.
+    - empty bands under the last part of a page: footers '0620/2 Nov02', '0620/06 O/N/03' and the stray '.' over the
+      2004 ON 03 footer were ink, so pieces ran to the page end -> page_bounds stops above them.
+    - pages printed 14 pt left (every odd page of 2002 ON 02): layout shifted back (store) and labels read shifted
+      (page_shift: letters at 56 with romans at 78, never a page whose question number is in place).
+    - the polymer of 2003 MJ 03 3(d)(i) is MathematicalPi glyphs (bonds '|', brackets): one diagram, cropped as printed.
+    - a table frame cut by the part pieces drew a line at every cut (double lines, 2003 MJ 05 q2): only its own edges;
+      a row rule on a cut is drawn by the part below only.
+    - MS unruled columns matched on printed positions ('1st 2nd' over '16.5 16.3'); '2 max (2)' -> 'max 2'.
