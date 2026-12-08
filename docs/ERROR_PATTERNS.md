@@ -1832,5 +1832,6 @@ and '(1)' points. Only 3 MS pictures in the whole batch (all spec'd).
       (page_shift: letters at 56 with romans at 78, never a page whose question number is in place).
     - the polymer of 2003 MJ 03 3(d)(i) is MathematicalPi glyphs (bonds '|', brackets): one diagram, cropped as printed.
     - a table frame cut by the part pieces drew a line at every cut (double lines, 2003 MJ 05 q2): only its own edges;
-      a row rule on a cut is drawn by the part below only.
+      a row rule just under a part's last line belongs to that part (extract: ink_bottom takes it), so it is in one
+      piece only - dropping it at the cut instead lost it when the next piece did not start on it.
     - MS unruled columns matched on printed positions ('1st 2nd' over '16.5 16.3'); '2 max (2)' -> 'max 2'.

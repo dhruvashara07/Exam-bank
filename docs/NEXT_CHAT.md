@@ -1,10 +1,11 @@
 # Prompt for the next chat
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: git pull,
-then every file it lists (chemistry: docs/CHEM_PLAN.md sections 6, 14-17 first), PROGRESS.md NEXT line first. Section 5
+then every file it lists (chemistry: docs/CHEM_PLAN.md sections 6, 15, 18 first), PROGRESS.md NEXT line first. Section 5
 (usage budget) applies.
-Task: chemistry C8 round 63 is answered on the shared page (db feedback_r63): read it, fix wrong items as classes (gated
-chemistry < 2005, ERROR_PATTERNS 459), pass 2 on GitHub, approve C8 (25 papers; approve.py --pending), docs, push. Then the
-next chemistry batch per CHEM_PLAN. Ask me with options only for real decisions. Keep messages short.
+Task: every chemistry batch (C0-C8) is approved. Do the owed work before the MongoDB push (CHEM_PLAN section 15: rebuild
+the approved C0/C1 sessions for 345/346/348, reaction arrows 420 for 2021-MJ 42, 2022-ON 41-43, 2025-MJ 22, 2025-ON
+11/22/23; 2015 ON 61 if uploaded): GitHub rebuild, Claude check of the changed pages, re-approve, docs, push. Then ask me
+about the MongoDB push. Ask me with options only for real decisions. Keep messages short.
 # Maths M3b (only when Dhruv has uploaded 2019 MJ; separate chat, shared account)
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: git pull,
 then every file it lists, PROGRESS.md MATHS NEXT line first. Section 5 (usage budget) applies.

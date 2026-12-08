@@ -15,6 +15,7 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 | C5 | 2012-MJ 2012-ON 2013-MJ 2013-ON 2014-MJ 2014-ON | 90 | 11.1 | 0.2 | 88.0 | 0.0 | 0.0 | 99.1 | 27 | 10 | 0 | n/a |
 | C6 | 2009-MJ 2009-ON 2010-MJ 2010-ON 2011-MJ 2011-ON | 72 | 0.0 | 30.7 | 0.0 | 0.0 | 41.7 | 41.7 | 36 | 12 | 0 | n/a |
 | C7 | 2005-ON 2006-MJ 2006-ON 2007-MJ 2007-ON 2008-MJ 2008-ON | 35 | 21.9 | 34.8 | 72.1 | 0.0 | 14.9 | 108.9 | 18 | 3 | 0 | n/a |
+| C8 | 2002-ON 2003-MJ 2003-ON 2004-MJ 2004-ON | 25 | 9.8 | 49.6 | 0.0 | 0.0 | 0.0 | 9.8 | 25 | 3 | 0 | n/a |
 | CX | 2019-ON |  | 0.0 | 0 | 0.0 | 0.0 | 0.0 | 0.0 |  | 0 | 0 | n/a |
 | M0 | 2014-MJ 2019-ON 2021-FM 2025-MJ | 60 | 9.5 | 9.6 | 257.5 | 51.4 | 2766.0 | 3084.4 | 40 | 58 | 5 | n/a |
 | M1 | 2024-FM 2024-MJ 2024-ON 2025-FM 2025-ON 2026-FM 2026-MJ | 90 | 11.7 | 97.4 | 191.6 | 0.0 | 30.1 | 233.4 | 23 | 42 | 2 | n/a |
@@ -182,6 +183,11 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 - [new] pattern None: batch_log start C7 without --subject: record said 0607, Action pass 1 listed no papers → C7.json subject 0620; pass 1 run locally (found by claude)
 - [new] pattern 457: old 2005-2008 layouts: practical tests-table labels inside the table, romans under the question, 'Question N' MS, sub-total lines, fitting ruled tables re-flowed, MS label slips → gated chemistry <2009 rules in layout/extract/ms/ms_layout + ms_map (found by claude)
 - [new] pattern 458: round 62: prompt words in one-word answers, flowchart top box, unruled table rules, labels inside 'Experiment 1(a)', table top margin, Q-column rule after a merged heading → ms_layout / store.fit_crop / ms_map, chemistry < 2009 (found by dhruv)
+
+### C8
+- [new] pattern 459: pre-2005 layouts: dot-image answer lines, examiner rule, symbol-font arrows, label/total variants → chemistry < 2005 gated rules (found by claude)
+- [new] pattern 460: round 63: 8 wrong → hairlines, glyph arrows, footers, shifted pages, polymer glyphs, cut frames, MS columns (found by dhruv)
+- [new] pattern 460: round 63: arrows, empty bands, left pages, glyph structure, table edges, MS columns → gated chemistry < 2005 classes (found by claude)
 
 ### M0
 - [new] pattern 64: equation-editor symbol fonts drew # for x etc. in print and text → store_text MATHS_GLYPHS/MATHS_WIDE by eye (found by claude)

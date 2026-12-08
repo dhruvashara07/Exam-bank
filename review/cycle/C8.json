@@ -81,9 +81,23 @@
    "start": "2026-12-08T07:49:45Z",
    "end": "2026-12-08T07:57:01Z",
    "minutes": 7.3
+  },
+  {
+   "id": 48015446420,
+   "name": "Question bank",
+   "branch": "main",
+   "conclusion": "success",
+   "start": "2026-12-08T07:59:52Z",
+   "end": "2026-12-08T08:07:09Z",
+   "minutes": 7.3
   }
  ],
- "counts": {},
+ "counts": {
+  "papers": 25,
+  "round_items": 25,
+  "round_wrong": 8,
+  "approved": 25
+ },
  "errors": [
   {
    "pattern": "459",
@@ -100,6 +114,14 @@
    "fix": "hairlines, glyph arrows, footers, shifted pages, polymer glyphs, cut frames, MS columns",
    "found_by": "dhruv",
    "at": "2026-12-08T07:49:37+00:00"
+  },
+  {
+   "pattern": "460",
+   "kind": "new",
+   "what": "round 63: arrows, empty bands, left pages, glyph structure, table edges, MS columns",
+   "fix": "gated chemistry < 2005 classes",
+   "found_by": "claude",
+   "at": "2026-12-08T08:09:07+00:00"
   }
  ],
  "tokens": [],
@@ -183,6 +205,18 @@
   {
    "at": "2026-12-08T07:57:15+00:00",
    "task": "gh C8 48014002201"
+  },
+  {
+   "at": "2026-12-08T08:09:07+00:00",
+   "task": "gh C8 48015446420"
+  },
+  {
+   "at": "2026-12-08T08:09:07+00:00",
+   "task": "count C8 papers=25"
+  },
+  {
+   "at": "2026-12-08T08:09:07+00:00",
+   "task": "error C8 --pattern"
   }
  ]
 }

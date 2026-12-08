@@ -212,3 +212,9 @@ MATHS_PLAN.md if the plan changed; docs/NEXT_CHAT.md prompt; `pipeline/push.sh`;
   start, then ms_rebuild the approved old sessions to prove nothing else moved. Local run.py adds 'patch' glyphs the Action
   does not: try fixes locally, but the official build is a GitHub run; stash local store/bank before push.sh. Physics'
   MS_RELABEL bare keys are physics-only. `reasons.py set` overwrites 'verified' too: run broad passes first.
+- GitHub outage leftovers (C8): a run can stay 'queued' for ever and cannot be cancelled; push.sh then waits on it. When
+  `gh api repos/dhruvashara07/Exam-bank/actions/runs?status=in_progress -q .total_count` is 0, push with
+  `SKIP_WAIT=1 pipeline/push.sh "..."`.
+- Look at a table fix in the print view at full size before pushing: a line dropped at a cut can vanish instead of
+  un-doubling (C8 round 63).
+

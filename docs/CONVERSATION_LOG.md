@@ -917,3 +917,8 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   label/total/part-mark variants, MS_SPLIT/MS_RELABEL entries). GitHub was down ~10 h (Actions outage: a ghost run stays
   'queued' and push.sh waits on it - SKIP_WAIT=1 when nothing really runs). Claude check of every page found 4 more classes
   (vertical lines lost in a path split, examiner boxes, left-shifted page, slanted rule). Round 63 published (25 items).
+- 2026-12-08 C8 round 63: Dhruv 'review is done' (17 ok, 8 wrong: grey/double arrows, empty bands under parts, page
+  printed left, polymer glyphs as text, table double edges, MS columns, '2 max'). All fixed as one class (460, gated
+  chemistry < 2005). First fix for the double row rule (drop it at the cut) lost the rule instead - seen in the print
+  check, replaced by keeping the rule with the part above. Pass 2: 0 not fixed, 0 new. C8 approved (25). All chemistry
+  batches done. Slow phase: the GitHub outage (~10 h) earlier; ghost queued run blocks push.sh -> SKIP_WAIT=1.

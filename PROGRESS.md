@@ -166,7 +166,14 @@ Read this first in every session. Update it before ending a session.
   sample rebuilt: no diff), GitHub pass 2 x4 (runs 47994651354, 47997574683, 48001413295, 48003189943), Claude check of
   every page (25 overviews, 17 MS sheets): reasons 85 passed, 61 verified, 5 fixed, 0 open. Round 63 (25 items: 9 fixes to
   confirm, 4 calibration, 1 question, 11 flagged) published on the shared page. Known: 2003 MJ 06 q5 grid under 5(c).
-  NEXT chemistry: read round 63 answers (db feedback_r63), fix wrong items as classes (gated < 2005), pass 2, approve C8
+  Round 63 answered (17 ok, 8 wrong) -> class 460 (hairline/glyph arrows, footer bounds, left-printed pages, glyph
+  structure as a diagram, table frame edges + row rule kept with its part, MS printed-position columns, 'max 2');
+  GitHub pass 2 (48015446420): 0 not fixed, 0 new; C8 APPROVED (25, pending 0). Round 63 closed.
+  ALL chemistry batches C0-C8 approved (2002-ON .. 2026-FM; nothing older uploaded).
+  NEXT chemistry: owed work before the MongoDB push (CHEM_PLAN 15: rebuild approved C0/C1 for 345/346/348, reaction
+  arrows 420 for 2021-MJ 42 / 2022-ON 41-43 / 2025-MJ 22 / 2025-ON 11/22/23; 2015 ON 61 if uploaded), then ask Dhruv
+  about the MongoDB push (sync paused in bank.yml).
+  (old) NEXT chemistry: read round 63 answers (db feedback_r63), fix wrong items as classes (gated < 2005), pass 2, approve C8
   (approve.py --pending), docs, push.
   (old) NEXT chemistry: C7 - resolve the 133 reasons as classes (reasons.py classes / sheets), fixes, pass 2 (dispatch
   'pass2 C7 --skip-checks'), Claude check of every page, round 62.
