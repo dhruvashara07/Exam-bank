@@ -830,7 +830,8 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                         o is not t_ and o['t'] and abs(o['y'] - t_['y']) < 2.5 and o['x'] > t_['x'] for o in tx_):
                     t_['t'] = '[' + t_['t'][1:-1] + ']'
             for t_ in tx_:                        # an inline '(1)' after its words is part of the answer, never a mark
-                if re.fullmatch(r'\(\d{1,2}\)', t_['t']) and any(o is not t_ and abs(o['y'] - t_['y']) < 2.5 and re.search(r'[A-Za-z]', o['t'])
+                if re.fullmatch(r'\(\d{1,2}\)', t_['t']) and any(o is not t_ and abs(o['y'] - t_['y']) < 2.5 and o['t']
+                                                                and not re.fullmatch(r'[\[(]\d{1,2}[\])]|max\.?', o['t'])
                                                                 and 0 <= t_['x'] - (o['x'] + o['w']) <= 30 for o in tx_):
                     t_['nomark'] = True
             for t in [t_ for t_ in tx_ if t_['t']]:

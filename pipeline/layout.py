@@ -237,6 +237,13 @@ def label_tokens(page, top, bottom):
     """Candidate structural labels on a page: ('q', n) / ('l', 'a') / ('r', 'ii'), with y and x."""
     toks = []
     words = page.get_text('words')
+    if _chem_pre05(page):     # (C8) a page printed 15 pt left (2002 ON 02 p13: '6' at x 35, letters at 56): shift it back
+        lx_ = sorted(w_[0] for w_ in words if re.fullmatch(r'\([a-h]\)', w_[4]) and top <= w_[1] <= bottom)
+        if len(lx_) >= 2 and 50 <= lx_[len(lx_) // 2] <= 60 and not any(LETTER_X[0] <= v <= LETTER_X[1] for v in lx_) and any(
+                28 <= w_[0] < QNUM_X[0] and re.fullmatch(r'\d{1,2}', w_[4]) and top <= w_[1] <= bottom and any(
+                    abs(v_[1] - w_[1]) < 3 and w_[2] < v_[0] < w_[2] + 30 and re.match(r'[A-Z]', v_[4]) for v_ in words) for w_ in words):
+            sh_ = 71.0 - lx_[len(lx_) // 2]
+            words = [(w_[0] + sh_, w_[1], w_[2] + sh_) + tuple(w_[3:]) for w_ in words]
     for x0, y0, x1, y1, w, *_ in words:
         if y0 < top - 2 or y1 > bottom + 2:
             continue

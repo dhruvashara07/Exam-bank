@@ -56,7 +56,7 @@ Papers: 25. Doubtful questions: 303 (+0 random).
 - [ ] 0620_2002ON_02_q02: q_font: 264 words in sans - reason:
 - [ ] 0620_2002ON_02_q03: q_font: 164 words in sans - reason:
 - [ ] 0620_2002ON_02_q04: q_font: 191 words in sans - reason:
-- [ ] 0620_2002ON_02_q05: q_font: 573 words in sans; fig_cut: diagram1 top/left - reason:
+- [ ] 0620_2002ON_02_q05: q_font: 573 words in sans - reason:
 - [ ] 0620_2002ON_03_q01: q_font: 249 words in sans - reason:
 - [ ] 0620_2002ON_03_q02: q_font: 261 words in sans - reason:
 - [ ] 0620_2002ON_03_q03: q_font: 275 words in sans - reason:

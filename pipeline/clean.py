@@ -165,8 +165,10 @@ def strip_examiner_rule_drawn(path):
         pm = page.get_pixmap(matrix=fitz.Matrix(4, 4), clip=clip, colorspace=fitz.csGRAY)
         ink = np.frombuffer(pm.samples, dtype=np.uint8).reshape(pm.height, pm.width) < 200
         cols = np.nonzero(ink.sum(axis=0) > 0.6 * pm.height)[0]
-        if not len(cols) or cols.max() - cols.min() > 8:     # more than 2 pt wide: not a hairline rule
-            continue
+        m_ = re.search(r'[/\\]0620[/\\]((?:19|20)\d\d)-', str(path))
+        if not len(cols) or cols.max() - cols.min() > (16 if m_ and int(m_.group(1)) < 2005 else 8):
+            continue                       # more than 2 pt wide: not a hairline rule (chemistry 2002-2004: a 3 pt rule on a
+            #                                page printed 15 pt left, 2002 ON 02 p13 - C8)
         xa, xb = clip.x0 + cols.min() / 4 - 0.5, clip.x0 + (cols.max() + 1) / 4 + 0.5
         page.draw_rect(fitz.Rect(xa, 0, xb, H), color=None, fill=(1, 1, 1), overlay=True)
         n += 1
@@ -187,10 +189,12 @@ def strip_examiner_column(path, chem=False):
     import pymupdf as fitz
     doc = fitz.open(path)
     n = 0
+    m_ = re.search(r'[/\\]0620[/\\]((?:19|20)\d\d)-', str(path))
+    wmax_ = 4 if (m_ and int(m_.group(1)) < 2005) else 1.5    # (C8: 2002 ON 02 p13 prints the rule slightly slanted, 2.2 pt)
     for page in doc:
         W, H = page.rect.width, page.rect.height
         rules = [d['rect'] for d in page.get_drawings()
-                 if d['rect'].width < 1.5 and d['rect'].height > 0.6 * H
+                 if d['rect'].width < wmax_ and d['rect'].height > 0.6 * H
                  and (d['rect'].x0 > 0.8 * W or d['rect'].x1 < 0.2 * W)]
         words = page.get_text('words')
         hits = []

@@ -1814,3 +1814,11 @@ and '(1)' points. Only 3 MS pictures in the whole batch (all spec'd).
       2002 ON 02 q5) read as control characters: clean.py deleted spans wider than 60 pt as barcodes -> no barcode rule inside
       pre-2005 chemistry pages (they have none). The '1 ... [3]' part-total rule needs a real column of >= 3 lone '1's (it
       fired on '= 2' in 2004 MJ 02 q1 and dropped every [1]). '2 (HCl)' in question 2's answer column is no label.
+    - (claude check, 2nd round) splitting one path at vertical gaps lost every vertical line (an empty box is dropped from
+      a PyMuPDF union) and split answer-box groups: now only a small symbol (< 15 x 40 pt, the equation's arrow) is split
+      off; PyMuPDF's box of a path can leave out the top of its line (2004 MJ 02 q4(a) matching line) -> items' box used.
+      The examiner's mark boxes down the right margin (2003 ON 02) are furniture. A page printed 15 pt left (2002 ON 02
+      p13: '6' at x 35) is shifted back for labels - question 6 was inside 5(f); its slanted 2.2 pt examiner rule is removed.
+      '(1)' after any answer token ('pH 9 -> 12 (1)') is a word.
+    - known, not fixed: a graph printed on the page after the last part goes with that part (2003 MJ 06 q5: the grid of 5(a)
+      sits under 5(c)).

@@ -485,7 +485,7 @@ def clipped_drawings(page):
         if sc is not None and r.width > 0.6 and r.height > 0.6 and not sc.contains(r):
             if (r & sc).is_empty:
                 continue
-            dr = dict(dr, rect=r & sc)
+            dr = dict(dr, rect=r & sc, clipped=True)
         out.append(dr)
     return out
 
@@ -832,6 +832,9 @@ def diagrams(doc, seg, lines, captioned):
         for d_ in drs_all:                                     # one drawing held it with a stray arrow: the box spanned
             its_ = [it for it in d_['items'] if not (it[0] == 'l' and abs(it[1].x - it[2].x) < 3 and min(it[1].x, it[2].x) > 480
                                                      and abs(it[1].y - it[2].y) > 0.6 * page.rect.height)]
+            if len(its_) < len(d_['items']):    # the rule's path also holds the examiner's mark boxes beside it: furniture too
+                its_ = [it for it in its_ if not all(getattr(pt, 'x', 999) > 478 for pt in (it[1:] if it[0] != 're' else
+                                                                                         [it[1].tl, it[1].br]))]
             if not its_:
                 continue
             def box_(it):
@@ -840,7 +843,8 @@ def diagrams(doc, seg, lines, captioned):
                 if it[0] == 'qu':
                     return it[1].rect
                 pts_ = [pt for pt in it[1:] if hasattr(pt, 'x')]
-                return fitz.Rect(min(p_.x for p_ in pts_), min(p_.y for p_ in pts_), max(p_.x for p_ in pts_), max(p_.y for p_ in pts_))
+                return fitz.Rect(min(p_.x for p_ in pts_) - 0.3, min(p_.y for p_ in pts_) - 0.3,       # (a vertical line has an
+                                 max(p_.x for p_ in pts_) + 0.3, max(p_.y for p_ in pts_) + 0.3)       # empty box: lost in a union)
             grp_ = []                                          # one path held the equation's arrow and a table 230 pt
             for it in sorted(its_, key=lambda it: box_(it).y0):    # lower (2003 ON 03 q1): split at vertical gaps > 12 pt
                 b_ = box_(it)
@@ -848,16 +852,31 @@ def diagrams(doc, seg, lines, captioned):
                     grp_[-1][0].append(it); grp_[-1][1] |= b_
                 else:
                     grp_.append([[it], fitz.Rect(b_)])
+            if len(grp_) > 1 and not any(g_r.height < 15 and g_r.width < 40 for _, g_r in grp_):
+                u0_ = fitz.Rect(grp_[0][1])
+                for _, g_r in grp_[1:]:
+                    u0_ |= g_r
+                grp_ = [[its_, u0_]]                                                   # (only a small symbol
+                #   - the equation's arrow - is split off; answer boxes and their leaders 110 pt apart stay one path,
+                #   2003 MJ 06 q1)
             if len(grp_) == 1 and len(its_) == len(d_['items']):
-                drs_.append(d_)
+                u_ = grp_[0][1] + (0.3, 0.3, -0.3, -0.3) if grp_[0][1] is not None else None
+                if u_ is not None and not d_.get('clipped') and not d_['rect'].contains(u_) and u_.width > 0 and u_.height > 0:
+                    d_ = dict(d_, rect=u_ | d_['rect'])   # (PyMuPDF's box of a path left out the top of its line: 2004 MJ 02
+                drs_.append(d_)                            #  q4(a), the matching line from 'methane' was cut)
+                continue
+            if len(grp_) == 1 and grp_[0][1] is None:
+                pts_ = [b_ for it in its_ for b_ in [box_(it)]]
+                u_ = fitz.Rect(pts_[0])
+                for b_ in pts_[1:]:
+                    u_ |= b_
+                drs_.append(dict(d_, items=its_, rect=u_ + (0.3, 0.3, -0.3, -0.3)))
                 continue
             for g_its, g_r in grp_:
-                if g_r.width < 0.6:
-                    g_r.x0 -= 0.3; g_r.x1 += 0.3
-                if g_r.height < 0.6:
-                    g_r.y0 -= 0.3; g_r.y1 += 0.3
-                drs_.append(dict(d_, items=g_its, rect=g_r))
-        drs_all = drs_
+                drs_.append(dict(d_, items=g_its, rect=g_r + (0.3, 0.3, -0.3, -0.3) if g_r.width > 1 and g_r.height > 1 else g_r))
+        drs_all = [d_ for d_ in drs_ if not (d_['rect'].x0 > 478 and d_['rect'].x1 < 535 and d_['rect'].width < 45 and d_['items']
+                                             and all(it[0] == 're' for it in d_['items']))]
+        #   (the examiner's mark boxes down the right margin, 2003 ON 02: furniture, never a diagram)
     verts_ = [d_['rect'] for d_ in drs_all if d_['rect'].width < 1.6 and d_['rect'].height > 5]
     for d in drs_all:
         r = d['rect']
