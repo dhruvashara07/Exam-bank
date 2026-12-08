@@ -1,6 +1,6 @@
 # Claude check C8
 
-Papers: 25. Doubtful questions: 303 (+0 random).
+Papers: 25. Doubtful questions: 304 (+0 random).
 
 ## Rules
 
@@ -56,7 +56,8 @@ Papers: 25. Doubtful questions: 303 (+0 random).
 - [ ] 0620_2002ON_02_q02: q_font: 264 words in sans - reason:
 - [ ] 0620_2002ON_02_q03: q_font: 164 words in sans - reason:
 - [ ] 0620_2002ON_02_q04: q_font: 191 words in sans - reason:
-- [ ] 0620_2002ON_02_q05: q_font: 573 words in sans - reason:
+- [ ] 0620_2002ON_02_q05: q_font: 318 words in sans - reason:
+- [ ] 0620_2002ON_02_q06: q_font: 255 words in sans - reason:
 - [ ] 0620_2002ON_03_q01: q_font: 249 words in sans - reason:
 - [ ] 0620_2002ON_03_q02: q_font: 261 words in sans - reason:
 - [ ] 0620_2002ON_03_q03: q_font: 275 words in sans - reason:
@@ -70,7 +71,7 @@ Papers: 25. Doubtful questions: 303 (+0 random).
 - [ ] 0620_2002ON_06_q04: q_font: 318 words in sans; fig_text: diagram1: maximum temperature reached after magnes - reason:
 - [ ] 0620_2002ON_06_q05: q_font: 196 words in sans - reason:
 - [ ] 0620_2002ON_06_q06: q_font: 119 words in sans - reason:
-- [ ] 0620_2002ON_06_q07: q_font: 51 words in sans - reason:
+- [ ] 0620_2002ON_06_q07: q_font: 49 words in sans - reason:
 - [ ] 0620_2003MJ_01_q01: q_font: 17 words in sans - reason:
 - [ ] 0620_2003MJ_01_q02: q_font: 33 words in sans - reason:
 - [ ] 0620_2003MJ_01_q03: q_font: 32 words in sans - reason:
@@ -119,7 +120,7 @@ Papers: 25. Doubtful questions: 303 (+0 random).
 - [ ] 0620_2003MJ_02_q06: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 354 words in sans - reason:
 - [ ] 0620_2003MJ_03_q01: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 248 words in sans - reason:
 - [ ] 0620_2003MJ_03_q02: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 280 words in sans - reason:
-- [ ] 0620_2003MJ_03_q03: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 208 words in sans - reason:
+- [ ] 0620_2003MJ_03_q03: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 201 words in sans - reason:
 - [ ] 0620_2003MJ_03_q04: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 186 words in sans - reason:
 - [ ] 0620_2003MJ_03_q05: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 273 words in sans - reason:
 - [ ] 0620_2003MJ_05_q01: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 379 words in sans - reason:
@@ -170,7 +171,7 @@ Papers: 25. Doubtful questions: 303 (+0 random).
 - [ ] 0620_2003ON_01_q38: q_font: 41 words in sans - reason:
 - [ ] 0620_2003ON_01_q39: q_font: 24 words in sans - reason:
 - [ ] 0620_2003ON_01_q40: q_font: 23 words in sans - reason:
-- [ ] 0620_2003ON_02_q01: q_font: 241 words in sans - reason:
+- [ ] 0620_2003ON_02_q01: q_font: 234 words in sans - reason:
 - [ ] 0620_2003ON_02_q02: q_font: 315 words in sans - reason:
 - [ ] 0620_2003ON_02_q03: q_font: 216 words in sans - reason:
 - [ ] 0620_2003ON_02_q04: q_font: 280 words in sans - reason:
@@ -178,7 +179,7 @@ Papers: 25. Doubtful questions: 303 (+0 random).
 - [ ] 0620_2003ON_02_q06: q_font: 258 words in sans - reason:
 - [ ] 0620_2003ON_03_q01: q_font: 278 words in sans - reason:
 - [ ] 0620_2003ON_03_q02: q_font: 324 words in sans - reason:
-- [ ] 0620_2003ON_03_q03: q_font: 240 words in sans - reason:
+- [ ] 0620_2003ON_03_q03: q_font: 228 words in sans - reason:
 - [ ] 0620_2003ON_03_q04: q_font: 245 words in sans - reason:
 - [ ] 0620_2003ON_03_q05: q_font: 277 words in sans - reason:
 - [ ] 0620_2003ON_05_q01: q_font: 469 words in sans - reason:
@@ -186,7 +187,7 @@ Papers: 25. Doubtful questions: 303 (+0 random).
 - [ ] 0620_2003ON_06_q01: q_font: 39 words in sans - reason:
 - [ ] 0620_2003ON_06_q02: q_font: 180 words in sans - reason:
 - [ ] 0620_2003ON_06_q03: q_font: 438 words in sans - reason:
-- [ ] 0620_2003ON_06_q04: q_font: 241 words in sans - reason:
+- [ ] 0620_2003ON_06_q04: q_font: 241 words in sans; q_rule: part e: full-width rule at the bottom - reason:
 - [ ] 0620_2003ON_06_q05: q_font: 101 words in sans - reason:
 - [ ] 0620_2003ON_06_q06: q_font: 73 words in sans - reason:
 - [ ] 0620_2004MJ_01_q01: q_font: 53 words in sans - reason:
@@ -232,7 +233,7 @@ Papers: 25. Doubtful questions: 303 (+0 random).
 - [ ] 0620_2004MJ_02_q01: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 281 words in sans - reason:
 - [ ] 0620_2004MJ_02_q02: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 179 words in sans - reason:
 - [ ] 0620_2004MJ_02_q03: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 132 words in sans - reason:
-- [ ] 0620_2004MJ_02_q04: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 206 words in sans - reason:
+- [ ] 0620_2004MJ_02_q04: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 200 words in sans - reason:
 - [ ] 0620_2004MJ_02_q05: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 263 words in sans - reason:
 - [ ] 0620_2004MJ_02_q06: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 342 words in sans - reason:
 - [ ] 0620_2004MJ_03_q01: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 172 words in sans - reason:
@@ -247,7 +248,7 @@ Papers: 25. Doubtful questions: 303 (+0 random).
 - [ ] 0620_2004MJ_06_q01: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 63 words in sans - reason:
 - [ ] 0620_2004MJ_06_q02: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 39 words in sans - reason:
 - [ ] 0620_2004MJ_06_q03: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 85 words in sans - reason:
-- [ ] 0620_2004MJ_06_q04: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 362 words in sans; fig_cut: diagram2 top - reason:
+- [ ] 0620_2004MJ_06_q04: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 385 words in sans - reason:
 - [ ] 0620_2004MJ_06_q05: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 200 words in sans; q_rule: part None: full-width rule at the bottom - reason:
 - [ ] 0620_2004MJ_06_q06: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 48 words in sans - reason:
 - [ ] 0620_2004MJ_06_q07: ms_mode: mark scheme not laid out by ms_maths: ['old']; q_font: 89 words in sans - reason:

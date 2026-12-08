@@ -315,6 +315,11 @@ def trim(doc, seg):
                 and seg['y0'] <= d_['rect'].y0 and d_['rect'].y1 <= seg['y1']]              # pattern 371)
         if len(dots) >= 20 and max(r_.y1 for r_ in dots) > ink_bottom + 2:     # (only a grid the dark mask MISSED: a
             ink_bottom = max(r_.y1 for r_ in dots)                                # dot paper it saw is no change)
+    if chem_doc(doc) and re.search(r'/(?:200[0-4])-', (doc.name or '').replace('\\', '/')):
+        hr_ = [d_['rect'].y0 for d_ in page.get_drawings() if d_['rect'].height < 1.5 and d_['rect'].width > 100
+               and ink_bottom < d_['rect'].y0 <= min(ink_bottom + 9, seg['y1'])]
+        if hr_:                   # (C8 round 63) the table's row rule just under the part's last line is the part's: it was
+            ink_bottom = max(hr_) + 0.5   # in no piece once table frames stopped drawing a line at every cut (2003 MJ 05 q2)
     seg = dict(seg)
     if seg['continued']:
         seg['y0'] = max(seg['y0'], ink_top - PAD_TOP)

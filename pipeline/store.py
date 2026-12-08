@@ -513,10 +513,6 @@ def unit(doc, pno, clip, figs, cstyle, store, docname, ctx=None):
         if dr['type'] == 's': fill = None
         if fill is None and stroke is None:
             continue
-        if _pre05_ and docname == 'qp' and r.height < 1.5 and r.width > 100 and clip.y1 - tol <= r.y0 <= clip.y1 + tol and \
-                len(dr['items']) == 1:
-            continue                      # (C8 round 63) a table row rule ON the cut between two parts: the part below draws
-            #                               it at its top - drawn by both, it showed as a double line (2003 MJ 05 q2)
         if _pre05_ and any(it[0] == 'l' and abs(it[1].x - it[2].x) < 3 and min(it[1].x, it[2].x) > 480
                            and abs(it[1].y - it[2].y) > 0.6 * page.rect.height for it in dr['items']):
             its_ = [it for it in dr['items'] if not (it[0] == 'l' and abs(it[1].x - it[2].x) < 3 and min(it[1].x, it[2].x) > 480
