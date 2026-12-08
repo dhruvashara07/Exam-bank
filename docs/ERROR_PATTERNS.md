@@ -1820,8 +1820,8 @@ and '(1)' points. Only 3 MS pictures in the whole batch (all spec'd).
       The examiner's mark boxes down the right margin (2003 ON 02) are furniture. A page printed 15 pt left (2002 ON 02
       p13: '6' at x 35) is shifted back for labels - question 6 was inside 5(f); its slanted 2.2 pt examiner rule is removed.
       '(1)' after any answer token ('pH 9 -> 12 (1)') is a word.
-    - known, not fixed: a graph printed on the page after the last part goes with that part (2003 MJ 06 q5: the grid of 5(a)
-      sits under 5(c)).
+    - FIXED (C8 close): a graph grid alone on the page after the last part (no label, no marks, no answer lines) goes
+      to the leaf part that says 'on the grid' (extract, chemistry < 2005; 2003 MJ 06 q5 grid now under 5(a)(i)).
 460. Round 63 (Dhruv, C8), chemistry < 2005, fixed:
     - equilibrium arrows drawn as hairlines (width 0.03) showed grey: stored strokes < 0.4 pt drawn at 0.5 pt.
     - a symbol-font arrow '\x01\x02' became '→' + a glyph ('→→'): the whole span is one drawn glyph; a label in a Type 3

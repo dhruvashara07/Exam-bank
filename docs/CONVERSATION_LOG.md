@@ -922,3 +922,5 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   chemistry < 2005). First fix for the double row rule (drop it at the cut) lost the rule instead - seen in the print
   check, replaced by keeping the rule with the part above. Pass 2: 0 not fixed, 0 new. C8 approved (25). All chemistry
   batches done. Slow phase: the GitHub outage (~10 h) earlier; ghost queued run blocks push.sh -> SKIP_WAIT=1.
+- 2026-12-08 C8 close: Dhruv on the 2003 MJ 06 q5 grid: 'do what you think is good, we will close chem for now'. Grid moved
+  to 5(a)(i), the part that asks to draw on it (gated rule, only that question changed). Chemistry closed.

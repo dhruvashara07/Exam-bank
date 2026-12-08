@@ -232,6 +232,6 @@ not: build C7 on GitHub (pass 2), use local runs only to try fixes.
 
 ## 18. C8 (2002-ON .. 2004-ON, 25 papers, 2026-12-07/08)
 Scanned MS (2002 ON 2/3/5/6, 2003 ON) get no mark scheme (Dhruv), totals / 2003 ON MCQ key by eye (run.SCAN_TOTALS /
-SCAN_KEYS). Fixes 459 (pass 1) and 460 (round 63), all gated chemistry < 2005. Approved 2026-12-08. Known: 2003 MJ 06 q5
-graph grid under 5(c). ALL batches C0-C8 approved; owed before the MongoDB push: section 15 (C0/C1 rebuild, 420 arrows).
-
+SCAN_KEYS). Fixes 459 (pass 1) and 460 (round 63), all gated chemistry < 2005. Approved 2026-12-08. 2003 MJ 06 q5 graph grid
+moved under 5(a)(i) (rule in extract). ALL batches C0-C8 approved; owed before the MongoDB push: section 15 (C0/C1 rebuild, 420 arrows).
+CHEMISTRY CLOSED for now (Dhruv, 2026-12-08). The owed work above waits until Dhruv reopens chemistry.

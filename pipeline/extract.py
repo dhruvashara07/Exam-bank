@@ -1722,8 +1722,22 @@ def extract(pdf_path, syllabus, year, session, pv):
         qn = s['path'][0]
         q = questions.setdefault(qn, {'id': f'{sid}_q{qn:02d}', 'number': qn, 'segments': [], 'text': '',
                                      'marks': 0, 'figures': [], 'review': {'reasons': []}})
-        node = node_for(q, s['path'])
         lines = segment_text(doc, s)
+        if subjects.is_chem(syllabus) and int(str(year)[:4]) < 2005 and s['continued'] and len(s['path']) > 1 and lines \
+                and not any(MARK.search(l['text']) or '....' in l['text'] for l in lines) \
+                and all(len(l['text']) <= 25 for l in lines):
+            def _grid_part(n_, path_):          # (C8, 2003 MJ 06 q5) a graph grid printed on the page after the last
+                for k_ in n_.get('parts', []):  # part ('plotted on the grid (opposite)') goes with the part that says
+                    p_ = path_ + (k_['label'],) #  'on the grid', not with the last part it happened to follow
+                    if re.search(r'\bon the grid\b', k_.get('text', '')) and not k_.get('parts'):
+                        return p_
+                    r_ = _grid_part(k_, p_)
+                    if r_:
+                        return r_
+            gp_ = _grid_part(q, (qn,))
+            if gp_ and gp_ != tuple(s['path']):
+                s = dict(s, path=gp_)
+        node = node_for(q, s['path'])
         body = '\n'.join(strip_label(l['text'], s['path']) if i == 0 and not s['continued'] else l['text']
                          for i, l in enumerate(lines) if not CAPTION.match(l['text']))
         marks = sum(int(m) for l in lines for m in MARK.findall(l['text']) if not TOTAL.search(l['text']))

@@ -170,7 +170,9 @@ Read this first in every session. Update it before ending a session.
   structure as a diagram, table frame edges + row rule kept with its part, MS printed-position columns, 'max 2');
   GitHub pass 2 (48015446420): 0 not fixed, 0 new; C8 APPROVED (25, pending 0). Round 63 closed.
   ALL chemistry batches C0-C8 approved (2002-ON .. 2026-FM; nothing older uploaded).
-  NEXT chemistry: owed work before the MongoDB push (CHEM_PLAN 15: rebuild approved C0/C1 for 345/346/348, reaction
+  2003 MJ 06 q5: the graph grid moved from 5(c) to 5(a)(i) ('Draw a smooth line graph on the grid'), extract rule gated
+  chemistry < 2005; only that question changed in C8; re-approved. CHEMISTRY CLOSED for now (Dhruv, 2026-12-08).
+  NEXT chemistry (only when Dhruv reopens it): owed work before the MongoDB push (CHEM_PLAN 15: rebuild approved C0/C1 for 345/346/348, reaction
   arrows 420 for 2021-MJ 42 / 2022-ON 41-43 / 2025-MJ 22 / 2025-ON 11/22/23; 2015 ON 61 if uploaded), then ask Dhruv
   about the MongoDB push (sync paused in bank.yml).
   (old) NEXT chemistry: read round 63 answers (db feedback_r63), fix wrong items as classes (gated < 2005), pass 2, approve C8
