@@ -22,64 +22,7 @@
  ],
  "text": "1\nAmmonia contains the elements nitrogen and hydrogen. It is manufactured from these elements\nin the Haber process.\nN2(g)  +  3H2(g)         2NH3(g)\nThe forward reaction is exothermic.",
  "marks": 17,
- "figures": [
-  {
-   "caption": null,
-   "page": 2,
-   "bbox": [
-    68.2,
-    85.7,
-    524.9,
-    127.0
-   ],
-   "id": "0620_2003ON_03_q01_diagram1",
-   "alt": "",
-   "kind": "diagram",
-   "part": ""
-  },
-  {
-   "caption": null,
-   "page": 2,
-   "bbox": [
-    70.8,
-    150.0,
-    520.5,
-    232.0
-   ],
-   "id": "0620_2003ON_03_q01ai_diagram2",
-   "alt": "",
-   "kind": "diagram",
-   "part": "(a)(i)"
-  },
-  {
-   "caption": null,
-   "page": 2,
-   "bbox": [
-    90.2,
-    241.0,
-    428.9,
-    286.5
-   ],
-   "id": "0620_2003ON_03_q01aii_diagram3",
-   "alt": "",
-   "kind": "diagram",
-   "part": "(a)(ii)"
-  },
-  {
-   "caption": null,
-   "page": 2,
-   "bbox": [
-    70.8,
-    293.0,
-    520.3,
-    387.0
-   ],
-   "id": "0620_2003ON_03_q01b_diagram4",
-   "alt": "",
-   "kind": "diagram",
-   "part": "(b)"
-  }
- ],
+ "figures": [],
  "review": {
   "reasons": [],
   "status": "auto"
@@ -117,13 +60,19 @@
      "path": "1(a)(i)",
      "content": [
       {
-       "type": "figure",
-       "id": "0620_2003ON_03_q01ai_diagram2",
-       "caption": null
+       "type": "text",
+       "html": "Nitrogen is obtained from liquid air by fractional distillation. Why does this technique",
+       "text": "Nitrogen is obtained from liquid air by fractional distillation. Why does this technique"
+      },
+      {
+       "type": "text",
+       "html": "separate liquid oxygen and nitrogen?",
+       "text": "separate liquid oxygen and nitrogen?"
       },
       {
        "type": "answer",
-       "kind": "lines"
+       "kind": "lines",
+       "lines": 2
       }
      ]
     },
@@ -153,13 +102,18 @@
      "path": "1(a)(ii)",
      "content": [
       {
-       "type": "figure",
-       "id": "0620_2003ON_03_q01aii_diagram3",
-       "caption": null
+       "type": "text",
+       "html": "Name<b> two</b> raw materials from which hydrogen is manufactured.",
+       "text": "Name two raw materials from which hydrogen is manufactured."
       },
       {
        "type": "answer",
-       "kind": "lines"
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 3
       }
      ]
     }
@@ -317,9 +271,28 @@
    "path": "1(b)",
    "content": [
     {
-     "type": "figure",
-     "id": "0620_2003ON_03_q01b_diagram4",
-     "caption": null
+     "type": "text",
+     "html": "The table shows how the percentage of ammonia in the equilibrium mixture varies with pressure at 600 °C.",
+     "text": "The table shows how the percentage of ammonia in the equilibrium mixture varies with pressure at 600 °C."
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "percentage ammonia",
+       "8",
+       "12",
+       "15",
+       "20"
+      ],
+      [
+       "pressure/atm",
+       "200",
+       "300",
+       "400",
+       "500"
+      ]
+     ]
     }
    ]
   },
@@ -609,9 +582,9 @@
    "text": "Ammonia contains the elements nitrogen and hydrogen. It is manufactured from these elements in the Haber process."
   },
   {
-   "type": "figure",
-   "id": "0620_2003ON_03_q01_diagram1",
-   "caption": null
+   "type": "text",
+   "html": "N<sub>2</sub>(g) + 3H<sub>2</sub>(g) 2NH<sub>3</sub>(g)",
+   "text": "N2(g) + 3H2(g) 2NH3(g)"
   },
   {
    "type": "text",

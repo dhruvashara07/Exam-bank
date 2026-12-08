@@ -1,10 +1,16 @@
 {
  "paper": "0620_2003ON_02",
  "pipeline_version": "2.1",
- "checked_at": "2026-12-07T18:35Z",
+ "checked_at": "2026-12-08T05:33Z",
  "clean": true,
- "warnings": 1,
+ "warnings": 2,
  "problems": [
+  {
+   "id": "0620_2003ON_02_q01",
+   "kind": "figure",
+   "detail": "0620_2003ON_02_q01c_diagram3: crop cut: 1 text line(s) half inside",
+   "blocking": false
+  },
   {
    "id": "0620_2003ON_02_q06",
    "kind": "figure",
@@ -15,7 +21,7 @@
  "flags": [],
  "text_score_min": 0.995,
  "text_scores": {
-  "0620_2003ON_02_q01": 1.0,
+  "0620_2003ON_02_q01": 0.995,
   "0620_2003ON_02_q02": 1.0,
   "0620_2003ON_02_q03": 0.995,
   "0620_2003ON_02_q04": 1.0,
