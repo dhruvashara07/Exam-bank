@@ -21,6 +21,12 @@ def urls(name):
     u = [PAPA + name,
          'https://pastpapers.papacambridge.com/download_file.php?files=' + urllib.parse.quote(PAPA + name, safe=''),
          f'https://papers.xtremepape.rs/CIE/{lvl}/{SUBJ.get(syl, syl)}/{name}']
+    yr = '20' + name[6:8]
+    gce = 'A%20Levels' if syl.startswith('9') else 'Cambridge%20IGCSE'
+    bx = 'cambridge-international-a-level' if syl.startswith('9') else 'cambridge-igcse'
+    slug = {'9702': 'physics-9702', '9709': 'mathematics-9709', '0625': 'physics-0625', '0620': 'chemistry-0620'}.get(syl, syl)
+    u += [f'https://papers.gceguide.cc/{gce}/{SUBJ.get(syl, syl)}/{yr}/{name}',
+          f'https://bestexamhelp.com/exam/{bx}/{slug}/{yr}/{name}']
     return u
 
 
