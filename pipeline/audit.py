@@ -22,7 +22,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import paths, subjects
 
 ROOT = paths.ROOT
-STORE = os.path.join(ROOT, 'store', 'cambridge-igcse', subjects.subject(subjects.current())['slug'])
+STORE = os.path.join(ROOT, subjects.store_root(subjects.current()))
 CODE = re.compile(r'^\(?([ABCM])(\d)\)?$')
 BAD = re.compile(r'(?<![A-Za-z])[æçèöø](?![A-Za-z])|Ã.|â€|�|[-]')
 DOUBLE = re.compile(r'([a-z])\1\1|(?<![a-z])([b-df-hj-np-tv-z])\2(?=[a-z]{3})')   # 'ciir..'-like repeats are caught below

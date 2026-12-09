@@ -37,7 +37,8 @@ PIPELINE_VERSION = '2.1'     # bump when the cutting/linking/editable rules chan
 
 
 def paper_dir(meta):
-    group = f"{BOARD.get(meta['board'], meta['board'].lower())}-{meta['exam'].lower()}"
+    import subjects
+    group = subjects.board_exam(meta['syllabus'])           # cambridge-igcse / cambridge-as-a-level (ALEVEL_PLAN 4, A1)
     subject = f"{meta['syllabus']}-{meta['subject'].lower().replace(' ', '-')}"
     return os.path.join(BANK, group, subject, f"{meta['year']}-{meta['session']}", f"p{meta['paper_code'].split('/')[1]}")
 

@@ -47,7 +47,7 @@ def blacks(rows):
 
 if __name__ == '__main__':
     syl, sessions = sys.argv[1], sys.argv[2:]
-    base = os.path.join(paths.ROOT, 'store', 'cambridge-igcse', subjects.subject(syl)['slug'])
+    base = os.path.join(paths.ROOT, subjects.store_root(syl))
     for ses in sessions:
         for f in sorted(glob.glob(os.path.join(base, ses, 'p*', 'q*.json'))):
             r = json.load(open(f))

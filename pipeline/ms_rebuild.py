@@ -11,9 +11,9 @@ sess = [a for a in sys.argv[1:] if not a.startswith('--') and not a.startswith(S
 files = []
 for q in only:
     _, s_, p_, n_ = q.split('_')
-    files += glob.glob(f'store/cambridge-igcse/{SYL}*/{s_[:4]}-{s_[4:]}/p{p_}/{n_}.json')
+    files += glob.glob(f'store/*/{SYL}-*/{s_[:4]}-{s_[4:]}/p{p_}/{n_}.json')
 for ses in sess:
-    files += sorted(glob.glob(f'store/cambridge-igcse/{SYL}*/{ses}/p*/q*.json'))
+    files += sorted(glob.glob(f'store/*/{SYL}-*/{ses}/p*/q*.json'))
 missing = sorted({os.path.join('raw', SYL, qf.split('/')[3], f"ms_{qf.split('/')[4][1:]}.pdf") for qf in files}
                  - {p for p in glob.glob(f'raw/{SYL}/*/ms_*.pdf')})
 if missing:                    # without the printed PDF every picture cell silently falls back: the local rebuild then differs

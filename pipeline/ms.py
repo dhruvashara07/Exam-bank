@@ -113,12 +113,12 @@ def mcq_key(doc):
 def _table_area(page, lines):
     """Top (below the header row) and bottom (above the footer) of the answer table."""
     header = [l for l in lines if re.match(r'Question\b', l['text']) and l['y0'] < 120]
-    if not header and (_maths(page.parent) or subjects.is_chem(subjects.path_syl(page.parent.name) or '')):
+    if not header and (_maths(page.parent) or subjects.rule(subjects.path_syl(page.parent.name) or '', 'ms_no_header')):
         # maths / chemistry: the table can start lower on a page (general notes above it, 2019 ON 21 p3; chemistry 2024 MJ 41 p5)
         header = [l for l in lines if re.match(r'Question\b', l['text']) and l['x0'] < 130
                   and any(abs(o['y0'] - l['y0']) < 4 and re.match(r'Answer', o['text'].strip()) for o in lines)]
     top = None
-    if not header and subjects.is_chem(subjects.path_syl(page.parent.name) or ''):
+    if not header and subjects.rule(subjects.path_syl(page.parent.name) or '', 'ms_no_header'):
         # chemistry 2015: the table runs on to a page with no header row (ms_21 p9: 6(b), Q7 lost, ERROR_PATTERNS 287):
         # it starts under the page's header box ('Page 9 | Mark Scheme | Syllabus | Paper')
         # (2016 MJ 52 p5: a question WITHOUT parts, bare '3' in the Q column, ERROR_PATTERNS 426)
@@ -142,7 +142,7 @@ def _table_area(page, lines):
         if lab and box and min(a['y0'] for a in lab) > max(l['y1'] for l in box) + 10 and \
                 len({round(r_.x0) for r_ in vr_}) >= 4:     # (a ruled table: never a page of numbered marking notes,
             top = max(l['y1'] for l in box) + 3            #  2018+ 'Generic marking principles' - caught by the blast)
-    if header and header[0]['y0'] >= 120 and subjects.is_chem(subjects.path_syl(page.parent.name) or ''):
+    if header and header[0]['y0'] >= 120 and subjects.rule(subjects.path_syl(page.parent.name) or '', 'ms_no_header'):
         # chemistry 2025: the table runs on from the page before with NO header row and a new question's header row lower on
         # the page (2025 ON 33 p9: 4(e)(ii)-4(h) above 'Question | Answer | Marks' of Q5 were lost, ERROR_PATTERNS 313):
         # labels above that header row -> the table starts under the page header text
@@ -250,7 +250,7 @@ def structured_rows_table(doc):
     MATHS = _maths(doc)
     CHEM = subjects.is_chem(subjects.path_syl(doc.name) or '')
     global _CHEM_LABELS
-    _CHEM_LABELS = CHEM                    # chemistry label typos (label_text, ERROR_PATTERNS 342)
+    _CHEM_LABELS = subjects.rule(subjects.path_syl(doc.name) or '', 'ms_labels')   # chemistry (+9702) label typos (label_text, ERROR_PATTERNS 342)
     last_px = 1e9
     qoff = 0                     # maths 2015-2016 paper 6: part B numbers its questions from 1 again (M4, pattern 320)
     for pno, page in enumerate(doc):

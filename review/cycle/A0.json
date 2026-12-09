@@ -1,0 +1,41 @@
+{
+ "batch": "A0",
+ "subject": "9702",
+ "sessions": [
+  "2005-ON",
+  "2009-ON",
+  "2019-MJ",
+  "2026-MJ"
+ ],
+ "created": "2026-12-09T08:19:24+00:00",
+ "phases": {
+  "build": [],
+  "claude": [],
+  "claude1": [],
+  "claude2": [],
+  "review": [],
+  "fix": []
+ },
+ "github_runs": [],
+ "counts": {},
+ "errors": [],
+ "tokens": [],
+ "events": [
+  {
+   "at": "2026-12-09T08:19:24+00:00",
+   "task": "start A0 --subject"
+  },
+  {
+   "at": "2026-12-09T08:19:24+00:00",
+   "task": "analysis done (ALEVEL_PLAN 3.1); IGCSE-path refactor"
+  },
+  {
+   "at": "2026-12-09T08:21:28+00:00",
+   "task": "local smoke build 4 papers"
+  },
+  {
+   "at": "2026-12-09T08:24:41+00:00",
+   "task": "plan written; push + dispatch pass 1"
+  }
+ ]
+}

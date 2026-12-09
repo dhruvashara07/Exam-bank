@@ -14,6 +14,11 @@ import fitz
 import ms_portrait as MP
 import subjects
 from ms import MS_RELABEL, MS_SPLIT
+def _R(name):
+    """A chemistry rule another subject shares by name (subjects.rule): chemistry = MP.CHEM as before."""
+    return subjects.rule(getattr(MP, 'SYL', '0625'), name)
+
+
 MS_MAP = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ms_map.json')))   # rows by meaning (ms_align.py)
 
 W = 523.0
@@ -310,9 +315,9 @@ def _tighten(u):
         tmin = min(tmin, f['x'])
     left = max([x for x in full if x < tmin - 1] + [None], key=lambda v: -1e9 if v is None else v)
     right = min([x for x in full if x > tmax + 1] + [None], key=lambda v: 1e9 if v is None else v)
-    if getattr(MP, 'CHEM', False) and right is not None:      # chemistry: an empty Guidance cell (2015, 2026) is still table:
+    if _R('ms_guidance_frame') and right is not None:      # chemistry: an empty Guidance cell (2015, 2026) is still table:
         right = max(x for x in full if x > tmax + 1)          # the OUTER border, not the first rule (ERROR_PATTERNS 282)
-    if getattr(MP, 'CHEM', False) and left is not None and \
+    if _R('ms_guidance_frame') and left is not None and \
             any(re.fullmatch(r'\d{1,2}', t['t']) and t['x'] > 0.85 * u['w'] for t in u['text']):   # ... and an empty Q cell of a
         left = min(x for x in full if x < tmin - 1)           # MARKED row printed with no label (2021 MJ 31 2(d)): outer border (351)
     if left is None or left < 4:
@@ -848,11 +853,11 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                     out_.append(t)
             return dict(u, text=out_)
         units = [_unglue(u) for u in units]
-    if MP.CHEM:                                   # 'max 2 [2]' (2012-2014): the bare 2 repeats the mark - 'max' + '[2]' (434)
+    if _R('ms_max_n'):                            # 'max 2 [2]' (2012-2014): the bare 2 repeats the mark - 'max' + '[2]' (434)
         def _nomax(u):
             drop = set(); moved = {}
             for a in u['text']:
-                if re.fullmatch(r'max\.?', a['t'].strip()) and (a['x'] > 0.8 * u['w'] or MP.CHEM):   # (chemistry: 'max 2 [2]' anywhere, C6)
+                if re.fullmatch(r'max\.?', a['t'].strip()) and (a['x'] > 0.8 * u['w'] or _R('ms_max_n')):   # (chemistry: 'max 2 [2]' anywhere, C6)
                     for b in u['text']:
                         if re.fullmatch(r'\d', b['t'].strip()) and abs(b['y'] - a['y']) < 2 and 0 <= b['x'] - (a['x'] + a['w']) <= 8 \
                                 and any(c['t'].strip() == f"[{b['t'].strip()}]" and abs(c['y'] - a['y']) < 2 and c['x'] > b['x']
@@ -1060,7 +1065,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
             merged.append(u)
     units = merged
     state = {'l': None, 'r': None}
-    MAPQ = MS_MAP.get(q['id']) if (pre09 or MP.CHEM) else None   # Dhruv round 24: rows assigned to the paper's parts by reading them
+    MAPQ = MS_MAP.get(q['id']) if (pre09 or _R('ms_map_all')) else None   # Dhruv round 24: rows assigned to the paper's parts by reading them
     if MAPQ is not None:                             # '@original': Cambridge's own grouping kept on purpose (round 26)
         MAPQ = [e for e in MAPQ if not e[0].startswith('@')]
     map_i = [0]
@@ -2826,6 +2831,7 @@ def _chem_redraw(u, store):
 def build(q, store):
     MP.EQUAL_FLEX = subjects.is_maths(str((q.get('paper') or {}).get('syllabus', '0625')))
     MP.CHEM = subjects.is_chem(str((q.get('paper') or {}).get('syllabus', '0625')))   # maths: Answer = Partial Marks width
+    MP.SYL = str((q.get('paper') or {}).get('syllabus', '0625'))   # shared chemistry rules by name (_R, ALEVEL_PLAN 4)
     sizes = {f['id']: tuple(f['size_pt']) for f in q.get('figures', [])}
     rows = [(r, u) for p in q['parts'] for r in p['ms'] for u in r['layout']]
     seen, uniq = set(), []

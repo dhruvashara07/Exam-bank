@@ -1,8 +1,7 @@
 # AS & A Level Physics 9702 (pipeline track, started 2026-12-08)
 
-Status: PDFs stored: 1753 of 1758 files in Releases (raw-9702-<year>, raw/manifest.json); the 'Upload batch' run hit
-GitHub's rate limit once (raw_store.py now retries) and finished on rerun. Sections 1-2 are facts found on 2026-12-08;
-section 3 is the first chat's job (analysis); nothing built yet.
+Status (2026-12-09): analysis done (section 3b), IGCSE-path refactor + shared rules done (section 4, freeze proven),
+pilot A0 = 4 sessions / 58 papers (section 5) in its cycle. Decisions for Dhruv: section 6.
 
 ## 1. What was uploaded (count from the branch, 2026-12-08)
 - 725 qp, 710 ms, 101 ci + 112 ir (practical instructions: never processed), 52 er, 50 gt, 1 in.
@@ -56,3 +55,54 @@ Candidate upgrades from 0607 / 0620 to consider at once (not after the pilot):
 - maths text as LaTeX (0607) for equations in 9702 answers? (decision for Dhruv: physics 0625 kept Unicode runs);
 - old one-digit papers and combined mark schemes (old_papers.py with a syllabus argument, 0620 P6);
 - tools with a syllabus written in (reasons.py, ms_rebuild.py, claude_check.py, fig_blast.py): SYL=9702.
+
+## 3b. What the look found (2026-12-09; one session per family: 2003-MJ, 2005-ON, 2009-ON, 2014-ON, 2015-2018 MS, 2019-MJ, 2024-MJ, 2026-MJ)
+- Same Cambridge physics house style as 0625 (options A-D, 'Fig. 1.1', B1/C1/M1/A1 codes, [n] marks, answer lines, graph
+  grids): a local build of 2005-ON 02, 2009-ON 41, 2019-MJ 21, 2026-MJ 14 on the PHYSICS path gave exact totals, 0 flags.
+- **Data / Formulae**: page 2 'Data' + page 3 'Formulae' (to 2022), one page 'Data' + 'Formulae' (2023+) in papers 1, 2, 4
+  and old 6 -> `paper.data_sheet` (kinds data / formulae / data_formulae).
+- **Covers**: totals printed only from ~2020; before, the MS cover says 'maximum raw mark N' (all years) -> read it.
+  Totals: 1 = 40, 2 = 60, 3 = 40 (2002-2006 practical test 25), 4 = 100 (2002-2006 A2 core 60), 5 = 30, old 6 = 40.
+- **Paper types by era**: 2002-2006 one-digit 1 MCQ, 2 AS structured, 3 practical test, 4 A2 structured (core), 5 practical
+  test, 6 Options (answer TWO of five: astrophysics, fluids, medical, environmental, telecommunications; printed sum 100,
+  max 40). 2007-2008 the new syllabus with one-digit files: 31/32 Advanced Practical Skills, 4 A2 (100), 5 Planning.
+  2009-2014 paper 4 has Section A / Section B. Practical papers to 2009 print no [n] marks (examiner boxes only).
+- **Margins**: 'For Examiner's Use' column on the right to ~2010 (as 0620 C5-C8 / old 0625).
+- **Scanned**: question papers 2003-MJ 02 and 06, 2003-ON 02 (pictures, no text); mark schemes 2002-MJ 02-06, 2002-ON 02-06.
+- **Mark schemes**: 2002-2016 portrait text ('Page n | Mark Scheme | Syllabus | Paper' box, codes + [n]); 2017-2025 landscape
+  table Question | Answer | Marks (paper 5: D1..D10 'max' list in a code column, 'Additional detail ... 6'); 2026 four columns
+  with Guidance + annotation / tick tables. MCQ keys: two-column key table (old) / Question | Answer | Marks (new).
+- 2026 qp use the 'AllAndNone2' answer-dot font (as 0625 2026: handled). No BEL / control codes to clean (0620 rule 357 not needed).
+- `9702_w09_qp_et_33/34`: the four files the filer left in inbox/ (branch store-as-phy: 'et' versions of 33/34, not filed,
+  not needed - 33 and 34 themselves are filed). Branch can go once Dhruv agrees.
+
+## 4. Pipeline changes (all gated; 0625 / 0607 / 0620 output byte-identical)
+| # | Change | Gate | Safety proof (2026-12-09) |
+| --- | --- | --- | --- |
+| A1 | IGCSE-path refactor: `subjects.board_exam / exam / store_root`; paths.paper_dir, extract meta 'exam', audit, ms_align, ms_overlap, ms_sweep, year_audit, ms_rebuild read it (`store/*/<syl>-*`) | 9702 entry only | IGCSE strings identical; old vs new local build of 0625 2019-MJ 21, 0620 2024-MJ 41, 0607 2024-MJ 41: 0 file diffs |
+| A2 | 9702 paper types / totals / `level` (AS, A Level) in meta (`subjects.alevel_paper_type`, ALEVEL_TOTAL) | is_alevel | new keys only for 9702 |
+| A3 | Data + Formulae pages kept once (`extract.data_page_kind`, rule `data_sheet`) | rule | chemistry branch unchanged |
+| A4 | Shared chemistry rules BY NAME (`subjects.rule(syl, name)`, chemistry = all): `ms_max_mark` (MS 'maximum raw mark'), `ms_labels` (label typos 342/378/413/351), `ms_no_header` (table on a page without / with a low header 287/313/426), `ms_guidance_frame` (empty Guidance cell 282/351), `ms_max_n` ('max 2 [2]' 434), `ms_map_all` (ms_map.json label slips in every year), `ms_marksum` (pass-1 Marks-sum hint 295) | rule | chemistry: rule() == is_chem; 0625 / 0607: False as before |
+| A5 | Bare-key physics slips (SCAN_TOTALS / SCAN_QMARKS / MS_RELABEL '2003ON_03') read only for 0625 (was 'not chemistry': 9702 2003 ON would have taken physics' slips) | is_physics | maths has no pre-2014 papers: same |
+| A6 | Not adopted (chemistry-only): structures, atoms, dot-and-cross, Cl kerning, BEL / control codes, periodic table, end-atom MCQ split. Adopt WHEN a 9702 batch shows the class: old-layout class 457 (< 2009 romans in tables, sub-totals), 459/460 (< 2005 examiner-column rule, symbol-font arrows), page_shift (C8) - for batch A-old (2002-2008). | - | - |
+| A7 | Equations: Unicode runs as 0625 (no LaTeX) unless D4 says otherwise | - | - |
+Freeze before every push: golden 0; nothing under cambridge-igcse in `git status`; a shared-code change -> old vs new local
+build of one 0625 / 0620 / 0607 paper = 0 diffs.
+Selectors `9702/2019-MJ/21`, ids `9702_2019MJ_21`, `SYL=9702` for session tools, bank/store under cambridge-as-a-level/9702-physics.
+
+## 5. Pilot A0 (4 sessions, 58 papers, two-pass flow, one review round)
+| Session | Why |
+| --- | --- |
+| 2005-ON | old syllabus: one-digit papers 1-6, practical tests without [n], Options paper 6, portrait text MS |
+| 2009-ON | first variants, examiner column, paper 4 Section A/B, Planning paper 5, portrait MS with boxes |
+| 2019-MJ | 3-column table MS (2017-2025), formula page 3, paper 5 D-code lists |
+| 2026-MJ | newest: one Data+Formulae page, 4-column MS with Guidance, new variants 14 / 24 / 37 / 38 / 44 / 54 (no ms_21) |
+Then batches of ~3 years newest first (like chemistry): A1 2024-FM..2026-FM, A2 2021-2023, A3 2018-2020, A4 2015-2017,
+A5 2010-2014 (split), A6 2007-2009, A7 2002-2006 (scans, Options) - sizes ~60-70 papers each (9702 sessions are big: 17-23).
+
+## 6. Decisions for Dhruv (asked 2026-12-09; answers in section 7)
+- D1 site level: one course 'AS & A Level' with each paper tagged AS / A Level (recommended) / two courses.
+- D2 old paper 6 Options (2002-2006): build with the option name on each question (recommended) / leave out.
+- D3 the 3 scanned question papers (2003-MJ 02, 06; 2003-ON 02): leave out (recommended) / whole pages as pictures.
+- D4 equations: Unicode like 0625 (recommended) / LaTeX.
+- Missing (not on any mirror): 2002 MJ + ON ms_1 (MCQ keys) -> those two MCQ papers without answers unless found; 2026 MJ ms_21.

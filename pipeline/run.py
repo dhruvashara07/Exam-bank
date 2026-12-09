@@ -205,9 +205,9 @@ def process(qp_path):
     msdoc = fitz.open(ms) if ms else None
     w = Writer(meta)
     ms_scan = bool(msdoc) and not any(pg.get_text().strip() for pg in msdoc[1:])   # Nov 2002: the mark scheme is page pictures
-    if msdoc and meta.get('total_marks_source') == 'standard' and (pv[0] == '0' or subjects.is_chem(syl)):   # old covers print no
+    if msdoc and meta.get('total_marks_source') == 'standard' and (pv[0] == '0' or subjects.rule(syl, 'ms_max_mark')):   # old covers print no
         # total: the mark scheme does. Chemistry: any year (2015 ATP = 60, not the standard 40; 'maximum raw mark 60')
-        mm = re.search(r'MAXIMUM\s+(?:RAW\s+)?MARK:?\s*(\d+)' if subjects.is_chem(syl) else r'MAXIMUM\s+MARK:?\s*(\d+)',
+        mm = re.search(r'MAXIMUM\s+(?:RAW\s+)?MARK:?\s*(\d+)' if subjects.rule(syl, 'ms_max_mark') else r'MAXIMUM\s+MARK:?\s*(\d+)',
                        ' '.join(pg.get_text() for pg in msdoc[:4]), re.I)
         if mm and f'{syl}_{year}{session}_{pv}' in MS_TOTAL_SLIPS:     # the MS cover misprints the total (C5)
             meta['total_marks'], meta['total_marks_source'] = MS_TOTAL_SLIPS[f'{syl}_{year}{session}_{pv}'], 'standard (MS cover slip)'
@@ -215,7 +215,7 @@ def process(qp_path):
             meta['total_marks'], meta['total_marks_source'] = int(mm.group(1)), 'mark scheme'
         elif f'{syl}_{year}{session}_{pv}' in SCAN_TOTALS:
             meta['total_marks'], meta['total_marks_source'] = SCAN_TOTALS[f'{syl}_{year}{session}_{pv}'], 'mark scheme (scan)'
-        elif f'{year}{session}_{pv}' in SCAN_TOTALS and not subjects.is_chem(syl):    # mark scheme cover is a picture: read by eye
+        elif f'{year}{session}_{pv}' in SCAN_TOTALS and subjects.is_physics(syl):    # mark scheme cover is a picture: read by eye
             meta['total_marks'], meta['total_marks_source'] = SCAN_TOTALS[f'{year}{session}_{pv}'], 'mark scheme (scan)'
     key = mcq_key(msdoc) if (msdoc and meta['is_mcq']) else {}
     if meta['is_mcq'] and not key and f'{syl}_{year}{session}_{pv}' in SCAN_KEYS:   # (C8) key read by eye from the scan
@@ -239,7 +239,7 @@ def process(qp_path):
                 comm_marks += mk
     for r in ms_rows:                  # Cambridge numbered a mark scheme differently from its paper (read by eye, Dhruv round 22)
         fix = (MS_RELABEL.get(f'{syl}_{year}{session}_{pv}') or (MS_RELABEL.get(f'{year}{session}_{pv}', {})
-               if not subjects.is_chem(syl) else {})).get(r['label'])   # bare keys = physics slips (C7 457)
+               if subjects.is_physics(syl) else {})).get(r['label'])   # bare keys = physics slips (C7 457)
         if fix:
             r['label'], r['path'] = fix[0], fix[1]
     if not msdoc:
@@ -478,7 +478,7 @@ def process(qp_path):
                 elif any(r['path'][0] == q['number'] for r in ms_rows):      # else the '[1]' per point, summed
                     q['marks'] = sum(int(m_.group(1)) for r in ms_rows if r['path'][0] == q['number']
                                      for c in r['marks_codes'] for m_ in [re.fullmatch(r'\[?(\d{1,2})\]?', str(c))] if m_)
-                elif q['number'] in (SCAN_QMARKS.get(f'{year}{session}_{pv}', {}) if not subjects.is_chem(syl) else {}):
+                elif q['number'] in (SCAN_QMARKS.get(f'{year}{session}_{pv}', {}) if subjects.is_physics(syl) else {}):
                     q['marks'] = SCAN_QMARKS[f'{year}{session}_{pv}'][q['number']]
             with_ms = {str(q['number'])} if q.get('mark_scheme') else set()
             def collect(n):

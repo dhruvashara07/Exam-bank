@@ -32,7 +32,7 @@ def audit(sessions):
         for f in sorted(glob.glob(os.path.join(paths.STORE_CHECKS, f'{subjects.current()}_{sid}_*.json'))):
             for d in json.load(open(f)).get('differ', []):
                 out[d['q']].append(('differs', f"{d['unit']}: {d['missing']}% missing, {d['extra']}% extra"))
-        for qf in sorted(glob.glob(f"store/cambridge-igcse/{subjects.subject(subjects.current())['slug']}/{s}/p*/q*.json")):
+        for qf in sorted(glob.glob(f"{subjects.store_root(subjects.current())}/{s}/p*/q*.json")):
             q = json.load(open(qf))
             if q.get('stub'):
                 continue

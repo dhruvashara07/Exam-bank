@@ -54,22 +54,28 @@ def paper_meta(doc, syllabus, year, session, pv):
     dur = re.search(r'\n\s*(\d+ hours?(?: \d+ minutes)?|\d+ minutes)\s*\n', cover)
     old = pv[0] == '0'                     # before 2009 one paper per component: 0625/03 (no variant)
     paper, variant = (int(pv[1]), 0) if old else (int(pv[0]), int(pv[1]))
-    if not subjects.is_maths(syllabus):           # physics and chemistry: same numbering and cover wording
+    if subjects.is_alevel(syllabus):              # 9702: its own types (subjects.ALEVEL_TYPES)
+        ptype = subjects.alevel_paper_type(cover, paper, year, old)
+    elif not subjects.is_maths(syllabus):         # physics and chemistry: same numbering and cover wording
         # chemistry 2009-2015 covers print only 'Paper 2' (no 'Core'): the old numbering (2 = core theory) until 2016
         ptype = paper_type_from_cover(cover, paper, old or (subjects.is_chem(syllabus) and int(year) < 2016))
     else:
         ptype = subjects.maths_paper_type(cover, paper)
-    return {
-        'syllabus': syllabus, 'subject': subjects.subject(syllabus)['subject'], 'board': 'CAIE', 'exam': 'IGCSE',
+    meta = {
+        'syllabus': syllabus, 'subject': subjects.subject(syllabus)['subject'], 'board': 'CAIE', 'exam': subjects.exam(syllabus),
         'year': year, 'session': session, 'season': SESSION_NAMES[session],
         'paper': paper, 'variant': variant, 'paper_code': f'{syllabus}/{pv}',
         'paper_type': ptype, 'is_mcq': ptype.startswith('mcq'),
-        'total_marks': total if total else STANDARD_TOTAL.get(ptype),
-        'total_marks_source': 'cover' if total else ('standard' if ptype in STANDARD_TOTAL else 'sum'),
+        'total_marks': total if total else (subjects.ALEVEL_TOTAL if subjects.is_alevel(syllabus) else STANDARD_TOTAL).get(ptype),
+        'total_marks_source': 'cover' if total else ('standard' if ptype in (subjects.ALEVEL_TOTAL if subjects.is_alevel(syllabus)
+                                                                            else STANDARD_TOTAL) or ptype == 'practical_test' else 'sum'),
         'duration': dur.group(1) if dur else None,
         'pages': len(doc),
         'erratum': [{'page': i + 1, 'text': doc[i].get_text().strip()} for i in range(len(doc)) if is_erratum_page(doc[i])],
     }
+    if subjects.is_alevel(syllabus):              # 9702: AS (papers 1-3) / A Level (4-6) - D1 decides how the site shows it
+        meta['level'] = subjects.alevel_level(paper)
+    return meta
 
 
 def is_erratum_page(page):
@@ -125,7 +131,17 @@ def data_page_kind(page):
     """Chemistry 0620 (CHEM_PLAN D3): 'periodic_table' (the Periodic Table, last page of MCQ / theory papers: 92 element
     names) or 'qa_notes' ('Notes for use in qualitative analysis', practical papers) - no question; kept once per paper as
     paper.data_sheet. None otherwise (and always None outside chemistry)."""
-    if page.number == 0 or not chem_doc(page.parent):
+    if page.number == 0:
+        return None
+    if subjects.is_alevel(subjects.path_syl(page.parent.name) or ''):   # 9702 papers 1 / 2 / 4 (old 6): 'Data' page 2 and
+        if page.number > 3:                                            # 'Formulae' page 3 (one page 'Data' + 'Formulae' from 2023)
+            return None
+        top = [l.strip() for l in page.get_text().split('\n') if l.strip()][:6]
+        flat = ' '.join(page.get_text().split()).lower()
+        data = any(l in ('Data', 'Data:') for l in top) and 'speed of light' in flat
+        form = any(l in ('Formulae', 'Formulae:') for l in top) or ('formulae' in flat and 'uniformly accelerated motion' in flat)
+        return 'data_formulae' if (data and form) else ('data' if data else ('formulae' if form else None))
+    if not chem_doc(page.parent):
         return None
     t = page.get_text()
     if len(ELEMENTS & set(re.findall(r'[a-z]+', t.lower()))) >= 60:
@@ -1707,7 +1723,7 @@ def extract(pdf_path, syllabus, year, session, pv):
     segs = [s for s in (trim(doc, s) for s in raw_segments(doc, bnds)) if s]
     if subjects.subject(syllabus)['maths_text']:
         segs = maths_paper_parts(doc, bnds, segs, meta)
-    if subjects.is_chem(syllabus):
+    if subjects.rule(syllabus, 'data_sheet'):     # chemistry periodic table / 9702 data + formulae pages (ALEVEL_PLAN A3)
         ds = []
         for p in range(1, len(doc)):
             k = data_page_kind(doc[p])

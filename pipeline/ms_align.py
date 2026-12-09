@@ -98,7 +98,7 @@ if __name__ == '__main__':
     cmd, args = sys.argv[1], sys.argv[2:]
     if cmd == 'list':
         for ses in args:
-            for f in sorted(glob.glob(f"store/cambridge-igcse/{subjects.subject(subjects.current())['slug']}/{ses}/p*/q*.json")):
+            for f in sorted(glob.glob(f"{subjects.store_root(subjects.current())}/{ses}/p*/q*.json")):
                 if subjects.mcq_dir(subjects.current(), f.split('/')[4][1:]):
                     continue
                 a = f.split('/'); qid = subjects.current() + '_' + a[3].replace('-', '') + '_' + a[4][1:] + '_' + os.path.basename(f)[:-5]

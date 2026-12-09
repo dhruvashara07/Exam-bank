@@ -122,7 +122,7 @@ def collect(sessions, skip=()):
             out.append(_reason(pid, 'checks.missing', 'checks.py result missing', True))
         for h in maths_check.check_paper(pid):
             out.append(_reason(h['id'], h['kind'], h['detail']))
-        if subjects.is_chem(SYL):        # chemistry pass-1 hint: Marks column sum vs question marks (ERROR_PATTERNS 295)
+        if subjects.rule(SYL, 'ms_marksum'):   # chemistry (+9702) pass-1 hint: Marks column sum vs question marks (ERROR_PATTERNS 295)
             for h in ms_marksum.hits(pid):
                 out.append(_reason(h['id'], h['kind'], h['detail']))
         v = os.path.join(paths.STORE_CHECKS, pid + '.json')

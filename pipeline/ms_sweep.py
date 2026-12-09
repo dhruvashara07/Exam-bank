@@ -5,7 +5,7 @@ import store, subjects
 SYL = subjects.current(); SLUG = subjects.subject(SYL)['slug']
 bad = []
 for ses in sys.argv[1:]:
-    for f in sorted(glob.glob(f'store/cambridge-igcse/{SLUG}/{ses}/p*/q*.json')):
+    for f in sorted(glob.glob(f'{subjects.store_root(SYL)}/{ses}/p*/q*.json')):
         if subjects.mcq_dir(SYL, f.split('/')[4][1:]):
             continue                   # multiple choice: no table
         a = f.split('/'); qid = SYL + '_' + a[3].replace('-', '') + '_' + a[4][1:] + '_' + os.path.basename(f)[:-5]
