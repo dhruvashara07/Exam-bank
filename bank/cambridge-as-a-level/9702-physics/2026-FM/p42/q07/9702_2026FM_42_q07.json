@@ -1,0 +1,510 @@
+{
+ "id": "9702_2026FM_42_q07",
+ "number": 7,
+ "segments": [],
+ "text": "",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Figure 7.1",
+   "page": 14,
+   "bbox": [
+    95.0,
+    219.5,
+    439.5,
+    403.5
+   ],
+   "id": "9702_2026FM_42_q07b_fig7-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Figure 7.2",
+   "page": 15,
+   "bbox": [
+    125.0,
+    181.0,
+    469.5,
+    366.0
+   ],
+   "id": "9702_2026FM_42_q07cii_fig7-2",
+   "part": "(c)(ii)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      158.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 15.0,
+      "height_pt": 98.2
+     }
+    }
+   ],
+   "text": "7\n(a) State what is meant by the root-mean-square (r.m.s.) value of an alternating current.\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [2]",
+   "marks": 2,
+   "path": "7(a)",
+   "mark_scheme": [
+    {
+     "label": "7(a)",
+     "text": "the constant / direct current (in a resistor)\nthat causes the same mean power dissipation as the alternating current",
+     "codes": [
+      "M1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        58.0,
+        76.6,
+        783.9199829101562,
+        123.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "State what is meant by the root-mean-square (r.m.s.) value of an alternating current.",
+     "text": "State what is meant by the root-mean-square (r.m.s.) value of an alternating current."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      176.8,
+      570.0,
+      405.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 45.7,
+      "height_pt": 228.7
+     }
+    }
+   ],
+   "text": "There is a sinusoidal alternating current in a resistor of resistance 26 Ω. The power P\ndissipated in the resistor varies with time t as shown in Figure 7.1.\n8\nP/W\n4\n00\n0.01\n0.02\n0.03\n0.04\n0.05\nt/s",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        30.0,
+        411.1,
+        570.0,
+        508.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "mean power =  …… W [1]",
+        "working_gap_pt": 65.4,
+        "height_pt": 96.9
+       }
+      }
+     ],
+     "text": "Determine the mean power dissipated in the resistor.\nmean power =  ..................................................... W [1]",
+     "marks": 1,
+     "path": "7(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(i)",
+       "text": "mean power = 3.2 W",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          125.5,
+          783.9199829101562,
+          147.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the mean power dissipated in the resistor.",
+       "text": "Determine the mean power dissipated in the resistor."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "mean power =",
+       "unit": "W"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        30.0,
+        513.5,
+        570.0,
+        681.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "r.m.s. current =  …… A [2]",
+        "working_gap_pt": 136.3,
+        "height_pt": 167.5
+       }
+      }
+     ],
+     "text": "Calculate the r.m.s. current in the resistor.\nr.m.s. current =  ...................................................... A [2]",
+     "marks": 2,
+     "path": "7(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(ii)",
+       "text": "P = I R\n2\nI\n= √(3.2 / 26) or [√(6.4 / 26)] / √2\nRMS\n= 0.35 A",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          149.9,
+          783.9199829101562,
+          210.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the r.m.s. current in the resistor.",
+       "text": "Calculate the r.m.s. current in the resistor."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "r.m.s. current =",
+       "unit": "A"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "7(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "There is a sinusoidal alternating current in a resistor of resistance 26 Ω. The power P dissipated in the resistor varies with time t as shown in Figure 7.1.",
+     "text": "There is a sinusoidal alternating current in a resistor of resistance 26 Ω. The power P dissipated in the resistor varies with time t as shown in Figure 7.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2026FM_42_q07b_fig7-1",
+     "caption": "Figure 7.1"
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 15,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      80.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 20.2
+     }
+    }
+   ],
+   "text": "The current in the resistor in 7(b) is now half-wave rectified.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        85.8,
+        570.0,
+        132.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 15.0,
+        "height_pt": 46.2
+       }
+      }
+     ],
+     "text": "State the name of the electric circuit component that is used to achieve this rectification.\n..................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "7(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "7(c)(i)",
+       "text": "diode",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          213.1,
+          783.9199829101562,
+          235.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State the name of the electric circuit component that is used to achieve this rectification.",
+       "text": "State the name of the electric circuit component that is used to achieve this rectification."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        137.8,
+        570.0,
+        381.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 45.7,
+        "height_pt": 243.2
+       }
+      }
+     ],
+     "text": "On Figure 7.2, sketch the variation of the power P dissipated in the resistor between\nt = 0 and t = 0.050 s.\n8\nP/W\n4\n00\n0.01\n0.02\n0.03\n0.04\n0.05\nt/s\n[2]",
+     "marks": 2,
+     "path": "7(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "7(c)(ii)",
+       "text": "sketch:\neither:\nline showing P = 0 between t = 0 and t = 0.0125 s and between t = 0.0375 s and t = 0.050 s and non-zero P in\nbetween\nor:\nline showing P = 0 between t = 0.0125 s and t = 0.0375 s, and non-zero P either side\nline in non-zero P regions with correct sine shape, sitting on the t-axis, with maximum P at 6.4 W\n2",
+       "codes": [
+        "M1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          237.5,
+          783.9199829101562,
+          334.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "On Figure 7.2, sketch the variation of the power P dissipated in the resistor between t = 0 and t = 0.050 s.",
+       "text": "On Figure 7.2, sketch the variation of the power P dissipated in the resistor between t = 0 and t = 0.050 s."
+      },
+      {
+       "type": "figure",
+       "id": "9702_2026FM_42_q07cii_fig7-2",
+       "caption": "Figure 7.2"
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 45.7
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        386.5,
+        570.0,
+        566.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "r.m.s. current =  …… A [2]",
+        "working_gap_pt": 122.1,
+        "height_pt": 179.5
+       }
+      }
+     ],
+     "text": "Determine the r.m.s. current in the resistor. Explain your reasoning.\nr.m.s. current =  ...................................................... A [2]\n[Total: 10]",
+     "marks": 2,
+     "path": "7(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "7(c)(iii)",
+       "text": "mean power is now half of what it was before rectification\nI\n= √(1.6 / 26)\nRMS\n= 0.25 A",
+       "codes": [
+        "B1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          337.0,
+          783.9199829101562,
+          409.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the r.m.s. current in the resistor. Explain your reasoning.",
+       "text": "Determine the r.m.s. current in the resistor. Explain your reasoning."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "r.m.s. current =",
+       "unit": "A"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "7(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The current in the resistor in 7(b) is now half-wave rectified.",
+     "text": "The current in the resistor in 7(b) is now half-wave rectified."
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2026,
+ "session": "FM",
+ "season": "February-March",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

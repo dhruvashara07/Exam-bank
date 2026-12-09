@@ -1,0 +1,774 @@
+{
+ "id": "9702_2026FM_52_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    59.8,
+    570.0,
+    540.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 72.0,
+    "height_pt": 480.7
+   }
+  }
+ ],
+ "text": "2\nA student places a tube and a loudspeaker into an oven as shown in Figure 2.1.\ntube\nloudspeaker\noven\noven shelf\nThe loudspeaker is connected to a signal generator. The frequency of the signal generator is\nadjusted until the tube produces a loud sound.\nThis sound from the tube is detected by a microphone which is connected to an oscilloscope.\nThe frequency of this sound is determined from the oscilloscope.\nThe speed v of sound in air is determined using the length of the tube and the frequency.\nThe temperature of the air in the oven, measured in °C, is t. The absolute temperature T is\ncalculated using the expression\nT = t + 273.\nThe experiment is repeated for different temperatures of air in the oven.\nIt is suggested that v and T are related by the equation\nγR\nv = T n\nM\nwhere R is the molar gas constant, M is the molar mass of air and n and γ are constants.",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Figure 2.1",
+   "page": 5,
+   "bbox": [
+    69.5,
+    86.5,
+    421.5,
+    254.5
+   ],
+   "id": "9702_2026FM_52_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Table 2.1",
+   "page": 6,
+   "bbox": [
+    92.0,
+    87.5,
+    504.5,
+    378.0
+   ],
+   "id": "9702_2026FM_52_q02b_table2-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2026FM_52_q02ciii_grid1",
+   "caption": null,
+   "page": 7,
+   "bbox": [
+    44.3,
+    63.3,
+    551.1,
+    730.9
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      546.2,
+      570.0,
+      781.8
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "gradient =  ……",
+      "working_gap_pt": 143.7,
+      "height_pt": 235.6
+     }
+    }
+   ],
+   "text": "A graph is plotted of lg v on the y-axis against lg T on the x-axis.\nDetermine expressions for the gradient and y-intercept.\ngradient =  ...............................................................\ny-intercept =  ...............................................................\n[1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "Gradient = n\n\n\nγR\nγR\ny-intercept = lg\n\n\nor 0.5lg\n\n\n\n\nM\n\nM\n\n\n",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        58.0,
+        167.8,
+        783.9199829101562,
+        225.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A graph is plotted of lg v on the y-axis against lg T on the x-axis.",
+     "text": "A graph is plotted of lg v on the y-axis against lg T on the x-axis."
+    },
+    {
+     "type": "text",
+     "html": "Determine expressions for the gradient and y-intercept.",
+     "text": "Determine expressions for the gradient and y-intercept."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "gradient ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "y-intercept ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      417.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 26.4,
+      "height_pt": 357.7
+     }
+    }
+   ],
+   "text": "Values of t, T, v and lg T are given in Table 2.1.\nv / m s–1\nlg (v / m s–1)\nt / °C\nT / K\nlg (T / K)\n16\n289\n339 ± 2\n2.461\n24\n297\n346 ± 2\n2.473\n33\n306\n351 ± 2\n2.486\n44\n317\n357 ± 2\n2.501\n53\n326\n361 ± 3\n2.513\n64\n337\n370 ± 3\n2.528\nCalculate and record values of lg (v / m s–1) in Table 2.1. Include the absolute uncertainties in\nlg (v / m s–1).\n[2]",
+   "marks": 2,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "lg (v / m s )\n–1\n2.530 or 2.5302 ± 0.003\n2.539 or 2.5391 ± 0.003\n2.545 or 2.5453 ± 0.002 or ± 0.003\n2.553 or 2.5527 ± 0.002 or ± 0.003\n2.558 or 2.5575 ± 0.003 or ± 0.004\n2.568 or 2.5682 ± 0.003 or ± 0.004\nValues of lg (v / m s )\n–1\nUncertainties in lg (v / m s )\n–1",
+     "codes": [
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        58.0,
+        229.0,
+        783.9199829101562,
+        465.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Values of t, T, v and lg T are given in Table 2.1.",
+     "text": "Values of t, T, v and lg T are given in Table 2.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2026FM_52_q02b_table2-1",
+     "caption": "Table 2.1"
+    },
+    {
+     "type": "text",
+     "html": "Calculate and record values of lg (v / m s<sup>–1</sup>) in Table 2.1. Include the absolute uncertainties in lg (v / m s<sup>–1</sup>).",
+     "text": "Calculate and record values of lg (v / m s–1) in Table 2.1. Include the absolute uncertainties in lg (v / m s–1)."
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        436.3,
+        570.0,
+        456.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 2.4,
+        "height_pt": 20.2
+       }
+      }
+     ],
+     "text": "Plot a graph of lg (v / m s–1) against lg (T / K). Include error bars for lg (v / m s–1).\n[2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "Six points from (b) plotted correctly.\nMust be within half a small square. Diameter of points must be less than half a small square.\nError bars in lg (v / m s ) plotted correctly.\n-1\nAll error bars to be plotted. Total length of bar must be accurate to less than half a small square and symmetrical.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          467.4,
+          783.9199829101562,
+          539.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of lg (v / m s<sup>–1</sup>) against lg (T / K). Include error bars for lg (v / m s<sup>–1</sup>).",
+       "text": "Plot a graph of lg (v / m s–1) against lg (T / K). Include error bars for lg (v / m s–1)."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        462.3,
+        570.0,
+        495.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 33.2
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph.\nLabel both lines.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "Straight line of best fit drawn.\nDo not accept line from top plot to bottom plot.\nThickness of the line should be less than half a small square.\nLine must pass between\n(2.467, 2.535) and (2.469, 2.535) and between\n(2.522, 2.565) and (2.525, 2.565)\nWorst acceptable line drawn.\nSteepest or shallowest possible line that passes through all the error bars.\nThickness of the line should be less than half a small square.\nAll error bars must be plotted.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          76.6,
+          783.9199829101562,
+          224.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label both lines.",
+       "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label both lines."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        501.3,
+        570.0,
+        683.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient =  …… [2]",
+        "working_gap_pt": 138.1,
+        "height_pt": 182.2
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        62.0,
+        570.0,
+        734.0
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 45.7,
+        "height_pt": 672.0
+       }
+      }
+     ],
+     "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in\nyour answer.\ngradient =  ......................................................... [2]\n2.575\n2.570\n2.565\n2.560\n2.555\n2.550\nlg(v/m s–1)\n2.545\n2.540\n2.535\n2.530\n2.525\n2.520\n2.46\n2.47\n2.48\n2.49\n2.50\n2.51\n2.52\n2.53\nlg(T/K)",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iii)",
+       "text": "Gradient calculated correctly with clear substitution of data points into Δy / Δx; distance between data points must be\ngreater than half the length of the drawn line.\nGradient determined of worst acceptable line with clear substitution of data points into Δy / Δx;\nuncertainty = (gradient of line of best fit – gradient of worst acceptable line)\nor\nuncertainty = ½ (steepest worst line gradient – shallowest worst line gradient)",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          226.7,
+          783.9199829101562,
+          325.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "figure",
+       "id": "9702_2026FM_52_q02ciii_grid1",
+       "caption": null
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 45.7
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        59.8,
+        570.0,
+        185.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "y-intercept =  …… [2]",
+        "working_gap_pt": 81.4,
+        "height_pt": 125.7
+       }
+      }
+     ],
+     "text": "Determine the y-intercept of the line of best fit. Include the absolute uncertainty in\nyour answer.\ny-intercept =  ......................................................... [2]",
+     "marks": 2,
+     "path": "2(c)(iv)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iv)",
+       "text": "y-intercept determined by substitution of correct point with consistent power of ten in m and x into y = mx + c\ny-intercept of worst acceptable line determined by substitution into y = mx + c\nuncertainty = y-intercept of line of best fit – y-intercept of worst acceptable line, or\nuncertainty = ½ (steepest worst line y-intercept – shallowest worst line y-intercept)\nDo not accept ecf from false origin method.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          327.9,
+          783.9199829101562,
+          437.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the y-intercept of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the y-intercept of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "y-intercept ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "2(c)"
+  },
+  {
+   "label": "d",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        204.2,
+        570.0,
+        419.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 2,
+        "answer_line": "n =  ……",
+        "working_gap_pt": 92.7,
+        "height_pt": 214.8
+       }
+      }
+     ],
+     "text": "Using your answers to 2(a), 2(c)(iii) and 2(c)(iv), determine the values of n and γ. You\nneed not be concerned with units.\nM = 0.029 kg mol–1\nData:\nR = 8.31 J K–1 mol–1\nn =  ...............................................................\nγ =  ...............................................................\n[2]",
+     "marks": 2,
+     "path": "2(d)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(d)(i)",
+       "text": "n determined using gradient and\nn and γ given to 2 or 3 sf\nn = gradient\nγ determined using y-intercept\nM\n0.029\nγ=\n×10\n2×y-intercept\n=\n×10\n2×y-intercept\nR\n8.31",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          440.0,
+          783.9199829101562,
+          542.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Using your answers to 2(a), 2(c)(iii) and 2(c)(iv), determine the values of n and γ. You",
+       "text": "Using your answers to 2(a), 2(c)(iii) and 2(c)(iv), determine the values of n and γ. You"
+      },
+      {
+       "type": "text",
+       "html": "need not be concerned with units.",
+       "text": "need not be concerned with units."
+      },
+      {
+       "type": "text",
+       "html": "Data: M = 0.029 kg mol<sup>–1</sup>",
+       "text": "Data: M = 0.029 kg mol–1"
+      },
+      {
+       "type": "text",
+       "html": "R = 8.31 J K<sup>–1</sup> mol<sup>–1</sup>",
+       "text": "R = 8.31 J K–1 mol–1"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "n ="
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "γ ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        424.9,
+        570.0,
+        549.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "percentage uncertainty in n =  …… [1]",
+        "working_gap_pt": 92.7,
+        "height_pt": 124.1
+       }
+      }
+     ],
+     "text": "Determine the percentage uncertainty in n.\npercentage uncertainty in n =  ......................................................... [1]",
+     "marks": 1,
+     "path": "2(d)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(d)(ii)",
+       "text": "Percentage uncertainty in n with method shown.\nΔgradient\n%uncertainty=\n×100\n\n\ngradient\n\n\nOR\nCorrect substitution for max/min methods.",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          58.0,
+          76.6,
+          783.9199829101562,
+          157.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the percentage uncertainty in n.",
+       "text": "Determine the percentage uncertainty in n."
+      },
+      {
+       "type": "text",
+       "html": "percentage uncertainty in n = ……",
+       "text": "percentage uncertainty in n = ……"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "2(d)"
+  },
+  {
+   "label": "e",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      554.6,
+      570.0,
+      740.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "v =  …… m s–1 [1]",
+      "working_gap_pt": 113.7,
+      "height_pt": 185.9
+     }
+    }
+   ],
+   "text": "The experiment is repeated inside a freezer where the temperature of the air is –12 °C.\nDetermine the speed v of sound in air at this temperature.\nv =  ................................................ m s–1 [1]\n[Total: 15]",
+   "marks": 1,
+   "path": "2(e)",
+   "mark_scheme": [
+    {
+     "label": "2(e)",
+     "text": "v determined to a minimum of 2sf from (c)(iii) and (c)(iv) or (d)(i) with correct substitution and correct power of ten.\ngradient× lg( −12 +273)+y-intercept\nv =10\nOR\nγ×8.31\nv = ( −12+273) ×\nn\n=261 ×16.93 γ\n2\n0.029",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        58.0,
+        160.1,
+        783.9199829101562,
+        241.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The experiment is repeated inside a freezer where the temperature of the air is –12 °C. Determine the speed v of sound in air at this temperature.",
+     "text": "The experiment is repeated inside a freezer where the temperature of the air is –12 °C. Determine the speed v of sound in air at this temperature."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "v =",
+     "unit": "m s–1"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  }
+ ],
+ "total_marks": 15,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2026,
+ "session": "FM",
+ "season": "February-March",
+ "paper": 5,
+ "variant": 2,
+ "paper_code": "9702/52",
+ "paper_type": "planning_analysis_evaluation",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student places a tube and a loudspeaker into an oven as shown in Figure 2.1.",
+   "text": "A student places a tube and a loudspeaker into an oven as shown in Figure 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2026FM_52_q02_fig2-1",
+   "caption": "Figure 2.1"
+  },
+  {
+   "type": "text",
+   "html": "The loudspeaker is connected to a signal generator. The frequency of the signal generator is adjusted until the tube produces a loud sound.",
+   "text": "The loudspeaker is connected to a signal generator. The frequency of the signal generator is adjusted until the tube produces a loud sound."
+  },
+  {
+   "type": "text",
+   "html": "This sound from the tube is detected by a microphone which is connected to an oscilloscope. The frequency of this sound is determined from the oscilloscope.",
+   "text": "This sound from the tube is detected by a microphone which is connected to an oscilloscope. The frequency of this sound is determined from the oscilloscope."
+  },
+  {
+   "type": "text",
+   "html": "The speed v of sound in air is determined using the length of the tube and the frequency.",
+   "text": "The speed v of sound in air is determined using the length of the tube and the frequency."
+  },
+  {
+   "type": "text",
+   "html": "The temperature of the air in the oven, measured in °C, is t. The absolute temperature T is calculated using the expression",
+   "text": "The temperature of the air in the oven, measured in °C, is t. The absolute temperature T is calculated using the expression"
+  },
+  {
+   "type": "text",
+   "html": "T = t + 273.",
+   "text": "T = t + 273."
+  },
+  {
+   "type": "text",
+   "html": "The experiment is repeated for different temperatures of air in the oven.",
+   "text": "The experiment is repeated for different temperatures of air in the oven."
+  },
+  {
+   "type": "text",
+   "html": "It is suggested that v and T <b>are</b> related by the equation",
+   "text": "It is suggested that v and T are related by the equation"
+  },
+  {
+   "type": "text",
+   "html": "v = T<sup>n</sup> \\(\\frac{γR}{M}\\)",
+   "text": "v = Tn (γR)/(M)"
+  },
+  {
+   "type": "text",
+   "html": "where R is the molar gas constant, M is the molar mass of air and n and γ are constants.",
+   "text": "where R is the molar gas constant, M is the molar mass of air and n and γ are constants."
+  }
+ ]
+}

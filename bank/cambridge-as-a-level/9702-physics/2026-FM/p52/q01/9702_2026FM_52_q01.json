@@ -1,0 +1,249 @@
+{
+ "id": "9702_2026FM_52_q01",
+ "number": 1,
+ "segments": [
+  {
+   "page": 2,
+   "bbox": [
+    30.0,
+    59.8,
+    570.0,
+    605.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 39.1,
+    "height_pt": 545.2
+   }
+  },
+  {
+   "page": 3,
+   "bbox": [
+    30.0,
+    60.5,
+    570.0,
+    765.5
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "lines",
+    "dotted_lines": 13,
+    "answer_line": null,
+    "working_gap_pt": 364.8,
+    "height_pt": 705.0
+   }
+  },
+  {
+   "page": 4,
+   "bbox": [
+    30.0,
+    80.5,
+    570.0,
+    769.0
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "lines",
+    "dotted_lines": 27,
+    "answer_line": null,
+    "working_gap_pt": 15.0,
+    "height_pt": 688.5
+   }
+  }
+ ],
+ "text": "1\nTwo identical springs, each with a spring constant k, are attached to each other. The spring\ncombination is attached to a wooden block and a string. The string is also attached to the spindle\nof a d.c. motor, as shown in Figure 1.1.\nwooden\nterminals\nstring\nblock\nsprings\nmotor\nspindle\nbench\nThe terminals of the motor are connected to a capacitor of capacitance C.\nThe capacitor is initially charged by applying a potential difference V across it. The capacitor is\nthen discharged through the motor.\nAs the spindle of the motor turns, the string wraps around the spindle causing the spring\ncombination to extend. The maximum extension of the spring combination is e.\nIt is suggested that e is related to C by the relationship\nke2\n2 = βCV 2\nwhere β is a constant.\nPlan a laboratory experiment to test the relationship between e and C.\nDraw a diagram showing the arrangement of your equipment.\nExplain how the results could be used to determine a value for β.\nIn your plan you should include:\n•\nthe procedure to be followed\n•\nthe measurements to be taken\n•\nthe control of variables\n•\nthe analysis of the data\n•\nany safety precautions to be taken.\nDiagram\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n.................................................................................................................................................. [15]",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Figure 1.1",
+   "page": 2,
+   "bbox": [
+    69.5,
+    112.5,
+    500.0,
+    226.5
+   ],
+   "id": "9702_2026FM_52_q01_fig1-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "type": "structured",
+ "mark_scheme": [
+  {
+   "label": "1",
+   "text": "Defining the problem\nvary C and measure e or C is the independent variable and e is the dependent variable\nKeep V constant\nMethods of data collection\nLabelled diagram of workable experiment including:\n•\nwooden block (and motor) fixed, e.g. G-clamp,\n•\nminimum two labels from method of fixing block (and motor) from G-clamp, block, spring, string, motor, spindle, bench.\nVoltmeter connected across capacitor or power supply in charging circuit\nWorkable circuit diagram showing d.c. power supply and appropriate switches to allow for the charging of the capacitor and\nthe discharging of the capacitor through the motor only and correct circuit symbol for capacitor\nDescription of instrument to determine e, e.g. use rule(r) or calipers to measure length of spring\nMethod of Analysis\nPlots a graph of e against C or C against e or equivalent.\n2\n2\n(e.g. lg e against lg C)\nrelationship valid if a straight line passing through the origin is drawn\n(For lg e against lg C: relationship valid if a straight line with gradient = 0.5 is drawn)\ne against C\n2\nC against e\n2\nk\nk\n1\nβ=\n×\nβ=\n×gradient\n2\n2\n2V\ngradient\n2V\nk\n2× y-intercept\n(e.g. lg e against lg C: β=\n×10\n)\n2\n2V",
+   "codes": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "segments": [
+    {
+     "page": 7,
+     "bbox": [
+      58.0,
+      76.6,
+      783.9199829101562,
+      518.7
+     ]
+    }
+   ]
+  },
+  {
+   "label": "1",
+   "text": "Additional detail including safety considerations\nAny six from:\nD1 precaution to prevent injury from moving springs, e.g. screens around apparatus in case spring snaps due to too much\ntension / goggles to prevent spring hitting face\nD2 keep k constant\nD3 description of method to determine k, e.g. add mass to spring and k = mg / extension\nOR\nuse newton-meter to measure force applied to spring and k = force / extension\nOR\ntake several readings of force and extension, plot a force-extension graph and k = gradient\nD4 method to determine C, e.g. time discharge of capacitor through a resistor to determine time constant or time for a\nchange in current or potential difference\nD5 description of method to determine C e.g.\ndetermine time constant from a graph\nand C = time constant / R\nOR\ndetermine values of V or I at different times\nand use of discharge of a capacitor equation\nD6 Method to measure spring combination length, e.g.\nfix rule(r) to the bench or above springs\nOR\nadd a pointer to the end of the spring combination to identify end-point of spring\nD7 e = extended length of spring – original length of spring\nD8 use a large value of V or small value of k to increase value of e\nD9 repeat determination of e for the same value of C and determine the mean e",
+   "codes": [
+    "6"
+   ],
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      58.0,
+      76.6,
+      783.9199829101562,
+      509.4
+     ]
+    }
+   ]
+  },
+  {
+   "label": "1",
+   "text": "D10 check the springs have not been stretched beyond their elastic limit\nor\ncheck that the springs return to their original lengths (when released / each time)",
+   "codes": [],
+   "segments": [
+    {
+     "page": 9,
+     "bbox": [
+      58.0,
+      76.6,
+      783.9199829101562,
+      124.1
+     ]
+    }
+   ]
+  }
+ ],
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2026,
+ "session": "FM",
+ "season": "February-March",
+ "paper": 5,
+ "variant": 2,
+ "paper_code": "9702/52",
+ "paper_type": "planning_analysis_evaluation",
+ "total_marks": 15,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "Two identical springs, each with a spring constant k, <b>are</b> attached to each other. The spring combination is attached to a wooden block and a string. The string is also attached to the spindle of a d.c. motor, as shown in Figure 1.1.",
+   "text": "Two identical springs, each with a spring constant k, are attached to each other. The spring combination is attached to a wooden block and a string. The string is also attached to the spindle of a d.c. motor, as shown in Figure 1.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2026FM_52_q01_fig1-1",
+   "caption": "Figure 1.1"
+  },
+  {
+   "type": "text",
+   "html": "The terminals of the motor are connected to a capacitor of capacitance C.",
+   "text": "The terminals of the motor are connected to a capacitor of capacitance C."
+  },
+  {
+   "type": "text",
+   "html": "The capacitor is initially charged by applying a potential difference V across it. The capacitor is then discharged through the motor.",
+   "text": "The capacitor is initially charged by applying a potential difference V across it. The capacitor is then discharged through the motor."
+  },
+  {
+   "type": "text",
+   "html": "As the spindle of the motor turns, the string wraps around the spindle causing the spring combination to extend. The maximum extension of the spring combination is e.",
+   "text": "As the spindle of the motor turns, the string wraps around the spindle causing the spring combination to extend. The maximum extension of the spring combination is e."
+  },
+  {
+   "type": "text",
+   "html": "It is suggested that e is related to C by the relationship",
+   "text": "It is suggested that e is related to C by the relationship"
+  },
+  {
+   "type": "text",
+   "html": "\\(\\frac{\\text{ke}^{2}}{2}\\) = βCV<sup>2</sup>",
+   "text": "(ke2)/(2) = βCV2"
+  },
+  {
+   "type": "text",
+   "html": "where β is a constant.",
+   "text": "where β is a constant."
+  },
+  {
+   "type": "text",
+   "html": "Plan a laboratory experiment to test the relationship between e and C.",
+   "text": "Plan a laboratory experiment to test the relationship between e and C."
+  },
+  {
+   "type": "text",
+   "html": "Draw a diagram showing the arrangement of your equipment.",
+   "text": "Draw a diagram showing the arrangement of your equipment."
+  },
+  {
+   "type": "text",
+   "html": "Explain how the results could be used to determine a value for β.",
+   "text": "Explain how the results could be used to determine a value for β."
+  },
+  {
+   "type": "text",
+   "html": "In your plan you should include:",
+   "text": "In your plan you should include:"
+  },
+  {
+   "type": "list",
+   "items": [
+    "the procedure to be followed",
+    "the measurements to be taken",
+    "the control of variables",
+    "the analysis of the data",
+    "any safety precautions to be taken."
+   ]
+  },
+  {
+   "type": "text",
+   "html": "Diagram",
+   "text": "Diagram"
+  },
+  {
+   "type": "answer",
+   "kind": "lines",
+   "lines": 13
+  },
+  {
+   "type": "answer",
+   "kind": "lines",
+   "lines": 27
+  },
+  {
+   "type": "marks",
+   "value": 15
+  }
+ ]
+}
