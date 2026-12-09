@@ -1,16 +1,10 @@
 {
  "paper": "9702_2009ON_41",
  "pipeline_version": "2.1",
- "checked_at": "2026-12-09T08:27Z",
- "clean": false,
+ "checked_at": "2026-12-09T08:50Z",
+ "clean": true,
  "warnings": 4,
  "problems": [
-  {
-   "id": "9702_2009ON_41",
-   "kind": "coverage",
-   "detail": "page 4: 3623 px of print outside every piece near [180, 64, 415, 100]",
-   "blocking": true
-  },
   {
    "id": "9702_2009ON_41_q04",
    "kind": "text",
@@ -20,7 +14,7 @@
   {
    "id": "9702_2009ON_41_q08",
    "kind": "text",
-   "detail": "editable text has 96% of the printed words",
+   "detail": "editable text has 95% of the printed words",
    "blocking": false
   },
   {
@@ -37,7 +31,7 @@
   }
  ],
  "flags": [],
- "text_score_min": 0.951,
+ "text_score_min": 0.95,
  "text_scores": {
   "9702_2009ON_41_q01": 1.0,
   "9702_2009ON_41_q02": 1.0,
@@ -46,7 +40,7 @@
   "9702_2009ON_41_q05": 0.979,
   "9702_2009ON_41_q06": 1.0,
   "9702_2009ON_41_q07": 1.0,
-  "9702_2009ON_41_q08": 0.955,
+  "9702_2009ON_41_q08": 0.95,
   "9702_2009ON_41_q09": 1.0,
   "9702_2009ON_41_q10": 1.0,
   "9702_2009ON_41_q11": 1.0,
