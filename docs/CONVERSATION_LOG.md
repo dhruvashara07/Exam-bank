@@ -943,3 +943,8 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   MS, label y) -> tools made 9702-aware first, then the real classes were clear. Slow part: question-side crop classes
   (469-471) - 30 min tried, left known. Missing PDFs: s02 / w02 ms_1 (2002 MCQ keys), s26 ms_21; inbox 'et' files of
   w09 33/34 not filed (not needed).
+- (same chat, after round 64) Dhruv's 10 wrong items: dotted leaders in old MS, examiner boxes / circle in pieces, faint
+  dotted graph grid, missing practical part marks, graph grid not in the figures tab, small type in 2026 MS cells, the 1(c)
+  tick table, planning MS cells. All fixed as 9702-gated classes (475-479, 476b), three GitHub rebuilds, freeze proven each
+  time (old vs new local builds 0 diffs, golden 0). 56 / 58 A0 papers approved. Lesson: the cleaned PDF (clean.py) drops the
+  examiner rule and words - detect page furniture on the cleaned copy, not on the raw PDF.

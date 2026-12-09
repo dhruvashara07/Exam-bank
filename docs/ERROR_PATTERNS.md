@@ -1891,3 +1891,9 @@ local builds of 0625 2005-MJ 02 / 2019-MJ 21, 0620 2005-MJ 02 / 2024-MJ 41, 0607
      TABLE in the Guidance cell is copied as it is (one uniform scale; under the Answer lines when the Guidance column is too
      narrow) - 2026 MJ 44 1(c) tick table. Closes 474; 468 improved (still smaller type in D10, '×10^y-intercept' superscript
      apart in the Guidance - known).
+476b. (r64 fix, 2026-12-09) The cleaned PDF has lost the 'For Examiner's Use' words and rule: the column is found by its
+     mark boxes / circle (drawings with x0 528-560, papers to 2012) and cut at x 527; coverage skips it
+     (meta.examiner_column). Graph-grid crops also take any word they would cut (axis titles, rotated labels).
+480. KNOWN, NOT APPROVED: 2005 ON 03 (old practical test): its MS ('Part (b) (ii) ... [2]' text, no table) gives no rows
+     for the parts ('no mark scheme for 1(b)(ii) ...'); part marks come from it (478) but the MS text is not shown. Fix with
+     the old-papers batch (2002-2006 papers 3 / 5). Also not approved: 2009 ON 31 (q1 part marks 19 of 20, 478).

@@ -8,11 +8,10 @@ Read this first in every session. Update it before ending a session.
   WAITING FOR DHRUV: check page T0b https://claude.ai/artifact/Pxih5gDxfcj5h4VB1hnWR3 (17 items: 5 rules, 2 unclear,
   10 random). Next: db_list collection T0b, apply answers, write docs/TOPIC_RULES.md, update TOPIC_LESSONS accuracy,
   then batch T1 (E3 by year, newest first) with the same method.
-- PIPELINE NEXT (pipeline track, docs/ALEVEL_PLAN.md): 9702 pilot A0 (2005-ON 2009-ON 2019-MJ 2026-MJ, 58 papers, all exact
-  totals) built (pass 1 + pass 2), every reason resolved (known 468-471, 474), round 64 (19 items) WAITING FOR DHRUV on
-  https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8 (shared account). Next: read feedback_r64 (db_list), fix wrong items as
-  classes (9702-gated), 2026 MJ 44 q1 tick table (474, do not approve 44 before), approve A0, then batch A1 (2024-FM..2026-FM).
-  Decisions D1-D4 recorded (ALEVEL_PLAN 7). Missing PDFs: s02 / w02 ms_1, s26 ms_21; 3 scanned QPs left out (D3).
+- PIPELINE NEXT (pipeline track, docs/ALEVEL_PLAN.md): 9702 pilot A0 DONE 2026-12-09 - round 64 closed (10 wrong, all
+  fixed as classes: ERROR_PATTERNS 475-479, 476b), rebuilt (run 48286045077, 58/58 exact), 56 papers APPROVED; not approved:
+  2005-ON 03 (old practical MS not shown, 480) and 2009-ON 31 (part marks 19/20, 478). Next chat: batch A1
+  (2024-FM .. 2026-FM, ALEVEL_PLAN 5) with the full cycle; show the round-64 fixes again in its round (one each).
 
 ## Chemistry 0620 (started 2026-11-25) - plan: docs/CHEM_PLAN.md, entry: docs/START_HERE.md, steps: docs/PLAYBOOK.md
 - 2026-11-25: analysis + CHEM_PLAN.md (Dhruv's decisions D1-D4: Unicode like physics + LaTeX only where needed; MS columns

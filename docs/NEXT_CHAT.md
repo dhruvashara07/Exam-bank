@@ -11,10 +11,10 @@ messages short.
 # Pipeline track: AS & A Level Physics 9702 (its own chat)
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: you are
 the PIPELINE track; read docs/ALEVEL_PLAN.md first (sections 3b-7), PROGRESS 'PIPELINE NEXT'. Section 5 (usage budget) applies.
-Task: round 64 (9702 pilot A0) - read my answers (feedback_r64 on the shared review page), fix wrong items as classes
-(9702-gated, golden 0, 0625 / 0607 / 0620 must not move), fix 2026 MJ 44 q1 tick table (ERROR_PATTERNS 474) and the
-planning-MS cells (468) as I decided, rebuild (GitHub), approve A0, docs, push. Then batch A1 (2024-FM .. 2026-FM) with the
-full cycle. Ask me with options only for real decisions. Keep messages short.
+Task: batch A1 of 9702 (2024-FM .. 2026-FM, ALEVEL_PLAN 5) with the full cycle (two passes, Claude check, round, fix,
+approve). Pilot A0 is approved (56/58); in A1's round show each round-64 fix once more (dotted leaders gone, examiner
+column cut, graph grids as figures, practical part marks, 2026 MS cells / tick table). Everything 9702-gated; 0625 / 0607 /
+0620 must not move (golden 0). Ask me with options only for real decisions. Keep messages short.
 
 # Prompt for the next chat
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: git pull,
