@@ -1,0 +1,307 @@
+{
+ "id": "9702_2025MJ_21_q05",
+ "number": 5,
+ "segments": [],
+ "text": "",
+ "marks": 6,
+ "figures": [
+  {
+   "id": "9702_2025MJ_21_q05b_grid1",
+   "caption": null,
+   "page": 12,
+   "bbox": [
+    93.0,
+    372.3,
+    441.4,
+    671.7
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(b)"
+  },
+  {
+   "caption": "Fig. 5.1",
+   "page": 12,
+   "bbox": [
+    152.5,
+    370.5,
+    443.0,
+    647.0
+   ],
+   "id": "9702_2025MJ_21_q05b_fig5-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 12,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      275.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 145.0,
+      "height_pt": 215.2
+     }
+    }
+   ],
+   "text": "5\n(a) Use the definitions of speed v, frequency f and wavelength λ to derive the wave equation\nv = f λ .\n[2]",
+   "marks": 2,
+   "path": "5(a)",
+   "mark_scheme": [
+    {
+     "label": "5(a)",
+     "text": "wavelength:\n•\nwavelength = distance between successive / adjacent in phase points / wavefronts / crests / troughs\nλ = d / (number of) oscillations\n•\nfrequency:\n•\nfrequency = (number of) oscillations / cycles crests / troughs / wavefronts (passing a point) per unit time\n•\nf = (number of) oscillations / t\nOne correct point from either list\nOne correct point from both lists and\nspeed = distance / time and\none of:\nwavelength × frequency (= distance per unit time) = speed\n•\n[(number of) oscillations / t ] × [d / (number of) oscillations] = fλ\n•\nv (= d / t) = λ / (1/f) = fλ or\n•\nv (= d / t) = λ / T = fλ",
+     "codes": [
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        58.0,
+        191.4,
+        783.9199829101562,
+        419.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Use the definitions of speed v, frequency f and wavelength λ to derive the wave equation",
+     "text": "Use the definitions of speed v, frequency f and wavelength λ to derive the wave equation"
+    },
+    {
+     "type": "text",
+     "html": "v = fλ.",
+     "text": "v = fλ."
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 145.0
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 12,
+     "bbox": [
+      30.0,
+      280.8,
+      570.0,
+      672.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 242.2,
+      "height_pt": 391.7
+     }
+    }
+   ],
+   "text": "A source of sound waves of frequency 236 Hz is travelling at a constant velocity of 20 m s−1.\nA stationary observer has a microphone connected to a cathode-ray oscilloscope (CRO). The\nmicrophone detects the sound waves as the source moves directly towards the observer.\nThe resulting trace on the CRO is shown in Fig. 5.1.\n1 div.\nThe time-base on the CRO is set to 1.0 ms div−1.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        30.0,
+        59.8,
+        570.0,
+        197.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "frequency =  …… Hz [2]",
+        "working_gap_pt": 106.0,
+        "height_pt": 137.2
+       }
+      }
+     ],
+     "text": "Calculate the frequency of the sound waves detected by the microphone.\nfrequency =  .................................................... Hz [2]",
+     "marks": 2,
+     "path": "5(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(i)",
+       "text": "T = 4 × 10\n−3\nf = 1 / T = 1 / 0.004\nf = 250 Hz",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          421.6,
+          783.9199829101562,
+          494.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the frequency of the sound waves detected by the microphone.",
+       "text": "Calculate the frequency of the sound waves detected by the microphone."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "frequency =",
+       "unit": "Hz"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        30.0,
+        202.8,
+        570.0,
+        405.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "speed of sound =  …… m s−1 [2]",
+        "working_gap_pt": 143.4,
+        "height_pt": 202.2
+       }
+      }
+     ],
+     "text": "Determine the speed of the sound in air.\nspeed of sound =  ................................................ m s−1 [2]\n[Total: 6]",
+     "marks": 2,
+     "path": "5(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(ii)",
+       "text": "fo = fs v / (v – vs)\n250 = 236 × v / (v – 20)\nv = (250 × 20) / (250 – 236)\n= 360 m s\n−1",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          76.5,
+          783.9199829101562,
+          175.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the speed of the sound in air.",
+       "text": "Determine the speed of the sound in air."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "speed of sound =",
+       "unit": "m s−1"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "5(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A source of sound waves of frequency 236 Hz is travelling at a constant velocity of 20 m s<sup>−1</sup>.",
+     "text": "A source of sound waves of frequency 236 Hz is travelling at a constant velocity of 20 m s−1."
+    },
+    {
+     "type": "text",
+     "html": "A stationary observer has a microphone connected to a cathode-ray oscilloscope (CRO). The microphone detects the sound waves as the source moves directly towards the observer.",
+     "text": "A stationary observer has a microphone connected to a cathode-ray oscilloscope (CRO). The microphone detects the sound waves as the source moves directly towards the observer."
+    },
+    {
+     "type": "text",
+     "html": "The resulting trace on the CRO is shown in Fig. 5.1.",
+     "text": "The resulting trace on the CRO is shown in Fig. 5.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2025MJ_21_q05b_fig5-1",
+     "caption": "Fig. 5.1"
+    },
+    {
+     "type": "figure",
+     "id": "9702_2025MJ_21_q05b_grid1",
+     "caption": null
+    }
+   ]
+  }
+ ],
+ "total_marks": 6,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2025,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 1,
+ "paper_code": "9702/21",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

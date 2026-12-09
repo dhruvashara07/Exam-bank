@@ -1,0 +1,672 @@
+{
+ "id": "9702_2025MJ_54_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    59.8,
+    570.0,
+    272.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 21.7,
+    "height_pt": 212.7
+   }
+  }
+ ],
+ "text": "2\nA student investigates the relationship between the luminosity of a star and its mass.\nThe student obtains data of relative luminosity λ and relative mass µ for six stars, where\nλ = luminosity of star\nluminosity of Sun\nand\nµ = mass of star\nmass of Sun.\nIt is suggested that λ and µ are related by the equation\nλ = kµn\nwhere k and n are constants.",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Table 2.1",
+   "page": 6,
+   "bbox": [
+    67.5,
+    87.5,
+    527.5,
+    317.5
+   ],
+   "id": "9702_2025MJ_54_q02b_table2-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2025MJ_54_q02ciii_grid1",
+   "caption": null,
+   "page": 7,
+   "bbox": [
+    68.1,
+    67.1,
+    518.7,
+    731.8
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      280.9,
+      570.0,
+      549.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "gradient =  ……",
+      "working_gap_pt": 172.1,
+      "height_pt": 268.6
+     }
+    }
+   ],
+   "text": "A graph is plotted of lg λ on the y-axis against lg µ on the x-axis.\nDetermine expressions for the gradient and y-intercept.\ngradient =  ...............................................................\ny-intercept =  ...............................................................\n[1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "gradient = n\ny-intercept = lg k",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        76.5,
+        783.9199829101562,
+        124.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A graph is plotted of lg λ on the y-axis against lg µ on the x-axis.",
+     "text": "A graph is plotted of lg λ on the y-axis against lg µ on the x-axis."
+    },
+    {
+     "type": "text",
+     "html": "Determine expressions for the gradient and y-intercept.",
+     "text": "Determine expressions for the gradient and y-intercept."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "gradient ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "y-intercept ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      357.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 23.5,
+      "height_pt": 297.2
+     }
+    }
+   ],
+   "text": "Values of µ and λ are given in Table 2.1.\nµ\nλ\nlg µ\nlg λ\n4.6 ± 0.4\n500\n5.4 ± 0.4\n800\n8.4 ± 0.4\n3200\n11 ± 1\n7000\n16 ± 1\n25 000\n18 ± 1\n38 000\nCalculate and record values of lg µ and lg λ in Table 2.1.\nInclude the absolute uncertainties in lg µ.\n[2]",
+   "marks": 2,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "lg μ\nlg λ\n0.66 or 0.663 ± 0.04\n2.70 or 2.699\n0.73 or 0.732 ± 0.03\n2.90 or 2.903\n0.92 or 0.924 ± 0.02\n3.51 or 3.505\n1.04 or 1.041 ± 0.04\n3.85 or 3.845\n1.20 or 1.204 ± 0.03\n4.40 or 4.398\n1.26 or 1.255 ± 0.02 or ± 0.03\n4.58 or 4.580\nValues of lg μ and lg λ correct as shown above.\nUncertainties in lg μ correct as shown above.",
+     "codes": [
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        126.3,
+        783.9199829101562,
+        365.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Values of µ and λ are given in Table 2.1.",
+     "text": "Values of µ and λ are given in Table 2.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2025MJ_54_q02b_table2-1",
+     "caption": "Table 2.1"
+    },
+    {
+     "type": "text",
+     "html": "Calculate and record values of lg µ and lg λ in Table 2.1. Include the absolute uncertainties in lg µ.",
+     "text": "Calculate and record values of lg µ and lg λ in Table 2.1. Include the absolute uncertainties in lg µ."
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        362.6,
+        570.0,
+        396.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 33.4
+       }
+      }
+     ],
+     "text": "Plot a graph of lg λ against lg µ.\nInclude error bars for lg µ.\n[2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "Six points from (b) plotted correctly.\nMust be within half a small square. Diameter of points must be less than half a small square.\nError bars in lg μ plotted correctly.\nAll error bars must be plotted. Total length of bar must be accurate to less than half a small square and symmetrical.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          368.2,
+          783.9199829101562,
+          441.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of lg λ against lg µ.",
+       "text": "Plot a graph of lg λ against lg µ."
+      },
+      {
+       "type": "text",
+       "html": "Include error bars for lg µ.",
+       "text": "Include error bars for lg µ."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        401.6,
+        570.0,
+        435.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 33.4
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label\nboth lines.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "Straight line of best fit drawn.\nThickness of the line must be less than half a small square.\nDo not accept line from top point to bottom point.\nLine must pass between (0.82, 3.20) and (0.84, 3.20) and between (1.13, 4.20) and (1.16, 4.20).\nWorst acceptable straight line drawn (steepest or shallowest possible line that passes through all the error bars).\nThickness of the line must be less than half a small square.\nAll error bars must be plotted.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          58.0,
+          76.5,
+          783.9199829101562,
+          186.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label both lines.",
+       "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label both lines."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        440.6,
+        570.0,
+        669.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient =  …… [2]",
+        "working_gap_pt": 184.0,
+        "height_pt": 228.4
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        66.0,
+        570.0,
+        735.0
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 45.8,
+        "height_pt": 669.0
+       }
+      }
+     ],
+     "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your\nanswer.\ngradient =  ......................................................... [2]\n4.8\n4.6\nlg λ\n4.4\n4.2\n4.0\n3.8\n3.6\n3.4\n3.2\n3.0\n2.8\n2.6\n0.6\n0.7\n0.8\n0.9\n1.0\n1.1\n1.2\n1.3\nlg μ",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iii)",
+       "text": "Gradient determined with clear substitution of data points into Δy / Δx.\nDistance between data points must be greater than half the length of the drawn line.\nGradient determined of worst acceptable line with clear substitution of data points into Δy / Δx.\nuncertainty = (gradient of line of best fit – gradient of worst acceptable line)\nor\nuncertainty = ½ (steepest worst line gradient – shallowest worst line gradient)",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          58.0,
+          188.7,
+          783.9199829101562,
+          300.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "figure",
+       "id": "9702_2025MJ_54_q02ciii_grid1",
+       "caption": null
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 45.8
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        59.8,
+        570.0,
+        249.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "y-intercept =  …… [2]",
+        "working_gap_pt": 145.0,
+        "height_pt": 189.2
+       }
+      }
+     ],
+     "text": "Determine the y-intercept of the line of best fit. Include the absolute uncertainty in your\nanswer.\ny-intercept =  ......................................................... [2]",
+     "marks": 2,
+     "path": "2(c)(iv)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iv)",
+       "text": "y-intercept determined by substitution of correct point with consistent power of ten in m and x into y = mx + c.\ny-intercept of worst acceptable line determined by substitution into y = mx + c.\nuncertainty = y-intercept of line of best fit – y-intercept of worst acceptable line\nor\nuncertainty = ½ (steepest worst line y-intercept – shallowest worst line y-intercept)\nDo not allow methods using a false origin.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          58.0,
+          302.5,
+          783.9199829101562,
+          425.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the y-intercept of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the y-intercept of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "y-intercept ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "2(c)"
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      254.8,
+      570.0,
+      509.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "k =  ……",
+      "working_gap_pt": 171.0,
+      "height_pt": 254.2
+     }
+    }
+   ],
+   "text": "Using your answers to (a), (c)(iii) and (c)(iv), determine the values of k and n. Include the\nabsolute uncertainties in your values. You need not be concerned with units.\nk =  ...............................................................\nn =  ...............................................................\n[3]",
+   "marks": 3,
+   "path": "2(d)",
+   "mark_scheme": [
+    {
+     "label": "2(d)",
+     "text": "Value of k determined using y-intercept.\nk =10\ny−intercept\nn = gradient and n and k given to 2 or 3 significant figures.\nabsolute uncertainty in n = absolute uncertainty in gradient\nand\ny-intercept\ny-intercept of WAL\nabsolute uncertainty in k = (10\n– 10\n)\nCorrect method must be seen.",
+     "codes": [
+      "1",
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        58.0,
+        76.5,
+        783.9199829101562,
+        229.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Using your answers to (a), (c)(iii) and (c)(iv), determine the values of k and n. Include the absolute uncertainties in your values. You need not be concerned with units.",
+     "text": "Using your answers to (a), (c)(iii) and (c)(iv), determine the values of k and n. Include the absolute uncertainties in your values. You need not be concerned with units."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "k ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "n ="
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "e",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      514.8,
+      570.0,
+      743.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "M =  …… kg [1]",
+      "working_gap_pt": 145.0,
+      "height_pt": 228.2
+     }
+    }
+   ],
+   "text": "The mass of the Sun is 2.0 × 1030 kg. The star Alpha Centauri B has a value of λ of 0.46.\nDetermine the mass M of Alpha Centauri B.\nM =  .................................................... kg [1]\n[Total: 15]",
+   "marks": 1,
+   "path": "2(e)",
+   "mark_scheme": [
+    {
+     "label": "2(e)",
+     "text": "M determined to a minimum of 2 significant figures from (d) or (c)(iii) and (c)(iv) with correct substitution and correct\npower(s) of ten.\nDo not accept incorrect POT for n or k.\nCorrect substitution must be seen.\nlg0.46−y-intercept\nlg0.46−lg k\nλ\nor lgμ=\nor lgμ=\ngradient\n0.46\nμ=\n=\nn\nk\n(d)\ngradient\ngradient\nand\nM = μ × 2.0 × 10\n30",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        58.0,
+        231.6,
+        783.9199829101562,
+        389.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The mass of the Sun is 2.0 × 10<sup>30</sup> kg. The star Alpha Centauri B has a value of λ of 0.46.",
+     "text": "The mass of the Sun is 2.0 × 1030 kg. The star Alpha Centauri B has a value of λ of 0.46."
+    },
+    {
+     "type": "text",
+     "html": "Determine the mass M of Alpha Centauri B.",
+     "text": "Determine the mass M of Alpha Centauri B."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "M =",
+     "unit": "kg"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  }
+ ],
+ "total_marks": 15,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2025,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 5,
+ "variant": 4,
+ "paper_code": "9702/54",
+ "paper_type": "planning_analysis_evaluation",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student investigates the relationship between the luminosity of a star and its mass.",
+   "text": "A student investigates the relationship between the luminosity of a star and its mass."
+  },
+  {
+   "type": "text",
+   "html": "The student obtains data of relative luminosity λ and relative mass µ for six stars, where",
+   "text": "The student obtains data of relative luminosity λ and relative mass µ for six stars, where"
+  },
+  {
+   "type": "text",
+   "html": "λ = \\(\\frac{\\text{luminosity of star}}{\\text{luminosity of Sun}}\\)",
+   "text": "λ = (luminosityofstar)/(luminosityofSun)"
+  },
+  {
+   "type": "text",
+   "html": "and",
+   "text": "and"
+  },
+  {
+   "type": "text",
+   "html": "µ = \\(\\frac{\\text{mass of star}}{\\text{mass of Sun}}\\) .",
+   "text": "µ = (massofstar)/(massofSun) ."
+  },
+  {
+   "type": "text",
+   "html": "It is suggested that λ and µ are related by the equation",
+   "text": "It is suggested that λ and µ are related by the equation"
+  },
+  {
+   "type": "text",
+   "html": "λ = kµ<sup>n</sup>",
+   "text": "λ = kµn"
+  },
+  {
+   "type": "text",
+   "html": "where k and n are constants.",
+   "text": "where k and n are constants."
+  }
+ ]
+}

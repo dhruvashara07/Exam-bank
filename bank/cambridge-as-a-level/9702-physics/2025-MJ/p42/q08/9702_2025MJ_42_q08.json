@@ -1,0 +1,552 @@
+{
+ "id": "9702_2025MJ_42_q08",
+ "number": 8,
+ "segments": [
+  {
+   "page": 18,
+   "bbox": [
+    30.0,
+    59.8,
+    570.0,
+    479.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 64.3,
+    "height_pt": 419.7
+   }
+  }
+ ],
+ "text": "8\nFig. 8.1 shows a circuit that produces rectification of an alternating input voltage.\nVIN\nVOUT\nR\nThe input voltage VIN is sinusoidal. The rectified output voltage VOUT is applied across resistor R.\nThe variation of VIN with time t has amplitude V0 and period T, as shown in Fig. 8.2.\nV0\nVIN\n0\n0\nT\n2T\nt\n–V0\nThe root-mean-square (r.m.s.) value of VIN is 6.0 V.",
+ "marks": 10,
+ "figures": [
+  {
+   "id": "9702_2025MJ_42_q08_grid1",
+   "caption": null,
+   "page": 18,
+   "bbox": [
+    70.3,
+    85.8,
+    544.7,
+    478.1
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": ""
+  },
+  {
+   "caption": "Fig. 8.1",
+   "page": 18,
+   "bbox": [
+    176.0,
+    84.5,
+    420.5,
+    227.0
+   ],
+   "id": "9702_2025MJ_42_q08_fig8-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 8.2",
+   "page": 18,
+   "bbox": [
+    161.5,
+    287.0,
+    434.5,
+    450.0
+   ],
+   "id": "9702_2025MJ_42_q08_fig8-2",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 8.3",
+   "page": 19,
+   "bbox": [
+    163.0,
+    296.5,
+    433.0,
+    473.5
+   ],
+   "id": "9702_2025MJ_42_q08bii_fig8-3",
+   "part": "(b)(ii)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 18,
+       "bbox": [
+        30.0,
+        483.9,
+        570.0,
+        530.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 15.0,
+        "height_pt": 46.1
+       }
+      }
+     ],
+     "text": "State the type of rectification produced by the circuit of Fig. 8.1.\n..................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "8(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "8(a)(i)",
+       "text": "half-wave (rectification)",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 16,
+         "bbox": [
+          58.0,
+          78.8,
+          783.9199829101562,
+          101.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State the type of rectification produced by the circuit of Fig. 8.1.",
+       "text": "State the type of rectification produced by the circuit of Fig. 8.1."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 18,
+       "bbox": [
+        30.0,
+        535.9,
+        570.0,
+        648.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "V0 =  …… V [1]",
+        "working_gap_pt": 76.7,
+        "height_pt": 112.6
+       }
+      }
+     ],
+     "text": "Calculate V0.\nV0 =  ...................................................... V [1]",
+     "marks": 1,
+     "path": "8(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "8(a)(ii)",
+       "text": "V0 = 6.0 × 2\n= 8.5 V",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 16,
+         "bbox": [
+          58.0,
+          105.5,
+          783.9199829101562,
+          161.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate V<sub>0</sub>.",
+       "text": "Calculate V0."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "V0 =",
+       "unit": "V"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "8(a)"
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 19,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      106.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 15.0,
+      "height_pt": 46.2
+     }
+    }
+   ],
+   "text": "Resistor R has resistance 45 Ω.\nAssume that there is no p.d. across the diode when it is conducting.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 19,
+       "bbox": [
+        30.0,
+        111.8,
+        570.0,
+        253.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "P0 =  …… W [2]",
+        "working_gap_pt": 105.0,
+        "height_pt": 141.2
+       }
+      }
+     ],
+     "text": "Determine the peak power P0 in the resistor.\nP0 =  ..................................................... W [2]",
+     "marks": 2,
+     "path": "8(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "8(b)(i)",
+       "text": "P = V / R\n2\nP0 = 8.5 / 45\n2\n= 1.6 W",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 16,
+         "bbox": [
+          58.0,
+          166.3,
+          783.9199829101562,
+          245.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the peak power P<sub>0</sub> in the resistor.",
+       "text": "Determine the peak power P0 in the resistor."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "P0 =",
+       "unit": "W"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 19,
+       "bbox": [
+        30.0,
+        257.2,
+        570.0,
+        488.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 42.5,
+        "height_pt": 231.3
+       }
+      }
+     ],
+     "text": "On Fig. 8.3, sketch the variation of the power P in the resistor with t between t = 0 and\nt = 2T.\nP0\nP\n1\nP0\n2\n0\n0\nT\n2T\nt\n[3]",
+     "marks": 3,
+     "path": "8(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "8(b)(ii)",
+       "text": "two humps of width 0.5T and two sections of zero power of width 0.5T\nall humps drawn have width 0.5T, minima at P = 0 and peaks at P = P0\ncorrect sinusoidal shape, with smooth troughs sitting on t-axis at P = 0",
+       "codes": [
+        "B1",
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 16,
+         "bbox": [
+          58.0,
+          249.6,
+          783.9199829101562,
+          325.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "On Fig. 8.3, sketch the variation of the power P in the resistor with t between t = 0 and t = 2T.",
+       "text": "On Fig. 8.3, sketch the variation of the power P in the resistor with t between t = 0 and t = 2T."
+      },
+      {
+       "type": "figure",
+       "id": "9702_2025MJ_42_q08bii_fig8-3",
+       "caption": "Fig. 8.3"
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 42.5
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 19,
+       "bbox": [
+        30.0,
+        494.3,
+        570.0,
+        592.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 15.0,
+        "height_pt": 98.2
+       }
+      }
+     ],
+     "text": "Use the answer in (b)(ii) to explain why the mean power in the resistor is 1\n4 P0.\n...........................................................................................................................................\n...........................................................................................................................................\n..................................................................................................................................... [2]",
+     "marks": 2,
+     "path": "8(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "8(b)(iii)",
+       "text": "1\nmean power within each hump is\n2\nP from the symmetry of the curve\n0\nadditional half factor from removal of half of the power in each cycle",
+       "codes": [
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 16,
+         "bbox": [
+          58.0,
+          329.8,
+          783.9199829101562,
+          395.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Use the answer in (b)(ii) to explain why the mean power in the resistor is \\(\\frac{^{1}}{_{4}}\\) P<sub>0</sub>.",
+       "text": "Use the answer in (b)(ii) to explain why the mean power in the resistor is (1)/(4) P0."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 19,
+       "bbox": [
+        30.0,
+        598.3,
+        570.0,
+        761.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "r.m.s. voltage =  …… V [1]",
+        "working_gap_pt": 102.7,
+        "height_pt": 163.2
+       }
+      }
+     ],
+     "text": "Use the information in (b)(iii) to determine the r.m.s. value of VOUT .\nr.m.s. voltage =  ...................................................... V [1]\n[Total: 10]",
+     "marks": 1,
+     "path": "8(b)(iv)",
+     "mark_scheme": [
+      {
+       "label": "8(b)(iv)",
+       "text": "〈P〉 = Vr.m.s. / R\n2\n(1.6 / 4)×45\nVr.m.s. =\n\n\n= 4.2 V",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 16,
+         "bbox": [
+          58.0,
+          399.6,
+          783.9199829101562,
+          492.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Use the information in (b)(iii) to determine the r.m.s. value of V<sub>OUT</sub> .",
+       "text": "Use the information in (b)(iii) to determine the r.m.s. value of VOUT ."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "r.m.s. voltage =",
+       "unit": "V"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "8(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Resistor R has resistance 45 Ω.",
+     "text": "Resistor R has resistance 45 Ω."
+    },
+    {
+     "type": "text",
+     "html": "Assume that there is no p.d. across the diode when it is conducting.",
+     "text": "Assume that there is no p.d. across the diode when it is conducting."
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2025,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "Fig. 8.1 shows a circuit that produces rectification of an alternating input voltage.",
+   "text": "Fig. 8.1 shows a circuit that produces rectification of an alternating input voltage."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2025MJ_42_q08_fig8-1",
+   "caption": "Fig. 8.1"
+  },
+  {
+   "type": "figure",
+   "id": "9702_2025MJ_42_q08_grid1",
+   "caption": null
+  },
+  {
+   "type": "figure",
+   "id": "9702_2025MJ_42_q08_fig8-2",
+   "caption": "Fig. 8.2"
+  }
+ ]
+}

@@ -1,0 +1,417 @@
+{
+ "id": "9702_2025MJ_41_q09",
+ "number": 9,
+ "segments": [],
+ "text": "",
+ "marks": 10,
+ "figures": [
+  {
+   "id": "9702_2025MJ_41_q09ciii_grid1",
+   "caption": null,
+   "page": 19,
+   "bbox": [
+    97.0,
+    112.5,
+    547.7,
+    444.6
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  },
+  {
+   "caption": "Fig. 9.1",
+   "page": 19,
+   "bbox": [
+    96.0,
+    112.5,
+    499.0,
+    407.0
+   ],
+   "id": "9702_2025MJ_41_q09ciii_fig9-1",
+   "part": "(c)(iii)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 18,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      132.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 15.0,
+      "height_pt": 72.2
+     }
+    }
+   ],
+   "text": "9\n(a) Define activity of a radioactive sample.\n...................................................................................................................................................\n............................................................................................................................................. [1]",
+   "marks": 1,
+   "path": "9(a)",
+   "mark_scheme": [
+    {
+     "label": "9(a)",
+     "text": "number of nuclear disintegrations per unit time",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 18,
+       "bbox": [
+        58.0,
+        78.8,
+        783.9199829101562,
+        101.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Define activity of a radioactive sample.",
+     "text": "Define activity of a radioactive sample."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 18,
+     "bbox": [
+      30.0,
+      137.8,
+      570.0,
+      301.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 5,
+      "answer_line": null,
+      "working_gap_pt": 15.0,
+      "height_pt": 163.2
+     }
+    }
+   ],
+   "text": "Explain why the variation with time of the activity of a radioactive sample is exponential in\nnature.\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [3]",
+   "marks": 3,
+   "path": "9(b)",
+   "mark_scheme": [
+    {
+     "label": "9(b)",
+     "text": "activity is proportional to the number of undecayed nuclei\nactivity = (–) rate of change of number of undecayed nuclei\nN is proportional to the rate of change of N (so exponential variation)",
+     "codes": [
+      "B1",
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 18,
+       "bbox": [
+        58.0,
+        105.5,
+        783.9199829101562,
+        181.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Explain why the variation with time of the activity of a radioactive sample is exponential in nature.",
+     "text": "Explain why the variation with time of the activity of a radioactive sample is exponential in nature."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 5
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 18,
+     "bbox": [
+      30.0,
+      306.9,
+      570.0,
+      366.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 15.0,
+      "height_pt": 59.1
+     }
+    }
+   ],
+   "text": "A sample contains a single radioactive isotope that decays to form a stable isotope.\nThe sample has an activity of 180 Bq at time t = 0.\nAt a time 8.4 minutes later, the activity is 120 Bq.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 18,
+       "bbox": [
+        30.0,
+        371.9,
+        570.0,
+        535.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "decay constant =  …… min–1 [2]",
+        "working_gap_pt": 130.3,
+        "height_pt": 163.1
+       }
+      }
+     ],
+     "text": "Determine the decay constant, in min–1, of the radioactive isotope.\ndecay constant =  ................................................ min–1 [2]",
+     "marks": 2,
+     "path": "9(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "9(c)(i)",
+       "text": "120 = 180 exp (– λ × 8.4)\nλ = 0.048 min\n–1",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 18,
+         "bbox": [
+          58.0,
+          185.7,
+          783.9199829101562,
+          236.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the decay constant, in min<sup>–1</sup>, of the radioactive isotope.",
+       "text": "Determine the decay constant, in min–1, of the radioactive isotope."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "decay constant =",
+       "unit": "min–1"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 18,
+       "bbox": [
+        30.0,
+        540.8,
+        570.0,
+        730.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "half-life =  …… min [1]",
+        "working_gap_pt": 158.0,
+        "height_pt": 189.2
+       }
+      }
+     ],
+     "text": "Use your answer in (c)(i) to determine the half-life, in min, of the radioactive isotope.\nhalf-life =  ................................................... min [1]",
+     "marks": 1,
+     "path": "9(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "9(c)(ii)",
+       "text": "half-life = ln 2 / 0.048\n= 14 min",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 18,
+         "bbox": [
+          58.0,
+          241.1,
+          783.9199829101562,
+          293.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Use your answer in (c)(i) to determine the half-life, in min, of the radioactive isotope.",
+       "text": "Use your answer in (c)(i) to determine the half-life, in min, of the radioactive isotope."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "half-life =",
+       "unit": "min"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 19,
+       "bbox": [
+        30.0,
+        59.8,
+        570.0,
+        448.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 46.2,
+        "height_pt": 388.2
+       }
+      }
+     ],
+     "text": "On Fig. 9.1, sketch the variation of the activity A of the sample with t for values of t\nbetween t = 0 and t = 24 min.\n200\n150\nA/Bq\n100\n50\n0\n24\n0\n4\n8\n12\n16\n20\nt/min\n[3]\n[Total: 10]",
+     "marks": 3,
+     "path": "9(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "9(c)(iii)",
+       "text": "line with negative gradient throughout, starting at (0, 180)\ncurve with negative gradient passing through (8.4, 120)\ncurve with decreasing negative gradient, from t = 0 to t = 24 min, passing through (14, 90)",
+       "codes": [
+        "B1",
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 18,
+         "bbox": [
+          58.0,
+          297.6,
+          783.9199829101562,
+          373.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "On Fig. 9.1, sketch the variation of the activity A of the sample with t for values of t between t = 0 and t = 24 min.",
+       "text": "On Fig. 9.1, sketch the variation of the activity A of the sample with t for values of t between t = 0 and t = 24 min."
+      },
+      {
+       "type": "figure",
+       "id": "9702_2025MJ_41_q09ciii_grid1",
+       "caption": null
+      },
+      {
+       "type": "figure",
+       "id": "9702_2025MJ_41_q09ciii_fig9-1",
+       "caption": "Fig. 9.1"
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 46.2
+      }
+     ]
+    }
+   ],
+   "path": "9(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A sample contains a single radioactive isotope that decays to form a stable isotope.",
+     "text": "A sample contains a single radioactive isotope that decays to form a stable isotope."
+    },
+    {
+     "type": "text",
+     "html": "The sample has an activity of 180 Bq at time t = 0. At a time 8.4 minutes later, the activity is 120 Bq.",
+     "text": "The sample has an activity of 180 Bq at time t = 0. At a time 8.4 minutes later, the activity is 120 Bq."
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2025,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 1,
+ "paper_code": "9702/41",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

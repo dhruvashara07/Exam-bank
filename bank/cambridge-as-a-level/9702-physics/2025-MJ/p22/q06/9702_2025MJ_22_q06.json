@@ -1,0 +1,487 @@
+{
+ "id": "9702_2025MJ_22_q06",
+ "number": 6,
+ "segments": [],
+ "text": "",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 6.1",
+   "page": 14,
+   "bbox": [
+    154.0,
+    191.0,
+    442.5,
+    450.0
+   ],
+   "id": "9702_2025MJ_22_q06b_fig6-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 6.2",
+   "page": 16,
+   "bbox": [
+    161.0,
+    126.0,
+    435.0,
+    384.5
+   ],
+   "id": "9702_2025MJ_22_q06c_fig6-2",
+   "part": "(c)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      132.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 15.0,
+      "height_pt": 72.2
+     }
+    }
+   ],
+   "text": "6\n(a) Define electric potential difference across a component.\n...................................................................................................................................................\n............................................................................................................................................. [1]",
+   "marks": 1,
+   "path": "6(a)",
+   "mark_scheme": [
+    {
+     "label": "6(a)",
+     "text": "energy transferred (to the component) per (unit) charge",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        58.0,
+        244.4,
+        783.9199829101562,
+        266.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Define electric potential difference across a component.",
+     "text": "Define electric potential difference across a component."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      137.8,
+      570.0,
+      452.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 70.5,
+      "height_pt": 314.2
+     }
+    }
+   ],
+   "text": "A circuit contains four resistors and a battery of electromotive force (e.m.f.) 8.0 V with\nnegligible internal resistance. When the variable resistor has resistance R, the currents in the\ncircuit are 0.030 A, I1 and I2, as shown in Fig. 6.1.\n8.0V\n0.030A\nI2\n210Ω\nR\nI1\n430Ω\n240Ω",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        30.0,
+        457.8,
+        570.0,
+        582.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "charge =  …… C [2]",
+        "working_gap_pt": 93.0,
+        "height_pt": 124.2
+       }
+      }
+     ],
+     "text": "Determine the charge passing through the battery in a time of 4.0 minutes.\ncharge =  ...................................................... C [2]",
+     "marks": 2,
+     "path": "6(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(i)",
+       "text": "Q = It\n= 0.030 × 4.0 × 60\n= 7.2 C",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          268.9,
+          783.9199829101562,
+          329.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the charge passing through the battery in a time of 4.0 minutes.",
+       "text": "Determine the charge passing through the battery in a time of 4.0 minutes."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "charge =",
+       "unit": "C"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        30.0,
+        587.8,
+        570.0,
+        713.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "I1 =  …… A [2]",
+        "working_gap_pt": 89.7,
+        "height_pt": 125.7
+       }
+      }
+     ],
+     "text": "Calculate I1.\nI1 =  ...................................................... A [2]",
+     "marks": 2,
+     "path": "6(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(ii)",
+       "text": "I = V / R\nI1 = 8.0 / (430+240)\n= 0.012 A",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          332.0,
+          783.9199829101562,
+          405.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate I<sub>1</sub>.",
+       "text": "Calculate I1."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "I1 =",
+       "unit": "A"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        60.2,
+        570.0,
+        160.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "I2 =  …… A [1]",
+        "working_gap_pt": 63.7,
+        "height_pt": 99.8
+       }
+      }
+     ],
+     "text": "Calculate I2.\nI2 =  ...................................................... A [1]",
+     "marks": 1,
+     "path": "6(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(iii)",
+       "text": "I = 0.030 – I\n2\n1\n= 0.030 – 0.012\n= 0.018 A",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          407.8,
+          783.9199829101562,
+          456.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate I<sub>2</sub>.",
+       "text": "Calculate I2."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "I2 =",
+       "unit": "A"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        164.2,
+        570.0,
+        288.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "R =  …… Ω [2]",
+        "working_gap_pt": 93.0,
+        "height_pt": 124.3
+       }
+      }
+     ],
+     "text": "Determine R.\nR =  ...................................................... Ω [2]",
+     "marks": 2,
+     "path": "6(b)(iv)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(iv)",
+       "text": "R = V / I\n2\n= (8.0 – (0.018 × 210)) / 0.018\n= 230 Ω\nOR\nresistance of top branch = 8.0 / 0.018\nR = 8.0 / 0.018 – 210\n= 230 Ω\nOR\ntotal circuit resistance = 8.0 / 0.030 = 267\n1 / 267 = 1 / (210 + R) + 1 / (430 + 240)\n1 / 267 – 1 / 670 = 1 / (210 +R)\n210 + R = 443\nR = 230 Ω",
+       "codes": [
+        "C1",
+        "A1",
+        "(C1)",
+        "(A1)",
+        "(C1)",
+        "(A1)"
+       ],
+       "segments": [
+        {
+         "page": 14,
+         "bbox": [
+          58.0,
+          76.5,
+          783.9199829101562,
+          364.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine R.",
+       "text": "Determine R."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "R =",
+       "unit": "Ω"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "6(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A circuit contains four resistors and a battery of electromotive force (e.m.f.) 8.0 V with negligible internal resistance. When the variable resistor has resistance R, the currents in the circuit are 0.030 A, I<sub>1</sub> and I<sub>2</sub>, as shown in Fig. 6.1.",
+     "text": "A circuit contains four resistors and a battery of electromotive force (e.m.f.) 8.0 V with negligible internal resistance. When the variable resistor has resistance R, the currents in the circuit are 0.030 A, I1 and I2, as shown in Fig. 6.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2025MJ_22_q06b_fig6-1",
+     "caption": "Fig. 6.1"
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      581.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 5,
+      "answer_line": null,
+      "working_gap_pt": 113.1,
+      "height_pt": 521.7
+     }
+    }
+   ],
+   "text": "The variable resistor in (b) is fitted with a scale so that its resistance can be accurately\ndetermined.\nThe resistor of resistance 240 Ω is now replaced by a new resistor X of unknown resistance.\nA galvanometer is connected as shown in Fig. 6.2.\n8.0V\n210Ω\n430Ω\nX\nWith reference to ratios of resistances, explain how this circuit can be used to determine the\nresistance of X.\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [2]\n[Total: 10]",
+   "marks": 2,
+   "path": "6(c)",
+   "mark_scheme": [
+    {
+     "label": "6(c)",
+     "text": "(When) the galvanometer reads 0 (A)\nThe ratio of the resistances in the top branch will equal the ratio of the resistances in the bottom branch (so the resistance\nof X can be determined)\nOR\nThe ratio of the left pair of resistances will equal the ratio of the right pair of resistances",
+     "codes": [
+      "M1",
+      "A1",
+      "(A1)"
+     ],
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        58.0,
+        366.5,
+        783.9199829101562,
+        463.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The variable resistor in (b) is fitted with a scale so that its resistance can be accurately determined. The resistor of resistance 240 Ω is now replaced by a new resistor X of unknown resistance. A galvanometer is connected as shown in Fig. 6.2.",
+     "text": "The variable resistor in (b) is fitted with a scale so that its resistance can be accurately determined. The resistor of resistance 240 Ω is now replaced by a new resistor X of unknown resistance. A galvanometer is connected as shown in Fig. 6.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2025MJ_22_q06c_fig6-2",
+     "caption": "Fig. 6.2"
+    },
+    {
+     "type": "text",
+     "html": "With reference to ratios of resistances, explain how this circuit can be used to determine the resistance of X.",
+     "text": "With reference to ratios of resistances, explain how this circuit can be used to determine the resistance of X."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 5
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2025,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 2,
+ "paper_code": "9702/22",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

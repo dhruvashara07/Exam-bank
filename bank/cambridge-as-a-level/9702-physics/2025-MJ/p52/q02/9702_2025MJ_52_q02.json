@@ -1,0 +1,765 @@
+{
+ "id": "9702_2025MJ_52_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    59.8,
+    570.0,
+    610.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 59.7,
+    "height_pt": 550.2
+   }
+  }
+ ],
+ "text": "2\nA student investigates a circuit containing capacitors. The circuit is connected with a capacitor of\ncapacitance A, as shown in Fig. 2.1.\nX\nA\nY\nP\nQ\nV\nZ\nTwo capacitors, each of capacitance C, are connected in parallel between P and Q.\nInitially, switch X and switch Z are closed and switch Y is open.\nSwitches X and Z are opened. Switch Y is then closed. The maximum potential difference between\nP and Q is measured using the voltmeter. This procedure is repeated and the mean maximum\npotential difference V between P and Q is determined.\nThe experiment is then repeated by changing the number n of capacitors, each of capacitance C,\nconnected in parallel between P and Q.\nIt is suggested that V and n are related by the equation\nEA = V(nC + A)\nwhere E is the electromotive force (e.m.f.) of the battery.",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 5,
+   "bbox": [
+    220.5,
+    97.5,
+    375.0,
+    387.0
+   ],
+   "id": "9702_2025MJ_52_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Table 2.1",
+   "page": 6,
+   "bbox": [
+    91.5,
+    100.5,
+    503.5,
+    390.0
+   ],
+   "id": "9702_2025MJ_52_q02b_table2-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2025MJ_52_q02ciii_grid1",
+   "caption": null,
+   "page": 7,
+   "bbox": [
+    64.1,
+    63.2,
+    531.3,
+    725.4
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      617.1,
+      570.0,
+      795.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "gradient =  ……",
+      "working_gap_pt": 80.0,
+      "height_pt": 178.4
+     }
+    }
+   ],
+   "text": "A graph is plotted of 1\nV on the y-axis against n on the x-axis.\nDetermine expressions for the gradient and y-intercept.\ngradient =  ...............................................................\ny-intercept =  ...............................................................\n[1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "C\ngradient =\nEA\n1\ny-intercept =\nE",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        76.5,
+        783.9199829101562,
+        157.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A graph is plotted of \\(\\frac{1}{V}\\) on the y-axis against n on the x-axis.",
+     "text": "A graph is plotted of (1)/(V) on the y-axis against n on the x-axis."
+    },
+    {
+     "type": "text",
+     "html": "Determine expressions for the gradient and y-intercept.",
+     "text": "Determine expressions for the gradient and y-intercept."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "gradient ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "y-intercept ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      454.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 36.6,
+      "height_pt": 394.7
+     }
+    }
+   ],
+   "text": "Values of n and the two measured values of the maximum potential difference V1 and V2 are\ngiven in Table 2.1.\n1\nV / V–1\nn\nV1 / V\nV2 / V\nV / V\n2\n4.30\n4.20\n3\n3.65\n3.75\n4\n3.30\n3.20\n5\n2.85\n2.95\n6\n2.65\n2.55\n7\n2.30\n2.40\nCalculate and record values of V / V and 1\nV / V–1 in Table 2.1. Include the absolute uncertainties\nin V and 1\nV.\n[2]",
+   "marks": 2,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "1\n–1\nV/V\nV\n/ V\n4.25\n0.235 or 0.2353\n3.70\n0.270 or 0.2703\n3.25\n0.308 or 0.3077\n2.90\n0.345 or 0.3448\n2.60\n0.385 or 0.3846\n2.35\n0.426 or 0.4255\n1\nValues of V / V and\nV\n/ V\n–1\ncorrect as shown above.\nUncertainties in V all ± 0.05\nand\n1\nfrom ± 0.002 or ± 0.003 increasing to ± 0.009.\nuncertainties in\nV",
+     "codes": [
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        159.6,
+        783.9199829101562,
+        467.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Values of n and the two measured values of the maximum potential difference V<sub>1</sub> and V<sub>2</sub> are given in Table 2.1.",
+     "text": "Values of n and the two measured values of the maximum potential difference V1 and V2 are given in Table 2.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2025MJ_52_q02b_table2-1",
+     "caption": "Table 2.1"
+    },
+    {
+     "type": "text",
+     "html": "Calculate and record values of V / V and \\(\\frac{1}{V}\\) / V<sup>–1</sup> in Table 2.1. Include the absolute uncertainties in V and \\(\\frac{1}{V}\\).",
+     "text": "Calculate and record values of V / V and (1)/(V) / V–1 in Table 2.1. Include the absolute uncertainties in V and (1)/(V)."
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        458.3,
+        570.0,
+        484.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": -2.1,
+        "height_pt": 25.7
+       }
+      }
+     ],
+     "text": "Plot a graph of 1\nV / V–1 against n. Include error bars for 1\nV.\n[2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "Six points from (b) plotted correctly.\nMust be within half a small square. Diameter of points must be less than half a small square.\n1\nError bars in\nplotted correctly.\nV\nAll error bars must be plotted. Total length of bar must be accurate to less than half a small square and symmetrical.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          58.0,
+          76.5,
+          783.9199829101562,
+          165.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of \\(\\frac{1}{V}\\) / V<sup>–1</sup> against n. Include error bars for 1 .",
+       "text": "Plot a graph of (1)/(V) / V–1 against n. Include error bars for 1 ."
+      },
+      {
+       "type": "text",
+       "html": "V",
+       "text": "V"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        484.3,
+        570.0,
+        517.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 33.2
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label\nboth lines.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "Straight line of best fit drawn.\nThickness of the line must be less than half a small square.\nDo not accept line from top point to bottom point.\nLine must pass between (2.65, 0.26) and (2.80, 0.26) and between (6.30, 0.40) and (6.50, 0.40).\nWorst acceptable straight line drawn (steepest or shallowest possible line that passes through all the error bars).\nThickness of the line must be less than half a small square.\nAll error bars must be plotted.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          58.0,
+          167.4,
+          783.9199829101562,
+          277.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label both lines.",
+       "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label both lines."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        523.3,
+        570.0,
+        712.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient = …… [2]",
+        "working_gap_pt": 145.0,
+        "height_pt": 189.2
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        62.0,
+        570.0,
+        726.0
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 45.7,
+        "height_pt": 664.0
+       }
+      }
+     ],
+     "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your\nanswer.\ngradient = .......................................................... [2]\n0.44\n0.42\n0.40\n0.38\n1 /V–1\nV\n0.36\n0.34\n0.32\n0.30\n0.28\n0.26\n0.24\n0.22\n1\n2\n3\n4\n5\n6\n7\n8\nn",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iii)",
+       "text": "Gradient determined with clear substitution of data points into Δy / Δx.\nDistance between data points must be greater than half the length of the drawn line.\nGradient determined of worst acceptable line with clear substitution of data points into Δy / Δx.\nuncertainty = (gradient of line of best fit – gradient of worst acceptable line)\nor\nuncertainty = ½ (steepest worst line gradient – shallowest worst line gradient)",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          58.0,
+          279.6,
+          783.9199829101562,
+          391.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "figure",
+       "id": "9702_2025MJ_52_q02ciii_grid1",
+       "caption": null
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 45.7
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        59.8,
+        570.0,
+        197.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "y-intercept = …… [2]",
+        "working_gap_pt": 93.0,
+        "height_pt": 137.2
+       }
+      }
+     ],
+     "text": "Determine the y-intercept of the line of best fit. Include the absolute uncertainty in your\nanswer.\ny-intercept = .......................................................... [2]",
+     "marks": 2,
+     "path": "2(c)(iv)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iv)",
+       "text": "y-intercept determined by substitution of correct point into y = mx + c.\ny-intercept of worst acceptable line determined by substitution into y = mx + c.\nuncertainty = y-intercept of line of best fit – y-intercept of worst acceptable line\nor\nuncertainty = ½ (steepest worst line y-intercept – shallowest worst line y-intercept)\nDo not accept ECF from false origin method.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          58.0,
+          393.4,
+          783.9199829101562,
+          516.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the y-intercept of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the y-intercept of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "y-intercept ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "2(c)"
+  },
+  {
+   "label": "d",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        202.8,
+        570.0,
+        457.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 2,
+        "answer_line": "E =  ……",
+        "working_gap_pt": 145.0,
+        "height_pt": 254.2
+       }
+      }
+     ],
+     "text": "Using your answers to (a), (c)(iii) and (c)(iv), determine the values of E and C. Include\nappropriate units.\nData: A = (2.2 ± 0.2) mF\nE =  ...............................................................\nC =  ...............................................................\n[2]",
+     "marks": 2,
+     "path": "2(d)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(d)(i)",
+       "text": "E determined using y-intercept and E and C given to 2 or 3 significant figures.\n1\nE =\ny-intercept\nC determined using gradient and E and C given with correct units with appropriate powers of ten.\nA×gradient\nC =\nor C=A ×E×gradient\ny-intercept\nunit of E: V\nunit of C: F",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          76.5,
+          783.9199829101562,
+          248.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Using your answers to (a), (c)(iii) and (c)(iv), determine the values of E and C. Include",
+       "text": "Using your answers to (a), (c)(iii) and (c)(iv), determine the values of E and C. Include"
+      },
+      {
+       "type": "text",
+       "html": "appropriate units.",
+       "text": "appropriate units."
+      },
+      {
+       "type": "text",
+       "html": "Data: A = (2.2 ± 0.2) mF",
+       "text": "Data: A = (2.2 ± 0.2) mF"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "E ="
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "C ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        462.9,
+        570.0,
+        587.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "percentage uncertainty =  ……% [1]",
+        "working_gap_pt": 93.0,
+        "height_pt": 124.1
+       }
+      }
+     ],
+     "text": "Determine the percentage uncertainty in your value of C.\npercentage uncertainty =  ......................................................% [1]",
+     "marks": 1,
+     "path": "2(d)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(d)(ii)",
+       "text": "Percentage uncertainty determined with method shown.\nΔA\nΔgradient\nΔy-intercept\nΔC%=\n+\n+\n×100\n\n\nA\ngradient\ny-intercept\n\n\nor\nΔA\nΔE\nΔgradient\n×100 with method to determine ΔE shown\nΔC%=\n+\n+\n\n\nA\ngradient\nE\n\n",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          250.2,
+          783.9199829101562,
+          365.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the percentage uncertainty in your value of C.",
+       "text": "Determine the percentage uncertainty in your value of C."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "percentage uncertainty =",
+       "unit": "%"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "2(d)"
+  },
+  {
+   "label": "e",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      592.9,
+      570.0,
+      755.7
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "V =  ……V [1]",
+      "working_gap_pt": 97.0,
+      "height_pt": 162.9
+     }
+    }
+   ],
+   "text": "The experiment is repeated with 10 capacitors, each of capacitance C, connected in parallel\nbetween P and Q. Determine the maximum potential difference V between P and Q.\nV =  .......................................................V [1]\n[Total: 15]",
+   "marks": 1,
+   "path": "2(e)",
+   "mark_scheme": [
+    {
+     "label": "2(e)",
+     "text": "V determined to a minimum of 2 significant figures from (c)(iii) and (c)(iv) or (d)(i) with correct substitution.\n1\nV =\n10×gradient+y -intercept\nor\nEA\nV =\n10C + A",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        58.0,
+        367.6,
+        783.9199829101562,
+        489.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The experiment is repeated with 10 capacitors, each of capacitance C, connected in parallel between P and Q. Determine the maximum potential difference V between P and Q.",
+     "text": "The experiment is repeated with 10 capacitors, each of capacitance C, connected in parallel between P and Q. Determine the maximum potential difference V between P and Q."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "V =",
+     "unit": "V"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  }
+ ],
+ "total_marks": 15,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2025,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 5,
+ "variant": 2,
+ "paper_code": "9702/52",
+ "paper_type": "planning_analysis_evaluation",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student investigates a circuit containing capacitors. The circuit is connected with a capacitor of capacitance A, as shown in Fig. 2.1.",
+   "text": "A student investigates a circuit containing capacitors. The circuit is connected with a capacitor of capacitance A, as shown in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2025MJ_52_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "Two capacitors, each of capacitance C, are connected in parallel between P and Q.",
+   "text": "Two capacitors, each of capacitance C, are connected in parallel between P and Q."
+  },
+  {
+   "type": "text",
+   "html": "Initially, switch X and switch Z are closed and switch Y is open.",
+   "text": "Initially, switch X and switch Z are closed and switch Y is open."
+  },
+  {
+   "type": "text",
+   "html": "Switches X and Z <b>are</b> opened. Switch Y is then closed. The maximum potential difference between P and Q is measured using the voltmeter. This procedure is repeated and the mean maximum potential difference V between P and Q is determined.",
+   "text": "Switches X and Z are opened. Switch Y is then closed. The maximum potential difference between P and Q is measured using the voltmeter. This procedure is repeated and the mean maximum potential difference V between P and Q is determined."
+  },
+  {
+   "type": "text",
+   "html": "The experiment is then repeated by changing the number n of capacitors, each of capacitance C, connected in parallel between P and Q.",
+   "text": "The experiment is then repeated by changing the number n of capacitors, each of capacitance C, connected in parallel between P and Q."
+  },
+  {
+   "type": "text",
+   "html": "It is suggested that V and n are related by the equation",
+   "text": "It is suggested that V and n are related by the equation"
+  },
+  {
+   "type": "text",
+   "html": "EA = V(nC + A)",
+   "text": "EA = V(nC + A)"
+  },
+  {
+   "type": "text",
+   "html": "where E is the electromotive force (e.m.f.) of the battery.",
+   "text": "where E is the electromotive force (e.m.f.) of the battery."
+  }
+ ]
+}

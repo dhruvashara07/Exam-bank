@@ -1,0 +1,364 @@
+{
+ "id": "9702_2025MJ_23_q01",
+ "number": 1,
+ "segments": [],
+ "text": "",
+ "marks": 8,
+ "figures": [
+  {
+   "caption": "Fig. 1.1 (not to scale)",
+   "page": 4,
+   "bbox": [
+    129.0,
+    175.5,
+    466.5,
+    439.5
+   ],
+   "id": "9702_2025MJ_23_q01b_fig1-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 1.2",
+   "page": 5,
+   "bbox": [
+    214.5,
+    97.5,
+    380.0,
+    265.0
+   ],
+   "id": "9702_2025MJ_23_q01c_fig1-2",
+   "part": "(c)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      132.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 15.0,
+      "height_pt": 72.2
+     }
+    }
+   ],
+   "text": "1\n(a) Define velocity.\n...................................................................................................................................................\n............................................................................................................................................. [1]",
+   "marks": 1,
+   "path": "1(a)",
+   "mark_scheme": [
+    {
+     "label": "1(a)",
+     "text": "Rate of change of displacement",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        76.5,
+        783.9199829101562,
+        98.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Define velocity.",
+     "text": "Define velocity."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      137.8,
+      570.0,
+      662.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "h =  …… m [3]",
+      "working_gap_pt": 119.0,
+      "height_pt": 524.7
+     }
+    }
+   ],
+   "text": "In an experiment, two objects A and B are released from the side of a building, as shown in\nFig. 1.1.\nbuilding\nA\n10.0m\n3.0ms–1\nB\nh\nground\nObject A is released from rest at a height of 10.0 m above horizontal ground.\nObject B is released with an initial upward velocity of 3.0 m s−1 at a height h above the ground.\nBoth objects take the same time to reach the ground and they do not collide with each other.\nAir resistance is negligible.\nCalculate h.\nh =  ..................................................... m [3]",
+   "marks": 3,
+   "path": "1(b)",
+   "mark_scheme": [
+    {
+     "label": "1(b)",
+     "text": "For object A:\n1\ns =ut +\n2\nat\n2\n2 ×10\nso t =\n9.81\n=1.4\nThen for object B:\n1\ns =ut +\n2\nat\n2\nh = −(3 ×1.4) + (0.5 × 9.81 × 1.4 )\n2\n= 5.7 m\nOR\nh = −(3 ×1.4) + 10\n= 5.7 m",
+     "codes": [
+      "C1",
+      "C1",
+      "A1",
+      "(C1)",
+      "(A1)"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        101.0,
+        783.9199829101562,
+        427.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "In an experiment, two objects A and B are released from the side of a building, as shown in Fig. 1.1.",
+     "text": "In an experiment, two objects A and B are released from the side of a building, as shown in Fig. 1.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2025MJ_23_q01b_fig1-1",
+     "caption": "Fig. 1.1 (not to scale)"
+    },
+    {
+     "type": "text",
+     "html": "Object A is released from rest at a height of 10.0 m above horizontal ground. Object B is released with an initial upward velocity of 3.0 m s<sup>−1</sup> at a height h above the ground. Both objects take the same time to reach the ground and they do not collide with each other. Air resistance is negligible.",
+     "text": "Object A is released from rest at a height of 10.0 m above horizontal ground. Object B is released with an initial upward velocity of 3.0 m s−1 at a height h above the ground. Both objects take the same time to reach the ground and they do not collide with each other. Air resistance is negligible."
+    },
+    {
+     "type": "text",
+     "html": "Calculate h.",
+     "text": "Calculate h."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "h =",
+     "unit": "m"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      267.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 60.9,
+      "height_pt": 207.2
+     }
+    }
+   ],
+   "text": "In a second experiment, object B is released from the same height as in (b) but with a speed\nof 6.0 m s−1 at an angle of 60° to the vertical, as shown in Fig. 1.2.\n60°\n6.0ms–1\nbuilding\nB",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        272.7,
+        570.0,
+        384.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 15.0,
+        "height_pt": 111.3
+       }
+      }
+     ],
+     "text": "State and explain whether the time taken for object B to reach the ground is less than,\nthe same as, or greater than the time taken in the first experiment.\n...........................................................................................................................................\n...........................................................................................................................................\n..................................................................................................................................... [2]",
+     "marks": 2,
+     "path": "1(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "1(c)(i)",
+       "text": "time taken (to reach the ground is) same\nThe initial vertical (component of the) velocity is the same (as in part (1b))",
+       "codes": [
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          429.9,
+          783.9199829101562,
+          476.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State and explain whether the time taken for object B to reach the ground is less than, the same as, or greater than the time taken in the first experiment.",
+       "text": "State and explain whether the time taken for object B to reach the ground is less than, the same as, or greater than the time taken in the first experiment."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        389.7,
+        570.0,
+        527.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 15.0,
+        "height_pt": 137.3
+       }
+      }
+     ],
+     "text": "By considering energy, state and explain whether the speed at which object B reaches\nthe ground is less than, the same as, or greater than in the first experiment.\n...........................................................................................................................................\n...........................................................................................................................................\n..................................................................................................................................... [2]\n[Total: 8]",
+     "marks": 2,
+     "path": "1(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "1(c)(ii)",
+       "text": "The (total) initial energy is greater (than in part (1b))\nchange in gravitational potential energy is same, so speed is greater",
+       "codes": [
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          478.7,
+          783.9199829101562,
+          525.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "By considering energy, state and explain whether the speed at which object B reaches the ground is less than, the same as, or greater than in the first experiment.",
+       "text": "By considering energy, state and explain whether the speed at which object B reaches the ground is less than, the same as, or greater than in the first experiment."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "1(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "In a second experiment, object B is released from the same height as in (b) but with a speed of 6.0 m s<sup>−1</sup> at an angle of 60° to the vertical, as shown in Fig. 1.2.",
+     "text": "In a second experiment, object B is released from the same height as in (b) but with a speed of 6.0 m s−1 at an angle of 60° to the vertical, as shown in Fig. 1.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2025MJ_23_q01c_fig1-2",
+     "caption": "Fig. 1.2"
+    }
+   ]
+  }
+ ],
+ "total_marks": 8,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2025,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 3,
+ "paper_code": "9702/23",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

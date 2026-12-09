@@ -1,0 +1,379 @@
+{
+ "id": "9702_2025MJ_23_q02",
+ "number": 2,
+ "segments": [],
+ "text": "",
+ "marks": 9,
+ "figures": [
+  {
+   "caption": "Fig. 2.1 (not to scale)",
+   "page": 6,
+   "bbox": [
+    114.5,
+    177.5,
+    481.0,
+    353.5
+   ],
+   "id": "9702_2025MJ_23_q02b_fig2-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 2.2",
+   "page": 7,
+   "bbox": [
+    79.5,
+    99.5,
+    516.0,
+    244.0
+   ],
+   "id": "9702_2025MJ_23_q02bii_fig2-2",
+   "part": "(b)(ii)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      132.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 15.0,
+      "height_pt": 72.2
+     }
+    }
+   ],
+   "text": "2\n(a) Define the moment of a force about a pivot.\n...................................................................................................................................................\n............................................................................................................................................. [1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "force × perpendicular distance (of line of action of force to / from the point)",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        58.0,
+        76.5,
+        783.9199829101562,
+        99.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Define the moment of a force about a pivot.",
+     "text": "Define the moment of a force about a pivot."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      137.8,
+      570.0,
+      433.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 80.1,
+      "height_pt": 295.7
+     }
+    }
+   ],
+   "text": "Three objects A, B and C are placed on a horizontal beam. The beam is in equilibrium, as\nshown in Fig. 2.1.\nbeam\nA\nB\nC\npivot\n3.0m\n9.0m\nThe beam is uniform and has length 9.0 m.\nA pivot is at the midpoint of the beam.\nObject A has mass 90 kg and is at one end of the beam.\nObject B has mass m and is a distance of 3.0 m from the pivot.\nObject C has mass 150 kg and is at the other end of the beam.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        439.4,
+        570.0,
+        628.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "m =  …… kg [3]",
+        "working_gap_pt": 158.0,
+        "height_pt": 189.1
+       }
+      }
+     ],
+     "text": "Calculate m.\nm =  .................................................... kg [3]",
+     "marks": 3,
+     "path": "2(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(b)(i)",
+       "text": "150 × 9.81 × 4.5 or 90 × 9.81 × 4.5 or 3.0 × 9.81 × m\n(150 × 9.81 × 4.5) = (90 × 9.81 × 4.5) + (3.0 × 9.81 × m)\nm = 90 kg",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          101.8,
+          783.9199829101562,
+          174.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate m.",
+       "text": "Calculate m."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "m =",
+       "unit": "kg"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        59.8,
+        570.0,
+        508.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "Young modulus =  …… Pa [3]",
+        "working_gap_pt": 147.3,
+        "height_pt": 448.7
+       }
+      }
+     ],
+     "text": "Object A is removed and replaced by a wire fixed to the end of the beam and to the\nground, as shown in Fig. 2.2.\nbeam\nB\nC\nwire\nground\npivot\nAfter the change, the beam is again horizontal and in equilibrium. The positions of\nB and C are unchanged.\nThe wire has a diameter of 1.8 × 10−3 m and has a strain of 1.2 × 10−3.\nThe wire is not extended beyond its limit of proportionality.\nCalculate the Young modulus of the wire.\nYoung modulus =  .................................................... Pa [3]",
+     "marks": 3,
+     "path": "2(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(b)(ii)",
+       "text": "Young modulus = σ / ε or F / Aε or FL / Ax\nArea of wire = π × (1.8 × 10 / 2)\n–3\n2\n= 2.5 × 10\n–6\nSo Young modulus = ((90 × 9.81) / π × (9.0×10 ) ) / 1.2×10\n–4 2\n–3\n= 2.9 ×10\n11\nPa",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          176.9,
+          783.9199829101562,
+          289.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Object A is removed and replaced by a wire fixed to the end of the beam and to the ground, as shown in Fig. 2.2.",
+       "text": "Object A is removed and replaced by a wire fixed to the end of the beam and to the ground, as shown in Fig. 2.2."
+      },
+      {
+       "type": "figure",
+       "id": "9702_2025MJ_23_q02bii_fig2-2",
+       "caption": "Fig. 2.2"
+      },
+      {
+       "type": "text",
+       "html": "After the change, the beam is again horizontal and in equilibrium. The positions of B and C <b>are</b> unchanged.",
+       "text": "After the change, the beam is again horizontal and in equilibrium. The positions of B and C are unchanged."
+      },
+      {
+       "type": "text",
+       "html": "The wire has a diameter of 1.8 × 10<sup>−3</sup> m and has a strain of 1.2 × 10<sup>−3</sup>. The wire is not extended beyond its limit of proportionality.",
+       "text": "The wire has a diameter of 1.8 × 10−3 m and has a strain of 1.2 × 10−3. The wire is not extended beyond its limit of proportionality."
+      },
+      {
+       "type": "text",
+       "html": "Calculate the Young modulus of the wire.",
+       "text": "Calculate the Young modulus of the wire."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "Young modulus =",
+       "unit": "Pa"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        514.0,
+        570.0,
+        677.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 15.0,
+        "height_pt": 163.5
+       }
+      }
+     ],
+     "text": "Object B is now moved to a new position closer to the pivot without passing it. The beam\nis again horizontal and in equilibrium.\nState and explain the effect, if any, that this has on the strain in the wire.\n...........................................................................................................................................\n...........................................................................................................................................\n..................................................................................................................................... [2]\n[Total: 9]",
+     "marks": 2,
+     "path": "2(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(b)(iii)",
+       "text": "Moment provided by B will decrease / moment due to wire will increase\nSo force acting on wire will increase (Young’s modulus and area remain constant) and the strain will increase",
+       "codes": [
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          291.5,
+          783.9199829101562,
+          338.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Object B is now moved to a new position closer to the pivot without passing it. The beam is again horizontal and in equilibrium.",
+       "text": "Object B is now moved to a new position closer to the pivot without passing it. The beam is again horizontal and in equilibrium."
+      },
+      {
+       "type": "text",
+       "html": "State and explain the effect, if any, that this has on the strain in the wire.",
+       "text": "State and explain the effect, if any, that this has on the strain in the wire."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "2(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Three objects A, B and C are placed on a horizontal beam. The beam is in equilibrium, as shown in Fig. 2.1.",
+     "text": "Three objects A, B and C are placed on a horizontal beam. The beam is in equilibrium, as shown in Fig. 2.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2025MJ_23_q02b_fig2-1",
+     "caption": "Fig. 2.1 (not to scale)"
+    },
+    {
+     "type": "text",
+     "html": "The beam is uniform and has length 9.0 m. A pivot is at the midpoint of the beam. Object A has mass 90 kg and is at one end of the beam. Object B has mass m and is a distance of 3.0 m from the pivot. Object C has mass 150 kg and is at the other end of the beam.",
+     "text": "The beam is uniform and has length 9.0 m. A pivot is at the midpoint of the beam. Object A has mass 90 kg and is at one end of the beam. Object B has mass m and is a distance of 3.0 m from the pivot. Object C has mass 150 kg and is at the other end of the beam."
+    }
+   ]
+  }
+ ],
+ "total_marks": 9,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2025,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 3,
+ "paper_code": "9702/23",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

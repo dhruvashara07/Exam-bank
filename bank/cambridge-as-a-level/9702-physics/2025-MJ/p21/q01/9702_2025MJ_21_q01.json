@@ -1,0 +1,457 @@
+{
+ "id": "9702_2025MJ_21_q01",
+ "number": 1,
+ "segments": [],
+ "text": "",
+ "marks": 9,
+ "figures": [
+  {
+   "caption": "Fig. 1.1 (not to scale)",
+   "page": 4,
+   "bbox": [
+    129.0,
+    175.5,
+    466.5,
+    439.5
+   ],
+   "id": "9702_2025MJ_21_q01b_fig1-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 1.2",
+   "page": 5,
+   "bbox": [
+    244.0,
+    98.0,
+    352.0,
+    265.0
+   ],
+   "id": "9702_2025MJ_21_q01c_fig1-2",
+   "part": "(c)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      132.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 15.0,
+      "height_pt": 72.2
+     }
+    }
+   ],
+   "text": "1\n(a) Define acceleration.\n...................................................................................................................................................\n............................................................................................................................................. [1]",
+   "marks": 1,
+   "path": "1(a)",
+   "mark_scheme": [
+    {
+     "label": "1(a)",
+     "text": "rate of change of velocity",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        76.5,
+        783.9199829101562,
+        98.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Define acceleration.",
+     "text": "Define acceleration."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      137.8,
+      570.0,
+      519.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 69.7,
+      "height_pt": 381.7
+     }
+    }
+   ],
+   "text": "In an experiment, two objects A and B are released from the side of a building, as shown in\nFig. 1.1.\nbuilding\nA\n14m\nu\nB\n3.6m\nground\nObject A is released from rest at a height of 14 m above the horizontal ground.\nObject B is released with an initial upwards vertical velocity u at a height of 3.6 m above the\nground.\nBoth objects take the same time to reach the ground and they do not collide with each other.\nAir resistance is negligible.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        30.0,
+        525.4,
+        570.0,
+        636.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "time =  …… s [2]",
+        "working_gap_pt": 80.0,
+        "height_pt": 111.1
+       }
+      }
+     ],
+     "text": "Calculate the time taken for object A to reach the ground.\ntime =  ....................................................... s [2]",
+     "marks": 2,
+     "path": "1(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(i)",
+       "text": "s = ut + ½at and u = 0 or s = ½at\n2\n2\nt = √(2 × 14 / 9.81)\nt = 1.7 s\nOR\nv = √(0 + 2 × 9.81 × 14)\n2\nv = 17 (m s )\n−1\n17 = (0 + 9.81) × t or 17 = 9.81 × t\nor 14 = ½ × (0 + 17) × t or 14 = ½ × 17 × t\nt = 1.7 s",
+       "codes": [
+        "C1",
+        "A1",
+        "(C1)",
+        "(A1)"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          101.0,
+          783.9199829101562,
+          313.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the time taken for object A to reach the ground.",
+       "text": "Calculate the time taken for object A to reach the ground."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "time =",
+       "unit": "s"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        30.0,
+        642.4,
+        570.0,
+        779.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "u =  …… m s−1 [2]",
+        "working_gap_pt": 104.3,
+        "height_pt": 137.1
+       }
+      }
+     ],
+     "text": "Use your answer in (b)(i) to calculate u.\nu =  ................................................ m s−1 [2]",
+     "marks": 2,
+     "path": "1(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(ii)",
+       "text": "s = ut + ½at\n2\nu = (3.6 – ½ × 9.81 × 1.7 ) / 1.7\n2\n–1\nu = (–) 6.2 m s\nOR\nv = (3.6 + ½ × 9.81 × 1.7 ) / 1.7\n2\nv = 10 (m s )\n−1\n10 = u + 9.81 × 1.7\n10 = u + (2 × 9.81 × 3.6)\nor\n2\n2\n3.6 = ½ × (u + 10) × 1.7\nor\nu = (−) 6.2 m s\n−1",
+       "codes": [
+        "C1",
+        "A1",
+        "(C1)",
+        "(A1)"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          316.0,
+          783.9199829101562,
+          529.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Use your answer in (b)(i) to calculate u.",
+       "text": "Use your answer in (b)(i) to calculate u."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "u =",
+       "unit": "m s−1"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "1(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "In an experiment, two objects A and B are released from the side of a building, as shown in Fig. 1.1.",
+     "text": "In an experiment, two objects A and B are released from the side of a building, as shown in Fig. 1.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2025MJ_21_q01b_fig1-1",
+     "caption": "Fig. 1.1 (not to scale)"
+    },
+    {
+     "type": "text",
+     "html": "Object A is released from rest at a height of 14 m above the horizontal ground. Object B is released with an initial upwards vertical velocity u at a height of 3.6 m above the ground. Both objects take the same time to reach the ground and they do not collide with each other. Air resistance is negligible.",
+     "text": "Object A is released from rest at a height of 14 m above the horizontal ground. Object B is released with an initial upwards vertical velocity u at a height of 3.6 m above the ground. Both objects take the same time to reach the ground and they do not collide with each other. Air resistance is negligible."
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      267.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 61.0,
+      "height_pt": 207.2
+     }
+    }
+   ],
+   "text": "In a second experiment, object B is released from the same height and given the same initial\nspeed as in (b) but at a release angle θ to the vertical, as shown in Fig. 1.2.\nbuilding\nθ\nu\nB",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        272.9,
+        570.0,
+        384.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 15.0,
+        "height_pt": 111.1
+       }
+      }
+     ],
+     "text": "State and explain whether the time taken for object B to reach the ground is less than,\nthe same as or greater than the time in (b)(i).\n...........................................................................................................................................\n...........................................................................................................................................\n..................................................................................................................................... [2]",
+     "marks": 2,
+     "path": "1(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "1(c)(i)",
+       "text": "Less time (as it reaches a lower height)\n(because) the initial vertical (component of the) velocity is smaller (than in part (b))",
+       "codes": [
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          76.5,
+          783.9199829101562,
+          123.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State and explain whether the time taken for object B to reach the ground is less than, the same as or greater than the time in (b)(i).",
+       "text": "State and explain whether the time taken for object B to reach the ground is less than, the same as or greater than the time in (b)(i)."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        389.9,
+        570.0,
+        527.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 15.0,
+        "height_pt": 137.1
+       }
+      }
+     ],
+     "text": "By considering energy, state and explain the effect of the change in release angle on the\nspeed at which B reaches the ground.\n...........................................................................................................................................\n...........................................................................................................................................\n..................................................................................................................................... [2]\n[Total: 9]",
+     "marks": 2,
+     "path": "1(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "1(c)(ii)",
+       "text": "The (total) initial energy is the same (as in part (b))\nchange in gravitational potential energy is same, so speed is the same",
+       "codes": [
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          125.5,
+          783.9199829101562,
+          172.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "By considering energy, state and explain the effect of the change in release angle on the speed at which B reaches the ground.",
+       "text": "By considering energy, state and explain the effect of the change in release angle on the speed at which B reaches the ground."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "1(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "In a second experiment, object B is released from the same height and given the same initial speed as in (b) but at a release angle θ to the vertical, as shown in Fig. 1.2.",
+     "text": "In a second experiment, object B is released from the same height and given the same initial speed as in (b) but at a release angle θ to the vertical, as shown in Fig. 1.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2025MJ_21_q01c_fig1-2",
+     "caption": "Fig. 1.2"
+    }
+   ]
+  }
+ ],
+ "total_marks": 9,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2025,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 1,
+ "paper_code": "9702/21",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}
