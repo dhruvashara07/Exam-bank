@@ -90,10 +90,8 @@
   }
  ],
  "review": {
-  "reasons": [
-   "mark scheme row 2(g)(ii) has no matching part in the paper"
-  ],
-  "status": "flagged"
+  "reasons": [],
+  "status": "auto"
  },
  "parts": [
   {
@@ -1025,7 +1023,26 @@
      "text": "Describe four improvements that could be made to this experiment. You may suggest\nthe use of other apparatus or different procedures.\n1  ........................................................................................................................................\n...........................................................................................................................................\n2  ........................................................................................................................................\n...........................................................................................................................................\n3  ........................................................................................................................................\n...........................................................................................................................................\n4  ........................................................................................................................................\n...........................................................................................................................................\n[4]\n[Total: 20]",
      "marks": 4,
      "path": "2(f)(ii)",
-     "mark_scheme_on": "2",
+     "mark_scheme": [
+      {
+       "label": "2(f)(ii)",
+       "text": "Take more readings (for different L) and plot a graph / calculate more k values and compare\nMeasure above and below bob and average / measure diameter of bob with calipers and add radius to string length.\nClamp rule / use pointers with rule\nUse calipers to measure first L\nMeasure to each side of masses and average /\nmeasure diameter of mass (with calipers) and add radius to distance from wood block\nClamp rule horizontally (with pointers)\nVideo with ruler / grid in view /\nPlot graph of pendulum amplitude vs D to find D at max amplitude\nDescription of improved method of fixing string or masses to blade\nMethod to measure to bottom of teeth e.g. travelling microscope\n4 max",
+       "codes": [
+        "4"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          214.9,
+          783.9199829101562,
+          388.9
+         ]
+        }
+       ]
+      }
+     ],
      "content": [
       {
        "type": "text",
@@ -1069,26 +1086,6 @@
  ],
  "total_marks": 20,
  "type": "structured",
- "mark_scheme": [
-  {
-   "label": "2(g)(ii)",
-   "text": "Take more readings (for different L) and plot a graph / calculate more k values and compare\nMeasure above and below bob and average / measure diameter of bob with calipers and add radius to string length.\nClamp rule / use pointers with rule\nUse calipers to measure first L\nMeasure to each side of masses and average /\nmeasure diameter of mass (with calipers) and add radius to distance from wood block\nClamp rule horizontally (with pointers)\nVideo with ruler / grid in view /\nPlot graph of pendulum amplitude vs D to find D at max amplitude\nDescription of improved method of fixing string or masses to blade\nMethod to measure to bottom of teeth e.g. travelling microscope\n4 max",
-   "codes": [
-    "4"
-   ],
-   "segments": [
-    {
-     "page": 12,
-     "bbox": [
-      58.0,
-      214.9,
-      783.9199829101562,
-      388.9
-     ]
-    }
-   ]
-  }
- ],
  "syllabus": "9702",
  "subject": "Physics",
  "board": "CAIE",

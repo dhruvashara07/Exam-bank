@@ -65,10 +65,8 @@
   }
  ],
  "review": {
-  "reasons": [
-   "mark scheme row 1(e) has no matching part in the paper"
-  ],
-  "status": "flagged"
+  "reasons": [],
+  "status": "auto"
  },
  "parts": [
   {
@@ -537,6 +535,24 @@
        ]
       }
      ]
+    },
+    {
+     "label": "1(d)",
+     "text": "Units for p and q correct and consistent with readings\n(e.g. cm for p and no unit for q)\n–1",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        327.9,
+        783.9199829101562,
+        362.8
+       ]
+      }
+     ]
     }
    ],
    "content": [
@@ -579,26 +595,6 @@
  ],
  "total_marks": 20,
  "type": "structured",
- "mark_scheme": [
-  {
-   "label": "1(e)",
-   "text": "Units for p and q correct and consistent with readings\n(e.g. cm for p and no unit for q)\n–1",
-   "codes": [
-    "1"
-   ],
-   "segments": [
-    {
-     "page": 10,
-     "bbox": [
-      58.0,
-      327.9,
-      783.9199829101562,
-      362.8
-     ]
-    }
-   ]
-  }
- ],
  "syllabus": "9702",
  "subject": "Physics",
  "board": "CAIE",
