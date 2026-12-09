@@ -1925,7 +1925,7 @@ def extract(pdf_path, syllabus, year, session, pv):
                 return len(v_) >= 20 and gaps_ and gaps_[len(gaps_) // 2] <= 10
             gb_ = fitz.Rect(min(gx_), min(gy_), max(gx_), max(gy_)) if gx_ and gy_ else fitz.Rect()
             if dense_(hx_) and dense_(vx_) and gb_.width > 120 and gb_.height > 120:
-                for _k in range(2):                            # the frame, axes and tick marks touching the grid, then the
+                for _k in range(3):                            # the frame, axes and tick marks touching the grid, then the
                     for d_ in pg_.get_drawings():              # scale numbers / axis labels beside it (short words)
                         r_ = fitz.Rect(d_['rect'])
                         if r_.x1 >= gb_.x0 - 3 and r_.x0 <= gb_.x1 + 3 and r_.y1 >= gb_.y0 - 3 and r_.y0 <= gb_.y1 + 3 \
@@ -1934,6 +1934,9 @@ def extract(pdf_path, syllabus, year, session, pv):
                     for w_ in pg_.get_text('words'):
                         wr_ = fitz.Rect(w_[:4])
                         side_ = wr_.x1 <= min(vx_) + 2 or wr_.x0 >= max(vx_) - 2  # scale numbers beside the grid: also
+                        if gb_.intersects(wr_) and not gb_.contains(wr_) and (sb_ + (-3, -3, 3, 3)).contains(wr_):
+                            gb_ = gb_ | wr_              # a word the crop would cut (axis titles, rotated labels)
+                            continue
                         if len(w_[4]) <= 10 and wr_.x1 >= gb_.x0 - 40 and wr_.x0 <= gb_.x1 + 40 \
                                 and wr_.y0 >= min(hx_) - (12 if side_ else 2) \
                                 and wr_.y0 <= gb_.y1 + 25 and not gb_.contains(wr_) and (sb_ + (-3, -3, 3, 3)).contains(wr_):   # the top one
