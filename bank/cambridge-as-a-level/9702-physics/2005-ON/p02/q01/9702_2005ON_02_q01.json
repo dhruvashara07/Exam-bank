@@ -1,0 +1,239 @@
+{
+ "id": "9702_2005ON_02_q01",
+ "number": 1,
+ "segments": [],
+ "text": "",
+ "marks": 5,
+ "figures": [],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        30.0,
+        85.0,
+        570.0,
+        156.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 71.5
+       }
+      }
+     ],
+     "text": "1\n(a)\n(i)\nDefine pressure.\n...................................................................................................................................\n.............................................................................................................................. [1]",
+     "marks": 1,
+     "path": "1(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "1(a)(i)",
+       "text": "force per unit area (ratio idea essential)",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 2,
+         "bbox": [
+          36.0,
+          60.0,
+          559.0,
+          81.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Define <i>pressure</i>.",
+       "text": "Define pressure."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        30.0,
+        163.0,
+        570.0,
+        208.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 45.5
+       }
+      }
+     ],
+     "text": "State the units of pressure in base units.\n.............................................................................................................................. [1]",
+     "marks": 1,
+     "path": "1(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "1(a)(ii)",
+       "text": "-1 -2\nkg m\ns",
+       "codes": [
+        "B1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 2,
+         "bbox": [
+          36.0,
+          87.5,
+          559.0,
+          109.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State the units of pressure in base units.",
+       "text": "State the units of pressure in base units."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "1(a)"
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      215.0,
+      570.0,
+      403.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 188.5
+     }
+    }
+   ],
+   "text": "The pressure p at a depth h in an incompressible fluid of density ρ is given by\np = ρgh,\nwhere g is the acceleration of free fall.\nUse base units to check the homogeneity of this equation.\n..........................................................................................................................................\n..........................................................................................................................................\n..........................................................................................................................................\n..................................................................................................................................... [3]",
+   "marks": 3,
+   "path": "1(b)",
+   "mark_scheme": [
+    {
+     "label": "1(b)",
+     "text": "-3\nρ has base unit kg m\n-2\ng has base unit m s\n-3\n-2\nhρg has base unit m × kg m\n× m s\nsame as pressure QED",
+     "codes": [
+      "B1",
+      "B1",
+      "M1",
+      "A0",
+      "[3]"
+     ],
+     "segments": [
+      {
+       "page": 2,
+       "bbox": [
+        36.0,
+        116.0,
+        559.0,
+        180.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The pressure <i>p</i> at a depth <i>h</i> in an incompressible fluid of density ρ is given by",
+     "text": "The pressure p at a depth h in an incompressible fluid of density ρ is given by"
+    },
+    {
+     "type": "text",
+     "html": "<i>p</i> = ρ<i>gh</i>,",
+     "text": "p = ρgh,"
+    },
+    {
+     "type": "text",
+     "html": "where <i>g</i> is the acceleration of free fall. Use base units to check the homogeneity of this equation.",
+     "text": "where g is the acceleration of free fall. Use base units to check the homogeneity of this equation."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 4
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2005,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 2,
+ "variant": 0,
+ "paper_code": "9702/02",
+ "paper_type": "as_structured",
+ "total_marks": 5,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

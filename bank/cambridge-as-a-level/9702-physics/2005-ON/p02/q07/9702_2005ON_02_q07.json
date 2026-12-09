@@ -1,0 +1,428 @@
+{
+ "id": "9702_2005ON_02_q07",
+ "number": 7,
+ "segments": [
+  {
+   "page": 14,
+   "bbox": [
+    30.0,
+    59.0,
+    570.0,
+    334.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 82.0,
+    "height_pt": 275.0
+   }
+  }
+ ],
+ "text": "7\nA battery of e.m.f. 4.50 V and negligible internal resistance is connected in series with a fixed\nresistor of resistance 1200 Ωand a thermistor, as shown in Fig. 7.1.\nC\n1200Ω\n4.50V\nB\nA",
+ "marks": 9,
+ "figures": [
+  {
+   "caption": "Fig. 7.1",
+   "page": 14,
+   "bbox": [
+    190.0,
+    104.5,
+    378.0,
+    332.0
+   ],
+   "id": "9702_2005ON_02_q07_fig7-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 7.2",
+   "page": 14,
+   "bbox": [
+    122.5,
+    539.0,
+    450.0,
+    782.0
+   ],
+   "id": "9702_2005ON_02_q07b_fig7-2",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      340.7,
+      570.0,
+      488.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 104.9,
+      "height_pt": 147.3
+     }
+    }
+   ],
+   "text": "At room temperature, the thermistor has a resistance of 1800 Ω. Deduce that the\n(a)\npotential difference across the thermistor (across AB) is 2.70 V.\n[2]",
+   "marks": 2,
+   "path": "7(a)",
+   "mark_scheme": [
+    {
+     "label": "7(a)",
+     "text": "either\nV = E R / (R + R )\nor\nI = E / (R + R )\n1\n1\n2\n1\n2\n1800\n1800\n=\n× 4.50\nV =\n× 4.50\n3000\n3000\n= 2.70 V\n= 2.70 V",
+     "codes": [
+      "C1",
+      "M1",
+      "A0",
+      "[2]"
+     ],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        628.5,
+        559.0,
+        692.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "At room temperature, the thermistor has a resistance of 1800 Ω. Deduce that the potential difference across the thermistor (across AB) is 2.70 V.",
+     "text": "At room temperature, the thermistor has a resistance of 1800 Ω. Deduce that the potential difference across the thermistor (across AB) is 2.70 V."
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 104.9
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      494.8,
+      570.0,
+      784.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 67.4,
+      "height_pt": 289.2
+     }
+    },
+    {
+     "page": 15,
+     "bbox": [
+      30.0,
+      59.0,
+      570.0,
+      89.5
+     ],
+     "continued": true,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 30.5
+     }
+    }
+   ],
+   "text": "A uniform resistance wire PQ of length 1.00 m is now connected in parallel with the\nresistor and the thermistor, as shown in Fig. 7.2.\nC\nP\n1200Ω\n4.50V\nV\nB\n1.00m\nM\nA\nQ\nA sensitive voltmeter is connected between point B and a moveable contact M on the\nwire.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        98.0,
+        570.0,
+        208.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 110.5
+       }
+      }
+     ],
+     "text": "Explain why, for constant current in the wire, the potential difference between any\ntwo points on the wire is proportional to the distance between the points.\n...................................................................................................................................\n...................................................................................................................................\n...............................................................................................................................[2]",
+     "marks": 2,
+     "path": "7(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(i)",
+       "text": "V = I x (ρL/A)\nfor a wire,\nI, ρ and A are constant\nso V ∝ L",
+       "codes": [
+        "M1",
+        "A1",
+        "A0",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          698.7,
+          559.0,
+          749.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Explain why, for constant current in the wire, the potential difference between any two points on the wire is proportional to the distance between the points.",
+       "text": "Explain why, for constant current in the wire, the potential difference between any two points on the wire is proportional to the distance between the points."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        215.0,
+        570.0,
+        459.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 136.8,
+        "height_pt": 244.5
+       }
+      }
+     ],
+     "text": "The contact M is moved along PQ until the voltmeter shows zero reading.\n1.\nState the potential difference between the contact at M and the point Q.\npotential difference = …………………………. V  [1]\n2.\nCalculate the length of wire between M and Q.\nlength = ………………………….. cm  [2]",
+     "marks": 3,
+     "path": "7(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(ii)",
+       "text": "1 2.70 V\nL\n2.70\n2\n=\n100\n4.50\nL = 60.0 cm",
+       "codes": [
+        "A1",
+        "[1]",
+        "C1",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          60.0,
+          559.0,
+          151.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The contact M is moved along PQ until the voltmeter shows zero reading.",
+       "text": "The contact M is moved along PQ until the voltmeter shows zero reading."
+      },
+      {
+       "type": "text",
+       "html": "<b>1.</b> State the potential difference between the contact at M and the point Q.",
+       "text": "1. State the potential difference between the contact at M and the point Q."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "potential difference =",
+       "unit": ". V"
+      },
+      {
+       "type": "text",
+       "html": "<b>2.</b> Calculate the length of wire between M and Q.",
+       "text": "2. Calculate the length of wire between M and Q."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "length =",
+       "unit": ".. cm"
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 136.8
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        466.0,
+        570.0,
+        576.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 110.5
+       }
+      }
+     ],
+     "text": "The thermistor is warmed slightly. State and explain the effect on the length of wire\nbetween M and Q for the voltmeter to remain at zero deflection.\n...................................................................................................................................\n...................................................................................................................................\n...............................................................................................................................[2]",
+     "marks": 2,
+     "path": "7(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(iii)",
+       "text": "thermistor resistance decreases as temperature rises\nso QM is shorter",
+       "codes": [
+        "M1",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          156.9,
+          559.0,
+          192.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The thermistor is warmed slightly. State and explain the effect on the length of wire between M and Q for the voltmeter to remain at zero deflection.",
+       "text": "The thermistor is warmed slightly. State and explain the effect on the length of wire between M and Q for the voltmeter to remain at zero deflection."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "7(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A uniform resistance wire PQ of length 1.00 m is now connected in parallel with the resistor and the thermistor, as shown in Fig. 7.2.",
+     "text": "A uniform resistance wire PQ of length 1.00 m is now connected in parallel with the resistor and the thermistor, as shown in Fig. 7.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2005ON_02_q07b_fig7-2",
+     "caption": "Fig. 7.2"
+    },
+    {
+     "type": "text",
+     "html": "A sensitive voltmeter is connected between point B and a moveable contact M on the wire.",
+     "text": "A sensitive voltmeter is connected between point B and a moveable contact M on the wire."
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2005,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 2,
+ "variant": 0,
+ "paper_code": "9702/02",
+ "paper_type": "as_structured",
+ "total_marks": 9,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A battery of e.m.f. 4.50 V and negligible internal resistance is connected in series with a fixed resistor of resistance 1200 Ω and a thermistor, as shown in Fig. 7.1.",
+   "text": "A battery of e.m.f. 4.50 V and negligible internal resistance is connected in series with a fixed resistor of resistance 1200 Ω and a thermistor, as shown in Fig. 7.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2005ON_02_q07_fig7-1",
+   "caption": "Fig. 7.1"
+  }
+ ]
+}
