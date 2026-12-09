@@ -1,0 +1,511 @@
+{
+ "id": "9702_2024ON_21_q02",
+ "number": 2,
+ "segments": [],
+ "text": "",
+ "marks": 11,
+ "figures": [
+  {
+   "id": "9702_2024ON_21_q02b_grid1",
+   "caption": null,
+   "page": 6,
+   "bbox": [
+    91.1,
+    177.5,
+    504.3,
+    474.5
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(b)"
+  },
+  {
+   "caption": "Fig. 2.1",
+   "page": 6,
+   "bbox": [
+    90.0,
+    177.5,
+    505.0,
+    476.0
+   ],
+   "id": "9702_2024ON_21_q02b_fig2-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2024ON_21_q02c_grid2",
+   "caption": null,
+   "page": 7,
+   "bbox": [
+    92.5,
+    411.5,
+    547.7,
+    721.8
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)"
+  },
+  {
+   "caption": "Fig. 2.2",
+   "page": 7,
+   "bbox": [
+    92.0,
+    411.5,
+    502.5,
+    684.0
+   ],
+   "id": "9702_2024ON_21_q02c_fig2-2",
+   "part": "(c)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      132.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 15.0,
+      "height_pt": 72.2
+     }
+    }
+   ],
+   "text": "2\n(a) Define linear momentum.\n...................................................................................................................................................\n............................................................................................................................................. [1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "product of mass and velocity",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        58.0,
+        76.6,
+        783.9199829101562,
+        98.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Define linear momentum.",
+     "text": "Define linear momentum."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      137.8,
+      570.0,
+      478.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 45.7,
+      "height_pt": 340.2
+     }
+    }
+   ],
+   "text": "A car of mass 1800 kg is moving in a straight line. Fig. 2.1 shows the variation with time t of\nthe momentum p of the car.\n8\np/104Ns\n6\n4\n2\n0\n0\n2\n4\n6\n8\n10\n12\nt/s",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        483.5,
+        570.0,
+        582.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "maximum speed =  …… m s–1 [1]",
+        "working_gap_pt": 65.3,
+        "height_pt": 98.5
+       }
+      }
+     ],
+     "text": "Calculate the maximum speed reached by the car.\nmaximum speed =  ................................................ m s–1 [1]",
+     "marks": 1,
+     "path": "2(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(b)(i)",
+       "text": "= 7.2 × 10 / 1800\nmaximum speed\n4\n= 40 m s\n–1",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          101.0,
+          783.9199829101562,
+          149.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the maximum speed reached by the car.",
+       "text": "Calculate the maximum speed reached by the car."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "maximum speed =",
+       "unit": "m s–1"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        587.5,
+        570.0,
+        725.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "maximum kinetic energy =  …… J [2]",
+        "working_gap_pt": 106.0,
+        "height_pt": 137.5
+       }
+      }
+     ],
+     "text": "Calculate the maximum kinetic energy of the car.\nmaximum kinetic energy =  ....................................................... J [2]",
+     "marks": 2,
+     "path": "2(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(b)(ii)",
+       "text": "kinetic energy = ½ mv\n2\n= ½ × 1800 × 40\n2\n= 1.4 × 10 J\n6",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          151.6,
+          783.9199829101562,
+          225.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the maximum kinetic energy of the car.",
+       "text": "Calculate the maximum kinetic energy of the car."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "maximum kinetic energy =",
+       "unit": "J"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        59.8,
+        570.0,
+        197.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 106.0,
+        "height_pt": 137.2
+       }
+      }
+     ],
+     "text": "Show that the acceleration of the car at time t = 4.0 s is 5.0 m s–2.\n[2]",
+     "marks": 2,
+     "path": "2(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(b)(iii)",
+       "text": "a = gradient of line / mass or a = (v – u) / t or a = Δv / t\na = e.g. (3.6 × 10 ) / (4.0 × 1800) = 5.0 m s\n4\n–2\nor\na = e.g. 20 (– 0) / 4 = 5.0 m s\n–2\nor\nF = e.g. 3.6 × 10 / 4.0 = 9.0 × 10\nand a = 9.0 × 10 / 1800 = 5.0 m s\n4\n3\n3\n–2",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          227.5,
+          783.9199829101562,
+          377.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Show that the acceleration of the car at time t = 4.0 s is 5.0 m s<sup>–2</sup>.",
+       "text": "Show that the acceleration of the car at time t = 4.0 s is 5.0 m s–2."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 106.0
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        202.8,
+        570.0,
+        366.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "distance =  …… m [2]",
+        "working_gap_pt": 132.0,
+        "height_pt": 163.2
+       }
+      }
+     ],
+     "text": "Determine the distance travelled by the car between times t = 0 and t = 12.0 s.\ndistance =  ...................................................... m [2]",
+     "marks": 2,
+     "path": "2(b)(iv)",
+     "mark_scheme": [
+      {
+       "label": "2(b)(iv)",
+       "text": "distance = ½ × 40 × (8 + 4)\nor\ndistance = ½ × 72 000 × (8 + 4) / 1800\nor\ndistance = [40 / (2 × 5)] + [40 / (2 × 10)]\n2\n2\nor\ndistance = ½ × 5 × 8 + (40 × 4 – ½ × 10 × 4 )\n2\n2\ndistance = 240 m",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          380.1,
+          783.9199829101562,
+          505.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the distance travelled by the car between times t = 0 and t = 12.0 s.",
+       "text": "Determine the distance travelled by the car between times t = 0 and t = 12.0 s."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "distance =",
+       "unit": "m"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "2(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A car of mass 1800 kg is moving in a straight line. Fig. 2.1 shows the variation with time t of the momentum p of the car.",
+     "text": "A car of mass 1800 kg is moving in a straight line. Fig. 2.1 shows the variation with time t of the momentum p of the car."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2024ON_21_q02b_grid1",
+     "caption": null
+    },
+    {
+     "type": "figure",
+     "id": "9702_2024ON_21_q02b_fig2-1",
+     "caption": "Fig. 2.1"
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 7,
+     "bbox": [
+      30.0,
+      371.8,
+      570.0,
+      725.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 45.7,
+      "height_pt": 353.2
+     }
+    }
+   ],
+   "text": "On Fig. 2.2, sketch the variation with time t of the acceleration a of the car in (b) from t = 0 to\nt = 12.0 s.\n10\na/ms−2\n5\n0\n0\n2\n4\n6\n8\n10\n12\nt/s\n−5\n−10\n[3]\n[Total: 11]",
+   "marks": 3,
+   "path": "2(c)",
+   "mark_scheme": [
+    {
+     "label": "2(c)",
+     "text": "stepped shape, showing one constant value up to 8.0 s then stepping to a different constant value from 8.0 s with no time\ndelay\nhorizontal straight line from (0, 5.0) to (8.0, 5.0)\nhorizontal straight line from (8.0, –10.0) to (12.0, –10.0)",
+     "codes": [
+      "B1",
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        76.6,
+        783.9199829101562,
+        160.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "On Fig. 2.2, sketch the variation with time t of the acceleration a of the car in (b) from t = 0 to t = 12.0 s.",
+     "text": "On Fig. 2.2, sketch the variation with time t of the acceleration a of the car in (b) from t = 0 to t = 12.0 s."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2024ON_21_q02c_grid2",
+     "caption": null
+    },
+    {
+     "type": "figure",
+     "id": "9702_2024ON_21_q02c_fig2-2",
+     "caption": "Fig. 2.2"
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 45.7
+    }
+   ]
+  }
+ ],
+ "total_marks": 11,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2024,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 2,
+ "variant": 1,
+ "paper_code": "9702/21",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

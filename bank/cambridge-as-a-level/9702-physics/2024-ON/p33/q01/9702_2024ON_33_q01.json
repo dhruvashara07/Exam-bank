@@ -1,0 +1,701 @@
+{
+ "id": "9702_2024ON_33_q01",
+ "number": 1,
+ "segments": [
+  {
+   "page": 3,
+   "bbox": [
+    30.0,
+    85.8,
+    570.0,
+    106.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 4.0,
+    "height_pt": 20.2
+   }
+  }
+ ],
+ "text": "1\nIn this experiment, you will determine the resistivity of a metal.",
+ "marks": 20,
+ "figures": [
+  {
+   "caption": "Fig. 1.1 (not to scale)",
+   "page": 3,
+   "bbox": [
+    176.5,
+    149.5,
+    419.5,
+    377.5
+   ],
+   "id": "9702_2024ON_33_q01a_fig1-1",
+   "part": "(a)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2024ON_33_q01ciii_grid1",
+   "caption": null,
+   "page": 5,
+   "bbox": [
+    68.9,
+    63.0,
+    526.4,
+    747.3
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 3,
+     "bbox": [
+      30.0,
+      111.8,
+      570.0,
+      600.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "L =  …… cm",
+      "working_gap_pt": 43.2,
+      "height_pt": 488.7
+     }
+    }
+   ],
+   "text": "●\nSet up the circuit shown in Fig. 1.1.\n1.5V\nR\nV\nmetre rule\ntape\ntape\nF\nL\nwire\n●\nThe distance between the two crocodile clips is L. The reading on the voltmeter is V.\nAdjust the position of crocodile clip F so that L is approximately 45 cm.\n●\nClose the switch.\n●\nRecord the value of L and the voltmeter reading V.\nL =  .......................................................... cm\nV =  ............................................................ V\n●\nOpen the switch.\n[1]",
+   "marks": 1,
+   "path": "1(a)",
+   "mark_scheme": [
+    {
+     "label": "1(a)",
+     "text": "Final value of L in the range 44.0–46.0 cm\nand\nfinal value of V in range 0–2.0 V.",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        58.0,
+        76.6,
+        783.9199829101562,
+        124.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "● Set up the circuit shown in Fig. 1.1.",
+     "text": "● Set up the circuit shown in Fig. 1.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2024ON_33_q01a_fig1-1",
+     "caption": "Fig. 1.1 (not to scale)"
+    },
+    {
+     "type": "text",
+     "html": "● The distance between the two crocodile clips is L. The reading on the voltmeter is V.",
+     "text": "● The distance between the two crocodile clips is L. The reading on the voltmeter is V."
+    },
+    {
+     "type": "text",
+     "html": "Adjust the position of crocodile clip F so that L is approximately 45 cm.",
+     "text": "Adjust the position of crocodile clip F so that L is approximately 45 cm."
+    },
+    {
+     "type": "text",
+     "html": "● Close the switch.",
+     "text": "● Close the switch."
+    },
+    {
+     "type": "text",
+     "html": "● Record the value of L and the voltmeter reading V.",
+     "text": "● Record the value of L and the voltmeter reading V."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "L =",
+     "unit": "cm"
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "V =",
+     "unit": "V"
+    },
+    {
+     "type": "text",
+     "html": "● Open the switch.",
+     "text": "● Open the switch."
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      61.2,
+      570.0,
+      458.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 320.7,
+      "height_pt": 397.3
+     }
+    }
+   ],
+   "text": "Vary L in the range 15.0 cm G L G 95.0 cm by adjusting the position of F. For each position\nof F, measure L and V. Repeat until you have six sets of values of L and V.\nL and 1\nRecord your results in a table. Include values of 1\nV in your table.\n[8]",
+   "marks": 8,
+   "path": "1(b)",
+   "mark_scheme": [
+    {
+     "label": "1(b)",
+     "text": "Six sets of readings of L (different values) and V with the correct trend (as L increases, V increases) and without help from\nsupervisor scores 3 marks, five sets scores 2 marks, etc.\nRange: Uses L ⩽ 25.0 cm and L ⩾ 85.0 cm.\nColumn headings:\nEach column heading must contain a quantity and a unit.\n1\nThe presentation of quantity and unit must conform to accepted scientific convention, e.g.\nL\n/ cm\n–1\nConsistency: All raw values of L must be given to 0.1 cm.\n1\nSignificant figures: All values of\nmust be given to the same number of s.f. as (or one more than) the number of s.f. in raw\nV\nV values.\n1\nCalculation: Values of\nare correct.\nV",
+     "codes": [
+      "3",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        58.0,
+        126.4,
+        783.9199829101562,
+        370.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Vary L in the range 15.0 cm G L G 95.0 cm by adjusting the position of F. For each position of F, measure L and V. Repeat until you have six sets of values of L and V. Record your results in a table. Include values of \\(\\frac{1}{L}\\) and 1 in your table.",
+     "text": "Vary L in the range 15.0 cm G L G 95.0 cm by adjusting the position of F. For each position of F, measure L and V. Repeat until you have six sets of values of L and V. Record your results in a table. Include values of (1)/(L) and 1 in your table."
+    },
+    {
+     "type": "text",
+     "html": "V",
+     "text": "V"
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 320.7
+    },
+    {
+     "type": "marks",
+     "value": 8
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        30.0,
+        464.2,
+        570.0,
+        488.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": -3.1,
+        "height_pt": 24.3
+       }
+      }
+     ],
+     "text": "Plot a graph of 1\nV on the y-axis against 1\nL on the x-axis.\n[3]",
+     "marks": 3,
+     "path": "1(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "1(c)(i)",
+       "text": "Axes:\nAxes must be labelled with the required quantities.\nScales must be chosen so that the plotted points occupy at least half the graph grid in both the x and y directions.\nScale markings are no more than 2 cm (one large square) apart.\nSensible scales must be used, no awkward scales (e.g. 3:10 or fractions).\nPlotting of points:\nAll observations in the table must be plotted on the grid.\nDiameter of plotted points must be ⩽ half a small square.\nPoints must be plotted to an accuracy of half a small square in both x and y directions.\nQuality:\nTrend of points must be positive.\nAll points in the table must be plotted (at least 5) on the grid for this mark to be awarded.\n1\nIt must be possible to draw a straight line that is within ± 0.5 V\n(± 0.0005 mV ) on the\n–1\n–1\naxis (normally y-axis) of all\nV\nplotted points.",
+       "codes": [
+        "1",
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          58.0,
+          76.6,
+          783.9199829101562,
+          303.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of \\(\\frac{1}{V}\\) on the y-axis against 1 on the x-axis.",
+       "text": "Plot a graph of (1)/(V) on the y-axis against 1 on the x-axis."
+      },
+      {
+       "type": "text",
+       "html": "L",
+       "text": "L"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        30.0,
+        490.2,
+        570.0,
+        510.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 20.3
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit.\n[1]",
+     "marks": 1,
+     "path": "1(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "1(c)(ii)",
+       "text": "Line of best fit:\n‘Best fit’ is judged by the balance of all points on the grid (at least five points) about the candidate’s line.\nThere must be an even distribution of points either side of the line along the full length.\nLines must not be kinked or thicker than half a square.\nSome candidates may choose to identify an anomalous point. If they identify one point as anomalous (e.g. by circling or\nlabelling) then this point is to be disregarded when judging the line of best fit. There must be at least five points left after the\nanomalous point is disregarded.",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          58.0,
+          305.5,
+          783.9199829101562,
+          416.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit.",
+       "text": "Draw the straight line of best fit."
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        30.0,
+        516.2,
+        570.0,
+        757.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 2,
+        "answer_line": "gradient =  ……",
+        "working_gap_pt": 171.0,
+        "height_pt": 241.3
+       }
+      },
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        60.5,
+        570.0,
+        750.5
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 0,
+        "height_pt": 690.0
+       }
+      }
+     ],
+     "text": "Determine the gradient and y-intercept of this line.\ngradient =  ...............................................................\ny-intercept =  ...............................................................\n[2]",
+     "marks": 2,
+     "path": "1(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "1(c)(iii)",
+       "text": "Gradient:\nThe hypotenuse of the triangle used should be greater than half the length of the drawn line.\nBoth read-offs must be accurate to half a small square in both the x and y directions.\nMethod of calculation must be correct (not Δx / Δy).\nGradient sign on answer line consistent with graph drawn.\ny-intercept:\n1\nIntercept read directly from the graph, with read-off at\n= 0, accurate to half a small square in y direction.\nL\nor\nCorrect read-off from a point on the line substituted correctly into y = mx + c or an equivalent expression.\nRead-off accurate to half a small square in both x and y directions.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          76.6,
+          783.9199829101562,
+          241.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient and y-intercept of this line.",
+       "text": "Determine the gradient and y-intercept of this line."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "y-intercept ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "figure",
+       "id": "9702_2024ON_33_q01ciii_grid1",
+       "caption": null
+      }
+     ]
+    }
+   ],
+   "path": "1(c)"
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      314.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "J =  ……",
+      "working_gap_pt": 93.0,
+      "height_pt": 254.2
+     }
+    }
+   ],
+   "text": "It is suggested that the quantities V and L are related by the equation\n1\nV = J\nL + W\nwhere J and W are constants.\nUsing your answers in (c)(iii), determine the values of J and W.\nGive appropriate units.\nJ =  ...............................................................\nW =  ...............................................................\n[2]",
+   "marks": 2,
+   "path": "1(d)",
+   "mark_scheme": [
+    {
+     "label": "1(d)",
+     "text": "J = candidate’s gradient value and W = candidate’s y-intercept value.\nThe values must not be written as fractions, roots or given only to one significant figure.\nCorrect unit for J: V m or V\n–1\n–1\ncm\nand\ncorrect unit for W: V .\n–1",
+     "codes": [
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        58.0,
+        243.7,
+        783.9199829101562,
+        328.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "It is suggested that the quantities V and L <b>are</b> related by the equation",
+     "text": "It is suggested that the quantities V and L are related by the equation"
+    },
+    {
+     "type": "text",
+     "html": "\\(\\frac{1}{V}\\) = J + W L",
+     "text": "(1)/(V) = J + W L"
+    },
+    {
+     "type": "text",
+     "html": "where J and W <b>are</b> constants.",
+     "text": "where J and W are constants."
+    },
+    {
+     "type": "text",
+     "html": "Using your answers in (c)(iii), determine the values of J and W. Give appropriate units.",
+     "text": "Using your answers in (c)(iii), determine the values of J and W. Give appropriate units."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "J ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "W ="
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "e",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        319.9,
+        570.0,
+        423.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "d =  …… [2]",
+        "working_gap_pt": 71.7,
+        "height_pt": 103.1
+       }
+      }
+     ],
+     "text": "Use a micrometer to measure the diameter d of the wire.\nd =  ......................................................... [2]",
+     "marks": 2,
+     "path": "1(e)(i)",
+     "mark_scheme": [
+      {
+       "label": "1(e)(i)",
+       "text": "Value of d in the range 0.200–0.300 mm with unit\nand\nall raw values given to either 0.01 mm or all to 0.001 mm.\nRepeat values of d.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          330.5,
+          783.9199829101562,
+          402.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Use a micrometer to measure the diameter d of the wire.",
+       "text": "Use a micrometer to measure the diameter d of the wire."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "d ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        428.6,
+        570.0,
+        709.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "ρ =  …… Ω m [1]",
+        "working_gap_pt": 132.0,
+        "height_pt": 280.4
+       }
+      }
+     ],
+     "text": "Theory suggests that\nJ = πd 2WR\n4ρ\nwhere R is 33 Ω and ρ is the resistivity of the metal of the wire.\nUsing your answers in (d) and (e)(i), determine a value for ρ.\nρ =  .................................................. Ω m [1]\n[Total: 20]",
+     "marks": 1,
+     "path": "1(e)(ii)",
+     "mark_scheme": [
+      {
+       "label": "1(e)(ii)",
+       "text": "ρ correctly calculated from J and W:\nπd RW\n2\nρ =\n4J\nFinal answer with correct power of ten for ρ.",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          404.7,
+          783.9199829101562,
+          473.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Theory suggests that",
+       "text": "Theory suggests that"
+      },
+      {
+       "type": "text",
+       "html": "\\(\\frac{πd^{2}\\text{WR}}{4ρ}\\) J =",
+       "text": "(πd2WR)/(4ρ) J ="
+      },
+      {
+       "type": "text",
+       "html": "where R is 33 Ω and ρ is the resistivity of the metal of the wire.",
+       "text": "where R is 33 Ω and ρ is the resistivity of the metal of the wire."
+      },
+      {
+       "type": "text",
+       "html": "Using your answers in (d) and (e)(i), determine a value for ρ.",
+       "text": "Using your answers in (d) and (e)(i), determine a value for ρ."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "ρ =",
+       "unit": "Ω m"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "1(e)"
+  }
+ ],
+ "total_marks": 20,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2024,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 3,
+ "variant": 3,
+ "paper_code": "9702/33",
+ "paper_type": "advanced_practical_skills",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "In this experiment, you will determine the resistivity of a metal.",
+   "text": "In this experiment, you will determine the resistivity of a metal."
+  }
+ ]
+}

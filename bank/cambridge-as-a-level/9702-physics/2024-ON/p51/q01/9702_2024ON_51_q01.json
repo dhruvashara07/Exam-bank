@@ -1,0 +1,265 @@
+{
+ "id": "9702_2024ON_51_q01",
+ "number": 1,
+ "segments": [
+  {
+   "page": 2,
+   "bbox": [
+    30.0,
+    59.8,
+    570.0,
+    635.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 21.9,
+    "height_pt": 575.2
+   }
+  },
+  {
+   "page": 3,
+   "bbox": [
+    30.0,
+    60.5,
+    570.0,
+    779.5
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "lines",
+    "dotted_lines": 14,
+    "answer_line": null,
+    "working_gap_pt": 353.0,
+    "height_pt": 719.0
+   }
+  },
+  {
+   "page": 4,
+   "bbox": [
+    30.0,
+    80.5,
+    570.0,
+    769.0
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "lines",
+    "dotted_lines": 27,
+    "answer_line": null,
+    "working_gap_pt": 15.0,
+    "height_pt": 688.5
+   }
+  }
+ ],
+ "text": "1\nA thin cylindrical bar magnet of length L and cross-sectional area A is attached to a block.\nAn identical magnet is attached to a trolley, as shown in Fig. 1.1.\ns\nD\nL\nN\nN\nbench\nP\nblock\nmagnets\ntrolley\nThe trolley is held so that the separation of the N poles of the two magnets is s.\nPoint P is a distance D from the N pole of the magnet on the stationary trolley.\nThe trolley is released. The speed v of the trolley at point P is determined using one light gate.\nIt is suggested that v is related to s by the relationship\n2\n2\n22\nmv\nKABL\n=\n-\nQ\n2\nD\n4\ns\nwhere B is the magnetic flux density at the N pole of one of the magnets, m is the mass of the\ntrolley, and K and Q are constants.\nPlan a laboratory experiment to test the relationship between v and s.\nDraw a diagram showing the arrangement of your equipment.\nExplain how the results could be used to determine values for K and Q.\nIn your plan you should include:\n●\nthe procedure to be followed\n●\nthe measurements to be taken\n●\nthe control of variables\n●\nthe analysis of the data\n●\nany safety precautions to be taken.\nDiagram\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n.......................................................................................................................................................... [15]",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 1.1",
+   "page": 2,
+   "bbox": [
+    96.0,
+    103.5,
+    491.0,
+    236.5
+   ],
+   "id": "9702_2024ON_51_q01_fig1-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "type": "structured",
+ "mark_scheme": [
+  {
+   "label": "1",
+   "text": "Defining the problem\ns is the independent variable and v is the dependent variable or vary s and measure v\nkeep D constant\nMethods of data collection\nlabelled diagram of workable experiment including:\n•\nlight gate positioned at P\n•\nlight gate connected to timer / data logger\n•\nlabels for light gate and P and data logger / timer and at least one other label from block, magnet(s), trolley, s and D\nmeasure D with a rule(r) and measure L with a rule(r) or calipers\ndescription to determine v at P, e.g. (measure length of) card to interrupt beam\nmethod to measure s, e.g. use calipers",
+   "codes": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      58.0,
+      76.6,
+      783.9199829101562,
+      310.1
+     ]
+    }
+   ]
+  },
+  {
+   "label": "1",
+   "text": "Method of Analysis\n1\n1\nplot a graph of v against\n2\nor equivalent (e.g.\nagainst v )\n2\n4\n4\ns\ns\nDo not accept logarithms.\nm×gradient\nK =\n2 2 2\n2DA B L\n1\nm\n(or\nfor\nagainst v )\n2\nK =\n2 2 2\n4\n2DA B L ×gradient\ns\nm×y-intercept\nQ = −\n2D\nm×y-intercept\n1\n(or Q =KA B L ×y-intercept or Q =\n2 2 2\nfor\nagainst v )\n2\n2D×gradient\n4\ns",
+   "codes": [
+    "1",
+    "1",
+    "1"
+   ],
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      58.0,
+      76.6,
+      783.9199829101562,
+      330.6
+     ]
+    }
+   ]
+  },
+  {
+   "label": "1",
+   "text": "Additional detail including safety considerations\nD1\nmethod to stop the trolley (after passing point P), e.g. labelled block / buffer / cushion drawn after P\nor\nplace a block / buffer / cushion after P to stop the trolley\nD2\nkeep L, A, m and B constant\n2\nπd\nD3\nuse micrometer / calipers to measure diameter (d) of the magnet and A =\n4\nD4\nmethod to secure block to bench, e.g. clamp block to bench or (heavy) mass on top of block\nor\nmethod to secure magnets, e.g. use glue to stick magnets to trolley / block\nD5\nmethod to increase the accuracy of measuring s or D, e.g. use a marker to left of the trolley\nD6\nmeasure B using a (calibrated) Hall probe and adjust / rotate probe until maximum value\nor\nmeasure B using Hall probe first in one direction, then in the opposite direction and average\nD7\nuse a (top-pan) balance to measure m\nD8\nuse of strong magnets to increase v\nD9\nrepeat measurements of v for each value of s and average v\n2DQ\n\nD10 relationship valid if a straight line is produced (passing through\n)\n−\n\n\n\nm\n\nDo not accept line passing through the origin.",
+   "codes": [
+    "6"
+   ],
+   "segments": [
+    {
+     "page": 7,
+     "bbox": [
+      58.0,
+      76.6,
+      783.9199829101562,
+      463.6
+     ]
+    }
+   ]
+  }
+ ],
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2024,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 5,
+ "variant": 1,
+ "paper_code": "9702/51",
+ "paper_type": "planning_analysis_evaluation",
+ "total_marks": 15,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A thin cylindrical bar magnet of length L and cross-sectional <b>area</b> A is attached to a block. An identical magnet is attached to a trolley, as shown in Fig. 1.1.",
+   "text": "A thin cylindrical bar magnet of length L and cross-sectional area A is attached to a block. An identical magnet is attached to a trolley, as shown in Fig. 1.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2024ON_51_q01_fig1-1",
+   "caption": "Fig. 1.1"
+  },
+  {
+   "type": "text",
+   "html": "The trolley is held so that the separation of the N poles of the two magnets is s.",
+   "text": "The trolley is held so that the separation of the N poles of the two magnets is s."
+  },
+  {
+   "type": "text",
+   "html": "Point P is a distance D from the N pole of the magnet on the stationary trolley.",
+   "text": "Point P is a distance D from the N pole of the magnet on the stationary trolley."
+  },
+  {
+   "type": "text",
+   "html": "The trolley is released. The speed v of the trolley at point P is determined using one light gate.",
+   "text": "The trolley is released. The speed v of the trolley at point P is determined using one light gate."
+  },
+  {
+   "type": "text",
+   "html": "It is suggested that v is related to s by the relationship",
+   "text": "It is suggested that v is related to s by the relationship"
+  },
+  {
+   "type": "text",
+   "html": "\\(\\frac{\\text{mv}^{2}}{2D}\\) = \\(\\frac{\\text{KA}^{2}B^{2}L^{2}}{s^{4}}\\) - Q",
+   "text": "(mv2)/(2D) = (KA2B2L2)/(s4) - Q"
+  },
+  {
+   "type": "text",
+   "html": "where B is the magnetic flux density at the N pole of one of the magnets, m is the mass of the trolley, and K and Q are constants.",
+   "text": "where B is the magnetic flux density at the N pole of one of the magnets, m is the mass of the trolley, and K and Q are constants."
+  },
+  {
+   "type": "text",
+   "html": "Plan a laboratory experiment to test the relationship between v and s.",
+   "text": "Plan a laboratory experiment to test the relationship between v and s."
+  },
+  {
+   "type": "text",
+   "html": "Draw a diagram showing the arrangement of your equipment.",
+   "text": "Draw a diagram showing the arrangement of your equipment."
+  },
+  {
+   "type": "text",
+   "html": "Explain how the results could be used to determine values for K and Q.",
+   "text": "Explain how the results could be used to determine values for K and Q."
+  },
+  {
+   "type": "text",
+   "html": "In your plan you should include:",
+   "text": "In your plan you should include:"
+  },
+  {
+   "type": "text",
+   "html": "● the procedure to be followed",
+   "text": "● the procedure to be followed"
+  },
+  {
+   "type": "text",
+   "html": "● the measurements to be taken",
+   "text": "● the measurements to be taken"
+  },
+  {
+   "type": "text",
+   "html": "● the control of variables",
+   "text": "● the control of variables"
+  },
+  {
+   "type": "text",
+   "html": "● the analysis of the data",
+   "text": "● the analysis of the data"
+  },
+  {
+   "type": "text",
+   "html": "● any safety precautions to be taken.",
+   "text": "● any safety precautions to be taken."
+  },
+  {
+   "type": "text",
+   "html": "Diagram",
+   "text": "Diagram"
+  },
+  {
+   "type": "answer",
+   "kind": "lines",
+   "lines": 14
+  },
+  {
+   "type": "answer",
+   "kind": "lines",
+   "lines": 27
+  },
+  {
+   "type": "marks",
+   "value": 15
+  }
+ ]
+}

@@ -1,0 +1,754 @@
+{
+ "id": "9702_2024ON_51_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    59.8,
+    570.0,
+    451.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 51.5,
+    "height_pt": 391.2
+   }
+  }
+ ],
+ "text": "2\nA student investigates an electrical circuit. A power supply of electromotive force (e.m.f.) Es and\nnegligible internal resistance is connected in series to three resistors, each of resistance Z.\nA cell, an ammeter and a resistor of resistance R are connected in parallel across one of these\nresistors, as shown in Fig. 2.1.\nEs\n+\n–\nZ\nZ\nZ\nA\nR\nThe current I is measured by the ammeter for different values of R.\nIt is suggested that I and R are related by the equation\n3E – Es = I(3R + 2Z)\nwhere E is the e.m.f. of the cell.",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 5,
+   "bbox": [
+    180.0,
+    142.0,
+    417.0,
+    347.5
+   ],
+   "id": "9702_2024ON_51_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Table 2.1",
+   "page": 6,
+   "bbox": [
+    92.5,
+    88.0,
+    470.0,
+    426.5
+   ],
+   "id": "9702_2024ON_51_q02b_table2-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2024ON_51_q02ciii_grid1",
+   "caption": null,
+   "page": 7,
+   "bbox": [
+    59.2,
+    67.1,
+    536.9,
+    727.7
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      454.6,
+      570.0,
+      765.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "gradient =  ……",
+      "working_gap_pt": 210.0,
+      "height_pt": 310.9
+     }
+    }
+   ],
+   "text": "A graph is plotted of 1\nI on the y-axis against R on the x-axis.\nDetermine expressions for the gradient and y-intercept.\ngradient =  ...............................................................\ny-intercept =  ...............................................................\n[1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "3\ngradient =\n3E −E\ns\n2Z\ny-intercept =\n3E −E\ns",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        76.6,
+        783.9199829101562,
+        154.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "\\(\\frac{1}{I}\\)",
+     "text": "(1)/(I)"
+    },
+    {
+     "type": "text",
+     "html": "A graph is plotted of on the y-axis against R on the x-axis.",
+     "text": "A graph is plotted of on the y-axis against R on the x-axis."
+    },
+    {
+     "type": "text",
+     "html": "Determine expressions for the gradient and y-intercept.",
+     "text": "Determine expressions for the gradient and y-intercept."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "gradient ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "y-intercept ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      60.2,
+      570.0,
+      427.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 25.0,
+      "height_pt": 367.3
+     }
+    }
+   ],
+   "text": "Values of R and I are given in Table 2.1.\n1\nR / kΩ\nI / μA\nI / A–1\n1.50\n194 ± 2\n1.75\n180 ± 2\n1.92\n172 ± 2\n2.22\n160 ± 2\n2.48\n150 ± 2\n2.72\n144 ± 2\nCalculate and record values of 1\nI / A–1 in Table 2.1.\nInclude the absolute uncertainties in 1\nI .\n[2]",
+   "marks": 2,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "1\n−1\nI\n/ A\n5150 or 5155\n5560 or 5556\n5810 or 5814\n6250\n6670 or 6667\n6940 or 6944\nValues correct as shown above.\n1\nfrom ±50 or ±60 to ±90 or ±100.\nUncertainties in\nI",
+     "codes": [
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        158.0,
+        783.9199829101562,
+        408.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Values of R and I are given in Table 2.1.",
+     "text": "Values of R and I are given in Table 2.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2024ON_51_q02b_table2-1",
+     "caption": "Table 2.1"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        429.5,
+        570.0,
+        454.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": -2.0,
+        "height_pt": 25.0
+       }
+      }
+     ],
+     "text": "Plot a graph of 1\nI / A–1 against R / kΩ. Include error bars for 1\nI .\n[2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "Six points from (b) plotted correctly.\nMust be within half a small square. Diameter of points must be less than half a small square.\n1\nError bars in\nplotted correctly.\nI\nAll error bars to be plotted. Total length of bar must be accurate to less than half a small square and symmetrical.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          410.3,
+          783.9199829101562,
+          498.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of \\(\\frac{1}{I}\\) / A<sup>–1</sup> against R / kΩ. Include error bars for 1.",
+       "text": "Plot a graph of (1)/(I) / A–1 against R / kΩ. Include error bars for 1."
+      },
+      {
+       "type": "text",
+       "html": "I",
+       "text": "I"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        455.5,
+        570.0,
+        489.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 33.5
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label\nboth lines.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "Straight line of best fit drawn.\nDo not accept line from top point to bottom point.\nPoints must be balanced.\nLine must pass between (1.63, 5400) and (1.67, 5400) and between (2.58, 6800) and (2.62, 6800).\nWorst acceptable line drawn (steepest or shallowest possible line that passes through all the error bars).\nAll error bars must be plotted.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          76.6,
+          783.9199829101562,
+          173.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label both lines.",
+       "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label both lines."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        494.5,
+        570.0,
+        710.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient =  …… [2]",
+        "working_gap_pt": 171.0,
+        "height_pt": 215.5
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        66.0,
+        570.0,
+        728.5
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 45.7,
+        "height_pt": 662.5
+       }
+      }
+     ],
+     "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your\nanswer.\ngradient =  ......................................................... [2]\n7200\n7000\n1\nI/A–1\n6800\n6600\n6400\n6200\n6000\n5800\n5600\n5400\n5200\n5000\n1.40\n1.60\n1.80\n2.00\n2.20\n2.40\n2.60\n2.80\nR/kΩ",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iii)",
+       "text": "Gradient determined with clear substitution of data points into Δy / Δx.\nDistance between data points must be greater than half the length of the drawn line.\nGradient determined of worst acceptable line with clear substitution of data points into Δy / Δx.\nuncertainty = (gradient of line of best fit – gradient of worst acceptable line)\nor\nuncertainty = ½ (steepest worst line gradient – shallowest worst line gradient)",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          176.1,
+          783.9199829101562,
+          287.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "figure",
+       "id": "9702_2024ON_51_q02ciii_grid1",
+       "caption": null
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 45.7
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        59.8,
+        570.0,
+        210.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "y-intercept =  …… [2]",
+        "working_gap_pt": 106.0,
+        "height_pt": 150.2
+       }
+      }
+     ],
+     "text": "Determine the y-intercept of the line of best fit. Include the absolute uncertainty in your\nanswer.\ny-intercept =  ......................................................... [2]",
+     "marks": 2,
+     "path": "2(c)(iv)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iv)",
+       "text": "y-intercept determined by substitution of correct point with consistent power of ten in m and x into y = mx + c.\ny-intercept of worst acceptable line determined by substitution into y = mx + c.\nuncertainty = y-intercept of line of best fit – y-intercept of worst acceptable line\nor\nuncertainty = ½ (steepest worst line y-intercept – shallowest worst line y-intercept)\nDo not accept ECF from false origin method.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          289.9,
+          783.9199829101562,
+          412.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the y-intercept of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the y-intercept of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "y-intercept ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "2(c)"
+  },
+  {
+   "label": "d",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        215.8,
+        570.0,
+        431.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 2,
+        "answer_line": "E =  ……",
+        "working_gap_pt": 102.7,
+        "height_pt": 215.2
+       }
+      }
+     ],
+     "text": "Using your answers to (a), (c)(iii) and (c)(iv), determine the values of E and Z. Include\nappropriate units.\nData: Es = (2.20 ± 0.05) V\nE =  ...............................................................\nZ =  ...............................................................\n[2]",
+     "marks": 2,
+     "path": "2(d)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(d)(i)",
+       "text": "E determined using gradient\nand\nE and Z given to 2 or 3 or 4 significant figures.\n1\n\n3+gradient×E\n3\n1\nE\nE =\n+E\n=\n=\n+\ns\ns\n\ns\n3×gradient\n3 gradient\ngradient\n3\n\n\n1\nE =\n+0.733\ngradient\nZ determined using y-intercept\nand\nE and Z given with SI units with correct powers of ten.\n(3E −E )×y-intercept\n3×y-intercept\nZ =\ns\nor\nZ =\n2\n2×gradient\nUnit of E: V\nUnit of Z: Ω",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          76.6,
+          783.9199829101562,
+          350.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Using your answers to (a), (c)(iii) and (c)(iv), determine the values of E and Z. Include",
+       "text": "Using your answers to (a), (c)(iii) and (c)(iv), determine the values of E and Z. Include"
+      },
+      {
+       "type": "text",
+       "html": "appropriate units.",
+       "text": "appropriate units."
+      },
+      {
+       "type": "text",
+       "html": "Data: E<sub>s</sub> = (2.20 ± 0.05) V",
+       "text": "Data: Es = (2.20 ± 0.05) V"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "E ="
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "Z ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        436.8,
+        570.0,
+        587.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "absolute uncertainty in E =  …… [1]",
+        "working_gap_pt": 119.0,
+        "height_pt": 150.2
+       }
+      }
+     ],
+     "text": "Determine the absolute uncertainty in E.\nabsolute uncertainty in E =  ......................................................... [1]",
+     "marks": 1,
+     "path": "2(d)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(d)(ii)",
+       "text": "Absolute uncertainty in E with method shown.\n Δgradient\n\n1\n0.05\nuncertainty=\n×\n+\n\n\ngradient\ngradient\n3\n\n\nor\ncorrect substitution for max/min methods.",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          352.6,
+          783.9199829101562,
+          461.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the absolute uncertainty in E.",
+       "text": "Determine the absolute uncertainty in E."
+      },
+      {
+       "type": "text",
+       "html": "absolute uncertainty in E = ……",
+       "text": "absolute uncertainty in E = ……"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "2(d)"
+  },
+  {
+   "label": "e",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      592.8,
+      570.0,
+      755.7
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "R =  …… Ω [1]",
+      "working_gap_pt": 106.0,
+      "height_pt": 162.9
+     }
+    }
+   ],
+   "text": "The experiment is repeated. Determine the resistance R that gives a value of I of 250 μA.\nR =  ...................................................... Ω [1]\n[Total: 15]",
+   "marks": 1,
+   "path": "2(e)",
+   "mark_scheme": [
+    {
+     "label": "2(e)",
+     "text": "Value of R determined to a minimum of two significant figures from (c)(iii) and (c)(iv) or (d)(i) with correct substitution and\ncorrect use of power of ten.\n1\n−y-intercept\n−6\n250 ×10\nR =\ngradient\nor\n1\n2Z\nR =\n−\n−6\ngradient×250×10\n3\nor\n3E −2.2\n2Z\nR =\n−\n−6\n3×250 ×10\n3",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        58.0,
+        76.6,
+        783.9199829101562,
+        300.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The experiment is repeated. Determine the resistance R that gives a value of I of 250 μA.",
+     "text": "The experiment is repeated. Determine the resistance R that gives a value of I of 250 μA."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "R =",
+     "unit": "Ω"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  }
+ ],
+ "total_marks": 15,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2024,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 5,
+ "variant": 1,
+ "paper_code": "9702/51",
+ "paper_type": "planning_analysis_evaluation",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student investigates an electrical circuit. A power supply of electromotive force (e.m.f.) E<sub>s</sub> and negligible internal resistance is connected in series to three resistors, each of resistance Z.",
+   "text": "A student investigates an electrical circuit. A power supply of electromotive force (e.m.f.) Es and negligible internal resistance is connected in series to three resistors, each of resistance Z."
+  },
+  {
+   "type": "text",
+   "html": "A cell, an ammeter and a resistor of resistance R <b>are</b> connected in parallel across one of these resistors, as shown in Fig. 2.1.",
+   "text": "A cell, an ammeter and a resistor of resistance R are connected in parallel across one of these resistors, as shown in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2024ON_51_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "The current I is measured by the ammeter for different values of R.",
+   "text": "The current I is measured by the ammeter for different values of R."
+  },
+  {
+   "type": "text",
+   "html": "It is suggested that I and R are related by the equation",
+   "text": "It is suggested that I and R are related by the equation"
+  },
+  {
+   "type": "text",
+   "html": "3E – E<sub>s</sub> = I(3R + 2Z)",
+   "text": "3E – Es = I(3R + 2Z)"
+  },
+  {
+   "type": "text",
+   "html": "where E is the e.m.f. of the cell.",
+   "text": "where E is the e.m.f. of the cell."
+  }
+ ]
+}

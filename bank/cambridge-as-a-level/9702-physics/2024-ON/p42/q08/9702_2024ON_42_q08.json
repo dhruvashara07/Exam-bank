@@ -1,0 +1,424 @@
+{
+ "id": "9702_2024ON_42_q08",
+ "number": 8,
+ "segments": [],
+ "text": "",
+ "marks": 9,
+ "figures": [
+  {
+   "id": "9702_2024ON_42_q08bii_grid1",
+   "caption": null,
+   "page": 18,
+   "bbox": [
+    158.2,
+    372.5,
+    437.1,
+    643.7
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(b)(ii)"
+  },
+  {
+   "caption": "Fig. 8.1",
+   "page": 18,
+   "bbox": [
+    157.0,
+    372.5,
+    437.5,
+    645.0
+   ],
+   "id": "9702_2024ON_42_q08bii_fig8-1",
+   "part": "(b)(ii)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 18,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      132.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 15.0,
+      "height_pt": 72.2
+     }
+    }
+   ],
+   "text": "8\n(a) State what is meant by the frequency of an alternating current.\n...................................................................................................................................................\n............................................................................................................................................. [1]",
+   "marks": 1,
+   "path": "8(a)",
+   "mark_scheme": [
+    {
+     "label": "8(a)",
+     "text": "number of cycles per unit time",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        58.0,
+        76.6,
+        783.9199829101562,
+        98.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "State what is meant by the frequency of an alternating current.",
+     "text": "State what is meant by the frequency of an alternating current."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 18,
+     "bbox": [
+      30.0,
+      137.8,
+      570.0,
+      207.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 15.0,
+      "height_pt": 69.7
+     }
+    }
+   ],
+   "text": "An alternating current I in a resistor of resistance 680 Ω varies with time t according to\nI = 3.5 sin (40πt)\nwhere I is in A and t is in s.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 18,
+       "bbox": [
+        30.0,
+        215.8,
+        570.0,
+        340.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 93.0,
+        "height_pt": 124.2
+       }
+      }
+     ],
+     "text": "Show that the period of the alternating current is 50 ms.\n[1]",
+     "marks": 1,
+     "path": "8(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "8(b)(i)",
+       "text": "period = 2π / 40π = 0.050 s = 50 ms",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          101.0,
+          783.9199829101562,
+          124.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Show that the period of the alternating current is 50 ms.",
+       "text": "Show that the period of the alternating current is 50 ms."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 93.0
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 18,
+       "bbox": [
+        30.0,
+        345.9,
+        570.0,
+        660.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 45.7,
+        "height_pt": 314.1
+       }
+      }
+     ],
+     "text": "On Fig. 8.1, sketch the variation of I with t between t = 0 and t = 100 ms.\n4\nI/A\n2\n0\n0\n25\n50\n75\n100\nt/ms\n–2\n–4\n[3]",
+     "marks": 3,
+     "path": "8(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "8(b)(ii)",
+       "text": "sinusoidal curve, starting at (0, 0) and initially increasing from there\nperiodic line showing 2 cycles with period 50 ms from t = 0 to t = 100 ms\nall peaks shown at I = +3.5 A and all troughs shown at I = –3.5 A",
+       "codes": [
+        "B1",
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          126.3,
+          783.9199829101562,
+          198.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "On Fig. 8.1, sketch the variation of I with t between t = 0 and t = 100 ms.",
+       "text": "On Fig. 8.1, sketch the variation of I with t between t = 0 and t = 100 ms."
+      },
+      {
+       "type": "figure",
+       "id": "9702_2024ON_42_q08bii_grid1",
+       "caption": null
+      },
+      {
+       "type": "figure",
+       "id": "9702_2024ON_42_q08bii_fig8-1",
+       "caption": "Fig. 8.1"
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 45.7
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 19,
+       "bbox": [
+        30.0,
+        59.8,
+        570.0,
+        158.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "r.m.s. current =  …… A [1]",
+        "working_gap_pt": 67.0,
+        "height_pt": 98.2
+       }
+      }
+     ],
+     "text": "Determine the root‑mean‑square (r.m.s.) current in the resistor.\nr.m.s. current =  ....................................................... A [1]",
+     "marks": 1,
+     "path": "8(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "8(b)(iii)",
+       "text": "I\n= 3.5 / √2\nr.m.s\n= 2.5 A",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          200.4,
+          783.9199829101562,
+          248.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the root‑mean‑square (r.m.s.) current in the resistor.",
+       "text": "Determine the root‑mean‑square (r.m.s.) current in the resistor."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "r.m.s. current =",
+       "unit": "A"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "8(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "An alternating current I in a resistor of resistance 680 Ω varies with time t according to",
+     "text": "An alternating current I in a resistor of resistance 680 Ω varies with time t according to"
+    },
+    {
+     "type": "text",
+     "html": "I = 3.5 sin (40πt)",
+     "text": "I = 3.5 sin (40πt)"
+    },
+    {
+     "type": "text",
+     "html": "where I is in A and t is in s.",
+     "text": "where I is in A and t is in s."
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 19,
+     "bbox": [
+      30.0,
+      163.8,
+      570.0,
+      444.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 210.0,
+      "height_pt": 280.2
+     }
+    }
+   ],
+   "text": "Use data from (b), including your answer in (b)(iii), to show by calculation that the mean\npower in the 680 Ω resistor is half of the peak power.\n[3]\n[Total: 9]",
+   "marks": 3,
+   "path": "8(c)",
+   "mark_scheme": [
+    {
+     "label": "8(c)",
+     "text": "P = I R\n2\npeak power = 3.5 × 680 (= 8330 W)\n2\nor\nmean power = 2.47 × 680 (= 4170 W)\n2\npeak and mean powers both calculated correctly, with supporting working, and compared leading to conclusion that mean\npower is half the peak power",
+     "codes": [
+      "C1",
+      "M1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        58.0,
+        250.9,
+        783.9199829101562,
+        362.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Use data from (b), including your answer in (b)(iii), to show by calculation that the mean power in the 680 Ω resistor is half of the peak power.",
+     "text": "Use data from (b), including your answer in (b)(iii), to show by calculation that the mean power in the 680 Ω resistor is half of the peak power."
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 210.0
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "total_marks": 9,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2024,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}
