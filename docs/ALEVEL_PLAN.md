@@ -2,7 +2,8 @@
 
 Status (2026-12-09): analysis done (3b), refactor + shared rules (4, freeze proven), decisions D1-D4 (7). Pilot A0 built:
 58/58 exact totals after pass 2 (runs 48260611344, 48264254644), fixes ERROR_PATTERNS 461-467 / 472-473, known 468-471 / 474;
-round 64 closed (10 wrong -> fixes 475-479), 56 of 58 approved (2005-ON 03 and 2009-ON 31 wait: 478 / 480). Next: A1.
+round 64 closed (10 wrong -> fixes 475-479), 56 of 58 approved. 2026-12-09 (chat 2): 2005-ON 03 / 2009-ON 31 fixed (481, old
+practical-test MS reader for all 2002-2006 papers 3 / 5); A1 built (95/95 exact, fixes 482-485, known 486), round 65 open.
 
 ## 1. What was uploaded (count from the branch, 2026-12-08)
 - 725 qp, 710 ms, 101 ci + 112 ir (practical instructions: never processed), 52 er, 50 gt, 1 in.

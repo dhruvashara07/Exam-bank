@@ -948,3 +948,14 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   tick table, planning MS cells. All fixed as 9702-gated classes (475-479, 476b), three GitHub rebuilds, freeze proven each
   time (old vs new local builds 0 diffs, golden 0). 56 / 58 A0 papers approved. Lesson: the cleaned PDF (clean.py) drops the
   examiner rule and words - detect page furniture on the cleaned copy, not on the raw PDF.
+
+## 2026-12-09 - 9702 pipeline chat 2 (Task 1 + batch A1, shared account)
+- Dhruv: fix the 2 unapproved pilot papers as classes (2009-ON 31 part marks 19/20; 2005-ON 03 old practical MS not shown, check
+  all 2002-2006 papers 3 / 5), then A1 with the full cycle; show the 2 papers and each round-64 fix once in A1's round.
+- Done: 481 (mark at a long line end; one reader for the 2002-2006 practical-test MS - layouts differ by session: 'Part (b) (ii)'
+  only in 2005-ON / 2006-ON 03; 16 text MS give 25 / 30 except 2003-MJ 05 (print starts mid-part); mid-sentence 'total' kept).
+  A1: 95/95 exact; my own 477 (graph grids, round 64) also cut every captioned printed graph as an extra 'grid' (also in approved
+  A0) -> 482; same-line label cuts (484); planning D-rows on the next page (485); MCQ option crops known (486, 4 papers held).
+- Slow: 482 needed 3 rebuilds - the Action's find_figures result differed from the local build; fixed by reading the caption
+  from the page. Tried option-crop clamps (483) without effect, reverted after ~20 min. Round 65 published (26 items).
+

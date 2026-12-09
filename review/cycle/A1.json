@@ -26,7 +26,12 @@
   ],
   "claude1": [],
   "claude2": [],
-  "review": [],
+  "review": [
+   {
+    "start": "2026-12-09T14:45:13+00:00",
+    "end": null
+   }
+  ],
   "fix": []
  },
  "github_runs": [
@@ -38,9 +43,23 @@
    "start": "2026-12-09T13:20:43Z",
    "end": "2026-12-09T13:20:48Z",
    "minutes": 0.1
+  },
+  {
+   "id": 48325931416,
+   "name": "Question bank",
+   "branch": "main",
+   "conclusion": "success",
+   "start": "2026-12-09T14:36:36Z",
+   "end": "2026-12-09T14:40:20Z",
+   "minutes": 3.7
   }
  ],
- "counts": {},
+ "counts": {
+  "papers": 95,
+  "questions": 1054,
+  "reasons": 270,
+  "round_items": 26
+ },
  "errors": [
   {
    "pattern": "482",
@@ -112,6 +131,22 @@
   {
    "at": "2026-12-09T13:52:21+00:00",
    "task": "error A1 --pattern"
+  },
+  {
+   "at": "2026-12-09T14:40:48+00:00",
+   "task": "gh A1 48325931416"
+  },
+  {
+   "at": "2026-12-09T14:40:54+00:00",
+   "task": "claude_check on 95 papers"
+  },
+  {
+   "at": "2026-12-09T14:45:13+00:00",
+   "task": "count A1 papers=95"
+  },
+  {
+   "at": "2026-12-09T14:45:13+00:00",
+   "task": "phase A1 review"
   }
  ]
 }

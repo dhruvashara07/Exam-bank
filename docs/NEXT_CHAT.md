@@ -11,15 +11,10 @@ messages short.
 # Pipeline track: AS & A Level Physics 9702 (its own chat)
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: you are
 the PIPELINE track; read docs/ALEVEL_PLAN.md first (sections 3b-7), PROGRESS 'PIPELINE NEXT'. Section 5 (usage budget) applies.
-Task 1 (first): fix the 2 pilot papers not approved, as classes, then approve them:
- - 9702 2009-ON 31: q1 part marks add up to 19 of 20 (the MS reader loses one '[1]' of 1(d)(ii); ERROR_PATTERNS 478).
- - 9702 2005-ON 03: old practical-test MS ('Part (b) (ii) ... [2]' text, no table) gives no MS rows for the parts, so the
-   MS is not shown (ERROR_PATTERNS 480). Check the other 2002-2006 papers 3 / 5 have the same layout and fix for all.
-Task 2: batch A1 of 9702 (2024-FM .. 2026-FM, ALEVEL_PLAN 5) with the full cycle (two passes, Claude check, review round,
-fix, approve). In A1's round show the 2 fixed papers and each round-64 fix once (no dotted leaders, examiner column cut,
-graph grids as figures, practical part marks, 2026 MS cells / tick table).
-Everything 9702-gated; 0625 / 0607 / 0620 must not move (golden 0). Ask me with options only for real decisions.
-Keep messages short.
+Task: round 65 (9702 A1) is answered: read it (db_list feedback_r65 on the shared review page 8YDJDKJCXfURh5QFLnpTw8), fix the
+wrong items as classes (9702-gated, golden 0), rebuild once, approve A1 except the 4 MCQ papers held for 486 (fix 486 if it
+fits ~30 min, else keep them held), approve 2005-ON 03 / 05 and 2009-ON 31, re-approve 2026-MJ 34 35 51 52 54. Then batch A2
+(2021-2023, ALEVEL_PLAN 5) with the full cycle. Ask me with options only for real decisions. Keep messages short.
 
 # Prompt for the next chat
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: git pull,

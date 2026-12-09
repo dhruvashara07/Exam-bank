@@ -230,3 +230,8 @@ MATHS_PLAN.md if the plan changed; docs/NEXT_CHAT.md prompt; `pipeline/push.sh`;
 - Checker noise is large for 9702 (codes in a Marks column, 4-column 2026 MS): ms_sweep / ms_marksum / ms_align are
   9702-aware since A0; read classes, not items.
 - Review-round notes: never put ';' inside a --recheck note (it splits the note).
+- (A1) A detection that depends on find_figures / segment lines can come out differently on the Action than locally:
+  read what a rule needs (captions) from the page itself. After a NEW figure kind (graph_grid), count it against the other
+  figures of the question (overlaps = duplicates) across ALL approved batches before approving.
+- (A1) claude_check q_font / ms_mode hits are maths-only rules: physics-path noise. 9702 rounds: --recheck items only
+  (fixes, calibration, a few random), flagged checker noise is passed in the reasons file, not shown.

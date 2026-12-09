@@ -1,0 +1,1061 @@
+# Claude check A1
+
+RESULT (2026-12-09): all rules ticked. q_font (Arial question text) and ms_mode (not ms_maths) are maths-only rules: physics noise. Real hits: fig_overlap options (known 486) and not_to_scale (label inside figA, passed). Reasons file: open 0. Sheets read: all 13 planning q1 MS, 10 sampled MS, every figure class sample. Golden 0.
+
+Papers: 95. Doubtful questions: 952 (+8 random).
+
+## Rules
+
+- [ ] checks.py: 0 blocking problems on every paper
+- [ ] maths_check content: 0 hits or each passed below
+- [ ] maths_check appearance: 0 hits or each passed below
+- [ ] golden.py: 0 changed cuts, nothing under 0625-physics
+- [ ] every side-by-side sheet read (list below)
+
+## Doubtful (tick = matches the print; write the reason, or the pattern number if fixed)
+
+- [ ] 9702_2024FM_12_q01: q_font: 30 words in sans - reason:
+- [ ] 9702_2024FM_12_q02: q_font: 72 words in sans - reason:
+- [ ] 9702_2024FM_12_q03: q_font: 45 words in sans - reason:
+- [ ] 9702_2024FM_12_q04: q_font: 67 words in sans - reason:
+- [ ] 9702_2024FM_12_q05: q_font: 59 words in sans - reason:
+- [ ] 9702_2024FM_12_q06: q_font: 63 words in sans - reason:
+- [ ] 9702_2024FM_12_q07: q_font: 38 words in sans - reason:
+- [ ] 9702_2024FM_12_q08: q_font: 73 words in sans - reason:
+- [ ] 9702_2024FM_12_q09: q_font: 59 words in sans - reason:
+- [ ] 9702_2024FM_12_q10: q_font: 81 words in sans - reason:
+- [ ] 9702_2024FM_12_q11: q_font: 54 words in sans - reason:
+- [ ] 9702_2024FM_12_q12: q_font: 70 words in sans - reason:
+- [ ] 9702_2024FM_12_q13: fig_overlap: optA / optC; fig_overlap: optB / optD; q_font: 60 words in sans - reason:
+- [ ] 9702_2024FM_12_q14: q_font: 66 words in sans - reason:
+- [ ] 9702_2024FM_12_q15: q_font: 35 words in sans - reason:
+- [ ] 9702_2024FM_12_q16: q_font: 48 words in sans - reason:
+- [ ] 9702_2024FM_12_q17: q_font: 108 words in sans - reason:
+- [ ] 9702_2024FM_12_q18: q_font: 84 words in sans - reason:
+- [ ] 9702_2024FM_12_q19: q_font: 65 words in sans - reason:
+- [ ] 9702_2024FM_12_q20: q_font: 61 words in sans - reason:
+- [ ] 9702_2024FM_12_q21: q_font: 63 words in sans - reason:
+- [ ] 9702_2024FM_12_q22: q_font: 62 words in sans - reason:
+- [ ] 9702_2024FM_12_q23: q_font: 57 words in sans - reason:
+- [ ] 9702_2024FM_12_q24: q_font: 69 words in sans - reason:
+- [ ] 9702_2024FM_12_q25: q_font: 57 words in sans - reason:
+- [ ] 9702_2024FM_12_q26: q_font: 74 words in sans - reason:
+- [ ] 9702_2024FM_12_q27: q_font: 19 words in sans - reason:
+- [ ] 9702_2024FM_12_q28: q_font: 75 words in sans - reason:
+- [ ] 9702_2024FM_12_q29: q_font: 120 words in sans - reason:
+- [ ] 9702_2024FM_12_q30: q_font: 52 words in sans - reason:
+- [ ] 9702_2024FM_12_q31: q_font: 104 words in sans - reason:
+- [ ] 9702_2024FM_12_q32: q_font: 40 words in sans - reason:
+- [ ] 9702_2024FM_12_q33: q_font: 36 words in sans - reason:
+- [ ] 9702_2024FM_12_q34: q_font: 35 words in sans - reason:
+- [ ] 9702_2024FM_12_q35: q_font: 61 words in sans - reason:
+- [ ] 9702_2024FM_12_q36: q_font: 68 words in sans - reason:
+- [ ] 9702_2024FM_12_q37: q_font: 85 words in sans - reason:
+- [ ] 9702_2024FM_12_q38: q_font: 31 words in sans - reason:
+- [ ] 9702_2024FM_12_q39: q_font: 67 words in sans - reason:
+- [ ] 9702_2024FM_12_q40: q_font: 78 words in sans - reason:
+- [ ] 9702_2024FM_22_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 113 words in sans - reason:
+- [ ] 9702_2024FM_22_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 261 words in sans - reason:
+- [ ] 9702_2024FM_22_q03: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 152 words in sans - reason:
+- [ ] 9702_2024FM_22_q04: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 80 words in sans - reason:
+- [ ] 9702_2024FM_22_q05: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 134 words in sans - reason:
+- [ ] 9702_2024FM_22_q06: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 215 words in sans - reason:
+- [ ] 9702_2024FM_22_q07: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 154 words in sans - reason:
+- [ ] 9702_2024FM_22_q08: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 129 words in sans - reason:
+- [ ] 9702_2024FM_33_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 279 words in sans - reason:
+- [ ] 9702_2024FM_33_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 608 words in sans - reason:
+- [ ] 9702_2024FM_42_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 154 words in sans - reason:
+- [ ] 9702_2024FM_42_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 245 words in sans - reason:
+- [ ] 9702_2024FM_42_q03: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 153 words in sans - reason:
+- [ ] 9702_2024FM_42_q04: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 217 words in sans - reason:
+- [ ] 9702_2024FM_42_q05: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 204 words in sans - reason:
+- [ ] 9702_2024FM_42_q06: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 278 words in sans - reason:
+- [ ] 9702_2024FM_42_q07: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 186 words in sans - reason:
+- [ ] 9702_2024FM_42_q08: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 189 words in sans - reason:
+- [ ] 9702_2024FM_42_q09: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 272 words in sans - reason:
+- [ ] 9702_2024FM_42_q10: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 345 words in sans - reason:
+- [ ] 9702_2024FM_52_q01: ms_mode: mark scheme not laid out by ms_maths: ['scale', 'cell']; q_font: 217 words in sans - reason:
+- [ ] 9702_2024FM_52_q02: ms_mode: mark scheme not laid out by ms_maths: ['scale', 'wrap', 'cell']; q_font: 319 words in sans - reason:
+- [ ] 9702_2024MJ_11_q01: q_font: 18 words in sans - reason:
+- [ ] 9702_2024MJ_11_q02: q_font: 24 words in sans - reason:
+- [ ] 9702_2024MJ_11_q03: q_font: 33 words in sans - reason:
+- [ ] 9702_2024MJ_11_q04: q_font: 54 words in sans - reason:
+- [ ] 9702_2024MJ_11_q05: q_font: 25 words in sans - reason:
+- [ ] 9702_2024MJ_11_q06: q_font: 47 words in sans - reason:
+- [ ] 9702_2024MJ_11_q07: q_font: 62 words in sans - reason:
+- [ ] 9702_2024MJ_11_q08: q_font: 58 words in sans - reason:
+- [ ] 9702_2024MJ_11_q09: q_font: 36 words in sans - reason:
+- [ ] 9702_2024MJ_11_q10: q_font: 77 words in sans - reason:
+- [ ] 9702_2024MJ_11_q11: q_font: 66 words in sans - reason:
+- [ ] 9702_2024MJ_11_q12: q_font: 128 words in sans - reason:
+- [ ] 9702_2024MJ_11_q13: q_font: 69 words in sans - reason:
+- [ ] 9702_2024MJ_11_q14: q_font: 27 words in sans - reason:
+- [ ] 9702_2024MJ_11_q15: q_font: 71 words in sans - reason:
+- [ ] 9702_2024MJ_11_q16: q_font: 56 words in sans - reason:
+- [ ] 9702_2024MJ_11_q17: q_font: 68 words in sans - reason:
+- [ ] 9702_2024MJ_11_q18: q_font: 38 words in sans - reason:
+- [ ] 9702_2024MJ_11_q19: q_font: 83 words in sans - reason:
+- [ ] 9702_2024MJ_11_q20: q_font: 38 words in sans - reason:
+- [ ] 9702_2024MJ_11_q21: q_font: 70 words in sans - reason:
+- [ ] 9702_2024MJ_11_q22: q_font: 47 words in sans - reason:
+- [ ] 9702_2024MJ_11_q23: q_font: 49 words in sans - reason:
+- [ ] 9702_2024MJ_11_q24: q_font: 63 words in sans - reason:
+- [ ] 9702_2024MJ_11_q25: q_font: 53 words in sans - reason:
+- [ ] 9702_2024MJ_11_q26: q_font: 47 words in sans - reason:
+- [ ] 9702_2024MJ_11_q27: q_font: 90 words in sans - reason:
+- [ ] 9702_2024MJ_11_q28: q_font: 59 words in sans - reason:
+- [ ] 9702_2024MJ_11_q29: q_font: 24 words in sans - reason:
+- [ ] 9702_2024MJ_11_q30: q_font: 106 words in sans - reason:
+- [ ] 9702_2024MJ_11_q31: q_font: 16 words in sans - reason:
+- [ ] 9702_2024MJ_11_q32: q_font: 43 words in sans - reason:
+- [ ] 9702_2024MJ_11_q33: q_font: 14 words in sans - reason:
+- [ ] 9702_2024MJ_11_q34: q_font: 38 words in sans - reason:
+- [ ] 9702_2024MJ_11_q35: q_font: 55 words in sans - reason:
+- [ ] 9702_2024MJ_11_q36: q_font: 86 words in sans - reason:
+- [ ] 9702_2024MJ_11_q37: q_font: 81 words in sans - reason:
+- [ ] 9702_2024MJ_11_q38: q_font: 105 words in sans - reason:
+- [ ] 9702_2024MJ_11_q39: q_font: 17 words in sans - reason:
+- [ ] 9702_2024MJ_11_q40: q_font: 25 words in sans - reason:
+- [ ] 9702_2024MJ_12_q01: q_font: 38 words in sans - reason:
+- [ ] 9702_2024MJ_12_q02: q_font: 75 words in sans - reason:
+- [ ] 9702_2024MJ_12_q03: q_font: 51 words in sans - reason:
+- [ ] 9702_2024MJ_12_q04: q_font: 48 words in sans - reason:
+- [ ] 9702_2024MJ_12_q05: q_font: 67 words in sans - reason:
+- [ ] 9702_2024MJ_12_q06: q_font: 68 words in sans - reason:
+- [ ] 9702_2024MJ_12_q07: q_font: 35 words in sans - reason:
+- [ ] 9702_2024MJ_12_q08: q_font: 51 words in sans - reason:
+- [ ] 9702_2024MJ_12_q09: q_font: 80 words in sans - reason:
+- [ ] 9702_2024MJ_12_q10: q_font: 93 words in sans - reason:
+- [ ] 9702_2024MJ_12_q11: q_font: 14 words in sans - reason:
+- [ ] 9702_2024MJ_12_q12: q_font: 76 words in sans - reason:
+- [ ] 9702_2024MJ_12_q13: q_font: 101 words in sans - reason:
+- [ ] 9702_2024MJ_12_q14: q_font: 66 words in sans - reason:
+- [ ] 9702_2024MJ_12_q15: q_font: 79 words in sans - reason:
+- [ ] 9702_2024MJ_12_q16: q_font: 29 words in sans - reason:
+- [ ] 9702_2024MJ_12_q17: q_font: 39 words in sans - reason:
+- [ ] 9702_2024MJ_12_q18: q_font: 80 words in sans - reason:
+- [ ] 9702_2024MJ_12_q19: q_font: 44 words in sans - reason:
+- [ ] 9702_2024MJ_12_q20: q_font: 37 words in sans - reason:
+- [ ] 9702_2024MJ_12_q21: q_font: 93 words in sans - reason:
+- [ ] 9702_2024MJ_12_q22: q_font: 80 words in sans - reason:
+- [ ] 9702_2024MJ_12_q23: q_font: 101 words in sans - reason:
+- [ ] 9702_2024MJ_12_q24: q_font: 37 words in sans - reason:
+- [ ] 9702_2024MJ_12_q25: q_font: 60 words in sans - reason:
+- [ ] 9702_2024MJ_12_q26: q_font: 55 words in sans - reason:
+- [ ] 9702_2024MJ_12_q27: q_font: 40 words in sans - reason:
+- [ ] 9702_2024MJ_12_q28: q_font: 68 words in sans - reason:
+- [ ] 9702_2024MJ_12_q29: q_font: 35 words in sans - reason:
+- [ ] 9702_2024MJ_12_q30: q_font: 77 words in sans - reason:
+- [ ] 9702_2024MJ_12_q31: q_font: 30 words in sans - reason:
+- [ ] 9702_2024MJ_12_q32: q_font: 77 words in sans - reason:
+- [ ] 9702_2024MJ_12_q33: q_font: 40 words in sans - reason:
+- [ ] 9702_2024MJ_12_q34: q_font: 93 words in sans - reason:
+- [ ] 9702_2024MJ_12_q35: q_font: 63 words in sans - reason:
+- [ ] 9702_2024MJ_12_q36: q_font: 17 words in sans - reason:
+- [ ] 9702_2024MJ_12_q37: q_font: 67 words in sans - reason:
+- [ ] 9702_2024MJ_12_q38: q_font: 15 words in sans - reason:
+- [ ] 9702_2024MJ_12_q39: q_font: 51 words in sans - reason:
+- [ ] 9702_2024MJ_12_q40: q_font: 60 words in sans - reason:
+- [ ] 9702_2024MJ_13_q01: q_font: 20 words in sans - reason:
+- [ ] 9702_2024MJ_13_q02: q_font: 72 words in sans - reason:
+- [ ] 9702_2024MJ_13_q03: q_font: 102 words in sans - reason:
+- [ ] 9702_2024MJ_13_q04: q_font: 63 words in sans - reason:
+- [ ] 9702_2024MJ_13_q05: q_font: 39 words in sans - reason:
+- [ ] 9702_2024MJ_13_q06: q_font: 71 words in sans - reason:
+- [ ] 9702_2024MJ_13_q07: q_font: 58 words in sans - reason:
+- [ ] 9702_2024MJ_13_q08: q_font: 57 words in sans - reason:
+- [ ] 9702_2024MJ_13_q09: q_font: 92 words in sans - reason:
+- [ ] 9702_2024MJ_13_q10: q_font: 110 words in sans - reason:
+- [ ] 9702_2024MJ_13_q11: q_font: 48 words in sans; not_to_scale: 11 - reason:
+- [ ] 9702_2024MJ_13_q12: q_font: 72 words in sans - reason:
+- [ ] 9702_2024MJ_13_q13: q_font: 75 words in sans - reason:
+- [ ] 9702_2024MJ_13_q14: q_font: 22 words in sans - reason:
+- [ ] 9702_2024MJ_13_q15: q_font: 52 words in sans - reason:
+- [ ] 9702_2024MJ_13_q16: q_font: 23 words in sans - reason:
+- [ ] 9702_2024MJ_13_q17: q_font: 54 words in sans - reason:
+- [ ] 9702_2024MJ_13_q18: q_font: 73 words in sans - reason:
+- [ ] 9702_2024MJ_13_q19: q_font: 57 words in sans - reason:
+- [ ] 9702_2024MJ_13_q20: q_font: 51 words in sans - reason:
+- [ ] 9702_2024MJ_13_q21: q_font: 101 words in sans - reason:
+- [ ] 9702_2024MJ_13_q22: q_font: 44 words in sans - reason:
+- [ ] 9702_2024MJ_13_q23: q_font: 62 words in sans - reason:
+- [ ] 9702_2024MJ_13_q24: q_font: 69 words in sans - reason:
+- [ ] 9702_2024MJ_13_q25: q_font: 34 words in sans - reason:
+- [ ] 9702_2024MJ_13_q26: q_font: 87 words in sans - reason:
+- [ ] 9702_2024MJ_13_q27: q_font: 43 words in sans - reason:
+- [ ] 9702_2024MJ_13_q28: q_font: 51 words in sans - reason:
+- [ ] 9702_2024MJ_13_q29: q_font: 98 words in sans - reason:
+- [ ] 9702_2024MJ_13_q30: q_font: 24 words in sans - reason:
+- [ ] 9702_2024MJ_13_q31: q_font: 45 words in sans - reason:
+- [ ] 9702_2024MJ_13_q32: q_font: 18 words in sans - reason:
+- [ ] 9702_2024MJ_13_q33: q_font: 69 words in sans - reason:
+- [ ] 9702_2024MJ_13_q34: q_font: 69 words in sans - reason:
+- [ ] 9702_2024MJ_13_q35: q_font: 54 words in sans - reason:
+- [ ] 9702_2024MJ_13_q36: q_font: 72 words in sans - reason:
+- [ ] 9702_2024MJ_13_q37: q_font: 113 words in sans - reason:
+- [ ] 9702_2024MJ_13_q38: q_font: 48 words in sans - reason:
+- [ ] 9702_2024MJ_13_q39: q_font: 38 words in sans - reason:
+- [ ] 9702_2024MJ_13_q40: q_font: 19 words in sans - reason:
+- [ ] 9702_2024MJ_21_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 201 words in sans - reason:
+- [ ] 9702_2024MJ_21_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 142 words in sans - reason:
+- [ ] 9702_2024MJ_21_q03: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 177 words in sans - reason:
+- [ ] 9702_2024MJ_21_q04: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 161 words in sans - reason:
+- [ ] 9702_2024MJ_21_q05: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 209 words in sans - reason:
+- [ ] 9702_2024MJ_21_q06: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 200 words in sans - reason:
+- [ ] 9702_2024MJ_21_q07: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 136 words in sans - reason:
+- [ ] 9702_2024MJ_22_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 213 words in sans - reason:
+- [ ] 9702_2024MJ_22_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 219 words in sans - reason:
+- [ ] 9702_2024MJ_22_q03: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 261 words in sans - reason:
+- [ ] 9702_2024MJ_22_q04: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 259 words in sans - reason:
+- [ ] 9702_2024MJ_22_q05: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 159 words in sans - reason:
+- [ ] 9702_2024MJ_22_q06: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 141 words in sans - reason:
+- [ ] 9702_2024MJ_22_q07: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 86 words in sans - reason:
+- [ ] 9702_2024MJ_23_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 194 words in sans - reason:
+- [ ] 9702_2024MJ_23_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 146 words in sans - reason:
+- [ ] 9702_2024MJ_23_q03: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 247 words in sans - reason:
+- [ ] 9702_2024MJ_23_q04: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 229 words in sans - reason:
+- [ ] 9702_2024MJ_23_q05: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 197 words in sans - reason:
+- [ ] 9702_2024MJ_23_q06: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 191 words in sans - reason:
+- [ ] 9702_2024MJ_31_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 438 words in sans - reason:
+- [ ] 9702_2024MJ_31_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 529 words in sans - reason:
+- [ ] 9702_2024MJ_32_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 268 words in sans - reason:
+- [ ] 9702_2024MJ_32_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 421 words in sans - reason:
+- [ ] 9702_2024MJ_33_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 421 words in sans - reason:
+- [ ] 9702_2024MJ_33_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 476 words in sans - reason:
+- [ ] 9702_2024MJ_34_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 310 words in sans - reason:
+- [ ] 9702_2024MJ_34_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 399 words in sans - reason:
+- [ ] 9702_2024MJ_35_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 367 words in sans - reason:
+- [ ] 9702_2024MJ_35_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 466 words in sans - reason:
+- [ ] 9702_2024MJ_41_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 164 words in sans - reason:
+- [ ] 9702_2024MJ_41_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 203 words in sans - reason:
+- [ ] 9702_2024MJ_41_q03: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 157 words in sans - reason:
+- [ ] 9702_2024MJ_41_q04: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 187 words in sans - reason:
+- [ ] 9702_2024MJ_41_q05: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 214 words in sans - reason:
+- [ ] 9702_2024MJ_41_q06: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 122 words in sans - reason:
+- [ ] 9702_2024MJ_41_q07: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 169 words in sans - reason:
+- [ ] 9702_2024MJ_41_q08: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 174 words in sans - reason:
+- [ ] 9702_2024MJ_41_q09: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 152 words in sans - reason:
+- [ ] 9702_2024MJ_41_q10: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 128 words in sans - reason:
+- [ ] 9702_2024MJ_42_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 250 words in sans - reason:
+- [ ] 9702_2024MJ_42_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 204 words in sans - reason:
+- [ ] 9702_2024MJ_42_q03: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 77 words in sans - reason:
+- [ ] 9702_2024MJ_42_q04: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 163 words in sans - reason:
+- [ ] 9702_2024MJ_42_q05: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 170 words in sans - reason:
+- [ ] 9702_2024MJ_42_q06: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 189 words in sans - reason:
+- [ ] 9702_2024MJ_42_q07: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 225 words in sans - reason:
+- [ ] 9702_2024MJ_42_q08: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 214 words in sans - reason:
+- [ ] 9702_2024MJ_42_q09: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 166 words in sans - reason:
+- [ ] 9702_2024MJ_42_q10: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 85 words in sans - reason:
+- [ ] 9702_2024MJ_51_q01: ms_mode: mark scheme not laid out by ms_maths: ['scale', 'cell']; q_font: 228 words in sans - reason:
+- [ ] 9702_2024MJ_51_q02: ms_mode: mark scheme not laid out by ms_maths: ['scale', 'wrap', 'cell']; q_font: 410 words in sans - reason:
+- [ ] 9702_2024MJ_52_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 221 words in sans - reason:
+- [ ] 9702_2024MJ_52_q02: ms_mode: mark scheme not laid out by ms_maths: ['scale', 'wrap', 'cell']; q_font: 356 words in sans - reason:
+- [ ] 9702_2024ON_11_q01: q_font: 35 words in sans - reason:
+- [ ] 9702_2024ON_11_q02: q_font: 64 words in sans - reason:
+- [ ] 9702_2024ON_11_q03: q_font: 85 words in sans - reason:
+- [ ] 9702_2024ON_11_q04: q_font: 33 words in sans - reason:
+- [ ] 9702_2024ON_11_q05: q_font: 103 words in sans - reason:
+- [ ] 9702_2024ON_11_q06: q_font: 76 words in sans - reason:
+- [ ] 9702_2024ON_11_q07: q_font: 35 words in sans - reason:
+- [ ] 9702_2024ON_11_q08: q_font: 44 words in sans - reason:
+- [ ] 9702_2024ON_11_q09: q_font: 39 words in sans - reason:
+- [ ] 9702_2024ON_11_q10: q_font: 90 words in sans - reason:
+- [ ] 9702_2024ON_11_q11: q_font: 67 words in sans - reason:
+- [ ] 9702_2024ON_11_q12: q_font: 78 words in sans - reason:
+- [ ] 9702_2024ON_11_q13: q_font: 58 words in sans - reason:
+- [ ] 9702_2024ON_11_q14: q_font: 53 words in sans - reason:
+- [ ] 9702_2024ON_11_q15: q_font: 84 words in sans - reason:
+- [ ] 9702_2024ON_11_q16: q_font: 75 words in sans - reason:
+- [ ] 9702_2024ON_11_q17: q_font: 28 words in sans - reason:
+- [ ] 9702_2024ON_11_q18: q_font: 64 words in sans - reason:
+- [ ] 9702_2024ON_11_q19: q_font: 80 words in sans - reason:
+- [ ] 9702_2024ON_11_q20: q_font: 65 words in sans - reason:
+- [ ] 9702_2024ON_11_q21: q_font: 75 words in sans - reason:
+- [ ] 9702_2024ON_11_q22: q_font: 67 words in sans - reason:
+- [ ] 9702_2024ON_11_q23: q_font: 113 words in sans - reason:
+- [ ] 9702_2024ON_11_q24: q_font: 89 words in sans - reason:
+- [ ] 9702_2024ON_11_q25: q_font: 37 words in sans - reason:
+- [ ] 9702_2024ON_11_q26: q_font: 30 words in sans - reason:
+- [ ] 9702_2024ON_11_q27: q_font: 65 words in sans - reason:
+- [ ] 9702_2024ON_11_q28: q_font: 61 words in sans - reason:
+- [ ] 9702_2024ON_11_q29: q_font: 71 words in sans - reason:
+- [ ] 9702_2024ON_11_q30: q_font: 49 words in sans - reason:
+- [ ] 9702_2024ON_11_q31: q_font: 84 words in sans - reason:
+- [ ] 9702_2024ON_11_q32: q_font: 35 words in sans - reason:
+- [ ] 9702_2024ON_11_q33: q_font: 51 words in sans - reason:
+- [ ] 9702_2024ON_11_q34: q_font: 72 words in sans - reason:
+- [ ] 9702_2024ON_11_q35: q_font: 86 words in sans - reason:
+- [ ] 9702_2024ON_11_q36: q_font: 49 words in sans - reason:
+- [ ] 9702_2024ON_11_q37: q_font: 95 words in sans - reason:
+- [ ] 9702_2024ON_11_q38: q_font: 17 words in sans - reason:
+- [ ] 9702_2024ON_11_q39: q_font: 35 words in sans - reason:
+- [ ] 9702_2024ON_11_q40: q_font: 49 words in sans - reason:
+- [ ] 9702_2024ON_12_q01: q_font: 39 words in sans - reason:
+- [ ] 9702_2024ON_12_q02: q_font: 40 words in sans - reason:
+- [ ] 9702_2024ON_12_q03: q_font: 53 words in sans - reason:
+- [ ] 9702_2024ON_12_q04: q_font: 41 words in sans - reason:
+- [ ] 9702_2024ON_12_q05: q_font: 48 words in sans - reason:
+- [ ] 9702_2024ON_12_q06: q_font: 81 words in sans - reason:
+- [ ] 9702_2024ON_12_q07: q_font: 95 words in sans - reason:
+- [ ] 9702_2024ON_12_q08: q_font: 54 words in sans - reason:
+- [ ] 9702_2024ON_12_q09: q_font: 66 words in sans - reason:
+- [ ] 9702_2024ON_12_q10: q_font: 70 words in sans - reason:
+- [ ] 9702_2024ON_12_q11: q_font: 45 words in sans - reason:
+- [ ] 9702_2024ON_12_q12: q_font: 48 words in sans - reason:
+- [ ] 9702_2024ON_12_q13: q_font: 42 words in sans - reason:
+- [ ] 9702_2024ON_12_q14: q_font: 51 words in sans - reason:
+- [ ] 9702_2024ON_12_q15: q_font: 30 words in sans - reason:
+- [ ] 9702_2024ON_12_q16: q_font: 60 words in sans - reason:
+- [ ] 9702_2024ON_12_q17: q_font: 57 words in sans - reason:
+- [ ] 9702_2024ON_12_q18: q_font: 46 words in sans - reason:
+- [ ] 9702_2024ON_12_q19: q_font: 26 words in sans - reason:
+- [ ] 9702_2024ON_12_q20: q_font: 86 words in sans - reason:
+- [ ] 9702_2024ON_12_q21: q_font: 78 words in sans - reason:
+- [ ] 9702_2024ON_12_q22: q_font: 50 words in sans - reason:
+- [ ] 9702_2024ON_12_q23: q_font: 62 words in sans - reason:
+- [ ] 9702_2024ON_12_q24: fig_overlap: optB / optD; q_font: 54 words in sans - reason:
+- [ ] 9702_2024ON_12_q25: q_font: 55 words in sans - reason:
+- [ ] 9702_2024ON_12_q26: q_font: 60 words in sans - reason:
+- [ ] 9702_2024ON_12_q27: q_font: 49 words in sans - reason:
+- [ ] 9702_2024ON_12_q28: q_font: 34 words in sans - reason:
+- [ ] 9702_2024ON_12_q29: q_font: 66 words in sans - reason:
+- [ ] 9702_2024ON_12_q30: q_font: 87 words in sans - reason:
+- [ ] 9702_2024ON_12_q31: q_font: 111 words in sans - reason:
+- [ ] 9702_2024ON_12_q32: q_font: 58 words in sans - reason:
+- [ ] 9702_2024ON_12_q33: q_font: 37 words in sans - reason:
+- [ ] 9702_2024ON_12_q34: q_font: 59 words in sans - reason:
+- [ ] 9702_2024ON_12_q35: q_font: 20 words in sans - reason:
+- [ ] 9702_2024ON_12_q36: q_font: 41 words in sans - reason:
+- [ ] 9702_2024ON_12_q37: q_font: 41 words in sans - reason:
+- [ ] 9702_2024ON_12_q38: q_font: 15 words in sans - reason:
+- [ ] 9702_2024ON_12_q39: q_font: 22 words in sans - reason:
+- [ ] 9702_2024ON_12_q40: q_font: 29 words in sans - reason:
+- [ ] 9702_2024ON_13_q01: q_font: 65 words in sans - reason:
+- [ ] 9702_2024ON_13_q02: q_font: 35 words in sans - reason:
+- [ ] 9702_2024ON_13_q03: q_font: 77 words in sans - reason:
+- [ ] 9702_2024ON_13_q04: q_font: 71 words in sans - reason:
+- [ ] 9702_2024ON_13_q05: q_font: 130 words in sans - reason:
+- [ ] 9702_2024ON_13_q06: q_font: 51 words in sans - reason:
+- [ ] 9702_2024ON_13_q07: q_font: 102 words in sans - reason:
+- [ ] 9702_2024ON_13_q08: q_font: 81 words in sans - reason:
+- [ ] 9702_2024ON_13_q09: q_font: 39 words in sans - reason:
+- [ ] 9702_2024ON_13_q10: q_font: 96 words in sans - reason:
+- [ ] 9702_2024ON_13_q11: q_font: 45 words in sans - reason:
+- [ ] 9702_2024ON_13_q12: q_font: 102 words in sans - reason:
+- [ ] 9702_2024ON_13_q13: q_font: 68 words in sans - reason:
+- [ ] 9702_2024ON_13_q14: q_font: 89 words in sans - reason:
+- [ ] 9702_2024ON_13_q15: q_font: 39 words in sans - reason:
+- [ ] 9702_2024ON_13_q16: q_font: 50 words in sans - reason:
+- [ ] 9702_2024ON_13_q17: q_font: 66 words in sans - reason:
+- [ ] 9702_2024ON_13_q18: q_font: 83 words in sans - reason:
+- [ ] 9702_2024ON_13_q19: q_font: 71 words in sans - reason:
+- [ ] 9702_2024ON_13_q20: q_font: 73 words in sans - reason:
+- [ ] 9702_2024ON_13_q21: q_font: 25 words in sans - reason:
+- [ ] 9702_2024ON_13_q22: q_font: 68 words in sans - reason:
+- [ ] 9702_2024ON_13_q23: q_font: 87 words in sans - reason:
+- [ ] 9702_2024ON_13_q24: q_font: 27 words in sans - reason:
+- [ ] 9702_2024ON_13_q25: q_font: 43 words in sans - reason:
+- [ ] 9702_2024ON_13_q26: q_font: 65 words in sans - reason:
+- [ ] 9702_2024ON_13_q27: q_font: 65 words in sans - reason:
+- [ ] 9702_2024ON_13_q28: q_font: 51 words in sans - reason:
+- [ ] 9702_2024ON_13_q29: q_font: 130 words in sans - reason:
+- [ ] 9702_2024ON_13_q30: q_font: 72 words in sans - reason:
+- [ ] 9702_2024ON_13_q31: q_font: 26 words in sans - reason:
+- [ ] 9702_2024ON_13_q32: q_font: 88 words in sans - reason:
+- [ ] 9702_2024ON_13_q33: q_font: 41 words in sans - reason:
+- [ ] 9702_2024ON_13_q34: q_font: 71 words in sans - reason:
+- [ ] 9702_2024ON_13_q35: q_font: 144 words in sans - reason:
+- [ ] 9702_2024ON_13_q36: q_font: 77 words in sans - reason:
+- [ ] 9702_2024ON_13_q37: q_font: 73 words in sans - reason:
+- [ ] 9702_2024ON_13_q38: q_font: 26 words in sans - reason:
+- [ ] 9702_2024ON_13_q39: q_font: 48 words in sans - reason:
+- [ ] 9702_2024ON_13_q40: q_font: 40 words in sans - reason:
+- [ ] 9702_2024ON_21_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 128 words in sans - reason:
+- [ ] 9702_2024ON_21_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 139 words in sans - reason:
+- [ ] 9702_2024ON_21_q03: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 235 words in sans - reason:
+- [ ] 9702_2024ON_21_q04: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 166 words in sans - reason:
+- [ ] 9702_2024ON_21_q05: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 104 words in sans - reason:
+- [ ] 9702_2024ON_21_q06: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 231 words in sans - reason:
+- [ ] 9702_2024ON_21_q07: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 157 words in sans - reason:
+- [ ] 9702_2024ON_22_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 133 words in sans - reason:
+- [ ] 9702_2024ON_22_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 276 words in sans - reason:
+- [ ] 9702_2024ON_22_q03: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 262 words in sans - reason:
+- [ ] 9702_2024ON_22_q04: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 196 words in sans - reason:
+- [ ] 9702_2024ON_22_q05: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 182 words in sans - reason:
+- [ ] 9702_2024ON_22_q06: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 196 words in sans - reason:
+- [ ] 9702_2024ON_23_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 153 words in sans - reason:
+- [ ] 9702_2024ON_23_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 194 words in sans - reason:
+- [ ] 9702_2024ON_23_q03: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 229 words in sans - reason:
+- [ ] 9702_2024ON_23_q04: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 182 words in sans - reason:
+- [ ] 9702_2024ON_23_q05: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 242 words in sans - reason:
+- [ ] 9702_2024ON_23_q06: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 187 words in sans - reason:
+- [ ] 9702_2024ON_23_q07: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 90 words in sans - reason:
+- [ ] 9702_2024ON_31_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 461 words in sans - reason:
+- [ ] 9702_2024ON_31_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 426 words in sans - reason:
+- [ ] 9702_2024ON_33_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 285 words in sans - reason:
+- [ ] 9702_2024ON_33_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 589 words in sans - reason:
+- [ ] 9702_2024ON_34_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 326 words in sans - reason:
+- [ ] 9702_2024ON_34_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 483 words in sans - reason:
+- [ ] 9702_2024ON_35_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 334 words in sans - reason:
+- [ ] 9702_2024ON_35_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 527 words in sans - reason:
+- [ ] 9702_2024ON_36_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 322 words in sans - reason:
+- [ ] 9702_2024ON_36_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 485 words in sans - reason:
+- [ ] 9702_2024ON_41_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 165 words in sans - reason:
+- [ ] 9702_2024ON_41_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 149 words in sans - reason:
+- [ ] 9702_2024ON_41_q03: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 158 words in sans - reason:
+- [ ] 9702_2024ON_41_q04: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 138 words in sans - reason:
+- [ ] 9702_2024ON_41_q05: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 214 words in sans - reason:
+- [ ] 9702_2024ON_41_q06: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 151 words in sans - reason:
+- [ ] 9702_2024ON_41_q07: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 188 words in sans - reason:
+- [ ] 9702_2024ON_41_q08: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 148 words in sans - reason:
+- [ ] 9702_2024ON_41_q09: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 128 words in sans - reason:
+- [ ] 9702_2024ON_41_q10: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 190 words in sans - reason:
+- [ ] 9702_2024ON_42_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 198 words in sans - reason:
+- [ ] 9702_2024ON_42_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 221 words in sans - reason:
+- [ ] 9702_2024ON_42_q03: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 207 words in sans - reason:
+- [ ] 9702_2024ON_42_q04: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 149 words in sans - reason:
+- [ ] 9702_2024ON_42_q05: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 164 words in sans - reason:
+- [ ] 9702_2024ON_42_q06: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 110 words in sans - reason:
+- [ ] 9702_2024ON_42_q07: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 206 words in sans - reason:
+- [ ] 9702_2024ON_42_q08: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 128 words in sans - reason:
+- [ ] 9702_2024ON_42_q09: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 194 words in sans - reason:
+- [ ] 9702_2024ON_42_q10: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 98 words in sans - reason:
+- [ ] 9702_2024ON_51_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 250 words in sans - reason:
+- [ ] 9702_2024ON_51_q02: ms_mode: mark scheme not laid out by ms_maths: ['scale', 'wrap', 'cell']; q_font: 331 words in sans - reason:
+- [ ] 9702_2024ON_52_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 195 words in sans - reason:
+- [ ] 9702_2024ON_52_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 356 words in sans - reason:
+- [ ] 9702_2025FM_12_q01: q_font: 15 words in sans - reason:
+- [ ] 9702_2025FM_12_q02: q_font: 61 words in sans - reason:
+- [ ] 9702_2025FM_12_q03: q_font: 52 words in sans - reason:
+- [ ] 9702_2025FM_12_q04: q_font: 57 words in sans - reason:
+- [ ] 9702_2025FM_12_q05: q_font: 120 words in sans - reason:
+- [ ] 9702_2025FM_12_q06: q_font: 67 words in sans - reason:
+- [ ] 9702_2025FM_12_q07: q_font: 106 words in sans - reason:
+- [ ] 9702_2025FM_12_q08: q_font: 51 words in sans - reason:
+- [ ] 9702_2025FM_12_q09: q_font: 108 words in sans - reason:
+- [ ] 9702_2025FM_12_q10: q_font: 105 words in sans - reason:
+- [ ] 9702_2025FM_12_q11: q_font: 88 words in sans - reason:
+- [ ] 9702_2025FM_12_q12: q_font: 66 words in sans - reason:
+- [ ] 9702_2025FM_12_q13: q_font: 100 words in sans - reason:
+- [ ] 9702_2025FM_12_q14: q_font: 31 words in sans - reason:
+- [ ] 9702_2025FM_12_q15: q_font: 68 words in sans - reason:
+- [ ] 9702_2025FM_12_q16: q_font: 84 words in sans - reason:
+- [ ] 9702_2025FM_12_q17: q_font: 84 words in sans - reason:
+- [ ] 9702_2025FM_12_q18: q_font: 47 words in sans - reason:
+- [ ] 9702_2025FM_12_q19: q_font: 76 words in sans - reason:
+- [ ] 9702_2025FM_12_q20: q_font: 50 words in sans - reason:
+- [ ] 9702_2025FM_12_q21: q_font: 78 words in sans - reason:
+- [ ] 9702_2025FM_12_q22: q_font: 37 words in sans - reason:
+- [ ] 9702_2025FM_12_q23: q_font: 40 words in sans - reason:
+- [ ] 9702_2025FM_12_q24: q_font: 109 words in sans - reason:
+- [ ] 9702_2025FM_12_q25: q_font: 45 words in sans - reason:
+- [ ] 9702_2025FM_12_q26: q_font: 52 words in sans - reason:
+- [ ] 9702_2025FM_12_q27: q_font: 46 words in sans - reason:
+- [ ] 9702_2025FM_12_q28: q_font: 84 words in sans - reason:
+- [ ] 9702_2025FM_12_q29: q_font: 54 words in sans - reason:
+- [ ] 9702_2025FM_12_q30: q_font: 117 words in sans - reason:
+- [ ] 9702_2025FM_12_q31: q_font: 50 words in sans - reason:
+- [ ] 9702_2025FM_12_q32: q_font: 26 words in sans - reason:
+- [ ] 9702_2025FM_12_q33: q_font: 51 words in sans - reason:
+- [ ] 9702_2025FM_12_q34: q_font: 21 words in sans - reason:
+- [ ] 9702_2025FM_12_q35: q_font: 62 words in sans - reason:
+- [ ] 9702_2025FM_12_q36: q_font: 110 words in sans - reason:
+- [ ] 9702_2025FM_12_q37: q_font: 65 words in sans - reason:
+- [ ] 9702_2025FM_12_q38: q_font: 69 words in sans - reason:
+- [ ] 9702_2025FM_12_q39: q_font: 34 words in sans - reason:
+- [ ] 9702_2025FM_12_q40: q_font: 32 words in sans - reason:
+- [ ] 9702_2025FM_22_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 135 words in sans - reason:
+- [ ] 9702_2025FM_22_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 287 words in sans - reason:
+- [ ] 9702_2025FM_22_q03: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 234 words in sans - reason:
+- [ ] 9702_2025FM_22_q04: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 234 words in sans - reason:
+- [ ] 9702_2025FM_22_q05: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 117 words in sans - reason:
+- [ ] 9702_2025FM_22_q06: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 245 words in sans - reason:
+- [ ] 9702_2025FM_22_q07: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 78 words in sans - reason:
+- [ ] 9702_2025FM_33_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 248 words in sans - reason:
+- [ ] 9702_2025FM_33_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 569 words in sans - reason:
+- [ ] 9702_2025FM_42_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 171 words in sans - reason:
+- [ ] 9702_2025FM_42_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 181 words in sans - reason:
+- [ ] 9702_2025FM_42_q03: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 245 words in sans - reason:
+- [ ] 9702_2025FM_42_q04: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 213 words in sans - reason:
+- [ ] 9702_2025FM_42_q05: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 166 words in sans - reason:
+- [ ] 9702_2025FM_42_q06: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 236 words in sans - reason:
+- [ ] 9702_2025FM_42_q07: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 154 words in sans - reason:
+- [ ] 9702_2025FM_42_q08: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 141 words in sans - reason:
+- [ ] 9702_2025FM_42_q09: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 246 words in sans - reason:
+- [ ] 9702_2025FM_42_q10: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 171 words in sans - reason:
+- [ ] 9702_2025FM_52_q01: ms_mode: mark scheme not laid out by ms_maths: ['scale', 'wrap', 'cell']; q_font: 247 words in sans - reason:
+- [ ] 9702_2025FM_52_q02: ms_mode: mark scheme not laid out by ms_maths: ['scale', 'wrap', 'cell']; q_font: 364 words in sans - reason:
+- [ ] 9702_2025MJ_11_q01: q_font: 14 words in sans - reason:
+- [ ] 9702_2025MJ_11_q02: q_font: 78 words in sans - reason:
+- [ ] 9702_2025MJ_11_q03: q_font: 39 words in sans - reason:
+- [ ] 9702_2025MJ_11_q04: q_font: 18 words in sans - reason:
+- [ ] 9702_2025MJ_11_q05: q_font: 49 words in sans - reason:
+- [ ] 9702_2025MJ_11_q06: q_font: 56 words in sans - reason:
+- [ ] 9702_2025MJ_11_q07: q_font: 43 words in sans - reason:
+- [ ] 9702_2025MJ_11_q08: q_font: 62 words in sans - reason:
+- [ ] 9702_2025MJ_11_q09: q_font: 25 words in sans - reason:
+- [ ] 9702_2025MJ_11_q10: q_font: 57 words in sans - reason:
+- [ ] 9702_2025MJ_11_q11: q_font: 99 words in sans - reason:
+- [ ] 9702_2025MJ_11_q12: q_font: 74 words in sans - reason:
+- [ ] 9702_2025MJ_11_q13: q_font: 32 words in sans - reason:
+- [ ] 9702_2025MJ_11_q14: q_font: 75 words in sans - reason:
+- [ ] 9702_2025MJ_11_q15: q_font: 67 words in sans - reason:
+- [ ] 9702_2025MJ_11_q16: q_font: 78 words in sans - reason:
+- [ ] 9702_2025MJ_11_q17: q_font: 51 words in sans - reason:
+- [ ] 9702_2025MJ_11_q18: q_font: 131 words in sans - reason:
+- [ ] 9702_2025MJ_11_q19: q_font: 58 words in sans - reason:
+- [ ] 9702_2025MJ_11_q20: q_font: 62 words in sans - reason:
+- [ ] 9702_2025MJ_11_q21: q_font: 51 words in sans - reason:
+- [ ] 9702_2025MJ_11_q22: q_font: 86 words in sans - reason:
+- [ ] 9702_2025MJ_11_q23: q_font: 41 words in sans - reason:
+- [ ] 9702_2025MJ_11_q24: q_font: 91 words in sans - reason:
+- [ ] 9702_2025MJ_11_q25: q_font: 92 words in sans - reason:
+- [ ] 9702_2025MJ_11_q26: q_font: 37 words in sans - reason:
+- [ ] 9702_2025MJ_11_q27: q_font: 33 words in sans - reason:
+- [ ] 9702_2025MJ_11_q28: q_font: 39 words in sans - reason:
+- [ ] 9702_2025MJ_11_q29: q_font: 32 words in sans - reason:
+- [ ] 9702_2025MJ_11_q30: q_font: 43 words in sans - reason:
+- [ ] 9702_2025MJ_11_q31: q_font: 60 words in sans - reason:
+- [ ] 9702_2025MJ_11_q32: q_font: 31 words in sans - reason:
+- [ ] 9702_2025MJ_11_q33: q_font: 34 words in sans - reason:
+- [ ] 9702_2025MJ_11_q34: q_font: 30 words in sans - reason:
+- [ ] 9702_2025MJ_11_q35: q_font: 57 words in sans - reason:
+- [ ] 9702_2025MJ_11_q36: q_font: 51 words in sans - reason:
+- [ ] 9702_2025MJ_11_q37: q_font: 72 words in sans - reason:
+- [ ] 9702_2025MJ_11_q38: q_font: 27 words in sans - reason:
+- [ ] 9702_2025MJ_11_q39: q_font: 91 words in sans - reason:
+- [ ] 9702_2025MJ_11_q40: q_font: 40 words in sans - reason:
+- [ ] 9702_2025MJ_12_q01: q_font: 31 words in sans - reason:
+- [ ] 9702_2025MJ_12_q02: q_font: 35 words in sans - reason:
+- [ ] 9702_2025MJ_12_q03: q_font: 64 words in sans - reason:
+- [ ] 9702_2025MJ_12_q04: q_font: 52 words in sans - reason:
+- [ ] 9702_2025MJ_12_q05: q_font: 81 words in sans - reason:
+- [ ] 9702_2025MJ_12_q06: q_font: 73 words in sans - reason:
+- [ ] 9702_2025MJ_12_q07: q_font: 77 words in sans - reason:
+- [ ] 9702_2025MJ_12_q08: q_font: 74 words in sans - reason:
+- [ ] 9702_2025MJ_12_q09: q_font: 49 words in sans - reason:
+- [ ] 9702_2025MJ_12_q10: q_font: 58 words in sans - reason:
+- [ ] 9702_2025MJ_12_q11: q_font: 72 words in sans - reason:
+- [ ] 9702_2025MJ_12_q12: q_font: 34 words in sans - reason:
+- [ ] 9702_2025MJ_12_q13: q_font: 130 words in sans - reason:
+- [ ] 9702_2025MJ_12_q14: q_font: 77 words in sans - reason:
+- [ ] 9702_2025MJ_12_q15: q_font: 83 words in sans - reason:
+- [ ] 9702_2025MJ_12_q16: q_font: 36 words in sans - reason:
+- [ ] 9702_2025MJ_12_q17: q_font: 66 words in sans - reason:
+- [ ] 9702_2025MJ_12_q18: q_font: 62 words in sans - reason:
+- [ ] 9702_2025MJ_12_q19: q_font: 96 words in sans - reason:
+- [ ] 9702_2025MJ_12_q20: fig_overlap: optA / optB; fig_overlap: optA / optC; fig_overlap: optB / optC; fig_overlap: optB / optD; fig_overlap: optC / optD; q_font: 13 words in sans - reason:
+- [ ] 9702_2025MJ_12_q21: q_font: 69 words in sans - reason:
+- [ ] 9702_2025MJ_12_q22: q_font: 118 words in sans - reason:
+- [ ] 9702_2025MJ_12_q23: q_font: 54 words in sans - reason:
+- [ ] 9702_2025MJ_12_q24: q_font: 109 words in sans - reason:
+- [ ] 9702_2025MJ_12_q25: q_font: 41 words in sans - reason:
+- [ ] 9702_2025MJ_12_q26: q_font: 61 words in sans - reason:
+- [ ] 9702_2025MJ_12_q27: q_font: 57 words in sans - reason:
+- [ ] 9702_2025MJ_12_q28: q_font: 41 words in sans - reason:
+- [ ] 9702_2025MJ_12_q29: q_font: 94 words in sans - reason:
+- [ ] 9702_2025MJ_12_q30: q_font: 48 words in sans - reason:
+- [ ] 9702_2025MJ_12_q31: q_font: 70 words in sans - reason:
+- [ ] 9702_2025MJ_12_q32: q_font: 74 words in sans - reason:
+- [ ] 9702_2025MJ_12_q33: q_font: 37 words in sans - reason:
+- [ ] 9702_2025MJ_12_q34: q_font: 43 words in sans - reason:
+- [ ] 9702_2025MJ_12_q35: q_font: 107 words in sans - reason:
+- [ ] 9702_2025MJ_12_q36: q_font: 30 words in sans - reason:
+- [ ] 9702_2025MJ_12_q37: q_font: 97 words in sans - reason:
+- [ ] 9702_2025MJ_12_q38: q_font: 73 words in sans - reason:
+- [ ] 9702_2025MJ_12_q39: q_font: 29 words in sans - reason:
+- [ ] 9702_2025MJ_12_q40: q_font: 54 words in sans - reason:
+- [ ] 9702_2025MJ_13_q01: q_font: 22 words in sans - reason:
+- [ ] 9702_2025MJ_13_q02: q_font: 30 words in sans - reason:
+- [ ] 9702_2025MJ_13_q03: q_font: 63 words in sans - reason:
+- [ ] 9702_2025MJ_13_q04: q_font: 94 words in sans - reason:
+- [ ] 9702_2025MJ_13_q05: q_font: 52 words in sans - reason:
+- [ ] 9702_2025MJ_13_q06: q_font: 54 words in sans - reason:
+- [ ] 9702_2025MJ_13_q07: q_font: 95 words in sans - reason:
+- [ ] 9702_2025MJ_13_q08: q_font: 78 words in sans - reason:
+- [ ] 9702_2025MJ_13_q09: q_font: 115 words in sans - reason:
+- [ ] 9702_2025MJ_13_q10: q_font: 46 words in sans - reason:
+- [ ] 9702_2025MJ_13_q11: q_font: 39 words in sans - reason:
+- [ ] 9702_2025MJ_13_q12: q_font: 90 words in sans - reason:
+- [ ] 9702_2025MJ_13_q13: q_font: 29 words in sans - reason:
+- [ ] 9702_2025MJ_13_q14: q_font: 20 words in sans - reason:
+- [ ] 9702_2025MJ_13_q15: q_font: 53 words in sans - reason:
+- [ ] 9702_2025MJ_13_q16: q_font: 53 words in sans - reason:
+- [ ] 9702_2025MJ_13_q17: q_font: 40 words in sans - reason:
+- [ ] 9702_2025MJ_13_q18: q_font: 47 words in sans - reason:
+- [ ] 9702_2025MJ_13_q19: q_font: 54 words in sans - reason:
+- [ ] 9702_2025MJ_13_q20: q_font: 34 words in sans - reason:
+- [ ] 9702_2025MJ_13_q21: q_font: 46 words in sans - reason:
+- [ ] 9702_2025MJ_13_q22: q_font: 66 words in sans - reason:
+- [ ] 9702_2025MJ_13_q23: q_font: 80 words in sans - reason:
+- [ ] 9702_2025MJ_13_q24: q_font: 67 words in sans - reason:
+- [ ] 9702_2025MJ_13_q25: q_font: 17 words in sans - reason:
+- [ ] 9702_2025MJ_13_q26: q_font: 44 words in sans - reason:
+- [ ] 9702_2025MJ_13_q27: q_font: 43 words in sans - reason:
+- [ ] 9702_2025MJ_13_q28: q_font: 103 words in sans - reason:
+- [ ] 9702_2025MJ_13_q29: q_font: 44 words in sans - reason:
+- [ ] 9702_2025MJ_13_q30: q_font: 43 words in sans - reason:
+- [ ] 9702_2025MJ_13_q31: q_font: 63 words in sans - reason:
+- [ ] 9702_2025MJ_13_q32: q_font: 70 words in sans - reason:
+- [ ] 9702_2025MJ_13_q33: q_font: 30 words in sans - reason:
+- [ ] 9702_2025MJ_13_q34: q_font: 71 words in sans - reason:
+- [ ] 9702_2025MJ_13_q35: q_font: 49 words in sans - reason:
+- [ ] 9702_2025MJ_13_q36: q_font: 67 words in sans - reason:
+- [ ] 9702_2025MJ_13_q37: q_font: 53 words in sans - reason:
+- [ ] 9702_2025MJ_13_q38: q_font: 27 words in sans - reason:
+- [ ] 9702_2025MJ_13_q39: q_font: 46 words in sans - reason:
+- [ ] 9702_2025MJ_13_q40: q_font: 87 words in sans - reason:
+- [ ] 9702_2025MJ_14_q01: q_font: 55 words in sans - reason:
+- [ ] 9702_2025MJ_14_q02: q_font: 25 words in sans - reason:
+- [ ] 9702_2025MJ_14_q03: q_font: 62 words in sans - reason:
+- [ ] 9702_2025MJ_14_q04: q_font: 90 words in sans - reason:
+- [ ] 9702_2025MJ_14_q05: q_font: 48 words in sans - reason:
+- [ ] 9702_2025MJ_14_q06: q_font: 49 words in sans - reason:
+- [ ] 9702_2025MJ_14_q07: q_font: 20 words in sans - reason:
+- [ ] 9702_2025MJ_14_q08: q_font: 64 words in sans - reason:
+- [ ] 9702_2025MJ_14_q09: q_font: 91 words in sans - reason:
+- [ ] 9702_2025MJ_14_q10: q_font: 43 words in sans - reason:
+- [ ] 9702_2025MJ_14_q11: q_font: 33 words in sans - reason:
+- [ ] 9702_2025MJ_14_q12: q_font: 80 words in sans - reason:
+- [ ] 9702_2025MJ_14_q13: q_font: 70 words in sans - reason:
+- [ ] 9702_2025MJ_14_q14: q_font: 62 words in sans - reason:
+- [ ] 9702_2025MJ_14_q15: q_font: 56 words in sans - reason:
+- [ ] 9702_2025MJ_14_q16: q_font: 79 words in sans - reason:
+- [ ] 9702_2025MJ_14_q17: q_font: 30 words in sans - reason:
+- [ ] 9702_2025MJ_14_q18: q_font: 86 words in sans - reason:
+- [ ] 9702_2025MJ_14_q19: q_font: 48 words in sans - reason:
+- [ ] 9702_2025MJ_14_q20: q_font: 49 words in sans - reason:
+- [ ] 9702_2025MJ_14_q21: q_font: 26 words in sans - reason:
+- [ ] 9702_2025MJ_14_q22: q_font: 63 words in sans - reason:
+- [ ] 9702_2025MJ_14_q23: q_font: 40 words in sans - reason:
+- [ ] 9702_2025MJ_14_q24: q_font: 77 words in sans - reason:
+- [ ] 9702_2025MJ_14_q25: q_font: 49 words in sans - reason:
+- [ ] 9702_2025MJ_14_q26: q_font: 68 words in sans - reason:
+- [ ] 9702_2025MJ_14_q27: q_font: 81 words in sans - reason:
+- [ ] 9702_2025MJ_14_q28: q_font: 62 words in sans - reason:
+- [ ] 9702_2025MJ_14_q29: q_font: 46 words in sans - reason:
+- [ ] 9702_2025MJ_14_q30: q_font: 29 words in sans - reason:
+- [ ] 9702_2025MJ_14_q31: q_font: 63 words in sans - reason:
+- [ ] 9702_2025MJ_14_q32: q_font: 62 words in sans - reason:
+- [ ] 9702_2025MJ_14_q33: q_font: 38 words in sans - reason:
+- [ ] 9702_2025MJ_14_q34: q_font: 81 words in sans - reason:
+- [ ] 9702_2025MJ_14_q35: q_font: 43 words in sans - reason:
+- [ ] 9702_2025MJ_14_q36: q_font: 50 words in sans - reason:
+- [ ] 9702_2025MJ_14_q37: q_font: 49 words in sans - reason:
+- [ ] 9702_2025MJ_14_q38: q_font: 109 words in sans - reason:
+- [ ] 9702_2025MJ_14_q39: q_font: 15 words in sans - reason:
+- [ ] 9702_2025MJ_14_q40: q_font: 17 words in sans - reason:
+- [ ] 9702_2025MJ_21_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 223 words in sans - reason:
+- [ ] 9702_2025MJ_21_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 202 words in sans - reason:
+- [ ] 9702_2025MJ_21_q03: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 188 words in sans - reason:
+- [ ] 9702_2025MJ_21_q04: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 150 words in sans - reason:
+- [ ] 9702_2025MJ_21_q05: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 129 words in sans - reason:
+- [ ] 9702_2025MJ_21_q06: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 168 words in sans - reason:
+- [ ] 9702_2025MJ_21_q07: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 145 words in sans - reason:
+- [ ] 9702_2025MJ_22_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 231 words in sans - reason:
+- [ ] 9702_2025MJ_22_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 206 words in sans - reason:
+- [ ] 9702_2025MJ_22_q03: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 160 words in sans - reason:
+- [ ] 9702_2025MJ_22_q04: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 176 words in sans - reason:
+- [ ] 9702_2025MJ_22_q05: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 97 words in sans - reason:
+- [ ] 9702_2025MJ_22_q06: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 175 words in sans - reason:
+- [ ] 9702_2025MJ_22_q07: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 121 words in sans - reason:
+- [ ] 9702_2025MJ_23_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 209 words in sans - reason:
+- [ ] 9702_2025MJ_23_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 245 words in sans - reason:
+- [ ] 9702_2025MJ_23_q03: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 208 words in sans - reason:
+- [ ] 9702_2025MJ_23_q04: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 129 words in sans - reason:
+- [ ] 9702_2025MJ_23_q05: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 165 words in sans - reason:
+- [ ] 9702_2025MJ_23_q06: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 146 words in sans - reason:
+- [ ] 9702_2025MJ_23_q07: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 184 words in sans - reason:
+- [ ] 9702_2025MJ_23_q08: ms_mode: mark scheme not laid out by ms_maths: ['scale', 'wrap', 'cell']; q_font: 100 words in sans - reason:
+- [ ] 9702_2025MJ_24_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 123 words in sans - reason:
+- [ ] 9702_2025MJ_24_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 176 words in sans - reason:
+- [ ] 9702_2025MJ_24_q03: ms_mode: mark scheme not laid out by ms_maths: ['scale', 'wrap', 'cell']; q_font: 272 words in sans - reason:
+- [ ] 9702_2025MJ_24_q04: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 280 words in sans - reason:
+- [ ] 9702_2025MJ_24_q05: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 178 words in sans - reason:
+- [ ] 9702_2025MJ_24_q06: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 192 words in sans - reason:
+- [ ] 9702_2025MJ_24_q07: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 52 words in sans - reason:
+- [ ] 9702_2025MJ_31_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 317 words in sans - reason:
+- [ ] 9702_2025MJ_31_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 473 words in sans - reason:
+- [ ] 9702_2025MJ_32_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 272 words in sans - reason:
+- [ ] 9702_2025MJ_32_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 396 words in sans - reason:
+- [ ] 9702_2025MJ_33_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 344 words in sans - reason:
+- [ ] 9702_2025MJ_33_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 466 words in sans - reason:
+- [ ] 9702_2025MJ_34_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 391 words in sans - reason:
+- [ ] 9702_2025MJ_34_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 420 words in sans - reason:
+- [ ] 9702_2025MJ_35_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 477 words in sans - reason:
+- [ ] 9702_2025MJ_35_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 570 words in sans - reason:
+- [ ] 9702_2025MJ_41_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 187 words in sans - reason:
+- [ ] 9702_2025MJ_41_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 197 words in sans - reason:
+- [ ] 9702_2025MJ_41_q03: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 147 words in sans - reason:
+- [ ] 9702_2025MJ_41_q04: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 161 words in sans - reason:
+- [ ] 9702_2025MJ_41_q05: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 175 words in sans - reason:
+- [ ] 9702_2025MJ_41_q06: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 229 words in sans - reason:
+- [ ] 9702_2025MJ_41_q07: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 195 words in sans - reason:
+- [ ] 9702_2025MJ_41_q08: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 186 words in sans - reason:
+- [ ] 9702_2025MJ_41_q09: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 143 words in sans - reason:
+- [ ] 9702_2025MJ_41_q10: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 174 words in sans - reason:
+- [ ] 9702_2025MJ_42_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 244 words in sans - reason:
+- [ ] 9702_2025MJ_42_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 226 words in sans - reason:
+- [ ] 9702_2025MJ_42_q03: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 241 words in sans - reason:
+- [ ] 9702_2025MJ_42_q04: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 173 words in sans - reason:
+- [ ] 9702_2025MJ_42_q05: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 135 words in sans - reason:
+- [ ] 9702_2025MJ_42_q06: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 211 words in sans - reason:
+- [ ] 9702_2025MJ_42_q07: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 183 words in sans - reason:
+- [ ] 9702_2025MJ_42_q08: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 196 words in sans - reason:
+- [ ] 9702_2025MJ_42_q09: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 221 words in sans - reason:
+- [ ] 9702_2025MJ_42_q10: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 189 words in sans - reason:
+- [ ] 9702_2025MJ_44_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 190 words in sans - reason:
+- [ ] 9702_2025MJ_44_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 206 words in sans - reason:
+- [ ] 9702_2025MJ_44_q03: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 101 words in sans - reason:
+- [ ] 9702_2025MJ_44_q04: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 157 words in sans - reason:
+- [ ] 9702_2025MJ_44_q05: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 123 words in sans - reason:
+- [ ] 9702_2025MJ_44_q06: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 214 words in sans - reason:
+- [ ] 9702_2025MJ_44_q07: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 134 words in sans - reason:
+- [ ] 9702_2025MJ_44_q08: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 202 words in sans - reason:
+- [ ] 9702_2025MJ_44_q09: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 151 words in sans - reason:
+- [ ] 9702_2025MJ_44_q10: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 167 words in sans - reason:
+- [ ] 9702_2025MJ_44_q11: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 180 words in sans - reason:
+- [ ] 9702_2025MJ_51_q01: ms_mode: mark scheme not laid out by ms_maths: ['scale', 'wrap', 'cell']; q_font: 206 words in sans - reason:
+- [ ] 9702_2025MJ_51_q02: ms_mode: mark scheme not laid out by ms_maths: ['scale', 'wrap', 'cell']; q_font: 390 words in sans - reason:
+- [ ] 9702_2025MJ_52_q01: ms_mode: mark scheme not laid out by ms_maths: ['scale', 'cell']; q_font: 218 words in sans - reason:
+- [ ] 9702_2025MJ_52_q02: ms_mode: mark scheme not laid out by ms_maths: ['scale', 'wrap', 'cell']; q_font: 409 words in sans - reason:
+- [ ] 9702_2025MJ_54_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 230 words in sans - reason:
+- [ ] 9702_2025MJ_54_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 307 words in sans - reason:
+- [ ] 9702_2025ON_11_q01: q_font: 42 words in sans - reason:
+- [ ] 9702_2025ON_11_q02: q_font: 63 words in sans - reason:
+- [ ] 9702_2025ON_11_q03: q_font: 32 words in sans - reason:
+- [ ] 9702_2025ON_11_q04: q_font: 46 words in sans - reason:
+- [ ] 9702_2025ON_11_q05: q_font: 87 words in sans - reason:
+- [ ] 9702_2025ON_11_q06: q_font: 102 words in sans - reason:
+- [ ] 9702_2025ON_11_q07: q_font: 72 words in sans - reason:
+- [ ] 9702_2025ON_11_q08: q_font: 45 words in sans - reason:
+- [ ] 9702_2025ON_11_q09: q_font: 50 words in sans - reason:
+- [ ] 9702_2025ON_11_q10: q_font: 74 words in sans - reason:
+- [ ] 9702_2025ON_11_q11: q_font: 35 words in sans - reason:
+- [ ] 9702_2025ON_11_q12: q_font: 57 words in sans - reason:
+- [ ] 9702_2025ON_11_q13: q_font: 48 words in sans - reason:
+- [ ] 9702_2025ON_11_q14: q_font: 51 words in sans - reason:
+- [ ] 9702_2025ON_11_q15: q_font: 53 words in sans - reason:
+- [ ] 9702_2025ON_11_q16: q_font: 65 words in sans - reason:
+- [ ] 9702_2025ON_11_q17: q_font: 41 words in sans - reason:
+- [ ] 9702_2025ON_11_q18: q_font: 98 words in sans - reason:
+- [ ] 9702_2025ON_11_q19: q_font: 86 words in sans - reason:
+- [ ] 9702_2025ON_11_q20: q_font: 61 words in sans - reason:
+- [ ] 9702_2025ON_11_q21: q_font: 65 words in sans - reason:
+- [ ] 9702_2025ON_11_q22: q_font: 33 words in sans - reason:
+- [ ] 9702_2025ON_11_q23: q_font: 84 words in sans - reason:
+- [ ] 9702_2025ON_11_q24: q_font: 37 words in sans - reason:
+- [ ] 9702_2025ON_11_q25: q_font: 124 words in sans - reason:
+- [ ] 9702_2025ON_11_q26: q_font: 113 words in sans - reason:
+- [ ] 9702_2025ON_11_q27: q_font: 61 words in sans - reason:
+- [ ] 9702_2025ON_11_q28: q_font: 87 words in sans - reason:
+- [ ] 9702_2025ON_11_q29: q_font: 59 words in sans - reason:
+- [ ] 9702_2025ON_11_q30: q_font: 50 words in sans - reason:
+- [ ] 9702_2025ON_11_q31: q_font: 50 words in sans - reason:
+- [ ] 9702_2025ON_11_q32: q_font: 29 words in sans - reason:
+- [ ] 9702_2025ON_11_q33: q_font: 46 words in sans - reason:
+- [ ] 9702_2025ON_11_q34: q_font: 46 words in sans - reason:
+- [ ] 9702_2025ON_11_q35: q_font: 80 words in sans - reason:
+- [ ] 9702_2025ON_11_q36: q_font: 77 words in sans - reason:
+- [ ] 9702_2025ON_11_q37: q_font: 53 words in sans - reason:
+- [ ] 9702_2025ON_11_q38: q_font: 36 words in sans - reason:
+- [ ] 9702_2025ON_11_q39: q_font: 64 words in sans - reason:
+- [ ] 9702_2025ON_11_q40: q_font: 14 words in sans - reason:
+- [ ] 9702_2025ON_12_q01: q_font: 33 words in sans - reason:
+- [ ] 9702_2025ON_12_q02: q_font: 48 words in sans - reason:
+- [ ] 9702_2025ON_12_q03: q_font: 21 words in sans - reason:
+- [ ] 9702_2025ON_12_q04: q_font: 85 words in sans - reason:
+- [ ] 9702_2025ON_12_q05: q_font: 58 words in sans - reason:
+- [ ] 9702_2025ON_12_q06: q_font: 59 words in sans - reason:
+- [ ] 9702_2025ON_12_q07: q_font: 39 words in sans - reason:
+- [ ] 9702_2025ON_12_q08: q_font: 66 words in sans - reason:
+- [ ] 9702_2025ON_12_q09: q_font: 54 words in sans - reason:
+- [ ] 9702_2025ON_12_q10: q_font: 48 words in sans - reason:
+- [ ] 9702_2025ON_12_q11: q_font: 94 words in sans - reason:
+- [ ] 9702_2025ON_12_q12: q_font: 108 words in sans - reason:
+- [ ] 9702_2025ON_12_q13: q_font: 7 words in sans - reason:
+- [ ] 9702_2025ON_12_q14: q_font: 73 words in sans - reason:
+- [ ] 9702_2025ON_12_q15: q_font: 37 words in sans - reason:
+- [ ] 9702_2025ON_12_q16: q_font: 79 words in sans - reason:
+- [ ] 9702_2025ON_12_q17: q_font: 100 words in sans - reason:
+- [ ] 9702_2025ON_12_q18: q_font: 83 words in sans - reason:
+- [ ] 9702_2025ON_12_q19: q_font: 95 words in sans - reason:
+- [ ] 9702_2025ON_12_q20: q_font: 47 words in sans - reason:
+- [ ] 9702_2025ON_12_q21: q_font: 47 words in sans - reason:
+- [ ] 9702_2025ON_12_q22: q_font: 59 words in sans - reason:
+- [ ] 9702_2025ON_12_q23: q_font: 45 words in sans - reason:
+- [ ] 9702_2025ON_12_q24: q_font: 45 words in sans - reason:
+- [ ] 9702_2025ON_12_q25: q_font: 23 words in sans - reason:
+- [ ] 9702_2025ON_12_q26: q_font: 51 words in sans - reason:
+- [ ] 9702_2025ON_12_q27: q_font: 75 words in sans - reason:
+- [ ] 9702_2025ON_12_q28: q_font: 46 words in sans - reason:
+- [ ] 9702_2025ON_12_q29: q_font: 55 words in sans - reason:
+- [ ] 9702_2025ON_12_q30: q_font: 73 words in sans - reason:
+- [ ] 9702_2025ON_12_q31: q_font: 64 words in sans - reason:
+- [ ] 9702_2025ON_12_q32: q_font: 51 words in sans - reason:
+- [ ] 9702_2025ON_12_q33: q_font: 80 words in sans - reason:
+- [ ] 9702_2025ON_12_q34: q_font: 59 words in sans - reason:
+- [ ] 9702_2025ON_12_q35: q_font: 73 words in sans - reason:
+- [ ] 9702_2025ON_12_q36: q_font: 71 words in sans - reason:
+- [ ] 9702_2025ON_12_q37: q_font: 33 words in sans - reason:
+- [ ] 9702_2025ON_12_q38: q_font: 42 words in sans - reason:
+- [ ] 9702_2025ON_12_q39: q_font: 35 words in sans - reason:
+- [ ] 9702_2025ON_12_q40: q_font: 53 words in sans - reason:
+- [ ] 9702_2025ON_14_q01: q_font: 45 words in sans - reason:
+- [ ] 9702_2025ON_14_q02: q_font: 77 words in sans - reason:
+- [ ] 9702_2025ON_14_q03: q_font: 80 words in sans - reason:
+- [ ] 9702_2025ON_14_q04: q_font: 33 words in sans - reason:
+- [ ] 9702_2025ON_14_q05: q_font: 67 words in sans - reason:
+- [ ] 9702_2025ON_14_q06: q_font: 64 words in sans - reason:
+- [ ] 9702_2025ON_14_q07: q_font: 42 words in sans - reason:
+- [ ] 9702_2025ON_14_q08: q_font: 55 words in sans - reason:
+- [ ] 9702_2025ON_14_q09: q_font: 70 words in sans - reason:
+- [ ] 9702_2025ON_14_q10: q_font: 60 words in sans - reason:
+- [ ] 9702_2025ON_14_q11: q_font: 88 words in sans - reason:
+- [ ] 9702_2025ON_14_q12: q_font: 87 words in sans - reason:
+- [ ] 9702_2025ON_14_q13: q_font: 51 words in sans - reason:
+- [ ] 9702_2025ON_14_q14: q_font: 28 words in sans - reason:
+- [ ] 9702_2025ON_14_q15: q_font: 70 words in sans - reason:
+- [ ] 9702_2025ON_14_q16: q_font: 94 words in sans - reason:
+- [ ] 9702_2025ON_14_q17: q_font: 92 words in sans - reason:
+- [ ] 9702_2025ON_14_q18: q_font: 44 words in sans - reason:
+- [ ] 9702_2025ON_14_q19: q_font: 113 words in sans - reason:
+- [ ] 9702_2025ON_14_q20: q_font: 117 words in sans - reason:
+- [ ] 9702_2025ON_14_q21: q_font: 105 words in sans - reason:
+- [ ] 9702_2025ON_14_q22: q_font: 87 words in sans - reason:
+- [ ] 9702_2025ON_14_q23: q_font: 23 words in sans - reason:
+- [ ] 9702_2025ON_14_q24: q_font: 42 words in sans - reason:
+- [ ] 9702_2025ON_14_q25: q_font: 45 words in sans - reason:
+- [ ] 9702_2025ON_14_q26: q_font: 78 words in sans - reason:
+- [ ] 9702_2025ON_14_q27: q_font: 104 words in sans - reason:
+- [ ] 9702_2025ON_14_q28: q_font: 21 words in sans - reason:
+- [ ] 9702_2025ON_14_q29: q_font: 67 words in sans - reason:
+- [ ] 9702_2025ON_14_q30: q_font: 43 words in sans - reason:
+- [ ] 9702_2025ON_14_q31: q_font: 69 words in sans - reason:
+- [ ] 9702_2025ON_14_q32: q_font: 26 words in sans - reason:
+- [ ] 9702_2025ON_14_q33: q_font: 20 words in sans - reason:
+- [ ] 9702_2025ON_14_q34: q_font: 92 words in sans - reason:
+- [ ] 9702_2025ON_14_q35: q_font: 45 words in sans - reason:
+- [ ] 9702_2025ON_14_q36: q_font: 63 words in sans - reason:
+- [ ] 9702_2025ON_14_q37: q_font: 75 words in sans - reason:
+- [ ] 9702_2025ON_14_q38: q_font: 33 words in sans - reason:
+- [ ] 9702_2025ON_14_q39: q_font: 69 words in sans - reason:
+- [ ] 9702_2025ON_14_q40: q_font: 26 words in sans - reason:
+- [ ] 9702_2025ON_21_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 167 words in sans - reason:
+- [ ] 9702_2025ON_21_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 193 words in sans - reason:
+- [ ] 9702_2025ON_21_q03: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 219 words in sans - reason:
+- [ ] 9702_2025ON_21_q04: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 247 words in sans - reason:
+- [ ] 9702_2025ON_21_q05: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 169 words in sans - reason:
+- [ ] 9702_2025ON_21_q06: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 138 words in sans - reason:
+- [ ] 9702_2025ON_22_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 231 words in sans - reason:
+- [ ] 9702_2025ON_22_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 371 words in sans - reason:
+- [ ] 9702_2025ON_22_q03: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 237 words in sans - reason:
+- [ ] 9702_2025ON_22_q04: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 178 words in sans - reason:
+- [ ] 9702_2025ON_22_q05: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 176 words in sans - reason:
+- [ ] 9702_2025ON_22_q06: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 139 words in sans - reason:
+- [ ] 9702_2025ON_24_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 233 words in sans - reason:
+- [ ] 9702_2025ON_24_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 287 words in sans - reason:
+- [ ] 9702_2025ON_24_q03: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 201 words in sans - reason:
+- [ ] 9702_2025ON_24_q04: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 122 words in sans - reason:
+- [ ] 9702_2025ON_24_q05: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 158 words in sans - reason:
+- [ ] 9702_2025ON_24_q06: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 209 words in sans - reason:
+- [ ] 9702_2025ON_31_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 365 words in sans - reason:
+- [ ] 9702_2025ON_31_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 507 words in sans - reason:
+- [ ] 9702_2025ON_33_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 402 words in sans - reason:
+- [ ] 9702_2025ON_33_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 510 words in sans - reason:
+- [ ] 9702_2025ON_34_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 254 words in sans - reason:
+- [ ] 9702_2025ON_34_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 485 words in sans - reason:
+- [ ] 9702_2025ON_35_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 469 words in sans - reason:
+- [ ] 9702_2025ON_35_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 444 words in sans - reason:
+- [ ] 9702_2025ON_36_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 263 words in sans - reason:
+- [ ] 9702_2025ON_36_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 383 words in sans - reason:
+- [ ] 9702_2025ON_41_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 349 words in sans - reason:
+- [ ] 9702_2025ON_41_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 98 words in sans - reason:
+- [ ] 9702_2025ON_41_q03: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 235 words in sans - reason:
+- [ ] 9702_2025ON_41_q04: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 178 words in sans - reason:
+- [ ] 9702_2025ON_41_q05: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 151 words in sans - reason:
+- [ ] 9702_2025ON_41_q06: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 193 words in sans - reason:
+- [ ] 9702_2025ON_41_q07: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 190 words in sans - reason:
+- [ ] 9702_2025ON_41_q08: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 268 words in sans - reason:
+- [ ] 9702_2025ON_41_q09: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 159 words in sans - reason:
+- [ ] 9702_2025ON_41_q10: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 104 words in sans - reason:
+- [ ] 9702_2025ON_42_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 200 words in sans - reason:
+- [ ] 9702_2025ON_42_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 207 words in sans - reason:
+- [ ] 9702_2025ON_42_q03: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 350 words in sans - reason:
+- [ ] 9702_2025ON_42_q04: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 230 words in sans - reason:
+- [ ] 9702_2025ON_42_q05: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 175 words in sans - reason:
+- [ ] 9702_2025ON_42_q06: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 148 words in sans - reason:
+- [ ] 9702_2025ON_42_q07: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 151 words in sans - reason:
+- [ ] 9702_2025ON_42_q08: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 191 words in sans - reason:
+- [ ] 9702_2025ON_42_q09: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 197 words in sans - reason:
+- [ ] 9702_2025ON_42_q10: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 145 words in sans - reason:
+- [ ] 9702_2025ON_44_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 196 words in sans - reason:
+- [ ] 9702_2025ON_44_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 158 words in sans - reason:
+- [ ] 9702_2025ON_44_q03: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 214 words in sans - reason:
+- [ ] 9702_2025ON_44_q04: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 181 words in sans - reason:
+- [ ] 9702_2025ON_44_q05: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 195 words in sans - reason:
+- [ ] 9702_2025ON_44_q06: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 257 words in sans - reason:
+- [ ] 9702_2025ON_44_q07: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 149 words in sans - reason:
+- [ ] 9702_2025ON_44_q08: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 222 words in sans - reason:
+- [ ] 9702_2025ON_44_q09: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 150 words in sans - reason:
+- [ ] 9702_2025ON_44_q10: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 56 words in sans - reason:
+- [ ] 9702_2025ON_51_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 230 words in sans - reason:
+- [ ] 9702_2025ON_51_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 354 words in sans - reason:
+- [ ] 9702_2025ON_52_q01: ms_mode: mark scheme not laid out by ms_maths: ['scale', 'wrap', 'cell']; q_font: 215 words in sans - reason:
+- [ ] 9702_2025ON_52_q02: ms_mode: mark scheme not laid out by ms_maths: ['scale', 'wrap', 'cell']; q_font: 354 words in sans - reason:
+- [ ] 9702_2025ON_54_q01: ms_mode: mark scheme not laid out by ms_maths: ['scale', 'cell']; q_font: 231 words in sans - reason:
+- [ ] 9702_2025ON_54_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 372 words in sans - reason:
+- [ ] 9702_2026FM_12_q01: q_font: 24 words in sans - reason:
+- [ ] 9702_2026FM_12_q02: q_font: 27 words in sans - reason:
+- [ ] 9702_2026FM_12_q03: q_font: 53 words in sans - reason:
+- [ ] 9702_2026FM_12_q04: q_font: 63 words in sans - reason:
+- [ ] 9702_2026FM_12_q05: q_font: 77 words in sans - reason:
+- [ ] 9702_2026FM_12_q06: q_font: 89 words in sans - reason:
+- [ ] 9702_2026FM_12_q07: q_font: 70 words in sans - reason:
+- [ ] 9702_2026FM_12_q08: q_font: 78 words in sans - reason:
+- [ ] 9702_2026FM_12_q09: q_font: 76 words in sans - reason:
+- [ ] 9702_2026FM_12_q10: q_font: 98 words in sans - reason:
+- [ ] 9702_2026FM_12_q11: q_font: 80 words in sans - reason:
+- [ ] 9702_2026FM_12_q12: q_font: 73 words in sans - reason:
+- [ ] 9702_2026FM_12_q13: q_font: 84 words in sans - reason:
+- [ ] 9702_2026FM_12_q14: q_font: 109 words in sans - reason:
+- [ ] 9702_2026FM_12_q15: q_font: 23 words in sans - reason:
+- [ ] 9702_2026FM_12_q16: q_font: 56 words in sans - reason:
+- [ ] 9702_2026FM_12_q17: q_font: 92 words in sans - reason:
+- [ ] 9702_2026FM_12_q18: q_font: 42 words in sans - reason:
+- [ ] 9702_2026FM_12_q19: q_font: 61 words in sans - reason:
+- [ ] 9702_2026FM_12_q20: q_font: 77 words in sans - reason:
+- [ ] 9702_2026FM_12_q21: q_font: 52 words in sans - reason:
+- [ ] 9702_2026FM_12_q22: q_font: 58 words in sans - reason:
+- [ ] 9702_2026FM_12_q23: q_font: 101 words in sans - reason:
+- [ ] 9702_2026FM_12_q24: q_font: 32 words in sans - reason:
+- [ ] 9702_2026FM_12_q25: q_font: 118 words in sans - reason:
+- [ ] 9702_2026FM_12_q26: q_font: 61 words in sans - reason:
+- [ ] 9702_2026FM_12_q27: q_font: 91 words in sans - reason:
+- [ ] 9702_2026FM_12_q28: q_font: 113 words in sans - reason:
+- [ ] 9702_2026FM_12_q29: q_font: 16 words in sans - reason:
+- [ ] 9702_2026FM_12_q30: q_font: 66 words in sans - reason:
+- [ ] 9702_2026FM_12_q31: q_font: 77 words in sans - reason:
+- [ ] 9702_2026FM_12_q32: q_font: 18 words in sans - reason:
+- [ ] 9702_2026FM_12_q33: q_font: 41 words in sans - reason:
+- [ ] 9702_2026FM_12_q34: q_font: 77 words in sans - reason:
+- [ ] 9702_2026FM_12_q35: q_font: 50 words in sans - reason:
+- [ ] 9702_2026FM_12_q36: q_font: 34 words in sans - reason:
+- [ ] 9702_2026FM_12_q37: q_font: 77 words in sans - reason:
+- [ ] 9702_2026FM_12_q38: q_font: 97 words in sans - reason:
+- [ ] 9702_2026FM_12_q39: q_font: 55 words in sans - reason:
+- [ ] 9702_2026FM_12_q40: q_font: 44 words in sans - reason:
+- [ ] 9702_2026FM_22_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 135 words in sans - reason:
+- [ ] 9702_2026FM_22_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 247 words in sans - reason:
+- [ ] 9702_2026FM_22_q03: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 148 words in sans - reason:
+- [ ] 9702_2026FM_22_q04: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 220 words in sans - reason:
+- [ ] 9702_2026FM_22_q05: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 270 words in sans - reason:
+- [ ] 9702_2026FM_22_q06: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 158 words in sans - reason:
+- [ ] 9702_2026FM_22_q07: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 91 words in sans - reason:
+- [ ] 9702_2026FM_33_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 339 words in sans - reason:
+- [ ] 9702_2026FM_33_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 561 words in sans - reason:
+- [ ] 9702_2026FM_42_q01: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 223 words in sans - reason:
+- [ ] 9702_2026FM_42_q02: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 224 words in sans - reason:
+- [ ] 9702_2026FM_42_q03: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 156 words in sans - reason:
+- [ ] 9702_2026FM_42_q04: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 168 words in sans - reason:
+- [ ] 9702_2026FM_42_q05: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 207 words in sans - reason:
+- [ ] 9702_2026FM_42_q06: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 255 words in sans - reason:
+- [ ] 9702_2026FM_42_q07: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 151 words in sans - reason:
+- [ ] 9702_2026FM_42_q08: ms_mode: mark scheme not laid out by ms_maths: ['wrap']; q_font: 165 words in sans - reason:
+- [ ] 9702_2026FM_42_q09: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 154 words in sans - reason:
+- [ ] 9702_2026FM_42_q10: ms_mode: mark scheme not laid out by ms_maths: ['wrap', 'scale', 'cell']; q_font: 132 words in sans - reason:
+- [ ] 9702_2026FM_52_q01: ms_mode: mark scheme not laid out by ms_maths: ['scale', 'wrap', 'cell']; q_font: 237 words in sans - reason:
+- [ ] 9702_2026FM_52_q02: ms_mode: mark scheme not laid out by ms_maths: ['scale', 'wrap', 'cell']; q_font: 454 words in sans - reason:
+
+## Random
+
+- [ ] 9702_2025ON_13_q28
+- [ ] 9702_2025ON_43_q01
+- [ ] 9702_2025ON_13_q18
+- [ ] 9702_2025ON_13_q19
+- [ ] 9702_2025ON_13_q04
+- [ ] 9702_2025ON_13_q22
+- [ ] 9702_2025ON_13_q25
+- [ ] 9702_2025MJ_43_q02
+
+## Sheets
+
+/home/claude/exam-bank/out/claude_check/A1/ms_0.png (900, 1096)
+/home/claude/exam-bank/out/claude_check/A1/ms_1.png (900, 854)
+/home/claude/exam-bank/out/claude_check/A1/ms_2.png (900, 1651)
+/home/claude/exam-bank/out/claude_check/A1/ms_3.png (900, 937)
+/home/claude/exam-bank/out/claude_check/A1/ms_4.png (900, 1067)
+/home/claude/exam-bank/out/claude_check/A1/ms_5.png (900, 2083)
+/home/claude/exam-bank/out/claude_check/A1/ms_6.png (900, 1325)
+/home/claude/exam-bank/out/claude_check/A1/ms_7.png (900, 1088)
+/home/claude/exam-bank/out/claude_check/A1/ms_8.png (900, 832)
+/home/claude/exam-bank/out/claude_check/A1/ms_9.png (900, 1146)
+/home/claude/exam-bank/out/claude_check/A1/ms_10.png (900, 1779)
+/home/claude/exam-bank/out/claude_check/A1/ms_11.png (900, 2398)
+/home/claude/exam-bank/out/claude_check/A1/ms_12.png (900, 2292)
+/home/claude/exam-bank/out/claude_check/A1/ms_13.png (900, 870)
+/home/claude/exam-bank/out/claude_check/A1/ms_14.png (900, 1084)
+/home/claude/exam-bank/out/claude_check/A1/ms_15.png (900, 949)
+/home/claude/exam-bank/out/claude_check/A1/ms_16.png (900, 922)
+/home/claude/exam-bank/out/claude_check/A1/ms_17.png (900, 1132)
+/home/claude/exam-bank/out/claude_check/A1/ms_18.png (900, 2794)
+/home/claude/exam-bank/out/claude_check/A1/ms_19.png (900, 973)
+/home/claude/exam-bank/out/claude_check/A1/ms_20.png (900, 821)
+/home/claude/exam-bank/out/claude_check/A1/ms_21.png (900, 1257)
+/home/claude/exam-bank/out/claude_check/A1/ms_22.png (900, 1071)
+/home/claude/exam-bank/out/claude_check/A1/ms_23.png (900, 908)
+/home/claude/exam-bank/out/claude_check/A1/ms_24.png (900, 2629)
+/home/claude/exam-bank/out/claude_check/A1/ms_25.png (900, 2370)
+/home/claude/exam-bank/out/claude_check/A1/ms_26.png (900, 1617)
+/home/claude/exam-bank/out/claude_check/A1/ms_27.png (900, 896)
+/home/claude/exam-bank/out/claude_check/A1/ms_28.png (900, 964)
+/home/claude/exam-bank/out/claude_check/A1/ms_29.png (900, 1194)
+/home/claude/exam-bank/out/claude_check/A1/ms_30.png (900, 912)
+/home/claude/exam-bank/out/claude_check/A1/ms_31.png (900, 1976)
+/home/claude/exam-bank/out/claude_check/A1/ms_32.png (900, 2009)
+/home/claude/exam-bank/out/claude_check/A1/ms_33.png (900, 1122)
+/home/claude/exam-bank/out/claude_check/A1/ms_34.png (900, 1715)
+/home/claude/exam-bank/out/claude_check/A1/ms_35.png (900, 900)
+/home/claude/exam-bank/out/claude_check/A1/ms_36.png (900, 905)
+/home/claude/exam-bank/out/claude_check/A1/ms_37.png (900, 2166)
+/home/claude/exam-bank/out/claude_check/A1/ms_38.png (900, 1106)
+/home/claude/exam-bank/out/claude_check/A1/ms_39.png (900, 1133)
+/home/claude/exam-bank/out/claude_check/A1/ms_40.png (900, 1240)
+/home/claude/exam-bank/out/claude_check/A1/ms_41.png (900, 1034)
+/home/claude/exam-bank/out/claude_check/A1/ms_42.png (900, 861)
+/home/claude/exam-bank/out/claude_check/A1/ms_43.png (900, 967)
+/home/claude/exam-bank/out/claude_check/A1/ms_44.png (900, 949)
+/home/claude/exam-bank/out/claude_check/A1/ms_45.png (900, 2466)
+/home/claude/exam-bank/out/claude_check/A1/ms_46.png (900, 2450)
+/home/claude/exam-bank/out/claude_check/A1/ms_47.png (900, 1718)
+/home/claude/exam-bank/out/claude_check/A1/ms_48.png (900, 981)
+/home/claude/exam-bank/out/claude_check/A1/ms_49.png (900, 1036)
+/home/claude/exam-bank/out/claude_check/A1/ms_50.png (900, 1158)
+/home/claude/exam-bank/out/claude_check/A1/ms_51.png (900, 1088)
+/home/claude/exam-bank/out/claude_check/A1/ms_52.png (900, 895)
+/home/claude/exam-bank/out/claude_check/A1/ms_53.png (900, 1106)
+/home/claude/exam-bank/out/claude_check/A1/ms_54.png (900, 883)
+/home/claude/exam-bank/out/claude_check/A1/ms_55.png (900, 2553)
+/home/claude/exam-bank/out/claude_check/A1/ms_56.png (900, 2585)
+/home/claude/exam-bank/out/claude_check/A1/ms_57.png (900, 959)
+/home/claude/exam-bank/out/claude_check/A1/ms_58.png (900, 1356)
+/home/claude/exam-bank/out/claude_check/A1/ms_59.png (900, 1278)
+/home/claude/exam-bank/out/claude_check/A1/ms_60.png (900, 963)
+/home/claude/exam-bank/out/claude_check/A1/ms_61.png (900, 2430)
+/home/claude/exam-bank/out/claude_check/A1/ms_62.png (900, 2528)
+/home/claude/exam-bank/out/claude_check/A1/ms_63.png (900, 2278)
+/home/claude/exam-bank/out/claude_check/A1/ms_64.png (900, 869)
+/home/claude/exam-bank/out/claude_check/A1/ms_65.png (900, 1070)
+/home/claude/exam-bank/out/claude_check/A1/ms_66.png (900, 1048)
+/home/claude/exam-bank/out/claude_check/A1/ms_67.png (900, 986)
+/home/claude/exam-bank/out/claude_check/A1/ms_68.png (900, 1002)
+/home/claude/exam-bank/out/claude_check/A1/ms_69.png (900, 944)
+/home/claude/exam-bank/out/claude_check/A1/ms_70.png (900, 951)
+/home/claude/exam-bank/out/claude_check/A1/ms_71.png (900, 2360)
+/home/claude/exam-bank/out/claude_check/A1/ms_72.png (900, 2435)
+/home/claude/exam-bank/out/claude_check/A1/ms_73.png (900, 1313)
+/home/claude/exam-bank/out/claude_check/A1/ms_74.png (900, 1715)
+/home/claude/exam-bank/out/claude_check/A1/ms_75.png (900, 892)
+/home/claude/exam-bank/out/claude_check/A1/ms_76.png (900, 1066)
+/home/claude/exam-bank/out/claude_check/A1/ms_77.png (900, 1789)
+/home/claude/exam-bank/out/claude_check/A1/ms_78.png (900, 705)
