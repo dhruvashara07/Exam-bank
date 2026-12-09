@@ -1,0 +1,39 @@
+name: Fetch papers
+
+# Downloads missing past papers from public mirrors (pipeline/fetch_papers.py), files them and stores them in
+# Releases like a store-* branch (nothing is processed). Run by hand: Actions -> Fetch papers -> Run workflow,
+# 'names' = Cambridge file names separated by spaces (9702_m23_qp_12.pdf ...).
+on:
+  workflow_dispatch:
+    inputs:
+      names:
+        description: 'file names, space separated'
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bank
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - name: Download, file, store in Releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 -m pip install -q pymupdf
+          python3 pipeline/fetch_papers.py ${{ inputs.names }}
+          python3 pipeline/inbox.py || true
+          python3 pipeline/raw_store.py upload
+          git config user.name "exam-bank bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add raw/manifest.json
+          SKIP_WAIT=1 pipeline/push.sh "Fetched papers stored: ${{ inputs.names }}"
