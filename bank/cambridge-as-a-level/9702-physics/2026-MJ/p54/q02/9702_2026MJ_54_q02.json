@@ -1,0 +1,819 @@
+{
+ "id": "9702_2026MJ_54_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    59.8,
+    570.0,
+    450.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 49.1,
+    "height_pt": 390.2
+   }
+  }
+ ],
+ "text": "2\nA student places a steel strip of thickness d and width w between two blocks that are fixed to the\nbench. A load is added to the strip as shown in Figure 2.1.\nd\nload\nsteel strip\nblocks\nL\nbench\nThe distance between the blocks and the centre of gravity of the load is L.\nThe load is displaced a small distance and released so that it oscillates. The time t for\n20 oscillations is measured. The period T of the oscillations is calculated.\nThe experiment is repeated for steel strips with the same thickness but different widths.\nIt is suggested that T and w are related by the equation\nE = 16π2ML3\nwT 2d 3\nwhere E is the Young modulus of steel and M is the mass of the load.",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Figure 2.1",
+   "page": 5,
+   "bbox": [
+    69.5,
+    99.5,
+    345.5,
+    279.0
+   ],
+   "id": "9702_2026MJ_54_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Table 2.1",
+   "page": 6,
+   "bbox": [
+    92.0,
+    93.0,
+    549.5,
+    383.0
+   ],
+   "id": "9702_2026MJ_54_q02b_table2-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      455.5,
+      570.0,
+      645.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "gradient =  …… [1]",
+      "working_gap_pt": 130.6,
+      "height_pt": 190.0
+     }
+    }
+   ],
+   "text": "A graph is plotted of T 2 on the y-axis against 1\nw on the x-axis.\nDetermine an expression for the gradient.\ngradient =  ......................................................... [1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "16π ML\n2\n3\nGradient =\n3\nEd",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        58.0,
+        76.5,
+        783.9199829101562,
+        117.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A graph is plotted of T<sup>2</sup> on the y-axis against \\(\\frac{1}{w}\\) on the x-axis.",
+     "text": "A graph is plotted of T2 on the y-axis against (1)/(w) on the x-axis."
+    },
+    {
+     "type": "text",
+     "html": "Determine an expression for the gradient.",
+     "text": "Determine an expression for the gradient."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "gradient ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      63.4,
+      570.0,
+      422.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 25.9,
+      "height_pt": 358.6
+     }
+    }
+   ],
+   "text": "Values of w, 1\nw and t are given in Table 2.1.\n1\nw / m–1\nT 2 / s2\nw / mm\nt / s\nT / s\n8.5\n118\n8.00 ± 0.08\n9.8\n102\n7.42 ± 0.08\n11.7\n85.5\n6.78 ± 0.08\n14.1\n70.9\n6.20 ± 0.08\n16.3\n61.3\n5.78 ± 0.08\n19.2\n52.1\n5.42 ± 0.08\nCalculate and record values of T / s and T 2 / s2 in Table 2.1. Include the absolute\nuncertainties in T and T 2.\n[2]",
+   "marks": 2,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "T / s\nT / s\n2\n2\n0.400\n0.160 or 0.1600\n0.371\n0.138 or 0.1376\n0.339\n0.115 or 0.1149\n0.310\n0.0961 or 0.09610\n0.289\n0.0835 or 0.08352\n0.271\n0.0734 or 0.07344\nValues of T as shown in table above.\n2\n2\nUncertainties in T and T :\nT: ± 0.004\nand\nT : from ± 0.003 to ± 0.002\n2",
+     "codes": [
+      "1",
+      "2",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        58.0,
+        120.5,
+        783.9199829101562,
+        391.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Values of w, \\(\\frac{1}{w}\\) and t are given in Table 2.1.",
+     "text": "Values of w, (1)/(w) and t are given in Table 2.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2026MJ_54_q02b_table2-1",
+     "caption": "Table 2.1"
+    },
+    {
+     "type": "text",
+     "html": "Calculate and record values of T / s and T<sup>2</sup> / s<sup>2</sup> in Table 2.1. Include the absolute uncertainties in T and T<sup>2</sup>.",
+     "text": "Calculate and record values of T / s and T2 / s2 in Table 2.1. Include the absolute uncertainties in T and T2."
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        440.9,
+        570.0,
+        465.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": -2.6,
+        "height_pt": 24.1
+       }
+      }
+     ],
+     "text": "Plot a graph of T 2 / s2 against 1\nw / m–1. Include error bars for T 2.\n[2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "Six points from (b) plotted correctly.\nMust be within half a small square. Diameter of points must\nbe less than half a small square.\n2\nError bars in T plotted correctly.\nAll error bars to be plotted. Total length of bar must be\naccurate to less than half a small square and symmetrical.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          58.0,
+          393.7,
+          783.9199829101562,
+          491.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of T<sup>2</sup> / s<sup>2</sup> against \\(\\frac{1}{w}\\) / m<sup>–1</sup>. Include error bars for T<sup>2</sup>.",
+       "text": "Plot a graph of T2 / s2 against (1)/(w) / m–1. Include error bars for T2."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        466.9,
+        570.0,
+        500.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 33.1
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph.\nLabel both lines.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "Straight line of best fit drawn.\nDo not accept line from top point to bottom point.\nThickness of the line should be less than half a small\nsquare.\nLine must pass between (65.0, 0.090) and (67.0, 0.090) and\nbetween (103.0, 0.140) and (104.0, 0.140)\nWorst acceptable line drawn.\nSteepest or shallowest possible line that passes through all\nthe error bars.\nThickness of the line should be less than half a small\nsquare.\nAll error bars must be plotted.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          76.5,
+          783.9199829101562,
+          249.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label both lines.",
+       "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label both lines."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        505.9,
+        570.0,
+        703.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient =  …… [2]",
+        "working_gap_pt": 153.3,
+        "height_pt": 197.6
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        62.0,
+        570.0,
+        737.0
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 45.8,
+        "height_pt": 675.0
+       }
+      }
+     ],
+     "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in\nyour answer.\ngradient =  ......................................................... [2]\n0.17\n0.16\n0.15\n0.14\n0.13\n0.12\nT2/s2\n0.11\n0.10\n0.09\n0.08\n0.07\n0.0650\n60\n70\n80\n90\n100\n110\n120\n1 /m–1\nw",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iii)",
+       "text": "Gradient determined with clear substitution of data points\ninto Δy / Δx; distance between data points must be greater\nthan half the length of the drawn line.\nGradient determined of worst acceptable line with clear\nsubstitution of data points into Δy / Δx\nuncertainty = (gradient of line of best fit – gradient of worst\nacceptable line)\nor\nuncertainty = ½ (steepest worst line gradient –\nshallowest worst line gradient)",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          252.0,
+          783.9199829101562,
+          439.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "text",
+       "html": "0.17",
+       "text": "0.17"
+      },
+      {
+       "type": "text",
+       "html": "0.16",
+       "text": "0.16"
+      },
+      {
+       "type": "text",
+       "html": "0.15",
+       "text": "0.15"
+      },
+      {
+       "type": "text",
+       "html": "0.14",
+       "text": "0.14"
+      },
+      {
+       "type": "text",
+       "html": "0.13",
+       "text": "0.13"
+      },
+      {
+       "type": "text",
+       "html": "0.12",
+       "text": "0.12"
+      },
+      {
+       "type": "text",
+       "html": "T<sup>2</sup> / s<sup>2</sup>",
+       "text": "T2 / s2"
+      },
+      {
+       "type": "text",
+       "html": "0.11",
+       "text": "0.11"
+      },
+      {
+       "type": "text",
+       "html": "0.10",
+       "text": "0.10"
+      },
+      {
+       "type": "text",
+       "html": "0.09",
+       "text": "0.09"
+      },
+      {
+       "type": "text",
+       "html": "0.08",
+       "text": "0.08"
+      },
+      {
+       "type": "text",
+       "html": "0.07",
+       "text": "0.07"
+      },
+      {
+       "type": "text",
+       "html": "0.0650",
+       "text": "0.0650"
+      },
+      {
+       "type": "text",
+       "html": "70 80 90 100 110 120",
+       "text": "70 80 90 100 110 120"
+      },
+      {
+       "type": "text",
+       "html": "\\(\\frac{1}{w}\\) m<sup>–1</sup> /",
+       "text": "(1)/(w) m–1 /"
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 45.8
+      }
+     ]
+    }
+   ],
+   "path": "2(c)"
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      203.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "d =  …… mm [1]",
+      "working_gap_pt": 59.7,
+      "height_pt": 143.2
+     }
+    }
+   ],
+   "text": "The thickness of the strips is measured several times:\n0.98 mm    0.99 mm    0.93 mm    0.97 mm    0.98 mm.\nDetermine the mean thickness d. Include the absolute uncertainty.\nd =  .................................................. mm [1]",
+   "marks": 1,
+   "path": "2(d)",
+   "mark_scheme": [
+    {
+     "label": "2(d)",
+     "text": "0.97 ± 0.03 (mm)",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        58.0,
+        441.7,
+        783.9199829101562,
+        477.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The thickness of the strips is measured several times:",
+     "text": "The thickness of the strips is measured several times:"
+    },
+    {
+     "type": "text",
+     "html": "0.98 mm 0.99 mm 0.93 mm 0.97 mm 0.98 mm.",
+     "text": "0.98 mm 0.99 mm 0.93 mm 0.97 mm 0.98 mm."
+    },
+    {
+     "type": "text",
+     "html": "Determine the mean thickness d. Include the absolute uncertainty.",
+     "text": "Determine the mean thickness d. Include the absolute uncertainty."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "d =",
+     "unit": "mm"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "e",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        221.5,
+        570.0,
+        398.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "E =  …… [2]",
+        "working_gap_pt": 93.7,
+        "height_pt": 177.0
+       }
+      }
+     ],
+     "text": "Using your answers to 2(a), 2(c)(iii) and 2(d), determine the value of E. Include an\nappropriate unit.\nData:\nM = (100 ± 5) g\nL = (26.2 ± 0.2) cm\nE =  ......................................................... [2]",
+     "marks": 2,
+     "path": "2(e)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(e)(i)",
+       "text": "E determined using gradient and E given to 2 or 3 sf\n2\n3\n16π ML\n0.284\nE =\n=\ngradient×d\n3\ngradient×d\n3\nE determined using gradient and\nE given with SI units with appropriate power of ten\nUnit of E: N m\n–2\nor Pa or kg m s\n–1 –2",
+       "codes": [
+        "1",
+        "1",
+        "9",
+        "3"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          76.5,
+          783.9199829101562,
+          259.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Using your answers to 2(a), 2(c)(iii) and 2(d), determine the value of E. Include an",
+       "text": "Using your answers to 2(a), 2(c)(iii) and 2(d), determine the value of E. Include an"
+      },
+      {
+       "type": "text",
+       "html": "appropriate unit.",
+       "text": "appropriate unit."
+      },
+      {
+       "type": "text",
+       "html": "Data: M = (100 ± 5) g",
+       "text": "Data: M = (100 ± 5) g"
+      },
+      {
+       "type": "text",
+       "html": "L = (26.2 ± 0.2) cm",
+       "text": "L = (26.2 ± 0.2) cm"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "E ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        404.3,
+        570.0,
+        529.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "percentage uncertainty in E =  …… % [1]",
+        "working_gap_pt": 93.7,
+        "height_pt": 125.2
+       }
+      }
+     ],
+     "text": "Determine the percentage uncertainty in E.\npercentage uncertainty in E =  ..................................................... % [1]",
+     "marks": 1,
+     "path": "2(e)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(e)(ii)",
+       "text": "Percentage uncertainty in E with method shown.\nΔM\n3Δd\n3ΔL\nΔgradient\n%uncertainty=\n+\n+\n+\n×100\n\n\nM\nL\ngradient\nd\n\n\n\nΔgradient\n3Δd\n\n%uncertainty= 5%+3×0.7%+\n%+\n%\n\n\ngradient\nd\n\n\nor\nCorrect substitution for max/min methods.",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          261.2,
+          783.9199829101562,
+          376.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the percentage uncertainty in E.",
+       "text": "Determine the percentage uncertainty in E."
+      },
+      {
+       "type": "text",
+       "html": "percentage uncertainty in E = …… %",
+       "text": "percentage uncertainty in E = …… %"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "2(e)"
+  },
+  {
+   "label": "f",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      548.0,
+      570.0,
+      740.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "w =  …… m [2]",
+      "working_gap_pt": 122.1,
+      "height_pt": 192.5
+     }
+    }
+   ],
+   "text": "The experiment is repeated. Determine the width w that gives a value of T of\n(0.500 ± 0.004) s. Include the absolute uncertainty.\nw =  ..................................................... m [2]\n[Total: 15]",
+   "marks": 2,
+   "path": "2(f)",
+   "mark_scheme": [
+    {
+     "label": "2(f)",
+     "text": "w determined to a minimum of 2 sf from 2(c)(iii) or 2(d) and\n2(e)(i) with clear method and correct power of ten.\ngradient\ngradient\nw =\n=\n=4×gradient\n2\n2\nT\n0.500\nor\n2\n3\n16π ML\n1.136\nw =\n=\n3 2\n3\nEd T\nEd\nAbsolute uncertainty determined with correct substitution.\nFor use of gradient from 2(c)(iii):\n Δgradient\n2×0.004\nΔw =\n+\n×w or\n\n\ngradient\n0.500\n\n\nCorrect substitution for max/min methods.\nmaxgradient\nmingradient\nΔw =\n−w or Δw =w −\n2\n2\n0.496\n0.504\nor\nFor use of d and E from 2(d) and 2(e)(i)\nΔM\n3ΔL\nΔE\n3Δd\n2ΔT \nΔw =\n+\n+\n+\n+\n×w or\n\n\n\nM\nL\nE\nd\nT\n\nCorrect substitution for max/min methods.\n 16π ×maxM×(max L)\n\n2\n3\nΔw =\n−w\n\n\nminE×(min d) ×(min T)\n3\n2\n\n\nor\n\n\n16π ×minM×(min L)\n2\n3\nΔw =w −\n\n\n3\n2\nmaxE×(max d) ×(maxT)\n\n",
+     "codes": [
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        58.0,
+        76.5,
+        783.9199829101562,
+        466.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The experiment is repeated. Determine the width w that gives a value of T of (0.500 ± 0.004) s. Include the absolute uncertainty.",
+     "text": "The experiment is repeated. Determine the width w that gives a value of T of (0.500 ± 0.004) s. Include the absolute uncertainty."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "w =",
+     "unit": "m"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "total_marks": 15,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2026,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 5,
+ "variant": 4,
+ "paper_code": "9702/54",
+ "paper_type": "planning_analysis_evaluation",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student places a steel strip of thickness d and width w between two blocks that <b>are</b> fixed to the bench. A load is added to the strip as shown in Figure 2.1.",
+   "text": "A student places a steel strip of thickness d and width w between two blocks that are fixed to the bench. A load is added to the strip as shown in Figure 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2026MJ_54_q02_fig2-1",
+   "caption": "Figure 2.1"
+  },
+  {
+   "type": "text",
+   "html": "The distance between the blocks and the centre of gravity of the load is L.",
+   "text": "The distance between the blocks and the centre of gravity of the load is L."
+  },
+  {
+   "type": "text",
+   "html": "The load is displaced a small distance and released so that it oscillates. The time t for oscillations is measured. The period T of the oscillations is calculated.",
+   "text": "The load is displaced a small distance and released so that it oscillates. The time t for oscillations is measured. The period T of the oscillations is calculated."
+  },
+  {
+   "type": "text",
+   "html": "The experiment is repeated for steel strips with the same thickness but different widths.",
+   "text": "The experiment is repeated for steel strips with the same thickness but different widths."
+  },
+  {
+   "type": "text",
+   "html": "It is suggested that T and w <b>are</b> related by the equation",
+   "text": "It is suggested that T and w are related by the equation"
+  },
+  {
+   "type": "text",
+   "html": "E = \\(\\frac{16π^{2}\\text{ML}^{3}}{\\text{wT} ^{2}d^{3}}\\)",
+   "text": "E = (16π2ML3)/(wT2d3)"
+  },
+  {
+   "type": "text",
+   "html": "where E is the Young modulus of steel and M is the mass of the load.",
+   "text": "where E is the Young modulus of steel and M is the mass of the load."
+  }
+ ]
+}

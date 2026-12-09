@@ -1,0 +1,483 @@
+{
+ "id": "9702_2026MJ_44_q01",
+ "number": 1,
+ "segments": [],
+ "text": "",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Figure 1.1",
+   "page": 4,
+   "bbox": [
+    92.5,
+    214.5,
+    487.5,
+    413.5
+   ],
+   "id": "9702_2026MJ_44_q01b_fig1-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Table 1.1",
+   "page": 5,
+   "bbox": [
+    92.0,
+    437.0,
+    520.0,
+    574.0
+   ],
+   "id": "9702_2026MJ_44_q01c_table1-1",
+   "part": "(c)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      158.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 15.0,
+      "height_pt": 98.2
+     }
+    }
+   ],
+   "text": "1\n(a) State Coulomb’s law.\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [2]",
+   "marks": 2,
+   "path": "1(a)",
+   "mark_scheme": [
+    {
+     "label": "1(a)",
+     "text": "(electric) force is (directly) proportional to product of charges\n(electric) force (between point charges) is inversely\nproportional to the square of their separation",
+     "codes": [
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        76.5,
+        783.9199829101562,
+        161.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "State Coulomb’s law.",
+     "text": "State Coulomb’s law."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      176.8,
+      570.0,
+      441.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 96.6,
+      "height_pt": 264.7
+     }
+    }
+   ],
+   "text": "In a model of an atom, an electron is in a circular orbit around a proton, as shown\nin Figure 1.1.\nelectron\norbit of electron\nproton\nThe electric potential energy of the electron is –1.09 × 10–18 J.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        30.0,
+        447.2,
+        570.0,
+        590.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 111.9,
+        "height_pt": 143.3
+       }
+      }
+     ],
+     "text": "Show that the radius of the orbit is 2.11 × 10–10 m.\n[1]",
+     "marks": 1,
+     "path": "1(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(i)",
+       "text": "(–) (1.09 × 10\n) = (–) (1.60 × 10\n–18\n–19 2\n) /\n(4π × 8.85 × 10\n× R) leading to R = 2.11 × 10\n–12\n–10\nm",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          163.4,
+          783.9199829101562,
+          224.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Show that the radius of the orbit is 2.11 × 10<sup>–10</sup> m.",
+       "text": "Show that the radius of the orbit is 2.11 × 10–10 m."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 111.9
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        30.0,
+        596.1,
+        570.0,
+        742.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "force =  …… N [1]",
+        "working_gap_pt": 102.2,
+        "height_pt": 146.4
+       }
+      }
+     ],
+     "text": "Use the information in 1(b)(i) to determine the magnitude of the electric force between\nthe electron and the proton.\nforce =  ...................................................... N [1]",
+     "marks": 1,
+     "path": "1(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(ii)",
+       "text": "F = (1.60 × 10\n) / [4π × 8.85 × 10\n× (2.11 × 10\n–19 2\n–12\n–10 2\n) ]\n= 5.17 × 10 N\n–9",
+       "codes": [
+        "A1",
+        "9"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          226.7,
+          783.9199829101562,
+          301.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Use the information in 1(b)(i) to determine the magnitude of the electric force between the electron and the proton.",
+       "text": "Use the information in 1(b)(i) to determine the magnitude of the electric force between the electron and the proton."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "force =",
+       "unit": "N"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        59.8,
+        570.0,
+        182.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "acceleration =  …… m s–2 [1]",
+        "working_gap_pt": 89.3,
+        "height_pt": 122.2
+       }
+      }
+     ],
+     "text": "Calculate the centripetal acceleration of the electron.\nacceleration =  ................................................ m s–2 [1]",
+     "marks": 1,
+     "path": "1(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(iii)",
+       "text": "a = (5.17 × 10 ) / (9.11 × 10\n–9\n–31\n)\n= 5.68 × 10 m s\n21\n–2",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          303.4,
+          783.9199829101562,
+          352.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the centripetal acceleration of the electron.",
+       "text": "Calculate the centripetal acceleration of the electron."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "acceleration =",
+       "unit": "m s–2"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        187.7,
+        570.0,
+        338.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "period =  …… s [2]",
+        "working_gap_pt": 119.3,
+        "height_pt": 150.8
+       }
+      }
+     ],
+     "text": "Use your answer in 1(b)(iii) to determine the period of the orbit of the electron.\nperiod =  ...................................................... s [2]",
+     "marks": 2,
+     "path": "1(b)(iv)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(iv)",
+       "text": "a = rω and ω = 2π / T\n2\nT = 2π √[(2.11 × 10\n) / (5.68 × 10 )]\n–10\n21\n= 1.21 × 10\n–15\ns",
+       "codes": [
+        "C1",
+        "2",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          354.7,
+          783.9199829101562,
+          453.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Use your answer in 1(b)(iii) to determine the period of the orbit of the electron.",
+       "text": "Use your answer in 1(b)(iii) to determine the period of the orbit of the electron."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "period =",
+       "unit": "s"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "1(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "In a model of an atom, an electron is in a circular orbit around a proton, as shown in Figure 1.1.",
+     "text": "In a model of an atom, an electron is in a circular orbit around a proton, as shown in Figure 1.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2026MJ_44_q01b_fig1-1",
+     "caption": "Figure 1.1"
+    },
+    {
+     "type": "text",
+     "html": "The electric potential energy of the electron is –1.09 × 10<sup>–18</sup> J.",
+     "text": "The electric potential energy of the electron is –1.09 × 10–18 J."
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      357.0,
+      570.0,
+      613.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 19.9,
+      "height_pt": 256.5
+     }
+    }
+   ],
+   "text": "The electron in 1(b) emits a photon so that the electric potential energy of the electron\ndecreases. The electron remains in a circular orbit around the proton.\nBy placing one tick (✓) in each row, complete Table 1.1 to show how the quantities indicated\nfor the electron change when the potential energy decreases.\ndecreases\nstays the same\nincreases\nradius of orbit\ncentripetal acceleration\nangular speed\n[3]\n[Total: 10]",
+   "marks": 3,
+   "path": "1(c)",
+   "mark_scheme": [
+    {
+     "label": "1(c)",
+     "text": "radius:\ndecreases\nacceleration:\nincreases\nangular speed :\nincreases",
+     "codes": [
+      "B1",
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        58.0,
+        76.5,
+        783.9199829101562,
+        179.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The electron in 1(b) emits a photon so that the electric potential energy of the electron decreases. The electron remains in a circular orbit around the proton.",
+     "text": "The electron in 1(b) emits a photon so that the electric potential energy of the electron decreases. The electron remains in a circular orbit around the proton."
+    },
+    {
+     "type": "text",
+     "html": "By placing <b>one</b> tick (✓) in each row, complete Table 1.1 to show how the quantities indicated for the electron change when the potential energy decreases.",
+     "text": "By placing one tick (✓) in each row, complete Table 1.1 to show how the quantities indicated for the electron change when the potential energy decreases."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2026MJ_44_q01c_table1-1",
+     "caption": "Table 1.1"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2026,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 4,
+ "paper_code": "9702/44",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

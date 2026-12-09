@@ -1,0 +1,615 @@
+{
+ "id": "9702_2026MJ_22_q05",
+ "number": 5,
+ "segments": [],
+ "text": "",
+ "marks": 12,
+ "figures": [
+  {
+   "caption": "Figure 5.1",
+   "page": 14,
+   "bbox": [
+    92.0,
+    99.5,
+    323.5,
+    311.5
+   ],
+   "id": "9702_2026MJ_22_q05a_fig5-1",
+   "part": "(a)",
+   "alt": ""
+  },
+  {
+   "caption": "Figure 5.2",
+   "page": 15,
+   "bbox": [
+    92.0,
+    112.5,
+    296.0,
+    334.5
+   ],
+   "id": "9702_2026MJ_22_q05b_fig5-2",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Figure 5.3",
+   "page": 16,
+   "bbox": [
+    92.0,
+    86.5,
+    330.0,
+    303.5
+   ],
+   "id": "9702_2026MJ_22_q05c_fig5-3",
+   "part": "(c)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      636.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 191.5,
+      "height_pt": 576.2
+     }
+    }
+   ],
+   "text": "5\n(a) Three resistors of resistances R1, R2 and R3 are connected in a network in parallel as shown\nin Figure 5.1.\nV\nI1\nR1\nIT\nI2\nR2\nI3\nR3\nThe currents in the resistors are I1, I2 and I3 respectively. The total current entering the\nnetwork is IT. The potential difference (p.d.) across the resistors is V.\nDerive the equation\n1\n= 1\n+ 1\n+ 1\nRT\nR1\nR2\nR3\nwhere RT is the total resistance of the network.\n[2]",
+   "marks": 2,
+   "path": "5(a)",
+   "mark_scheme": [
+    {
+     "label": "5(a)",
+     "text": "I = I + I + I\nT\n1\n2\n3\neither (V / RT) = (V / R1) + (V / R2) + (V / R3)\nor (IT / V) = (I1 / V) + (I2 / V) + (I3 / V)\nand 1 / R = 1 / R + 1 / R + 1 / R\nT\n1\n2\n3",
+     "codes": [
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        58.0,
+        76.5,
+        783.9199829101562,
+        226.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Three resistors of resistances R<sub>1</sub>, R<sub>2</sub> and R<sub>3</sub> are connected in a network in parallel as shown",
+     "text": "Three resistors of resistances R1, R2 and R3 are connected in a network in parallel as shown"
+    },
+    {
+     "type": "text",
+     "html": "in Figure 5.1.",
+     "text": "in Figure 5.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2026MJ_22_q05a_fig5-1",
+     "caption": "Figure 5.1"
+    },
+    {
+     "type": "text",
+     "html": "The currents in the resistors are I<sub>1</sub>, I<sub>2</sub> and I<sub>3</sub> respectively. The total current entering the network is I<sub>T</sub>. The potential difference (p.d.) across the resistors is V.",
+     "text": "The currents in the resistors are I1, I2 and I3 respectively. The total current entering the network is IT. The potential difference (p.d.) across the resistors is V."
+    },
+    {
+     "type": "text",
+     "html": "Derive the equation",
+     "text": "Derive the equation"
+    },
+    {
+     "type": "text",
+     "html": "\\(\\frac{1}{R}\\) = \\(\\frac{1}{R}\\) + \\(\\frac{1}{R}\\) + \\(\\frac{1}{R}\\) <sub>T</sub>",
+     "text": "(1)/(R) = (1)/(R) + (1)/(R) + (1)/(R) T"
+    },
+    {
+     "type": "text",
+     "html": "<sub>1</sub>",
+     "text": "1"
+    },
+    {
+     "type": "text",
+     "html": "<sub>2</sub>",
+     "text": "2"
+    },
+    {
+     "type": "text",
+     "html": "<sub>3</sub>",
+     "text": "3"
+    },
+    {
+     "type": "text",
+     "html": "where R<sub>T</sub> is the total resistance of the network.",
+     "text": "where RT is the total resistance of the network."
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 191.5
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 15,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      336.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 135.3,
+      "height_pt": 276.7
+     }
+    }
+   ],
+   "text": "Two identical resistance wires, each of resistance 2.8 Ω, are connected in parallel to a\nbattery with negligible internal resistance and electromotive force (e.m.f.) 12 V as shown\nin Figure 5.2.\n12V\nresistance wires",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        342.1,
+        570.0,
+        506.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "current =  …… A [2]",
+        "working_gap_pt": 132.4,
+        "height_pt": 163.9
+       }
+      }
+     ],
+     "text": "Calculate the current in the battery.\ncurrent =  ....................................................... A [2]",
+     "marks": 2,
+     "path": "5(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(i)",
+       "text": "R(T) = (1 / 2.8 + 1 / 2.8)\n–1\n= 1.4\ncurrent in battery = V / R(T)\n= 12 / 1.4\n= 8.6 A\nOR\nI = 12 / 2.8\n= 4.3\ncurrent in battery = 4.3 + 4.3\n= 8.6 A",
+       "codes": [
+        "C1",
+        "A1",
+        "(C1)",
+        "(A1)"
+       ],
+       "segments": [
+        {
+         "page": 17,
+         "bbox": [
+          58.0,
+          228.1,
+          783.9199829101562,
+          439.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the current in the battery.",
+       "text": "Calculate the current in the battery."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "current =",
+       "unit": "A"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        511.5,
+        570.0,
+        737.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "speed =  …… m s–1 [2]",
+        "working_gap_pt": 127.9,
+        "height_pt": 226.0
+       }
+      }
+     ],
+     "text": "Each resistance wire has a cross-sectional area of 6.1 × 10–6 m2.\nThe wires are made from a metal with a number density of charge carriers (free\nelectrons) of 8.5 × 1028 m–3.\nCalculate the average drift speed of the charge carriers in the wires.\nspeed =  ................................................ m s–1 [2]",
+     "marks": 2,
+     "path": "5(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(ii)",
+       "text": "v = I / Anq\n= (8.6 / 2) / (6.1 × 10\n× 8.5 × 10\n× 1.6 × 10\n–6\n28\n–19\n)\n= 5.2 ×10\n–5\nm s\n–1",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 18,
+         "bbox": [
+          58.0,
+          76.5,
+          783.9199829101562,
+          227.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Each resistance wire has a cross-sectional area of 6.1 × 10<sup>–6</sup> m<sup>2</sup>.",
+       "text": "Each resistance wire has a cross-sectional area of 6.1 × 10–6 m2."
+      },
+      {
+       "type": "text",
+       "html": "The wires <b>are</b> made from a metal with a number density of charge carriers (free electrons) of 8.5 × 10<sup>28</sup> m<sup>–3</sup>.",
+       "text": "The wires are made from a metal with a number density of charge carriers (free electrons) of 8.5 × 1028 m–3."
+      },
+      {
+       "type": "text",
+       "html": "Calculate the average drift speed of the charge carriers in the wires.",
+       "text": "Calculate the average drift speed of the charge carriers in the wires."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "speed =",
+       "unit": "m s–1"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "5(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Two identical resistance wires, each of resistance 2.8 Ω, are connected in parallel to a battery with negligible internal resistance and electromotive force (e.m.f.) 12 V as shown in Figure 5.2.",
+     "text": "Two identical resistance wires, each of resistance 2.8 Ω, are connected in parallel to a battery with negligible internal resistance and electromotive force (e.m.f.) 12 V as shown in Figure 5.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2026MJ_22_q05b_fig5-2",
+     "caption": "Figure 5.2"
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      342.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 72.1,
+      "height_pt": 282.2
+     }
+    }
+   ],
+   "text": "A component X is added to the circuit in 5(b) as shown in Figure 5.3.\n12V\n5.0A\nX\nresistance wires\nThe current in the battery is now 5.0 A.\nThe resistance of each resistance wire remains 2.8 Ω.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        30.0,
+        350.0,
+        570.0,
+        396.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 15.0,
+        "height_pt": 46.5
+       }
+      }
+     ],
+     "text": "State the name of component X.\n..................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "5(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "5(c)(i)",
+       "text": "light-dependent resistor",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 18,
+         "bbox": [
+          58.0,
+          229.2,
+          783.9199829101562,
+          251.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State the name of component X.",
+       "text": "State the name of component X."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        30.0,
+        402.1,
+        570.0,
+        634.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "resistance =  …… Ω [3]",
+        "working_gap_pt": 200.4,
+        "height_pt": 231.9
+       }
+      }
+     ],
+     "text": "Determine the resistance of component X.\nresistance =  ...................................................... Ω [3]",
+     "marks": 3,
+     "path": "5(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "5(c)(ii)",
+       "text": "I\n= 5 – 12 / 2.8\n(X)\n= 0.71\nR(top branch) = 12 / 0.71\n= 16.8\nR\n= 16.8 – 2.8\n(X)\n= 14 Ω\nOR\nI(X) = 5 – 12 / 2.8\n= 0.71\n= 0.71 × 2.8\nV\n(resistance wire)\n= 2.0\nV(X) = 12 – 2.0\n=10\nR\n= 10 / 0.71\n(X)\n= 14 Ω",
+       "codes": [
+        "C1",
+        "C1",
+        "A1",
+        "(C1)",
+        "(C1)",
+        "(A1)"
+       ],
+       "segments": [
+        {
+         "page": 18,
+         "bbox": [
+          58.0,
+          253.5,
+          783.9199829101562,
+          530.9
+         ]
+        }
+       ]
+      },
+      {
+       "label": "5(c)(ii)",
+       "text": "OR\nR(T) = 12 / 5\n= 2.4\n1 / 2.4 = 1 / 2.8 + 1 / R(top branch)\nR(top branch) = 16.8\nR\n= 16.8 – 2.8\n(X)\n= 14 Ω",
+       "codes": [
+        "(C1)",
+        "(C1)",
+        "(A1)"
+       ],
+       "segments": [
+        {
+         "page": 19,
+         "bbox": [
+          58.0,
+          76.5,
+          783.9199829101562,
+          212.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the resistance of component X.",
+       "text": "Determine the resistance of component X."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "resistance =",
+       "unit": "Ω"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        59.8,
+        570.0,
+        249.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 4,
+        "answer_line": null,
+        "working_gap_pt": 15.0,
+        "height_pt": 189.2
+       }
+      }
+     ],
+     "text": "A change in the environment of component X causes the current in the battery to\ndecrease. The resistance of the resistance wires remains constant.\nState and explain how the environment of X has changed.\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n..................................................................................................................................... [2]\n[Total: 12]",
+     "marks": 2,
+     "path": "5(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "5(c)(iii)",
+       "text": "(current in battery decreased, total resistance increased,)\nresistance (of X) increased\nlight intensity (incident on X) decreased",
+       "codes": [
+        "M1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 19,
+         "bbox": [
+          58.0,
+          214.8,
+          783.9199829101562,
+          339.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "A change in the environment of component X causes the current in the battery to decrease. The resistance of the resistance wires remains constant.",
+       "text": "A change in the environment of component X causes the current in the battery to decrease. The resistance of the resistance wires remains constant."
+      },
+      {
+       "type": "text",
+       "html": "State and explain how the environment of X has changed.",
+       "text": "State and explain how the environment of X has changed."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 4
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "5(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A component X is added to the circuit in 5(b) as shown in Figure 5.3.",
+     "text": "A component X is added to the circuit in 5(b) as shown in Figure 5.3."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2026MJ_22_q05c_fig5-3",
+     "caption": "Figure 5.3"
+    },
+    {
+     "type": "text",
+     "html": "The current in the battery is now 5.0 A. The resistance of each resistance wire remains 2.8 Ω.",
+     "text": "The current in the battery is now 5.0 A. The resistance of each resistance wire remains 2.8 Ω."
+    }
+   ]
+  }
+ ],
+ "total_marks": 12,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2026,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 2,
+ "paper_code": "9702/22",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

@@ -1,0 +1,575 @@
+{
+ "id": "9702_2026MJ_42_q06",
+ "number": 6,
+ "segments": [],
+ "text": "",
+ "marks": 13,
+ "figures": [
+  {
+   "caption": "Figure 6.1",
+   "page": 14,
+   "bbox": [
+    92.0,
+    215.0,
+    332.0,
+    383.5
+   ],
+   "id": "9702_2026MJ_42_q06b_fig6-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Figure 6.2",
+   "page": 14,
+   "bbox": [
+    193.5,
+    546.0,
+    399.0,
+    708.5
+   ],
+   "id": "9702_2026MJ_42_q06bii_fig6-2",
+   "part": "(b)(ii)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      158.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 15.0,
+      "height_pt": 98.2
+     }
+    }
+   ],
+   "text": "6\n(a) Define electric potential at a point.\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [2]",
+   "marks": 2,
+   "path": "6(a)",
+   "mark_scheme": [
+    {
+     "label": "6(a)",
+     "text": "work done per unit charge\nwork done (on charge) in moving positive charge from\ninfinity (to the point)",
+     "codes": [
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 18,
+       "bbox": [
+        58.0,
+        76.5,
+        783.9199829101562,
+        199.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Define electric potential at a point.",
+     "text": "Define electric potential at a point."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      176.8,
+      570.0,
+      385.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 18.8,
+      "height_pt": 208.7
+     }
+    }
+   ],
+   "text": "An isolated conducting sphere of radius R is in a vacuum. The sphere has a charge of +Q\ndistributed around its surface, as illustrated in Figure 6.1.\n+\n+\n+\nsphere,\ncharge +Q\n+\n+\nR\n+\n+\n+\n+\n+\n+\n+",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        30.0,
+        391.1,
+        570.0,
+        502.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "V0 =  …… [1]",
+        "working_gap_pt": 65.4,
+        "height_pt": 110.9
+       }
+      }
+     ],
+     "text": "State an expression, in terms of R and Q, for the magnitude V0 of the electric potential\nat the surface of the sphere. Identify any other symbols that you use.\nV0 =  ......................................................... [1]",
+     "marks": 1,
+     "path": "6(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(i)",
+       "text": "V = Q / 4πεR, where ε is the permittivity of free space\n0\n0\n0",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 18,
+         "bbox": [
+          58.0,
+          201.3,
+          783.9199829101562,
+          224.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State an expression, in terms of R and Q, for the magnitude V<sub>0</sub> of the electric potential at the surface of the sphere. Identify any other symbols that you use.",
+       "text": "State an expression, in terms of R and Q, for the magnitude V0 of the electric potential at the surface of the sphere. Identify any other symbols that you use."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "V0 ="
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        30.0,
+        506.5,
+        570.0,
+        723.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 27.0,
+        "height_pt": 217.0
+       }
+      }
+     ],
+     "text": "On Figure 6.2, sketch the variation of the electric potential V at distance x from the\ncentre of the sphere between x = R and x = 3R.\nV0\nV\n0\n0\nR\n2R\n3R\nx\n–V0\n[3]",
+     "marks": 3,
+     "path": "6(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(ii)",
+       "text": "curve from x = R to x = 3R with decreasing magnitudes\nof V and gradient, starting at (R, V0)\nline passing through (2R, ½V0) and (3R, ⅓V0)\nline entirely within the positive V region",
+       "codes": [
+        "B1",
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 18,
+         "bbox": [
+          58.0,
+          226.7,
+          783.9199829101562,
+          462.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "On Figure 6.2, sketch the variation of the electric potential V at distance x from the centre of the sphere between x = R and x = 3R.",
+       "text": "On Figure 6.2, sketch the variation of the electric potential V at distance x from the centre of the sphere between x = R and x = 3R."
+      },
+      {
+       "type": "figure",
+       "id": "9702_2026MJ_42_q06bii_fig6-2",
+       "caption": "Figure 6.2"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "6(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "An isolated conducting sphere of radius R is in a vacuum. The sphere has a charge of +Q distributed around its surface, as illustrated in Figure 6.1.",
+     "text": "An isolated conducting sphere of radius R is in a vacuum. The sphere has a charge of +Q distributed around its surface, as illustrated in Figure 6.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2026MJ_42_q06b_fig6-1",
+     "caption": "Figure 6.1"
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 15,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      119.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 13.3,
+      "height_pt": 59.2
+     }
+    }
+   ],
+   "text": "The dome of an electrostatic generator, called a Van de Graaff generator, may be\nconsidered to be a conducting sphere of radius 11.9 cm.\nThe dome is charged so that the electric potential at its surface is – 4.80 × 104 V.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        124.8,
+        570.0,
+        261.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "charge =  …… C [2]",
+        "working_gap_pt": 105.1,
+        "height_pt": 136.2
+       }
+      }
+     ],
+     "text": "Calculate the charge on the surface of the dome.\ncharge =  ..................................................... C [2]",
+     "marks": 2,
+     "path": "6(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "6(c)(i)",
+       "text": "Q = (–)4.80 × 10 × 4π × 8.85 × 10\n× 0.119\n4\n–12\n= –6.35 × 10 C\n–7",
+       "codes": [
+        "C1",
+        "9",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 18,
+         "bbox": [
+          58.0,
+          464.4,
+          783.9199829101562,
+          537.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the charge on the surface of the dome.",
+       "text": "Calculate the charge on the surface of the dome."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "charge =",
+       "unit": "C"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        266.9,
+        570.0,
+        339.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 15.0,
+        "height_pt": 72.1
+       }
+      }
+     ],
+     "text": "Explain why the dome acts as a capacitor.\n...........................................................................................................................................\n..................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "6(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "6(c)(ii)",
+       "text": "stores energy / charge",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 19,
+         "bbox": [
+          58.0,
+          76.5,
+          783.9199829101562,
+          98.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Explain why the dome acts as a capacitor.",
+       "text": "Explain why the dome acts as a capacitor."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        344.9,
+        570.0,
+        498.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "capacitance =  …… unit  …… [2]",
+        "working_gap_pt": 122.1,
+        "height_pt": 153.6
+       }
+      }
+     ],
+     "text": "Calculate the capacitance of the dome. Give a unit with your answer.\ncapacitance =  .................................. unit  ............... [2]",
+     "marks": 2,
+     "path": "6(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "6(c)(iii)",
+       "text": "C = Q / V\nC = (6.35 × 10 ) / (4.80 × 10 )\n–7\n4\n= 1.32 × 10\n–11\nF",
+       "codes": [
+        "C1",
+        "0",
+        "A1",
+        "2"
+       ],
+       "segments": [
+        {
+         "page": 19,
+         "bbox": [
+          58.0,
+          101.0,
+          783.9199829101562,
+          251.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the capacitance of the dome. Give a unit with your answer.",
+       "text": "Calculate the capacitance of the dome. Give a unit with your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "capacitance ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        504.0,
+        570.0,
+        683.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "energy =  …… J [2]",
+        "working_gap_pt": 122.1,
+        "height_pt": 179.5
+       }
+      }
+     ],
+     "text": "Determine the energy stored by the dome.\nenergy =  ...................................................... J [2]\n[Total: 13]",
+     "marks": 2,
+     "path": "6(c)(iv)",
+     "mark_scheme": [
+      {
+       "label": "6(c)(iv)",
+       "text": "2\n2\nE = ½QV or E = ½CV or E = Q / 2C\n= ½ × 6.35 × 10\n–7\n× 4.80 × 10\n4\n= 0.0152 J",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 19,
+         "bbox": [
+          58.0,
+          253.5,
+          783.9199829101562,
+          326.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the energy stored by the dome.",
+       "text": "Determine the energy stored by the dome."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "energy =",
+       "unit": "J"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "6(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The dome of an electrostatic generator, called a Van de Graaff generator, may be considered to be a conducting sphere of radius 11.9 cm.",
+     "text": "The dome of an electrostatic generator, called a Van de Graaff generator, may be considered to be a conducting sphere of radius 11.9 cm."
+    },
+    {
+     "type": "text",
+     "html": "The dome is charged so that the electric potential at its surface is – 4.80 × 10<sup>4</sup> V.",
+     "text": "The dome is charged so that the electric potential at its surface is – 4.80 × 104 V."
+    }
+   ]
+  }
+ ],
+ "total_marks": 13,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2026,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

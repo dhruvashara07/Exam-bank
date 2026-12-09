@@ -1,0 +1,263 @@
+{
+ "id": "9702_2026MJ_52_q01",
+ "number": 1,
+ "segments": [
+  {
+   "page": 2,
+   "bbox": [
+    30.0,
+    59.8,
+    570.0,
+    680.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 40.8,
+    "height_pt": 620.2
+   }
+  },
+  {
+   "page": 3,
+   "bbox": [
+    30.0,
+    60.5,
+    570.0,
+    779.0
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "lines",
+    "dotted_lines": 14,
+    "answer_line": null,
+    "working_gap_pt": 352.3,
+    "height_pt": 718.5
+   }
+  },
+  {
+   "page": 4,
+   "bbox": [
+    30.0,
+    80.5,
+    570.0,
+    769.0
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "lines",
+    "dotted_lines": 27,
+    "answer_line": null,
+    "working_gap_pt": 15.0,
+    "height_pt": 688.5
+   }
+  }
+ ],
+ "text": "1\nA capacitor is connected to a reed switch, a d.c. power supply of negligible internal resistance\nand a resistor as shown in Figure 1.1.\nreed\nswitch\nF\nd.c. supply\nG\nS\nThe reed switch is a device that contains a two-way switch S that connects the capacitor either to\nthe d.c. supply or to the resistor.\nAn alternating current is supplied to terminals F and G of the reed switch. This causes switch S to\nvibrate. The frequency f of switch S is the same as the frequency of the alternating current.\nFor half of one cycle of the alternating current, the capacitor is charged from the d.c. supply. For\nthe other half of the cycle, the capacitor discharges through the resistor. The mean current in the\nresistor is I.\nThe capacitor is created from two circular metal plates in air. The plates each have area A. The\nplates are separated by a small distance h.\nIt is suggested that I is related to h by the relationship\nKA\nh = I\nf E\nwhere E is the electromotive force (e.m.f.) of the d.c. supply and K is a constant.\nPlan a laboratory experiment to test the relationship between I and h.\nDraw a diagram showing the arrangement of your equipment.\nExplain how the results could be used to determine a value for K.\nIn your plan, you should include:\n•\nthe procedure to be followed\n•\nthe measurements to be taken\n•\nthe control of variables\n•\nthe analysis of the data\n•\nany safety precautions to be taken.\nDiagram\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n.................................................................................................................................................. [15]",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Figure 1.1",
+   "page": 2,
+   "bbox": [
+    69.5,
+    97.5,
+    366.0,
+    249.0
+   ],
+   "id": "9702_2026MJ_52_q01_fig1-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "type": "structured",
+ "mark_scheme": [
+  {
+   "label": "1",
+   "text": "Defining the problem\nVary h and measure I\nor\nh is the independent variable and I is the dependent variable\nKeep f constant\nMethods of data collection\nLabelled diagram of workable circuit including:\n•\nreed switch and capacitor connected correctly\n•\nammeter to measure I and\n•\nvoltmeter to measure E\nWorkable circuit showing signal generator or a.c. power\nsupply connected to terminals F and G\nDiagram showing two supported (circular) plates either\nvertically or horizontally e.g. from stands or on the bench\nDescription of method to determine h, e.g. calipers\nMethod of Analysis\n1\nPlot a graph of I against\nor equivalent\nh\ne.g. lg I against lg h",
+   "codes": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "segments": [
+    {
+     "page": 7,
+     "bbox": [
+      58.0,
+      76.5,
+      783.9199829101562,
+      499.6
+     ]
+    }
+   ]
+  },
+  {
+   "label": "1",
+   "text": "Relationship valid if a straight line is produced passing\nthrough the origin\nor\nrelationship valid if a straight line is produced with gradient\nof −1 for lg I against lg h\ngradient\n1\nK =\nfor I against\nAfE\nh\nor\ny−intercept\n10\nK =\nfor lg I against lg h\nAfE\nAdditional detail including safety considerations\nD1\nPrecaution linked to preventing plates falling/moving\ne.g. stand(s) holding plates are clamped to the bench\nto prevent plates falling\nD2\nKeep A and E constant\nD3\nUse calipers / rule(r) to measure the diameter d of the\nπd\n2\nplates and A =\n.\n4\nD4\nUse oscilloscope to determine f\nD5\nMethod to determine f from oscilloscope, e.g.\ndetermine period T by multiplying the number of\ndivisions in 1 cycle or length of 1 cycle by the time-\nbase and f = 1 / T.",
+   "codes": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "6",
+    "2",
+    "2"
+   ],
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      58.0,
+      76.5,
+      783.9199829101562,
+      513.5
+     ]
+    }
+   ]
+  },
+  {
+   "label": "1",
+   "text": "D6\nAdditional detail on use of oscilloscope to measure T,\ne.g. adjust time base for length of one cycle or\nmeasure n cycles and divide measured time by n\nD7\nInsulator on table / around supports\nUse large values of A to increase I (to reduce\nD8\npercentage uncertainty of I)\nD9\nRepeat measurement of h at different positions\nbetween the plates and determine a mean value for h\nD10 Description of method to keep the plates parallel and\naligned (so that h is constant), e.g.\nuse spacers of equal thickness or\nmeasure distances at different points on the plates to\ncheck is the same or\nuse set squares on each side to check alignment or\ncheck plumb line touches both plates independently\n(for vertical alignment) or\nspirit level resting against both plates",
+   "codes": [],
+   "segments": [
+    {
+     "page": 9,
+     "bbox": [
+      58.0,
+      76.5,
+      783.9199829101562,
+      361.2
+     ]
+    }
+   ]
+  }
+ ],
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2026,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 5,
+ "variant": 2,
+ "paper_code": "9702/52",
+ "paper_type": "planning_analysis_evaluation",
+ "total_marks": 15,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A capacitor is connected to a reed switch, a d.c. power supply of negligible internal resistance and a resistor as shown in Figure 1.1.",
+   "text": "A capacitor is connected to a reed switch, a d.c. power supply of negligible internal resistance and a resistor as shown in Figure 1.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2026MJ_52_q01_fig1-1",
+   "caption": "Figure 1.1"
+  },
+  {
+   "type": "text",
+   "html": "The reed switch is a device that contains a two-way switch S that connects the capacitor either to the d.c. supply or to the resistor.",
+   "text": "The reed switch is a device that contains a two-way switch S that connects the capacitor either to the d.c. supply or to the resistor."
+  },
+  {
+   "type": "text",
+   "html": "An alternating current is supplied to terminals F and G of the reed switch. This causes switch S to vibrate. The frequency f of switch S is the same as the frequency of the alternating current.",
+   "text": "An alternating current is supplied to terminals F and G of the reed switch. This causes switch S to vibrate. The frequency f of switch S is the same as the frequency of the alternating current."
+  },
+  {
+   "type": "text",
+   "html": "For half of one cycle of the alternating current, the capacitor is charged from the d.c. supply. For the other half of the cycle, the capacitor discharges through the resistor. The mean current in the resistor is I.",
+   "text": "For half of one cycle of the alternating current, the capacitor is charged from the d.c. supply. For the other half of the cycle, the capacitor discharges through the resistor. The mean current in the resistor is I."
+  },
+  {
+   "type": "text",
+   "html": "The capacitor is created from two circular metal plates in air. The plates each have area A. The plates are separated by a small distance h.",
+   "text": "The capacitor is created from two circular metal plates in air. The plates each have area A. The plates are separated by a small distance h."
+  },
+  {
+   "type": "text",
+   "html": "It is suggested that I is related to h by the relationship",
+   "text": "It is suggested that I is related to h by the relationship"
+  },
+  {
+   "type": "text",
+   "html": "= I \\(\\frac{\\text{KA}}{h}\\) f E",
+   "text": "= I (KA)/(h) f E"
+  },
+  {
+   "type": "text",
+   "html": "where E is the electromotive force (e.m.f.) of the d.c. supply and K is a constant.",
+   "text": "where E is the electromotive force (e.m.f.) of the d.c. supply and K is a constant."
+  },
+  {
+   "type": "text",
+   "html": "Plan a laboratory experiment to test the relationship between I and h.",
+   "text": "Plan a laboratory experiment to test the relationship between I and h."
+  },
+  {
+   "type": "text",
+   "html": "Draw a diagram showing the arrangement of your equipment.",
+   "text": "Draw a diagram showing the arrangement of your equipment."
+  },
+  {
+   "type": "text",
+   "html": "Explain how the results could be used to determine a value for K.",
+   "text": "Explain how the results could be used to determine a value for K."
+  },
+  {
+   "type": "text",
+   "html": "In your plan, you should include:",
+   "text": "In your plan, you should include:"
+  },
+  {
+   "type": "list",
+   "items": [
+    "the procedure to be followed",
+    "the measurements to be taken",
+    "the control of variables",
+    "the analysis of the data",
+    "any safety precautions to be taken."
+   ]
+  },
+  {
+   "type": "answer",
+   "kind": "space",
+   "height_pt": 40.8
+  },
+  {
+   "type": "text",
+   "html": "Diagram",
+   "text": "Diagram"
+  },
+  {
+   "type": "answer",
+   "kind": "lines",
+   "lines": 14
+  },
+  {
+   "type": "answer",
+   "kind": "lines",
+   "lines": 27
+  },
+  {
+   "type": "marks",
+   "value": 15
+  }
+ ]
+}

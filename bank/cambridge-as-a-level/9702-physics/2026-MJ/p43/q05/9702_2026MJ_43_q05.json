@@ -1,0 +1,266 @@
+{
+ "id": "9702_2026MJ_43_q05",
+ "number": 5,
+ "segments": [],
+ "text": "",
+ "marks": 8,
+ "figures": [
+  {
+   "caption": "Figure 5.1",
+   "page": 12,
+   "bbox": [
+    92.5,
+    229.0,
+    342.0,
+    418.5
+   ],
+   "id": "9702_2026MJ_43_q05b_fig5-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 12,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      158.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 15.0,
+      "height_pt": 98.2
+     }
+    }
+   ],
+   "text": "5\n(a) Define the capacitance of a parallel plate capacitor.\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [2]",
+   "marks": 2,
+   "path": "5(a)",
+   "mark_scheme": [
+    {
+     "label": "5(a)",
+     "text": "charge / potential (difference)\ncharge is charge on one plate and potential is p.d. between\nthe plates",
+     "codes": [
+      "M1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        58.0,
+        76.5,
+        783.9199829101562,
+        199.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Define the capacitance of a parallel plate capacitor.",
+     "text": "Define the capacitance of a parallel plate capacitor."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 12,
+     "bbox": [
+      30.0,
+      176.8,
+      570.0,
+      602.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 132.0,
+      "height_pt": 425.7
+     }
+    }
+   ],
+   "text": "Two capacitors X and Y have capacitances CX and CY respectively. The capacitors\nare connected in parallel to a supply that has electromotive force (e.m.f.) E, as shown\nin Figure 5.1.\nE\nCX\nCY\nDerive the expression for the relationship between CX, CY and the combined capacitance CT\nof the circuit.\n[3]",
+   "marks": 3,
+   "path": "5(b)",
+   "mark_scheme": [
+    {
+     "label": "5(b)",
+     "text": "E = VX = VY\nQT = QX + QY\nCTV = CXV + CYV leading to CT = CX + CY\nor\nQT / V = QX / V + QY / V leading to CT = CX + CY",
+     "codes": [
+      "B1",
+      "M1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        58.0,
+        201.3,
+        783.9199829101562,
+        411.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Two capacitors X and Y have capacitances C<sub>X</sub> and C<sub>Y</sub> respectively. The capacitors <b>are</b> connected in parallel to a supply that has electromotive force (e.m.f.) E, as shown in Figure 5.1.",
+     "text": "Two capacitors X and Y have capacitances CX and CY respectively. The capacitors are connected in parallel to a supply that has electromotive force (e.m.f.) E, as shown in Figure 5.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2026MJ_43_q05b_fig5-1",
+     "caption": "Figure 5.1"
+    },
+    {
+     "type": "text",
+     "html": "Derive the expression for the relationship between C<sub>X</sub>, C<sub>Y</sub> and the combined capacitance C<sub>T</sub> of the circuit.",
+     "text": "Derive the expression for the relationship between CX, CY and the combined capacitance CT of the circuit."
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 132.0
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 13,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      340.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "C =  …… μF [3]",
+      "working_gap_pt": 145.0,
+      "height_pt": 280.2
+     }
+    }
+   ],
+   "text": "Two capacitors are connected in series to a supply that has e.m.f. 6.00 V.\nOne of the capacitors has capacitance C and the other has capacitance 2C.\nThe total energy stored by the two capacitors is 1.30 mJ.\nCalculate C in μF.\nC =  .................................................... μF [3]\n[Total: 8]",
+   "marks": 3,
+   "path": "5(c)",
+   "mark_scheme": [
+    {
+     "label": "5(c)",
+     "text": "1\n2\nE =\n2\nCV\nCT = (1 / C + 1 / 2C)\n–1\nor 1 / CT = 1 / C + 1 / 2C\n2\n(CT =\n3\nC)\n1\n2\n1.30 × 10\n–3\n×\nC × 6.00\n2\n=\n3\n2\nC = 1.08 × 10\n–4\nF\n= 108 μF",
+     "codes": [
+      "C1",
+      "1",
+      "2",
+      "C1",
+      "2",
+      "2",
+      "3",
+      "3",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        58.0,
+        76.5,
+        783.9199829101562,
+        332.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Two capacitors <b>are</b> connected in <b>series</b> to a supply that has e.m.f. 6.00 V.",
+     "text": "Two capacitors are connected in series to a supply that has e.m.f. 6.00 V."
+    },
+    {
+     "type": "text",
+     "html": "One of the capacitors has capacitance C and the other has capacitance 2C.",
+     "text": "One of the capacitors has capacitance C and the other has capacitance 2C."
+    },
+    {
+     "type": "text",
+     "html": "The total energy stored by the two capacitors is 1.30 mJ.",
+     "text": "The total energy stored by the two capacitors is 1.30 mJ."
+    },
+    {
+     "type": "text",
+     "html": "Calculate C in μF.",
+     "text": "Calculate C in μF."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "C =",
+     "unit": "μF"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "total_marks": 8,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2026,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 3,
+ "paper_code": "9702/43",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

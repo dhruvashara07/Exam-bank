@@ -1,0 +1,35 @@
+{
+ "paper": "9702_2026MJ_42",
+ "pipeline_version": "2.1",
+ "checked_at": "2026-12-09T08:30Z",
+ "clean": false,
+ "warnings": 1,
+ "problems": [
+  {
+   "id": "9702_2026MJ_42",
+   "kind": "coverage",
+   "detail": "page 3: 32486 px of print outside every piece near [53, 66, 364, 655]",
+   "blocking": true
+  },
+  {
+   "id": "9702_2026MJ_42_q09",
+   "kind": "figure",
+   "detail": "9702_2026MJ_42_q09b_table9-1: crop cut: ink crosses the bottom edge, 1 text line(s) half inside",
+   "blocking": false
+  }
+ ],
+ "flags": [],
+ "text_score_min": 0.974,
+ "text_scores": {
+  "9702_2026MJ_42_q01": 1.0,
+  "9702_2026MJ_42_q02": 0.994,
+  "9702_2026MJ_42_q03": 1.0,
+  "9702_2026MJ_42_q04": 1.0,
+  "9702_2026MJ_42_q05": 1.0,
+  "9702_2026MJ_42_q06": 0.994,
+  "9702_2026MJ_42_q07": 0.993,
+  "9702_2026MJ_42_q08": 1.0,
+  "9702_2026MJ_42_q09": 1.0,
+  "9702_2026MJ_42_q10": 0.974
+ }
+}

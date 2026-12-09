@@ -1,0 +1,428 @@
+{
+ "id": "9702_2026MJ_23_q04",
+ "number": 4,
+ "segments": [
+  {
+   "page": 10,
+   "bbox": [
+    30.0,
+    59.8,
+    570.0,
+    90.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 4.0,
+    "height_pt": 30.7
+   }
+  }
+ ],
+ "text": "4\nA light-dependent resistor (LDR) is connected across the terminals of a cell that has internal\nresistance. A voltmeter is connected across the LDR.",
+ "marks": 11,
+ "figures": [
+  {
+   "caption": "Table 4.1",
+   "page": 11,
+   "bbox": [
+    114.5,
+    126.5,
+    497.0,
+    272.5
+   ],
+   "id": "9702_2026MJ_23_q04biv_table4-1",
+   "part": "(b)(iv)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 10,
+     "bbox": [
+      30.0,
+      98.8,
+      570.0,
+      268.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 138.1,
+      "height_pt": 169.2
+     }
+    }
+   ],
+   "text": "Draw a circuit diagram to show this arrangement.\n[3]",
+   "marks": 3,
+   "path": "4(a)",
+   "mark_scheme": [
+    {
+     "label": "4(a)",
+     "text": "correct circuit symbol used for cell with internal resistance\ncorrect symbol for LDR connected to terminals of cell\ncorrect symbol for voltmeter connected in parallel with LDR",
+     "codes": [
+      "B1",
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        58.0,
+        76.5,
+        783.9199829101562,
+        223.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Draw a circuit diagram to show this arrangement.",
+     "text": "Draw a circuit diagram to show this arrangement."
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 138.1
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 10,
+     "bbox": [
+      30.0,
+      286.9,
+      570.0,
+      343.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 15.0,
+      "height_pt": 56.6
+     }
+    }
+   ],
+   "text": "The cell has an electromotive force (e.m.f.) of 4.90 V.\nAt a particular light intensity, the LDR has a resistance of 230 Ω and a potential difference (p.d.)\nacross it of 4.78 V.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        30.0,
+        351.9,
+        570.0,
+        437.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 15.0,
+        "height_pt": 85.1
+       }
+      }
+     ],
+     "text": "Identify one possible source of systematic error in measuring the p.d. across the LDR\nusing a digital voltmeter.\n...........................................................................................................................................\n..................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "4(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "4(b)(i)",
+       "text": "zero error / calibration error",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 14,
+         "bbox": [
+          58.0,
+          225.8,
+          783.9199829101562,
+          298.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Identify <b>one</b> possible source of systematic error in measuring the p.d. across the LDR using a digital voltmeter.",
+       "text": "Identify one possible source of systematic error in measuring the p.d. across the LDR using a digital voltmeter."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        30.0,
+        442.9,
+        570.0,
+        595.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "power =  …… W [2]",
+        "working_gap_pt": 121.1,
+        "height_pt": 152.6
+       }
+      }
+     ],
+     "text": "Calculate the power dissipated in the LDR.\npower =  ..................................................... W [2]",
+     "marks": 2,
+     "path": "4(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "4(b)(ii)",
+       "text": "P = V / R or P = VI and V = IR or P = I R and V = IR\n2\n2\n= 4.78 / 230\n2\nor = 4.78 × (4.78 / 230)\nor = (4.78 / 230) × 230\n2\n= 0.099 W",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 14,
+         "bbox": [
+          58.0,
+          300.8,
+          783.9199829101562,
+          400.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the power dissipated in the LDR.",
+       "text": "Calculate the power dissipated in the LDR."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "power =",
+       "unit": "W"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        30.0,
+        601.0,
+        570.0,
+        753.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "internal resistance =  …… Ω [2]",
+        "working_gap_pt": 121.1,
+        "height_pt": 152.5
+       }
+      }
+     ],
+     "text": "Determine the internal resistance of the cell.\ninternal resistance =  ...................................................... Ω [2]",
+     "marks": 2,
+     "path": "4(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "4(b)(iii)",
+       "text": "E = V + Ir\nr = (4.90 – 4.78) × 230 / 4.78 or\n4.78 / 4.90 = 230 / (230 + r) or\n(4.90 – 4.78) / 4.90 = r / (230 + r) or\n(4.90 – 4.78) / 4.78 = r / 230 or\n4.90 / (4.78 / 230) = r + 230\ninternal resistance = 5.8 Ω",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 14,
+         "bbox": [
+          58.0,
+          402.7,
+          783.9199829101562,
+          527.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the internal resistance of the cell.",
+       "text": "Determine the internal resistance of the cell."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "internal resistance =",
+       "unit": "Ω"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        30.0,
+        59.8,
+        570.0,
+        312.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 20.2,
+        "height_pt": 252.2
+       }
+      }
+     ],
+     "text": "The intensity of the light illuminating the LDR is gradually decreased.\nBy placing one tick (3) in each row, complete Table 4.1 to show what happens to the\nquantities indicated as the light intensity decreases.\ndecreases\nunchanged\nincreases\nresistance of LDR\ncurrent in cell\np.d. across LDR\n[3]\n[Total: 11]",
+     "marks": 3,
+     "path": "4(b)(iv)",
+     "mark_scheme": [
+      {
+       "label": "4(b)(iv)",
+       "text": "decreases\nunchanged\nincreases\nresistance of LDR\n✓\n✓\ncurrent in cell\np.d. across LDR\n✓",
+       "codes": [
+        "B1",
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 15,
+         "bbox": [
+          58.0,
+          76.5,
+          783.9199829101562,
+          179.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The intensity of the light illuminating the LDR is gradually decreased.",
+       "text": "The intensity of the light illuminating the LDR is gradually decreased."
+      },
+      {
+       "type": "text",
+       "html": "By placing <b>one</b> tick (3) in each row, complete Table 4.1 to show what happens to the quantities indicated as the light intensity decreases.",
+       "text": "By placing one tick (3) in each row, complete Table 4.1 to show what happens to the quantities indicated as the light intensity decreases."
+      },
+      {
+       "type": "figure",
+       "id": "9702_2026MJ_23_q04biv_table4-1",
+       "caption": "Table 4.1"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "4(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The cell has an electromotive force (e.m.f.) of 4.90 V.",
+     "text": "The cell has an electromotive force (e.m.f.) of 4.90 V."
+    },
+    {
+     "type": "text",
+     "html": "At a particular light intensity, the LDR has a resistance of 230 Ω and a potential difference (p.d.) across it of 4.78 V.",
+     "text": "At a particular light intensity, the LDR has a resistance of 230 Ω and a potential difference (p.d.) across it of 4.78 V."
+    }
+   ]
+  }
+ ],
+ "total_marks": 11,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2026,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 3,
+ "paper_code": "9702/23",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A light-dependent resistor (LDR) is connected across the terminals of a cell that has internal resistance. A voltmeter is connected across the LDR.",
+   "text": "A light-dependent resistor (LDR) is connected across the terminals of a cell that has internal resistance. A voltmeter is connected across the LDR."
+  }
+ ]
+}

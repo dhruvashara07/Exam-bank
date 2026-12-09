@@ -1,0 +1,517 @@
+{
+ "id": "9702_2026MJ_24_q02",
+ "number": 2,
+ "segments": [],
+ "text": "",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Table 2.1",
+   "page": 6,
+   "bbox": [
+    92.0,
+    256.5,
+    368.0,
+    372.5
+   ],
+   "id": "9702_2026MJ_24_q02b_table2-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      132.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 15.0,
+      "height_pt": 72.2
+     }
+    }
+   ],
+   "text": "2\n(a) State Hooke’s law.\n...................................................................................................................................................\n............................................................................................................................................. [1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "Extension is proportional to (applied) force",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        76.5,
+        783.9199829101562,
+        164.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "State Hooke’s law.",
+     "text": "State Hooke’s law."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      150.8,
+      570.0,
+      374.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 19.9,
+      "height_pt": 223.7
+     }
+    }
+   ],
+   "text": "In an experiment to determine the spring constant of a spring X, a student measures the\noriginal length of the spring. The student then suspends an object in equilibrium from the\nspring and measures the final length of the spring.\nThe spring does not extend beyond its limit of proportionality.\nThe measurements taken by the student are shown in Table 2.1.\noriginal length of spring X\n(2.1 ± 0.1) cm\nfinal length of spring X\n(14.0 ± 0.1) cm\nmass of suspended object\n(0.300 ± 0.005) kg\nCalculate:",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        382.6,
+        570.0,
+        529.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "extension = (…… ± ……) cm [1]",
+        "working_gap_pt": 115.4,
+        "height_pt": 146.9
+       }
+      }
+     ],
+     "text": "the extension, in cm, of spring X together with its absolute uncertainty\nextension = (........................ ± .......................) cm [1]",
+     "marks": 1,
+     "path": "2(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(b)(i)",
+       "text": "(11.9 ± 0.2) cm",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          166.7,
+          783.9199829101562,
+          189.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the extension, in cm, of spring X together with its absolute uncertainty",
+       "text": "the extension, in cm, of spring X together with its absolute uncertainty"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "extension = (",
+       "unit": ") cm"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        535.0,
+        570.0,
+        687.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "spring constant =  …… N m−1 [3]",
+        "working_gap_pt": 119.4,
+        "height_pt": 152.5
+       }
+      }
+     ],
+     "text": "the spring constant of spring X\nspring constant =  ............................................... N m−1 [3]",
+     "marks": 3,
+     "path": "2(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(b)(ii)",
+       "text": "k\n= F / x\n= (0.300 × 9.81) / 0.119\n= 24.7 N m\n−1",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          192.0,
+          783.9199829101562,
+          276.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the spring constant of spring X",
+       "text": "the spring constant of spring X"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "spring constant =",
+       "unit": "N m−1"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        59.8,
+        570.0,
+        248.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "percentage uncertainty =  ……% [2]",
+        "working_gap_pt": 143.7,
+        "height_pt": 188.2
+       }
+      }
+     ],
+     "text": "the percentage uncertainty in the value of the spring constant calculated in 2(b)(ii) due\nto the uncertainties in the measurements.\npercentage uncertainty =  ......................................................% [2]",
+     "marks": 2,
+     "path": "2(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(b)(iii)",
+       "text": "0.2 / 11.9 or 0.005 / 0.300\n% uncertainty = [(0.2 / 11.9) + (0.005 / 0.300)] × 100\n= 3%\nOR\n= (0.305 × 9.81) / 0.117 or k\n= (0.295 × 9.81) / 0.121\nk\nmax\nmin\n= 25.6\n= 23.9\n% uncertainty = [(25.6 – 23.9) / 2] / 24.7\n= 3%",
+       "codes": [
+        "C1",
+        "A1",
+        "(C1)",
+        "(A1)"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          278.9,
+          783.9199829101562,
+          439.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the percentage uncertainty in the value of the spring constant calculated in 2(b)(ii) due to the uncertainties in the measurements.",
+       "text": "the percentage uncertainty in the value of the spring constant calculated in 2(b)(ii) due to the uncertainties in the measurements."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "percentage uncertainty =",
+       "unit": "%"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "2(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "In an experiment to determine the spring constant of a spring X, a student measures the original length of the spring. The student then suspends an object in equilibrium from the spring and measures the final length of the spring.",
+     "text": "In an experiment to determine the spring constant of a spring X, a student measures the original length of the spring. The student then suspends an object in equilibrium from the spring and measures the final length of the spring."
+    },
+    {
+     "type": "text",
+     "html": "The spring does not extend beyond its limit of proportionality.",
+     "text": "The spring does not extend beyond its limit of proportionality."
+    },
+    {
+     "type": "text",
+     "html": "The measurements taken by the student <b>are</b> shown in Table 2.1.",
+     "text": "The measurements taken by the student are shown in Table 2.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2026MJ_24_q02b_table2-1",
+     "caption": "Table 2.1"
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 7,
+     "bbox": [
+      30.0,
+      266.6,
+      570.0,
+      352.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 15.0,
+      "height_pt": 85.4
+     }
+    }
+   ],
+   "text": "An identical object to the one in 2(b) is suspended in equilibrium from a spring Y that has a\ngreater spring constant than spring X.\nSpring Y does not extend beyond its limit of proportionality.\nDescribe and explain any difference in:",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        357.6,
+        570.0,
+        430.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 15.0,
+        "height_pt": 72.4
+       }
+      }
+     ],
+     "text": "the extension of the springs\n...........................................................................................................................................\n..................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "The extension will be less for Y as the spring constant is greater (and\nthe applied force is the same).",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          441.5,
+          783.9199829101562,
+          527.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the extension of the springs",
+       "text": "the extension of the springs"
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        435.6,
+        570.0,
+        586.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 4,
+        "answer_line": null,
+        "working_gap_pt": 15.0,
+        "height_pt": 150.4
+       }
+      }
+     ],
+     "text": "the elastic potential energy of the springs.\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n..................................................................................................................................... [2]\n[Total: 10]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "(elastic potential energy) will be less for Y\nAs the extension is less (for the same force) and EP = (½Fx) / (½mgx)\nOR\nAs the spring constant is greater (for the same force) and EP = ½F / k\n2",
+       "codes": [
+        "B1",
+        "B1",
+        "(B1)",
+        "2",
+        "2"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          58.0,
+          76.5,
+          783.9199829101562,
+          212.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the elastic potential energy of the springs.",
+       "text": "the elastic potential energy of the springs."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 4
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "2(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "An identical object to the one in 2(b) is suspended in equilibrium from a spring Y that has a greater spring constant than spring X.",
+     "text": "An identical object to the one in 2(b) is suspended in equilibrium from a spring Y that has a greater spring constant than spring X."
+    },
+    {
+     "type": "text",
+     "html": "Spring Y does not extend beyond its limit of proportionality.",
+     "text": "Spring Y does not extend beyond its limit of proportionality."
+    },
+    {
+     "type": "text",
+     "html": "Describe and explain any difference in:",
+     "text": "Describe and explain any difference in:"
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2026,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 4,
+ "paper_code": "9702/24",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}
