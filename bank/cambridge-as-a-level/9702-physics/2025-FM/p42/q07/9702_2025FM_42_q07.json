@@ -1,0 +1,378 @@
+{
+ "id": "9702_2025FM_42_q07",
+ "number": 7,
+ "segments": [],
+ "text": "",
+ "marks": 9,
+ "figures": [
+  {
+   "caption": "Fig. 7.1",
+   "page": 18,
+   "bbox": [
+    168.0,
+    190.5,
+    427.0,
+    345.0
+   ],
+   "id": "9702_2025FM_42_q07b_fig7-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 7.2",
+   "page": 18,
+   "bbox": [
+    209.0,
+    418.0,
+    386.0,
+    567.5
+   ],
+   "id": "9702_2025FM_42_q07b_fig7-2",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 18,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      158.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 15.0,
+      "height_pt": 98.2
+     }
+    }
+   ],
+   "text": "7\n(a) State Faraday’s law of electromagnetic induction.\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [2]",
+   "marks": 2,
+   "path": "7(a)",
+   "mark_scheme": [
+    {
+     "label": "7(a)",
+     "text": "(induced) e.m.f. is (directly) proportional to rate\nof change of (magnetic) flux (linkage)",
+     "codes": [
+      "M1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        58.0,
+        391.2,
+        783.5999755859375,
+        438.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "State Faraday’s law of electromagnetic induction.",
+     "text": "State Faraday’s law of electromagnetic induction."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 18,
+     "bbox": [
+      30.0,
+      163.8,
+      570.0,
+      569.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 68.6,
+      "height_pt": 405.7
+     }
+    }
+   ],
+   "text": "A metal rod is accelerated uniformly from rest in a uniform magnetic field as shown in Fig. 7.1.\nmagnetic field\nrod\ninto page\ndirection of acceleration\nThe rod has length l and the flux density of the magnetic field is B.\nAn electromotive force (e.m.f.) is induced in the rod. The variation with time t of the induced\ne.m.f. E is shown in Fig. 7.2.\n0.3\nE/mV\n0.2\n0.1\n0\n0\n1\n2\nt/s",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 18,
+       "bbox": [
+        30.0,
+        575.1,
+        570.0,
+        673.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 15.0,
+        "height_pt": 98.4
+       }
+      }
+     ],
+     "text": "Explain how Fig. 7.2 shows that E is proportional to the velocity v of the rod.\n...........................................................................................................................................\n...........................................................................................................................................\n..................................................................................................................................... [2]",
+     "marks": 2,
+     "path": "7(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(i)",
+       "text": "(uniform acceleration so) velocity is (directly) proportional to time\n(Fig. 7.2 shows) e.m.f. is (directly) proportional to time so E is proportional to v.",
+       "codes": [
+        "M1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          58.0,
+          440.0,
+          783.5999755859375,
+          487.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Explain how Fig. 7.2 shows that E is proportional to the velocity v of the rod.",
+       "text": "Explain how Fig. 7.2 shows that E is proportional to the velocity v of the rod."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 19,
+       "bbox": [
+        30.0,
+        59.8,
+        570.0,
+        301.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 158.0,
+        "height_pt": 241.2
+       }
+      }
+     ],
+     "text": "Use Faraday’s law to show that the variation of E with time t is given by\nE = Blat\nwhere a is the acceleration of the rod.\n[3]",
+     "marks": 3,
+     "path": "7(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(ii)",
+       "text": "(v = at so) distance moved in time Δt = atΔt\nΦ = BA\nE = (ΔΦ / Δt) = B × L × (atΔt) / Δt = BLat",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          76.4,
+          783.5999755859375,
+          150.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Use Faraday’s law to show that the variation of E with time t is given by",
+       "text": "Use Faraday’s law to show that the variation of E with time t is given by"
+      },
+      {
+       "type": "text",
+       "html": "E = Blat",
+       "text": "E = Blat"
+      },
+      {
+       "type": "text",
+       "html": "where a is the acceleration of the rod.",
+       "text": "where a is the acceleration of the rod."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 158.0
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 19,
+       "bbox": [
+        30.0,
+        306.8,
+        570.0,
+        509.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "B =  …… T [2]",
+        "working_gap_pt": 119.0,
+        "height_pt": 202.2
+       }
+      }
+     ],
+     "text": "The length of the rod is 0.45 m. The acceleration a of the rod is 7.8 m s–2.\nDetermine the value of B.\nB =  ...................................................... T [2]\n[Total: 9]",
+     "marks": 2,
+     "path": "7(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(iii)",
+       "text": "B = (0.30 × 10 ) / (0.45 × 7.8 × 2.0)\n–3\n= 4.3 × 10 T\n–5",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          152.5,
+          783.5999755859375,
+          200.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The length of the rod is 0.45 m. The acceleration a of the rod is 7.8 m s<sup>–2</sup>.",
+       "text": "The length of the rod is 0.45 m. The acceleration a of the rod is 7.8 m s–2."
+      },
+      {
+       "type": "text",
+       "html": "Determine the value of B.",
+       "text": "Determine the value of B."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "B =",
+       "unit": "T"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "7(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A metal rod is accelerated uniformly from rest in a uniform magnetic field as shown in Fig. 7.1.",
+     "text": "A metal rod is accelerated uniformly from rest in a uniform magnetic field as shown in Fig. 7.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2025FM_42_q07b_fig7-1",
+     "caption": "Fig. 7.1"
+    },
+    {
+     "type": "text",
+     "html": "The rod has length l and the flux density of the magnetic field is B.",
+     "text": "The rod has length l and the flux density of the magnetic field is B."
+    },
+    {
+     "type": "text",
+     "html": "An electromotive force (e.m.f.) is induced in the rod. The variation with time t of the induced e.m.f. E is shown in Fig. 7.2.",
+     "text": "An electromotive force (e.m.f.) is induced in the rod. The variation with time t of the induced e.m.f. E is shown in Fig. 7.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2025FM_42_q07b_fig7-2",
+     "caption": "Fig. 7.2"
+    }
+   ]
+  }
+ ],
+ "total_marks": 9,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2025,
+ "session": "FM",
+ "season": "February-March",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

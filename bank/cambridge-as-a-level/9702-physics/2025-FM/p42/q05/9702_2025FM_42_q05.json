@@ -1,0 +1,400 @@
+{
+ "id": "9702_2025FM_42_q05",
+ "number": 5,
+ "segments": [],
+ "text": "",
+ "marks": 9,
+ "figures": [
+  {
+   "caption": "Fig. 5.1",
+   "page": 14,
+   "bbox": [
+    153.5,
+    305.5,
+    442.0,
+    483.5
+   ],
+   "id": "9702_2025FM_42_q05b_fig5-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 5.2",
+   "page": 14,
+   "bbox": [
+    182.0,
+    530.5,
+    414.0,
+    706.0
+   ],
+   "id": "9702_2025FM_42_q05b_fig5-2",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      262.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 109.2,
+      "height_pt": 202.2
+     }
+    }
+   ],
+   "text": "5\n(a) A capacitor of capacitance C1 is connected in series with a second capacitor of capacitance C2.\nShow that the combined capacitance C of the two capacitors is given by\nC = 1\n1\n+ 1\n.\nC1\nC2\n[2]",
+   "marks": 2,
+   "path": "5(a)",
+   "mark_scheme": [
+    {
+     "label": "5(a)",
+     "text": "Q = Q1 = Q2 and V = V1 + V2\nV = Q / C so:\nQ / C = Q / C1 + Q / C2 leading to 1 / C = 1 / C1 + 1 / C2",
+     "codes": [
+      "M1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        76.4,
+        783.5999755859375,
+        135.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A capacitor of capacitance C<sub>1</sub> is connected in series with a second capacitor of capacitance C<sub>2</sub>.",
+     "text": "A capacitor of capacitance C1 is connected in series with a second capacitor of capacitance C2."
+    },
+    {
+     "type": "text",
+     "html": "Show that the combined capacitance C of the two capacitors is given by",
+     "text": "Show that the combined capacitance C of the two capacitors is given by"
+    },
+    {
+     "type": "text",
+     "html": "\\(\\frac{1}{C}\\) = 1 + \\(\\frac{1}{C}\\). C<sub>1</sub>",
+     "text": "(1)/(C) = 1 + (1)/(C). C1"
+    },
+    {
+     "type": "text",
+     "html": "<sub>2</sub>",
+     "text": "2"
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 109.2
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      267.8,
+      570.0,
+      708.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 70.3,
+      "height_pt": 440.2
+     }
+    },
+    {
+     "page": 15,
+     "bbox": [
+      30.0,
+      60.5,
+      570.0,
+      249.0
+     ],
+     "continued": true,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 158.0,
+      "height_pt": 188.5
+     }
+    }
+   ],
+   "text": "Three identical capacitors, each of capacitance C, are connected in a network as shown\nin Fig. 5.1.\nC\nX\nY\nC\nC\nThe variation of the charge Q with the potential difference (p.d.) V between the terminals\nX and Y is shown in Fig. 5.2.\n400\nQ/μC\n200\n0\n0\n2\n4\n6\nV/V\nShow that C is equal to 44 µF.\n[3]",
+   "marks": 3,
+   "path": "5(b)",
+   "mark_scheme": [
+    {
+     "label": "5(b)",
+     "text": "total capacitance = C + ½C = (3 / 2)C\ntotal capacitance = gradient\n= 400 × 10\n–6\n/ 6.0\nC = (2 × 400 × 10 ) / (3 × 6.0) = 4.4 × 10 F = 44 μF\neither:\n–6\n–5\nC = (2 × 400) / (3 × 6.0) = 44 μF\nor:",
+     "codes": [
+      "C1",
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        138.0,
+        783.5999755859375,
+        237.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Three identical capacitors, each of capacitance C, are connected in a network as shown in Fig. 5.1.",
+     "text": "Three identical capacitors, each of capacitance C, are connected in a network as shown in Fig. 5.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2025FM_42_q05b_fig5-1",
+     "caption": "Fig. 5.1"
+    },
+    {
+     "type": "text",
+     "html": "The variation of the charge Q with the potential difference (p.d.) V between the terminals X and Y is shown in Fig. 5.2.",
+     "text": "The variation of the charge Q with the potential difference (p.d.) V between the terminals X and Y is shown in Fig. 5.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2025FM_42_q05b_fig5-2",
+     "caption": "Fig. 5.2"
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 70.3
+    },
+    {
+     "type": "text",
+     "html": "Show that C is equal to 44 µF.",
+     "text": "Show that C is equal to 44 µF."
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 158.0
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 15,
+     "bbox": [
+      30.0,
+      254.8,
+      570.0,
+      288.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 33.2
+     }
+    }
+   ],
+   "text": "The capacitor network in Fig. 5.1 is charged and then connected to a resistor of resistance\n54 kΩ. The capacitor network discharges through the resistor.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        293.8,
+        570.0,
+        444.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "τ =  …… unit …… [2]",
+        "working_gap_pt": 119.0,
+        "height_pt": 150.2
+       }
+      }
+     ],
+     "text": "Determine the time constant τ of the circuit. Give a unit with your answer.\nτ =  ............................... unit .................. [2]",
+     "marks": 2,
+     "path": "5(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "5(c)(i)",
+       "text": "τ = RC\n= 54 × 10 × (3/2) × 44 × 10\n3\n–6\n= 3.6 s",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          239.0,
+          783.5999755859375,
+          300.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the time constant τ of the circuit. Give a unit with your answer.",
+       "text": "Determine the time constant τ of the circuit. Give a unit with your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "τ ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        449.8,
+        570.0,
+        639.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "time =  …… s [2]",
+        "working_gap_pt": 119.0,
+        "height_pt": 189.2
+       }
+      }
+     ],
+     "text": "Determine the time taken for the discharge current to reduce to 15% of the initial\ndischarge current.\ntime =  ....................................................... s [2]\n[Total: 9]",
+     "marks": 2,
+     "path": "5(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "5(c)(ii)",
+       "text": "0.15 = exp(–t / 3.6)\nt = 6.8 s",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          301.5,
+          783.5999755859375,
+          348.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the time taken for the discharge current to reduce to 15% of the initial discharge current.",
+       "text": "Determine the time taken for the discharge current to reduce to 15% of the initial discharge current."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "time =",
+       "unit": "s"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "5(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The capacitor network in Fig. 5.1 is charged and then connected to a resistor of resistance kΩ. The capacitor network discharges through the resistor.",
+     "text": "The capacitor network in Fig. 5.1 is charged and then connected to a resistor of resistance kΩ. The capacitor network discharges through the resistor."
+    }
+   ]
+  }
+ ],
+ "total_marks": 9,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2025,
+ "session": "FM",
+ "season": "February-March",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

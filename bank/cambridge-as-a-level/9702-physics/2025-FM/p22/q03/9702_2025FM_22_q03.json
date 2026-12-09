@@ -1,0 +1,491 @@
+{
+ "id": "9702_2025FM_22_q03",
+ "number": 3,
+ "segments": [],
+ "text": "",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 3.1",
+   "page": 7,
+   "bbox": [
+    161.0,
+    98.0,
+    434.0,
+    288.0
+   ],
+   "id": "9702_2025FM_22_q03a_fig3-1",
+   "part": "(a)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2025FM_22_q03b_grid1",
+   "caption": null,
+   "page": 8,
+   "bbox": [
+    109.2,
+    112.4,
+    486.2,
+    462.8
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(b)"
+  },
+  {
+   "caption": "Fig. 3.2",
+   "page": 8,
+   "bbox": [
+    108.0,
+    112.0,
+    487.0,
+    464.0
+   ],
+   "id": "9702_2025FM_22_q03b_fig3-2",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 7,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      329.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 58.1,
+      "height_pt": 269.2
+     }
+    }
+   ],
+   "text": "3\n(a) A truck R of mass 9400 kg moves with constant acceleration in a straight line down a slope,\nas illustrated in Fig. 3.1.\nR\nA\n180m\nB\nAt point A the speed of the truck is 13 m s–1 and at point B the speed of the truck is 22 m s–1.\nA and B are a distance of 180 m apart.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        334.5,
+        570.0,
+        485.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "acceleration =  …… m s–2 [2]",
+        "working_gap_pt": 117.3,
+        "height_pt": 150.5
+       }
+      }
+     ],
+     "text": "Calculate the acceleration of the truck between A and B.\nacceleration =  ................................................ m s–2 [2]",
+     "marks": 2,
+     "path": "3(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "3(a)(i)",
+       "text": "a = (v – u ) / 2s\n2\n2\n= (22 – 13 ) / (2 × 180)\n2\n2\n= 0.88 m s\n–2\nOR\n[t = (180 × 2) / (22 + 13) = 10.3]\n180 = 13 × 10.3 + ½ a × 10.3 or\n2\n180 = 22 × 10.3 – ½ a × 10.3 or\n2\n22 = 13 + a × 10.3\na = 0.88 m s\n–2",
+       "codes": [
+        "C1",
+        "A1",
+        "(C1)",
+        "(A1)"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          76.4,
+          783.5999755859375,
+          252.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the acceleration of the truck between A and B.",
+       "text": "Calculate the acceleration of the truck between A and B."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "acceleration =",
+       "unit": "m s–2"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        490.5,
+        570.0,
+        693.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gain in kinetic energy =  …… J [3]",
+        "working_gap_pt": 171.0,
+        "height_pt": 202.5
+       }
+      }
+     ],
+     "text": "Determine the gain in kinetic energy of the truck between A and B.\ngain in kinetic energy =  ....................................................... J [3]",
+     "marks": 3,
+     "path": "3(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "3(a)(ii)",
+       "text": "(Δ)E = ½m(Δ)v\n2\ngain in KE = ½m(v – u )\n2\n2\n= ½ × 9400 × (22 – 13 )\n2\n2\n= 1.5 × 10 J\n6\nOR\nW = Fs\n= ma × d\ngain in KE = 9400 × 0.88 × 180\n= 1.5 × 10 J\n6",
+       "codes": [
+        "C1",
+        "C1",
+        "A1",
+        "(C1)",
+        "(C1)",
+        "(A1)"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          254.2,
+          783.5999755859375,
+          467.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gain in kinetic energy of the truck between A and B.",
+       "text": "Determine the gain in kinetic energy of the truck between A and B."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gain in kinetic energy =",
+       "unit": "J"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "3(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A truck R of mass 9400 kg moves with constant acceleration in a straight line down a slope,",
+     "text": "A truck R of mass 9400 kg moves with constant acceleration in a straight line down a slope,"
+    },
+    {
+     "type": "text",
+     "html": "as illustrated in Fig. 3.1.",
+     "text": "as illustrated in Fig. 3.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2025FM_22_q03a_fig3-1",
+     "caption": "Fig. 3.1"
+    },
+    {
+     "type": "text",
+     "html": "At point A the speed of the truck is 13 m s<sup>–1</sup> and at point B the speed of the truck is 22 m s<sup>–1</sup>. A and B are a distance of 180 m apart.",
+     "text": "At point A the speed of the truck is 13 m s–1 and at point B the speed of the truck is 22 m s–1. A and B are a distance of 180 m apart."
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      466.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 45.6,
+      "height_pt": 406.2
+     }
+    }
+   ],
+   "text": "A short time after passing point B truck R moves in a straight line on horizontal ground. The\ndriver of the truck applies the brakes. Fig. 3.2 shows the variation with time of the momentum\nof the truck.\n25\n20\nmomentum\n/104kgms–1\n15\n10\n5\n0\n0\n5\n10\n15\n20\n25\ntime/s",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        471.8,
+        570.0,
+        544.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 15.0,
+        "height_pt": 72.2
+       }
+      }
+     ],
+     "text": "Define force.\n...........................................................................................................................................\n..................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "3(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "3(b)(i)",
+       "text": "rate of change of momentum",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          469.7,
+          783.5999755859375,
+          492.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Define force.",
+       "text": "Define force."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        549.8,
+        570.0,
+        713.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 119.0,
+        "height_pt": 163.2
+       }
+      }
+     ],
+     "text": "Show that the average resultant force F acting on truck R between time t = 0 and t = 15 s\nis –1.2 × 104 N.\n[1]",
+     "marks": 1,
+     "path": "3(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "3(b)(ii)",
+       "text": "(Force =) (2.5 × 10 – 21 × 10 ) / 15 = – 1.2 × 10 (N)\n4\n4\n4",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          494.5,
+          783.5999755859375,
+          517.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Show that the average resultant force F acting on truck R between time t = 0 and t = 15 s is –1.2 × 10<sup>4</sup> N.",
+       "text": "Show that the average resultant force F acting on truck R between time t = 0 and t = 15 s is –1.2 × 104 N."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 119.0
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        30.0,
+        59.8,
+        570.0,
+        340.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 7,
+        "answer_line": null,
+        "working_gap_pt": 15.0,
+        "height_pt": 280.2
+       }
+      }
+     ],
+     "text": "An identical truck S has the same initial momentum as truck R. Truck S experiences a\nconstant force equal to the force F in (b)(ii).\nState and explain whether truck S will take more, less or the same amount of time to\ncome to rest as truck R.\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n..................................................................................................................................... [3]\n[Total: 10]",
+     "marks": 3,
+     "path": "3(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "3(b)(iii)",
+       "text": "The change of momentum (for S and R to come to rest) is the same\n(Average) force on R (to come to rest) is\n(–21 × 10 / 23 =) 0.91 × 10 N or\n4\n4\n(Average) force on R (to come to rest) is less than the force on S / less than F\n(S will come to rest in) less time (than R).\nOR\nThe change of momentum (for S and R to come to rest) is the same\nTime for S to come to rest is (–21 × 10 / 1.2 × 10 =) 17.5 s (and time for R to come to rest is 23 s)\n4\n4\n(S comes to rest in) less time (than R).",
+       "codes": [
+        "B1",
+        "B1",
+        "B1",
+        "(B1)",
+        "(B1)",
+        "(B1)"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          76.4,
+          783.5999755859375,
+          273.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "An identical truck S has the same initial momentum as truck R. Truck S experiences a constant force equal to the force F in (b)(ii).",
+       "text": "An identical truck S has the same initial momentum as truck R. Truck S experiences a constant force equal to the force F in (b)(ii)."
+      },
+      {
+       "type": "text",
+       "html": "State and explain whether truck S will take more, less or the same amount of time to come to rest as truck R.",
+       "text": "State and explain whether truck S will take more, less or the same amount of time to come to rest as truck R."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 7
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "3(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A short time after passing point B truck R moves in a straight line on horizontal ground. The driver of the truck applies the brakes. Fig. 3.2 shows the variation with time of the momentum of the truck.",
+     "text": "A short time after passing point B truck R moves in a straight line on horizontal ground. The driver of the truck applies the brakes. Fig. 3.2 shows the variation with time of the momentum of the truck."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2025FM_22_q03b_fig3-2",
+     "caption": "Fig. 3.2"
+    },
+    {
+     "type": "figure",
+     "id": "9702_2025FM_22_q03b_grid1",
+     "caption": null
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2025,
+ "session": "FM",
+ "season": "February-March",
+ "paper": 2,
+ "variant": 2,
+ "paper_code": "9702/22",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

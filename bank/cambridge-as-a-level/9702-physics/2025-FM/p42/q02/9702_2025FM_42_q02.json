@@ -1,0 +1,356 @@
+{
+ "id": "9702_2025FM_42_q02",
+ "number": 2,
+ "segments": [],
+ "text": "",
+ "marks": 7,
+ "figures": [
+  {
+   "id": "9702_2025FM_42_q02a_grid1",
+   "caption": null,
+   "page": 6,
+   "bbox": [
+    132.9,
+    138.1,
+    462.5,
+    409.5
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(a)"
+  },
+  {
+   "caption": "Fig. 2.1",
+   "page": 6,
+   "bbox": [
+    132.0,
+    138.5,
+    463.0,
+    411.0
+   ],
+   "id": "9702_2025FM_42_q02a_fig2-1",
+   "part": "(a)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2025FM_42_q02b_grid2",
+   "caption": null,
+   "page": 6,
+   "bbox": [
+    87.0,
+    509.9,
+    547.7,
+    794.3
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(b)"
+  },
+  {
+   "caption": "Fig. 2.2",
+   "page": 6,
+   "bbox": [
+    86.0,
+    510.5,
+    508.5,
+    782.5
+   ],
+   "id": "9702_2025FM_42_q02b_fig2-2",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2025FM_42_q02c_grid3",
+   "caption": null,
+   "page": 7,
+   "bbox": [
+    93.0,
+    85.8,
+    547.7,
+    575.8
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)"
+  },
+  {
+   "caption": "Fig. 2.3",
+   "page": 7,
+   "bbox": [
+    204.5,
+    84.5,
+    391.0,
+    257.5
+   ],
+   "id": "9702_2025FM_42_q02c_fig2-3",
+   "part": "(c)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 2.4",
+   "page": 7,
+   "bbox": [
+    148.5,
+    317.5,
+    447.5,
+    538.0
+   ],
+   "id": "9702_2025FM_42_q02c_fig2-4",
+   "part": "(c)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      426.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 42.3,
+      "height_pt": 366.2
+     }
+    }
+   ],
+   "text": "2\n(a) The magnitude of the gravitational potential on the surface of a planet of radius R is φ.\nThe planet can be considered to be an isolated sphere.\nOn Fig. 2.1, sketch the variation of the gravitational potential with distance x from the centre\nof the planet for values of x between R and 4R.\nφ\ngravitational\n1\nφ\npotential\n2\n0\n0\nR\n2R\n3R\n4R\nx\n1\nφ\n– 2\n–\nφ\n[3]",
+   "marks": 3,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "sketch:\nline from x = R to x = 4R entirely in the negative  region\ncurve with continuously decreasing magnitude and with gradient of continuously decreasing magnitude, starting at (R, ±)\nline passing through (2R, ±½) and (4R, ±¼)",
+     "codes": [
+      "B1",
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        58.0,
+        366.3,
+        783.5999755859375,
+        453.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The magnitude of the gravitational potential on the surface of a planet of radius R is φ.",
+     "text": "The magnitude of the gravitational potential on the surface of a planet of radius R is φ."
+    },
+    {
+     "type": "text",
+     "html": "The planet can be considered to be an isolated sphere.",
+     "text": "The planet can be considered to be an isolated sphere."
+    },
+    {
+     "type": "text",
+     "html": "On Fig. 2.1, sketch the variation of the gravitational potential with distance x from the centre of the planet for values of x between R and 4R.",
+     "text": "On Fig. 2.1, sketch the variation of the gravitational potential with distance x from the centre of the planet for values of x between R and 4R."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2025FM_42_q02a_grid1",
+     "caption": null
+    },
+    {
+     "type": "figure",
+     "id": "9702_2025FM_42_q02a_fig2-1",
+     "caption": "Fig. 2.1"
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 42.3
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      431.5,
+      570.0,
+      797.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 47.7,
+      "height_pt": 366.0
+     }
+    }
+   ],
+   "text": "A satellite is in a geostationary orbit above the Earth. At time t = 0, the magnitude of the\ngravitational potential due to the Earth at the location of the satellite is φ.\nOn Fig. 2.2, sketch the variation of the gravitational potential due to the Earth at the location\nof the satellite for values of t between t = 0 and t = 24 hours.\nφ\n2\ngravitational\npotential\nφ\n0\n0\n4\n8\n12\n16\n20\n24\nt/hours\n–\nφ\nφ\n–2\n[2]",
+   "marks": 2,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "horizontal straight line from t = 0 to t = 24 hours\nline starting at (0, –)",
+     "codes": [
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        58.0,
+        454.5,
+        783.5999755859375,
+        502.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A satellite is in a geostationary orbit above the Earth. At time t = 0, the magnitude of the gravitational potential due to the Earth at the location of the satellite is φ.",
+     "text": "A satellite is in a geostationary orbit above the Earth. At time t = 0, the magnitude of the gravitational potential due to the Earth at the location of the satellite is φ."
+    },
+    {
+     "type": "text",
+     "html": "On Fig. 2.2, sketch the variation of the gravitational potential due to the Earth at the location of the satellite for values of t between t = 0 and t = 24 hours.",
+     "text": "On Fig. 2.2, sketch the variation of the gravitational potential due to the Earth at the location of the satellite for values of t between t = 0 and t = 24 hours."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2025FM_42_q02b_grid2",
+     "caption": null
+    },
+    {
+     "type": "figure",
+     "id": "9702_2025FM_42_q02b_fig2-2",
+     "caption": "Fig. 2.2"
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 47.7
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 7,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      579.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 77.8,
+      "height_pt": 519.2
+     }
+    }
+   ],
+   "text": "The electric potential difference (p.d.) between two parallel plates is V, as shown in Fig. 2.3.\n+V\nd\nThe distance between the plates is d. The region between the plates is a vacuum.\nOn Fig. 2.4, sketch the variation of the electric potential with distance from the positive plate.\nV\nelectric\npotential\n0\n0\nd\ndistance from\npositive plate\n[2]\n[Total: 7]",
+   "marks": 2,
+   "path": "2(c)",
+   "mark_scheme": [
+    {
+     "label": "2(c)",
+     "text": "straight line with non-zero gradient from 0 to d\nline with negative gradient from (0, V) to (d, 0)",
+     "codes": [
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        76.4,
+        783.5999755859375,
+        123.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The electric potential difference (p.d.) between two parallel plates is V, as shown in Fig. 2.3.",
+     "text": "The electric potential difference (p.d.) between two parallel plates is V, as shown in Fig. 2.3."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2025FM_42_q02c_fig2-3",
+     "caption": "Fig. 2.3"
+    },
+    {
+     "type": "figure",
+     "id": "9702_2025FM_42_q02c_grid3",
+     "caption": null
+    },
+    {
+     "type": "figure",
+     "id": "9702_2025FM_42_q02c_fig2-4",
+     "caption": "Fig. 2.4"
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 77.8
+    }
+   ]
+  }
+ ],
+ "total_marks": 7,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2025,
+ "session": "FM",
+ "season": "February-March",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

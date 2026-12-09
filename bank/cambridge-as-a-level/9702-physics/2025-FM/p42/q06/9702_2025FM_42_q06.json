@@ -1,0 +1,413 @@
+{
+ "id": "9702_2025FM_42_q06",
+ "number": 6,
+ "segments": [
+  {
+   "page": 16,
+   "bbox": [
+    30.0,
+    59.8,
+    570.0,
+    285.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 47.3,
+    "height_pt": 225.7
+   }
+  }
+ ],
+ "text": "6\nAn electric field and a magnetic field are used to form a velocity selector. Charged particles, called\nions, pass into a region of uniform electric and magnetic fields that is between parallel plates, as\nshown in Fig. 6.1.\nplate\n+\n+\n+\n+\n+\n+\npath of ions\n–\n–\n–\n–\n–\n–\nregion of electric\nplate\nand magnetic fields",
+ "marks": 11,
+ "figures": [
+  {
+   "caption": "Fig. 6.1",
+   "page": 16,
+   "bbox": [
+    141.5,
+    112.5,
+    454.0,
+    283.5
+   ],
+   "id": "9702_2025FM_42_q06_fig6-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      291.3,
+      570.0,
+      510.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 112.0,
+      "height_pt": 218.7
+     }
+    }
+   ],
+   "text": "The potential difference (p.d.) between the plates of the velocity selector is V. The separation\nof the plates is d and the magnetic flux density is B.\nShow that the speed u of ions that pass undeviated through the velocity selector is given by\nu = V\nBd .\n[2]",
+   "marks": 2,
+   "path": "6(a)",
+   "mark_scheme": [
+    {
+     "label": "6(a)",
+     "text": "FB = FE\neither:\nBqu = qE and E = V / d leading to u = V / Bd\nor:\nBqu = qV / d leading to u = V / Bd",
+     "codes": [
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        392.0,
+        783.5999755859375,
+        452.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The potential difference (p.d.) between the plates of the velocity selector is V. The separation of the plates is d and the magnetic flux density is B.",
+     "text": "The potential difference (p.d.) between the plates of the velocity selector is V. The separation of the plates is d and the magnetic flux density is B."
+    },
+    {
+     "type": "text",
+     "html": "Show that the speed u of ions that pass undeviated through the velocity selector is given by",
+     "text": "Show that the speed u of ions that pass undeviated through the velocity selector is given by"
+    },
+    {
+     "type": "text",
+     "html": "u = \\(\\frac{V}{\\text{Bd}}\\) .",
+     "text": "u = (V)/(Bd) ."
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 112.0
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      515.6,
+      570.0,
+      705.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "B =  …… T [3]",
+      "working_gap_pt": 119.0,
+      "height_pt": 189.4
+     }
+    }
+   ],
+   "text": "Positive ions with kinetic energy 4.1 × 10–17 J and mass 3.2 × 10–27 kg pass undeviated\nthrough the velocity selector when V is equal to 980 V and d is equal to 3.6 × 10–2 m.\nDetermine B.\nB =  ...................................................... T [3]",
+   "marks": 3,
+   "path": "6(b)",
+   "mark_scheme": [
+    {
+     "label": "6(b)",
+     "text": "EK = ½mu\n2\nu = √[(2 × 4.1 × 10\n) / (3.2 × 10\n–17\n–27\n)]\n= 1.6 × 10 m s\n5\n–1\nB = 980 / (3.6 × 10\n× 1.6 × 10 )\n–2\n5\n= 0.17 T",
+     "codes": [
+      "C1",
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        58.0,
+        76.4,
+        783.5999755859375,
+        188.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Positive ions with kinetic energy 4.1 × 10<sup>–17</sup> J and mass 3.2 × 10<sup>–27</sup> kg pass undeviated through the velocity selector when V is equal to 980 V and d is equal to 3.6 × 10<sup>–2</sup> m.",
+     "text": "Positive ions with kinetic energy 4.1 × 10–17 J and mass 3.2 × 10–27 kg pass undeviated through the velocity selector when V is equal to 980 V and d is equal to 3.6 × 10–2 m."
+    },
+    {
+     "type": "text",
+     "html": "Determine B.",
+     "text": "Determine B."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "B =",
+     "unit": "T"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 17,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      197.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 15.0,
+      "height_pt": 137.2
+     }
+    }
+   ],
+   "text": "A proton passes undeviated through the velocity selector.\nAn alpha particle enters the velocity selector at the same speed as the proton.\nState how the expression in (a) predicts that the alpha particle also passes undeviated\nthrough the velocity selector.\n...................................................................................................................................................\n............................................................................................................................................. [1]",
+   "marks": 1,
+   "path": "6(c)",
+   "mark_scheme": [
+    {
+     "label": "6(c)",
+     "text": "expression is independent of mass and charge",
+     "codes": [
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        58.0,
+        190.1,
+        783.5999755859375,
+        212.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A proton passes undeviated through the velocity selector.",
+     "text": "A proton passes undeviated through the velocity selector."
+    },
+    {
+     "type": "text",
+     "html": "An alpha particle enters the velocity selector at the same speed as the proton.",
+     "text": "An alpha particle enters the velocity selector at the same speed as the proton."
+    },
+    {
+     "type": "text",
+     "html": "State how the expression in (a) predicts that the alpha particle also passes undeviated through the velocity selector.",
+     "text": "State how the expression in (a) predicts that the alpha particle also passes undeviated through the velocity selector."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 17,
+     "bbox": [
+      30.0,
+      202.8,
+      570.0,
+      498.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 6,
+      "answer_line": null,
+      "working_gap_pt": 121.4,
+      "height_pt": 295.7
+     }
+    }
+   ],
+   "text": "By reference to Fig. 6.1 and to the forces acting on a positive ion, determine the direction of\nthe magnetic field. Explain your reasoning.\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [3]",
+   "marks": 3,
+   "path": "6(d)",
+   "mark_scheme": [
+    {
+     "label": "6(d)",
+     "text": "either:\nelectric force is downwards so magnetic force is upwards\nor:\nno resultant force so magnetic force is upwards\n(positive ions so) current is from left to right\nfrom (Fleming’s) left-hand rule, magnetic field is into the page",
+     "codes": [
+      "B1",
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        58.0,
+        214.9,
+        783.5999755859375,
+        299.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "By reference to Fig. 6.1 and to the forces acting on a positive ion, determine the direction of the magnetic field. Explain your reasoning.",
+     "text": "By reference to Fig. 6.1 and to the forces acting on a positive ion, determine the direction of the magnetic field. Explain your reasoning."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 6
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "e",
+   "segments": [
+    {
+     "page": 17,
+     "bbox": [
+      30.0,
+      504.2,
+      570.0,
+      576.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 15.0,
+      "height_pt": 72.3
+     }
+    }
+   ],
+   "text": "The positive ions in (b) enter the velocity selector with greater kinetic energy.\nOn Fig. 6.1, sketch the path of these ions.\n[2]\n[Total: 11]",
+   "marks": 2,
+   "path": "6(e)",
+   "mark_scheme": [
+    {
+     "label": "6(e)",
+     "text": "curved path inside plates with consistent direction of curvature and with no discontinuity at entry or in curvature\ndirection of deflection is upwards",
+     "codes": [
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        58.0,
+        300.7,
+        783.5999755859375,
+        348.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The positive ions in (b) enter the velocity selector with greater kinetic energy.",
+     "text": "The positive ions in (b) enter the velocity selector with greater kinetic energy."
+    },
+    {
+     "type": "text",
+     "html": "On Fig. 6.1, sketch the path of these ions.",
+     "text": "On Fig. 6.1, sketch the path of these ions."
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "total_marks": 11,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2025,
+ "session": "FM",
+ "season": "February-March",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "An electric field and a magnetic field are used to form a velocity selector. Charged particles, called ions, pass into a region of uniform electric and magnetic fields that is between parallel plates, as shown in Fig. 6.1.",
+   "text": "An electric field and a magnetic field are used to form a velocity selector. Charged particles, called ions, pass into a region of uniform electric and magnetic fields that is between parallel plates, as shown in Fig. 6.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2025FM_42_q06_fig6-1",
+   "caption": "Fig. 6.1"
+  }
+ ]
+}
