@@ -1933,8 +1933,10 @@ def extract(pdf_path, syllabus, year, session, pv):
                             gb_ = fitz.Rect(min(gb_.x0, r_.x0), min(gb_.y0, r_.y0), max(gb_.x1, r_.x1), max(gb_.y1, r_.y1))
                     for w_ in pg_.get_text('words'):
                         wr_ = fitz.Rect(w_[:4])
-                        if len(w_[4]) <= 10 and wr_.x1 >= gb_.x0 - 40 and wr_.x0 <= gb_.x1 + 40 and wr_.y0 >= gb_.y0 - 2 \
-                                and wr_.y0 <= gb_.y1 + 25 and not gb_.contains(wr_) and sb_.contains(wr_):
+                        side_ = wr_.x1 <= min(vx_) + 2 or wr_.x0 >= max(vx_) - 2  # scale numbers beside the grid: also
+                        if len(w_[4]) <= 10 and wr_.x1 >= gb_.x0 - 40 and wr_.x0 <= gb_.x1 + 40 \
+                                and wr_.y0 >= min(hx_) - (12 if side_ else 2) \
+                                and wr_.y0 <= gb_.y1 + 25 and not gb_.contains(wr_) and (sb_ + (-3, -3, 3, 3)).contains(wr_):   # the top one
                             gb_ = gb_ | wr_
                 gb_ = (gb_ + (-2, -2, 2, 2)) & (sb_ + (-3, -3, 3, 3))
                 if not any(g.get('page') == s['page'] + 1 and fitz.Rect(g['bbox']).intersects(gb_) for g in q['figures']):
@@ -2072,13 +2074,12 @@ def extract(pdf_path, syllabus, year, session, pv):
         out.append(q)
     if subjects.is_alevel(syllabus):              # 9702 to ~2010: 'For Examiner's Use' column right of a rule at x ~527-529
         ecol_ = {}                                # (mark boxes, total circle): never part of a piece or figure (Dhruv r64)
-        for pg in doc:
-            if 'Examiner' not in pg.get_text():      # (a graph grid's right border is no examiner column)
-                continue
-            xs_ = [d_['rect'].x0 for d_ in pg.get_drawings() if d_['rect'].width < 2 and d_['rect'].height > 0.6 * pg.rect.height
-                   and 515 < d_['rect'].x0 < 540]
-            if xs_:
-                ecol_[pg.number + 1] = min(xs_) - 1
+        for pg in doc:                               # (the cleaned copy has lost the 'For Examiner's Use' words and rule:
+            bx_ = [d_['rect'].x0 for d_ in pg.get_drawings() if 528 < d_['rect'].x0 < 560 and d_['rect'].x1 < 580]
+            #   (the mark boxes - often drawn line by line - and the total circle show it; papers to 2012 only:
+            #   later pages have other ink there)
+            if bx_ and int(str(year)[:4]) <= 2012:
+                ecol_[pg.number + 1] = 527.0
         if ecol_:
             meta['examiner_column'] = {str(k): round(v, 1) for k, v in ecol_.items()}
             def eclip_(n_):
