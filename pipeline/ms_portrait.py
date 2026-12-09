@@ -386,6 +386,10 @@ def portrait_unit(u, W=523.0, widths=None, sizes=None, probe=False):
         share = {1: [1.0], 2: [0.5, 0.5]}.get(len(fl))           # Answer | Guidance = 218 | 218 pt (2026 print)
         if share and rest > 100:
             new_w = [fx[c] if fixed[c] else rest * share[fl.index(c)] for c in range(ncol)]
+    if globals().get('ALEVEL') and sum(1 for f in fixed if not f) == 2:   # 9702 (Dhruv r64): Answer 60 % | Guidance 40 %:
+        fl = [c for c in range(ncol) if not fixed[c]]                    # rows drawn as cells (fractions, inner tables)
+        rest = sum(new_w[c] for c in fl)                                 # shrink less in a wider Answer column
+        new_w = [new_w[c] if fixed[c] else rest * (0.6 if c == fl[0] else 0.4) for c in range(ncol)]
     new_edges = [sum(new_w[:i + 1]) for i in range(ncol - 1)]
     def nx_start(c): return 0 if c == 0 else new_edges[c - 1]
     # line pitch of this row
@@ -610,6 +614,7 @@ def check(u, v):
 MIN_LABEL, MIN_MARKS, PAD = 40.0, 40.0, 12.0
 CHEM_RULED = False          # set by ms_layout.build: a chemistry portrait MS printed as a ruled table (2017 FM 32/42) is re-laid out
 FORCE_WRAP = False          # set by ms_layout.build: a portrait ruled table (2014 maths) is re-laid out like the landscape era
+ALEVEL = False              # set by ms_layout.build for 9702
 EQUAL_FLEX = False          # set by ms_layout.build for maths: the two text columns get equal widths
 
 

@@ -1875,3 +1875,19 @@ local builds of 0625 2005-MJ 02 / 2019-MJ 21, 0620 2005-MJ 02 / 2024-MJ 41, 0607
      limitations / improvements table of 2009 practicals marks (i) and (ii) together: grouping kept.
 474. KNOWN, asked in round 64: 2026 MJ 44 q1 1(c) - a tick table inside the Guidance cell breaks the row's columns (ticks
      in wrong places). Paper 2026 MJ 44 NOT to approve until fixed.
+475. (Dhruv r64) Dotted leaders ('......', '……(') removed from 9702 MS text (ms_layout, with the glued-code split 472).
+476. (Dhruv r64) Examiner column (9702 pages that print 'For Examiner's Use': rule at x 527-529, boxes, total circle) cut
+     off every piece and figure (extract: meta.examiner_column, segments / figures clipped). A graph grid's right border is
+     no examiner rule (pages without 'Examiner' are skipped). Closes 470.
+477. (Dhruv r64) Graph grids to plot on (no caption, >= 20 x 20 rules at ~5.7 pt) are figures kind 'graph_grid' of their
+     part (2019 MJ 51 2(c)(iii), 2005 ON 03 1(e), practical 1(d)(iii)): crop = grid + frame + scale numbers. Dotted grids
+     ('[.05 .5]' dashes + round caps, 2005) were near invisible: 9702 pieces keep stroke-linecap round.
+478. (Dhruv r64) Part marks of 9702 practicals without printed [n]: the [n] of each part's MS rows (2005: 'Part (c)'
+     headings); a part marked together with its (i)/(ii) split evenly; the limitations / improvements pair (no [n] rows in
+     the MS table) = 4 + 4; check parts = question total, else a flag. KNOWN: 2009 ON 31 q1 19/20 (the MS reader loses one
+     '[1]' of 1(d)(ii)); 2005 planning q2 is marked as a whole (criteria A1..D), no part marks.
+479. (Dhruv r64) 2026 four-column MS: Answer 60 % | Guidance 40 % (rows drawn as cells - fractions, inner tables - shrink
+     less, 1(f) of 37 / D10 of 51); a cell row is split only at the table's own column rules (segmented rules count), a
+     TABLE in the Guidance cell is copied as it is (one uniform scale; under the Answer lines when the Guidance column is too
+     narrow) - 2026 MJ 44 1(c) tick table. Closes 474; 468 improved (still smaller type in D10, '×10^y-intercept' superscript
+     apart in the Guidance - known).

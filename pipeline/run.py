@@ -487,6 +487,63 @@ def process(qp_path):
                                      for c in r['marks_codes'] for m_ in [re.fullmatch(r'\[?(\d{1,2})\]?', str(c))] if m_)
                 elif q['number'] in (SCAN_QMARKS.get(f'{year}{session}_{pv}', {}) if subjects.is_physics(syl) else {}):
                     q['marks'] = SCAN_QMARKS[f'{year}{session}_{pv}'][q['number']]
+            if alev_pr and q['marks'] and not any(k.get('marks') for k in leaves(q)) and q.get('parts'):
+                # 9702 practicals without printed [n] (Dhruv r64): each part's marks = the [n] of its MS rows (2005: 'Part (c)'
+                # headings); a part marked together with its (i) / (ii) (limitations / improvements table) is split evenly;
+                # check: the parts add up to the question total, a remainder goes to the parts the MS rows give nothing
+                pm_ = {}
+                for r in ms_rows:
+                    if r['path'][0] == q['number']:
+                        pm_[r['label']] = pm_.get(r['label'], 0) + sum(int(m_.group(1)) for c in r['marks_codes']
+                                                                      for m_ in [re.fullmatch(r'\[(\d{1,2})\]', str(c))] if m_)
+                if not pm_ and msdoc and len(questions) == 1:            # 2005 practical test: 'Part (b) (ii) ... [2]'
+                    cur_ = None
+                    for ln_ in '\n'.join(pg.get_text() for pg in msdoc[1:]).split('\n'):
+                        m1_ = re.match(r'\s*Part\s*\(([a-z])\)\s*(?:\(([ivx]+)\))?', ln_)
+                        m2_ = re.match(r'\s*\(([ivx]+)\)', ln_)
+                        if m1_:
+                            cur_ = f"{q['number']}({m1_.group(1)})" + (f"({m1_.group(2)})" if m1_.group(2) else '')
+                        elif m2_ and cur_:
+                            cur_ = re.sub(r'\([ivx]+\)$', '', cur_) + f'({m2_.group(1)})'
+                        for n_ in re.findall(r'\[(\d{1,2})\]', ln_):
+                            if cur_:
+                                pm_[cur_] = pm_.get(cur_, 0) + int(n_)
+                def node_ms_(k):
+                    return sum(v for l_, v in pm_.items() if l_ == k['path'] or l_.startswith(k['path'] + '('))
+                whole_ = set(pm_) <= {str(q['number'])}   # 2005 planning: criteria A1..D for the whole plan, no part rows
+                given_ = 0
+                def give_(n_):
+                    nonlocal given_
+                    for k in n_.get('parts', []):
+                        if k.get('parts') and pm_.get(k['path']) and not any(node_ms_(c) for c in k['parts']):
+                            ch_ = k['parts']                     # marked together: split evenly over (i), (ii)
+                            for i_, c in enumerate(ch_):
+                                c['marks'] = pm_[k['path']] // len(ch_) + (1 if i_ < pm_[k['path']] % len(ch_) else 0)
+                            given_ += pm_[k['path']]
+                        elif k.get('parts'):
+                            give_(k)
+                        else:
+                            k['marks'] = node_ms_(k); given_ += k['marks']
+                give_(q)
+                rest_ = q['marks'] - given_
+                zero_ = [k for k in leaves(q) if not k.get('marks') and re.sub(r'\([ivx]+\)$', '', k['path']) != k['path']]
+                if rest_ > 0 and zero_ and len({re.sub(r'\([ivx]+\)$', '', k['path']) for k in zero_}) == 1:
+                    for i_, k in enumerate(zero_):     # e.g. 2(f)(i) limitations / (ii) improvements with no [n] row
+                        k['marks'] = rest_ // len(zero_) + (1 if i_ < rest_ % len(zero_) else 0)
+                    rest_ = 0
+                lim_ = [k for k in leaves(q) if re.search(r'(sources of (error|uncertainty)|limitations).*procedure|improvements? (that )?could',
+                                                          ' '.join((k.get('text') or '').split()), re.I)]
+                if rest_ > 0 and len(lim_) == 2 and rest_ + sum(k.get('marks') or 0 for k in lim_) == 8:
+                    for k in lim_:                     # 'four sources of error or limitations' / 'four improvements':
+                        k['marks'] = 4                 # 4 + 4 marks (the MS table prints them in its cells)
+                    rest_ = 0
+                def sums_(n_):                         # parents = the sum of their parts
+                    for k in n_.get('parts', []):
+                        if k.get('parts'):
+                            sums_(k); k['marks'] = sum(c.get('marks') or 0 for c in k['parts'])
+                sums_(q)
+                if rest_ and not whole_:
+                    q['review']['reasons'].append(f"part marks from the mark scheme add up to {q['marks'] - rest_} of {q['marks']}")
             with_ms = {str(q['number'])} if q.get('mark_scheme') else set()
             def collect(n):
                 for k in n.get('parts', []):

@@ -480,6 +480,8 @@ def unit(doc, pno, clip, figs, cstyle, store, docname, ctx=None):
     stack = []
     import layout as _lay
     _pre05_ = _lay._chem_pre05(page)
+    import subjects as _sj_
+    _alev_ = _sj_.is_alevel(_sj_.path_syl(page.parent.name) or "")
     for dr in page.get_drawings(extended=True):
         lvl = dr.get('level', 0)
         while stack and stack[-1][0] >= lvl:
@@ -538,6 +540,8 @@ def unit(doc, pno, clip, figs, cstyle, store, docname, ctx=None):
             mm = re.match(r'\[([^\]]*)\]', dr.get('dashes') or '')
             if mm and mm.group(1).strip():
                 rec['dash'] = mm.group(1).strip()
+            if _alev_ and dr.get('lineCap') and max(dr['lineCap'] if isinstance(dr['lineCap'], (list, tuple)) else [dr['lineCap']]) == 1:
+                rec['cap'] = 1            # 9702 (Dhruv r64): dotted graph grids ('[.05 .5]' + round caps) were near invisible
         u['lines'].append(rec)
     # pictures that are not part of a figure crop (a photo or sketch inside a mark-scheme cell): 300 dpi PNG
     rects_ = []
@@ -1856,6 +1860,7 @@ def unit_svg(u, base, dx=0, dy=0, renumber=None, drop_total=False, figs=None, vi
         if p.get('stroke'):
             a += [f'stroke="{p["stroke"]}"', f'stroke-width="{p["sw"]}"']
             if p.get('dash'): a.append(f'stroke-dasharray="{p["dash"]}"')
+            if p.get('cap') == 1: a.append('stroke-linecap="round"')     # 9702 only (rec 'cap')
         sh = shift(bb[1]) if bb else 0
         tr = f' transform="translate(0 {-sh:.2f})"' if sh else ''
         o.append(f'<path {" ".join(a)}{tr}/>')

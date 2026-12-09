@@ -1902,6 +1902,47 @@ def extract(pdf_path, syllabus, year, session, pv):
                 f.update(id=f"{q['id']}{label}_diagram{n_}", page=f['page'] + 1, alt='', kind='diagram',
                          part='(' + ')('.join(str(x) for x in s['path'][1:]) + ')' if len(s['path']) > 1 else '')
                 q['figures'].append(f)
+        if subjects.is_alevel(syllabus) and not meta['is_mcq']:
+            # 9702 (Dhruv r64): a graph grid to plot on (no caption, 2 mm squares) is a figure 'graph_grid' of its part
+            pg_ = doc[s['page']]
+            sb_ = fitz.Rect(s['bbox'])
+            hx_, vx_ = set(), set()
+            gx_, gy_ = [], []
+            for d_ in pg_.get_drawings():
+                r_ = d_['rect']                                  # (zero-width rules: no Rect intersection test)
+                if r_.y1 < sb_.y0 or r_.y0 > sb_.y1 or r_.x1 < sb_.x0 or r_.x0 > sb_.x1:
+                    continue
+                for it_ in d_['items']:
+                    if it_[0] == 'l':
+                        p_, q_ = it_[1], it_[2]
+                        if abs(p_.y - q_.y) < 0.5 and abs(p_.x - q_.x) > 100:
+                            hx_.add(round(p_.y, 1)); gx_ += [p_.x, q_.x]; gy_.append(p_.y)
+                        elif abs(p_.x - q_.x) < 0.5 and abs(p_.y - q_.y) > 100:
+                            vx_.add(round(p_.x, 1)); gy_ += [p_.y, q_.y]; gx_.append(p_.x)
+            def dense_(v_):
+                v_ = sorted(v_)
+                gaps_ = sorted(b - a for a, b in zip(v_, v_[1:]))
+                return len(v_) >= 20 and gaps_ and gaps_[len(gaps_) // 2] <= 10
+            gb_ = fitz.Rect(min(gx_), min(gy_), max(gx_), max(gy_)) if gx_ and gy_ else fitz.Rect()
+            if dense_(hx_) and dense_(vx_) and gb_.width > 120 and gb_.height > 120:
+                for _k in range(2):                            # the frame, axes and tick marks touching the grid, then the
+                    for d_ in pg_.get_drawings():              # scale numbers / axis labels beside it (short words)
+                        r_ = fitz.Rect(d_['rect'])
+                        if r_.x1 >= gb_.x0 - 3 and r_.x0 <= gb_.x1 + 3 and r_.y1 >= gb_.y0 - 3 and r_.y0 <= gb_.y1 + 3 \
+                                and r_.width < 1.3 * gb_.width + 10 and r_.height < 1.3 * gb_.height + 10:
+                            gb_ = fitz.Rect(min(gb_.x0, r_.x0), min(gb_.y0, r_.y0), max(gb_.x1, r_.x1), max(gb_.y1, r_.y1))
+                    for w_ in pg_.get_text('words'):
+                        wr_ = fitz.Rect(w_[:4])
+                        if len(w_[4]) <= 10 and wr_.x1 >= gb_.x0 - 40 and wr_.x0 <= gb_.x1 + 40 and wr_.y0 >= gb_.y0 - 2 \
+                                and wr_.y0 <= gb_.y1 + 25 and not gb_.contains(wr_) and sb_.contains(wr_):
+                            gb_ = gb_ | wr_
+                gb_ = (gb_ + (-2, -2, 2, 2)) & (sb_ + (-3, -3, 3, 3))
+                if not any(g.get('page') == s['page'] + 1 and fitz.Rect(g['bbox']).intersects(gb_) for g in q['figures']):
+                    label = ''.join(str(x) for x in s['path'][1:])
+                    n_ = sum(1 for g in q['figures'] if g.get('kind') == 'graph_grid') + 1
+                    q['figures'].append({'id': f"{q['id']}{label}_grid{n_}", 'caption': None, 'page': s['page'] + 1,
+                                         'bbox': [round(v, 1) for v in gb_], 'alt': '', 'kind': 'graph_grid',
+                                         'part': '(' + ')('.join(str(x) for x in s['path'][1:]) + ')' if len(s['path']) > 1 else ''})
         if subjects.is_chem(syllabus) and not meta['is_mcq']:
             # structures printed as text letters + drawn bonds: exact cuts of the print (CHEM_PLAN 14 S2)
             tk_ = [dict(g, page=g['page'] - 1) for g in q['figures']]
@@ -2029,6 +2070,27 @@ def extract(pdf_path, syllabus, year, session, pv):
             q['review']['reasons'].append('no content found')
         q['review']['status'] = 'flagged' if q['review']['reasons'] else 'auto'
         out.append(q)
+    if subjects.is_alevel(syllabus):              # 9702 to ~2010: 'For Examiner's Use' column right of a rule at x ~527-529
+        ecol_ = {}                                # (mark boxes, total circle): never part of a piece or figure (Dhruv r64)
+        for pg in doc:
+            if 'Examiner' not in pg.get_text():      # (a graph grid's right border is no examiner column)
+                continue
+            xs_ = [d_['rect'].x0 for d_ in pg.get_drawings() if d_['rect'].width < 2 and d_['rect'].height > 0.6 * pg.rect.height
+                   and 515 < d_['rect'].x0 < 540]
+            if xs_:
+                ecol_[pg.number + 1] = min(xs_) - 1
+        if ecol_:
+            meta['examiner_column'] = {str(k): round(v, 1) for k, v in ecol_.items()}
+            def eclip_(n_):
+                for key_ in ('segments', 'figures'):
+                    for sg_ in n_.get(key_, []):
+                        x_ = ecol_.get(sg_.get('page'))
+                        if x_ and sg_.get('bbox') and sg_['bbox'][2] > x_:
+                            sg_['bbox'] = [sg_['bbox'][0], sg_['bbox'][1], round(x_, 1), sg_['bbox'][3]]
+                for k_ in n_.get('parts', []):
+                    eclip_(k_)
+            for q in out:
+                eclip_(q)
     if subjects.is_alevel(syllabus) and meta['paper_type'] == 'options':     # 9702 2002-2006 paper 6 (Dhruv D2): answer
         opts = alevel_options(doc)                                           # two of five options; each question names its
         if opts:                                                             # option, the paper keeps the list

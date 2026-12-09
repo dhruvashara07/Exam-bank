@@ -27,10 +27,15 @@
   "review": [
    {
     "start": "2026-12-09T09:01:22+00:00",
-    "end": null
+    "end": "2026-12-09T10:13:01+00:00"
    }
   ],
-  "fix": []
+  "fix": [
+   {
+    "start": "2026-12-09T10:13:01+00:00",
+    "end": null
+   }
+  ]
  },
  "github_runs": [
   {
@@ -82,6 +87,38 @@
    "fix": "ms_layout split (9702)",
    "found_by": "claude",
    "at": "2026-12-09T09:01:22+00:00"
+  },
+  {
+   "pattern": "476",
+   "kind": "new",
+   "what": "examiner column in pieces",
+   "fix": "clip at the rule (9702)",
+   "found_by": "dhruv",
+   "at": "2026-12-09T10:29:48+00:00"
+  },
+  {
+   "pattern": "477",
+   "kind": "new",
+   "what": "graph grid not a figure",
+   "fix": "graph_grid figures",
+   "found_by": "dhruv",
+   "at": "2026-12-09T10:29:48+00:00"
+  },
+  {
+   "pattern": "478",
+   "kind": "new",
+   "what": "practical part marks missing",
+   "fix": "from MS rows + check",
+   "found_by": "dhruv",
+   "at": "2026-12-09T10:29:48+00:00"
+  },
+  {
+   "pattern": "479",
+   "kind": "new",
+   "what": "2026 MS shrunk cells / tick table",
+   "fix": "60/40 + table copy",
+   "found_by": "dhruv",
+   "at": "2026-12-09T10:29:48+00:00"
   }
  ],
  "tokens": [],
@@ -177,6 +214,30 @@
   {
    "at": "2026-12-09T09:01:48+00:00",
    "task": "docs; push"
+  },
+  {
+   "at": "2026-12-09T10:13:01+00:00",
+   "task": "phase A0 review"
+  },
+  {
+   "at": "2026-12-09T10:13:01+00:00",
+   "task": "phase A0 fix"
+  },
+  {
+   "at": "2026-12-09T10:29:48+00:00",
+   "task": "error A0 --pattern"
+  },
+  {
+   "at": "2026-12-09T10:29:48+00:00",
+   "task": "error A0 --pattern"
+  },
+  {
+   "at": "2026-12-09T10:29:48+00:00",
+   "task": "error A0 --pattern"
+  },
+  {
+   "at": "2026-12-09T10:29:48+00:00",
+   "task": "error A0 --pattern"
   }
  ]
 }

@@ -924,7 +924,21 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                     out_ += [dict(t, t=m_.group(1), w=round(t['w'] - w2, 2)), dict(t, t=m_.group(2), x=round(t['x'] + t['w'] - w2, 2), w=w2)]
                 else:
                     out_.append(t)
-            return dict(u, text=out_) if len(out_) != len(u['text']) else u
+            # Dhruv r64: no dotted leaders in the mark scheme - a token of dots goes, dots at a word's end / start go
+            out2_ = []
+            for t in out_:
+                L_ = r'(?:\.{3,}|…[.…]*|·{3,})'
+                if re.fullmatch(L_, t['t']):
+                    continue
+                m2_ = re.fullmatch(r'(%s)?(.*?)(%s)?' % (L_, L_), t['t'])
+                core_ = m2_.group(2)
+                if core_ and core_ != t['t']:
+                    lead_ = len(m2_.group(1) or '')
+                    w_ = t['w'] / max(1, len(t['t']))
+                    t = dict(t, t=core_, x=round(t['x'] + lead_ * w_, 2), w=round(len(core_) * w_, 2))
+                out2_.append(t)
+            out_ = out2_
+            return dict(u, text=out_) if out_ != u['text'] else u
         units = [_ungl_code(u) for u in units]
     qn = str(int(q['id'].rsplit('_q', 1)[1]))
     # 2002-2008 mark schemes (rules 16): codes in their own column (x ~0.8 of the width) and a running part total
@@ -1726,6 +1740,11 @@ def _cell_fallback(u, first):
         for y in sorted(hy):
             if hy[y] > 0.6 * u['w'] and 4 < y < h - 4 and ink2 and max(ink2) < y:
                 h = float(y); break
+    if MP.ALEVEL and first and len(first.get('edges') or []) >= 3:   # 9702: only the table's own column rules split the
+        full_ = [x for x in full if any(abs(x - e) < 6 for e in first['edges'])]   # row - a tick table inside the Guidance
+        if len(full_) >= 2:                                               # cell has rules of its own (2026 MJ 44 1(c), r64)
+            full = sorted(set(full_) | {x for x, c in cov.items() if c >= 0.3 * h and 20 < x < u['w'] - 8
+                                        and any(abs(x - e) < 6 for e in first['edges'][:3])})   # (segmented column rules)
     guide = None
     if first:
         nw = [w for w in first['new_w'] if w >= 20]
@@ -2096,6 +2115,31 @@ def _cell_layout(u, h, e1, e2, L, M, has_marks, outer, rr, cov=(), force=None, g
         guide['pics'] = [(k_, f) for k_, f in gpics if inb_g(f['y'] + f.get('h', 0) / 2)]
         guide['lines'] = [(l, bb) for l, bb in glines if inb_g((bb[1] + bb[3]) / 2)]
         g_ = dict(guide); g_['anchors'] = [a for a in guide['anchors'] if a[0] >= gstate['lo_y'] - 1]
+        tv_ = {round(bb[0]) for l, bb in g_['lines'] if bb[2] - bb[0] < 1.3 and bb[3] - bb[1] > 8}
+        if MP.ALEVEL and len(tv_) >= 2:               # 9702 (r64, 2026 MJ 44 1(c)): a TABLE in the Guidance cell keeps its
+            ws_ = [t for t in gd_t if inb_g(t['y'] - 0.35 * t.get('s', 10))]     # layout: one uniform copy, never re-wrapped
+            g_['lines'] = [(l, bb) for l, bb in g_['lines'] if not (bb[2] - bb[0] < 1.3 and bb[0] >= guide['xr'] - 4)]   # (not the cell border)
+            xs_ = [t['x'] for t in ws_] + [bb[0] for l, bb in g_['lines']]
+            xe_ = [t['x'] + t['w'] for t in ws_] + [bb[2] for l, bb in g_['lines']]
+            ys_ = [t['y'] - t.get('s', 10) for t in ws_] + [bb[1] for l, bb in g_['lines']]
+            ye_ = [t['y'] + 3 for t in ws_] + [bb[3] for l, bb in g_['lines']]
+            if xs_:
+                x0_, y0_ = min(xs_), min(ys_)
+                kk_ = min(1.0, (W - guide['G'] - 8) / max(1.0, max(xe_) - x0_))
+                gx_, gy_ = guide['G'] + 4, gstate['band0'] + 4
+                if kk_ < 0.8:                          # too small in the Guidance column: under the Answer lines
+                    kk_ = min(1.0, (M - L - 12) / max(1.0, max(xe_) - x0_))   # inside the Answer column
+                    gx_, gy_ = L + 6, cum + 6
+                for t in ws_:
+                    n_ = dict(t); n_['x'] = round(gx_ + (t['x'] - x0_) * kk_, 2); n_['y'] = round(gy_ + (t['y'] - y0_) * kk_, 2)
+                    n_['w'] = round(t['w'] * kk_, 2); n_['s'] = round(t.get('s', 10) * kk_, 2)
+                    v['text'].append(n_)
+                for l, bb in g_['lines']:
+                    n_ = dict(l); n_['d'] = _map_path(l['d'], lambda x: gx_ + (x - x0_) * kk_, lambda y: gy_ + (y - y0_) * kk_)
+                    if 'sw' in n_: n_['sw'] = round(n_['sw'] * kk_, 2)
+                    v['lines'].append(n_)
+                gstate['start'] = None
+                return max(cum, gy_ + (max(ye_) - y0_) * kk_ + 4)
         bot = _guide_band(v, gd_t, inb_g, lo, gstate['band0'], g_)
         if g_.get('wide'):
             guide.setdefault('wide', []).extend(g_['wide'])
@@ -2842,6 +2886,7 @@ def _chem_redraw(u, store):
 
 def build(q, store):
     MP.EQUAL_FLEX = subjects.is_maths(str((q.get('paper') or {}).get('syllabus', '0625')))
+    MP.ALEVEL = subjects.is_alevel(str((q.get('paper') or {}).get('syllabus', '0625')))
     MP.CHEM = subjects.is_chem(str((q.get('paper') or {}).get('syllabus', '0625')))   # maths: Answer = Partial Marks width
     MP.SYL = str((q.get('paper') or {}).get('syllabus', '0625'))   # shared chemistry rules by name (_R, ALEVEL_PLAN 4)
     sizes = {f['id']: tuple(f['size_pt']) for f in q.get('figures', [])}
@@ -3002,6 +3047,19 @@ def build(q, store):
         expected = len(names_) if len(names_) >= 3 else None   # Question | Answer | Marks (| Guidance)
     for i, (r, u) in enumerate(uniq):
         v, info = MP.portrait_unit(u, widths=widths, sizes=sizes)
+        if info['mode'] == 'wrap' and MP.ALEVEL and expected == 4 and len(info.get('edges') or []) >= 3:
+            # 9702 2026 (Dhruv r64, 2026 MJ 44 1(c)): a tick table INSIDE the Guidance cell - its rules were moved line by line
+            # and the ticks lost their columns: the row is drawn cell-wise (as an inner table)
+            g0_ = info['edges'][2] + 3
+            vr_ = set()
+            for l_ in u['lines']:
+                for sub_ in re.findall(r'M[^M]+', l_['d']):
+                    bb_ = MP._bbox(sub_)
+                    if bb_ and bb_[2] - bb_[0] < 1.3 and bb_[3] - bb_[1] > 8 and g0_ < bb_[0] < u['w'] - 3:
+                        vr_.add(round(bb_[0]))
+            if len(vr_) >= 2:
+                v, info = MP._scaled(u, W, 'table inside the Guidance cell') if hasattr(MP, '_scaled') else (u, {'mode': 'scale'})
+                info = dict(info, mode='scale')
         if info['mode'] == 'wrap' and expected and ncol(info) > expected:
             # an inner table's lines read as extra columns (2021 FM 32 q11 carbon-12/14 table): drawn cell-wise instead
             v, info = MP._scaled(u, W, 'inner table read as columns') if hasattr(MP, '_scaled') else (u, {'mode': 'scale'})
