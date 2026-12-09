@@ -1,13 +1,16 @@
 {
  "0625_2012MJ_11_q01": {
   "1": {
+   "obj": [
+    "1.1.1"
+   ],
    "codes": [
     "1.1"
    ],
    "level": "core",
    "kw": [
     "ruler",
-    "length measurement",
+    "length",
     "circumference"
    ],
    "by": "claude",
@@ -16,6 +19,10 @@
  },
  "0625_2012MJ_11_q02": {
   "2": {
+   "obj": [
+    "1.2.5",
+    "1.2.4"
+   ],
    "codes": [
     "1.2"
    ],
@@ -30,6 +37,9 @@
  },
  "0625_2012MJ_11_q03": {
   "3": {
+   "obj": [
+    "1.2.3"
+   ],
    "codes": [
     "1.2"
    ],
@@ -43,12 +53,16 @@
  },
  "0625_2012MJ_11_q04": {
   "4": {
+   "obj": [
+    "1.3.2"
+   ],
    "codes": [
     "1.3"
    ],
    "level": "core",
    "kw": [
     "weight",
+    "newton",
     "units"
    ],
    "by": "claude",
@@ -57,6 +71,10 @@
  },
  "0625_2012MJ_11_q05": {
   "5": {
+   "obj": [
+    "1.3.3",
+    "1.3.4"
+   ],
    "codes": [
     "1.3"
    ],
@@ -71,6 +89,9 @@
  },
  "0625_2012MJ_11_q06": {
   "6": {
+   "obj": [
+    "1.4.1"
+   ],
    "codes": [
     "1.4"
    ],
@@ -84,6 +105,9 @@
  },
  "0625_2012MJ_11_q07": {
   "7": {
+   "obj": [
+    "1.5.3.3"
+   ],
    "codes": [
     "1.5.3"
    ],
@@ -98,13 +122,18 @@
  },
  "0625_2012MJ_11_q08": {
   "8": {
+   "obj": [
+    "1.5.2.2",
+    "1.5.2.4"
+   ],
    "codes": [
     "1.5.2"
    ],
    "level": "core",
    "kw": [
     "moment of a force",
-    "turning effect"
+    "turning effect",
+    "pivot"
    ],
    "by": "claude",
    "conf": 0.85
@@ -112,6 +141,9 @@
  },
  "0625_2012MJ_11_q09": {
   "9": {
+   "obj": [
+    "1.7.3.2"
+   ],
    "codes": [
     "1.7.3"
    ],
@@ -125,6 +157,10 @@
  },
  "0625_2012MJ_11_q10": {
   "10": {
+   "obj": [
+    "1.7.1.3",
+    "1.7.1.1"
+   ],
    "codes": [
     "1.7.1"
    ],
@@ -140,6 +176,9 @@
  },
  "0625_2012MJ_11_q11": {
   "11": {
+   "obj": [
+    "1.8.2"
+   ],
    "codes": [
     "1.8"
    ],
@@ -149,11 +188,14 @@
     "force and area"
    ],
    "by": "claude",
-   "conf": 0.9
+   "conf": 0.95
   }
  },
  "0625_2012MJ_11_q12": {
   "12": {
+   "obj": [
+    "E2-1.8.C"
+   ],
    "codes": [
     "E2-1.8"
    ],
@@ -168,6 +210,9 @@
  },
  "0625_2012MJ_11_q13": {
   "13": {
+   "obj": [
+    "2.1.2.5"
+   ],
    "codes": [
     "2.1.2"
    ],
@@ -181,9 +226,12 @@
  },
  "0625_2012MJ_11_q14": {
   "14": {
+   "obj": [
+    "2.1.2.2",
+    "2.1.2.1"
+   ],
    "codes": [
-    "2.1.2",
-    "2.1.3"
+    "2.1.2"
    ],
    "level": "core",
    "kw": [
@@ -191,11 +239,14 @@
     "gas heated and compressed"
    ],
    "by": "claude",
-   "conf": 0.8
+   "conf": 0.85
   }
  },
  "0625_2012MJ_11_q15": {
   "15": {
+   "obj": [
+    "E2-2.2.2.C"
+   ],
    "codes": [
     "E2-2.2.2"
    ],
@@ -210,27 +261,36 @@
  },
  "0625_2012MJ_11_q16": {
   "16": {
+   "obj": [
+    "E2-2.2.3.C",
+    "2.2.2.1"
+   ],
    "codes": [
-    "2.2.2",
-    "E2-2.2.3"
+    "E2-2.2.3",
+    "2.2.2"
    ],
    "level": "core",
    "kw": [
     "internal energy",
-    "temperature rise"
+    "thermal capacity",
+    "temperature change"
    ],
    "by": "claude",
-   "conf": 0.7
+   "conf": 0.75,
+   "note": "energy per degree for one body = thermal capacity (removed)"
   }
  },
  "0625_2012MJ_11_q17": {
   "17": {
+   "obj": [
+    "2.2.1.2"
+   ],
    "codes": [
     "2.2.1"
    ],
    "level": "core",
    "kw": [
-    "thermal expansion of solids",
+    "thermal expansion",
     "applications"
    ],
    "by": "claude",
@@ -239,8 +299,13 @@
  },
  "0625_2012MJ_11_q18": {
   "18": {
+   "obj": [
+    "2.3.2.2",
+    "2.2.1.1"
+   ],
    "codes": [
-    "2.3.2"
+    "2.3.2",
+    "2.2.1"
    ],
    "level": "core",
    "kw": [
@@ -254,6 +319,10 @@
  },
  "0625_2012MJ_11_q19": {
   "19": {
+   "obj": [
+    "2.3.4.1",
+    "2.3.2.2"
+   ],
    "codes": [
     "2.3.4",
     "2.3.2"
@@ -262,8 +331,7 @@
    "kw": [
     "thermal insulation",
     "convection",
-    "conduction",
-    "radiation"
+    "conduction"
    ],
    "by": "claude",
    "conf": 0.8
@@ -271,6 +339,9 @@
  },
  "0625_2012MJ_11_q20": {
   "20": {
+   "obj": [
+    "3.1.3"
+   ],
    "codes": [
     "3.1"
    ],
@@ -280,14 +351,16 @@
     "units"
    ],
    "by": "claude",
-   "conf": 0.9
+   "conf": 0.95
   }
  },
  "0625_2012MJ_11_q21": {
   "21": {
+   "obj": [
+    "3.1.5"
+   ],
    "codes": [
-    "3.1",
-    "3.3"
+    "3.1"
    ],
    "level": "core",
    "kw": [
@@ -295,11 +368,15 @@
     "electromagnetic waves"
    ],
    "by": "claude",
-   "conf": 0.85
+   "conf": 0.95
   }
  },
  "0625_2012MJ_11_q22": {
   "22": {
+   "obj": [
+    "3.1.9",
+    "3.1.7"
+   ],
    "codes": [
     "3.1"
    ],
@@ -314,6 +391,9 @@
  },
  "0625_2012MJ_11_q23": {
   "23": {
+   "obj": [
+    "3.2.1.2"
+   ],
    "codes": [
     "3.2.1"
    ],
@@ -329,6 +409,9 @@
  },
  "0625_2012MJ_11_q24": {
   "24": {
+   "obj": [
+    "3.2.3.3"
+   ],
    "codes": [
     "3.2.3"
    ],
@@ -344,6 +427,9 @@
  },
  "0625_2012MJ_11_q25": {
   "25": {
+   "obj": [
+    "3.4.8"
+   ],
    "codes": [
     "3.4"
    ],
@@ -358,29 +444,37 @@
  },
  "0625_2012MJ_11_q26": {
   "26": {
+   "obj": [
+    "3.1.3",
+    "3.4.7"
+   ],
    "codes": [
+    "3.1",
     "3.4"
    ],
    "level": "core",
    "kw": [
     "frequency",
-    "pitch",
-    "waveform"
+    "waveform",
+    "pitch"
    ],
    "by": "claude",
-   "conf": 0.9
+   "conf": 0.85
   }
  },
  "0625_2012MJ_11_q27": {
   "27": {
+   "obj": [
+    "4.1.1",
+    "4.1.4"
+   ],
    "codes": [
     "4.1"
    ],
    "level": "core",
    "kw": [
     "magnet",
-    "ferrous materials",
-    "magnetic poles"
+    "ferrous materials"
    ],
    "by": "claude",
    "conf": 0.9
@@ -388,10 +482,13 @@
  },
  "0625_2012MJ_11_q28": {
   "28": {
+   "obj": [
+    "E2-4.1.C"
+   ],
    "codes": [
     "E2-4.1"
    ],
-   "level": "extended",
+   "level": "core",
    "kw": [
     "demagnetisation",
     "hammering"
@@ -402,6 +499,9 @@
  },
  "0625_2012MJ_11_q29": {
   "29": {
+   "obj": [
+    "4.2.3.4"
+   ],
    "codes": [
     "4.2.3"
    ],
@@ -412,11 +512,14 @@
     "units"
    ],
    "by": "claude",
-   "conf": 0.9
+   "conf": 0.95
   }
  },
  "0625_2012MJ_11_q30": {
   "30": {
+   "obj": [
+    "4.2.4.4"
+   ],
    "codes": [
     "4.2.4"
    ],
@@ -431,6 +534,9 @@
  },
  "0625_2012MJ_11_q31": {
   "31": {
+   "obj": [
+    "4.3.1.1"
+   ],
    "codes": [
     "4.3.1"
    ],
@@ -445,23 +551,27 @@
  },
  "0625_2012MJ_11_q32": {
   "32": {
+   "obj": [
+    "4.3.1.1"
+   ],
    "codes": [
-    "4.3.3",
     "4.3.1"
    ],
    "level": "core",
    "kw": [
     "thermistor",
-    "temperature sensor",
-    "control circuit"
+    "temperature sensor"
    ],
    "by": "claude",
-   "conf": 0.65,
-   "note": "sensing circuits: current 4.3.3 has the potential divider"
+   "conf": 0.8,
+   "note": "knowing how a thermistor behaves (C1) is enough"
   }
  },
  "0625_2012MJ_11_q33": {
   "33": {
+   "obj": [
+    "4.3.3.2"
+   ],
    "codes": [
     "4.3.3"
    ],
@@ -476,6 +586,9 @@
  },
  "0625_2012MJ_11_q34": {
   "34": {
+   "obj": [
+    "4.4.3"
+   ],
    "codes": [
     "4.4"
    ],
@@ -485,34 +598,41 @@
     "trip switch"
    ],
    "by": "claude",
-   "conf": 0.85
+   "conf": 0.9
   }
  },
  "0625_2012MJ_11_q35": {
   "35": {
+   "obj": [
+    "4.5.3.1",
+    "4.1.2"
+   ],
    "codes": [
-    "4.1",
-    "4.5.3"
+    "4.5.3",
+    "4.1"
    ],
    "level": "core",
    "kw": [
     "induced magnetism",
-    "electromagnet",
-    "solenoid"
+    "solenoid",
+    "electromagnet"
    ],
    "by": "claude",
-   "conf": 0.8
+   "conf": 0.85
   }
  },
  "0625_2012MJ_11_q36": {
   "36": {
+   "obj": [
+    "4.5.4.1"
+   ],
    "codes": [
     "4.5.4"
    ],
    "level": "core",
    "kw": [
-    "motor effect",
-    "force on a current-carrying conductor"
+    "force on a current-carrying conductor",
+    "reversing current and field"
    ],
    "by": "claude",
    "conf": 0.9
@@ -520,6 +640,9 @@
  },
  "0625_2012MJ_11_q37": {
   "37": {
+   "obj": [
+    "E1-4.6.C"
+   ],
    "codes": [
     "E1-4.6"
    ],
@@ -534,20 +657,27 @@
  },
  "0625_2012MJ_11_q38": {
   "38": {
+   "obj": [
+    "5.2.3.4",
+    "5.2.3.2"
+   ],
    "codes": [
     "5.2.3"
    ],
-   "level": "core",
+   "level": "extended",
    "kw": [
     "beta decay",
     "proton number"
    ],
    "by": "claude",
-   "conf": 0.9
+   "conf": 0.85
   }
  },
  "0625_2012MJ_11_q39": {
   "39": {
+   "obj": [
+    "5.2.2.2"
+   ],
    "codes": [
     "5.2.2"
    ],
@@ -564,6 +694,10 @@
  },
  "0625_2012MJ_11_q40": {
   "40": {
+   "obj": [
+    "5.1.1.1",
+    "5.1.2.2"
+   ],
    "codes": [
     "5.1.1",
     "5.1.2"

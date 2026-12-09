@@ -1,0 +1,858 @@
+{
+ "0625_2012MJ_31_q01": {
+  "1(a)": {
+   "obj": [
+    "1.1.3",
+    "1.1.2"
+   ],
+   "codes": [
+    "1.1"
+   ],
+   "ps": [
+    "PS.4.1",
+    "PS.3.6"
+   ],
+   "ctx": [
+    "PS.C9"
+   ],
+   "level": "core",
+   "kw": [
+    "average value",
+    "period of oscillation",
+    "repeated readings",
+    "mean"
+   ],
+   "by": "claude",
+   "conf": 0.7,
+   "note": "best value from repeated single timings (mean/mode), close to PS processing"
+  },
+  "1(b)": {
+   "obj": [
+    "1.1.3"
+   ],
+   "codes": [
+    "1.1"
+   ],
+   "ps": [
+    "PS.1.6",
+    "PS.2.5"
+   ],
+   "ctx": [
+    "PS.C9"
+   ],
+   "level": "core",
+   "kw": [
+    "period of oscillation",
+    "timing multiple oscillations",
+    "stopwatch"
+   ],
+   "by": "claude",
+   "conf": 0.9
+  }
+ },
+ "0625_2012MJ_31_q02": {
+  "2(a)(i)": {
+   "obj": [
+    "1.2.5",
+    "1.2.4"
+   ],
+   "codes": [
+    "1.2"
+   ],
+   "level": "core",
+   "kw": [
+    "distance-time graph",
+    "accelerating"
+   ],
+   "by": "claude",
+   "conf": 0.9
+  },
+  "2(a)(ii)": {
+   "obj": [
+    "1.2.5",
+    "1.2.4"
+   ],
+   "codes": [
+    "1.2"
+   ],
+   "level": "core",
+   "kw": [
+    "distance-time graph",
+    "constant speed"
+   ],
+   "by": "claude",
+   "conf": 0.9
+  },
+  "2(a)(iii)": {
+   "obj": [
+    "1.2.5",
+    "1.2.4"
+   ],
+   "codes": [
+    "1.2"
+   ],
+   "level": "core",
+   "kw": [
+    "distance-time graph",
+    "decelerating"
+   ],
+   "by": "claude",
+   "conf": 0.9
+  },
+  "2(b)(i)": {
+   "obj": [
+    "1.2.3",
+    "1.2.4"
+   ],
+   "codes": [
+    "1.2"
+   ],
+   "level": "core",
+   "kw": [
+    "average speed",
+    "distance-time graph"
+   ],
+   "by": "claude",
+   "conf": 0.9
+  },
+  "2(b)(ii)": {
+   "obj": [
+    "1.2.6"
+   ],
+   "codes": [
+    "1.2"
+   ],
+   "level": "core",
+   "kw": [
+    "gradient",
+    "distance-time graph",
+    "maximum speed"
+   ],
+   "by": "claude",
+   "conf": 0.85
+  }
+ },
+ "0625_2012MJ_31_q03": {
+  "3(a)": {
+   "obj": [
+    "1.7.1.2",
+    "1.7.1.1"
+   ],
+   "codes": [
+    "1.7.1"
+   ],
+   "level": "core",
+   "kw": [
+    "chemical energy",
+    "energy transfer",
+    "energy stores"
+   ],
+   "by": "claude",
+   "conf": 0.8
+  },
+  "3(b)(i)": {
+   "obj": [
+    "4.2.5.2"
+   ],
+   "codes": [
+    "4.2.5"
+   ],
+   "level": "core",
+   "kw": [
+    "electrical power",
+    "P = IV",
+    "solar panel"
+   ],
+   "by": "claude",
+   "conf": 0.95
+  },
+  "3(b)(ii)": {
+   "obj": [
+    "1.7.3.7"
+   ],
+   "codes": [
+    "1.7.3"
+   ],
+   "level": "extended",
+   "kw": [
+    "efficiency",
+    "kinetic energy",
+    "useful energy output"
+   ],
+   "by": "claude",
+   "conf": 0.9
+  },
+  "3(b)(iii)": {
+   "obj": [
+    "1.7.1.5",
+    "1.4.1",
+    "1.7.1.4"
+   ],
+   "codes": [
+    "1.7.1",
+    "1.4"
+   ],
+   "level": "extended",
+   "kw": [
+    "gravitational potential energy",
+    "kinetic energy",
+    "density",
+    "maximum height"
+   ],
+   "by": "claude",
+   "conf": 0.75,
+   "note": "leaf combines m = density x volume and KE = mgh"
+  }
+ },
+ "0625_2012MJ_31_q04": {
+  "4(a)": {
+   "obj": [
+    "1.8.1"
+   ],
+   "codes": [
+    "1.8"
+   ],
+   "level": "core",
+   "kw": [
+    "pressure",
+    "force",
+    "area"
+   ],
+   "by": "claude",
+   "conf": 0.95
+  },
+  "4(b)": {
+   "obj": [
+    "1.8.1",
+    "1.8.2"
+   ],
+   "codes": [
+    "1.8"
+   ],
+   "level": "core",
+   "kw": [
+    "pressure",
+    "force",
+    "area",
+    "hydraulic brake"
+   ],
+   "by": "claude",
+   "conf": 0.85
+  },
+  "4(c)": {
+   "obj": [
+    "1.7.2.2",
+    "1.7.2.1"
+   ],
+   "codes": [
+    "1.7.2"
+   ],
+   "level": "core",
+   "kw": [
+    "work done",
+    "force",
+    "distance",
+    "hydraulic system"
+   ],
+   "by": "claude",
+   "conf": 0.55,
+   "note": "MS accepts equal-volume argument (not a syllabus objective) or W = Fd"
+  },
+  "4(d)": {
+   "obj": [
+    "2.1.1.1",
+    "1.8.1"
+   ],
+   "codes": [
+    "2.1.1",
+    "1.8"
+   ],
+   "level": "core",
+   "kw": [
+    "gases compressible",
+    "air bubbles",
+    "pressure"
+   ],
+   "by": "claude",
+   "conf": 0.6,
+   "note": "compressibility of gas vs liquid"
+  }
+ },
+ "0625_2012MJ_31_q05": {
+  "5(a)(i)": {
+   "obj": [
+    "2.1.1.2",
+    "2.2.3.3"
+   ],
+   "codes": [
+    "2.1.1",
+    "2.2.3"
+   ],
+   "level": "core",
+   "kw": [
+    "change of state",
+    "freezing",
+    "condensation"
+   ],
+   "by": "claude",
+   "conf": 0.8
+  },
+  "5(a)(ii)": {
+   "obj": [
+    "2.2.3.1"
+   ],
+   "codes": [
+    "2.2.3"
+   ],
+   "level": "core",
+   "kw": [
+    "change of state",
+    "constant temperature",
+    "latent heat"
+   ],
+   "by": "claude",
+   "conf": 0.75,
+   "note": "objective worded for melting/boiling, here removal of energy"
+  },
+  "5(b)": {
+   "obj": [
+    "E2-2.2.3.C"
+   ],
+   "codes": [
+    "E2-2.2.3"
+   ],
+   "level": "core",
+   "kw": [
+    "thermal capacity",
+    "definition"
+   ],
+   "by": "claude",
+   "conf": 0.8
+  },
+  "5(c)(i)": {
+   "obj": [
+    "2.2.2.3"
+   ],
+   "codes": [
+    "2.2.2"
+   ],
+   "level": "extended",
+   "kw": [
+    "specific heat capacity",
+    "thermal energy",
+    "temperature change"
+   ],
+   "by": "claude",
+   "conf": 0.95
+  },
+  "5(c)(ii)": {
+   "obj": [
+    "E2-2.2.4.S",
+    "1.7.1.3"
+   ],
+   "codes": [
+    "E2-2.2.4",
+    "1.7.1"
+   ],
+   "level": "extended",
+   "kw": [
+    "latent heat",
+    "conservation of energy",
+    "melting"
+   ],
+   "by": "claude",
+   "conf": 0.6,
+   "note": "energy gained = energy lost"
+  },
+  "5(c)(iii)": {
+   "obj": [
+    "E2-2.2.4.S"
+   ],
+   "codes": [
+    "E2-2.2.4"
+   ],
+   "level": "extended",
+   "kw": [
+    "specific latent heat of fusion",
+    "E = ml",
+    "mass of ice"
+   ],
+   "by": "claude",
+   "conf": 0.95
+  }
+ },
+ "0625_2012MJ_31_q06": {
+  "6(a)(i)": {
+   "obj": [
+    "2.2.1.1"
+   ],
+   "codes": [
+    "2.2.1"
+   ],
+   "level": "core",
+   "kw": [
+    "thermal expansion",
+    "glass",
+    "solid expansion"
+   ],
+   "by": "claude",
+   "conf": 0.8
+  },
+  "6(a)(ii)": {
+   "obj": [
+    "2.2.1.1"
+   ],
+   "codes": [
+    "2.2.1"
+   ],
+   "level": "core",
+   "kw": [
+    "thermal expansion",
+    "liquid",
+    "water"
+   ],
+   "by": "claude",
+   "conf": 0.8
+  },
+  "6(a)(iii)": {
+   "obj": [
+    "2.2.1.3"
+   ],
+   "codes": [
+    "2.2.1"
+   ],
+   "level": "extended",
+   "kw": [
+    "thermal expansion",
+    "liquids expand more than solids"
+   ],
+   "by": "claude",
+   "conf": 0.8
+  },
+  "6(b)": {
+   "obj": [
+    "2.2.1.1",
+    "E2-2.2.2.S"
+   ],
+   "codes": [
+    "2.2.1",
+    "E2-2.2.2"
+   ],
+   "ps": [
+    "PS.5.4"
+   ],
+   "level": "extended",
+   "kw": [
+    "thermal expansion",
+    "narrower tube",
+    "sensitivity"
+   ],
+   "by": "claude",
+   "conf": 0.5,
+   "note": "idea is liquid-in-glass thermometer sensitivity (old 2.2.2 S)"
+  }
+ },
+ "0625_2012MJ_31_q07": {
+  "7(a)": {
+   "obj": [
+    "3.1.5",
+    "3.1.2"
+   ],
+   "codes": [
+    "3.1"
+   ],
+   "level": "core",
+   "kw": [
+    "transverse wave",
+    "water waves",
+    "vibration"
+   ],
+   "by": "claude",
+   "conf": 0.8
+  },
+  "7(b)(i)": {
+   "obj": [
+    "3.1.9",
+    "3.1.8"
+   ],
+   "codes": [
+    "3.1"
+   ],
+   "level": "extended",
+   "kw": [
+    "diffraction",
+    "narrow gap",
+    "wavefronts",
+    "ripple tank"
+   ],
+   "by": "claude",
+   "conf": 0.7
+  },
+  "7(b)(ii)": {
+   "obj": [
+    "3.1.7"
+   ],
+   "codes": [
+    "3.1"
+   ],
+   "level": "core",
+   "kw": [
+    "diffraction"
+   ],
+   "by": "claude",
+   "conf": 0.9
+  },
+  "7(c)": {
+   "obj": [
+    "3.1.4"
+   ],
+   "codes": [
+    "3.1"
+   ],
+   "level": "core",
+   "kw": [
+    "wave speed",
+    "frequency",
+    "wavelength",
+    "v = f lambda"
+   ],
+   "by": "claude",
+   "conf": 0.95
+  }
+ },
+ "0625_2012MJ_31_q08": {
+  "8(a)(i)": {
+   "obj": [
+    "E2-4.2.1.S",
+    "4.2.1.6"
+   ],
+   "codes": [
+    "E2-4.2.1",
+    "4.2.1"
+   ],
+   "level": "extended",
+   "kw": [
+    "charging by induction",
+    "electrons",
+    "conductor"
+   ],
+   "by": "claude",
+   "conf": 0.75
+  },
+  "8(a)(ii)": {
+   "obj": [
+    "E2-4.2.1.S",
+    "4.2.1.2"
+   ],
+   "codes": [
+    "E2-4.2.1",
+    "4.2.1"
+   ],
+   "level": "extended",
+   "kw": [
+    "charging by induction",
+    "charge separation"
+   ],
+   "by": "claude",
+   "conf": 0.8
+  },
+  "8(a)(iii)": {
+   "obj": [
+    "E2-4.2.1.S"
+   ],
+   "codes": [
+    "E2-4.2.1"
+   ],
+   "level": "extended",
+   "kw": [
+    "charging by induction",
+    "earthing"
+   ],
+   "by": "claude",
+   "conf": 0.9
+  },
+  "8(b)(i)": {
+   "obj": [
+    "4.2.2.5"
+   ],
+   "codes": [
+    "4.2.2"
+   ],
+   "level": "extended",
+   "kw": [
+    "current",
+    "charge",
+    "time",
+    "I = Q/t"
+   ],
+   "by": "claude",
+   "conf": 0.95
+  },
+  "8(b)(ii)": {
+   "obj": [
+    "4.2.3.7"
+   ],
+   "codes": [
+    "4.2.3"
+   ],
+   "level": "extended",
+   "kw": [
+    "energy",
+    "charge",
+    "potential difference",
+    "V = W/Q"
+   ],
+   "by": "claude",
+   "conf": 0.9
+  }
+ },
+ "0625_2012MJ_31_q09": {
+  "9(a)(i)": {
+   "obj": [
+    "4.3.2.8",
+    "4.3.2.9"
+   ],
+   "codes": [
+    "4.3.2"
+   ],
+   "level": "extended",
+   "kw": [
+    "junction",
+    "currents",
+    "parallel circuit"
+   ],
+   "by": "claude",
+   "conf": 0.9
+  },
+  "9(a)(ii)": {
+   "obj": [
+    "4.3.2.1"
+   ],
+   "codes": [
+    "4.3.2"
+   ],
+   "level": "core",
+   "kw": [
+    "series circuit",
+    "current"
+   ],
+   "by": "claude",
+   "conf": 0.9
+  },
+  "9(b)(i)": {
+   "obj": [
+    "4.2.4.1"
+   ],
+   "codes": [
+    "4.2.4"
+   ],
+   "level": "core",
+   "kw": [
+    "potential difference",
+    "resistance",
+    "V = IR"
+   ],
+   "by": "claude",
+   "conf": 0.9
+  },
+  "9(b)(ii)": {
+   "obj": [
+    "4.2.4.1",
+    "4.3.2.8"
+   ],
+   "codes": [
+    "4.2.4",
+    "4.3.2"
+   ],
+   "level": "extended",
+   "kw": [
+    "parallel circuit",
+    "potential difference",
+    "current"
+   ],
+   "by": "claude",
+   "conf": 0.8
+  },
+  "9(b)(iii)": {
+   "obj": [
+    "4.3.2.10",
+    "4.3.2.8",
+    "4.2.4.1"
+   ],
+   "codes": [
+    "4.3.2",
+    "4.2.4"
+   ],
+   "level": "extended",
+   "kw": [
+    "combined resistance",
+    "parallel resistors",
+    "series circuit"
+   ],
+   "by": "claude",
+   "conf": 0.65,
+   "note": "MS allows parallel-combination route or p.d.-sum route"
+  }
+ },
+ "0625_2012MJ_31_q10": {
+  "10(a)(i)": {
+   "obj": [
+    "4.1.6",
+    "4.1.7"
+   ],
+   "codes": [
+    "4.1"
+   ],
+   "level": "core",
+   "kw": [
+    "magnetic field lines",
+    "field direction",
+    "N to S"
+   ],
+   "by": "claude",
+   "conf": 0.75
+  },
+  "10(a)(ii)": {
+   "obj": [
+    "4.5.4.2"
+   ],
+   "codes": [
+    "4.5.4"
+   ],
+   "level": "extended",
+   "kw": [
+    "force on current-carrying conductor",
+    "left-hand rule",
+    "current direction"
+   ],
+   "by": "claude",
+   "conf": 0.9
+  },
+  "10(b)(i)": {
+   "obj": [
+    "5.2.1.3"
+   ],
+   "codes": [
+    "5.2.1"
+   ],
+   "level": "core",
+   "kw": [
+    "detector",
+    "Geiger counter",
+    "beta particles"
+   ],
+   "by": "claude",
+   "conf": 0.85
+  },
+  "10(b)(ii)": {
+   "obj": [
+    "4.5.4.3",
+    "5.2.2.3"
+   ],
+   "codes": [
+    "4.5.4",
+    "5.2.2"
+   ],
+   "level": "extended",
+   "kw": [
+    "charged particles",
+    "magnetic field",
+    "force direction",
+    "beta particles"
+   ],
+   "by": "claude",
+   "conf": 0.8
+  },
+  "10(b)(iii)": {
+   "obj": [
+    "5.2.2.3",
+    "4.5.4.3"
+   ],
+   "codes": [
+    "5.2.2",
+    "4.5.4"
+   ],
+   "level": "extended",
+   "kw": [
+    "deflection",
+    "beta particles",
+    "magnetic field",
+    "curved path"
+   ],
+   "by": "claude",
+   "conf": 0.8
+  },
+  "10(b)(iv)": {
+   "obj": [
+    "5.2.2.2"
+   ],
+   "codes": [
+    "5.2.2"
+   ],
+   "level": "core",
+   "kw": [
+    "ionisation",
+    "beta particles"
+   ],
+   "by": "claude",
+   "conf": 0.8
+  }
+ },
+ "0625_2012MJ_31_q11": {
+  "11(a)": {
+   "obj": [
+    "E1-4.3(c).S"
+   ],
+   "codes": [
+    "E1-4.3(c)"
+   ],
+   "level": "extended",
+   "kw": [
+    "transistor",
+    "circuit symbol"
+   ],
+   "by": "claude",
+   "conf": 0.85
+  },
+  "11(b)": {
+   "obj": [
+    "E1-4.3(c).S",
+    "4.3.1.1",
+    "4.3.3.2"
+   ],
+   "codes": [
+    "E1-4.3(c)",
+    "4.3.1",
+    "4.3.3"
+   ],
+   "level": "extended",
+   "kw": [
+    "light-dependent resistor",
+    "potential divider",
+    "transistor switch"
+   ],
+   "by": "claude",
+   "conf": 0.65,
+   "note": "light-operated switch"
+  },
+  "11(c)": {
+   "obj": [
+    "E1-4.3(c).S",
+    "4.3.1.1"
+   ],
+   "codes": [
+    "E1-4.3(c)",
+    "4.3.1"
+   ],
+   "level": "extended",
+   "kw": [
+    "thermistor",
+    "temperature-operated alarm",
+    "transistor switch"
+   ],
+   "by": "claude",
+   "conf": 0.65,
+   "note": "thermistor current, transistor switching circuit removed"
+  }
+ }
+}

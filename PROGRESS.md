@@ -3,12 +3,11 @@
 Read this first in every session. Update it before ending a session.
 
 ## Two tracks (from 2026-12-08) - each chat edits only its own NEXT line
-- TOPICS NEXT (topics track, docs/TOPICS_PLAN.md): pilot T0 tagged and WAITING FOR DHRUV'S REVIEW. Done: PS list
-  (taxonomy.json practical_skills), 12 pilot papers tagged at part level (topics/0625/<session>_<paper>.json, 384 parts:
-  codes, PS, core / extended, keyword candidates, confidence), 3 new old-syllabus codes (latent heat, micrometer,
-  magnetisation), topics review page https://claude.ai/artifact/Pxih5gDxfcj5h4VB1hnWR3 (own artifact; 384 parts + rule
-  checks R1-R4). Next: read the answers (db_list slug in topics/0625/review.json, collections T0 / T0_rules), apply them
-  (by: dhruv), write docs/TOPIC_RULES.md, then batch T1 (E3 by year, newest first).
+- TOPICS NEXT (topics track, docs/TOPICS_PLAN.md): pilot T0 redone with method v2 (TOPICS_PLAN 6: objective-level
+  tags, question pictures, blind second pass, compare) - 384 parts final in topics/0625/<session>_<paper>.json.
+  WAITING FOR DHRUV: check page T0b https://claude.ai/artifact/Pxih5gDxfcj5h4VB1hnWR3 (17 items: 5 rules, 2 unclear,
+  10 random). Next: db_list collection T0b, apply answers, write docs/TOPIC_RULES.md, update TOPIC_LESSONS accuracy,
+  then batch T1 (E3 by year, newest first) with the same method.
 - PIPELINE NEXT (pipeline track, docs/ALEVEL_PLAN.md): 9702 AS & A Level Physics. PDFs uploaded (store-as-phy, 1758
   files -> Releases by the 'Upload batch' Action). Next: ALEVEL_PLAN section 3 - analysis of every paper type and its
   ms, the 0607 / 0620 lessons to adopt early, the IGCSE-path refactor first (subjects.py board_exam), plan sections

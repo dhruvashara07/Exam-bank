@@ -1,0 +1,217 @@
+{
+ "batch": "T0b",
+ "title": "Topic tags - pilot check",
+ "intro": "I tagged 384 parts twice, independently, and settled every difference against the syllabus. You only check 17 things: 5 rules, 2 unclear parts and 10 random parts (this tells us my accuracy). Each takes one tap.",
+ "info": [
+  "Already settled from the syllabus text (no need to check): latent heat, the micrometer screw gauge and ways to magnetise / demagnetise are not in the current syllabus. Parts on them are marked 'not in current syllabus'.",
+  "Compared with my first try, the new method changed the topic of 9 parts and Core / Extended of 35 parts."
+ ],
+ "items": [
+  {
+   "id": "R6",
+   "kind": "rule",
+   "title": "Practical papers (5 and 6): Core or Extended?",
+   "text": "Papers 5 and 6 are taken by Core and Extended students. So I tag their parts Core unless a part needs a Supplement fact that the question does not give. Example: 'resistance per cm = R / d' is given in the question, so it is Core.",
+   "q": "0625_2024MJ_51_q02",
+   "path": "2(b)(iii)",
+   "options": [
+    "Agree",
+    "No - use the level of the syllabus line"
+   ]
+  },
+  {
+   "id": "R7",
+   "kind": "rule",
+   "title": "Core is enough, or the syllabus line says Extended?",
+   "text": "If Core knowledge is enough to answer, I tag Core. But when a Supplement line names the exact task, I tag Extended even if Core maths could do it. Example: depth of fish from echo time - Supplement 3.4.12 names this calculation, so Extended.",
+   "q": "0625_2019MJ_21_q24",
+   "path": "24",
+   "options": [
+    "Agree",
+    "Always Core if Core maths works",
+    "Discuss"
+   ]
+  },
+  {
+   "id": "R5",
+   "kind": "rule",
+   "title": "Ideas the current syllabus only implies",
+   "text": "Two ideas are not written in the current syllabus: 'conduction needs a medium' (this question) and 'resistance rises with temperature' (2019 MCQ Q29). I tagged them with the nearest current line, so they show as on-syllabus with low confidence.",
+   "q": "0625_2019MJ_21_q17",
+   "path": "17",
+   "options": [
+    "On syllabus - nearest line (as I did)",
+    "Off syllabus - mark as old content"
+   ]
+  },
+  {
+   "id": "R2",
+   "kind": "rule",
+   "title": "Diode used as a rectifier",
+   "text": "The current syllabus has diodes (circuit diagrams, current-voltage graph) but no longer says 'rectifier'. I tagged this as on-syllabus (diode lines, Extended).",
+   "q": "0625_2019MJ_21_q34",
+   "path": "34",
+   "options": [
+    "On syllabus (as I did)",
+    "Off syllabus - old rectifier objective"
+   ]
+  },
+  {
+   "id": "R3",
+   "kind": "rule",
+   "title": "A part that is only a reading",
+   "text": "Example: record room temperature at the start of a cooling experiment. I give it the topic of the experiment (here 2.3.3 radiation) plus the skill 'take readings' (PS.3.1).",
+   "q": "0625_2019MJ_61_q03",
+   "path": "3(a)",
+   "options": [
+    "Topic of the experiment (as I did)",
+    "Always 1.1 measurement",
+    "Skill code only, no topic"
+   ]
+  },
+  {
+   "id": "U1",
+   "kind": "unclear",
+   "title": "Transformer: current in the coils",
+   "text": "Answer: a.c. in both coils. Core students learn that transformers are used with a.c. The reason why is the Supplement line 'principle of operation' (4.5.6.6). I tagged it Extended.",
+   "q": "0625_2024MJ_21_q31",
+   "path": "31",
+   "options": [
+    "Extended (as I did)",
+    "Core"
+   ]
+  },
+  {
+   "id": "U2",
+   "kind": "unclear",
+   "title": "Flask with a narrow tube",
+   "text": "'Suggest a change to make the water level move more': this is the old thermometer-sensitivity idea (not in the current syllabus), but thermal expansion (2.2.1) is enough to answer. I tagged it current 2.2.1, Core.",
+   "q": "0625_2012MJ_31_q06",
+   "path": "6(b)",
+   "options": [
+    "Current 2.2.1 (as I did)",
+    "Old content (thermometers)"
+   ]
+  },
+  {
+   "id": "S1",
+   "kind": "spot",
+   "title": "Random check 1 of 10",
+   "q": "0625_2024MJ_41_q04",
+   "path": "4(a)(iii)",
+   "options": [
+    "Right",
+    "Wrong topic",
+    "Wrong Core / Extended"
+   ]
+  },
+  {
+   "id": "S2",
+   "kind": "spot",
+   "title": "Random check 2 of 10",
+   "q": "0625_2024MJ_21_q35",
+   "path": "35",
+   "options": [
+    "Right",
+    "Wrong topic",
+    "Wrong Core / Extended"
+   ]
+  },
+  {
+   "id": "S3",
+   "kind": "spot",
+   "title": "Random check 3 of 10",
+   "q": "0625_2024MJ_51_q01",
+   "path": "1(a)(ii)",
+   "options": [
+    "Right",
+    "Wrong topic",
+    "Wrong Core / Extended"
+   ]
+  },
+  {
+   "id": "S4",
+   "kind": "spot",
+   "title": "Random check 4 of 10",
+   "q": "0625_2024MJ_51_q01",
+   "path": "1(b)",
+   "options": [
+    "Right",
+    "Wrong topic",
+    "Wrong Core / Extended"
+   ]
+  },
+  {
+   "id": "S5",
+   "kind": "spot",
+   "title": "Random check 5 of 10",
+   "q": "0625_2019MJ_21_q12",
+   "path": "12",
+   "options": [
+    "Right",
+    "Wrong topic",
+    "Wrong Core / Extended"
+   ]
+  },
+  {
+   "id": "S6",
+   "kind": "spot",
+   "title": "Random check 6 of 10",
+   "q": "0625_2019MJ_21_q36",
+   "path": "36",
+   "options": [
+    "Right",
+    "Wrong topic",
+    "Wrong Core / Extended"
+   ]
+  },
+  {
+   "id": "S7",
+   "kind": "spot",
+   "title": "Random check 7 of 10",
+   "q": "0625_2019MJ_41_q04",
+   "path": "4(a)(ii)",
+   "options": [
+    "Right",
+    "Wrong topic",
+    "Wrong Core / Extended"
+   ]
+  },
+  {
+   "id": "S8",
+   "kind": "spot",
+   "title": "Random check 8 of 10",
+   "q": "0625_2012MJ_31_q10",
+   "path": "10(b)(iii)",
+   "options": [
+    "Right",
+    "Wrong topic",
+    "Wrong Core / Extended"
+   ]
+  },
+  {
+   "id": "S9",
+   "kind": "spot",
+   "title": "Random check 9 of 10",
+   "q": "0625_2012MJ_61_q02",
+   "path": "2(b)(i)",
+   "options": [
+    "Right",
+    "Wrong topic",
+    "Wrong Core / Extended"
+   ]
+  },
+  {
+   "id": "S10",
+   "kind": "spot",
+   "title": "Random check 10 of 10",
+   "q": "0625_2012MJ_11_q28",
+   "path": "28",
+   "options": [
+    "Right",
+    "Wrong topic",
+    "Wrong Core / Extended"
+   ]
+  }
+ ]
+}

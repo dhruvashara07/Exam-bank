@@ -5,10 +5,13 @@
     python3 pipeline/topics_tags.py 0625 check 2024-MJ/41 ...      # every leaf tagged, codes valid
     python3 pipeline/topics_tags.py 0625 stats 2024-MJ/41 ...
 
-Tag line format (one answerable part per line; '#' comments):
-    <path> ; <codes main first> ; <ps codes + context PS.Cn> ; <c|e> ; <keyword, keyword> ; <conf 0-1> [; note]
-    e.g. 3(b)(ii) ; 4.2.4 4.3.2 ; ; e ; potential divider, resistance ; .8
-MCQ path = question number. A part tagged by Dhruv (by: dhruv) is never overwritten.
+Tag line format v2 (one answerable part per line; '#' comments):
+    <path> ; <objective ids, main first> ; <ps codes + context PS.Cn> ; <keyword, keyword> ; <conf 0-1> [; note]
+    e.g. 3(b)(ii) ; 4.3.3.2 4.2.4.1 ; ; potential divider, resistance ; .8
+Objective id = <subtopic>.<number as printed in the syllabus> (out/topics/<code>/objectives_list.txt); an old code
+takes its old tier: E2-2.2.4.S. Topic codes and level are derived: level = extended if any objective is Supplement.
+List only objectives a candidate NEEDS for the part. MCQ path = question number.
+A part tagged by Dhruv (by: dhruv) is never overwritten.
 """
 import json
 import os
@@ -27,6 +30,28 @@ def tax(code):
     return t, codes, ps
 
 
+def objectives(code):
+    """{objective id: (tier C/S, text)}; id = <subtopic>.<number printed in the syllabus> (text starts with it)."""
+    o = json.load(open(os.path.join(ROOT, 'syllabus', code, 'objectives_E3.json')))['objectives']
+    out = {}
+    for k, v in o.items():
+        for tier in ('Core', 'Supplement'):
+            for txt in v.get(tier, []) or []:
+                out[f'{k}.{txt.split()[0]}'] = (tier[0], txt)
+    return out
+
+
+def parse_obj(code, ob, objs, removed):
+    """objective id -> (topic code, tier) or None."""
+    if ob in objs:
+        return ob.rsplit('.', 1)[0], objs[ob][0]
+    if '.' in ob:
+        c, t = ob.rsplit('.', 1)
+        if c in removed and t in ('C', 'S'):
+            return c, t
+    return None
+
+
 def tag_path(code, sel):
     return os.path.join(ROOT, 'topics', code, sel.replace('/', '_') + '.json')
 
@@ -38,6 +63,9 @@ def qid_for(code, sel, path):
 
 
 def load(code, sel, src):
+    global OBJ, REM
+    OBJ = objectives(code)
+    REM = {r['code'] for r in tax(code)[0]['removed']}
     out = tag_path(code, sel)
     old = json.load(open(out)) if os.path.exists(out) else {}
     new = {}
@@ -46,14 +74,25 @@ def load(code, sel, src):
         if not ln:
             continue
         f = [x.strip() for x in ln.split(';')]
-        f += [''] * (7 - len(f))
-        path, codes, ps, lvl, kw, conf, note = f[:7]
+        f += [''] * (6 - len(f))
+        path, obs, ps, kw, conf, note = f[:6]
         ps_l = ps.split()
-        rec = {'codes': codes.split(), 'ps': [p for p in ps_l if not p.startswith('PS.C')],
+        codes, tiers, bad = [], [], []
+        for ob in obs.split():
+            r = parse_obj(code, ob, OBJ, REM)
+            if not r:
+                bad.append(ob)
+                continue
+            if r[0] not in codes:
+                codes.append(r[0])
+            tiers.append(r[1])
+        rec = {'obj': obs.split(), 'codes': codes, 'ps': [p for p in ps_l if not p.startswith('PS.C')],
                'ctx': [p for p in ps_l if p.startswith('PS.C')],
-               'level': {'c': 'core', 'e': 'extended'}.get(lvl, lvl),
+               'level': 'extended' if 'S' in tiers else 'core',
                'kw': [k.strip() for k in kw.split(',') if k.strip()],
                'by': 'claude', 'conf': float(conf or 0)}
+        if bad:
+            rec['bad'] = bad
         if note:
             rec['note'] = note
         if not rec['ps']:
@@ -87,6 +126,8 @@ def check(code, sel):
                     errs.append(f"bad ps {c} {q['id']} {path}")
             if r['level'] not in ('core', 'extended'):
                 errs.append(f"bad level {q['id']} {path}")
+            for b in r.get('bad', []):
+                errs.append(f"bad objective {b} {q['id']} {path}")
             if not r['codes'] and 'note' not in r:
                 errs.append(f"no codes {q['id']} {path}")
     leaves = {(q['id'], p) for q in tx.questions(code, sel) for p, _ in tx.leaf_list(q)}
@@ -103,6 +144,32 @@ if __name__ == '__main__':
         print(load(code, args[0], args[1]))
         n, e = check(code, args[0])
         print(args[0], n, 'leaves', len(e), 'problems', *e[:20], sep='\n  ' if e else ' ')
+    elif cmd == 'load_to':          # load into another folder (blind pass): load_to <dir> <sel> <tags>
+        global_out = args[0]
+        tag_path = lambda c, sel, d=global_out: os.path.join(ROOT, d, sel.replace('/', '_') + '.json')  # noqa: E731
+        print(load(code, args[1], args[2]))
+        n, e = check(code, args[1])
+        print(args[1], n, 'leaves', len(e), 'problems', *e[:20], sep='\n  ' if e else ' ')
+    elif cmd == 'objlist':          # out/topics/<code>/objectives_list.txt for taggers (ids = printed numbers)
+        t = tax(code)[0]
+        names = {n['code']: n['name'] for n in t['nodes']}
+        L = ['# Objectives, current syllabus. id = <subtopic>.<printed number>; [C] Core, [S] Supplement.']
+        last = None
+        for oid, (tier, txt) in objectives(code).items():
+            sub = oid.rsplit('.', 1)[0]
+            if sub != last:
+                L.append(f'\n## {sub} {names.get(sub, "")}')
+                last = sub
+            L.append(f"{oid} [{tier}] {' '.join(txt.split()[1:])}")
+        L.append('\n## Not in the current syllabus: use <code>.C / <code>.S by the tier in the paper\'s own era syllabus')
+        L += [f"{r['code']}  {r['name']} - {r['official_source']}" for r in t['removed']]
+        L.append('\n## Practical skills')
+        L += [f"{n['code']} {n['name']}" for n in t['practical_skills']['skills']]
+        L += [f"{c['code']} (context) {c['name']}" for c in t['practical_skills']['contexts']]
+        out = os.path.join(ROOT, 'out', 'topics', code, 'objectives_list.txt')
+        os.makedirs(os.path.dirname(out), exist_ok=True)
+        open(out, 'w').write('\n'.join(L) + '\n')
+        print(out, len(L))
     elif cmd == 'check':
         for sel in args:
             n, e = check(code, sel)

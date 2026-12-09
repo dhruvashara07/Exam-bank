@@ -1,6 +1,9 @@
 {
  "0625_2024MJ_41_q01": {
   "1(a)": {
+   "obj": [
+    "1.2.9"
+   ],
    "codes": [
     "1.2"
    ],
@@ -13,6 +16,9 @@
    "conf": 0.95
   },
   "1(b)": {
+   "obj": [
+    "1.5.1.11"
+   ],
    "codes": [
     "1.5.1"
    ],
@@ -25,21 +31,27 @@
    "conf": 0.95
   },
   "1(c)(i)": {
+   "obj": [
+    "1.2.13",
+    "1.5.1.11"
+   ],
    "codes": [
-    "1.5.1",
-    "1.2"
+    "1.2",
+    "1.5.1"
    ],
    "level": "extended",
    "kw": [
     "terminal velocity",
     "drag",
-    "resultant force",
-    "acceleration"
+    "resultant force"
    ],
    "by": "claude",
    "conf": 0.85
   },
   "1(c)(ii)": {
+   "obj": [
+    "1.2.11"
+   ],
    "codes": [
     "1.2"
    ],
@@ -47,8 +59,7 @@
    "kw": [
     "speed-time graph",
     "gradient",
-    "tangent",
-    "acceleration"
+    "tangent"
    ],
    "by": "claude",
    "conf": 0.9
@@ -56,18 +67,23 @@
  },
  "0625_2024MJ_41_q02": {
   "2(a)(i)": {
+   "obj": [
+    "1.6.3"
+   ],
    "codes": [
     "1.6"
    ],
    "level": "extended",
    "kw": [
-    "conservation of momentum",
-    "explosion"
+    "conservation of momentum"
    ],
    "by": "claude",
    "conf": 0.95
   },
   "2(a)(ii)": {
+   "obj": [
+    "1.7.1.4"
+   ],
    "codes": [
     "1.7.1"
    ],
@@ -79,44 +95,62 @@
    "conf": 0.95
   },
   "2(b)": {
+   "obj": [
+    "1.7.1.2",
+    "1.7.1.1"
+   ],
    "codes": [
     "1.7.1"
    ],
    "level": "core",
    "kw": [
     "energy stores",
-    "elastic energy",
-    "energy transfer"
+    "energy transfer",
+    "elastic energy"
    ],
    "by": "claude",
-   "conf": 0.9
+   "conf": 0.85
   }
  },
  "0625_2024MJ_41_q03": {
   "3(a)": {
+   "obj": [
+    "2.1.2.1"
+   ],
    "codes": [
     "2.1.2"
    ],
    "level": "core",
    "kw": [
     "particle model",
+    "motion of particles",
     "solids and liquids"
    ],
    "by": "claude",
-   "conf": 0.9
+   "conf": 0.95
   },
   "3(b)(i)": {
+   "obj": [
+    "2.3.1.1",
+    "2.3.4.1"
+   ],
    "codes": [
-    "2.3.1"
+    "2.3.1",
+    "2.3.4"
    ],
    "level": "core",
    "kw": [
-    "conduction"
+    "conduction",
+    "thermal energy transfer"
    ],
    "by": "claude",
-   "conf": 0.85
+   "conf": 0.75,
+   "note": "naming conduction: no Core objective says it in words"
   },
   "3(b)(ii)": {
+   "obj": [
+    "2.2.2.3"
+   ],
    "codes": [
     "2.2.2"
    ],
@@ -129,6 +163,9 @@
    "conf": 0.95
   },
   "3(b)(iii)": {
+   "obj": [
+    "2.3.2.2"
+   ],
    "codes": [
     "2.3.2"
    ],
@@ -142,9 +179,12 @@
    "conf": 0.95
   },
   "3(b)(iv)": {
+   "obj": [
+    "2.2.2.2",
+    "2.2.2.1"
+   ],
    "codes": [
-    "2.2.2",
-    "2.1.2"
+    "2.2.2"
    ],
    "level": "extended",
    "kw": [
@@ -152,81 +192,102 @@
     "kinetic energy of particles"
    ],
    "by": "claude",
-   "conf": 0.85
+   "conf": 0.9
   }
  },
  "0625_2024MJ_41_q04": {
   "4(a)(i)": {
+   "obj": [
+    "3.2.3.2"
+   ],
    "codes": [
     "3.2.3"
    ],
    "level": "core",
    "kw": [
     "focal point",
-    "converging lens"
+    "principal focus"
    ],
    "by": "claude",
    "conf": 0.95
   },
   "4(a)(ii)": {
+   "obj": [
+    "3.2.3.7",
+    "3.2.3.6"
+   ],
    "codes": [
     "3.2.3"
    ],
    "level": "extended",
    "kw": [
     "magnifying glass",
-    "virtual image"
+    "object inside focal length"
    ],
    "by": "claude",
    "conf": 0.9
   },
   "4(a)(iii)": {
+   "obj": [
+    "3.2.3.7",
+    "3.2.3.4"
+   ],
    "codes": [
     "3.2.3"
    ],
    "level": "extended",
    "kw": [
+    "magnifying glass",
     "virtual image",
-    "magnifying glass"
+    "upright image"
    ],
    "by": "claude",
-   "conf": 0.9
+   "conf": 0.8
   },
   "4(b)(i)": {
+   "obj": [
+    "3.2.2.6"
+   ],
    "codes": [
     "3.2.2"
    ],
    "level": "extended",
    "kw": [
     "refractive index",
-    "speed of light",
-    "n = c / v"
+    "speed of light"
    ],
    "by": "claude",
-   "conf": 0.9
+   "conf": 0.95
   },
   "4(b)(ii)": {
+   "obj": [
+    "3.1.7",
+    "3.1.4"
+   ],
    "codes": [
-    "3.2.2",
     "3.1"
    ],
    "level": "core",
    "kw": [
     "refraction",
-    "wavelength"
+    "wavelength",
+    "speed of light"
    ],
    "by": "claude",
    "conf": 0.75
   },
   "4(c)": {
+   "obj": [
+    "3.2.3.8"
+   ],
    "codes": [
     "3.2.3"
    ],
    "level": "extended",
    "kw": [
     "long-sightedness",
-    "correction of vision",
-    "converging lens"
+    "converging lens",
+    "correction of vision"
    ],
    "by": "claude",
    "conf": 0.95
@@ -234,20 +295,25 @@
  },
  "0625_2024MJ_41_q05": {
   "5(a)": {
+   "obj": [
+    "3.1.6",
+    "3.1.5"
+   ],
    "codes": [
     "3.1"
    ],
-   "level": "extended",
+   "level": "core",
    "kw": [
     "longitudinal wave",
-    "transverse wave",
-    "compression",
-    "rarefaction"
+    "transverse wave"
    ],
    "by": "claude",
-   "conf": 0.9
+   "conf": 0.95
   },
   "5(b)(i)": {
+   "obj": [
+    "3.1.6"
+   ],
    "codes": [
     "3.1"
    ],
@@ -255,12 +321,16 @@
    "kw": [
     "seismic waves",
     "P-wave",
-    "longitudinal wave"
+    "longitudinal wave",
+    "compressions"
    ],
    "by": "claude",
-   "conf": 0.9
+   "conf": 0.95
   },
   "5(b)(ii)": {
+   "obj": [
+    "3.1.3"
+   ],
    "codes": [
     "3.1"
    ],
@@ -269,24 +339,31 @@
     "wavelength"
    ],
    "by": "claude",
-   "conf": 0.85
+   "conf": 0.9
   },
   "5(b)(iii)": {
+   "obj": [
+    "3.1.4",
+    "3.1.3"
+   ],
    "codes": [
     "3.1"
    ],
    "level": "core",
    "kw": [
-    "wave equation",
+    "wave speed",
     "frequency",
     "period"
    ],
    "by": "claude",
-   "conf": 0.85
+   "conf": 0.9
   }
  },
  "0625_2024MJ_41_q06": {
   "6(a)(i)": {
+   "obj": [
+    "4.2.1.8"
+   ],
    "codes": [
     "4.2.1"
    ],
@@ -299,32 +376,45 @@
    "conf": 0.95
   },
   "6(a)(ii)": {
+   "obj": [
+    "4.2.1.10",
+    "4.2.1.9"
+   ],
    "codes": [
     "4.2.1"
    ],
    "level": "extended",
    "kw": [
     "electric field pattern",
-    "point charge"
+    "charged sphere"
    ],
    "by": "claude",
    "conf": 0.95
   },
   "6(b)(i)": {
+   "obj": [
+    "4.2.2.3",
+    "4.2.1.6"
+   ],
    "codes": [
-    "4.2.1",
-    "4.2.2"
+    "4.2.2",
+    "4.2.1"
    ],
    "level": "core",
    "kw": [
     "earthing",
     "electrons",
-    "discharge"
+    "discharge",
+    "conductor"
    ],
    "by": "claude",
-   "conf": 0.8
+   "conf": 0.7,
+   "note": "earthing is not named in the syllabus"
   },
   "6(b)(ii)": {
+   "obj": [
+    "4.2.2.5"
+   ],
    "codes": [
     "4.2.2"
    ],
@@ -340,6 +430,9 @@
  },
  "0625_2024MJ_41_q07": {
   "7(a)": {
+   "obj": [
+    "4.2.3.1"
+   ],
    "codes": [
     "4.2.3"
    ],
@@ -349,9 +442,13 @@
     "definition"
    ],
    "by": "claude",
-   "conf": 0.9
+   "conf": 0.95
   },
   "7(b)(i)": {
+   "obj": [
+    "4.3.1.1",
+    "4.3.2.3"
+   ],
    "codes": [
     "4.3.1",
     "4.3.2"
@@ -359,13 +456,16 @@
    "level": "core",
    "kw": [
     "circuit diagram",
-    "cells in series",
-    "variable resistor"
+    "cells in series"
    ],
    "by": "claude",
-   "conf": 0.9
+   "conf": 0.85
   },
   "7(b)(ii)": {
+   "obj": [
+    "4.3.2.4",
+    "4.2.4.1"
+   ],
    "codes": [
     "4.3.2",
     "4.2.4"
@@ -373,8 +473,7 @@
    "level": "core",
    "kw": [
     "series circuit",
-    "combined resistance",
-    "current-resistance graph"
+    "combined resistance"
    ],
    "by": "claude",
    "conf": 0.8
@@ -382,43 +481,58 @@
  },
  "0625_2024MJ_41_q08": {
   "8(a)(i)": {
+   "obj": [
+    "5.2.3.5"
+   ],
    "codes": [
     "5.2.3"
    ],
    "level": "extended",
    "kw": [
     "beta decay",
-    "decay equation",
-    "nuclide notation"
+    "decay equation"
    ],
    "by": "claude",
    "conf": 0.95
   },
   "8(a)(ii)": {
-   "codes": [
-    "5.2.3"
+   "obj": [
+    "5.2.2.2",
+    "5.1.2.4"
    ],
-   "level": "extended",
+   "codes": [
+    "5.2.2",
+    "5.1.2"
+   ],
+   "level": "core",
    "kw": [
     "gamma emission",
-    "decay equation"
+    "decay equation",
+    "nuclide notation"
    ],
    "by": "claude",
-   "conf": 0.9
+   "conf": 0.75,
+   "note": "answer (no mass, no charge) is Core"
   },
   "8(a)(iii)": {
+   "obj": [
+    "5.2.3.3"
+   ],
    "codes": [
     "5.2.3"
    ],
    "level": "extended",
    "kw": [
-    "unstable nucleus",
-    "excess neutrons"
+    "excess neutrons",
+    "unstable nucleus"
    ],
    "by": "claude",
    "conf": 0.9
   },
   "8(b)": {
+   "obj": [
+    "5.2.2.3"
+   ],
    "codes": [
     "5.2.2"
    ],
@@ -434,56 +548,63 @@
  },
  "0625_2024MJ_41_q09": {
   "9(a)": {
+   "obj": [
+    "6.2.1.1"
+   ],
    "codes": [
-    "6.2.1",
-    "3.3"
+    "6.2.1"
    ],
    "level": "core",
    "kw": [
     "Sun",
-    "electromagnetic spectrum",
     "infrared",
-    "visible",
+    "visible light",
     "ultraviolet"
    ],
    "by": "claude",
-   "conf": 0.85
+   "conf": 0.9
   },
   "9(b)": {
+   "obj": [
+    "6.1.2.4"
+   ],
    "codes": [
     "6.1.2"
    ],
    "level": "core",
    "kw": [
     "speed of light",
-    "distance in space",
-    "v = s / t"
+    "time for light to travel"
    ],
    "by": "claude",
    "conf": 0.9
   },
   "9(c)(i)": {
+   "obj": [
+    "6.2.2.3"
+   ],
    "codes": [
     "6.2.2"
    ],
    "level": "extended",
    "kw": [
     "life cycle of a star",
-    "protostar",
-    "interstellar cloud"
+    "protostar"
    ],
    "by": "claude",
    "conf": 0.95
   },
   "9(c)(ii)": {
+   "obj": [
+    "6.2.2.3"
+   ],
    "codes": [
     "6.2.2"
    ],
    "level": "extended",
    "kw": [
     "life cycle of a star",
-    "stable star",
-    "nuclear fusion"
+    "stable star"
    ],
    "by": "claude",
    "conf": 0.95

@@ -85,7 +85,7 @@ off-syllabus ones left out. We never delete a question: off-syllabus is a filter
 
 - Tags are **not** written into bank/ (the pipeline rebuilds those files). They live in
   `topics/0625/<session>_<paper>.json` (e.g. `2024-MJ_41.json`):
-  `{qid: {"<part path>": {"codes": [...], "ps": [...], "ctx": [...], "level": "core|extended", "kw": [...candidates], "by": "claude|dhruv", "conf": 0-1, "note": "..."}}}`
+  `{qid: {"<part path>": {"obj": [objective ids, main first], "codes": [derived], "ps": [...], "ctx": [...], "level": "core|extended", "kw": [...candidates], "by": "claude|dhruv", "conf": 0-1, "note": "..."}}}`
   (MCQ part path = question number). Tools: `pipeline/topics_extract.py` (compact text of a paper for tagging),
   `pipeline/topics_tags.py` (load a .tags line file -> json, check every leaf tagged / codes valid, stats; never
   overwrites `by: dhruv`), `pipeline/topics_review.py` (review page). The .tags working files stay in out/ (not stored). and are merged into the question
@@ -93,24 +93,29 @@ off-syllabus ones left out. We never delete a question: off-syllabus is a filter
 - A rebuild that changes a question's parts is caught: the merge reports parts with tags but no node (and nodes without
   tags) -> re-tag only those.
 
-## 6. How the tagging is done
+## 6. How the tagging is done (method v2, Dhruv 2026-12-09: "you check only 10-20 items per batch")
 
-1. Confirm the list (section 2) with Dhruv. Freeze `taxonomy.json` (status FINAL).
-2. Pilot: Claude tags ~4 papers of each era (all paper types: MCQ, theory, practical / ATP) from text + mark scheme,
-   with a confidence per part. Dhruv reviews every pilot question on a review page (topic chips, accept / change).
-   Every disagreement becomes a rule in `docs/TOPIC_RULES.md` (like ERROR_PATTERNS).
-3. Batches by year, newest first (E3, then E2, then E1). Per batch: Claude tags, re-reads low-confidence parts, checks
-   counts (every leaf tagged, codes valid, practical questions tagged by the physics they test, not 'practical').
-   Dhruv's round per batch: all low-confidence parts + a random sample (like the paper rounds).
-4. Duplicates (same question in two variants) share tags (stub `same_as`).
-5. Dhruv's corrections always win (`by: dhruv`); Claude never overwrites them.
+Per batch (lessons in `docs/TOPIC_LESSONS.md` - read before every batch; rules in `docs/TOPIC_RULES.md`):
+1. Inputs: `raw_store.py fetch 0625/<session>/<paper>` (qp + ms), then `topics_extract.py` (text + bank MS),
+   `topics_pics.py` (picture of every question from the PDF + ms PDF as text: the bank MS is EMPTY for ~60% of
+   pre-2016 parts) and `out/topics/0625/objectives_list.txt` (every objective with its id; `topics_tags.py 0625 objlist`).
+2. Tag at **objective level**: per part the syllabus line(s) a candidate NEEDS, id = `<subtopic>.<printed number>`
+   (e.g. 4.2.4.4); old content = old code + its tier in the paper's own era syllabus (`E2-2.2.4.S`). Topic codes and
+   Core / Extended are derived (Extended if any listed line is Supplement). Format v2 in `topics_tags.py`.
+3. **Two independent passes**: Claude (pass 1) and a blind subagent (pass 2, brief `topics/0625/passes/BRIEF_pass2.md`,
+   one agent per era, it sees pictures of every MCQ / figure part). `topics_compare.py` lists DIFF / MINOR parts;
+   Claude settles each against the syllabus wording + mark scheme and logs it in `topics/0625/passes/<batch>_resolutions.tsv`.
+4. Check: the verify sheet (every part's main objective text next to its keywords) is read once - it catches wrong ids.
+5. Still unclear -> examiner report / web, then only what stays unclear goes to Dhruv.
+6. Dhruv's round = a **check page**, not every part: rule questions (one answer fixes many parts), the parts Claude
+   could not settle, and ~10 random parts (accuracy estimate). Fewer random checks as accuracy holds.
+7. Dhruv's corrections always win (`by: dhruv`); duplicates share tags (`same_as`).
 
-## 6b. Review page (topics track's own artifact)
+## 6b. Check page (topics track's own artifact)
 https://claude.ai/artifact/Pxih5gDxfcj5h4VB1hnWR3 (Dhruv's own account; slug in `topics/0625/review.json`). Separate from
-the paper review page (that one now serves the pipeline track's subject). Per part OK / Change (codes, level, PS, note);
-a 'Rule checks' tab (`topics/0625/rule_checks_<batch>.json`) for tagging rules; a code list. Answers: `db_list` with the
-slug, collections `<batch>` and `<batch>_rules`. Rebuild: `python3 pipeline/topics_review.py 0625 <batch> <papers>`, then
-publish_files to the same slug (the db declaration stays).
+the paper review page. Built from a spec `topics/0625/review_<batch>.json` by `pipeline/topics_review.py` (question
+picture + Claude's tag in words + one-tap options), then publish_files to the same slug (the db declaration stays).
+Answers: `db_list` slug, collection = spec batch (doc id = item id: {choice, note}).
 
 ## 7. Keywords (after topics)
 
@@ -141,4 +146,12 @@ maths 0607 follow 0625 once the method is settled.
   (< 0.8). 3 objective-level removals found -> new old codes (2b). Rule checks R1-R4 for Dhruv. Review page published
   (6b). Found: 60% of E1 non-MCQ parts have EMPTY mark-scheme text in bank/ (4999 of 8308; E2 115, E3 16) - physics
   is frozen, so for E1 batches read the ms PDF text (`raw_store.py fetch`, pdftotext) when a part is unclear.
-  Next: read Dhruv's T0 answers, write docs/TOPIC_RULES.md from them, then T1 (E3 batch by year).
+  (That first page asked Dhruv to review all 384 parts - too many; he did not finish it. Superseded by v2 below.)
+- 2026-12-09 (T0 restart, method v2 - section 6): objective-level tags, pictures, blind pass 2, compare. Found and fixed
+  page-break artefacts in objectives_E3.json (page headers read as objectives -> numbers shifted in 7 subtopics; ids now
+  = printed numbers). Passes agreed on 319 / 384 parts outright, 43 minor (order / extra line), 22 differences - all
+  settled (topics/0625/passes/). vs the first try: topic changed on 9 parts, Core / Extended on 35 (level was the weak
+  point). Final tags: topics/0625/<session>_<paper>.json; v1 kept in topics/0625/archive_T0v1/. Coursebook (3rd ed.,
+  Dhruv's scan) OCR'd: 287 glossary terms + index -> syllabus/0625/coursebook_vocab.json (terms only, for keywords).
+  Check page T0b: 5 rule questions, 2 unclear parts, 10 random parts. Next: read T0b answers, write TOPIC_RULES.md,
+  then T1.

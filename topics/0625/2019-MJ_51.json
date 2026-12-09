@@ -1,6 +1,9 @@
 {
  "0625_2019MJ_51_q01": {
   "1(a)": {
+   "obj": [
+    "1.5.2.3"
+   ],
    "codes": [
     "1.5.2"
    ],
@@ -13,15 +16,17 @@
    ],
    "level": "core",
    "kw": [
-    "balancing method",
-    "metre rule",
-    "pivot",
-    "table of results"
+    "principle of moments",
+    "balancing",
+    "pivot"
    ],
    "by": "claude",
    "conf": 0.85
   },
   "1(b)": {
+   "obj": [
+    "1.5.2.3"
+   ],
    "codes": [
     "1.5.2"
    ],
@@ -40,6 +45,9 @@
    "conf": 0.85
   },
   "1(c)": {
+   "obj": [
+    "1.5.2.3"
+   ],
    "codes": [
     "1.5.2"
    ],
@@ -57,19 +65,23 @@
    "conf": 0.8
   },
   "1(d)": {
+   "obj": [
+    "1.5.2.3",
+    "1.3.3"
+   ],
    "codes": [
     "1.5.2",
     "1.3"
    ],
    "ps": [
-    "PS.4.1"
+    "PS.4.1",
+    "PS.3.8"
    ],
    "ctx": [
     "PS.C3"
    ],
    "level": "core",
    "kw": [
-    "principle of moments",
     "weight of a metre rule",
     "significant figures"
    ],
@@ -77,6 +89,9 @@
    "conf": 0.8
   },
   "1(e)": {
+   "obj": [
+    "1.5.2.3"
+   ],
    "codes": [
     "1.5.2"
    ],
@@ -96,12 +111,14 @@
    "conf": 0.85
   },
   "1(f)": {
+   "obj": [
+    "1.3.4"
+   ],
    "codes": [
     "1.3"
    ],
    "ps": [
-    "PS.3.1",
-    "PS.4.7"
+    "PS.3.1"
    ],
    "ctx": [
     "PS.C8"
@@ -112,11 +129,14 @@
     "mass"
    ],
    "by": "claude",
-   "conf": 0.8
+   "conf": 0.85
   }
  },
  "0625_2019MJ_51_q02": {
   "2(a)(i)": {
+   "obj": [
+    "4.2.2.2"
+   ],
    "codes": [
     "4.2.2"
    ],
@@ -135,9 +155,13 @@
    "conf": 0.9
   },
   "2(a)(ii)": {
+   "obj": [
+    "4.2.3.5",
+    "4.3.3.1"
+   ],
    "codes": [
-    "4.2.4",
-    "4.2.3"
+    "4.2.3",
+    "4.3.3"
    ],
    "ps": [
     "PS.3.1",
@@ -147,17 +171,22 @@
    "ctx": [
     "PS.C4"
    ],
-   "level": "extended",
+   "level": "core",
    "kw": [
     "voltmeter",
     "p.d. and length of wire",
     "table of results"
    ],
    "by": "claude",
-   "conf": 0.85
+   "conf": 0.8
   },
   "2(b)(i)": {
+   "obj": [
+    "4.3.3.1",
+    "4.2.4.3"
+   ],
    "codes": [
+    "4.3.3",
     "4.2.4"
    ],
    "ps": [
@@ -167,16 +196,22 @@
    "ctx": [
     "PS.C4"
    ],
-   "level": "extended",
+   "level": "core",
    "kw": [
     "conclusion",
-    "proportionality"
+    "p.d. and length",
+    "proportional"
    ],
    "by": "claude",
-   "conf": 0.85
+   "conf": 0.8
   },
   "2(b)(ii)": {
+   "obj": [
+    "4.3.3.1",
+    "4.2.4.3"
+   ],
    "codes": [
+    "4.3.3",
     "4.2.4"
    ],
    "ps": [
@@ -186,15 +221,19 @@
    "ctx": [
     "PS.C4"
    ],
-   "level": "extended",
+   "level": "core",
    "kw": [
     "justify conclusion",
     "within experimental accuracy"
    ],
    "by": "claude",
-   "conf": 0.85
+   "conf": 0.8
   },
   "2(c)": {
+   "obj": [
+    "4.2.4.1",
+    "4.2.4.2"
+   ],
    "codes": [
     "4.2.4"
    ],
@@ -216,8 +255,13 @@
    "conf": 0.9
   },
   "2(d)": {
+   "obj": [
+    "4.2.4.2",
+    "4.2.5.1"
+   ],
    "codes": [
-    "4.2.4"
+    "4.2.4",
+    "4.2.5"
    ],
    "ps": [
     "PS.1.6",
@@ -228,16 +272,20 @@
    ],
    "level": "core",
    "kw": [
-    "heating effect",
+    "heating of wire",
     "precaution",
     "switch off between readings"
    ],
    "by": "claude",
-   "conf": 0.8
+   "conf": 0.7,
+   "note": "why heating matters (resistance rises with temperature) is not stated in the current syllabus"
   }
  },
  "0625_2019MJ_51_q03": {
   "3(a)": {
+   "obj": [
+    "2.3.3.3"
+   ],
    "codes": [
     "2.3.3"
    ],
@@ -253,10 +301,13 @@
     "room temperature"
    ],
    "by": "claude",
-   "conf": 0.6,
-   "note": "pure reading - tagged with the physics of the experiment it belongs to"
+   "conf": 0.65,
+   "note": "pure reading - experiment physics (R3)"
   },
   "3(b)": {
+   "obj": [
+    "2.3.3.3"
+   ],
    "codes": [
     "2.3.3"
    ],
@@ -269,15 +320,17 @@
    ],
    "level": "core",
    "kw": [
-    "cooling curve",
+    "cooling",
     "thermometer",
-    "stopclock",
     "table of results"
    ],
    "by": "claude",
    "conf": 0.75
   },
   "3(c)": {
+   "obj": [
+    "2.3.3.3"
+   ],
    "codes": [
     "2.3.3"
    ],
@@ -297,6 +350,9 @@
    "conf": 0.75
   },
   "3(d)(i)": {
+   "obj": [
+    "2.3.3.3"
+   ],
    "codes": [
     "2.3.3"
    ],
@@ -306,7 +362,7 @@
    "ctx": [
     "PS.C7"
    ],
-   "level": "extended",
+   "level": "core",
    "kw": [
     "rate of cooling",
     "conclusion"
@@ -315,6 +371,9 @@
    "conf": 0.8
   },
   "3(d)(ii)": {
+   "obj": [
+    "2.3.3.3"
+   ],
    "codes": [
     "2.3.3"
    ],
@@ -324,7 +383,7 @@
    "ctx": [
     "PS.C7"
    ],
-   "level": "extended",
+   "level": "core",
    "kw": [
     "rate of cooling",
     "justify conclusion"
@@ -333,29 +392,34 @@
    "conf": 0.8
   },
   "3(e)": {
+   "obj": [
+    "2.3.3.3"
+   ],
    "codes": [
     "2.3.3"
    ],
    "ps": [
-    "PS.2.2",
-    "PS.5.4"
+    "PS.5.4",
+    "PS.2.2"
    ],
    "ctx": [
     "PS.C7"
    ],
-   "level": "extended",
+   "level": "core",
    "kw": [
     "good and bad emitters",
     "matt black",
-    "shiny surface",
-    "fair test"
+    "shiny surface"
    ],
    "by": "claude",
-   "conf": 0.9
+   "conf": 0.85
   }
  },
  "0625_2019MJ_51_q04": {
   "4": {
+   "obj": [
+    "1.7.2.2"
+   ],
    "codes": [
     "1.7.2"
    ],
@@ -371,8 +435,8 @@
    "kw": [
     "planning",
     "work done",
-    "force meter",
-    "inclined plane",
+    "forcemeter",
+    "slope",
     "control variables"
    ],
    "by": "claude",

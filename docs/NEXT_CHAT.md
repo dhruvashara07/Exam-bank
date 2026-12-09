@@ -1,12 +1,12 @@
 # Topics track (0625 units / topics) - its own chat, can run beside the pipeline track
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md: you are the
-TOPICS track - read docs/TOPICS_PLAN.md first (all of it), never touch pipeline code or bank/. Section 5 (usage budget)
-applies.
-Task: PROGRESS 'TOPICS NEXT': read my T0 review answers on the topics review page (TOPICS_PLAN 6b: db_list, collections
-T0 and T0_rules), apply my changes to topics/0625/*.json as by: dhruv (topics_tags.py never overwrites them), write
-docs/TOPIC_RULES.md from every disagreement and rule check, then start batch T1 (E3 papers by year, newest first) with
-the same tools. Track it with batch_log.py and update TOPICS_PLAN section 9 and PROGRESS before ending. Ask me with
-options only for real decisions. Keep messages short.
+TOPICS track - read docs/TOPICS_PLAN.md first (all of it) and docs/TOPIC_LESSONS.md, never touch pipeline code or
+bank/. Section 5 (usage budget) applies.
+Task: PROGRESS 'TOPICS NEXT': read my answers on the topics check page (TOPICS_PLAN 6b: db_list, collection T0b),
+apply them to topics/0625/*.json as by: dhruv, write docs/TOPIC_RULES.md (rules I confirmed + the lessons), then start
+batch T1 (2023+ papers by year, newest first) with method v2 (TOPICS_PLAN 6). Track it with batch_log.py and update
+TOPICS_PLAN section 9, TOPIC_LESSONS and PROGRESS before ending. Ask me with options only for real decisions. Keep
+messages short.
 
 # Pipeline track: AS & A Level Physics 9702 (its own chat)
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: you are

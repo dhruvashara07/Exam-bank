@@ -1,5 +1,5 @@
 {
- "_note": "Topics review page (topics track, its own artifact; the paper review page is a different one). Answers: db_list slug=<slug> collection=<batch> (doc id = question id: parts{path:{v ok|change, codes, ps, level, note}}) and <batch>_rules (doc id = rule id: choice, note). Built by pipeline/topics_review.py.",
+ "_note": "Topics check page (topics track's own artifact; the paper review page is a different one). Answers: db_list slug=<slug> collection=<batch> (doc id = item id: {choice, note}). Built by pipeline/topics_review.py from topics/0625/review_<batch>.json.",
  "url": "https://claude.ai/artifact/Pxih5gDxfcj5h4VB1hnWR3",
  "slug": "b9f0a6a0-ae25-4baf-ba21-694e74466d8e",
  "account": "Dhruv's own",
@@ -25,6 +25,16 @@
     "2012-MJ/51",
     "2012-MJ/61"
    ],
+   "status": "superseded (asked for all 384 parts; never finished)"
+  },
+  {
+   "batch": "T0b",
+   "collections": [
+    "T0b"
+   ],
+   "opened": "2026-12-09",
+   "spec": "topics/0625/review_T0b.json",
+   "items": 17,
    "status": "open"
   }
  ]

@@ -1,0 +1,31 @@
+# Topic tagging - lessons (read before every topics batch)
+
+Each batch adds what went wrong and the rule that prevents it. Rules Dhruv confirms move to docs/TOPIC_RULES.md.
+Accuracy line per batch at the bottom.
+
+## T0 (pilot, 12 papers, 384 parts) - 2026-12-09
+
+1. **Level was my weak point, not topic.** First try: topic wrong on 9 parts, Core / Extended wrong on 35. Fix: tag the
+   exact syllabus line (objective id), let the level follow from it. Never guess Core / Extended from the paper.
+2. **Sufficiency:** list only the lines a candidate NEEDS. If Core knowledge answers it, it is Core, even on paper 4
+   (e.g. 'wavelength falls in glass' = Core 3.1.7(b)). Exception: a Supplement line that names the exact task
+   (sonar depth from echo time = 3.4.12) -> Extended. (Pending Dhruv: R7.)
+3. **Content given in the question does not count** (formula, 'k = G', 'r = R / d') -> no Supplement line for it.
+4. **Practical papers 5 / 6 are taken by everyone** -> Core unless the part needs a Supplement fact not given. Testing
+   'proportional' is a skill (PS.4.5 + PS.C4), not 4.2.4.5. (Pending Dhruv: R6.)
+5. **Read the mark-scheme points**, not just the question: 'liquids incompressible' gives a mark for repulsive forces
+   = S6 (2.1.2.6) -> Extended. Pre-2016 bank MS text is often empty: use out/topics/0625/ms/*.txt.
+6. **Look at the picture for every MCQ.** Text-only tagging missed what MCQs with diagrams asked (2012 Q8 handle = moments,
+   Q4 newtons = weight, 2019 Q23 eclipse = EM speed).
+7. **The nearest precise line beats the obvious one:** p.d. across a length of wire at constant current = 4.3.3.1, not
+   only 4.2.4.3; compressibility = 2.1.1.1 'distinguishing properties'.
+8. **A practical measurement skill is never off-syllabus.** Thermometer readings are PS.3.1 + PS.C7 even though
+   'measurement of temperature' (E2-2.2.2) left the theory syllabus.
+9. **Old-code tier = tier in the paper's own era syllabus** (demagnetisation: Core in 2002-2015, Supplement 2016-22).
+10. **Check ids against the text, always.** objectives_E3.json had page headers read as objectives (numbers shifted
+    in 7 subtopics); I used shifted ids from memory (echo 3.4.9 instead of 3.4.8). The verify sheet (objective text next
+    to keywords) catches this - run it every batch.
+11. Blind pass 2 found real errors in my pass (4.3.3.1, 2.1.1.1, 2.1.2.6, 1.8.1 resultant force) and I found errors in
+    its (old code for thermometer readings, Supplement for practical parts). Two passes are worth it.
+
+Accuracy: T0 pass 1 vs pass 2 agree 319 / 384 (83%), +43 minor; Dhruv's random check: pending (T0b).
