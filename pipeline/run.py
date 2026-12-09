@@ -223,6 +223,13 @@ def process(qp_path):
     ms_rows = structured_rows(msdoc, meta['paper_type'] == 'practical_test' and pv[0] == '0') if (msdoc and not meta['is_mcq']) else []
     ms_qtotals = [int(x) for x in re.findall(r'\[\s*Total:?\s*(\d+)\s*\]', ' '.join(pg.get_text() for pg in msdoc[1:]), re.I)] \
         if (msdoc and pv[0] == '0' and meta['paper_type'] == 'practical_test') else []
+    # 9702 practical / planning papers to 2009 print no [n]: the question marks come from the MS ('[Total: 20]' per question,
+    # 2005: '20 marks in total') - ALEVEL_PLAN A0
+    alev_pr = subjects.is_alevel(syl) and meta['paper_type'] in ('practical_test', 'advanced_practical_skills',
+                                                                 'planning_analysis_evaluation')
+    if msdoc and alev_pr:
+        ms_qtotals = [int(a_ or b_) for a_, b_ in re.findall(r'\[\s*Total:?\s*(\d+)\s*\]|\b(\d{1,2}) marks in total',
+                                                             ' '.join(pg.get_text() for pg in msdoc[1:]), re.I)]
     maths = subjects.subject(syl)['maths_text']
     comm_marks = 0
     if maths and ms_rows:              # a section-wide note at the top of every question after it (M1, Dhruv)
@@ -469,7 +476,7 @@ def process(qp_path):
                              and len(row['path']) == len(tuple(x for x in (node.get('path') or '') if x == '(')) + 2)
                 if not exact and not deeper_ok:
                     q['review']['reasons'].append(f"mark scheme row {row['label']} has no matching part in the paper")
-            if meta['paper_type'] == 'practical_test' and not q['marks']:     # pre-2009: marks only in the mark scheme (TOTAL n)
+            if (meta['paper_type'] == 'practical_test' or alev_pr) and not q['marks']:   # pre-2009: marks only in the MS (TOTAL n)
                 tot = [int(c) for r in ms_rows if tuple(r['path']) == (q['number'],) for c in r['marks_codes'] if str(c).isdigit()]
                 if tot:
                     q['marks'] = tot[-1]
@@ -541,6 +548,10 @@ def process(qp_path):
     meta['questions'] = len(questions)
     meta['marks_found'] = found
     meta['checks'] = {'marks_match_total': found == meta['total_marks']}
+    if meta.get('options') and meta.get('answer_options') and meta['total_marks']:   # 9702 paper 6: each option is worth
+        ok_ = all(o.get('marks') == meta['total_marks'] // meta['answer_options'] for o in meta['options'])   # total / 2
+        meta['checks'] = {'marks_match_total': ok_, 'options_each': meta['total_marks'] // meta['answer_options']}
+        found = meta['total_marks'] if ok_ else found
     if found != meta['total_marks']:
         queue.append({'id': f'{syl}_{year}{session}_{pv}', 'reasons': [f"paper marks found {found}, cover says {meta['total_marks']}"]})
     meta['question_ids'] = [q['id'] for q in questions]

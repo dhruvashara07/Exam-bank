@@ -126,7 +126,7 @@ def check_paper(pj):
         return res
     doc = fitz.open(cleaned(paths.raw_pdfs(meta['question_ids'][0])[0]))
     problems, flags, scores = [], [], {}
-    if meta.get('marks_found') != meta.get('total_marks'):
+    if meta.get('marks_found') != meta.get('total_marks') and not (meta.get('options') and meta.get('checks', {}).get('marks_match_total')):
         problems.append({'id': pid, 'kind': 'marks', 'detail': f"marks found {meta.get('marks_found')}, cover {meta.get('total_marks')}"})
     for _, _, pno, n, bb, _ in paper_problems(pj):
         problems.append({'id': pid, 'kind': 'coverage', 'detail': f'page {pno}: {n} px of print outside every piece near {bb}'})

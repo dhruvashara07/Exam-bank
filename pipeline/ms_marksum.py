@@ -41,10 +41,18 @@ def msum(rec):
         for t in tx:
             c=t['x']+t['w']/2
             if lo<c<hi and re.fullmatch(r'\d{1,2}',t['t']): s+=int(t['t'])
+            elif lo<c<hi and ALEVEL and re.fullmatch(r'[ABCM](\d)|\[(\d{1,2})\]',t['t']):   # 9702: codes B1 C1 A1 (not the
+                m_=re.fullmatch(r'[ABCM](\d)|\[(\d{1,2})\]',t['t']); s+=int(m_.group(1) or m_.group(2))   # alternatives '(C1)')
     return s
 
 
+ALEVEL = False
+
+
 def hits(pid):
+    global ALEVEL
+    import subjects
+    ALEVEL = subjects.is_alevel(pid)
     out = []
     for f in sorted(glob.glob(os.path.join(paths.store_dir(pid), 'q*.json'))):
         r = json.load(open(f))

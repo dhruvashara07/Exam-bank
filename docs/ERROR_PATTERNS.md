@@ -1835,3 +1835,34 @@ and '(1)' points. Only 3 MS pictures in the whole batch (all spec'd).
       a row rule just under a part's last line belongs to that part (extract: ink_bottom takes it), so it is in one
       piece only - dropping it at the cut instead lost it when the next piece did not start on it.
     - MS unruled columns matched on printed positions ('1st 2nd' over '16.5 16.3'); '2 max (2)' -> 'max 2'.
+
+## AS & A Level Physics 9702 - pilot A0 (2005-ON 2009-ON 2019-MJ 2026-MJ, 58 papers, 2026-12-09)
+GitHub pass 1 (run 48260611344, 7 min): 51/58 exact totals at once on the PHYSICS path; 1017 reasons (90 % checker noise).
+All fixes gated `subjects.is_alevel` (or a chemistry rule shared by name, ALEVEL_PLAN A4); freeze proven by old vs new
+local builds of 0625 2005-MJ 02 / 2019-MJ 21, 0620 2005-MJ 02 / 2024-MJ 41, 0607 2024-MJ 41 (0 file diffs) + golden 0.
+461. 9702 MS cover '(A2 Structured Questions) ... answers ... MARK SCHEME' made `ms.is_column_format` false: the whole
+     2009 ON 42 MS read as one table row ('no mark scheme' on 11 questions). The cover page is skipped (9702).
+462. 9702 practical / planning papers to 2009 print no [n] (examiner boxes only): marks 0/40. Question marks from the MS
+     '[Total: 20]' per question or '20 marks in total' (2005 practical tests; run.alev_pr).
+463. Old paper 6 Options (2002-2006, Dhruv D2): answer 2 of 5 options. `extract.alevel_options` reads 'Option A /
+     Astrophysics and Cosmology / questions 1, 2 and 3'; each question gets `option` (bank + store), the paper keeps
+     `options` (+ marks each) and the rubric + list as data_sheet 'options_list'; the 'Option F / The Physics of Fluids'
+     heading above an option's first question is cut out of every piece (it sat inside 3(b)); marks check = 20 per option.
+464. Coverage on every 9702 paper: the rubric line on the first question page ('Answer all the questions in the spaces
+     provided.', 'You may not need to use all of the materials provided.', 'It is recommended that you spend about 60
+     minutes on this question.', x from 102) is page furniture; 'BLANK PAGE / Please turn over for Question 2.' is blank.
+465. 2026 paper 4: the Formulae run on to page 3 with no title -> data_sheet 'formulae' (4+ formula names and the page
+     before is a data page).
+466. (2009 ON 34 q2, 52 q2) see 470.
+467. Checker tools for 9702 (no output change): ms_sweep 'code in answer' uses the printed column edges of the 4-column
+     2026 MS (Guidance names 'the C1 mark'); ms_marksum counts codes B1 / C1 / A1 / [n] (not '(C1)' alternatives);
+     ms_align reads labels at their own y (not 14.0, as chemistry 280). 1017 -> ~40 real items.
+468. KNOWN: 2026 planning MS (51-54 q1): cells with stacked equations (P = 1/2pi sqrt(M/L) x 10^y-intercept) drawn as SHRUNK
+     pictures, inline circuit symbols (voltmeter, a.c. supply) offset above their words, one row rule through 'Allow
+     precaution ...' (52). Fix in A1 with D4 (LaTeX where needed) or full-size pictures.
+469. KNOWN: a figure crop takes the top of a stacked fraction in the next sentence ('values of 1/d2', 2026 MJ 51-53 q2;
+     2009 ON 11/12 q3) and a bulleted list above an MCQ drawing (2026 MJ 14 q10, half the bullet lines in figA). The text is
+     also in the editable text. find_figures / diagrams label rules - not cracked in 30 min.
+470. KNOWN: 2009-2010 'For Examiner's Use' column (rule at x 527, mark boxes 535-564) inside figure crops (2009 ON 34 q2,
+     52 q2). Fix with the 2009-2011 batch (like chemistry C8 459 examiner rule, but x 527 and every year to ~2011).
+471. KNOWN: side-by-side figures (2009 ON 41 q12 Fig. 12.2 | 12.3): each crop reaches into the other's labels.

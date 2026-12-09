@@ -1582,6 +1582,8 @@ def build(pid):
                          'paper': meta['paper'], 'variant': meta['variant']},
                'number': q['number'], 'type': 'mcq' if meta.get('is_mcq') else 'structured', 'marks': q['marks'],
                'answer': q.get('answer'), 'same_as': [], 'parts': [], 'figures': figs}
+        if q.get('option'):                        # 9702 paper 6 (2002-2006): the option this question belongs to (D2)
+            rec['option'] = q['option']
         for n in nodes(q):
             path = n.get('path') or str(q['number'])
             lay = []

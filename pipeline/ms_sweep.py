@@ -30,6 +30,10 @@ for ses in sys.argv[1:]:
                     continue
                 if t['t'] in ('TOTAL',) or re.fullmatch(r'\[(Total|TOTAL):?', t['t']) or t['t'] in ('along-',):
                     bad.append((qid, t['t']))
+                if subjects.is_alevel(SYL) and len(e) >= 4:   # 9702 2026: Q | Answer | Marks | Guidance - a code is wrong only in
+                    if re.fullmatch(r'\(?[ABCM]\d,?\)?', t['t']) and e[0] < t['x'] < e[1] - 2:   # the Answer column (Guidance
+                        bad.append((qid, 'code in answer', t['t']))                                # names 'the C1 mark')
+                    continue
                 if re.fullmatch(r'\(?[ABCM]\d,?\)?', t['t']) and t['x'] < 470:
                     bad.append((qid, 'code in answer', t['t']))
                 if re.fullmatch(r'\[\d{1,2}\]', t['t']) and t['x'] > 470:

@@ -106,3 +106,11 @@ A5 2010-2014 (split), A6 2007-2009, A7 2002-2006 (scans, Options) - sizes ~60-70
 - D3 the 3 scanned question papers (2003-MJ 02, 06; 2003-ON 02): leave out (recommended) / whole pages as pictures.
 - D4 equations: Unicode like 0625 (recommended) / LaTeX.
 - Missing (not on any mirror): 2002 MJ + ON ms_1 (MCQ keys) -> those two MCQ papers without answers unless found; 2026 MJ ms_21.
+
+## 7. Decisions (Dhruv, 2026-12-09)
+| # | Decision |
+| --- | --- |
+| D1 | ONE course '9702 Physics', divided by paper code (paper 1, paper 2 ...) with boxes 'AS' (papers 1-3) and 'A Level' (4-6) on the site. Nothing to decide in the pipeline now: every paper carries paper code + `level` (AS / A Level). |
+| D2 | Old Paper 6 Options (2002-2006): BUILD, each question tagged with its option (astrophysics, fluids, medical, environmental, telecommunications). |
+| D3 | Scanned question papers 2003-MJ 02 / 06, 2003-ON 02: LEFT OUT (listed as missing). Scanned MS 2002: no MS (as chemistry C8). |
+| D4 | Editable text: Unicode like 0625, LaTeX ONLY where Unicode cannot show it (stacked fractions, roots, matrices) - like chemistry D1: a check flags those parts. |

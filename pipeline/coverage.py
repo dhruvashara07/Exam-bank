@@ -50,7 +50,8 @@ def paper_problems(pj):
         for s in segs_of(json.load(open(qf))):
             by_page[s['page']].append(s['bbox'])
     for x in ([meta['formula_list']] if meta.get('formula_list') else []) + meta.get('data_sheet', []) + \
-            [s for i in meta.get('intros', []) for s in i['segments']]:       # maths: formula list, section intros
+            [s for i in meta.get('intros', []) for s in i['segments']] + \
+            [o['heading'] for o in meta.get('options', []) if o.get('heading')]:   # maths: formula list, section intros; 9702 option headings
         by_page[x['page']].append(x['bbox'])
     last = max(by_page) if by_page else 0
     for pno in range(2, len(doc) + 1):

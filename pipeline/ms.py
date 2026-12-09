@@ -644,7 +644,10 @@ def fold_communication(rows):
 
 def is_column_format(doc):
     """2015-16 mark schemes: portrait pages, labels in columns (1 / (a) / (i)), no 'Question' table."""
+    a_ = subjects.is_alevel(subjects.path_syl(doc.name) or '')
     for page in doc:
+        if a_ and page.number == 0:            # 9702: the cover names '(A2 Structured Questions)' + 'answers' + 'MARK
+            continue                           # SCHEME' (2009 ON 42: the whole MS read as a table, 1 row - ALEVEL A0)
         t = page.get_text()
         if 'Question' in t and re.search(r'\b[Aa]nswers?\b', t) and 'Mark' in t:    # 'Answer', 'Expected answer'
             return False

@@ -94,8 +94,12 @@ def page_bounds(page):
                                                                        ' '.join(t.split())) and _maths_page(page):
                 bottom = min(bottom, y0 - 3.0)          # maths paper 6 notice before part B
             x0 = l['bbox'][0]
-            if y0 < 95 and 150 < x0 < 330 and re.fullmatch(r'(Answer all (the )?questions|Answer both parts A and B|Calculators must not '
-                                                       r'be used in this paper)\.?', ' '.join(t.split())) and _maths_page(page):
+            if y0 < 95 and (150 < x0 < 330 or 90 < x0 < 330 and subjects.is_alevel(subjects.path_syl(page.parent.name) or '')) and ((re.fullmatch(r'(Answer all (the )?questions|Answer both parts A and B|Calculators must not '
+                                                       r'be used in this paper)\.?', ' '.join(t.split())) and _maths_page(page)) or (
+                    re.fullmatch(r'(Answer all (of )?the questions in the spaces provided|You may not need to use all of the materials '
+                                 r'provided|It is recommended that you spend about \d+ minutes on this question)\.?', ' '.join(t.split()))
+                    and subjects.is_alevel(subjects.path_syl(page.parent.name) or ''))):   # 9702 rubric line on the first
+                #   question page (coverage on every 9702 paper, ALEVEL A0)
                 q1_ = [w[1] for w in page.get_text('words') if w[0] < 62 and re.fullmatch(r'\d{1,2}', w[4]) and y0 + 5 < w[1] < y1 + 3]
                 top = max(top, min([y1 + 3] + [w_ - 0.5 for w_ in q1_]))   # maths: the instruction line at the top of the
                 #   first question page ('Question 1' printed only 13 pt under it: its label was cut off and the paper

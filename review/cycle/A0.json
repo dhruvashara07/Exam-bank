@@ -9,14 +9,35 @@
  ],
  "created": "2026-12-09T08:19:24+00:00",
  "phases": {
-  "build": [],
-  "claude": [],
+  "build": [
+   {
+    "start": "2026-12-09T08:24:55+00:00",
+    "end": "2026-12-09T08:35:45+00:00",
+    "note": "pass 1: 58 papers, 51 exact, 1017 reasons"
+   }
+  ],
+  "claude": [
+   {
+    "start": "2026-12-09T08:35:45+00:00",
+    "end": null
+   }
+  ],
   "claude1": [],
   "claude2": [],
   "review": [],
   "fix": []
  },
- "github_runs": [],
+ "github_runs": [
+  {
+   "id": 48260611344,
+   "name": "Question bank",
+   "branch": "main",
+   "conclusion": "success",
+   "start": "2026-12-09T08:24:56Z",
+   "end": "2026-12-09T08:31:57Z",
+   "minutes": 7.0
+  }
+ ],
  "counts": {},
  "errors": [],
  "tokens": [],
@@ -36,6 +57,38 @@
   {
    "at": "2026-12-09T08:24:41+00:00",
    "task": "plan written; push + dispatch pass 1"
+  },
+  {
+   "at": "2026-12-09T08:24:55+00:00",
+   "task": "phase A0 build"
+  },
+  {
+   "at": "2026-12-09T08:28:26+00:00",
+   "task": "decisions D1-D4 recorded; waiting pass 1 run 48260611344"
+  },
+  {
+   "at": "2026-12-09T08:35:45+00:00",
+   "task": "gh A0 48260611344"
+  },
+  {
+   "at": "2026-12-09T08:35:45+00:00",
+   "task": "phase A0 build"
+  },
+  {
+   "at": "2026-12-09T08:35:45+00:00",
+   "task": "phase A0 claude"
+  },
+  {
+   "at": "2026-12-09T08:39:18+00:00",
+   "task": "fixes A0-1..6 written (ms cover page, practical marks, options, rubric, formulae p3, tools); local try"
+  },
+  {
+   "at": "2026-12-09T08:43:02+00:00",
+   "task": "freeze proof for fix set 1"
+  },
+  {
+   "at": "2026-12-09T08:47:04+00:00",
+   "task": "all 1017 reasons resolved; docs + push + pass 2"
   }
  ]
 }

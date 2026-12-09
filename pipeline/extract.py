@@ -92,6 +92,8 @@ def is_blank_page(page):
             and not re.match(r'(Every reasonable effort|infringed\.|University of Cambridge|Permission to reproduce)', l['text'])]   # copyright note at the foot of a blank page
     if rest and '/0620/' in (page.parent.name or '').replace('\\', '/'):   # chemistry 2016 MJ 33 p9: 'BLANK PAGE / TURN OVER TO
         rest = [l for l in rest if not re.fullmatch(r'TURN OVER TO CONTINUE', l['text'].strip())]   # CONTINUE' went into 3(e) (428)
+    if rest and subjects.is_alevel(subjects.path_syl(page.parent.name) or ''):   # 9702 2009: 'BLANK PAGE / Please turn over
+        rest = [l for l in rest if not re.fullmatch(r'Please turn over for Question \d+\.?', l['text'].strip())]   # for Question 2.'
     return len(rest) == 0
 
 
@@ -140,6 +142,11 @@ def data_page_kind(page):
         flat = ' '.join(page.get_text().split()).lower()
         data = any(l in ('Data', 'Data:') for l in top) and 'speed of light' in flat
         form = any(l in ('Formulae', 'Formulae:') for l in top) or ('formulae' in flat and 'uniformly accelerated motion' in flat)
+        if not (data or form) and page.number >= 2 and sum(k in flat for k in (
+                'simple harmonic motion', 'capacitors in series', 'gravitational potential', 'radioactive decay',
+                'hall voltage', 'doppler effect', 'electric potential', 'resistors in parallel')) >= 4 \
+                and data_page_kind(page.parent[page.number - 1]):
+            form = True                        # 2026 paper 4: the formulae run on to page 3 with no title (ALEVEL A0)
         return 'data_formulae' if (data and form) else ('data' if data else ('formulae' if form else None))
     if not chem_doc(page.parent):
         return None
@@ -2022,7 +2029,65 @@ def extract(pdf_path, syllabus, year, session, pv):
             q['review']['reasons'].append('no content found')
         q['review']['status'] = 'flagged' if q['review']['reasons'] else 'auto'
         out.append(q)
+    if subjects.is_alevel(syllabus) and meta['paper_type'] == 'options':     # 9702 2002-2006 paper 6 (Dhruv D2): answer
+        opts = alevel_options(doc)                                           # two of five options; each question names its
+        if opts:                                                             # option, the paper keeps the list
+            meta['options'] = opts
+            meta['answer_options'] = 2
+            for pg in doc:                                                   # the rubric + list of options: kept once
+                ls_ = [(b_[1], b_[3], b_[4]) for b_ in pg.get_text('blocks')]   # per paper (like a data sheet)
+                y0_ = [y0 for y0, y1, t in ls_ if 'any two of the Options' in ' '.join(t.split())]
+                y1_ = [y1 for y0, y1, t in ls_ if re.search(r'questions?\s+[\d ,]+and\s+%d\b' % opts[-1]['questions'][-1], ' '.join(t.split()))]
+                if y0_ and y1_:
+                    meta.setdefault('data_sheet', []).append({'kind': 'options_list', 'page': pg.number + 1,
+                                                              'bbox': [0.0, round(y0_[0] - 3, 1), round(pg.rect.width, 1), round(y1_[-1] + 3, 1)]})
+                    break
+            for pg in doc:                                                   # 'Option F / The Physics of Fluids' heading above
+                bl_ = pg.get_text('blocks')                                  # an option's first question: no piece holds it
+                for i_, b_ in enumerate(bl_):
+                    m_ = re.fullmatch(r'Option ([A-Z])', b_[4].strip())
+                    nx_ = [c_ for c_ in bl_ if 0 < c_[1] - b_[3] < 30 and 150 < c_[0] < 330]
+                    o_ = next((o for o in opts if m_ and o['letter'] == m_.group(1)), None)
+                    if not (o_ and nx_ and ' '.join(nx_[0][4].split()) == o_['name']):
+                        continue
+                    hb_ = [30.0, round(b_[1] - 2, 1), round(pg.rect.width - 25, 1), round(nx_[0][3] + 2, 1)]
+                    o_['heading'] = {'page': pg.number + 1, 'bbox': hb_}
+                    def clip_(n_):
+                        keep_ = []
+                        for sg_ in n_.get('segments', []):
+                            if sg_['page'] == pg.number + 1 and sg_['bbox'][1] < hb_[3] and sg_['bbox'][3] > hb_[1] \
+                                    and sg_['bbox'][1] >= hb_[1] - 8:
+                                sg_ = dict(sg_, bbox=[sg_['bbox'][0], hb_[3] + 1, sg_['bbox'][2], sg_['bbox'][3]])
+                                if sg_['bbox'][3] - sg_['bbox'][1] < 12:
+                                    continue
+                            keep_.append(sg_)
+                        if 'segments' in n_:
+                            n_['segments'] = keep_
+                        for k_ in n_.get('parts', []):
+                            clip_(k_)
+                    for q in out:
+                        clip_(q)
+            for q in out:
+                o_ = next((o for o in opts if q['number'] in o['questions']), None)
+                if o_:
+                    q['option'] = o_['name']
+                    o_['marks'] = o_.get('marks', 0) + q['marks']
     return meta, out
+
+
+def alevel_options(doc):
+    """9702 paper 6 (2002-2006): 'Option A / Astrophysics and Cosmology / questions 1, 2 and 3' -> list of options."""
+    for page in doc:
+        t = page.get_text()
+        if 'any two of the Options' not in ' '.join(t.split()):
+            continue
+        out = []
+        for m in re.finditer(r'Option\s+([A-Z])\s*\n\s*([^\n]+?)\s*\n\s*questions?\s+([\d ,and]+)', t):
+            qs = [int(x) for x in re.findall(r'\d+', m.group(3))]
+            if qs and not any(o['letter'] == m.group(1) for o in out):
+                out.append({'letter': m.group(1), 'name': ' '.join(m.group(2).split()), 'questions': qs})
+        return out
+    return []
 
 
 SECTION_HEAD = re.compile(r'^(?:Section\s+([AB])|([AB]))$')
