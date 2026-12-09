@@ -24,20 +24,6 @@
  "marks": 10,
  "figures": [
   {
-   "id": "9702_2025MJ_42_q08_grid1",
-   "caption": null,
-   "page": 18,
-   "bbox": [
-    70.3,
-    85.8,
-    544.7,
-    478.1
-   ],
-   "alt": "",
-   "kind": "graph_grid",
-   "part": ""
-  },
-  {
    "caption": "Fig. 8.1",
    "page": 18,
    "bbox": [
@@ -539,14 +525,19 @@
    "caption": "Fig. 8.1"
   },
   {
-   "type": "figure",
-   "id": "9702_2025MJ_42_q08_grid1",
-   "caption": null
+   "type": "text",
+   "html": "The input voltage V<sub>IN</sub> is sinusoidal. The rectified output voltage V<sub>OUT</sub> is applied across resistor R. The variation of V<sub>IN</sub> with time t has amplitude V<sub>0</sub> and period T, as shown in Fig. 8.2.",
+   "text": "The input voltage VIN is sinusoidal. The rectified output voltage VOUT is applied across resistor R. The variation of VIN with time t has amplitude V0 and period T, as shown in Fig. 8.2."
   },
   {
    "type": "figure",
    "id": "9702_2025MJ_42_q08_fig8-2",
    "caption": "Fig. 8.2"
+  },
+  {
+   "type": "text",
+   "html": "The root-mean-square (r.m.s.) value of V<sub>IN</sub> is 6.0 V.",
+   "text": "The root-mean-square (r.m.s.) value of VIN is 6.0 V."
   }
  ]
 }
