@@ -6,20 +6,6 @@
  "marks": 11,
  "figures": [
   {
-   "id": "9702_2024ON_41_q04b_grid1",
-   "caption": null,
-   "page": 10,
-   "bbox": [
-    90.2,
-    211.6,
-    547.7,
-    738.1
-   ],
-   "alt": "",
-   "kind": "graph_grid",
-   "part": "(b)"
-  },
-  {
    "caption": "Fig. 4.1",
    "page": 10,
    "bbox": [
@@ -44,20 +30,6 @@
    "id": "9702_2024ON_41_q04b_fig4-2",
    "part": "(b)",
    "alt": ""
-  },
-  {
-   "id": "9702_2024ON_41_q04biv_grid2",
-   "caption": null,
-   "page": 11,
-   "bbox": [
-    99.2,
-    426.8,
-    547.7,
-    776.3
-   ],
-   "alt": "",
-   "kind": "graph_grid",
-   "part": "(b)(iv)"
   },
   {
    "caption": "Fig. 4.3",
@@ -410,14 +382,13 @@
        "caption": "Fig. 4.3"
       },
       {
-       "type": "figure",
-       "id": "9702_2024ON_41_q04biv_grid2",
-       "caption": null
-      },
-      {
        "type": "answer",
        "kind": "space",
        "height_pt": 45.7
+      },
+      {
+       "type": "marks",
+       "value": 4
       }
      ]
     }
@@ -435,9 +406,14 @@
      "caption": "Fig. 4.1"
     },
     {
-     "type": "figure",
-     "id": "9702_2024ON_41_q04b_grid1",
-     "caption": null
+     "type": "text",
+     "html": "The block is pulled down and released at time t = 0. It then oscillates vertically with simple harmonic motion.",
+     "text": "The block is pulled down and released at time t = 0. It then oscillates vertically with simple harmonic motion."
+    },
+    {
+     "type": "text",
+     "html": "Fig. 4.2 shows the variation of the velocity v of the block with height h of the <b>base</b> of the block above the floor.",
+     "text": "Fig. 4.2 shows the variation of the velocity v of the block with height h of the base of the block above the floor."
     },
     {
      "type": "figure",
