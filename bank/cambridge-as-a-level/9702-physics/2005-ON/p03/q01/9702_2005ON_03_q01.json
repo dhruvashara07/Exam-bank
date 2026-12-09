@@ -65,10 +65,8 @@
   }
  ],
  "review": {
-  "reasons": [
-   "no mark scheme for 1(b)(ii), 1(b)(iii), 1(c), 1(d), 1(e), 1(f)"
-  ],
-  "status": "flagged"
+  "reasons": [],
+  "status": "auto"
  },
  "parts": [
   {
@@ -258,6 +256,26 @@
      "text": "Determine the percentage uncertainty in the value of d.\npercentage uncertainty in d = ...................................",
      "marks": 2,
      "path": "1(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(ii)",
+       "text": "Part (b) (ii) Absolute uncertainty = 1 mm (1 mark).\nPercentage uncertainty in first value of d (i.e. ratio correct) (1 mark).",
+       "codes": [
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 2,
+         "bbox": [
+          36.0,
+          86.0,
+          559.0,
+          121.4
+         ]
+        }
+       ]
+      }
+     ],
      "content": [
       {
        "type": "text",
@@ -295,6 +313,26 @@
      "text": "Explain how you ensured that the rule was horizontal when the measurements\nwere taken.\n..................................................................................................................................\n..................................................................................................................................\n..................................................................................................................................\n..................................................................................................................................",
      "marks": 2,
      "path": "1(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(iii)",
+       "text": "(iii)Measure each end of rule to see if distance above bench is the same (1 mark)\nO\nUse of set square to ensure that half-metre rule is 90 to bench (1 mark)",
+       "codes": [
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 2,
+         "bbox": [
+          36.0,
+          127.5,
+          559.0,
+          162.8
+         ]
+        }
+       ]
+      }
+     ],
      "content": [
       {
        "type": "text",
@@ -335,6 +373,29 @@
    "text": "Slide the suspended mass to a new position on the rule and repeat (b)(i)until you\nhave six sets of readings for d and F. You should ensure when you are taking readings\nthat the rule is horizontal and that the newton-meter does not go off scale.\nInclude all six sets of values of d and F in your table of results.",
    "marks": 9,
    "path": "1(c)",
+   "mark_scheme": [
+    {
+     "label": "1(c)",
+     "text": "Readings\nPart (c)\n6 sets of readings scores 1 mark.\nRepeated readings scores 1 mark.\nReasonable interval between values of d (> 5 cm) scores 1 mark.\nHelp given by Supervisor, then -1. Excessive help then -2.\nQuality of results\nJudge by scatter of points about the line of best fit.\n6 trend points with little scatter scores 2 marks.\n6 trend points with ‘a fair amount of scatter’ scores 1 mark.\n5 trend points with little scatter scores 1 mark.\n4 trend points (or less) scores zero.\nConsiderable scatter scores zero.\nColumn headings\nApply to F and d. One mark each.\nThe headings must contain a quantity and a unit.\nConsistency\nApply to F and d only. One mark each.\nValues of d must be given to the nearest millimetre.",
+     "codes": [
+      "[3]",
+      "[2]",
+      "[2]",
+      "[2]"
+     ],
+     "segments": [
+      {
+       "page": 2,
+       "bbox": [
+        36.0,
+        183.1,
+        559.0,
+        480.2
+       ]
+      }
+     ]
+    }
+   ],
    "content": [
     {
      "type": "text",
@@ -372,6 +433,28 @@
    "text": "Plot a graph of F(y-axis) against d(x-axis) and draw the best straight line through the\npoints.",
    "marks": 3,
    "path": "1(d)",
+   "mark_scheme": [
+    {
+     "label": "1(d)",
+     "text": "Axes\nPart (d)\nScales must be such that the plotted points occupy at least half the graph\ngrid in both the x and y directions.\nScales must be labelled. Do not allow awkward scales.\nPlotting of points\nCheck a suspect plot. Circle and tick if correct.\nIf incorrect, show correct position with arrow, and -1.\nWork to half a small square.\nLine of best fit\nThere must be a reasonable balance of points about the line of best fit.",
+     "codes": [
+      "[1]",
+      "[1]",
+      "[1]"
+     ],
+     "segments": [
+      {
+       "page": 2,
+       "bbox": [
+        36.0,
+        500.4,
+        559.0,
+        673.3
+       ]
+      }
+     ]
+    }
+   ],
    "content": [
     {
      "type": "text",
@@ -421,6 +504,27 @@
    "text": "Determine values for the gradient and y-intercept of the line.\ngradient = ......................................................\ny-intercept = ......................................................",
    "marks": 3,
    "path": "1(e)",
+   "mark_scheme": [
+    {
+     "label": "1(e)",
+     "text": "Part (e)\nDetermination of gradient\n∆ used must be greater than half the length of the drawn line;\nread-offs correct; ratio correct (one mark).\nGradient given as negative (one mark).\ny-intercept\nThe value may be read directly or calculated using y = mx + c and a\npoint on the line.",
+     "codes": [
+      "[2]",
+      "[1]"
+     ],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        76.9,
+        559.0,
+        195.9
+       ]
+      }
+     ]
+    }
+   ],
    "content": [
     {
      "type": "text",
@@ -468,6 +572,31 @@
    "text": "The equation that relates F and d is\n–Wd\nmg\nF =–––––+–––––+ W\nL\n2\nwhere Wis the weight of the suspended mass, mis the mass of the rule, L= 0.980 m,\nand g = 9.81 m s–2.\nUse your answers from (e) to determine values for W and m. Include appropriate units.\nW = ...................................\nm = ...................................",
    "marks": 6,
    "path": "1(f)",
+   "mark_scheme": [
+    {
+     "label": "1(f)",
+     "text": "Gradient equated with –W/L\nPart (f)\nValue of W\nSignificant figures in W\nAccept 2 or 3 sf only.\nmg\nIntercept equated with\n+W\n2\nValue of m\nUnits of m and W both correct\n25 marks in total.",
+     "codes": [
+      "[1]",
+      "[1]",
+      "[1]",
+      "[1]",
+      "[1]",
+      "[1]"
+     ],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        216.2,
+        559.0,
+        445.7
+       ]
+      }
+     ]
+    }
+   ],
    "content": [
     {
      "type": "text",
