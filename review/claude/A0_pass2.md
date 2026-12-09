@@ -1,0 +1,228 @@
+# A0 pass 2 (diff against pass 1)
+
+Reasons: 1031; verified 736, NOT FIXED 17, NEW 14; changed questions 50 (21 collateral).
+
+Look only at: NOT FIXED, NEW and COLLATERAL changes (each is set to fixed / passed / ask).
+
+## not fixed
+
+- 62f0ebf5ef 9702_2005ON_04_q01 ms_align: 1(b)(i)
+- 2232e08d6c 9702_2005ON_05_q02 ms_sweep: code in answer A1
+- b7014c6d6a 9702_2005ON_05_q02 ms_sweep: code in answer A2
+- d202a07684 9702_2005ON_05_q02 ms_sweep: code in answer A3
+- d4fccc0db1 9702_2005ON_05_q02 ms_sweep: code in answer B1
+- 718c14164e 9702_2005ON_05_q02 ms_sweep: code in answer B2
+- 0f88835d68 9702_2005ON_05_q02 ms_sweep: code in answer B3
+- 5268d39d29 9702_2009ON_21_q05 ms_align: 5(b)(iii)
+- 9c8f1cc48b 9702_2009ON_31_q02 ms_align: 2(a)(i) 2(f)(parent)
+- 8ef1bf604a 9702_2009ON_32_q02 ms_align: 2(g)(parent)
+- 650683e28c 9702_2009ON_41_q03 ms_sweep: code in answer A1
+- 91a60d7e23 9702_2009ON_41_q04 ms_sweep: code in answer A1
+- 7ed8c6d5c7 9702_2009ON_41_q12 ms_sweep: code in answer A1,
+- 1ca7155575 9702_2009ON_42_q08 checks.piece: 8(c) p19: page furniture 'BLANK PAGE' inside
+- 93619a132b 9702_2026MJ_44_q01 ms_sweep: code in answer B1
+- 5a927bf9d4 9702_2026MJ_44_q01 ms_sweep: code in answer B1
+- 11a935e108 9702_2026MJ_44_q01 ms_sweep: code in answer B1
+
+## NEW
+
+- 2f3e3d20b9 9702_2009ON_32_q01 ms_marksum: Marks column adds up to 0, question has 20 (hint: Guidance / max / OR rows give false hits)
+- 291f91f831 9702_2009ON_42_q01 ms_marksum: Marks column adds up to 5, question has 10 (hint: Guidance / max / OR rows give false hits)
+- 5a047df057 9702_2009ON_42_q02 ms_marksum: Marks column adds up to 5, question has 11 (hint: Guidance / max / OR rows give false hits)
+- 5018f00ef0 9702_2009ON_42_q03 ms_marksum: Marks column adds up to 5, question has 7 (hint: Guidance / max / OR rows give false hits)
+- 5c11e3a2fe 9702_2009ON_42_q04 ms_marksum: Marks column adds up to 4, question has 8 (hint: Guidance / max / OR rows give false hits)
+- 15ff2fb52e 9702_2009ON_42_q05 ms_marksum: Marks column adds up to 4, question has 9 (hint: Guidance / max / OR rows give false hits)
+- 6cc10ce5e8 9702_2009ON_42_q06 ms_marksum: Marks column adds up to 7, question has 10 (hint: Guidance / max / OR rows give false hits)
+- d34627d23b 9702_2009ON_42_q07 ms_marksum: Marks column adds up to 6, question has 7 (hint: Guidance / max / OR rows give false hits)
+- c347c867de 9702_2009ON_42_q08 ms_marksum: Marks column adds up to 3, question has 8 (hint: Guidance / max / OR rows give false hits)
+- 25c92301a7 9702_2009ON_42_q10 ms_marksum: Marks column adds up to 8, question has 10 (hint: Guidance / max / OR rows give false hits)
+- 901a85439a 9702_2009ON_42_q11 ms_marksum: Marks column adds up to 7, question has 8 (hint: Guidance / max / OR rows give false hits)
+- bd8008ac5e 9702_2009ON_33_q02 ms_align: 2(i)
+- fefccc832b 9702_2009ON_34_q02 ms_align: 2(h)(parent)
+- 8d832431a4 9702_2026MJ_34_q01 ms_align: 1(a)(i) 1(a)(ii)
+
+## Changed questions
+
+- 9702_2005ON_03_q01 [q] COLLATERAL
+- 9702_2005ON_05_q01 [q] COLLATERAL
+- 9702_2005ON_05_q02 [q+ms] expected
+- 9702_2005ON_06_q01 [q] COLLATERAL
+- 9702_2005ON_06_q02 [q] COLLATERAL
+- 9702_2005ON_06_q03 [q] COLLATERAL
+- 9702_2005ON_06_q04 [q] COLLATERAL
+- 9702_2005ON_06_q05 [q] COLLATERAL
+- 9702_2005ON_06_q06 [q] COLLATERAL
+- 9702_2005ON_06_q07 [q] COLLATERAL
+- 9702_2005ON_06_q08 [q] COLLATERAL
+- 9702_2005ON_06_q09 [q] COLLATERAL
+- 9702_2005ON_06_q10 [q] COLLATERAL
+- 9702_2005ON_06_q11 [q] COLLATERAL
+- 9702_2005ON_06_q12 [q] COLLATERAL
+- 9702_2005ON_06_q13 [q] COLLATERAL
+- 9702_2005ON_06_q14 [q] COLLATERAL
+- 9702_2005ON_06_q15 [q] COLLATERAL
+- 9702_2009ON_31_q01 [q+ms] expected
+- 9702_2009ON_31_q02 [q+ms] expected
+- 9702_2009ON_32_q01 [q+ms] expected
+- 9702_2009ON_32_q02 [q+ms] expected
+- 9702_2009ON_33_q01 [q+ms] expected
+- 9702_2009ON_33_q02 [q+ms] COLLATERAL
+- 9702_2009ON_34_q01 [q+ms] expected
+- 9702_2009ON_34_q02 [q+ms] COLLATERAL
+- 9702_2009ON_41_q08 [q] COLLATERAL
+- 9702_2009ON_42_q01 [q+ms] expected
+- 9702_2009ON_42_q02 [q+ms] expected
+- 9702_2009ON_42_q03 [q+ms] expected
+- 9702_2009ON_42_q04 [q+ms] expected
+- 9702_2009ON_42_q05 [q+ms] expected
+- 9702_2009ON_42_q06 [q+ms] expected
+- 9702_2009ON_42_q07 [q+ms] expected
+- 9702_2009ON_42_q08 [q+ms] expected
+- 9702_2009ON_42_q09 [q+ms] expected
+- 9702_2009ON_42_q10 [q+ms] expected
+- 9702_2009ON_42_q11 [q+ms] expected
+- 9702_2009ON_42_q12 [q+ms] expected
+- 9702_2019MJ_31_q01 [q] expected
+- 9702_2019MJ_32_q01 [q] expected
+- 9702_2019MJ_33_q01 [q] expected
+- 9702_2019MJ_34_q01 [q] expected
+- 9702_2019MJ_35_q01 [q] expected
+- 9702_2026MJ_31_q01 [q] expected
+- 9702_2026MJ_32_q01 [q] COLLATERAL
+- 9702_2026MJ_33_q01 [q] expected
+- 9702_2026MJ_34_q01 [q] expected
+- 9702_2026MJ_35_q01 [q] expected
+- 9702_2026MJ_37_q01 [q] expected
+
+## gone (passed)
+
+- 9702_2005ON_02_q01 ms_marksum: Marks column adds up to 0, question has 5 (hint: Guidance / max / OR rows give false hits)
+- 9702_2005ON_02_q02 ms_marksum: Marks column adds up to 0, question has 4 (hint: Guidance / max / OR rows give false hits)
+- 9702_2005ON_02_q03 ms_marksum: Marks column adds up to 0, question has 7 (hint: Guidance / max / OR rows give false hits)
+- 9702_2005ON_02_q04 ms_marksum: Marks column adds up to 0, question has 10 (hint: Guidance / max / OR rows give false hits)
+- 9702_2005ON_02_q05 ms_marksum: Marks column adds up to 0, question has 10 (hint: Guidance / max / OR rows give false hits)
+- 9702_2005ON_02_q06 ms_marksum: Marks column adds up to 0, question has 7 (hint: Guidance / max / OR rows give false hits)
+- 9702_2005ON_02_q07 ms_marksum: Marks column adds up to 0, question has 9 (hint: Guidance / max / OR rows give false hits)
+- 9702_2005ON_02_q08 ms_marksum: Marks column adds up to 0, question has 8 (hint: Guidance / max / OR rows give false hits)
+- 9702_2005ON_04_q01 ms_marksum: Marks column adds up to 0, question has 8 (hint: Guidance / max / OR rows give false hits)
+- 9702_2005ON_04_q02 ms_marksum: Marks column adds up to 0, question has 7 (hint: Guidance / max / OR rows give false hits)
+- 9702_2005ON_04_q03 ms_marksum: Marks column adds up to 0, question has 7 (hint: Guidance / max / OR rows give false hits)
+- 9702_2005ON_04_q04 ms_marksum: Marks column adds up to 0, question has 9 (hint: Guidance / max / OR rows give false hits)
+- 9702_2005ON_04_q05 ms_marksum: Marks column adds up to 0, question has 9 (hint: Guidance / max / OR rows give false hits)
+- 9702_2005ON_04_q06 ms_marksum: Marks column adds up to 0, question has 10 (hint: Guidance / max / OR rows give false hits)
+- 9702_2005ON_04_q07 ms_marksum: Marks column adds up to 0, question has 10 (hint: Guidance / max / OR rows give false hits)
+- 9702_2005ON_05_q02 ms_marksum: Marks column adds up to 10, question has 9 (hint: Guidance / max / OR rows give false hits)
+- 9702_2005ON_06_q01 ms_marksum: Marks column adds up to 0, question has 6 (hint: Guidance / max / OR rows give false hits)
+- 9702_2005ON_06_q02 ms_marksum: Marks column adds up to 0, question has 8 (hint: Guidance / max / OR rows give false hits)
+- 9702_2005ON_06_q03 ms_marksum: Marks column adds up to 0, question has 6 (hint: Guidance / max / OR rows give false hits)
+- 9702_2005ON_06_q04 ms_marksum: Marks column adds up to 0, question has 6 (hint: Guidance / max / OR rows give false hits)
+- 9702_2005ON_06_q05 ms_marksum: Marks column adds up to 0, question has 10 (hint: Guidance / max / OR rows give false hits)
+- 9702_2005ON_06_q06 ms_marksum: Marks column adds up to 0, question has 4 (hint: Guidance / max / OR rows give false hits)
+- 9702_2005ON_06_q07 ms_marksum: Marks column adds up to 0, question has 8 (hint: Guidance / max / OR rows give false hits)
+- 9702_2005ON_06_q08 ms_marksum: Marks column adds up to 0, question has 4 (hint: Guidance / max / OR rows give false hits)
+- 9702_2005ON_06_q09 ms_marksum: Marks column adds up to 0, question has 8 (hint: Guidance / max / OR rows give false hits)
+- 9702_2005ON_06_q10 ms_marksum: Marks column adds up to 0, question has 7 (hint: Guidance / max / OR rows give false hits)
+- 9702_2005ON_06_q11 ms_marksum: Marks column adds up to 0, question has 6 (hint: Guidance / max / OR rows give false hits)
+- 9702_2005ON_06_q12 ms_marksum: Marks column adds up to 0, question has 7 (hint: Guidance / max / OR rows give false hits)
+- 9702_2005ON_06_q13 ms_marksum: Marks column adds up to 0, question has 7 (hint: Guidance / max / OR rows give false hits)
+- 9702_2005ON_06_q14 ms_marksum: Marks column adds up to 0, question has 8 (hint: Guidance / max / OR rows give false hits)
+- 9702_2005ON_06_q15 ms_marksum: Marks column adds up to 0, question has 5 (hint: Guidance / max / OR rows give false hits)
+- 9702_2009ON_22_q02 ms_marksum: Marks column adds up to 0, question has 8 (hint: Guidance / max / OR rows give false hits)
+- 9702_2009ON_32_q02 ms_marksum: Marks column adds up to 20, question has 0 (hint: Guidance / max / OR rows give false hits)
+- 9702_2009ON_34_q01 ms_marksum: Marks column adds up to 20, question has 0 (hint: Guidance / max / OR rows give false hits)
+- 9702_2009ON_41_q07 ms_marksum: Marks column adds up to 0, question has 7 (hint: Guidance / max / OR rows give false hits)
+- 9702_2009ON_41_q11 ms_marksum: Marks column adds up to 0, question has 6 (hint: Guidance / max / OR rows give false hits)
+- 9702_2009ON_42_q01 ms_sweep: no table (scan?)
+- 9702_2009ON_42_q02 ms_sweep: no table (scan?)
+- 9702_2009ON_42_q03 ms_sweep: no table (scan?)
+- 9702_2009ON_42_q04 ms_sweep: no table (scan?)
+- 9702_2009ON_42_q05 ms_sweep: no table (scan?)
+- 9702_2009ON_42_q06 ms_sweep: no table (scan?)
+- 9702_2009ON_42_q07 ms_sweep: no table (scan?)
+- 9702_2009ON_42_q08 ms_sweep: no table (scan?)
+- 9702_2009ON_42_q10 ms_sweep: no table (scan?)
+- 9702_2009ON_42_q11 ms_sweep: no table (scan?)
+- 9702_2009ON_42_q12 ms_sweep: no table (scan?)
+- 9702_2019MJ_21_q01 ms_marksum: Marks column adds up to 0, question has 6 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_21_q02 ms_marksum: Marks column adds up to 0, question has 9 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_21_q03 ms_marksum: Marks column adds up to 0, question has 7 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_21_q04 ms_marksum: Marks column adds up to 0, question has 14 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_21_q05 ms_marksum: Marks column adds up to 0, question has 9 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_21_q06 ms_marksum: Marks column adds up to 0, question has 10 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_21_q07 ms_marksum: Marks column adds up to 0, question has 5 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_22_q01 ms_marksum: Marks column adds up to 0, question has 4 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_22_q02 ms_marksum: Marks column adds up to 0, question has 14 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_22_q04 ms_marksum: Marks column adds up to 0, question has 11 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_22_q05 ms_marksum: Marks column adds up to 0, question has 13 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_22_q06 ms_marksum: Marks column adds up to 0, question has 8 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_23_q01 ms_marksum: Marks column adds up to 0, question has 6 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_23_q02 ms_marksum: Marks column adds up to 0, question has 11 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_23_q03 ms_marksum: Marks column adds up to 0, question has 7 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_23_q04 ms_marksum: Marks column adds up to 0, question has 13 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_23_q05 ms_marksum: Marks column adds up to 0, question has 9 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_23_q06 ms_marksum: Marks column adds up to 0, question has 10 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_23_q07 ms_marksum: Marks column adds up to 0, question has 4 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_41_q02 ms_marksum: Marks column adds up to 0, question has 10 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_41_q03 ms_marksum: Marks column adds up to 0, question has 10 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_41_q04 ms_marksum: Marks column adds up to 0, question has 10 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_41_q05 ms_marksum: Marks column adds up to 0, question has 8 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_41_q06 ms_marksum: Marks column adds up to 0, question has 7 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_41_q08 ms_marksum: Marks column adds up to 0, question has 10 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_41_q09 ms_marksum: Marks column adds up to 0, question has 5 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_41_q10 ms_marksum: Marks column adds up to 0, question has 4 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_41_q11 ms_marksum: Marks column adds up to 0, question has 11 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_41_q12 ms_marksum: Marks column adds up to 0, question has 9 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_42_q01 ms_marksum: Marks column adds up to 0, question has 7 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_42_q02 ms_marksum: Marks column adds up to 0, question has 11 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_42_q03 ms_marksum: Marks column adds up to 0, question has 10 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_42_q04 ms_marksum: Marks column adds up to 0, question has 7 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_42_q05 ms_marksum: Marks column adds up to 0, question has 8 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_42_q06 ms_marksum: Marks column adds up to 0, question has 9 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_42_q07 ms_marksum: Marks column adds up to 0, question has 10 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_42_q08 ms_marksum: Marks column adds up to 0, question has 6 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_42_q09 ms_marksum: Marks column adds up to 0, question has 6 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_42_q10 ms_marksum: Marks column adds up to 0, question has 8 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_42_q11 ms_marksum: Marks column adds up to 0, question has 8 (hint: Guidance / max / OR rows give false hits)
+- 9702_2019MJ_42_q12 ms_marksum: Marks column adds up to 0, question has 10 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_22_q01 ms_marksum: Marks column adds up to 0, question has 11 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_22_q02 ms_marksum: Marks column adds up to 0, question has 8 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_22_q03 ms_marksum: Marks column adds up to 0, question has 10 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_22_q04 ms_marksum: Marks column adds up to 0, question has 10 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_22_q06 ms_marksum: Marks column adds up to 0, question has 9 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_23_q01 ms_marksum: Marks column adds up to 0, question has 13 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_23_q02 ms_marksum: Marks column adds up to 0, question has 12 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_23_q03 ms_marksum: Marks column adds up to 0, question has 14 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_23_q04 ms_marksum: Marks column adds up to 0, question has 11 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_24_q01 ms_marksum: Marks column adds up to 0, question has 10 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_24_q02 ms_marksum: Marks column adds up to 0, question has 10 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_24_q03 ms_marksum: Marks column adds up to 0, question has 8 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_24_q04 ms_marksum: Marks column adds up to 0, question has 7 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_24_q06 ms_marksum: Marks column adds up to 0, question has 7 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_24_q07 ms_marksum: Marks column adds up to 0, question has 8 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_41_q01 ms_marksum: Marks column adds up to 0, question has 10 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_41_q02 ms_marksum: Marks column adds up to 0, question has 13 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_41_q03 ms_marksum: Marks column adds up to 0, question has 10 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_41_q04 ms_marksum: Marks column adds up to 0, question has 9 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_41_q05 ms_marksum: Marks column adds up to 0, question has 8 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_41_q06 ms_marksum: Marks column adds up to 0, question has 12 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_41_q07 ms_marksum: Marks column adds up to 0, question has 8 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_41_q08 ms_marksum: Marks column adds up to 0, question has 13 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_41_q10 ms_marksum: Marks column adds up to 0, question has 8 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_42_q01 ms_marksum: Marks column adds up to 0, question has 10 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_42_q02 ms_marksum: Marks column adds up to 0, question has 9 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_42_q03 ms_marksum: Marks column adds up to 0, question has 14 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_42_q04 ms_marksum: Marks column adds up to 0, question has 10 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_42_q05 ms_marksum: Marks column adds up to 0, question has 8 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_42_q06 ms_marksum: Marks column adds up to 0, question has 13 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_42_q07 ms_marksum: Marks column adds up to 0, question has 8 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_42_q08 ms_marksum: Marks column adds up to 0, question has 7 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_42_q09 ms_marksum: Marks column adds up to 0, question has 10 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_42_q10 ms_marksum: Marks column adds up to 0, question has 11 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_44_q03 ms_marksum: Marks column adds up to 0, question has 9 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_44_q04 ms_marksum: Marks column adds up to 0, question has 13 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_44_q05 ms_marksum: Marks column adds up to 0, question has 9 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_44_q06 ms_marksum: Marks column adds up to 0, question has 9 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_44_q07 ms_marksum: Marks column adds up to 0, question has 14 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_44_q09 ms_marksum: Marks column adds up to 0, question has 8 (hint: Guidance / max / OR rows give false hits)
+- 9702_2026MJ_44_q10 ms_marksum: Marks column adds up to 0, question has 7 (hint: Guidance / max / OR rows give false hits)
+
