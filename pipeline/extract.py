@@ -1929,8 +1929,11 @@ def extract(pdf_path, syllabus, year, session, pv):
             if dense_(hx_) and dense_(vx_) and gb_.width > 120 and gb_.height > 120 and not any(
                     f_.get('page') == s['page'] and (fitz.Rect(f_['bbox']) & gb_).get_area() >
                     0.5 * min(gb_.get_area(), fitz.Rect(f_['bbox']).get_area()) for f_ in found) \
-                    and not any(re.match(r'Fig(?:ure|\.)\s*\d', l_['text'].strip()) and 0 <= l_['y0'] - gb_.y1 <= 45
-                                and l_['x0'] < gb_.x1 and l_['x1'] > gb_.x0 for l_ in lines if l_.get('page', s['page']) == s['page']):
+                    and not any(re.fullmatch(r'Fig(?:ure|\.)\s*\d{1,2}\.\d{1,2}(?:\s*\(.{0,20}\))?', ''.join(sp_['text'] for sp_ in l_['spans']).strip())
+                                and l_['dir'][0] > 0.9 and gb_.y0 <= l_['bbox'][1] <= gb_.y1 + 45   # (a rotated graph's turned
+                                and gb_.x0 <= (l_['bbox'][0] + l_['bbox'][2]) / 2 <= gb_.x1      # caption: the grid IS its picture)
+                                for b_ in pg_.get_text('dict')['blocks'] for l_ in b_.get('lines', [])):
+                # (a 'Fig. n.m' / 'Figure n.m' caption under or between the grids: printed graphs, read from the page itself)
                 # (A1 482) a printed graph with its own caption ('Fig. 4.2') is that figure, not a grid to plot on
                 for _k in range(3):                            # the frame, axes and tick marks touching the grid, then the
                     for d_ in pg_.get_drawings():              # scale numbers / axis labels beside it (short words)
