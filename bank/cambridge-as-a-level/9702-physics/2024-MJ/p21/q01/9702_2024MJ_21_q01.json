@@ -1,0 +1,347 @@
+{
+ "id": "9702_2024MJ_21_q01",
+ "number": 1,
+ "segments": [
+  {
+   "page": 4,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    171.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 5.0,
+    "height_pt": 114.0
+   }
+  }
+ ],
+ "text": "1\nThe drag force FD acting on an object falling through air is given by\nFD = 1\n2CρAv 2\nwhere A is the cross-sectional area of the object,\nv is the velocity of the object in the air,\nρ is the density of the air and\nC is a constant called the drag coefficient.",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 1.1",
+   "page": 4,
+   "bbox": [
+    136.0,
+    376.0,
+    451.0,
+    483.0
+   ],
+   "id": "9702_2024MJ_21_q01b_fig1-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      174.0,
+      570.0,
+      340.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 127.8,
+      "height_pt": 166.0
+     }
+    }
+   ],
+   "text": "Use SI base units to show that the drag coefficient has no units.\n[3]",
+   "marks": 3,
+   "path": "1(a)",
+   "mark_scheme": [
+    {
+     "label": "1(a)",
+     "text": "units of FD: kg m s\n–2\nunits of ρ kg m\n–3\nand\nunits of A: m\n2\nand\n2 –2\nunits of v: m s\nor units of v : m s\n−1\n2\nkg m s\n–2\n= C kg m s\n–2\nand comment ‘(so) C has no units’ / unit terms cancelled\nor\n−2\n–3\n2\nC = kg m s\n/ (kg m m m s ) and comment ‘(so) C has no units’ / unit terms cancelled\n2 –2",
+     "codes": [
+      "M1",
+      "M1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        224.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Use SI base units to show that the drag coefficient has no units.",
+     "text": "Use SI base units to show that the drag coefficient has no units."
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 127.8
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      343.0,
+      570.0,
+      550.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 42.0,
+      "height_pt": 207.0
+     }
+    }
+   ],
+   "text": "Fig. 1.1 shows a sphere falling at terminal velocity in air.\nsphere\nterminal\nvelocity\nAssume that the upthrust on the sphere is negligible.\nOn Fig. 1.1, draw and label arrows to show the directions of the two forces acting on the\nsphere.\n[2]",
+   "marks": 2,
+   "path": "1(b)",
+   "mark_scheme": [
+    {
+     "label": "1(b)",
+     "text": "one arrow vertically downward labelled weight to within 10°of the vertical\none arrow vertically upwards labelled drag / drag force / FD / air resistance / viscous force to within 10° of the vertical",
+     "codes": [
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        58.0,
+        226.7,
+        784.0,
+        274.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Fig. 1.1 shows a sphere falling at terminal velocity in air.",
+     "text": "Fig. 1.1 shows a sphere falling at terminal velocity in air."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2024MJ_21_q01b_fig1-1",
+     "caption": "Fig. 1.1"
+    },
+    {
+     "type": "text",
+     "html": "Assume that the upthrust on the sphere is negligible. On Fig. 1.1, draw and label arrows to show the directions of the <b>two</b> forces acting on the sphere.",
+     "text": "Assume that the upthrust on the sphere is negligible. On Fig. 1.1, draw and label arrows to show the directions of the two forces acting on the sphere."
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 42.0
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      552.8,
+      570.0,
+      720.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "FD =  …… N [2]",
+      "working_gap_pt": 99.4,
+      "height_pt": 167.2
+     }
+    }
+   ],
+   "text": "The mass of the sphere is 49 g.\nCalculate the drag force FD acting on the sphere.\nFD =  ...................................................... N [2]",
+   "marks": 2,
+   "path": "1(c)",
+   "mark_scheme": [
+    {
+     "label": "1(c)",
+     "text": "(at terminal velocity) FD = mg\n= 0.049 × 9.81\nF\nD\n= 0.48 N",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        58.0,
+        275.6,
+        784.0,
+        348.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The mass of the sphere is 49 g. Calculate the drag force <i>F</i><sub>D</sub> acting on the sphere.",
+     "text": "The mass of the sphere is 49 g. Calculate the drag force FD acting on the sphere."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "FD =",
+     "unit": "N"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      57.4,
+      570.0,
+      332.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "C =  …… [3]",
+      "working_gap_pt": 158.5,
+      "height_pt": 274.6
+     }
+    }
+   ],
+   "text": "The sphere is falling in air at a terminal velocity of 25 in SI base units.\nThe density of the air is 1.2 in SI base units.\nThe diameter of the sphere is 0.060 in SI base units.\nUse your answer in (c) to calculate the drag coefficient C for the sphere.\nC =  ......................................................... [3]\n[Total: 10]",
+   "marks": 3,
+   "path": "1(d)",
+   "mark_scheme": [
+    {
+     "label": "1(d)",
+     "text": "area = π × (0.060 / 2)\n2\n0.48 = ½ × C × 1.2 × π × (0.060 / 2) × 25\n2\n2\nC = 0.45",
+     "codes": [
+      "C1",
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        58.0,
+        350.6,
+        784.0,
+        423.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The sphere is falling in air at a terminal velocity of 25 in SI base units. The density of the air is 1.2 in SI base units. The diameter of the sphere is 0.060 in SI base units. Use your answer in <b>(c)</b> to calculate the drag coefficient <i>C</i> for the sphere.",
+     "text": "The sphere is falling in air at a terminal velocity of 25 in SI base units. The density of the air is 1.2 in SI base units. The diameter of the sphere is 0.060 in SI base units. Use your answer in (c) to calculate the drag coefficient C for the sphere."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "C ="
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2024,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 1,
+ "paper_code": "9702/21",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "The drag force <i>F</i><sub>D</sub> acting on an object falling through air is given by",
+   "text": "The drag force FD acting on an object falling through air is given by"
+  },
+  {
+   "type": "text",
+   "html": "<i>F</i><sub>D</sub> = \\(\\frac{1}{2}\\) <i>C</i>ρ<i>Av </i><sup>2</sup>",
+   "text": "FD = (1)/(2) CρAv 2"
+  },
+  {
+   "type": "text",
+   "html": "where <i>A</i> is the cross-sectional area of the object,",
+   "text": "where A is the cross-sectional area of the object,"
+  },
+  {
+   "type": "text",
+   "html": "<i>v</i> is the velocity of the object in the air, ρ is the density of the air and <i>C</i> is a constant called the drag coefficient.",
+   "text": "v is the velocity of the object in the air, ρ is the density of the air and C is a constant called the drag coefficient."
+  }
+ ]
+}

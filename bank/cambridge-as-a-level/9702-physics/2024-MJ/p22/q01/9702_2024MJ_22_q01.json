@@ -1,0 +1,428 @@
+{
+ "id": "9702_2024MJ_22_q01",
+ "number": 1,
+ "segments": [],
+ "text": "",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 1.1 (not to scale)",
+   "page": 4,
+   "bbox": [
+    162.5,
+    174.5,
+    432.5,
+    379.0
+   ],
+   "id": "9702_2024MJ_22_q01b_fig1-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      70.1,
+      570.0,
+      142.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 15.0,
+      "height_pt": 72.4
+     }
+    }
+   ],
+   "text": "1\n(a) The list below shows some SI quantities.\nUnderline the quantity that is not an SI base quantity.\ncharge              current              length              time\n[1]",
+   "marks": 1,
+   "path": "1(a)",
+   "mark_scheme": [
+    {
+     "label": "1(a)",
+     "text": "charge underlined (and no others)",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        98.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> The list below shows some SI quantities.",
+     "text": "The list below shows some SI quantities."
+    },
+    {
+     "type": "text",
+     "html": "Underline the quantity that is <b>not</b> an SI base quantity.",
+     "text": "Underline the quantity that is not an SI base quantity."
+    },
+    {
+     "type": "text",
+     "html": "charge current length time",
+     "text": "charge current length time"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      148.2,
+      570.0,
+      407.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 82.5,
+      "height_pt": 258.8
+     }
+    }
+   ],
+   "text": "A square solar panel with sides of length 1300 mm is shown in Fig. 1.1.\nincident light\nsolar panel\n1300mm\n1300mm\nLight is incident normally on the solar panel.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        30.0,
+        412.5,
+        570.0,
+        589.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "intensity =  …… W m–2 [3]",
+        "working_gap_pt": 117.3,
+        "height_pt": 176.5
+       }
+      }
+     ],
+     "text": "The power of the light incident on the solar panel is 750 W.\nCalculate the intensity of the light.\nintensity =  .............................................. W m–2 [3]",
+     "marks": 3,
+     "path": "1(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(i)",
+       "text": "I = P / A\n= 750 / (1300 × 10 )\n–3 2\n= 440 W m\n–2",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          58.0,
+          101.0,
+          784.0,
+          173.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The power of the light incident on the solar panel is 750 W.",
+       "text": "The power of the light incident on the solar panel is 750 W."
+      },
+      {
+       "type": "text",
+       "html": "Calculate the intensity of the light.",
+       "text": "Calculate the intensity of the light."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "intensity =",
+       "unit": "W m–2"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        30.0,
+        594.5,
+        570.0,
+        784.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "percentage uncertainty =  …… % [2]",
+        "working_gap_pt": 119.0,
+        "height_pt": 189.5
+       }
+      }
+     ],
+     "text": "The percentage uncertainty in the incident power is ± 3%.\nThe uncertainty in the length of each side is ± 5 mm.\nCalculate the percentage uncertainty in the intensity of the light.\npercentage uncertainty =  ..................................................... % [2]",
+     "marks": 2,
+     "path": "1(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(ii)",
+       "text": "percentage uncertainty = 3 + 2 × (5 / 1300) × 100\n= 3 + 2 × 0.38\n= (±) 4%",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          58.0,
+          176.0,
+          784.0,
+          249.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The percentage uncertainty in the incident power is ± 3%. The uncertainty in the length of each side is ± 5 mm.",
+       "text": "The percentage uncertainty in the incident power is ± 3%. The uncertainty in the length of each side is ± 5 mm."
+      },
+      {
+       "type": "text",
+       "html": "Calculate the percentage uncertainty in the intensity of the light.",
+       "text": "Calculate the percentage uncertainty in the intensity of the light."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "percentage uncertainty =",
+       "unit": "%"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        69.7,
+        570.0,
+        220.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "efficiency =  …… % [1]",
+        "working_gap_pt": 93.0,
+        "height_pt": 150.3
+       }
+      }
+     ],
+     "text": "The useful power output of the solar panel is 160 W.\nCalculate the percentage efficiency of the solar panel.\nefficiency =  ..................................................... % [1]",
+     "marks": 1,
+     "path": "1(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(iii)",
+       "text": "efficiency = useful output power / total input power\n= (160 / 750) × 100\n= 21%",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          58.0,
+          251.8,
+          784.0,
+          325.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The useful power output of the solar panel is 160 W.",
+       "text": "The useful power output of the solar panel is 160 W."
+      },
+      {
+       "type": "text",
+       "html": "Calculate the percentage efficiency of the solar panel.",
+       "text": "Calculate the percentage efficiency of the solar panel."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "efficiency =",
+       "unit": "%"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        225.8,
+        570.0,
+        467.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 5,
+        "answer_line": null,
+        "working_gap_pt": 15.0,
+        "height_pt": 241.2
+       }
+      }
+     ],
+     "text": "Another square solar panel is placed so that light of the same intensity is incident\nnormally on it. The new panel has shorter sides than the original panel. The new panel\nhas the same power output as the original panel.\nState and explain whether the efficiency of the new panel is greater than, less than or the\nsame as the efficiency of the original panel.\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n..................................................................................................................................... [3]\n[Total: 10]",
+     "marks": 3,
+     "path": "1(b)(iv)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(iv)",
+       "text": "area (of the new panel) is less\ninput power (of the new panel) is less (than the input power of the original panel) (as intensity is constant)\n(useful power output is unchanged so) efficiency is greater (than the original panel)",
+       "codes": [
+        "B1",
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          58.0,
+          327.6,
+          784.0,
+          398.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Another square solar panel is placed so that light of the same intensity is incident normally on it. The new panel has shorter sides than the original panel. The new panel has the same power output as the original panel.",
+       "text": "Another square solar panel is placed so that light of the same intensity is incident normally on it. The new panel has shorter sides than the original panel. The new panel has the same power output as the original panel."
+      },
+      {
+       "type": "text",
+       "html": "State and explain whether the efficiency of the new panel is greater than, less than or the same as the efficiency of the original panel.",
+       "text": "State and explain whether the efficiency of the new panel is greater than, less than or the same as the efficiency of the original panel."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 5
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "1(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A square solar panel with sides of length 1300 mm is shown in Fig. 1.1.",
+     "text": "A square solar panel with sides of length 1300 mm is shown in Fig. 1.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2024MJ_22_q01b_fig1-1",
+     "caption": "Fig. 1.1 (not to scale)"
+    },
+    {
+     "type": "text",
+     "html": "Light is incident normally on the solar panel.",
+     "text": "Light is incident normally on the solar panel."
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2024,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 2,
+ "paper_code": "9702/22",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

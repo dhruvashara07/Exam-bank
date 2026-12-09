@@ -1,0 +1,524 @@
+{
+ "id": "9702_2024MJ_23_q05",
+ "number": 5,
+ "segments": [],
+ "text": "",
+ "marks": 11,
+ "figures": [
+  {
+   "caption": "Fig. 5.1",
+   "page": 14,
+   "bbox": [
+    170.5,
+    253.5,
+    425.0,
+    490.0
+   ],
+   "id": "9702_2024MJ_23_q05b_fig5-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        30.0,
+        57.5,
+        570.0,
+        158.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 11.4,
+        "height_pt": 100.5
+       }
+      }
+     ],
+     "text": "5\n(a) (i) State Kirchhoff’s second law.\n...........................................................................................................................................\n...........................................................................................................................................\n..................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "5(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "5(a)(i)",
+       "text": "sum of electromotive force(s) = sum of potential difference(s) around a (closed) loop\nor\nthe (algebraic) sum of the p.d.(s) and e.m.f.(s) is zero around a (closed) loop",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          58.0,
+          76.5,
+          784.0,
+          124.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "<b>) </b> State Kirchhoff’s second law.",
+       "text": "State Kirchhoff’s second law."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        30.0,
+        161.5,
+        570.0,
+        210.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 10.8,
+        "height_pt": 48.5
+       }
+      }
+     ],
+     "text": "State the conservation law that gives rise to Kirchhoff’s second law.\n..................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "5(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "5(a)(ii)",
+       "text": "(law of conservation of) energy",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          58.0,
+          126.3,
+          784.0,
+          148.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State the conservation law that gives rise to Kirchhoff’s second law.",
+       "text": "State the conservation law that gives rise to Kirchhoff’s second law."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "5(a)"
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      213.6,
+      570.0,
+      541.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 47.5,
+      "height_pt": 327.9
+     }
+    }
+   ],
+   "text": "A circuit contains a cell of internal resistance r and two resistors of resistances R1 and R2, as\nshown in Fig. 5.1.\nr\nR1\nI\nR2\nV\nThe potential difference (p.d.) across the two resistors is V.\nThe current in the cell is I.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        57.5,
+        570.0,
+        301.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 168.9,
+        "height_pt": 243.5
+       }
+      }
+     ],
+     "text": "Use Kirchhoff’s laws to show that the total resistance RT of the external circuit is given by\n1\n= 1\n+ 1\nR2.\nRT\nR1\n[2]",
+     "marks": 2,
+     "path": "5(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(i)",
+       "text": "(by Kirchhoff’s first law) I = I + I\n1\n2\nV / RT = V / R1 + V / R2 therefore 1 / RT = 1 / R1 + 1 / R2",
+       "codes": [
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          58.0,
+          150.8,
+          784.0,
+          198.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Use Kirchhoff’s laws to show that the total resistance <i>R</i><sub>T</sub> of the external circuit is given by",
+       "text": "Use Kirchhoff’s laws to show that the total resistance RT of the external circuit is given by"
+      },
+      {
+       "type": "text",
+       "html": "\\(\\frac{1}{R}\\) = \\(\\frac{1}{R}\\) + \\(\\frac{1}{R}\\) . <sub>T</sub>",
+       "text": "(1)/(R) = (1)/(R) + (1)/(R) . T"
+      },
+      {
+       "type": "text",
+       "html": "<sub>1</sub>",
+       "text": "1"
+      },
+      {
+       "type": "text",
+       "html": "<sub>2</sub>",
+       "text": "2"
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 168.9
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        304.5,
+        570.0,
+        563.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "r =  …… Ω [3]",
+        "working_gap_pt": 156.7,
+        "height_pt": 259.0
+       }
+      }
+     ],
+     "text": "The electromotive force (e.m.f.) of the cell is 1.50 V.\nWhen the values of R1 and R2 are 10 Ω and 15 Ω respectively, the p.d. measured by the\nvoltmeter is 1.38 V.\nCalculate the internal resistance r of the cell.\nr =  ..................................................... Ω [3]",
+     "marks": 3,
+     "path": "5(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(ii)",
+       "text": "resistance of parallel combination = (15 × 10) / (15 + 10)\n(= 6.0 Ω)\nr = (E – V) / I\nI= 1.38 / 6.0 = 0.23 A\nr = (1.50 – 1.38) / 0.23\n= 0.52 Ω\nor\n(by potential divider principle) r / R = Ir / V\nT\nr / 6.0 = 0.12 / 1.38\nr = 0.52 Ω\nor\n(by potential divider equation) V = E × R / (R + r)\nT\nT\n1.38 = 1.5 × 6.0 / (6.0 + r)\nr = 0.52 Ω",
+       "codes": [
+        "C1",
+        "C1",
+        "A1",
+        "(C1)",
+        "(A1)",
+        "(C1)",
+        "(A1)"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          58.0,
+          200.4,
+          784.0,
+          526.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The electromotive force (e.m.f.) of the cell is 1.50 V. When the values of <i>R</i><sub>1</sub> and <i>R</i><sub>2</sub> are 10 Ω and 15 Ω respectively, the p.d. measured by the voltmeter is 1.38 V. Calculate the internal resistance <i>r</i> of the cell.",
+       "text": "The electromotive force (e.m.f.) of the cell is 1.50 V. When the values of R1 and R2 are 10 Ω and 15 Ω respectively, the p.d. measured by the voltmeter is 1.38 V. Calculate the internal resistance r of the cell."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "r =",
+       "unit": "Ω"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "5(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A circuit contains a cell of internal resistance <i>r</i> and two resistors of resistances <i>R</i><sub>1</sub> and <i>R</i><sub>2</sub>, as shown in Fig. 5.1.",
+     "text": "A circuit contains a cell of internal resistance r and two resistors of resistances R1 and R2, as shown in Fig. 5.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2024MJ_23_q05b_fig5-1",
+     "caption": "Fig. 5.1"
+    },
+    {
+     "type": "text",
+     "html": "The potential difference (p.d.) across the two resistors is <i>V</i>. The current in the cell is <i>I</i>.",
+     "text": "The potential difference (p.d.) across the two resistors is V. The current in the cell is I."
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      57.5,
+      570.0,
+      106.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 8.4,
+      "height_pt": 48.5
+     }
+    }
+   ],
+   "text": "A third resistor is added in parallel with R1 and R2 in the circuit in Fig. 5.1.\nState and explain the effect, if any, of this change on:",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        30.0,
+        109.5,
+        570.0,
+        210.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 11.4,
+        "height_pt": 100.5
+       }
+      }
+     ],
+     "text": "the current in the cell\n...........................................................................................................................................\n...........................................................................................................................................\n..................................................................................................................................... [2]",
+     "marks": 2,
+     "path": "5(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "5(c)(i)",
+       "text": "as the (total) resistance has decreased (and e.m.f. is unchanged)\ncurrent will (in the cell) increase",
+       "codes": [
+        "M1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          76.5,
+          784.0,
+          123.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the current in the cell",
+       "text": "the current in the cell"
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        30.0,
+        213.6,
+        570.0,
+        340.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 11.4,
+        "height_pt": 126.4
+       }
+      }
+     ],
+     "text": "the p.d. measured by the voltmeter.\n...........................................................................................................................................\n...........................................................................................................................................\n..................................................................................................................................... [2]\n[Total: 11]",
+     "marks": 2,
+     "path": "5(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "5(c)(ii)",
+       "text": "(as greater current means a) bigger drop in p.d. across the internal resistance\np.d. (on voltmeter) will decrease",
+       "codes": [
+        "M1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          125.4,
+          784.0,
+          172.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the p.d. measured by the voltmeter.",
+       "text": "the p.d. measured by the voltmeter."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "5(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A third resistor is added in parallel with <i>R</i><sub>1</sub> and <i>R</i><sub>2</sub> in the circuit in Fig. 5.1. State and explain the effect, if any, of this change on:",
+     "text": "A third resistor is added in parallel with R1 and R2 in the circuit in Fig. 5.1. State and explain the effect, if any, of this change on:"
+    }
+   ]
+  }
+ ],
+ "total_marks": 11,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2024,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 3,
+ "paper_code": "9702/23",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

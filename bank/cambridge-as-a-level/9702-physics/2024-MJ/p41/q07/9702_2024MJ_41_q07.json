@@ -1,0 +1,457 @@
+{
+ "id": "9702_2024MJ_41_q07",
+ "number": 7,
+ "segments": [
+  {
+   "page": 16,
+   "bbox": [
+    30.0,
+    57.5,
+    570.0,
+    324.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 95.5,
+    "height_pt": 266.5
+   }
+  }
+ ],
+ "text": "7\nA circuit contains a power supply that provides a sinusoidal alternating input voltage VIN. There is\nan output voltage VOUT across a load resistor R, as shown in Fig. 7.1.\nVIN\nVOUT\nR",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 7.1",
+   "page": 16,
+   "bbox": [
+    171.5,
+    99.5,
+    424.0,
+    322.0
+   ],
+   "id": "9702_2024MJ_41_q07_fig7-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 7.2",
+   "page": 16,
+   "bbox": [
+    146.0,
+    460.0,
+    450.5,
+    643.0
+   ],
+   "id": "9702_2024MJ_41_q07b_fig7-2",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 7.3",
+   "page": 17,
+   "bbox": [
+    152.0,
+    270.5,
+    443.0,
+    453.5
+   ],
+   "id": "9702_2024MJ_41_q07bii_fig7-3",
+   "part": "(b)(ii)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      327.4,
+      570.0,
+      428.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 11.4,
+      "height_pt": 100.6
+     }
+    }
+   ],
+   "text": "State the purpose of the circuit in Fig. 7.1.\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [2]",
+   "marks": 2,
+   "path": "7(a)",
+   "mark_scheme": [
+    {
+     "label": "7(a)",
+     "text": "rectification (of the input voltage)\nfull-wave",
+     "codes": [
+      "M1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        123.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "State the purpose of the circuit in Fig. 7.1.",
+     "text": "State the purpose of the circuit in Fig. 7.1."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      431.4,
+      570.0,
+      645.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 42.1,
+      "height_pt": 213.6
+     }
+    }
+   ],
+   "text": "Fig. 7.2 shows the variation of VOUT with time t.\n10\nVOUT/V\n5\n0\n0\n0.02\n0.04\n0.06\n0.08\nt/s",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        57.5,
+        570.0,
+        238.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 117.7,
+        "height_pt": 181.0
+       }
+      }
+     ],
+     "text": "The load resistor R has a resistance of 370 Ω.\nShow that the maximum power dissipated in R is 0.22 W.\n[2]",
+     "marks": 2,
+     "path": "7(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(i)",
+       "text": "P = V / R\n2\nor\nmaximum V = 9.0 V\n2\nPMAX = 9.0 / 370 = 0.22 W",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          125.4,
+          784.0,
+          222.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The load resistor R has a resistance of 370 Ω. Show that the maximum power dissipated in R is 0.22 W.",
+       "text": "The load resistor R has a resistance of 370 Ω. Show that the maximum power dissipated in R is 0.22 W."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 117.7
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        241.9,
+        570.0,
+        468.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 42.1,
+        "height_pt": 226.6
+       }
+      }
+     ],
+     "text": "On Fig. 7.3, sketch the variation with t of the power P dissipated in R.\n0.4\nP/W\n0.2\n0\n0\n0.02\n0.04\n0.06\n0.08\nt/s\n[3]",
+     "marks": 3,
+     "path": "7(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(ii)",
+       "text": "sinusoidal shape with minima sitting on the time axis\ncorrect frequency and phase, with minima at 0, 0.02, 0.04, 0.06 and 0.08 s and maxima at 0.01, 0.03, 0.05 and 0.07 s\nall maxima shown at 0.22 W",
+       "codes": [
+        "B1",
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          225.0,
+          784.0,
+          296.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "On Fig. 7.3, sketch the variation with <i>t</i> of the power <i>P</i> dissipated in R.",
+       "text": "On Fig. 7.3, sketch the variation with t of the power P dissipated in R."
+      },
+      {
+       "type": "figure",
+       "id": "9702_2024MJ_41_q07bii_fig7-3",
+       "caption": "Fig. 7.3"
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 42.1
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        471.7,
+        570.0,
+        572.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "mean power =  …… W [1]",
+        "working_gap_pt": 62.8,
+        "height_pt": 100.8
+       }
+      }
+     ],
+     "text": "Calculate the mean power dissipated in R.\nmean power =  ..................................................... W [1]",
+     "marks": 1,
+     "path": "7(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(iii)",
+       "text": "mean power = peak power / 2 = 0.22 / 2\n= 0.11 W",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          298.3,
+          784.0,
+          345.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the mean power dissipated in R.",
+       "text": "Calculate the mean power dissipated in R."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "mean power =",
+       "unit": "W"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "7(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Fig. 7.2 shows the variation of <i>V</i><sub>OUT</sub> with time <i>t</i>.",
+     "text": "Fig. 7.2 shows the variation of VOUT with time t."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2024MJ_41_q07b_fig7-2",
+     "caption": "Fig. 7.2"
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 17,
+     "bbox": [
+      30.0,
+      575.7,
+      570.0,
+      741.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 11.4,
+      "height_pt": 165.8
+     }
+    }
+   ],
+   "text": "The circuit of Fig. 7.1 is disconnected, and R is connected directly across the power supply.\nExplain, without calculation, how the mean power now dissipated in R compares with the\nanswer in (b)(iii).\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [2]\n[Total: 10]",
+   "marks": 2,
+   "path": "7(c)",
+   "mark_scheme": [
+    {
+     "label": "7(c)",
+     "text": "power–time graph is identical\n(so) mean powers are equal",
+     "codes": [
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        58.0,
+        348.0,
+        784.0,
+        394.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The circuit of Fig. 7.1 is disconnected, and R is connected directly across the power supply. Explain, without calculation, how the mean power now dissipated in R compares with the answer in <b>(b)(iii)</b>.",
+     "text": "The circuit of Fig. 7.1 is disconnected, and R is connected directly across the power supply. Explain, without calculation, how the mean power now dissipated in R compares with the answer in (b)(iii)."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2024,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 1,
+ "paper_code": "9702/41",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A circuit contains a power supply that provides a sinusoidal alternating input voltage <i>V</i><sub>IN</sub>. There is an output voltage <i>V</i><sub>OUT</sub> across a load resistor R, as shown in Fig. 7.1.",
+   "text": "A circuit contains a power supply that provides a sinusoidal alternating input voltage VIN. There is an output voltage VOUT across a load resistor R, as shown in Fig. 7.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2024MJ_41_q07_fig7-1",
+   "caption": "Fig. 7.1"
+  }
+ ]
+}

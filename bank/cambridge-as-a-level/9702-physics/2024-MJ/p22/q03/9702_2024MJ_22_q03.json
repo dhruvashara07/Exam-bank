@@ -1,0 +1,473 @@
+{
+ "id": "9702_2024MJ_22_q03",
+ "number": 3,
+ "segments": [
+  {
+   "page": 8,
+   "bbox": [
+    30.0,
+    69.7,
+    570.0,
+    129.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 13.3,
+    "height_pt": 59.3
+   }
+  }
+ ],
+ "text": "3\nLightning occurs when charge builds up in the atmosphere, creating a potential difference between\nthe ground and the atmosphere.\nDuring a lightning strike there is an average current of 3.3 × 10 4 A for a time of 2.6 × 10 –5 s.",
+ "marks": 11,
+ "figures": [
+  {
+   "caption": "Fig. 3.1",
+   "page": 8,
+   "bbox": [
+    184.5,
+    497.5,
+    411.5,
+    751.0
+   ],
+   "id": "9702_2024MJ_22_q03c_fig3-1",
+   "part": "(c)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 3.2 (not to scale)",
+   "page": 9,
+   "bbox": [
+    97.5,
+    356.0,
+    497.5,
+    530.0
+   ],
+   "id": "9702_2024MJ_22_q03d_fig3-2",
+   "part": "(d)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      134.7,
+      570.0,
+      272.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "charge =  …… C [2]",
+      "working_gap_pt": 106.0,
+      "height_pt": 137.3
+     }
+    }
+   ],
+   "text": "Calculate the charge transferred during the lightning strike.\ncharge =  ..................................................... C [2]",
+   "marks": 2,
+   "path": "3(a)",
+   "mark_scheme": [
+    {
+     "label": "3(a)",
+     "text": "Q = It\n= 3.3 × 10 × 2.6 × 10\n4\n–5\n= 0.86 C",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        150.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Calculate the charge transferred during the lightning strike.",
+     "text": "Calculate the charge transferred during the lightning strike."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "charge =",
+     "unit": "C"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      277.7,
+      570.0,
+      441.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "power =  …… GW [2]",
+      "working_gap_pt": 106.0,
+      "height_pt": 163.3
+     }
+    }
+   ],
+   "text": "The potential difference between the ground and the atmosphere is 3.0 × 107 V.\nCalculate the average power, in GW, transferred during the lightning strike.\npower =  ................................................... GW [2]",
+   "marks": 2,
+   "path": "3(b)",
+   "mark_scheme": [
+    {
+     "label": "3(b)",
+     "text": "P = IV\nor\nP = VQ / t\nor\nV = IR and P = V /R or P = I R\n2\n2\nP = 3.3 × 10 × 3.0 × 10\n4\n7\nor\nP = (3.0 × 10 × 0.86) / (2.6 × 10 )\n7\n–5\nor\nP = (3.0 × 10 ) / 910\n7 2\nor\nP = (3.3 × 10 ) × 910\n4 2\nP = 9.9 × 10\n11\n(W)\n= 990 GW",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        152.3,
+        784.0,
+        381.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The potential difference between the ground and the atmosphere is 3.0 × 10<sup>7</sup> V.",
+     "text": "The potential difference between the ground and the atmosphere is 3.0 × 107 V."
+    },
+    {
+     "type": "text",
+     "html": "Calculate the average power, in GW, transferred during the lightning strike.",
+     "text": "Calculate the average power, in GW, transferred during the lightning strike."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "power =",
+     "unit": "GW"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      446.7,
+      570.0,
+      753.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 110.4,
+      "height_pt": 306.3
+     }
+    }
+   ],
+   "text": "A lightning rod is attached to a tall building to conduct charge safely to the ground. The\nlightning rod is modelled as a uniform cylindrical copper cable of total length 95 m that runs\nfrom the ground to the top of the building, as shown in Fig. 3.1.\nlightning rod\nbuilding\nground",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        30.0,
+        69.7,
+        570.0,
+        233.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "radius =  …… m [3]",
+        "working_gap_pt": 93.0,
+        "height_pt": 163.3
+       }
+      }
+     ],
+     "text": "The resistance of the lightning rod is 9.6 Ω.\nThe resistivity of copper is 1.7 × 10 –8 Ω m.\nDetermine the radius of the lightning rod.\nradius =  ..................................................... m [3]",
+     "marks": 3,
+     "path": "3(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "3(c)(i)",
+       "text": "R = ρL / A\n9.6 = 1.7 × 10 × 95 / πr\n–8\n2\nr = 2.3 × 10\n–4\nm",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          383.9,
+          784.0,
+          457.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The resistance of the lightning rod is 9.6 Ω. The resistivity of copper is 1.7 × 10 <sup>–8 </sup>Ω m.",
+       "text": "The resistance of the lightning rod is 9.6 Ω. The resistivity of copper is 1.7 × 10 –8 Ω m."
+      },
+      {
+       "type": "text",
+       "html": "Determine the radius of the lightning rod.",
+       "text": "Determine the radius of the lightning rod."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "radius =",
+       "unit": "m"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        30.0,
+        238.8,
+        570.0,
+        311.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 15.0,
+        "height_pt": 72.2
+       }
+      }
+     ],
+     "text": "The radius of the copper lightning rod is doubled with no change to its length.\nState the effect of this change on the resistance of the lightning rod.\n..................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "3(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "3(c)(ii)",
+       "text": "(resistance) decreases by a factor of four",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          459.8,
+          784.0,
+          482.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The radius of the copper lightning rod is doubled with no change to its length.",
+       "text": "The radius of the copper lightning rod is doubled with no change to its length."
+      },
+      {
+       "type": "text",
+       "html": "State the effect of this change on the resistance of the lightning rod.",
+       "text": "State the effect of this change on the resistance of the lightning rod."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "3(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A lightning rod is attached to a tall building to conduct charge safely to the ground. The lightning rod is modelled as a uniform cylindrical copper cable of total length 95 m that runs from the ground to the top of the building, as shown in Fig. 3.1.",
+     "text": "A lightning rod is attached to a tall building to conduct charge safely to the ground. The lightning rod is modelled as a uniform cylindrical copper cable of total length 95 m that runs from the ground to the top of the building, as shown in Fig. 3.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2024MJ_22_q03c_fig3-1",
+     "caption": "Fig. 3.1"
+    }
+   ]
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 9,
+     "bbox": [
+      30.0,
+      316.8,
+      570.0,
+      779.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "extension =  …… m [3]",
+      "working_gap_pt": 158.0,
+      "height_pt": 462.2
+     }
+    }
+   ],
+   "text": "A section of the lightning rod of length 0.12 m is removed for testing. A tensile stress of\n1.9 × 106 Pa is applied, as shown in Fig. 3.2.\nlightning rod\nfixed support\ntensile stress 1.9 × 106Pa\n0.12m\nThe section of the rod obeys Hooke’s law. The Young modulus of copper is 1.3 × 1011 Pa.\nCalculate the extension of the section.\nextension =  ..................................................... m [3]\n[Total: 11]",
+   "marks": 3,
+   "path": "3(d)",
+   "mark_scheme": [
+    {
+     "label": "3(d)",
+     "text": "E = σ / ε\nx = σL / E\n= 1.9 × 10 × 0.12 / (1.3 × 10 )\n6\n11\n= 1.8 × 10 m\n–6",
+     "codes": [
+      "C1",
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        176.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A section of the lightning rod of length 0.12 m is removed for testing. A tensile stress of 1.9 × 10<sup>6</sup> Pa is applied, as shown in Fig. 3.2.",
+     "text": "A section of the lightning rod of length 0.12 m is removed for testing. A tensile stress of 1.9 × 106 Pa is applied, as shown in Fig. 3.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2024MJ_22_q03d_fig3-2",
+     "caption": "Fig. 3.2 (not to scale)"
+    },
+    {
+     "type": "text",
+     "html": "The section of the rod obeys Hooke’s law. The Young modulus of copper is 1.3 × 10<sup>11</sup> Pa.",
+     "text": "The section of the rod obeys Hooke’s law. The Young modulus of copper is 1.3 × 1011 Pa."
+    },
+    {
+     "type": "text",
+     "html": "Calculate the extension of the section.",
+     "text": "Calculate the extension of the section."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "extension =",
+     "unit": "m"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "total_marks": 11,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2024,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 2,
+ "paper_code": "9702/22",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "Lightning occurs when charge builds up in the atmosphere, creating a potential difference between the ground and the atmosphere.",
+   "text": "Lightning occurs when charge builds up in the atmosphere, creating a potential difference between the ground and the atmosphere."
+  },
+  {
+   "type": "text",
+   "html": "During a lightning strike there is an average current of 3.3 × 10 <sup>4</sup> A for a time of 2.6 × 10 <sup>–5</sup> s.",
+   "text": "During a lightning strike there is an average current of 3.3 × 10 4 A for a time of 2.6 × 10 –5 s."
+  }
+ ]
+}

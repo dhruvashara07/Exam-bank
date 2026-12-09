@@ -1,0 +1,383 @@
+{
+ "id": "9702_2024MJ_42_q06",
+ "number": 6,
+ "segments": [],
+ "text": "",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 6.1",
+   "page": 14,
+   "bbox": [
+    175.0,
+    109.0,
+    420.0,
+    255.5
+   ],
+   "id": "9702_2024MJ_42_q06a_fig6-1",
+   "part": "(a)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2024MJ_42_q06biii_grid1",
+   "caption": null,
+   "page": 15,
+   "bbox": [
+    152.2,
+    303.7,
+    443.0,
+    606.8
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(b)(iii)"
+  },
+  {
+   "caption": "Fig. 6.2",
+   "page": 15,
+   "bbox": [
+    151.5,
+    304.0,
+    443.5,
+    608.0
+   ],
+   "id": "9702_2024MJ_42_q06biii_fig6-2",
+   "part": "(b)(iii)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      69.7,
+      570.0,
+      506.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 160.3,
+      "height_pt": 436.8
+     }
+    }
+   ],
+   "text": "6\n(a) Two capacitors X and Y are connected in series to a power supply of voltage V, as shown in\nFig. 6.1.\nV\nX\nY\nThe capacitance of X is CX and the capacitance of Y is CY.\nDerive an expression, in terms of CX and CY, for the combined capacitance CT of the\ncapacitors in this circuit.\nExplain your reasoning.\n[3]",
+   "marks": 3,
+   "path": "6(a)",
+   "mark_scheme": [
+    {
+     "label": "6(a)",
+     "text": "equal charge on both capacitors\nVX + VY = V\n(Q / CX) + (Q / CY) = (Q / CT) leading to (1 / CX) + (1 / CY) = (1 / CT)\nor\n(VX/ Q) + (VY/ Q) = (V / Q) leading to (1 / CX) + (1 / CY) = (1 / CT)",
+     "codes": [
+      "B1",
+      "M1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        198.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> Two capacitors X and Y are connected in series to a power supply of voltage <i>V</i>, as shown in",
+     "text": "Two capacitors X and Y are connected in series to a power supply of voltage V, as shown in"
+    },
+    {
+     "type": "text",
+     "html": "Fig. 6.1.",
+     "text": "Fig. 6.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2024MJ_42_q06a_fig6-1",
+     "caption": "Fig. 6.1"
+    },
+    {
+     "type": "text",
+     "html": "The capacitance of X is <i>C</i><sub>X</sub> and the capacitance of Y is <i>C</i><sub>Y</sub>. Derive an expression, in terms of <i>C</i><sub>X</sub> and <i>C</i><sub>Y</sub>, for the combined capacitance <i>C</i><sub>T</sub> of the capacitors in this circuit. Explain your reasoning.",
+     "text": "The capacitance of X is CX and the capacitance of Y is CY. Derive an expression, in terms of CX and CY, for the combined capacitance CT of the capacitors in this circuit. Explain your reasoning."
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 160.3
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      512.4,
+      570.0,
+      560.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 48.1
+     }
+    }
+   ],
+   "text": "Two capacitors P and Q are connected in parallel to a power supply of voltage V.\nThe capacitance of P is 200 μF. The capacitance CQ of Q can be varied between 0 and 400 μF.\nWhen CQ = 0, the total energy stored in the capacitors is 2.5 mJ.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        30.0,
+        564.4,
+        570.0,
+        701.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 106.0,
+        "height_pt": 137.1
+       }
+      }
+     ],
+     "text": "Show that the supply voltage V is 5.0 V.\n[2]",
+     "marks": 2,
+     "path": "6(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(i)",
+       "text": "E = ½CV\n2\nV = √[(2 × 2.5 × 10 ) / (200 × 10 )] = 5.0 V\n–3\n–6",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          58.0,
+          200.5,
+          784.0,
+          248.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Show that the supply voltage <i>V</i> is 5.0 V.",
+       "text": "Show that the supply voltage V is 5.0 V."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 106.0
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        69.7,
+        570.0,
+        259.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "total energy =  …… mJ [3]",
+        "working_gap_pt": 145.0,
+        "height_pt": 189.3
+       }
+      }
+     ],
+     "text": "Calculate the total energy, in mJ, stored in the capacitors when CQ has its maximum\nvalue.\ntotal energy =  ................................................... mJ [3]",
+     "marks": 3,
+     "path": "6(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(ii)",
+       "text": "total capacitance = 600 μF\n= ½ × 600 × 10\n× 5.0\nE\n–6\n2\n( = 7.5 × 10 J)\n–3\n= 7.5 mJ",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          58.0,
+          250.2,
+          784.0,
+          349.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the total energy, in mJ, stored in the capacitors when <i>C</i><sub>Q</sub> has its maximum value.",
+       "text": "Calculate the total energy, in mJ, stored in the capacitors when CQ has its maximum value."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "total energy =",
+       "unit": "mJ"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        264.8,
+        570.0,
+        649.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 45.7,
+        "height_pt": 384.2
+       }
+      }
+     ],
+     "text": "On Fig. 6.2, sketch the variation of the total energy E stored in the capacitors with CQ, as\nCQ varies from 0 to 400 μF.\n10.0\nE/mJ\n7.5\n5.0\n2.5\n0\n0\n100\n200\n300\n400\nCQ/μF\n[2]\n[Total: 10]",
+     "marks": 2,
+     "path": "6(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(iii)",
+       "text": "line with positive gradient starting at (0, 2.5)\nstraight line passing through (400, 7.5)",
+       "codes": [
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          58.0,
+          351.3,
+          784.0,
+          398.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "On Fig. 6.2, sketch the variation of the total energy <i>E</i> stored in the capacitors with <i>C</i><sub>Q</sub>, as <i>C</i><sub>Q</sub> varies from 0 to 400 μF.",
+       "text": "On Fig. 6.2, sketch the variation of the total energy E stored in the capacitors with CQ, as CQ varies from 0 to 400 μF."
+      },
+      {
+       "type": "figure",
+       "id": "9702_2024MJ_42_q06biii_grid1",
+       "caption": null
+      },
+      {
+       "type": "figure",
+       "id": "9702_2024MJ_42_q06biii_fig6-2",
+       "caption": "Fig. 6.2"
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 45.7
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "6(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Two capacitors P and Q are connected in parallel to a power supply of voltage <i>V</i>. The capacitance of P is 200 μF. The capacitance <i>C</i><sub>Q</sub> of Q can be varied between 0 and 400 μF. When <i>C</i><sub>Q</sub> = 0, the total energy stored in the capacitors is 2.5 mJ.",
+     "text": "Two capacitors P and Q are connected in parallel to a power supply of voltage V. The capacitance of P is 200 μF. The capacitance CQ of Q can be varied between 0 and 400 μF. When CQ = 0, the total energy stored in the capacitors is 2.5 mJ."
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2024,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

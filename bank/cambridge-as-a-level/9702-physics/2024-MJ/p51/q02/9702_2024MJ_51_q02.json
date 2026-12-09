@@ -1,0 +1,729 @@
+{
+ "id": "9702_2024MJ_51_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    57.5,
+    570.0,
+    455.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 71.0,
+    "height_pt": 398.0
+   }
+  }
+ ],
+ "text": "2\nA student investigates the sound from a horn attached to a car, as shown in Fig. 2.1.\nv\nhorn\nFrequency:\n894.2Hz\nA microphone is placed at the side of the road and connected to a frequency meter. The car\ntravels towards the microphone. The frequency f of the sound detected by the microphone is read\nfrom the frequency meter.\nThe speed of the car is measured by two speed detectors. The two measurements of speed are v1\nand v2. The average speed v of the car is determined from v1 and v2.\nThe experiment is repeated for different speeds of the car.\nIt is suggested that f and v are related by the equation\nfsk\nf =\nk– v\nwhere fs is the frequency of the sound emitted by the horn and k is a constant.",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 2.1 (not to scale)",
+   "page": 5,
+   "bbox": [
+    89.0,
+    88.5,
+    506.0,
+    250.5
+   ],
+   "id": "9702_2024MJ_51_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Table 2.1",
+   "page": 6,
+   "bbox": [
+    63.0,
+    87.5,
+    532.5,
+    405.5
+   ],
+   "id": "9702_2024MJ_51_q02b_table2-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2024MJ_51_q02ciii_grid1",
+   "caption": null,
+   "page": 7,
+   "bbox": [
+    45.7,
+    61.0,
+    549.6,
+    729.6
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      457.0,
+      570.0,
+      701.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "gradient =  ……",
+      "working_gap_pt": 141.4,
+      "height_pt": 244.0
+     }
+    }
+   ],
+   "text": "A graph is plotted of 1\nf on the y-axis against v on the x-axis.\nDetermine expressions for the gradient and y-intercept.\ngradient =  ...............................................................\ny-intercept =  ...............................................................\n[1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "1\ngradient = −\nkf\ns\n1\ny-intercept =\nf\ns",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        148.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A graph is plotted of \\(\\frac{1}{f}\\) on the <i>y</i>-axis against <i>v</i> on the <i>x</i>-axis. Determine expressions for the gradient and <i>y</i>-intercept.",
+     "text": "A graph is plotted of (1)/(f) on the y-axis against v on the x-axis. Determine expressions for the gradient and y-intercept."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "gradient ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "y-intercept ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      57.5,
+      570.0,
+      458.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 25.2,
+      "height_pt": 400.5
+     }
+    }
+   ],
+   "text": "Values of v1, v2 and f are given in Table 2.1.\n1\nv1 / m s–1\nv2 / m s–1\nv / m s–1\nf / Hz\nf/ 10–3 Hz–1\n3.1\n3.9\n894.2\n6.7\n5.9\n901.2\n9.2\n8.2\n908.0\n11.9\n10.9\n915.8\n13.3\n14.5\n923.6\n15.6\n16.8\n931.2\nCalculate and record values of v / m s–1 and 1\nf / 10–3 Hz–1 in Table 2.1.\nInclude the absolute uncertainties in v.\n[2]",
+   "marks": 2,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "1\nv / ms\n–1\nf\n/ 10\n–3\nHz\n–1\n3.5 ± 0.4\n1.118 or 1.1183\n6.3 ± 0.4\n1.110 or 1.1096\n8.7 ± 0.5\n1.101 or 1.1013\n11.4 ± 0.5\n1.092 or 1.0919\n13.9 ± 0.6\n1.083 or 1.0827\n16.2 ± 0.6\n1.074 or 1.0739\n1\nValues of v and\nf\ncorrect as shown above.\nUncertainties in v correct as shown above.",
+     "codes": [
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        58.0,
+        151.4,
+        784.0,
+        421.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Values of <i>v</i><sub>1</sub>, <i>v</i><sub>2</sub> and <i>f</i> are given in Table 2.1.",
+     "text": "Values of v1, v2 and f are given in Table 2.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2024MJ_51_q02b_table2-1",
+     "caption": "Table 2.1"
+    },
+    {
+     "type": "text",
+     "html": "Calculate and record values of <i>v</i> / m s<sup>–1</sup> and \\(\\frac{1}{f}\\) / 10<sup>–3</sup> Hz<sup>–1</sup> in Table 2.1. Include the absolute uncertainties in <i>v</i>.",
+     "text": "Calculate and record values of v / m s–1 and (1)/(f) / 10–3 Hz–1 in Table 2.1. Include the absolute uncertainties in v."
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        461.4,
+        570.0,
+        487.4
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": -2.5,
+        "height_pt": 26.0
+       }
+      }
+     ],
+     "text": "Plot a graph of 1\nf / 10–3 Hz–1 against v / m s–1. Include error bars for v.\n[2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "Six points from (b) plotted correctly.\nMust be within half a small square. Diameter of points must be less than half a small square.\nError bars in v plotted correctly.\nAll error bars to be plotted. Total length of bar must be accurate to less than half a small square and symmetrical.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          423.9,
+          784.0,
+          495.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of \\(\\frac{1}{f}\\) / 10<sup>–3</sup> Hz<sup>–1</sup> against <i>v</i> / m s<sup>–1</sup>. Include error bars for <i>v</i>.",
+       "text": "Plot a graph of (1)/(f) / 10–3 Hz–1 against v / m s–1. Include error bars for v."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        487.4,
+        570.0,
+        523.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 35.6
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label\nboth lines.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "Straight line of best fit drawn.\nDo not accept line from top point to bottom point.\nLine must pass between (14.5, 1.080) and (14.9, 1.080) and between (4.5, 1.115) and (4.8, 1.115).\nWorst acceptable line drawn (steepest or shallowest possible line that passes through all the error bars).\nAll error bars must be plotted.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          76.5,
+          784.0,
+          161.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label both lines.",
+       "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label both lines."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        526.4,
+        570.0,
+        705.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient =  …… [2]",
+        "working_gap_pt": 128.4,
+        "height_pt": 178.6
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        62.0,
+        570.0,
+        729.0
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 43.1,
+        "height_pt": 667.0
+       }
+      }
+     ],
+     "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your\nanswer.\ngradient =  ......................................................... [2]\n1.125\n1.120\n1 /10–3 Hz –1\nf\n1.115\n1.110\n1.105\n1.100\n1.095\n1.090\n1.085\n1.080\n1.075\n1.070\n3.0\n5.0\n7.0\n9.0\n11.0\n13.0\n15.0\n17.0\nv/ms–1",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iii)",
+       "text": "Gradient determined with clear substitution of data points into Δy / Δx.\nGradient must be negative.\nDistance between data points must be greater than half the length of the drawn line.\nGradient determined of worst acceptable line with clear substitution of data points into Δy / Δx.\nuncertainty = (gradient of line of best fit – gradient of worst acceptable line)\nor\nuncertainty = ½ (steepest worst line gradient – shallowest worst line gradient)",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          163.4,
+          784.0,
+          287.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "figure",
+       "id": "9702_2024MJ_51_q02ciii_grid1",
+       "caption": null
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 43.1
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        57.5,
+        570.0,
+        197.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "y-intercept =  …… [2]",
+        "working_gap_pt": 89.4,
+        "height_pt": 139.5
+       }
+      }
+     ],
+     "text": "Determine the y-intercept of the line of best fit. Include the absolute uncertainty in your\nanswer.\ny-intercept =  ......................................................... [2]",
+     "marks": 2,
+     "path": "2(c)(iv)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iv)",
+       "text": "y-intercept determined by substitution of correct point with consistent power of ten in m and y into y = mx + c.\ny-intercept of worst acceptable line determined by substitution into y = mx + c.\nuncertainty = y-intercept of line of best fit – y-intercept of worst acceptable line\nor\nuncertainty = ½ (steepest worst line y-intercept – shallowest worst line y-intercept)\nDo not accept ECF from false origin method.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          289.8,
+          784.0,
+          412.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the <i>y</i>-intercept of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the y-intercept of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "y-intercept ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "2(c)"
+  },
+  {
+   "label": "d",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        200.5,
+        570.0,
+        418.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 2,
+        "answer_line": "fs =  ……",
+        "working_gap_pt": 128.4,
+        "height_pt": 217.5
+       }
+      }
+     ],
+     "text": "Using your answers to (a), (c)(iii) and (c)(iv), determine the values of fs and k. Include\nappropriate units.\nfs =  ...............................................................\nk =  ...............................................................\n[2]",
+     "marks": 2,
+     "path": "2(d)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(d)(i)",
+       "text": "fs determined using y-intercept and fs given to 2, 3 or 4 significant figures and k given to 2 or 3 significant figures.\n1\nf =\ns\ny-intercept\nk determined using gradient with method shown and fs and k given with SI units with appropriate powers of ten.\ny-intercept\n1\nk = −\nor k = −\ngradient×f\ngradient\ns\nUnits of fs: Hz\nUnits of k: m s\n–1",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          76.5,
+          784.0,
+          248.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Using your answers to <b>(a)</b>, <b>(c)(iii)</b> and <b>(c)(iv)</b>, determine the values of <i>f</i><sub>s</sub> and <i>k</i>. Include",
+       "text": "Using your answers to (a), (c)(iii) and (c)(iv), determine the values of fs and k. Include"
+      },
+      {
+       "type": "text",
+       "html": "appropriate units.",
+       "text": "appropriate units."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "fs ="
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "k ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        421.5,
+        570.0,
+        561.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "percentage uncertainty in k = …… % [1]",
+        "working_gap_pt": 101.8,
+        "height_pt": 139.5
+       }
+      }
+     ],
+     "text": "Determine the percentage uncertainty in k.\npercentage uncertainty in k = ...................................................... % [1]",
+     "marks": 1,
+     "path": "2(d)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(d)(ii)",
+       "text": "Percentage uncertainty in k with method shown.\nΔy-intercept\nΔgradient\npercentage uncertainty =\n+\n×100\n\n\ny-intercept\ngradient\n\n\nor\ncorrect substitution for max/min methods.",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          251.0,
+          784.0,
+          358.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the percentage uncertainty in <i>k</i>.",
+       "text": "Determine the percentage uncertainty in k."
+      },
+      {
+       "type": "text",
+       "html": "percentage uncertainty in <i>k</i> = …… %",
+       "text": "percentage uncertainty in k = …… %"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "2(d)"
+  },
+  {
+   "label": "e",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      564.5,
+      570.0,
+      743.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "v =  …… m s–1 [1]",
+      "working_gap_pt": 113.7,
+      "height_pt": 178.5
+     }
+    }
+   ],
+   "text": "The experiment is repeated. Determine the speed v that gives a value of f of 987.8 Hz.\nv =  ................................................ m s–1 [1]\n[Total: 15]",
+   "marks": 1,
+   "path": "2(e)",
+   "mark_scheme": [
+    {
+     "label": "2(e)",
+     "text": "v determined (non-zero) to a minimum of 2 significant figures from (c)(iii) and (c)(iv) or (d)(i) with correct substitution.\n1\n−y-intercept\nf\nv =\ngradient\nor\nkf\nv =k −\ns\nf",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        58.0,
+        360.5,
+        784.0,
+        482.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The experiment is repeated. Determine the speed <i>v</i> that gives a value of <i>f</i> of 987.8 Hz.",
+     "text": "The experiment is repeated. Determine the speed v that gives a value of f of 987.8 Hz."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "v =",
+     "unit": "m s–1"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  }
+ ],
+ "total_marks": 15,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2024,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 5,
+ "variant": 1,
+ "paper_code": "9702/51",
+ "paper_type": "planning_analysis_evaluation",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student investigates the sound from a horn attached to a car, as shown in Fig. 2.1.",
+   "text": "A student investigates the sound from a horn attached to a car, as shown in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2024MJ_51_q02_fig2-1",
+   "caption": "Fig. 2.1 (not to scale)"
+  },
+  {
+   "type": "text",
+   "html": "A microphone is placed at the side of the road and connected to a frequency meter. The car travels towards the microphone. The frequency <i>f</i> of the sound detected by the microphone is read from the frequency meter. The speed of the car is measured by two speed detectors. The two measurements of speed are <i>v</i><sub>1</sub> and <i>v</i><sub>2</sub>. The average speed <i>v</i> of the car is determined from <i>v</i><sub>1</sub> and <i>v</i><sub>2</sub>. The experiment is repeated for different speeds of the car. It is suggested that <i>f</i> and <i>v</i> are related by the equation",
+   "text": "A microphone is placed at the side of the road and connected to a frequency meter. The car travels towards the microphone. The frequency f of the sound detected by the microphone is read from the frequency meter. The speed of the car is measured by two speed detectors. The two measurements of speed are v1 and v2. The average speed v of the car is determined from v1 and v2. The experiment is repeated for different speeds of the car. It is suggested that f and v are related by the equation"
+  },
+  {
+   "type": "text",
+   "html": "<i>f</i> = \\(\\frac{f_{s}k}{k – v}\\)",
+   "text": "f = (fsk)/(k– v)"
+  },
+  {
+   "type": "text",
+   "html": "where <i>f</i><sub>s</sub> is the frequency of the sound emitted by the horn and <i>k</i> is a constant.",
+   "text": "where fs is the frequency of the sound emitted by the horn and k is a constant."
+  }
+ ]
+}

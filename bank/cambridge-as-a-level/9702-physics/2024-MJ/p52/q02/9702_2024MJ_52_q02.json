@@ -1,0 +1,675 @@
+{
+ "id": "9702_2024MJ_52_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    69.7,
+    570.0,
+    465.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 36.3,
+    "height_pt": 395.3
+   }
+  }
+ ],
+ "text": "2\nA student investigates the resonant frequency of a metal rod. The metal rod of length L is\nsuspended from two rubber loops. A sensitive microphone with a cone is positioned at one end of\nthe rod. The microphone is attached to an oscilloscope, as shown in Fig. 2.1.\ncone\nrubber loop\nmicrophone\nto oscilloscope\nrod\nhammer\nstand\nbench\nThe rod is hit gently with a hammer.\nThe period T of the trace produced on the oscilloscope is determined.\nThe experiment is repeated for different values of L.\nIt is suggested that T and L are related by the equation\nT = 2Ln\nC\nwhere C and n are constants.",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 2.1 (not to scale)",
+   "page": 5,
+   "bbox": [
+    68.5,
+    124.0,
+    527.0,
+    306.5
+   ],
+   "id": "9702_2024MJ_52_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Table 2.1",
+   "page": 6,
+   "bbox": [
+    74.5,
+    97.5,
+    520.5,
+    390.5
+   ],
+   "id": "9702_2024MJ_52_q02b_table2-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2024MJ_52_q02ciii_grid1",
+   "caption": null,
+   "page": 7,
+   "bbox": [
+    74.5,
+    72.5,
+    520.7,
+    739.0
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      473.4,
+      570.0,
+      701.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "gradient =  ……",
+      "working_gap_pt": 132.0,
+      "height_pt": 228.1
+     }
+    }
+   ],
+   "text": "A graph is plotted of lg T on the y-axis against lg L on the x-axis.\nDetermine expressions for the gradient and y-intercept.\ngradient =  ...............................................................\ny-intercept =  ...............................................................\n[1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "gradient = n\n2\ny-intercept = lg\nC",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        128.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A graph is plotted of lg <i>T</i> on the <i>y</i>-axis against lg <i>L</i> on the <i>x</i>-axis.",
+     "text": "A graph is plotted of lg T on the y-axis against lg L on the x-axis."
+    },
+    {
+     "type": "text",
+     "html": "Determine expressions for the gradient and <i>y</i>-intercept.",
+     "text": "Determine expressions for the gradient and y-intercept."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "gradient ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "y-intercept ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      69.7,
+      570.0,
+      429.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 26.5,
+      "height_pt": 359.8
+     }
+    }
+   ],
+   "text": "Values of L and T are given in Table 2.1.\nT / 10–5 s\nlg (T / 10–5 s)\nL / cm\nlg (L / cm)\n54\n24 ± 1\n70\n32 ± 1\n86\n39 ± 1\n108\n49 ± 2\n140\n64 ± 2\n167\n74 ± 2\nCalculate and record values of lg (L / cm) and lg (T / 10–5 s) in Table 2.1.\nInclude the absolute uncertainties in lg T.\n[2]",
+   "marks": 2,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "lg (L / cm)\nlg (T / 10 s)\n–5\n1.73 or 1.732\n1.38 or 1.380 ± 0.02\n1.85 or 1.845\n1.51 or 1.505 ± 0.01\n1.59 or 1.591 ± 0.01\n1.93 or 1.934\n2.033 or 2.0334\n1.69 or 1.690 ± 0.02\n2.146 or 2.1461\n1.81 or 1.806 ± 0.01\n2.223 or 2.2227\n1.87 or 1.869 ± 0.01\n–5\nValues of lg (L /cm) and lg (T/10\ns) correct as shown above.\n–5\nUncertainties in lg (T/10 s) correct as shown above.",
+     "codes": [
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        130.3,
+        784.0,
+        367.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Values of <i>L</i> and <i>T</i> are given in Table 2.1.",
+     "text": "Values of L and T are given in Table 2.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2024MJ_52_q02b_table2-1",
+     "caption": "Table 2.1"
+    },
+    {
+     "type": "text",
+     "html": "Calculate and record values of lg (<i>L</i> / cm) and lg (<i>T</i> / 10<sup>–5</sup> s) in Table 2.1. Include the absolute uncertainties in lg <i>T</i>.",
+     "text": "Calculate and record values of lg (L / cm) and lg (T / 10–5 s) in Table 2.1. Include the absolute uncertainties in lg T."
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        435.4,
+        570.0,
+        455.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 2.3,
+        "height_pt": 20.1
+       }
+      }
+     ],
+     "text": "Plot a graph of lg (T / 10–5 s) against lg (L/cm). Include error bars for lg T.\n[2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "Six points from (b) plotted correctly.\nMust be within half a small square. Diameter of points must be less than half a small square.\nError bars in lg T plotted correctly.\nAll error bars to be plotted. Total length of bar must be accurate to less than half a small square and symmetrical.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          369.6,
+          784.0,
+          441.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of lg (<i>T</i> / 10<sup>–5</sup> s) against lg (<i>L</i> / cm). Include error bars for lg <i>T</i>.",
+       "text": "Plot a graph of lg (T / 10–5 s) against lg (L / cm). Include error bars for lg T."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        461.4,
+        570.0,
+        494.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 33.1
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label\nboth lines.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "Straight line of best fit drawn.\nDo not accept line from top point to bottom point.\nLine must pass between (1.780, 1.45) and (1.800, 1.45) and between (2.085, 1.75) and (2.100, 1.75)\nWorst acceptable line drawn (steepest or shallowest possible line that passes through all the error bars).\nAll error bars must be plotted.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          76.5,
+          784.0,
+          161.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label both lines.",
+       "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label both lines."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        500.4,
+        570.0,
+        705.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient =  …… [2]",
+        "working_gap_pt": 160.3,
+        "height_pt": 204.6
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        72.0,
+        570.0,
+        741.0
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 45.7,
+        "height_pt": 669.0
+       }
+      }
+     ],
+     "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your\nanswer.\ngradient =  ......................................................... [2]\n1.90\n1.85\n1.80\nlg(T/10–5s)\n1.75\n1.70\n1.65\n1.60\n1.55\n1.50\n1.45\n1.40\n1.35\n1.7\n1.8\n1.9\n2.0\n2.1\n2.2\n2.3\nlg(L/cm)",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iii)",
+       "text": "Gradient determined with clear substitution of data points into Δy / Δx.\nDistance between data points must be greater than half the length of the drawn line.\nGradient determined of worst acceptable line with clear substitution of data points into Δy / Δx.\nuncertainty = (gradient of line of best fit – gradient of worst acceptable line)\nor\nuncertainty = ½ (steepest worst line gradient – shallowest worst line gradient)",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          163.4,
+          784.0,
+          275.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "figure",
+       "id": "9702_2024MJ_52_q02ciii_grid1",
+       "caption": null
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 45.7
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        69.7,
+        570.0,
+        247.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "y-intercept =  …… [2]",
+        "working_gap_pt": 133.2,
+        "height_pt": 177.3
+       }
+      }
+     ],
+     "text": "Determine the y-intercept of the line of best fit. Include the absolute uncertainty in your\nanswer.\ny-intercept =  ......................................................... [2]",
+     "marks": 2,
+     "path": "2(c)(iv)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iv)",
+       "text": "y-intercept determined by substitution of correct point with consistent power of ten in m and x into y = mx + c.\ny-intercept of worst acceptable line determined by substitution into y = mx + c.\nuncertainty = y-intercept of line of best fit – y-intercept of worst acceptable line\nor\nuncertainty = ½ (steepest worst line y-intercept – shallowest worst line y-intercept)\nDo not accept ECF from false origin method.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          277.2,
+          784.0,
+          399.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the <i>y</i>-intercept of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the y-intercept of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "y-intercept ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "2(c)"
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      252.9,
+      570.0,
+      546.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "n =  ……",
+      "working_gap_pt": 210.0,
+      "height_pt": 293.1
+     }
+    }
+   ],
+   "text": "Using your answers to (a), (c)(iii) and (c)(iv), determine the values of n and C. Include the\nabsolute uncertainties in your values. You need not be concerned with units.\nn =  ...............................................................\nC =  ...............................................................\n[3]",
+   "marks": 3,
+   "path": "2(d)",
+   "mark_scheme": [
+    {
+     "label": "2(d)",
+     "text": "Value of n determined using gradient (n = gradient) and C given to 2 or 3 significant figures.\nValue of C determined using y-intercept with method shown.\n2\nC =\ny-intercept\n10\nAbsolute uncertainties in n and C.\nuncertainty in n = uncertainty in gradient\nand\n2\n2\n−\n2\nmin worst y-intercept\nmax worst y-intercept\n10\n10\nΔC =C −\nor ΔC =\nworst y-intercept\n10\n2\nClear method must be shown with ΔC correctly evaluated.",
+     "codes": [
+      "1",
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        310.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Using your answers to <b>(a)</b>, <b>(c)(iii)</b> and <b>(c)(iv)</b>, determine the values of <i>n</i> and <i>C</i>. Include the absolute uncertainties in your values. You need not be concerned with units.",
+     "text": "Using your answers to (a), (c)(iii) and (c)(iv), determine the values of n and C. Include the absolute uncertainties in your values. You need not be concerned with units."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "n ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "C ="
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "e",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      551.9,
+      570.0,
+      755.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "L =  …… cm [1]",
+      "working_gap_pt": 133.2,
+      "height_pt": 203.6
+     }
+    }
+   ],
+   "text": "The experiment is repeated. Determine the length L of the rod that gives a value of T of\n0.10 ms.\nL =  ................................................... cm [1]\n[Total: 15]",
+   "marks": 1,
+   "path": "2(e)",
+   "mark_scheme": [
+    {
+     "label": "2(e)",
+     "text": "Value of L determined (non-zero) to a minimum of 2 significant figures from (c)(iii) and (c)(iv) or (d) with correct substitution\nand correct power of ten.\nUnits of T and either C or y-intercept must be consistent.\n2\nlogT −log\nlog10−y-intercept\nC\nlogL =\n=\nn\nn\nlog10−y-intercept\nL =10\nn\nor\nn\nTC\nL =\n2",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        312.3,
+        784.0,
+        520.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The experiment is repeated. Determine the length <i>L</i> of the rod that gives a value of <i>T</i> of 0.10 ms.",
+     "text": "The experiment is repeated. Determine the length L of the rod that gives a value of T of 0.10 ms."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "L =",
+     "unit": "cm"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  }
+ ],
+ "total_marks": 15,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2024,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 5,
+ "variant": 2,
+ "paper_code": "9702/52",
+ "paper_type": "planning_analysis_evaluation",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student investigates the resonant frequency of a metal rod. The metal rod of length <i>L</i> is suspended from two rubber loops. A sensitive microphone with a cone is positioned at one end of the rod. The microphone is attached to an oscilloscope, as shown in Fig. 2.1.",
+   "text": "A student investigates the resonant frequency of a metal rod. The metal rod of length L is suspended from two rubber loops. A sensitive microphone with a cone is positioned at one end of the rod. The microphone is attached to an oscilloscope, as shown in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2024MJ_52_q02_fig2-1",
+   "caption": "Fig. 2.1 (not to scale)"
+  },
+  {
+   "type": "text",
+   "html": "The rod is hit gently with a hammer.",
+   "text": "The rod is hit gently with a hammer."
+  },
+  {
+   "type": "text",
+   "html": "The period <i>T</i> of the trace produced on the oscilloscope is determined.",
+   "text": "The period T of the trace produced on the oscilloscope is determined."
+  },
+  {
+   "type": "text",
+   "html": "The experiment is repeated for different values of <i>L</i>.",
+   "text": "The experiment is repeated for different values of L."
+  },
+  {
+   "type": "text",
+   "html": "It is suggested that <i>T</i> and <i>L</i> are related by the equation",
+   "text": "It is suggested that T and L are related by the equation"
+  },
+  {
+   "type": "text",
+   "html": "<i>T</i> = \\(\\frac{2L^{n}}{C}\\)",
+   "text": "T = (2Ln)/(C)"
+  },
+  {
+   "type": "text",
+   "html": "where <i>C</i> and <i>n</i> are constants.",
+   "text": "where C and n are constants."
+  }
+ ]
+}
