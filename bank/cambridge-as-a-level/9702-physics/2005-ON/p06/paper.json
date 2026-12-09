@@ -37,12 +37,121 @@
     595.0,
     793.9
    ]
+  },
+  {
+   "kind": "options_list",
+   "page": 4,
+   "bbox": [
+    0.0,
+    60.0,
+    595.0,
+    284.2
+   ]
   }
  ],
+ "options": [
+  {
+   "letter": "A",
+   "name": "Astrophysics and Cosmology",
+   "questions": [
+    1,
+    2,
+    3
+   ],
+   "heading": {
+    "page": 4,
+    "bbox": [
+     30.0,
+     308.0,
+     570.0,
+     348.2
+    ]
+   },
+   "marks": 20
+  },
+  {
+   "letter": "F",
+   "name": "The Physics of Fluids",
+   "questions": [
+    4,
+    5,
+    6
+   ],
+   "heading": {
+    "page": 7,
+    "bbox": [
+     30.0,
+     61.0,
+     570.0,
+     101.2
+    ]
+   },
+   "marks": 20
+  },
+  {
+   "letter": "M",
+   "name": "Medical Physics",
+   "questions": [
+    7,
+    8,
+    9
+   ],
+   "heading": {
+    "page": 11,
+    "bbox": [
+     30.0,
+     61.0,
+     570.0,
+     101.2
+    ]
+   },
+   "marks": 20
+  },
+  {
+   "letter": "P",
+   "name": "Environmental Physics",
+   "questions": [
+    10,
+    11,
+    12
+   ],
+   "heading": {
+    "page": 14,
+    "bbox": [
+     30.0,
+     61.0,
+     570.0,
+     101.2
+    ]
+   },
+   "marks": 20
+  },
+  {
+   "letter": "T",
+   "name": "Telecommunications",
+   "questions": [
+    13,
+    14,
+    15
+   ],
+   "heading": {
+    "page": 18,
+    "bbox": [
+     30.0,
+     61.0,
+     570.0,
+     101.2
+    ]
+   },
+   "marks": 20
+  }
+ ],
+ "answer_options": 2,
  "questions": 15,
  "marks_found": 100,
  "checks": {
-  "marks_match_total": false
+  "marks_match_total": true,
+  "options_each": 20
  },
  "question_ids": [
   "9702_2005ON_06_q01",
