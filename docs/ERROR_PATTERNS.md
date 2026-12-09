@@ -1909,3 +1909,21 @@ local builds of 0625 2005-MJ 02 / 2019-MJ 21, 0620 2005-MJ 02 / 2024-MJ 41, 0607
      (c) Old portrait MS (9702, pre-2013): a lowercase 'total' inside a sentence ('put a ringed total [4]', 'total internal
      reflection', 'sum / total momentum') was taken for the printed total: the word and the line's mark were dropped
      (2009 ON 31 1(b) [4], 1(c)(i); 2009 ON 21 q3, 33 q1; 2005 ON 06 q13). Now kept when a word stands before it.
+## AS & A Level Physics 9702 - batch A1 (2024-FM .. 2026-FM, 95 papers, 2026-12-09)
+GitHub pass 1 (run 48311241790): 95/95 exact totals; 270 reasons (fig_overlap 98, ms_table 72, ms_marksum 48 ...).
+482. (A1, my own 477 too wide) Printed graphs WITH a caption ('Fig. 4.2', a graph to read from) were also taken as graph
+     grids: a second crop 'grid1' over the captioned figure, grown up the page over other figures and sentences (90 reasons
+     in A1, 46 grids in approved A0 2019-MJ / 2026-MJ / 2009-ON). extract: a grid is skipped when a captioned figure covers
+     it or a 'Fig. n.m' line sits within 45 pt under it. Real grids to plot on (no caption) stay.
+483. (tried, reverted) MCQ option crop clamps (store.py sibling clamp, store_options row cut at the letter's edge) changed
+     nothing for the A1 cases: the option boxes come from the option splitter before the crop. See 486.
+484. (A1) '(c) (i) Plot a graph of 1/V ...': the cuts for (c) and (c)(i) on one line were 3.0 pt apart; the 3 pt sliver with
+     the numerators' tops and the fraction bar was dropped (2024 ON 33, 2025 ON 33 coverage). 9702: same-line label cuts are
+     merged whatever the gap (as pre-2013 papers already were).
+485. (A1) Planning MS (2024 FM 52, 2025 MJ 52 / 54, 2025 ON 51): D-rows continued on the next page with an EMPTY Marks cell
+     lost their Answer | Marks rule (taken for the table's right border: no text right of it), so the row was laid out with
+     the Q column as its answer (text over the Q column, raw positions). 9702: the rule stays when another full rule stands
+     further right. KNOWN cosmetic: 2026 FM 52 D10 label a little left (inside the Q column edge).
+486. KNOWN (A1): MCQ option crops reach the neighbour's letter or half of the next option (2024 FM 12 q13, 2024 ON 12 q24,
+     2025 MJ 12 q20 fractions as options) and 2024 MJ 12 q19 (question + fraction options as one picture, C and D cut):
+     papers 2024-FM 12, 2024-MJ 12, 2024-ON 12, 2025-MJ 12 not approved until fixed (store_options option boxes, 9702-gated; next batch).

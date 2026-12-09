@@ -12,21 +12,106 @@
  ],
  "created": "2026-12-09T13:20:25+00:00",
  "phases": {
-  "build": [],
-  "claude": [],
+  "build": [
+   {
+    "start": "2026-12-09T13:20:42+00:00",
+    "end": "2026-12-09T13:40:44+00:00"
+   }
+  ],
+  "claude": [
+   {
+    "start": "2026-12-09T13:43:42+00:00",
+    "end": "2026-12-09T13:52:21+00:00"
+   }
+  ],
   "claude1": [],
   "claude2": [],
   "review": [],
   "fix": []
  },
- "github_runs": [],
+ "github_runs": [
+  {
+   "id": 48311241790,
+   "name": "Question bank",
+   "branch": "main",
+   "conclusion": null,
+   "start": "2026-12-09T13:20:43Z",
+   "end": "2026-12-09T13:20:48Z",
+   "minutes": 0.1
+  }
+ ],
  "counts": {},
- "errors": [],
+ "errors": [
+  {
+   "pattern": "482",
+   "kind": "new",
+   "what": "captioned graphs also taken as graph grids (my 477 too wide)",
+   "fix": "skip captioned",
+   "found_by": "claude",
+   "at": "2026-12-09T13:52:21+00:00"
+  },
+  {
+   "pattern": "484",
+   "kind": "new",
+   "what": "same-line label cuts 3 pt apart: fraction bar dropped",
+   "fix": "merge same-line cuts (9702)",
+   "found_by": "claude",
+   "at": "2026-12-09T13:52:21+00:00"
+  },
+  {
+   "pattern": "485",
+   "kind": "new",
+   "what": "planning D-rows with empty Marks cell laid out in Q column",
+   "fix": "keep Marks rule (9702)",
+   "found_by": "claude",
+   "at": "2026-12-09T13:52:21+00:00"
+  }
+ ],
  "tokens": [],
  "events": [
   {
    "at": "2026-12-09T13:20:25+00:00",
    "task": "start A1 --subject"
+  },
+  {
+   "at": "2026-12-09T13:20:42+00:00",
+   "task": "phase A1 build"
+  },
+  {
+   "at": "2026-12-09T13:21:41+00:00",
+   "task": "gh A1 48311241790"
+  },
+  {
+   "at": "2026-12-09T13:40:44+00:00",
+   "task": "phase A1 build"
+  },
+  {
+   "at": "2026-12-09T13:41:02+00:00",
+   "task": "pass 1 done: 270 reasons, classes"
+  },
+  {
+   "at": "2026-12-09T13:43:42+00:00",
+   "task": "phase A1 claude"
+  },
+  {
+   "at": "2026-12-09T13:51:05+00:00",
+   "task": "fixes 482-485, MS layout blast (ms_rebuild listing)"
+  },
+  {
+   "at": "2026-12-09T13:52:21+00:00",
+   "task": "phase A1 claude"
+  },
+  {
+   "at": "2026-12-09T13:52:21+00:00",
+   "task": "error A1 --pattern"
+  },
+  {
+   "at": "2026-12-09T13:52:21+00:00",
+   "task": "error A1 --pattern"
+  },
+  {
+   "at": "2026-12-09T13:52:21+00:00",
+   "task": "error A1 --pattern"
   }
  ]
 }

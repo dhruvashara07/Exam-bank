@@ -305,6 +305,8 @@ def raw_segments(doc, bnds):
         # cuts apart and leave a sliver piece for '(b)' (a gap of 3 pt or less is dropped anyway)
         if bnds[i - 1]['page'] == bnds[i]['page'] and abs(bnds[i - 1]['y'] - bnds[i]['y']) < 1 \
                 and (cuts[i] - cuts[i - 1] > 3 or
+                     (cuts[i] > cuts[i - 1] and subjects.is_alevel(subjects.path_syl(doc.name) or '')) or   # 9702 (A1 484):
+                     #  a 3 pt sliver held the fraction bar of '(c) (i) Plot a graph of 1/V ...' (2024 ON 33, 2025 ON 33)
                      (cuts[i] > cuts[i - 1] and
                       int((re.search(r'/((?:19|20)\d\d)-', doc.name or '') or [0, '9999'])[1]) < 2013)):
             cuts[i] = cuts[i - 1]        # same line: one cut, the higher one (a 3 pt sliver would be
@@ -1924,7 +1926,11 @@ def extract(pdf_path, syllabus, year, session, pv):
                 gaps_ = sorted(b - a for a, b in zip(v_, v_[1:]))
                 return len(v_) >= 20 and gaps_ and gaps_[len(gaps_) // 2] <= 10
             gb_ = fitz.Rect(min(gx_), min(gy_), max(gx_), max(gy_)) if gx_ and gy_ else fitz.Rect()
-            if dense_(hx_) and dense_(vx_) and gb_.width > 120 and gb_.height > 120:
+            if dense_(hx_) and dense_(vx_) and gb_.width > 120 and gb_.height > 120 and not any(
+                    f_.get('page') == s['page'] and (fitz.Rect(f_['bbox']) & gb_).get_area() > 0.5 * gb_.get_area() for f_ in found) \
+                    and not any(re.match(r'Fig(?:ure|\.)\s*\d', l_['text'].strip()) and 0 <= l_['y0'] - gb_.y1 <= 45
+                                and l_['x0'] < gb_.x1 and l_['x1'] > gb_.x0 for l_ in lines if l_.get('page', s['page']) == s['page']):
+                # (A1 482) a printed graph with its own caption ('Fig. 4.2') is that figure, not a grid to plot on
                 for _k in range(3):                            # the frame, axes and tick marks touching the grid, then the
                     for d_ in pg_.get_drawings():              # scale numbers / axis labels beside it (short words)
                         r_ = fitz.Rect(d_['rect'])

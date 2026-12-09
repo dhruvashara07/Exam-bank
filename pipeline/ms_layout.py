@@ -1793,6 +1793,8 @@ def _cell_fallback(u, first):
     cx_ = [t['x'] + t['w'] / 2 for t in u['text']]
     four = bool(first) and len([w for w in first['new_w'] if w >= 20]) == 4
     while len(full) >= (4 if four else 2) and not any(c > full[-1] for c in cx_):
+        if MP.ALEVEL and any(x > full[-1] + 20 and c >= 0.6 * h for x, c in cov.items()):
+            break                                     # 9702 (A1 485): an empty Marks cell - the table's border is further right
         full.pop()                                    # the table's own right border (2016 MJ 43: 9 pt inside the cut)
                                                       # (not the Guidance rule of an empty Guidance cell, 2026 MJ 41 q8)
     left = [x for x, c in cov.items() if x <= 20 and c >= 0.6 * h]
