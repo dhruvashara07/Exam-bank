@@ -1,0 +1,39 @@
+{
+ "paper": "9702_2009ON_33",
+ "pipeline_version": "2.1",
+ "checked_at": "2026-12-09T08:27Z",
+ "clean": false,
+ "warnings": 0,
+ "problems": [
+  {
+   "id": "9702_2009ON_33",
+   "kind": "marks",
+   "detail": "marks found 0, cover 40",
+   "blocking": true
+  },
+  {
+   "id": "9702_2009ON_33",
+   "kind": "coverage",
+   "detail": "page 3: 4053 px of print outside every piece near [144, 65, 424, 76]",
+   "blocking": true
+  },
+  {
+   "id": "9702_2009ON_33_q01",
+   "kind": "piece",
+   "detail": "1(f) p7: page furniture 'BLANK PAGE' inside",
+   "blocking": true
+  }
+ ],
+ "flags": [
+  {
+   "id": "9702_2009ON_33_q02",
+   "kind": "flag",
+   "detail": "mark scheme row 2(i) has no matching part in the paper"
+  }
+ ],
+ "text_score_min": 1.0,
+ "text_scores": {
+  "9702_2009ON_33_q01": 1.0,
+  "9702_2009ON_33_q02": 1.0
+ }
+}

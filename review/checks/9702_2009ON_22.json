@@ -1,0 +1,32 @@
+{
+ "paper": "9702_2009ON_22",
+ "pipeline_version": "2.1",
+ "checked_at": "2026-12-09T08:27Z",
+ "clean": false,
+ "warnings": 1,
+ "problems": [
+  {
+   "id": "9702_2009ON_22",
+   "kind": "coverage",
+   "detail": "page 4: 2843 px of print outside every piece near [166, 65, 402, 76]",
+   "blocking": true
+  },
+  {
+   "id": "9702_2009ON_22_q07",
+   "kind": "text",
+   "detail": "editable text has 96% of the printed words",
+   "blocking": false
+  }
+ ],
+ "flags": [],
+ "text_score_min": 0.955,
+ "text_scores": {
+  "9702_2009ON_22_q01": 1.0,
+  "9702_2009ON_22_q02": 1.0,
+  "9702_2009ON_22_q03": 1.0,
+  "9702_2009ON_22_q04": 1.0,
+  "9702_2009ON_22_q05": 1.0,
+  "9702_2009ON_22_q06": 1.0,
+  "9702_2009ON_22_q07": 0.955
+ }
+}

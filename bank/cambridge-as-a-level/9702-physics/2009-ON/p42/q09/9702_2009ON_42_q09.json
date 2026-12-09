@@ -1,0 +1,358 @@
+{
+ "id": "9702_2009ON_42_q09",
+ "number": 9,
+ "segments": [
+  {
+   "page": 20,
+   "bbox": [
+    30.0,
+    126.3,
+    570.0,
+    531.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 57.4,
+    "height_pt": 405.2
+   }
+  }
+ ],
+ "text": "9\nAn amplifier incorporating an operational amplifier (op-amp) has three inputs A, B and C, as\nshown in Fig. 9.1.\n8.0kΩ\n2.0kΩ\nRF\nA\n+9V\n4.0kΩ\nB\n–\n8.0kΩ\nC\n+\nVA\nVB\n–9V\nVOUT\nVC\nNegative feedback is provided by the resistor RF of resistance 8.0 k\u0004.\nFor each of the inputs A, B and C, the amplifier may be considered as a single input amplifier.\nThat is, each input is independent of the other two.\nWhen the amplifier is not saturated, the output potential VOUT is given by the expression\nVOUT = –(4VA + GVB + VC),\nwhere VA, VB and VC are the input potentials of the inputs A, B and C respectively and G is a\nconstant.",
+ "marks": 5,
+ "figures": [
+  {
+   "caption": "Fig. 9.1",
+   "page": 20,
+   "bbox": [
+    82.0,
+    173.0,
+    486.0,
+    375.5
+   ],
+   "id": "9702_2009ON_42_q09_fig9-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 9.2",
+   "page": 21,
+   "bbox": [
+    128.0,
+    335.5,
+    440.5,
+    553.5
+   ],
+   "id": "9702_2009ON_42_q09c_fig9-2",
+   "part": "(c)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 20,
+     "bbox": [
+      30.0,
+      540.3,
+      570.0,
+      676.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 136.2
+     }
+    }
+   ],
+   "text": "State two effects of negative feedback on an amplifier.\n1.  ......................................................................................................................................\n..........................................................................................................................................\n2.  ......................................................................................................................................\n..........................................................................................................................................\n[2]",
+   "marks": 2,
+   "path": "9(a)",
+   "mark_scheme_on": "9",
+   "content": [
+    {
+     "type": "text",
+     "html": "State two effects of negative feedback on an amplifier.",
+     "text": "State two effects of negative feedback on an amplifier."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "1."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "2."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 21,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      261.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 157.6,
+      "height_pt": 200.2
+     }
+    }
+   ],
+   "text": "In the expression for the output potential VOUT , the constant G is the gain associated\nwith input B. Show that the numerical value of G is 2.\n[1]",
+   "marks": 1,
+   "path": "9(b)",
+   "mark_scheme_on": "9",
+   "content": [
+    {
+     "type": "text",
+     "html": "In the expression for the output potential <i>V</i><sub>OUT </sub>, the constant <i>G</i> is the gain associated with input B. Show that the numerical value of <i>G</i> is 2.",
+     "text": "In the expression for the output potential VOUT , the constant G is the gain associated with input B. Show that the numerical value of G is 2."
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 157.6
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 21,
+     "bbox": [
+      30.0,
+      268.0,
+      570.0,
+      555.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 29.4,
+      "height_pt": 287.5
+     }
+    }
+   ],
+   "text": "The input potentials VA, VB and VC are either zero or 1.0 V.\nThe magnitudes of some output potentials for different combinations of VA, VB and VC\nare shown in Fig. 9.2.\nVA / V\nVB / V\nVC / V\nVOUT / V\n0\n0\n1\n1\n0\n1\n0\n……\n1\n0\n0\n4\n1\n0\n1\n5\n1\n1\n0\n……\n1\n1\n1\n……",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 21,
+       "bbox": [
+        30.0,
+        561.9,
+        570.0,
+        583.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 3.9,
+        "height_pt": 21.1
+       }
+      }
+     ],
+     "text": "Complete Fig. 9.2 for the three remaining values of VOUT .\n[1]",
+     "marks": 1,
+     "path": "9(c)(i)",
+     "mark_scheme_on": "9",
+     "content": [
+      {
+       "type": "text",
+       "html": "Complete Fig. 9.2 for the three remaining values of <i>V</i><sub>OUT </sub>.",
+       "text": "Complete Fig. 9.2 for the three remaining values of VOUT ."
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 21,
+       "bbox": [
+        30.0,
+        587.8,
+        570.0,
+        633.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 45.2
+       }
+      }
+     ],
+     "text": "Suggest a use for this circuit.\n............................................................................................................................ [1]",
+     "marks": 1,
+     "path": "9(c)(ii)",
+     "mark_scheme_on": "9",
+     "content": [
+      {
+       "type": "text",
+       "html": "Suggest a use for this circuit.",
+       "text": "Suggest a use for this circuit."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "9(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The input potentials <i>V</i><sub>A</sub>, <i>V</i><sub>B</sub> and <i>V</i><sub>C</sub> are either zero or 1.0 V.",
+     "text": "The input potentials VA, VB and VC are either zero or 1.0 V."
+    },
+    {
+     "type": "text",
+     "html": "The magnitudes of some output potentials for different combinations of <i>V</i><sub>A</sub>, <i>V</i><sub>B</sub> and <i>V</i><sub>C</sub> are shown in Fig. 9.2.",
+     "text": "The magnitudes of some output potentials for different combinations of VA, VB and VC are shown in Fig. 9.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2009ON_42_q09c_fig9-2",
+     "caption": "Fig. 9.2"
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "mark_scheme": [
+  {
+   "label": "9",
+   "text": "………(1 each, max 2)\n......................................................... B2\n[2]\nF\nI\n= – 8.0 / 4.0 ......................................................................................................M1\n[1]\n........................................................................................................... A1\n[1]\nadding / mixing signals with ‘weighting’\n....................................................... B1\n[1]\n[Total: 5]\n.....................................................................................................M1\n............................................. A1\n[3]\nwhen energy of electron produces a single photon\n................................ B1\n[1]\n....................................................................................................M1\n0\n[3]\n0\nlow-energy photons (far) less penetrating ............................................... B1\n........................................ B1\n[3]\n[Total: 10]\n..................................................................... B1\n[1]\n......................................................................................C1\n= 100 kHz ........................................................................................ A1\n[2]\n.......................................................................................... A1\n[1]\n....................................................................................... B1\n.................................................................. B1\n............. B1\n[3]\n................................................................................................................ B1\n[1]\n[Total: 8]\n...................................................................................................... B1\n[1]\n[1]\n............................................. B1\n........................... B1\n................................................................. B1\n................................................ B1\n[5]\n[Total: 7]",
+   "codes": [],
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      46.35100173950195,
+      96.7,
+      551.795166015625,
+      600.0
+     ]
+    },
+    {
+     "page": 6,
+     "bbox": [
+      46.35100173950195,
+      64.7,
+      551.8016357421875,
+      459.2
+     ]
+    }
+   ]
+  }
+ ],
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2009,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "total_marks": 5,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "An amplifier incorporating an operational amplifier (op-amp) has three inputs A, B and C, as shown in Fig. 9.1.",
+   "text": "An amplifier incorporating an operational amplifier (op-amp) has three inputs A, B and C, as shown in Fig. 9.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2009ON_42_q09_fig9-1",
+   "caption": "Fig. 9.1"
+  },
+  {
+   "type": "text",
+   "html": "Negative feedback is provided by the resistor R<sub>F</sub> of resistance 8.0 k\u0004.",
+   "text": "Negative feedback is provided by the resistor RF of resistance 8.0 k\u0004."
+  },
+  {
+   "type": "text",
+   "html": "For each of the inputs A, B and C, the amplifier may be considered as a single input amplifier. That is, each input is independent of the other two.",
+   "text": "For each of the inputs A, B and C, the amplifier may be considered as a single input amplifier. That is, each input is independent of the other two."
+  },
+  {
+   "type": "text",
+   "html": "When the amplifier is not saturated, the output potential <i>V</i><sub>OUT</sub> is given by the expression",
+   "text": "When the amplifier is not saturated, the output potential VOUT is given by the expression"
+  },
+  {
+   "type": "text",
+   "html": "<i>V</i><sub>OUT</sub> = –(4<i>V</i><sub>A</sub> + <i>GV</i><sub>B</sub> + <i>V</i><sub>C</sub>),",
+   "text": "VOUT = –(4VA + GVB + VC),"
+  },
+  {
+   "type": "text",
+   "html": "where <i>V</i><sub>A</sub>, <i>V</i><sub>B</sub> and <i>V</i><sub>C</sub> are the input potentials of the inputs A, B and C respectively and <i>G</i> is a constant.",
+   "text": "where VA, VB and VC are the input potentials of the inputs A, B and C respectively and G is a constant."
+  }
+ ]
+}

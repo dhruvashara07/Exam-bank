@@ -1,0 +1,612 @@
+{
+ "id": "9702_2009ON_52_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    61.3,
+    570.0,
+    436.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 55.5,
+    "height_pt": 375.2
+   }
+  },
+  {
+   "page": 6,
+   "bbox": [
+    30.0,
+    61.0,
+    570.0,
+    132.5
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 10.2,
+    "height_pt": 71.5
+   }
+  }
+ ],
+ "text": "2\nAn experiment is carried out to investigate how the time t for a steel ball to fall through air\nvaries with the height h through which it falls.\nThe equipment is set up as shown in Fig. 2.1.\nelectromagnet\nsteel ball\nto start timer\nh\nlight gates\nto stop timer\nAn electromagnet is used to release the ball. As soon as the ball is released, it passes a light\ngate, which starts a timer. As the ball passes the lower light gate, the timer is stopped.\nIt is suggested that t and h are related by the equation\nh = 1\n2gt 2\nwhere g is the acceleration of free fall.",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 5,
+   "bbox": [
+    106.5,
+    134.5,
+    462.5,
+    395.5
+   ],
+   "id": "9702_2009ON_52_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 2.2",
+   "page": 6,
+   "bbox": [
+    126.5,
+    250.0,
+    567.0,
+    489.5
+   ],
+   "id": "9702_2009ON_52_q02b_fig2-2",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      139.3,
+      570.0,
+      214.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "gradient = …… [1]",
+      "working_gap_pt": 32.8,
+      "height_pt": 75.2
+     }
+    }
+   ],
+   "text": "A graph is plotted with t 2 on the y-axis and h on the x-axis. Express the gradient in\nterms of g.\ngradient = ................................................. [1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme_on": "2",
+   "content": [
+    {
+     "type": "text",
+     "html": "A graph is plotted with <i>t </i><sup>2</sup> on the <i>y</i>-axis and <i>h</i> on the <i>x</i>-axis. Express the gradient in terms of <i>g</i>.",
+     "text": "A graph is plotted with t 2 on the y-axis and h on the x-axis. Express the gradient in terms of g."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "gradient ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      221.3,
+      570.0,
+      514.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 30.6,
+      "height_pt": 292.7
+     }
+    }
+   ],
+   "text": "Values of h and t are given in Fig. 2.2.\nh / m\nt  / s\n0.60\n0.35 ± 0.01\n0.75\n0.39 ± 0.01\n0.90\n0.43 ± 0.01\n1.00\n0.45 ± 0.01\n1.15\n0.49 ± 0.01\n1.30\n0.52 ± 0.01\nCalculate and record values of t 2 in Fig. 2.2. Include the absolute uncertainties.\n[3]",
+   "marks": 3,
+   "path": "2(b)",
+   "mark_scheme_on": "2",
+   "content": [
+    {
+     "type": "text",
+     "html": "Values of <i>h</i> and <i>t</i> are given in Fig. 2.2.",
+     "text": "Values of h and t are given in Fig. 2.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2009ON_52_q02b_fig2-2",
+     "caption": "Fig. 2.2"
+    },
+    {
+     "type": "text",
+     "html": "Calculate and record values of <i>t </i><sup>2</sup> in Fig. 2.2. Include the absolute uncertainties.",
+     "text": "Calculate and record values of t 2 in Fig. 2.2. Include the absolute uncertainties."
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        520.5,
+        570.0,
+        540.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 2.1,
+        "height_pt": 19.5
+       }
+      }
+     ],
+     "text": "Plot a graph of t 2 / s2 against h / m. Include error bars for t 2.\n[2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme_on": "2",
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of <i>t </i><sup>2</sup> / s<sup>2</sup> against <i>h </i>/ m. Include error bars for <i>t </i><sup>2</sup>.",
+       "text": "Plot a graph of t 2 / s2 against h / m. Include error bars for t 2."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        546.5,
+        570.0,
+        579.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 32.5
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph.\nBoth lines should be clearly labelled.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme_on": "2",
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled.",
+       "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        585.5,
+        570.0,
+        771.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient =  …… [2]",
+        "working_gap_pt": 143.4,
+        "height_pt": 186.0
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        63.0,
+        570.0,
+        679.5
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 46.7,
+        "height_pt": 616.5
+       }
+      }
+     ],
+     "text": "Determine the gradient of the line of best fit. Include the uncertainty in your\nanswer.\ngradient =  ................................................ [2]\n0.30\n0.28\nt2/s2\n0.26\n0.24\n0.22\n0.20\n0.18\n0.16\n0.14\n0.12\n0.10\n0.60\n0.70\n0.80\n0.90\n1.00\n1.10\n1.20\n1.30\nh/m",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme_on": "2",
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the line of best fit. Include the uncertainty in your answer.",
+       "text": "Determine the gradient of the line of best fit. Include the uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "text",
+       "html": "0.30",
+       "text": "0.30"
+      },
+      {
+       "type": "text",
+       "html": "0.28",
+       "text": "0.28"
+      },
+      {
+       "type": "text",
+       "html": "<i>t</i><sup>2</sup> / s<sup>2</sup>",
+       "text": "t2 / s2"
+      },
+      {
+       "type": "text",
+       "html": "0.26",
+       "text": "0.26"
+      },
+      {
+       "type": "text",
+       "html": "0.24",
+       "text": "0.24"
+      },
+      {
+       "type": "text",
+       "html": "0.22",
+       "text": "0.22"
+      },
+      {
+       "type": "text",
+       "html": "0.20",
+       "text": "0.20"
+      },
+      {
+       "type": "text",
+       "html": "0.18",
+       "text": "0.18"
+      },
+      {
+       "type": "text",
+       "html": "0.16",
+       "text": "0.16"
+      },
+      {
+       "type": "text",
+       "html": "0.14",
+       "text": "0.14"
+      },
+      {
+       "type": "text",
+       "html": "0.12",
+       "text": "0.12"
+      },
+      {
+       "type": "text",
+       "html": "0.10 0.60 0.70 0.80 0.90 1.00 1.10 1.20 1.30",
+       "text": "0.10 0.60 0.70 0.80 0.90 1.00 1.10 1.20 1.30"
+      },
+      {
+       "type": "text",
+       "html": "<i>h</i> / m",
+       "text": "h / m"
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 46.7
+      }
+     ]
+    }
+   ],
+   "path": "2(c)"
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      233.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "g =  …… [3]",
+      "working_gap_pt": 129.2,
+      "height_pt": 171.7
+     }
+    }
+   ],
+   "text": "Using your answer to (c)(iii), determine the value of g. Include the absolute uncertainty\nin your value and an appropriate unit.\ng =  ................................................ [3]",
+   "marks": 3,
+   "path": "2(d)",
+   "mark_scheme_on": "2",
+   "content": [
+    {
+     "type": "text",
+     "html": "Using your answer to <b>(c)(iii)</b>, determine the value of <i>g</i>. Include the absolute uncertainty in your value and an appropriate unit.",
+     "text": "Using your answer to (c)(iii), determine the value of g. Include the absolute uncertainty in your value and an appropriate unit."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "g ="
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "e",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      239.7,
+      570.0,
+      259.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 19.3
+     }
+    }
+   ],
+   "text": "The experiment is repeated from the top of a building.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        265.7,
+        570.0,
+        409.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "b =  …… m [1]",
+        "working_gap_pt": 100.9,
+        "height_pt": 143.3
+       }
+      }
+     ],
+     "text": "The time taken for the steel ball to fall is 2.21 ± 0.01 s. Using your value of g,\ncalculate the height b of the building.\nb =  ............................................ m [1]",
+     "marks": 1,
+     "path": "2(e)(i)",
+     "mark_scheme_on": "2",
+     "content": [
+      {
+       "type": "text",
+       "html": "The time taken for the steel ball to fall is 2.21 ± 0.01 s. Using your value of <i>g</i>, calculate the height <i>b</i> of the building.",
+       "text": "The time taken for the steel ball to fall is 2.21 ± 0.01 s. Using your value of g, calculate the height b of the building."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "b =",
+       "unit": "m"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        415.8,
+        570.0,
+        637.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "percentage uncertainty =  …… % [1]",
+        "working_gap_pt": 129.2,
+        "height_pt": 221.7
+       }
+      }
+     ],
+     "text": "Determine the percentage uncertainty in b.\npercentage uncertainty =  ............................................ % [1]",
+     "marks": 1,
+     "path": "2(e)(ii)",
+     "mark_scheme_on": "2",
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the percentage uncertainty in <i>b</i>.",
+       "text": "Determine the percentage uncertainty in b."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "percentage uncertainty =",
+       "unit": "%"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "2(e)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The experiment is repeated from the top of a building.",
+     "text": "The experiment is repeated from the top of a building."
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "mark_scheme": [
+  {
+   "label": "2",
+   "text": "",
+   "codes": [],
+   "segments": [
+    {
+     "page": 2,
+     "bbox": [
+      46.60187911987305,
+      590.3,
+      551.9723510742188,
+      603.1
+     ]
+    }
+   ]
+  }
+ ],
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2009,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 5,
+ "variant": 2,
+ "paper_code": "9702/52",
+ "paper_type": "planning_analysis_evaluation",
+ "total_marks": 15,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "An experiment is carried out to investigate how the time <i>t</i> for a steel ball to fall through air varies with the height <i>h</i> through which it falls.",
+   "text": "An experiment is carried out to investigate how the time t for a steel ball to fall through air varies with the height h through which it falls."
+  },
+  {
+   "type": "text",
+   "html": "The equipment is set up as shown in Fig. 2.1.",
+   "text": "The equipment is set up as shown in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2009ON_52_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "An electromagnet is used to release the ball. As soon as the ball is released, it passes a light gate, which starts a timer. As the ball passes the lower light gate, the timer is stopped.",
+   "text": "An electromagnet is used to release the ball. As soon as the ball is released, it passes a light gate, which starts a timer. As the ball passes the lower light gate, the timer is stopped."
+  },
+  {
+   "type": "text",
+   "html": "It is suggested that <i>t</i> and <i>h</i> are related by the equation",
+   "text": "It is suggested that t and h are related by the equation"
+  },
+  {
+   "type": "text",
+   "html": "<i>h</i> = \\(\\frac{1}{2}\\) <i>gt </i><sup>2</sup>",
+   "text": "h = (1)/(2) gt 2"
+  },
+  {
+   "type": "text",
+   "html": "where <i>g</i> is the acceleration of free fall.",
+   "text": "where g is the acceleration of free fall."
+  }
+ ]
+}
