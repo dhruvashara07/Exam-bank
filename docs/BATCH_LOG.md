@@ -28,6 +28,7 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 | OWED2 | 2005-MJ 2015-MJ 2018-FM 2018-MJ 2018-ON 2019-FM 2019-MJ 2019-ON 2020-FM 2020-MJ 2020-ON 2021-FM 2021-MJ 2021-ON 2022-FM 2022-MJ 2022-ON 2023-FM 2023-MJ 2023-ON 2024-FM 2024-MJ 2024-ON 2025-FM 2025-MJ 2025-ON 2026-FM 2026-MJ |  | 0.0 | 0 | 0.0 | 0.0 | 0.0 | 0.0 |  | 0 | 0 | n/a |
 | RD |  |  | 0.0 | 0 | 0.0 | 0.0 | 13.2 | 13.2 |  | 0 | 0 | n/a |
 | RD2 | 2014-MJ 2018-MJ 2018-ON 2019-ON 2020-MJ 2020-ON 2021-FM 2021-MJ 2021-ON 2022-FM 2022-MJ 2022-ON 2023-FM 2023-MJ 2023-ON 2024-FM 2024-MJ 2024-ON 2025-FM 2025-MJ 2025-ON 2026-FM 2026-MJ | 0 | 0.0 | 0 | 0.0 | 0.0 | 89.8 | 89.8 | 16 | 9 | 2 | n/a |
+| T0 |  |  | 0.0 | 0 | 0.0 | 0.0 | 0.0 | 0.0 |  | 0 | 0 | n/a |
 
 ## Errors per batch (new = first time, repeat = a pattern seen before: the doc or the fix failed)
 

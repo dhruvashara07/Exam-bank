@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Topic Tags Review</title>
+<meta name="claude:search" content="A review page for syllabus topic tags on past exam questions. Each question is listed with its parts, and each part shows the topic codes, practical-skill codes, core or extended level and keyword ideas proposed for it. The reviewer accepts a part or changes its tags, answers a few rule questions, and can browse the full code list. It works like a marking checklist with chips.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a working checklist for one physics teacher on a phone - calm, exact, quick to tap.
+   IDEA: a transit board - each question is a stop, each part a line with coloured route chips (topic codes).
+   PICTURE: the progress strip + the question list itself (the working thing is the picture).
+   COLOUR and TYPE: deep green ground header, white body, lime-white chips, coral for trouble; Inter Tight + Inter.
+   LAYOUT: one column up to 880px; sticky filter bar; cards with ruled part rows. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1714);--ink:light-dark(#14201c,#e6efe9);--mute:light-dark(#5b6b65,#9db0a8);--line:light-dark(#dfe7e3,#24332d);--g:#00463c;--lime:light-dark(#e6f5c8,#2a3a1d);--limeink:light-dark(#21400d,#e6f5c8);--coral:#ff6f59;--amber:light-dark(#fff1d6,#3b2e12);--amberink:light-dark(#7a4b00,#ffd58a);--blue:light-dark(#e3eef6,#16283a);--blueink:light-dark(#1f4e75,#b9d7f2);--card:light-dark(#f7faf8,#141f1b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+button{font:inherit;cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.wrap{max-width:880px;margin:0 auto;padding:0 max(4vw,14px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--g);color:#fff;padding:26px 0 20px}
+header h1{font-size:clamp(28px,5vw,40px)}
+header p{margin:8px 0 0;color:#cfe3db;max-width:62ch;font-size:15px}
+.meter{margin-top:16px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.meter div{background:rgba(255,255,255,.08);border-radius:10px;padding:10px 12px}
+.meter b{display:block;font:700 clamp(22px,4vw,30px)/1 "Inter Tight",sans-serif;color:#e6f5c8}
+.meter span{font-size:13px;color:#cfe3db}
+.bar{height:6px;background:rgba(255,255,255,.15);border-radius:4px;margin-top:14px;overflow:hidden}.bar i{display:block;height:100%;background:#e6f5c8;width:0;transition:width .4s}
+.tabs{display:flex;gap:6px;margin-top:16px;flex-wrap:wrap}
+.tabs button{background:transparent;border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:999px;padding:8px 14px;min-height:40px}
+.tabs button[aria-pressed=true]{background:#e6f5c8;color:#00463c;border-color:#e6f5c8;font-weight:600}
+</style>
+<header><div class="wrap">
+  <h1 id="title">Topic tags - pilot</h1>
+  <p id="intro">Each part of each question has my proposed topic codes (main one first), practical-skill codes, Core / Extended and keyword ideas. Tap OK if right, Change if not. Low-confidence parts are marked with an orange dot.</p>
+  <div class="meter"><div><b id="mDone">0</b><span>parts reviewed</span></div><div><b id="mChg">0</b><span>changed by you</span></div><div><b id="mLow">0</b><span>low confidence</span></div></div>
+  <div class="bar"><i id="mBar"></i></div>
+  <div class="tabs" role="tablist"><button data-t="q" aria-pressed="true">Questions</button><button data-t="r" aria-pressed="false" id="tabR">Rule checks</button><button data-t="c" aria-pressed="false">Code list</button></div>
+</div></header>
+<div id="notice" class="wrap" hidden style="margin-top:12px;padding:10px 14px;border-radius:10px;background:var(--amber);color:var(--amberink)"></div>
+
+<style>
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0}
+.frow{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0}
+.frow button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px;min-height:36px;font-size:14px}
+.frow button[aria-pressed=true]{background:var(--g);color:#fff;border-color:var(--g)}
+.frow small{color:var(--mute);align-self:center;font-size:13px;margin-right:2px}
+@media(max-width:900px){.filters{position:static}}
+</style>
+<div class="filters" id="filters"><div class="wrap">
+  <div class="frow" id="fEra"><small>Syllabus</small></div>
+  <div class="frow" id="fType"><small>Paper</small></div>
+  <div class="frow" id="fShow"><small>Show</small></div>
+</div></div>
+
+<style>
+main{padding:14px 0 60px}
+.q{border:1px solid var(--line);border-radius:14px;margin:14px 0;background:var(--card);overflow:hidden}
+.qh{display:flex;gap:10px;align-items:baseline;justify-content:space-between;padding:12px 14px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.qh h3{font-size:18px}.qh .meta{color:var(--mute);font-size:13px}
+.qh button{border:1px solid var(--g);background:transparent;color:var(--ink);border-radius:8px;padding:6px 10px;min-height:36px;font-size:14px}
+.stem{padding:10px 14px;font-size:15px;color:var(--mute);white-space:pre-wrap}
+.stem.clip{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer}
+.opts{padding:0 14px 8px;font-size:14px;color:var(--mute)}.opts div.k{color:var(--ink);font-weight:600}
+.p{padding:12px 14px;border-top:1px solid var(--line)}
+.p.sub{padding:8px 14px;color:var(--mute);font-size:14px;font-style:italic}
+.ph{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.ph b{font-family:"Inter Tight",sans-serif;font-size:16px}.ph .mk{color:var(--mute);font-size:13px}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block;align-self:center}
+.ptext{font-size:15px;margin:4px 0;cursor:pointer}.ptext.clip{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+details.ms{font-size:14px;color:var(--mute);margin:2px 0 6px}details.ms summary{cursor:pointer;min-height:28px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}
+.chip{border-radius:8px;padding:3px 9px;font-size:14px;background:var(--lime);color:var(--limeink);display:inline-flex;gap:6px;align-items:center}
+.chip.main{font-weight:600;outline:1.5px solid var(--limeink)}
+.chip.off{background:var(--amber);color:var(--amberink)}
+.chip.ps{background:var(--blue);color:var(--blueink)}
+.chip.lv{background:transparent;border:1px solid var(--line);color:var(--ink)}
+.chip x{cursor:pointer;font-weight:700;padding:0 2px}
+.kw{font-size:13px;color:var(--mute)}.note{font-size:13px;color:var(--amberink)}
+.act{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+.act button{min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-weight:500}
+.act button.on.ok{background:var(--g);color:#fff;border-color:var(--g)}
+.act button.on.chg{background:var(--coral);color:#fff;border-color:var(--coral)}
+.ed{margin-top:10px;padding:12px;border:1px dashed var(--coral);border-radius:10px;background:var(--bg)}
+.ed label{display:block;font-size:13px;color:var(--mute);margin:8px 0 4px}
+.ed input,.ed textarea{width:100%;font-size:16px;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.seg{display:flex;gap:6px}.seg button{min-height:40px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.seg button[aria-pressed=true]{background:var(--g);color:#fff;border-color:var(--g)}
+.yours{font-size:12px;font-weight:600;color:var(--coral);text-transform:none}
+.empty{padding:40px 0;color:var(--mute);text-align:center}
+</style>
+<main class="wrap" id="viewQ"></main>
+
+<style>
+.rule{border:1px solid var(--line);border-radius:14px;padding:16px;margin:14px 0;background:var(--card)}
+.rule h3{font-size:19px;margin-bottom:6px}.rule p{margin:6px 0;font-size:15px}
+.rule .ex{font-size:13px;color:var(--mute)}
+.rule .act button{min-height:44px}
+.rule textarea{width:100%;font-size:16px;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);margin-top:8px}
+</style>
+<main class="wrap" id="viewR" hidden></main>
+
+<style>
+.cl input{width:100%;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);margin:14px 0 6px}
+.cl h3{font-size:18px;margin:18px 0 6px}
+.cl .row{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:10px;padding:6px 0;border-bottom:1px solid var(--line);font-size:15px}
+.cl .row code{font-weight:600}.cl .row.t2{padding-left:1em}.cl .row small{color:var(--mute);display:block}
+</style>
+<main class="wrap cl" id="viewC" hidden><input id="cSearch" placeholder="Search codes, e.g. lens or 4.2" aria-label="Search codes"><div id="cList"></div></main>
+
+<datalist id="dlCodes"></datalist><datalist id="dlPs"></datalist>
+
+<script id="data" type="application/json">/*DATA*/null</script>
+<script>
+{
+const D = JSON.parse(document.getElementById('data').textContent);
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ERA = {E3: '2023+', E2: '2016-2022', E1: 'before 2016'};
+const TYPE = {mcq: 'MCQ', theory: 'Theory', practical: 'Practical test', atp: 'Alt. to practical'};
+const removed = new Set(D.codes.filter(c => c.l === 'removed').map(c => c.c));
+const src = Object.fromEntries(D.codes.filter(c => c.s).map(c => [c.c, c.s]));
+let fb = {}, rfb = {}, db = null, coll = D.batch, rcoll = D.batch + '_rules';
+let fEra = 'all', fType = 'all', fShow = 'todo', editing = null, tab = 'q';
+const saving = {};
+
+$('#title').textContent = `Topic tags - pilot ${D.batch}`;
+document.title = `Topic Tags Review ${D.batch}`;
+$('#dlCodes').innerHTML = D.codes.map(c => `<option value="${esc(c.c)}">${esc(c.n)}</option>`).join('');
+$('#dlPs').innerHTML = D.ps.filter(p => p.l !== 'skill').map(p => `<option value="${esc(p.c)}">${esc(p.n)}</option>`).join('');
+
+const parts = () => D.qs.flatMap(q => q.parts.filter(p => p.tag).map(p => ({q, p})));
+const ans = (qid, path) => fb[qid]?.parts?.[path];
+const lowc = t => (t.conf ?? 1) < 0.8;
+
+function filters() {
+  const mk = (box, cur, opts, set) => { const b = $(box); b.querySelectorAll('button').forEach(x => x.remove());
+    for (const [k, v] of opts) { const n = document.createElement('button'); n.textContent = v; n.setAttribute('aria-pressed', String(k === cur)); n.onclick = () => { set(k); render(); }; b.append(n); } };
+  mk('#fEra', fEra, [['all','All'], ...Object.entries(ERA)], v => fEra = v);
+  mk('#fType', fType, [['all','All'], ...Object.entries(TYPE)], v => fType = v);
+  mk('#fShow', fShow, [['todo','To review'], ['low','Low confidence'], ['chg','Changed'], ['all','All']], v => fShow = v);
+}
+
+function chip(code, main, cls) {
+  const off = removed.has(code), nm = D.names[code] || '?';
+  const label = off ? `${code} ${nm} - not in current syllabus` : `${code} ${nm}`;
+  return `<span class="chip ${cls || ''} ${off ? 'off' : ''} ${main ? 'main' : ''}" title="${esc(off ? src[code] : nm)}">${esc(label)}</span>`;
+}
+
+function tagView(t, a) {
+  const v = a && a.v === 'change' ? a : t;
+  const codes = v.codes || [], ps = [...(v.ps || []), ...(v.ctx || [])];
+  return `<div class="chips">${codes.map((c, i) => chip(c, i === 0)).join('')}<span class="chip lv">${esc(v.level === 'extended' ? 'Extended' : 'Core')}</span>${a && a.v === 'change' ? '<span class="yours">your tags</span>' : ''}</div>` +
+    (ps.length ? `<div class="chips">${ps.map(c => chip(c, false, 'ps')).join('')}</div>` : '') +
+    (t.kw?.length ? `<div class="kw">keywords: ${esc(t.kw.join(' · '))}</div>` : '') +
+    (t.note ? `<div class="note">${esc(t.note)}</div>` : '') + (a?.note ? `<div class="note">your note: ${esc(a.note)}</div>` : '');
+}
+
+function editor(q, p) {
+  const a = ans(q.id, p.path), v = a && a.v === 'change' ? a : p.tag;
+  const st = { codes: [...(v.codes || [])], ps: [...(v.ps || []), ...(v.ctx || [])], level: v.level, note: a?.note || '' };
+  editing = { qid: q.id, path: p.path, st };
+  const box = document.createElement('div'); box.className = 'ed';
+  const draw = () => {
+    box.innerHTML = `<label>Topic codes (first = main)</label><div class="chips">${st.codes.map((c, i) => `<span class="chip ${removed.has(c) ? 'off' : ''} ${i ? '' : 'main'}">${esc(c + ' ' + (D.names[c] || ''))}<x data-k="codes" data-i="${i}" aria-label="remove">×</x></span>`).join('')}</div>
+      <input list="dlCodes" id="edC" placeholder="Add a code - type a number or a word">
+      <label>Level</label><div class="seg"><button data-l="core" aria-pressed="${st.level !== 'extended'}">Core</button><button data-l="extended" aria-pressed="${st.level === 'extended'}">Extended</button></div>
+      <label>Practical skills (optional)</label><div class="chips">${st.ps.map((c, i) => `<span class="chip ps">${esc(c + ' ' + (D.names[c] || ''))}<x data-k="ps" data-i="${i}" aria-label="remove">×</x></span>`).join('')}</div>
+      <input list="dlPs" id="edP" placeholder="Add a skill code, e.g. PS.4.2">
+      <label>Note (optional)</label><textarea id="edN" rows="2">${esc(st.note)}</textarea>
+      <div class="act"><button class="on chg" id="edS">Save change</button><button id="edX">Cancel</button></div>`;
+    box.querySelectorAll('x').forEach(x => x.onclick = () => { st[x.dataset.k].splice(+x.dataset.i, 1); draw(); });
+    box.querySelectorAll('.seg button').forEach(b => b.onclick = () => { st.level = b.dataset.l; draw(); });
+    const add = (id, key, ok) => { const i = box.querySelector(id); i.onchange = () => { const c = i.value.trim().split(/\s+/)[0]; if (ok(c) && !st[key].includes(c)) st[key].push(c); st.note = box.querySelector('#edN').value; draw(); box.querySelector(id).focus(); }; };
+    add('#edC', 'codes', c => D.codes.some(x => x.c === c));
+    add('#edP', 'ps', c => D.ps.some(x => x.c === c));
+    box.querySelector('#edS').onclick = () => { st.note = box.querySelector('#edN').value.trim();
+      if (!st.codes.length) { showNotice('Add at least one topic code (or write a note and keep one code).'); return; }
+      editing = null; save(q.id, p.path, { v: 'change', codes: st.codes, ps: st.ps, level: st.level || 'core', note: st.note }); };
+    box.querySelector('#edX').onclick = () => { editing = null; render(); };
+  };
+  draw(); return box;
+}
+
+function card(q) {
+  const el = document.createElement('section'); el.className = 'q'; el.id = q.id;
+  const leaf = q.parts.filter(p => p.tag), done = leaf.filter(p => ans(q.id, p.path)).length;
+  el.innerHTML = `<div class="qh"><div><h3>${esc(q.paper)} · Q${esc(q.n)}</h3><div class="meta">${esc(ERA[q.era])} · ${esc(TYPE[q.type])} · ${esc(q.marks)} mark${q.marks == 1 ? "" : "s"} · ${done}/${leaf.length} reviewed</div></div>${done < leaf.length ? '<button class="allok">All parts OK</button>' : ''}</div>` +
+    (q.stem ? `<div class="stem clip">${esc(q.stem)}</div>` : '') +
+    (q.opts ? `<div class="opts">${q.opts.map(o => `<div class="${o[0] === q.key ? 'k' : ''}">${esc(o)}</div>`).join('')}<div>Key: ${esc(q.key || '-')}</div></div>` : '');
+  el.querySelector('.stem')?.addEventListener('click', e => e.currentTarget.classList.toggle('clip'));
+  el.querySelector('.allok')?.addEventListener('click', () => { for (const p of leaf) if (!ans(q.id, p.path)) setLocal(q.id, p.path, { v: 'ok' }); push(q.id); });
+  for (const p of q.parts) {
+    if (!p.tag) { if (p.stem) { const s = document.createElement('div'); s.className = 'p sub'; s.textContent = `${p.path}  ${p.stem}`; el.append(s); } continue; }
+    const a = ans(q.id, p.path), t = p.tag, c = t.conf ?? 1;
+    const row = document.createElement('div'); row.className = 'p';
+    row.innerHTML = `<div class="ph"><b>${esc(q.type === 'mcq' ? 'Answer' : p.path)}</b>${p.marks != null ? `<span class="mk">[${esc(p.marks)}]</span>` : ''}<span class="dot" title="confidence ${c}" style="background:${c >= .85 ? '#2e9d6a' : c >= .7 ? '#e0a31a' : '#ff6f59'}"></span><span class="mk">${Math.round(c * 100)}%</span></div>` +
+      (p.text ? `<div class="ptext clip">${esc(p.text)}</div>` : '') + (p.ms ? `<details class="ms"><summary>Mark scheme</summary>${esc(p.ms)}</details>` : '') +
+      tagView(t, a) + `<div class="act"><button class="okb ${a?.v === 'ok' ? 'on ok' : ''}">OK</button><button class="chb ${a?.v === 'change' ? 'on chg' : ''}">Change</button></div>`;
+    row.querySelector('.ptext')?.addEventListener('click', e => e.currentTarget.classList.toggle('clip'));
+    row.querySelector('.okb').onclick = () => save(q.id, p.path, { v: 'ok' });
+    row.querySelector('.chb').onclick = () => { render(); const r = document.getElementById(q.id); const rows = [...r.querySelectorAll('.p:not(.sub)')]; const i = leaf.indexOf(p); rows[i].append(editor(q, p)); rows[i].scrollIntoView({ block: 'nearest' }); };
+    el.append(row);
+  }
+  return el;
+}
+
+function visible(q) {
+  if (fEra !== 'all' && q.era !== fEra) return false;
+  if (fType !== 'all' && q.type !== fType) return false;
+  const leaf = q.parts.filter(p => p.tag);
+  if (fShow === 'todo') return leaf.some(p => !ans(q.id, p.path));
+  if (fShow === 'low') return leaf.some(p => lowc(p.tag));
+  if (fShow === 'chg') return leaf.some(p => ans(q.id, p.path)?.v === 'change');
+  return true;
+}
+
+function meters() {
+  const all = parts(), done = all.filter(x => ans(x.q.id, x.p.path)).length;
+  $('#mDone').textContent = `${done}/${all.length}`;
+  $('#mChg').textContent = all.filter(x => ans(x.q.id, x.p.path)?.v === 'change').length;
+  $('#mLow').textContent = all.filter(x => lowc(x.p.tag)).length;
+  $('#mBar').style.width = (100 * done / all.length) + '%';
+  const rd = D.rules.filter(r => rfb[r.id]?.choice).length;
+  $('#tabR').textContent = `Rule checks ${rd}/${D.rules.length}`;
+}
+
+function render() {
+  if (editing) return;
+  filters(); meters();
+  const v = $('#viewQ'); v.innerHTML = '';
+  const qs = D.qs.filter(visible);
+  if (!qs.length) { v.innerHTML = `<div class="empty">${fShow === 'todo' ? 'Everything in this view is reviewed. Claude reads your answers next time.' : 'Nothing in this view.'}</div>`; }
+  for (const q of qs) v.append(card(q));
+  renderRules();
+}
+
+function renderRules() {
+  const v = $('#viewR');
+  v.innerHTML = `<p style="margin:16px 0 0;color:var(--mute)">Questions about how to tag that came up in the pilot. Your answers become docs/TOPIC_RULES.md.</p>` + D.rules.map(r => {
+    const a = rfb[r.id] || {};
+    return `<div class="rule" data-r="${esc(r.id)}"><h3>${esc(r.id)} · ${esc(r.title)}</h3><p>${esc(r.text)}</p><div class="ex">Examples: ${r.examples.map(e => `<a href="#${esc(e)}" data-go="${esc(e)}">${esc(e.replace(/^\d+_/, ''))}</a>`).join(', ')}</div>
+      <div class="act">${r.options.map(o => `<button data-o="${esc(o)}" class="${a.choice === o ? 'on ok' : ''}">${esc(o)}</button>`).join('')}</div>
+      <textarea rows="2" placeholder="Note (optional)">${esc(a.note || '')}</textarea></div>`; }).join('');
+  v.querySelectorAll('.rule').forEach(box => {
+    const id = box.dataset.r;
+    box.querySelectorAll('button').forEach(b => b.onclick = () => saveRule(id, { choice: b.dataset.o, note: box.querySelector('textarea').value.trim() }));
+    box.querySelector('textarea').onchange = e => saveRule(id, { choice: rfb[id]?.choice || '', note: e.target.value.trim() });
+  });
+  v.querySelectorAll('[data-go]').forEach(a => a.onclick = e => { e.preventDefault(); fEra = 'all'; fType = 'all'; fShow = 'all'; show('q'); const t = document.getElementById(a.dataset.go); t?.scrollIntoView(); });
+}
+
+function renderCodes() {
+  const s = $('#cSearch').value.trim().toLowerCase();
+  const m = x => !s || x.c.toLowerCase().includes(s) || x.n.toLowerCase().includes(s);
+  let h = '';
+  for (const [u, un] of Object.entries(D.units)) {
+    const rows = D.codes.filter(c => c.l !== 'removed' && c.c.split('.')[0] === u && m(c));
+    if (rows.length) h += `<h3>${esc(u)} ${esc(un)}</h3>` + rows.map(c => `<div class="row ${c.l === 'subtopic' ? 't2' : ''}"><code>${esc(c.c)}</code><span>${esc(c.n)}</span></div>`).join('');
+  }
+  const off = D.codes.filter(c => c.l === 'removed' && m(c));
+  if (off.length) h += `<h3>Not in the current syllabus (old numbers)</h3>` + off.map(c => `<div class="row"><code>${esc(c.c)}</code><span>${esc(c.n)}<small>${esc(c.s)}</small></span></div>`).join('');
+  const ps = D.ps.filter(m);
+  if (ps.length) h += `<h3>Practical skills (syllabus 'Practical assessment')</h3>` + ps.map(c => `<div class="row ${c.l === 'subskill' ? 't2' : ''}"><code>${esc(c.c)}</code><span>${esc(c.n)}</span></div>`).join('');
+  $('#cList').innerHTML = h || '<div class="empty">No code matches.</div>';
+}
+$('#cSearch').oninput = renderCodes;
+
+function show(t) {
+  tab = t; editing = null;
+  document.querySelectorAll('.tabs button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.t === t)));
+  $('#viewQ').hidden = t !== 'q'; $('#filters').hidden = t !== 'q'; $('#viewR').hidden = t !== 'r'; $('#viewC').hidden = t !== 'c';
+  if (t === 'c') renderCodes(); render();
+}
+document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => show(b.dataset.t));
+
+function showNotice(t) { const n = $('#notice'); n.textContent = t; n.hidden = false; clearTimeout(showNotice.h); showNotice.h = setTimeout(() => n.hidden = true, 6000); }
+
+function setLocal(qid, path, body) {
+  const d = { ...(fb[qid] || {}), parts: { ...(fb[qid]?.parts || {}) } };
+  d.parts[path] = { ...body, at: new Date().toISOString() };
+  fb[qid] = d;
+}
+async function push(qid) {
+  render();
+  if (!db) { showNotice('Not saved: sign in to claude.ai to save your review.'); return; }
+  if (saving[qid]) { saving[qid] = 'again'; return; }
+  saving[qid] = true;
+  try { await db.collection(coll).doc(qid).set(fb[qid]); }
+  catch (e) { showNotice('Could not save just now. Try again in a moment.'); }
+  const again = saving[qid] === 'again'; saving[qid] = false; if (again) push(qid);
+}
+function save(qid, path, body) { setLocal(qid, path, body); push(qid); }
+async function saveRule(id, body) {
+  rfb[id] = { ...body, at: new Date().toISOString() }; meters(); renderRules();
+  if (!db) { showNotice('Not saved: sign in to claude.ai to save your answers.'); return; }
+  try { await db.collection(rcoll).doc(id).set(rfb[id]); } catch { showNotice('Could not save just now. Try again in a moment.'); }
+}
+
+render();
+(async () => {
+  const timer = setTimeout(() => showNotice('Still connecting to saved answers...'), 10000);
+  try { db = window.claude ? await window.claude.use('db') : null; } catch { db = null; }
+  clearTimeout(timer);
+  if (!db) { showNotice('Answers can only be saved when you are signed in to claude.ai. You can still look through the tags.'); return; }
+  db.collection(coll).onSnapshot(snap => { for (const d of snap.docs) if (!saving[d.id]) fb[d.id] = d.data(); render(); }, () => showNotice('Lost connection to saved answers. Reload the page.'));
+  db.collection(rcoll).onSnapshot(snap => { rfb = {}; for (const d of snap.docs) rfb[d.id] = d.data(); meters(); if (!editing) renderRules(); }, () => {});
+})();
+}
+</script>
+</body>
+</html>

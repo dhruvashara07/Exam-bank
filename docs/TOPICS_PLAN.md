@@ -34,7 +34,9 @@ its content now sits under, or an old-syllabus code (E2-x.y / E1-x.y, section 3)
 (Core / Supplement) per subtopic - the reference when tagging. Found while checking: Cambridge's 2023 list of removals
 is not complete. Single objectives went too (charging by induction is in 2016-2022 but not in 2023+), and 'gas laws'
 removed means the pressure / temperature laws (pV = constant stays, 2.1.3). So off-syllabus is decided per part
-against the objectives, not only by heading. Demo: topics/0625/demo.json (3 real questions).
+against the objectives, not only by heading. T0 found 3 more objective-level removals, added as old codes (rule check R1):
+E2-2.2.4 latent heat / specific latent heat, E2-1.1 micrometer screw gauge, E2-4.1 methods of magnetising /
+demagnetising (11 removed codes now). Demo: topics/0625/demo.json (3 real questions).
 
 ## 3. One master list for every year (the key decision)
 
@@ -68,7 +70,9 @@ off-syllabus ones left out. We never delete a question: off-syllabus is a filter
   'not in the current syllabus' and left out of marks totals / worksheets.
 
 ## 4b. Decisions (Dhruv, 2026-12-08, before the pilot)
-- **Practical papers (5 / 6)**: each part gets its physics topic code(s) AND a **practical skills** code `PS.*`. The PS
+- **Practical papers (5 / 6)**: each part gets its physics topic code(s) AND a **practical skills** code `PS.*`
+  (DONE 2026-12-09: taxonomy.json `practical_skills`, 5 skills PS.1-PS.5 with 34 subskills PS.x.y in the syllabus'
+  own words + 12 experimental contexts PS.C1-C12; per part `ps` 1-3 subskills, `ctx` 0-1 context). The PS
   list is built from the syllabus 'Practical assessment' section (experimental contexts + AO3 skills: measuring,
   planning, tables / graphs, analysis, evaluation / precautions), official wording, in taxonomy.json before the pilot.
   A theory-paper part that describes an experiment can carry a PS code too.
@@ -79,8 +83,12 @@ off-syllabus ones left out. We never delete a question: off-syllabus is a filter
 
 ## 5. Where the tags live (safe with the pipeline running in parallel)
 
-- Tags are **not** written into bank/ (the pipeline rebuilds those files). They live in `topics/0625/<paper>.json`:
-  `{qid: {"<part path>": {"codes": [...], "ps": [...], "level": "core|extended", "kw": [...candidates], "by": "claude|dhruv", "conf": 0-1}}}` and are merged into the question
+- Tags are **not** written into bank/ (the pipeline rebuilds those files). They live in
+  `topics/0625/<session>_<paper>.json` (e.g. `2024-MJ_41.json`):
+  `{qid: {"<part path>": {"codes": [...], "ps": [...], "ctx": [...], "level": "core|extended", "kw": [...candidates], "by": "claude|dhruv", "conf": 0-1, "note": "..."}}}`
+  (MCQ part path = question number). Tools: `pipeline/topics_extract.py` (compact text of a paper for tagging),
+  `pipeline/topics_tags.py` (load a .tags line file -> json, check every leaf tagged / codes valid, stats; never
+  overwrites `by: dhruv`), `pipeline/topics_review.py` (review page). The .tags working files stay in out/ (not stored). and are merged into the question
   documents at publish (MongoDB sync; schema 5 adds `topics` per node, STORE_DESIGN rule 10).
 - A rebuild that changes a question's parts is caught: the merge reports parts with tags but no node (and nodes without
   tags) -> re-tag only those.
@@ -96,6 +104,13 @@ off-syllabus ones left out. We never delete a question: off-syllabus is a filter
    Dhruv's round per batch: all low-confidence parts + a random sample (like the paper rounds).
 4. Duplicates (same question in two variants) share tags (stub `same_as`).
 5. Dhruv's corrections always win (`by: dhruv`); Claude never overwrites them.
+
+## 6b. Review page (topics track's own artifact)
+https://claude.ai/artifact/Pxih5gDxfcj5h4VB1hnWR3 (Dhruv's own account; slug in `topics/0625/review.json`). Separate from
+the paper review page (that one now serves the pipeline track's subject). Per part OK / Change (codes, level, PS, note);
+a 'Rule checks' tab (`topics/0625/rule_checks_<batch>.json`) for tagging rules; a code list. Answers: `db_list` with the
+slug, collections `<batch>` and `<batch>_rules`. Rebuild: `python3 pipeline/topics_review.py 0625 <batch> <papers>`, then
+publish_files to the same slug (the db declaration stays).
 
 ## 7. Keywords (after topics)
 
@@ -120,3 +135,10 @@ maths 0607 follow 0625 once the method is settled.
   shown to Dhruv (filter current / 2016-2022 / all, topic picker).
 - 2026-12-08: decisions 4b (practical skills codes, core / extended per part, current syllabus by default).
 - 2026-12-08: removed content renamed from invented X codes to official old names / numbers (E2-4.4 ...).
+- 2026-12-09 (T0): PS list built (syllabus 'Practical assessment', 2026-2028 booklet; 2016-2022 and 2011 skill lists
+  checked: same skills, other words). Pilot T0 tagged: 12 papers, 174 questions, 384 parts - E3 2024-MJ 21/41/51/61,
+  E2 2019-MJ 21/41/51/61, E1 2012-MJ 11/31/51/61 (MCQ, theory, practical, ATP each era). 36 parts low confidence
+  (< 0.8). 3 objective-level removals found -> new old codes (2b). Rule checks R1-R4 for Dhruv. Review page published
+  (6b). Found: 60% of E1 non-MCQ parts have EMPTY mark-scheme text in bank/ (4999 of 8308; E2 115, E3 16) - physics
+  is frozen, so for E1 batches read the ms PDF text (`raw_store.py fetch`, pdftotext) when a part is unclear.
+  Next: read Dhruv's T0 answers, write docs/TOPIC_RULES.md from them, then T1 (E3 batch by year).

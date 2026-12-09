@@ -1,0 +1,18 @@
+[
+ {"id": "R1", "title": "Content that left the syllabus at objective level",
+  "text": "While tagging I found three things taught in 2016-2022 (and before) that are not in the current syllabus, although their topic heading still is. I gave each an old-syllabus code like the 8 we already have: latent heat / specific latent heat (E2-2.2.4), the micrometer screw gauge (E2-1.1), methods of magnetising and demagnetising (E2-4.1). Parts with these codes count as 'not in the current syllabus'.",
+  "examples": ["0625_2019MJ_21_q16", "0625_2019MJ_21_q01", "0625_2012MJ_11_q28", "0625_2012MJ_31_q05"],
+  "options": ["Right - keep them off-syllabus", "Latent heat is still taught - treat it as current", "Discuss"]},
+ {"id": "R2", "title": "Diode used as a rectifier",
+  "text": "The current syllabus has diodes in circuit diagrams (4.3.1) and the diode current-voltage graph (4.2.4) but no longer says 'rectifier'. I tagged rectification questions 4.2.4 + 4.3.1 (in the current syllabus, low confidence), because a student who knows the diode graph can answer them.",
+  "examples": ["0625_2019MJ_21_q34", "0625_2024MJ_21_q27"],
+  "options": ["Current syllabus (as tagged)", "Off-syllabus (old 2016-2022 rectifier objective)"]},
+ {"id": "R3", "title": "A part that is only a reading (thermometer, balance, ruler)",
+  "text": "Example: 'record room temperature' at the start of a cooling experiment. I gave it the physics code of the experiment it belongs to (here 2.3.3 radiation), plus the reading skill PS.3.1. The other choice: a general measurement code (1.1) for every pure reading.",
+  "examples": ["0625_2019MJ_51_q03", "0625_2012MJ_51_q02"],
+  "options": ["Physics of the experiment (as tagged)", "Always 1.1 Physical quantities and measurement", "Only the skill code, no topic code"]},
+ {"id": "R4", "title": "Practical steps worth 0 marks (old papers)",
+  "text": "Old practical papers split instructions into parts with no marks of their own ('Pour 80 cm3 of water...', marks are given later). I tagged them like every other part, so the whole question shows under its topic either way.",
+  "examples": ["0625_2012MJ_51_q01", "0625_2012MJ_51_q04"],
+  "options": ["Tag them (as done)", "Leave 0-mark steps untagged"]}
+]

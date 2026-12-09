@@ -3,12 +3,12 @@
 Read this first in every session. Update it before ending a session.
 
 ## Two tracks (from 2026-12-08) - each chat edits only its own NEXT line
-- TOPICS NEXT (topics track, docs/TOPICS_PLAN.md): ready for the pilot. Done: syllabi stored (release syllabus-0625),
-  taxonomy FINAL (unit / topic / subtopic + 8 removed codes with official old names E2-/E1-), eras.json (old headings ->
-  current codes), objectives_E3.json (332 objectives), demo tags (topics/0625/demo.json), decisions 4b (practical
-  skills PS codes, core / extended per part, current syllabus default). Next: build the PS list from the syllabus
-  'Practical assessment' section, then the pilot T0 (TOPICS_PLAN 6.2): ~4 papers per era (MCQ, theory, practical /
-  ATP), topics review page, Dhruv's review, docs/TOPIC_RULES.md. Track with batch_log.py (batches T0, T1 ...).
+- TOPICS NEXT (topics track, docs/TOPICS_PLAN.md): pilot T0 tagged and WAITING FOR DHRUV'S REVIEW. Done: PS list
+  (taxonomy.json practical_skills), 12 pilot papers tagged at part level (topics/0625/<session>_<paper>.json, 384 parts:
+  codes, PS, core / extended, keyword candidates, confidence), 3 new old-syllabus codes (latent heat, micrometer,
+  magnetisation), topics review page https://claude.ai/artifact/Pxih5gDxfcj5h4VB1hnWR3 (own artifact; 384 parts + rule
+  checks R1-R4). Next: read the answers (db_list slug in topics/0625/review.json, collections T0 / T0_rules), apply them
+  (by: dhruv), write docs/TOPIC_RULES.md, then batch T1 (E3 by year, newest first).
 - PIPELINE NEXT (pipeline track, docs/ALEVEL_PLAN.md): 9702 AS & A Level Physics. PDFs uploaded (store-as-phy, 1758
   files -> Releases by the 'Upload batch' Action). Next: ALEVEL_PLAN section 3 - analysis of every paper type and its
   ms, the 0607 / 0620 lessons to adopt early, the IGCSE-path refactor first (subjects.py board_exam), plan sections

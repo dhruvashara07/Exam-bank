@@ -455,7 +455,284 @@
    "official_source": "2002-2015 syllabus 4.6, removed 2016",
    "valid_in": "E1",
    "in_current": false
+  },
+  {
+   "code": "E2-2.2.4",
+   "name": "Latent heat (specific latent heat)",
+   "official_source": "2016-2022 syllabus 2.2.4 Melting and boiling, the latent heat Supplement objectives (latent heat of fusion / vaporisation, specific latent heat, E = ml); melting / boiling / evaporation stay in current 2.2.3",
+   "valid_in": "E1 E2",
+   "in_current": false,
+   "added": "2026-12-09 T0 (objective-level removal found while tagging)"
+  },
+  {
+   "code": "E2-1.1",
+   "name": "Micrometer screw gauge",
+   "official_source": "2016-2022 syllabus 1.1 Length and time, Supplement objective (micrometer screw gauge for very small distances); rulers / measuring cylinders / timing stay in current 1.1",
+   "valid_in": "E1 E2",
+   "in_current": false,
+   "added": "2026-12-09 T0 (objective-level removal found while tagging)"
+  },
+  {
+   "code": "E2-4.1",
+   "name": "Methods of magnetisation and demagnetisation",
+   "official_source": "2016-2022 syllabus 4.1 Simple phenomena of magnetism, the objectives on methods of magnetisation (Core) and demagnetisation (Supplement); magnetic forces, induced magnetism and fields stay in current 4.1",
+   "valid_in": "E1 E2",
+   "in_current": false,
+   "added": "2026-12-09 T0 (objective-level removal found while tagging)"
   }
  ],
- "removed_note": "Content not in the current syllabus keeps its OFFICIAL name and number from the old syllabus it came from (prefix E2- = 2016-2022 numbering, E1- = 2002-2015 numbering). Shown as e.g. 'Digital electronics - 2016-2022 syllabus 4.4'. Never deleted: the current-syllabus filter hides these parts, the 'all' view shows them."
+ "removed_note": "Content not in the current syllabus keeps its OFFICIAL name and number from the old syllabus it came from (prefix E2- = 2016-2022 numbering, E1- = 2002-2015 numbering). Shown as e.g. 'Digital electronics - 2016-2022 syllabus 4.4'. Never deleted: the current-syllabus filter hides these parts, the 'all' view shows them.",
+ "practical_skills": {
+  "source": "0625_y26-28_sy.pdf v2, 'Practical assessment' (pp 43-45): AO3 skill list (Candidates may be required to do the following) and experimental contexts. Official wording.",
+  "eras_note": "2016-2022 and 2011 booklets list the same skills in other words (AO3 / 'C: Experimental skills and investigations'); every old practical part maps onto this list, as topics map onto the current units.",
+  "how_to_tag": "Each part of papers 5 / 6 (and theory parts that describe an experiment) gets ps: 1-3 subskill codes (PS.x.y, main first; a planning question up to 4) and ctx: 0-1 experimental context (PS.Cn). The physics topic codes are still required.",
+  "skills": [
+   {
+    "code": "PS.1",
+    "name": "Demonstrate knowledge of how to select and safely use techniques, apparatus and materials (including following a sequence of instructions where appropriate)",
+    "level": "skill"
+   },
+   {
+    "code": "PS.1.1",
+    "name": "identify apparatus from diagrams or descriptions",
+    "level": "subskill"
+   },
+   {
+    "code": "PS.1.2",
+    "name": "draw, complete or label diagrams of apparatus",
+    "level": "subskill"
+   },
+   {
+    "code": "PS.1.3",
+    "name": "use, or explain the use of, common techniques, apparatus and materials",
+    "level": "subskill"
+   },
+   {
+    "code": "PS.1.4",
+    "name": "select the most appropriate apparatus or method for the task and justify the choice made",
+    "level": "subskill"
+   },
+   {
+    "code": "PS.1.5",
+    "name": "describe and explain hazards and identify safety precautions",
+    "level": "subskill"
+   },
+   {
+    "code": "PS.1.6",
+    "name": "describe and explain techniques used to ensure the accuracy of observations and data",
+    "level": "subskill"
+   },
+   {
+    "code": "PS.2",
+    "name": "Plan experiments and investigations",
+    "level": "skill"
+   },
+   {
+    "code": "PS.2.1",
+    "name": "identify the independent variable and dependent variable",
+    "level": "subskill"
+   },
+   {
+    "code": "PS.2.2",
+    "name": "describe how and explain why variables should be controlled",
+    "level": "subskill"
+   },
+   {
+    "code": "PS.2.3",
+    "name": "suggest an appropriate number and range of values for the independent variable",
+    "level": "subskill"
+   },
+   {
+    "code": "PS.2.4",
+    "name": "suggest the most appropriate apparatus or technique and justify the choice made",
+    "level": "subskill"
+   },
+   {
+    "code": "PS.2.5",
+    "name": "describe experimental procedures",
+    "level": "subskill"
+   },
+   {
+    "code": "PS.2.6",
+    "name": "identify risks and suggest appropriate safety precautions",
+    "level": "subskill"
+   },
+   {
+    "code": "PS.2.7",
+    "name": "describe how to record the results of an experiment",
+    "level": "subskill"
+   },
+   {
+    "code": "PS.2.8",
+    "name": "describe how to process the results of an experiment to form a conclusion or to evaluate a prediction",
+    "level": "subskill"
+   },
+   {
+    "code": "PS.2.9",
+    "name": "make reasoned predictions of expected results",
+    "level": "subskill"
+   },
+   {
+    "code": "PS.3",
+    "name": "Make and record observations, measurements and estimates",
+    "level": "skill"
+   },
+   {
+    "code": "PS.3.1",
+    "name": "take readings from apparatus (analogue and digital) or from diagrams of apparatus",
+    "level": "subskill"
+   },
+   {
+    "code": "PS.3.2",
+    "name": "take readings with appropriate precision, reading to the nearest half-scale division where required",
+    "level": "subskill"
+   },
+   {
+    "code": "PS.3.3",
+    "name": "correct for zero errors where required",
+    "level": "subskill"
+   },
+   {
+    "code": "PS.3.4",
+    "name": "make observations, measurements or estimates that are in agreement with expected results or values",
+    "level": "subskill"
+   },
+   {
+    "code": "PS.3.5",
+    "name": "take sufficient observations or measurements to be reliable",
+    "level": "subskill"
+   },
+   {
+    "code": "PS.3.6",
+    "name": "repeat observations or measurements where appropriate",
+    "level": "subskill"
+   },
+   {
+    "code": "PS.3.7",
+    "name": "record qualitative observations from tests",
+    "level": "subskill"
+   },
+   {
+    "code": "PS.3.8",
+    "name": "record observations and measurements systematically, for example in a suitable table, to an appropriate degree of precision and using appropriate units",
+    "level": "subskill"
+   },
+   {
+    "code": "PS.4",
+    "name": "Interpret and evaluate experimental observations and data",
+    "level": "skill"
+   },
+   {
+    "code": "PS.4.1",
+    "name": "process data, including for use in further calculations or for graph plotting, using a calculator as appropriate",
+    "level": "subskill"
+   },
+   {
+    "code": "PS.4.2",
+    "name": "present data graphically, including the use of best-fit lines where appropriate",
+    "level": "subskill"
+   },
+   {
+    "code": "PS.4.3",
+    "name": "analyse and interpret observations and data, including data presented graphically",
+    "level": "subskill"
+   },
+   {
+    "code": "PS.4.4",
+    "name": "use interpolation and extrapolation graphically to determine a gradient or intercept",
+    "level": "subskill"
+   },
+   {
+    "code": "PS.4.5",
+    "name": "form conclusions justified by reference to observations and data and with appropriate explanation",
+    "level": "subskill"
+   },
+   {
+    "code": "PS.4.6",
+    "name": "evaluate the quality of observations and data, identifying any anomalous results and taking appropriate action",
+    "level": "subskill"
+   },
+   {
+    "code": "PS.4.7",
+    "name": "comment on and explain whether results are equal within the limits of experimental accuracy (assumed to be ± 10% at this level of study)",
+    "level": "subskill"
+   },
+   {
+    "code": "PS.5",
+    "name": "Evaluate methods and suggest possible improvements",
+    "level": "skill"
+   },
+   {
+    "code": "PS.5.1",
+    "name": "evaluate experimental arrangements, methods and techniques, including the control of variables",
+    "level": "subskill"
+   },
+   {
+    "code": "PS.5.2",
+    "name": "identify sources of error, including measurement error, random error and systematic error",
+    "level": "subskill"
+   },
+   {
+    "code": "PS.5.3",
+    "name": "identify possible causes of uncertainty in data or in a conclusion",
+    "level": "subskill"
+   },
+   {
+    "code": "PS.5.4",
+    "name": "suggest possible improvements to the apparatus, experimental arrangements, methods or techniques",
+    "level": "subskill"
+   }
+  ],
+  "contexts": [
+   {
+    "code": "PS.C1",
+    "name": "measurement of physical quantities such as length, volume or force"
+   },
+   {
+    "code": "PS.C2",
+    "name": "measurement of small distances or short intervals of time"
+   },
+   {
+    "code": "PS.C3",
+    "name": "determining a derived quantity such as the extension per unit load for a spring, the value of a known resistance or the acceleration of an object"
+   },
+   {
+    "code": "PS.C4",
+    "name": "testing and identifying the relationship between two variables such as between the potential difference across a wire and its length"
+   },
+   {
+    "code": "PS.C5",
+    "name": "comparing measured quantities such as angles of reflection"
+   },
+   {
+    "code": "PS.C6",
+    "name": "comparing derived quantities such as density"
+   },
+   {
+    "code": "PS.C7",
+    "name": "cooling and heating, including measurement of temperature"
+   },
+   {
+    "code": "PS.C8",
+    "name": "experiments using springs and balances"
+   },
+   {
+    "code": "PS.C9",
+    "name": "timing motion or oscillations"
+   },
+   {
+    "code": "PS.C10",
+    "name": "electric circuits, including the connection and reconnection of these circuits, and the measurement of current and potential difference"
+   },
+   {
+    "code": "PS.C11",
+    "name": "optics experiments using equipment such as optics pins, mirrors, prisms, lenses, glass or Perspex blocks (both rectangular and semicircular), including the use of transparent, translucent and opaque substances to investigate the transmission of light"
+   },
+   {
+    "code": "PS.C12",
+    "name": "procedures using simple apparatus, in situations where the method may not be familiar to the candidate"
+   }
+  ],
+  "added": "2026-12-09 (T0)"
+ }
 }

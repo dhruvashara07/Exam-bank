@@ -2,11 +2,11 @@
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md: you are the
 TOPICS track - read docs/TOPICS_PLAN.md first (all of it), never touch pipeline code or bank/. Section 5 (usage budget)
 applies.
-Task: PROGRESS 'TOPICS NEXT': build the practical-skills (PS) list from the 0625 syllabus 'Practical assessment'
-section, then pilot T0 - tag about 4 papers per syllabus era (2023+, 2016-2022, before 2016; MCQ, theory, practical /
-ATP) at part level with codes, PS codes, core / extended and keyword candidates, using the mark scheme too; build a
-topics review page for me; after my review write docs/TOPIC_RULES.md. Track it with batch_log.py (batch T0) and update
-TOPICS_PLAN section 9 and PROGRESS before ending. Ask me with options only for real decisions. Keep messages short.
+Task: PROGRESS 'TOPICS NEXT': read my T0 review answers on the topics review page (TOPICS_PLAN 6b: db_list, collections
+T0 and T0_rules), apply my changes to topics/0625/*.json as by: dhruv (topics_tags.py never overwrites them), write
+docs/TOPIC_RULES.md from every disagreement and rule check, then start batch T1 (E3 papers by year, newest first) with
+the same tools. Track it with batch_log.py and update TOPICS_PLAN section 9 and PROGRESS before ending. Ask me with
+options only for real decisions. Keep messages short.
 
 # Pipeline track: AS & A Level Physics 9702 (its own chat)
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: you are
