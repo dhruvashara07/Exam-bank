@@ -1,0 +1,446 @@
+{
+ "id": "9702_2025ON_22_q01",
+ "number": 1,
+ "segments": [
+  {
+   "page": 4,
+   "bbox": [
+    30.0,
+    59.8,
+    570.0,
+    80.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 4.0,
+    "height_pt": 20.2
+   }
+  }
+ ],
+ "text": "1\nScientists are investigating the variation in air pressure at different locations on a mountain.",
+ "marks": 11,
+ "figures": [
+  {
+   "caption": "Table 1.1",
+   "page": 4,
+   "bbox": [
+    46.5,
+    256.5,
+    549.0,
+    379.0
+   ],
+   "id": "9702_2025ON_22_q01a_table1-1",
+   "part": "(a)",
+   "alt": ""
+  },
+  {
+   "caption": "Table 1.2",
+   "page": 5,
+   "bbox": [
+    92.0,
+    360.5,
+    428.5,
+    533.5
+   ],
+   "id": "9702_2025ON_22_q01c_table1-2",
+   "part": "(c)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      85.8,
+      570.0,
+      395.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 119.0,
+      "height_pt": 309.7
+     }
+    }
+   ],
+   "text": "The scientists take measurements of several physical quantities at each location.\nComplete Table 1.1 by stating the SI base unit for each quantity and identifying with a tick (3)\nwhether each quantity is a scalar or a vector. Use the space for any working.\nquantity measured\nSI base unit\nscalar\nvector\nair temperature\nair pressure\n[2]",
+   "marks": 2,
+   "path": "1(a)",
+   "mark_scheme": [
+    {
+     "label": "1(a)",
+     "text": "air temperature: K and air pressure: kg m s\n–1 –2\nscalar only ticked for both air temperature and air pressure",
+     "codes": [
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        76.4,
+        783.5999755859375,
+        123.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The scientists take measurements of several physical quantities at each location.",
+     "text": "The scientists take measurements of several physical quantities at each location."
+    },
+    {
+     "type": "text",
+     "html": "Complete Table 1.1 by stating the SI base unit for each quantity and identifying with a tick (3) whether each quantity is a scalar or a vector. Use the space for any working.",
+     "text": "Complete Table 1.1 by stating the SI base unit for each quantity and identifying with a tick (3) whether each quantity is a scalar or a vector. Use the space for any working."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2025ON_22_q01a_table1-1",
+     "caption": "Table 1.1"
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 119.0
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        30.0,
+        401.0,
+        570.0,
+        616.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "upthrust =  …… N [2]",
+        "working_gap_pt": 145.0,
+        "height_pt": 215.5
+       }
+      }
+     ],
+     "text": "At one location, the density of the air is 1.1 kg m–3. A spherical weather balloon is filled\nwith a gas and released from rest. The balloon has radius 0.90 m.\nCalculate the upthrust acting on the balloon when it is released.\nupthrust =  ...................................................... N [2]",
+     "marks": 2,
+     "path": "1(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(i)",
+       "text": "upthrust = 1.1 × 9.81 × (4π × 0.90 / 3)\n3\n= 33 N",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          125.2,
+          783.5999755859375,
+          173.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "At one location, the density of the air is 1.1 kg m<sup>–3</sup>. A spherical weather balloon is filled",
+       "text": "At one location, the density of the air is 1.1 kg m–3. A spherical weather balloon is filled"
+      },
+      {
+       "type": "text",
+       "html": "with a gas and released from rest. The balloon has radius 0.90 m.",
+       "text": "with a gas and released from rest. The balloon has radius 0.90 m."
+      },
+      {
+       "type": "text",
+       "html": "Calculate the upthrust acting on the balloon when it is released.",
+       "text": "Calculate the upthrust acting on the balloon when it is released."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "upthrust =",
+       "unit": "N"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        30.0,
+        622.0,
+        570.0,
+        746.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 4,
+        "answer_line": null,
+        "working_gap_pt": 15.0,
+        "height_pt": 124.5
+       }
+      }
+     ],
+     "text": "Explain why an upthrust acts on the balloon.\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n..................................................................................................................................... [2]",
+     "marks": 2,
+     "path": "1(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(ii)",
+       "text": "(due to difference in height / depth there is a) difference in pressure between top and bottom (of balloon)\n(due to pressure difference, upwards)\nforce on bottom of balloon is greater\n(than downwards force on top of balloon, so resultant force is upwards)",
+       "codes": [
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          174.9,
+          783.5999755859375,
+          247.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Explain why an upthrust acts on the balloon.",
+       "text": "Explain why an upthrust acts on the balloon."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 4
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        59.8,
+        570.0,
+        262.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "acceleration =  …… m s–2 [3]",
+        "working_gap_pt": 143.3,
+        "height_pt": 202.2
+       }
+      }
+     ],
+     "text": "The balloon has weight 19 N.\nCalculate the magnitude of the initial acceleration of the balloon.\nacceleration =  ................................................ m s–2 [3]",
+     "marks": 3,
+     "path": "1(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(iii)",
+       "text": "(Σ)F = 33 – 19\n(= 14 N)\nm = 19 / 9.81\n( = 1.94 kg)\na = (33 – 19) / (19 / 9.81)\n= 7.2 m s\n–2",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          249.4,
+          783.5999755859375,
+          397.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The balloon has weight 19 N.",
+       "text": "The balloon has weight 19 N."
+      },
+      {
+       "type": "text",
+       "html": "Calculate the magnitude of the initial acceleration of the balloon.",
+       "text": "Calculate the magnitude of the initial acceleration of the balloon."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "acceleration =",
+       "unit": "m s–2"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "1(b)"
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      267.8,
+      570.0,
+      704.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "absolute uncertainty =  …… [2]",
+      "working_gap_pt": 132.0,
+      "height_pt": 436.7
+     }
+    }
+   ],
+   "text": "A quantity c relating to the motion of the balloon is calculated from three measured quantities\nk, F and v using the formula\n2kF\nc =\nv 2.\nThe percentage uncertainties in the measured quantities are given in Table 1.2.\nmeasured quantity\npercentage uncertainty\nk\n5%\nF\n3%\nv\n4%\nThe calculated value of c is 1.8.\nDetermine the absolute uncertainty in c.\nabsolute uncertainty =  ......................................................... [2]\n[Total: 11]",
+   "marks": 2,
+   "path": "1(c)",
+   "mark_scheme": [
+    {
+     "label": "1(c)",
+     "text": "5 + 3 + (2 × 4)\n(= 16%)\nabsolute uncertainty in c = 1.8 × 0.16\n= (±) 0.3",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        400.0,
+        783.5999755859375,
+        499.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A quantity c relating to the motion of the balloon is calculated from three measured quantities k, F and v using the formula",
+     "text": "A quantity c relating to the motion of the balloon is calculated from three measured quantities k, F and v using the formula"
+    },
+    {
+     "type": "text",
+     "html": "\\(\\frac{2\\text{kF}}{v ^{2}}\\) c = .",
+     "text": "(2kF)/(v2) c = ."
+    },
+    {
+     "type": "text",
+     "html": "The percentage uncertainties in the measured quantities are given in Table 1.2.",
+     "text": "The percentage uncertainties in the measured quantities are given in Table 1.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2025ON_22_q01c_table1-2",
+     "caption": "Table 1.2"
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "absolute uncertainty ="
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "total_marks": 11,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2025,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 2,
+ "variant": 2,
+ "paper_code": "9702/22",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "Scientists are investigating the variation in air pressure at different locations on a mountain.",
+   "text": "Scientists are investigating the variation in air pressure at different locations on a mountain."
+  }
+ ]
+}

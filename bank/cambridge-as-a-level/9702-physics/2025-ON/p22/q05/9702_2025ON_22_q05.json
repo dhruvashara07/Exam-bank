@@ -1,0 +1,468 @@
+{
+ "id": "9702_2025ON_22_q05",
+ "number": 5,
+ "segments": [
+  {
+   "page": 14,
+   "bbox": [
+    30.0,
+    59.8,
+    570.0,
+    754.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 58.5,
+    "height_pt": 694.7
+   }
+  }
+ ],
+ "text": "5\nFig. 5.1 shows a circuit containing a battery, two fixed resistors X and Y, and a light-dependent\nresistor (LDR) Z.\n5.0V\n4.7Ω\n100Ω\nI1\nX\nZ\nI2\nY\nThe battery has electromotive force (e.m.f.) 5.0 V and internal resistance 4.7 Ω. The current in X is\nI1 and the current in Y is I2.\nThe resistance of X is 100 Ω. The resistance of Z varies with the intensity of light incident on it as\nshown in Fig. 5.2.\n500\n400\nresistance/Ω\n300\n200\n100\n0 0\n50\n100\n150\n200\n250\nintensity/Wm–2",
+ "marks": 11,
+ "figures": [
+  {
+   "id": "9702_2025ON_22_q05_grid1",
+   "caption": null,
+   "page": 14,
+   "bbox": [
+    70.3,
+    106.2,
+    547.7,
+    751.0
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": ""
+  },
+  {
+   "caption": "Fig. 5.1",
+   "page": 14,
+   "bbox": [
+    204.5,
+    97.5,
+    391.0,
+    309.5
+   ],
+   "id": "9702_2025ON_22_q05_fig5-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 5.2",
+   "page": 14,
+   "bbox": [
+    104.0,
+    395.5,
+    491.0,
+    752.5
+   ],
+   "id": "9702_2025ON_22_q05_fig5-2",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 15,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      132.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 15.0,
+      "height_pt": 72.2
+     }
+    }
+   ],
+   "text": "State Kirchhoff’s first law.\n...................................................................................................................................................\n............................................................................................................................................. [1]",
+   "marks": 1,
+   "path": "5(a)",
+   "mark_scheme": [
+    {
+     "label": "5(a)",
+     "text": "sum of current(s) into junction = sum of current(s) out junction or (algebraic) sum of current(s) at a junction is zero",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        58.0,
+        76.4,
+        783.5999755859375,
+        98.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "State Kirchhoff’s first law.",
+     "text": "State Kirchhoff’s first law."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 15,
+     "bbox": [
+      30.0,
+      137.8,
+      570.0,
+      158.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 2.3,
+      "height_pt": 20.2
+     }
+    }
+   ],
+   "text": "The intensity of light incident on Z is 130 W m–2. The current in the battery is 38 mA.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        163.8,
+        570.0,
+        288.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 93.0,
+        "height_pt": 124.2
+       }
+      }
+     ],
+     "text": "Show that the terminal potential difference of the battery is 4.8 V.\n[2]",
+     "marks": 2,
+     "path": "5(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(i)",
+       "text": "(V =) E – Ir\n(V =) 5.0 – (38 × 10\n× 4.7) = 4.8 (V)\n–3",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          101.2,
+          783.5999755859375,
+          149.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Show that the terminal potential difference of the battery is 4.8 V.",
+       "text": "Show that the terminal potential difference of the battery is 4.8 V."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 93.0
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        293.8,
+        570.0,
+        458.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "I2 =  …… A [3]",
+        "working_gap_pt": 128.7,
+        "height_pt": 164.7
+       }
+      }
+     ],
+     "text": "Calculate the current I2 in Y.\nI2 =  ...................................................... A [3]",
+     "marks": 3,
+     "path": "5(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(ii)",
+       "text": "R(Z) = 120 Ω\nI2 = 38 × 10\n– (4.8 / (100 + 120))\n–3\nI2 = 0.016 A\nor\nR(Z) = 120 Ω\nR(EXT) = 4.8 / 38 × 10\n–3\n(= 126 Ω)\n1 / R(Y) = 1 / 126 – 1 / (120 + 100)\n(R(Y) = 297 Ω)\nI2 = 4.8 / 297\nI2 = 0.016 A",
+       "codes": [
+        "C1",
+        "C1",
+        "A1",
+        "(C1)",
+        "(C1)",
+        "(A1)"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          151.7,
+          783.5999755859375,
+          428.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the current I<sub>2</sub> in Y.",
+       "text": "Calculate the current I2 in Y."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "I2 =",
+       "unit": "A"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        462.8,
+        570.0,
+        574.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "power =  …… W [2]",
+        "working_gap_pt": 80.0,
+        "height_pt": 111.2
+       }
+      }
+     ],
+     "text": "Calculate the power dissipated in Y.\npower =  ..................................................... W [2]",
+     "marks": 2,
+     "path": "5(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(iii)",
+       "text": "P = IV or P = I R or P = V / R\n2\n2\nP = 0.016 × 4.8\nor\nP = 0.016 × (4.8 / 0.016)\n2\nor\nP = 4.8 / (4.8 / 0.016)\n2\nP = 0.077 W",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 14,
+         "bbox": [
+          58.0,
+          76.4,
+          783.5999755859375,
+          201.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the power dissipated in Y.",
+       "text": "Calculate the power dissipated in Y."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "power =",
+       "unit": "W"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        579.8,
+        570.0,
+        782.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 5,
+        "answer_line": null,
+        "working_gap_pt": 15.0,
+        "height_pt": 202.2
+       }
+      }
+     ],
+     "text": "The intensity of the light incident on Z decreases.\nState and explain the effect on the terminal potential difference of the battery.\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n..................................................................................................................................... [3]\n[Total: 11]",
+     "marks": 3,
+     "path": "5(b)(iv)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(iv)",
+       "text": "resistance of the LDR / Z increases (as light intensity decreases)\ntotal resistance (of the circuit) increases\nor\ncurrent in the battery decreases\n(potential difference across the internal resistor decreases so) the terminal potential difference increases",
+       "codes": [
+        "B1",
+        "M1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 14,
+         "bbox": [
+          58.0,
+          203.7,
+          783.5999755859375,
+          300.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The intensity of the light incident on Z decreases.",
+       "text": "The intensity of the light incident on Z decreases."
+      },
+      {
+       "type": "text",
+       "html": "State and explain the effect on the terminal potential difference of the battery.",
+       "text": "State and explain the effect on the terminal potential difference of the battery."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 5
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "5(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The intensity of light incident on Z is 130 W m<sup>–2</sup>. The current in the battery is 38 mA.",
+     "text": "The intensity of light incident on Z is 130 W m–2. The current in the battery is 38 mA."
+    }
+   ]
+  }
+ ],
+ "total_marks": 11,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2025,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 2,
+ "variant": 2,
+ "paper_code": "9702/22",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "Fig. 5.1 shows a circuit containing a battery, two fixed resistors X and Y, and a light-dependent resistor (LDR) Z.",
+   "text": "Fig. 5.1 shows a circuit containing a battery, two fixed resistors X and Y, and a light-dependent resistor (LDR) Z."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2025ON_22_q05_fig5-1",
+   "caption": "Fig. 5.1"
+  },
+  {
+   "type": "figure",
+   "id": "9702_2025ON_22_q05_grid1",
+   "caption": null
+  },
+  {
+   "type": "figure",
+   "id": "9702_2025ON_22_q05_fig5-2",
+   "caption": "Fig. 5.2"
+  }
+ ]
+}

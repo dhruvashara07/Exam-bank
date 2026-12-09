@@ -1,0 +1,616 @@
+{
+ "id": "9702_2025ON_21_q03",
+ "number": 3,
+ "segments": [
+  {
+   "page": 8,
+   "bbox": [
+    30.0,
+    59.8,
+    570.0,
+    93.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 4.0,
+    "height_pt": 33.2
+   }
+  }
+ ],
+ "text": "3\nA wire has length L and cross-sectional area A. The wire is made from a metal that has Young\nmodulus E and resistivity ρ.",
+ "marks": 9,
+ "figures": [
+  {
+   "caption": "Fig. 3.1",
+   "page": 8,
+   "bbox": [
+    175.0,
+    578.5,
+    420.5,
+    775.5
+   ],
+   "id": "9702_2025ON_21_q03ci_fig3-1",
+   "part": "(c)(i)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 3.2",
+   "page": 9,
+   "bbox": [
+    176.0,
+    97.5,
+    419.5,
+    307.5
+   ],
+   "id": "9702_2025ON_21_q03cii_fig3-2",
+   "part": "(c)(ii)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      98.8,
+      570.0,
+      171.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 15.0,
+      "height_pt": 72.2
+     }
+    }
+   ],
+   "text": "Define the Young modulus of a material.\n...................................................................................................................................................\n............................................................................................................................................. [1]",
+   "marks": 1,
+   "path": "3(a)",
+   "mark_scheme": [
+    {
+     "label": "3(a)",
+     "text": "ratio of stress to strain",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        76.4,
+        783.5999755859375,
+        98.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Define the Young modulus of a material.",
+     "text": "Define the Young modulus of a material."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        176.8,
+        570.0,
+        328.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "R0 =  …… [1]",
+        "working_gap_pt": 106.0,
+        "height_pt": 151.7
+       }
+      }
+     ],
+     "text": "State an expression, in terms of some or all of L, A, E and ρ, for the resistance R0 of the\nwire.\nR0 =  ......................................................... [1]",
+     "marks": 1,
+     "path": "3(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "3(b)(i)",
+       "text": "R0 = ρL / A",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          101.2,
+          783.5999755859375,
+          124.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State an expression, in terms of some or all of L, A, E and ρ, for the resistance R<sub>0</sub> of the",
+       "text": "State an expression, in terms of some or all of L, A, E and ρ, for the resistance R0 of the"
+      },
+      {
+       "type": "text",
+       "html": "wire.",
+       "text": "wire."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "R0 ="
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        332.8,
+        570.0,
+        496.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 100.0,
+        "height_pt": 163.2
+       }
+      }
+     ],
+     "text": "Show that the spring constant k0 of the wire is given by\nk0 = EA\nL .\n[2]",
+     "marks": 2,
+     "path": "3(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "3(b)(ii)",
+       "text": "k = F / x\nE = FL / Ax = ((F / x) × (L / A)) = kL / A leading to k0 = EA / L",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          126.0,
+          783.5999755859375,
+          174.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Show that the spring constant k<sub>0</sub> of the wire is given by",
+       "text": "Show that the spring constant k0 of the wire is given by"
+      },
+      {
+       "type": "text",
+       "html": "k<sub>0</sub> = \\(\\frac{\\text{EA}}{L}\\) .",
+       "text": "k0 = (EA)/(L) ."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 100.0
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "3(b)"
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      501.8,
+      570.0,
+      535.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 33.2
+     }
+    }
+   ],
+   "text": "The wire is stretched, within the limit of proportionality, by a tensile force F. Assume that any\nchanges in the cross-sectional area of the wire are negligible.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        540.8,
+        570.0,
+        790.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 61.6,
+        "height_pt": 249.7
+       }
+      }
+     ],
+     "text": "On Fig. 3.1, sketch the variation with F of the resistance R of the wire.\nR\nR0\n0\n0\nF\n[1]",
+     "marks": 1,
+     "path": "3(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "3(c)(i)",
+       "text": "straight line with positive gradient starting at (0, R0)",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          175.7,
+          783.5999755859375,
+          198.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "On Fig. 3.1, sketch the variation with F of the resistance R of the wire.",
+       "text": "On Fig. 3.1, sketch the variation with F of the resistance R of the wire."
+      },
+      {
+       "type": "figure",
+       "id": "9702_2025ON_21_q03ci_fig3-1",
+       "caption": "Fig. 3.1"
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 61.6
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        30.0,
+        59.8,
+        570.0,
+        322.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 61.6,
+        "height_pt": 262.7
+       }
+      }
+     ],
+     "text": "On Fig. 3.2, sketch the variation with F of the spring constant k of the wire.\nk\nk0\n0\n0\nF\n[1]",
+     "marks": 1,
+     "path": "3(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "3(c)(ii)",
+       "text": "straight horizontal line starting at (0, k0)",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          200.5,
+          783.5999755859375,
+          223.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "On Fig. 3.2, sketch the variation with F of the spring constant k of the wire.",
+       "text": "On Fig. 3.2, sketch the variation with F of the spring constant k of the wire."
+      },
+      {
+       "type": "figure",
+       "id": "9702_2025ON_21_q03cii_fig3-2",
+       "caption": "Fig. 3.2"
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 61.6
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "3(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The wire is stretched, within the limit of proportionality, by a tensile force F. Assume that any changes in the cross-sectional <b>area</b> of the wire <b>are</b> negligible.",
+     "text": "The wire is stretched, within the limit of proportionality, by a tensile force F. Assume that any changes in the cross-sectional area of the wire are negligible."
+    }
+   ]
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 9,
+     "bbox": [
+      30.0,
+      328.3,
+      570.0,
+      374.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 15.0,
+      "height_pt": 46.2
+     }
+    }
+   ],
+   "text": "Copper has a resistivity of 1.8 × 10–8 Ω m and a Young modulus of 1.3 × 1011 Pa.\nA copper wire of diameter 1.6 mm has a resistance of 0.034 Ω.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        30.0,
+        380.3,
+        570.0,
+        517.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 106.0,
+        "height_pt": 137.2
+       }
+      }
+     ],
+     "text": "Show that the length of the wire is 3.8 m.\n[1]",
+     "marks": 1,
+     "path": "3(d)(i)",
+     "mark_scheme": [
+      {
+       "label": "3(d)(i)",
+       "text": "L = [0.034 × π × (0.80 × 10 ) ] / 1.8 × 10\n= 3.8 (m)\n–3 2\n–8",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          224.6,
+          783.5999755859375,
+          248.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Show that the length of the wire is 3.8 m.",
+       "text": "Show that the length of the wire is 3.8 m."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 106.0
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        30.0,
+        523.3,
+        570.0,
+        712.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "spring constant =  …… N m–1 [2]",
+        "working_gap_pt": 130.3,
+        "height_pt": 189.2
+       }
+      }
+     ],
+     "text": "Use the equation in (b)(ii) to determine the spring constant of the wire.\nspring constant =  ................................................ N m–1 [2]\n[Total: 9]",
+     "marks": 2,
+     "path": "3(d)(ii)",
+     "mark_scheme": [
+      {
+       "label": "3(d)(ii)",
+       "text": "k = [1.3 × 10\n× π × (0.80 × 10 ) ] / 3.8\n11\n–3 2\nor\nk = EA / [RA / ρ] = Eρ / R\n= [1.3 × 10\n× 1.8 × 10 ] / 0.034\n11\n–8\nk = 6.9 × 10 N m\n4\n–1",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          250.2,
+          783.5999755859375,
+          376.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Use the equation in (b)(ii) to determine the spring constant of the wire.",
+       "text": "Use the equation in (b)(ii) to determine the spring constant of the wire."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "spring constant =",
+       "unit": "N m–1"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "3(d)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Copper has a resistivity of 1.8 × 10<sup>–8</sup> Ω m and a Young modulus of 1.3 × 10<sup>11</sup> Pa.",
+     "text": "Copper has a resistivity of 1.8 × 10–8 Ω m and a Young modulus of 1.3 × 1011 Pa."
+    },
+    {
+     "type": "text",
+     "html": "A copper wire of diameter 1.6 mm has a resistance of 0.034 Ω.",
+     "text": "A copper wire of diameter 1.6 mm has a resistance of 0.034 Ω."
+    }
+   ]
+  }
+ ],
+ "total_marks": 9,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2025,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 2,
+ "variant": 1,
+ "paper_code": "9702/21",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A wire has length L and cross-sectional <b>area</b> A. The wire is made from a metal that has Young modulus E and resistivity ρ.",
+   "text": "A wire has length L and cross-sectional area A. The wire is made from a metal that has Young modulus E and resistivity ρ."
+  }
+ ]
+}

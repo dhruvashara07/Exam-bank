@@ -1,0 +1,468 @@
+{
+ "id": "9702_2025ON_41_q03",
+ "number": 3,
+ "segments": [],
+ "text": "",
+ "marks": 9,
+ "figures": [
+  {
+   "caption": "Fig. 3.1",
+   "page": 8,
+   "bbox": [
+    209.0,
+    164.5,
+    386.5,
+    238.0
+   ],
+   "id": "9702_2025ON_41_q03b_fig3-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 3.2",
+   "page": 8,
+   "bbox": [
+    180.0,
+    548.5,
+    415.0,
+    622.0
+   ],
+   "id": "9702_2025ON_41_q03biii_fig3-2",
+   "part": "(b)(iii)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2025ON_41_q03c_grid1",
+   "caption": null,
+   "page": 9,
+   "bbox": [
+    93.0,
+    99.5,
+    547.7,
+    618.1
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)"
+  },
+  {
+   "caption": "Fig. 3.3",
+   "page": 9,
+   "bbox": [
+    171.5,
+    99.5,
+    423.5,
+    205.0
+   ],
+   "id": "9702_2025ON_41_q03c_fig3-3",
+   "part": "(c)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 3.4",
+   "page": 9,
+   "bbox": [
+    156.5,
+    306.5,
+    438.5,
+    580.5
+   ],
+   "id": "9702_2025ON_41_q03c_fig3-4",
+   "part": "(c)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      132.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 15.0,
+      "height_pt": 72.2
+     }
+    }
+   ],
+   "text": "3\n(a) Define gravitational field at a point.\n...................................................................................................................................................\n............................................................................................................................................. [1]",
+   "marks": 1,
+   "path": "3(a)",
+   "mark_scheme": [
+    {
+     "label": "3(a)",
+     "text": "force per unit mass",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        78.8,
+        783.5999755859375,
+        101.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Define gravitational field at a point.",
+     "text": "Define gravitational field at a point."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      137.8,
+      570.0,
+      266.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 24.3,
+      "height_pt": 128.2
+     }
+    }
+   ],
+   "text": "Fig. 3.1 shows an isolated point mass of mass M.\nmass M\nP\nx\nPoint P is at distance x from the point mass.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        271.5,
+        570.0,
+        465.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 136.7,
+        "height_pt": 194.0
+       }
+      }
+     ],
+     "text": "By considering the force exerted by the point mass on a test mass of mass m placed\nat P, derive an equation for the gravitational field strength g at P, in terms of M and x.\nIdentify any other symbols you use.\n[2]",
+     "marks": 2,
+     "path": "3(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "3(b)(i)",
+       "text": "F = GMm / x\n2\ng = F / m\ng = [GMm / x ] / m = GM / x\nand G = gravitational constant\n2\n2",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          105.2,
+          783.5999755859375,
+          184.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "By considering the force exerted by the point mass on a test mass of mass m placed at P, derive an equation for the gravitational field strength g at P, in terms of M and x. Identify any other symbols you use.",
+       "text": "By considering the force exerted by the point mass on a test mass of mass m placed at P, derive an equation for the gravitational field strength g at P, in terms of M and x. Identify any other symbols you use."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 136.7
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        471.2,
+        570.0,
+        491.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 20.3
+       }
+      }
+     ],
+     "text": "On Fig. 3.1, draw an arrow to indicate the direction of the gravitational field at P.\n[1]",
+     "marks": 1,
+     "path": "3(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "3(b)(ii)",
+       "text": "arrow drawn at P pointing directly towards the point mass",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          189.3,
+          783.5999755859375,
+          211.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "On Fig. 3.1, draw an arrow to indicate the direction of the gravitational field at P.",
+       "text": "On Fig. 3.1, draw an arrow to indicate the direction of the gravitational field at P."
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        502.2,
+        570.0,
+        728.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 23.9,
+        "height_pt": 225.8
+       }
+      }
+     ],
+     "text": "Point Q is at distance x\n2 from the point mass, on the opposite side of the mass from P, as\nshown in Fig. 3.2.\nQ\nmass M\nP\nx\n2\nx\nCompare the gravitational field at Q with that at P.\n...........................................................................................................................................\n...........................................................................................................................................\n..................................................................................................................................... [2]",
+     "marks": 2,
+     "path": "3(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "3(b)(iii)",
+       "text": "fields are in opposite directions\nfield strength at Q is four times the field strength at P",
+       "codes": [
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          215.7,
+          783.5999755859375,
+          264.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Point Q is at distance \\(\\frac{x}{2}\\) from the point mass, on the opposite side of the mass from P, as shown in Fig. 3.2.",
+       "text": "Point Q is at distance (x)/(2) from the point mass, on the opposite side of the mass from P, as shown in Fig. 3.2."
+      },
+      {
+       "type": "figure",
+       "id": "9702_2025ON_41_q03biii_fig3-2",
+       "caption": "Fig. 3.2"
+      },
+      {
+       "type": "text",
+       "html": "Compare the gravitational field at Q with that at P.",
+       "text": "Compare the gravitational field at Q with that at P."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "3(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Fig. 3.1 shows an isolated point mass of mass M.",
+     "text": "Fig. 3.1 shows an isolated point mass of mass M."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2025ON_41_q03b_fig3-1",
+     "caption": "Fig. 3.1"
+    },
+    {
+     "type": "text",
+     "html": "Point P is at distance x from the point mass.",
+     "text": "Point P is at distance x from the point mass."
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 9,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      621.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 42.4,
+      "height_pt": 561.7
+     }
+    }
+   ],
+   "text": "Two identical isolated uniform spheres X and Y each have radius R. The centres of the\nspheres are separated by distance L, as shown in Fig. 3.3.\nX\nY\nP\nx\nL\nPoint P lies on the line joining the centres of X and Y, and is at a variable displacement x from\nthe centre of sphere X.\nThe gravitational field strength at the surface of each sphere is g0.\nOn Fig. 3.4, sketch the variation with x of the gravitational field g at point P between x = R and\nx = L – R.\ng0\ng\n1\ng0\n2\n0\nR\nL/2\nL–R\nx\n1\n–\ng0\n2\n–g0\n[3]\n[Total: 9]",
+   "marks": 3,
+   "path": "3(c)",
+   "mark_scheme": [
+    {
+     "label": "3(c)",
+     "text": "line starting at (R, –g0) and ending at (L – R, +g0)\nline passing through (L / 2, 0)\ncurve becoming shallower from R to (L / 2) and then steeper from (L / 2) to (L – R)",
+     "codes": [
+      "B1",
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        269.4,
+        783.5999755859375,
+        345.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Two identical isolated uniform spheres X and Y each have radius R. The centres of the spheres are separated by distance L, as shown in Fig. 3.3.",
+     "text": "Two identical isolated uniform spheres X and Y each have radius R. The centres of the spheres are separated by distance L, as shown in Fig. 3.3."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2025ON_41_q03c_grid1",
+     "caption": null
+    },
+    {
+     "type": "figure",
+     "id": "9702_2025ON_41_q03c_fig3-3",
+     "caption": "Fig. 3.3"
+    },
+    {
+     "type": "figure",
+     "id": "9702_2025ON_41_q03c_fig3-4",
+     "caption": "Fig. 3.4"
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 42.4
+    }
+   ]
+  }
+ ],
+ "total_marks": 9,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2025,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 1,
+ "paper_code": "9702/41",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

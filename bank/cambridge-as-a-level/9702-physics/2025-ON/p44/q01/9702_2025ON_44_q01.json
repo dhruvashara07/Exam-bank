@@ -1,0 +1,417 @@
+{
+ "id": "9702_2025ON_44_q01",
+ "number": 1,
+ "segments": [],
+ "text": "",
+ "marks": 11,
+ "figures": [
+  {
+   "caption": "Fig. 1.1",
+   "page": 4,
+   "bbox": [
+    129.0,
+    215.0,
+    466.0,
+    530.5
+   ],
+   "id": "9702_2025ON_44_q01b_fig1-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Table 1.1",
+   "page": 5,
+   "bbox": [
+    80.5,
+    436.0,
+    515.0,
+    578.5
+   ],
+   "id": "9702_2025ON_44_q01biv_table1-1",
+   "part": "(b)(iv)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      158.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 15.0,
+      "height_pt": 98.2
+     }
+    }
+   ],
+   "text": "1\n(a) State Newton’s law of gravitation.\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [2]",
+   "marks": 2,
+   "path": "1(a)",
+   "mark_scheme": [
+    {
+     "label": "1(a)",
+     "text": "(gravitational) force is (directly) proportional to product of masses\nforce (between point masses) is inversely proportional to the square of their separation",
+     "codes": [
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        76.4,
+        783.5999755859375,
+        123.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "State Newton’s law of gravitation.",
+     "text": "State Newton’s law of gravitation."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      163.8,
+      570.0,
+      560.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 73.5,
+      "height_pt": 396.2
+     }
+    }
+   ],
+   "text": "A binary star consists of star A, of mass 4.0 × 1030 kg, and star B, of mass 2.0 × 1030 kg,\nseparated by a distance of 3.3 × 1012 m. The stars are both in circular orbit around their\ncommon centre of gravity X, as shown in Fig. 1.1.\norbit of A\n3.3 × 1012m\nstar B\nstar A\nX\nRA\nRB\norbit of B\nThe radius RB of the orbit of star B is double the radius RA of the orbit of star A.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        30.0,
+        564.3,
+        570.0,
+        728.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "force =  …… N [2]",
+        "working_gap_pt": 119.3,
+        "height_pt": 163.7
+       }
+      }
+     ],
+     "text": "Use Newton’s law of gravitation to calculate the magnitude of the gravitational force\nexerted by each star on the other.\nforce =  ..................................................... N [2]",
+     "marks": 2,
+     "path": "1(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(i)",
+       "text": "force = (6.67 × 10\n× 4.0 × 10\n× 2.0 × 10 ) / (3.3 × 10 )\n–11\n30\n30\n12 2\n= 4.9 × 10\n25\nN",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          125.2,
+          783.5999755859375,
+          174.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Use Newton’s law of gravitation to calculate the magnitude of the gravitational force exerted by each star on the other.",
+       "text": "Use Newton’s law of gravitation to calculate the magnitude of the gravitational force exerted by each star on the other."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "force =",
+       "unit": "N"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        59.8,
+        570.0,
+        199.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "acceleration =  …… m s–2 [1]",
+        "working_gap_pt": 106.3,
+        "height_pt": 139.2
+       }
+      }
+     ],
+     "text": "Calculate the centripetal acceleration of star A.\nacceleration =  ................................................ m s–2 [1]",
+     "marks": 1,
+     "path": "1(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(ii)",
+       "text": "a = F / m = (4.9 × 10 ) / (4.0 × 10 )\n25\n30\n= 1.2 × 10\n–5\nm s\n–2",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          175.7,
+          783.5999755859375,
+          225.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the centripetal acceleration of star A.",
+       "text": "Calculate the centripetal acceleration of star A."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "acceleration =",
+       "unit": "m s–2"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        204.7,
+        570.0,
+        389.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "period =  …… s [3]",
+        "working_gap_pt": 153.3,
+        "height_pt": 184.8
+       }
+      }
+     ],
+     "text": "Use your answer in (b)(ii) to determine the period of the orbit of star A.\nperiod =  ...................................................... s [3]",
+     "marks": 3,
+     "path": "1(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(iii)",
+       "text": "a = rω and ω = 2π / T\n2\nor\na = v / r and v = (2πr / T)\n2\nr = (3.3 × 10 ) / 3\n12\nT = 2π [(3.3 × 10 ) / (3 × 1.2 × 10 )]\n12\n–5 ½\n= 1.9 × 10 s\n9",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          227.8,
+          783.5999755859375,
+          353.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Use your answer in (b)(ii) to determine the period of the orbit of star A.",
+       "text": "Use your answer in (b)(ii) to determine the period of the orbit of star A."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "period =",
+       "unit": "s"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        395.0,
+        570.0,
+        621.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 19.9,
+        "height_pt": 226.0
+       }
+      }
+     ],
+     "text": "By placing a tick (✓) in each row, complete Table 1.1 to show how the quantities indicated\nfor star B compare with the same quantities for star A.\nB less than A\nB equal to A\nB greater than A\ncentripetal acceleration\nlinear speed\nperiod\n[3]\n[Total: 11]",
+     "marks": 3,
+     "path": "1(b)(iv)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(iv)",
+       "text": "acceleration: B greater than A\nlinear speed: B greater than A\nperiod:\nB equal to A",
+       "codes": [
+        "B1",
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          355.9,
+          783.5999755859375,
+          427.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "By placing a tick (✓) in each row, complete Table 1.1 to show how the quantities indicated for star B compare with the same quantities for star A.",
+       "text": "By placing a tick (✓) in each row, complete Table 1.1 to show how the quantities indicated for star B compare with the same quantities for star A."
+      },
+      {
+       "type": "figure",
+       "id": "9702_2025ON_44_q01biv_table1-1",
+       "caption": "Table 1.1"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "1(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A binary star consists of star A, of mass 4.0 × 10<sup>30</sup> kg, and star B, of mass 2.0 × 10<sup>30</sup> kg, separated by a distance of 3.3 × 10<sup>12</sup> m. The stars are both in circular orbit around their common centre of gravity X, as shown in Fig. 1.1.",
+     "text": "A binary star consists of star A, of mass 4.0 × 1030 kg, and star B, of mass 2.0 × 1030 kg, separated by a distance of 3.3 × 1012 m. The stars are both in circular orbit around their common centre of gravity X, as shown in Fig. 1.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2025ON_44_q01b_fig1-1",
+     "caption": "Fig. 1.1"
+    },
+    {
+     "type": "text",
+     "html": "The radius R<sub>B</sub> of the orbit of star B is double the radius R<sub>A</sub> of the orbit of star A.",
+     "text": "The radius RB of the orbit of star B is double the radius RA of the orbit of star A."
+    }
+   ]
+  }
+ ],
+ "total_marks": 11,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2025,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 4,
+ "paper_code": "9702/44",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

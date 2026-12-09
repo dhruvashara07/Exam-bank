@@ -1,0 +1,400 @@
+{
+ "id": "9702_2025ON_42_q10",
+ "number": 10,
+ "segments": [],
+ "text": "",
+ "marks": 9,
+ "figures": [
+  {
+   "caption": "Fig. 10.1",
+   "page": 22,
+   "bbox": [
+    84.0,
+    168.5,
+    506.0,
+    471.5
+   ],
+   "id": "9702_2025ON_42_q10b_fig10-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 22,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      132.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 15.0,
+      "height_pt": 72.2
+     }
+    }
+   ],
+   "text": "State what is meant by contrast in an X-ray image.\n...................................................................................................................................................\n............................................................................................................................................. [1]",
+   "marks": 1,
+   "path": "10(a)",
+   "mark_scheme": [
+    {
+     "label": "10(a)",
+     "text": "difference in degrees of blackening",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        58.0,
+        76.4,
+        783.5999755859375,
+        98.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "State what is meant by contrast in an X-ray image.",
+     "text": "State what is meant by contrast in an X-ray image."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 22,
+     "bbox": [
+      30.0,
+      137.8,
+      570.0,
+      513.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 90.7,
+      "height_pt": 375.7
+     }
+    }
+   ],
+   "text": "X-rays of intensity I0 are incident normally on a structure, as shown in Fig. 10.1.\n2.1cm\nmaterial P\nmaterial Q\nA\nincident X-rays,\ndetected\nintensity I0\nX-rays\nB\n5.8cm\nMaterial P has a linear attenuation coefficient of 0.35 cm–1.\nThe X-rays emerging from the structure in region A have an intensity of 0.053I0.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 22,
+       "bbox": [
+        30.0,
+        518.0,
+        570.0,
+        670.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 118.1,
+        "height_pt": 152.5
+       }
+      }
+     ],
+     "text": "Show that the intensity of the X-rays emerging in region B is 0.13I0.\n[1]",
+     "marks": 1,
+     "path": "10(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "10(b)(i)",
+       "text": "I = I0 exp (–μx)\n= I0 exp (– 5.8 × 0.35) = 0.13 I0",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 17,
+         "bbox": [
+          58.0,
+          101.2,
+          783.5999755859375,
+          150.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Show that the intensity of the X-rays emerging in region B is 0.13I<sub>0</sub>.",
+       "text": "Show that the intensity of the X-rays emerging in region B is 0.13I0."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 118.1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 23,
+       "bbox": [
+        30.0,
+        59.8,
+        570.0,
+        236.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "μ =  …… cm–1 [3]",
+        "working_gap_pt": 143.3,
+        "height_pt": 176.2
+       }
+      }
+     ],
+     "text": "Determine the linear attenuation coefficient μ of material Q.\nμ =  ................................................ cm–1 [3]",
+     "marks": 3,
+     "path": "10(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "10(b)(ii)",
+       "text": "use of exp {–(0.35 × 3.7)} factor\n0.053I0 = I0 exp {–[(0.35 × 3.7) + 2.1μ]}\nμ = 0.78 cm\n–1",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 17,
+         "bbox": [
+          58.0,
+          152.5,
+          783.5999755859375,
+          226.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the linear attenuation coefficient μ of material Q.",
+       "text": "Determine the linear attenuation coefficient μ of material Q."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "μ =",
+       "unit": "cm–1"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 23,
+       "bbox": [
+        30.0,
+        241.8,
+        570.0,
+        353.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 15.0,
+        "height_pt": 111.2
+       }
+      }
+     ],
+     "text": "Use the information in (b)(i) to suggest why the X-rays emerging from the structure form\nan image that has poor contrast.\n...........................................................................................................................................\n...........................................................................................................................................\n..................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "10(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "10(b)(iii)",
+       "text": "factor of only 2.5 between the (detected) intensities (so not good contrast)",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 17,
+         "bbox": [
+          58.0,
+          228.6,
+          783.5999755859375,
+          251.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Use the information in (b)(i) to suggest why the X-rays emerging from the structure form an image that has poor contrast.",
+       "text": "Use the information in (b)(i) to suggest why the X-rays emerging from the structure form an image that has poor contrast."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "10(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "X-rays of intensity I<sub>0</sub> are incident normally on a structure, as shown in Fig. 10.1.",
+     "text": "X-rays of intensity I0 are incident normally on a structure, as shown in Fig. 10.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2025ON_42_q10b_fig10-1",
+     "caption": "Fig. 10.1"
+    },
+    {
+     "type": "text",
+     "html": "Material P has a linear attenuation coefficient of 0.35 cm<sup>–1</sup>. The X-rays emerging from the structure in region A have an intensity of 0.053I<sub>0</sub>.",
+     "text": "Material P has a linear attenuation coefficient of 0.35 cm–1. The X-rays emerging from the structure in region A have an intensity of 0.053I0."
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 23,
+     "bbox": [
+      30.0,
+      358.8,
+      570.0,
+      548.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 5,
+      "answer_line": null,
+      "working_gap_pt": 15.0,
+      "height_pt": 189.2
+     }
+    }
+   ],
+   "text": "Explain how X-rays are used in computed tomography (CT) scanning to produce a\nthree-dimensional image of an internal structure.\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [3]\n[Total: 9]",
+   "marks": 3,
+   "path": "10(c)",
+   "mark_scheme": [
+    {
+     "label": "10(c)",
+     "text": "(structure) scanned in (thin) sections\n(many) scans (of each section) taken from different angles\nscanning repeated for all sections and (data) compiled (to form 3D image)",
+     "codes": [
+      "B1",
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        58.0,
+        252.6,
+        783.5999755859375,
+        324.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Explain how X-rays are used in computed tomography (CT) scanning to produce a three-dimensional image of an internal structure.",
+     "text": "Explain how X-rays are used in computed tomography (CT) scanning to produce a three-dimensional image of an internal structure."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 5
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "total_marks": 9,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2025,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

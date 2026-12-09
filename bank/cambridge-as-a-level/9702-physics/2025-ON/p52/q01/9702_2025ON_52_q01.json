@@ -1,0 +1,238 @@
+{
+ "id": "9702_2025ON_52_q01",
+ "number": 1,
+ "segments": [
+  {
+   "page": 2,
+   "bbox": [
+    30.0,
+    59.8,
+    570.0,
+    695.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 52.8,
+    "height_pt": 635.7
+   }
+  },
+  {
+   "page": 3,
+   "bbox": [
+    30.0,
+    60.5,
+    570.0,
+    792.5
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "lines",
+    "dotted_lines": 15,
+    "answer_line": null,
+    "working_gap_pt": 340.0,
+    "height_pt": 732.0
+   }
+  },
+  {
+   "page": 4,
+   "bbox": [
+    30.0,
+    80.5,
+    570.0,
+    795.0
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "lines",
+    "dotted_lines": 28,
+    "answer_line": null,
+    "working_gap_pt": 15.0,
+    "height_pt": 714.5
+   }
+  }
+ ],
+ "text": "1\nFig. 1.1 shows a model wind turbine with blades, each of length L, placed in moving air.\nL\nmoving air\nblade\nterminals\nturbine\nbench\nThe area of the circle swept by the blades of the turbine is A.\nThe output of the turbine has two terminals. The turbine is connected to a resistor of resistance R.\nAt a speed v of the moving air, the current in the resistor is I.\nThe atmospheric pressure is P and the thermodynamic temperature of the air is T.\nIt is suggested that I is related to v by the relationship\nQ = APv3\nI2R\n2T\nwhere Q is a constant.\nPlan a laboratory experiment to test the relationship between I and v.\nDraw a diagram showing the arrangement of your equipment.\nExplain how the results could be used to determine a value for Q.\nIn your plan you should include:\n•\nthe procedure to be followed\n•\nthe measurements to be taken\n•\nthe control of variables\n•\nthe analysis of the data\n•\nany safety precautions to be taken.\nDiagram\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n..........................................................................................................................................................\n.................................................................................................................................................. [15]",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 1.1",
+   "page": 2,
+   "bbox": [
+    117.0,
+    88.0,
+    474.5,
+    298.5
+   ],
+   "id": "9702_2025ON_52_q01_fig1-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "type": "structured",
+ "mark_scheme": [
+  {
+   "label": "1",
+   "text": "Defining the problem\nvary v and measure I or v is the independent variable and I is the dependent variable\nkeep A and R constant\nMethods of data collection\nlabelled diagram of workable experiment including:\n•\nfan positioned in line with the turbine so that blades of both fan and turbine overlap\n•\nfan on bench\n•\nfan labelled and one other label from bench, turbine, blade(s) (of turbine), terminals, L\nworkable circuit diagram showing resistor connected to an ammeter in series with the terminals of the turbine using correct\ncircuit symbols\nmethod to vary v, e.g. change speed of fan / change distance between fan and blades / vary current in or p.d. across fan\nmethod to determine temperature T, e.g. use a thermometer\nMethod of Analysis\nplot a graph of I against v or equivalent (e.g. lg I against lg v or 2 lnI against ln v)\n2\n3\nrelationship valid if a straight line is produced passing through the origin\n(For lg I against lg v: relationship valid if a straight line with gradient = 1.5 is produced)\n2TR×gradient\nQ =\nAP\n2×y-intercept\n2TR×10\n(For lg I against lg v: Q =\n)\nAP",
+   "codes": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "segments": [
+    {
+     "page": 7,
+     "bbox": [
+      58.0,
+      76.4,
+      783.5999755859375,
+      508.6
+     ]
+    }
+   ]
+  },
+  {
+   "label": "1",
+   "text": "Additional detail including safety considerations\nD1\nprecaution with reason linked to (moving) fan blades / turbine blades, e.g. keep away from the fan to avoid (moving)\nblades or use a screen around the fan / turbine to avoid (moving) blades\nor\nprecaution with reason linked to prevent air / dust particles in eye, e.g. use goggles to avoid air stream (into eye)\nD2\nclamp turbine / fan to bench\nD3\nkeep P and T constant\nD4\nT = t + 273\nmethod to determine A: use a rule(r) / calipers to measure L and A = πL\nD5\n2\nD6\nrepeat measurements of L in different positions / different blades and average\nD7\nmethod to measure v, e.g. use an anemometer or air speed meter\nor\nmethod to measure P, e.g. use a manometer or barometer or pressure gauge\nD8\nwait for steady / constant air flow / movement of blades / current\nD9\nmethod to determine R, e.g.:\nseparate circuit showing ohmmeter connected to R only\nor\nterminals of turbine connected correctly to resistor and ammeter and voltmeter across resistor and R = V / I\nor\nseparate workable circuit with power supply resistor, ammeter and voltmeter across R and R = V / I\nD10 method to check temperature / pressure is constant, e.g. measure temperature / pressure several times / before and\nafter",
+   "codes": [
+    "6"
+   ],
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      58.0,
+      76.4,
+      783.5999755859375,
+      485.0
+     ]
+    }
+   ]
+  }
+ ],
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2025,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 5,
+ "variant": 2,
+ "paper_code": "9702/52",
+ "paper_type": "planning_analysis_evaluation",
+ "total_marks": 15,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "Fig. 1.1 shows a model wind turbine with blades, each of length L, placed in moving air.",
+   "text": "Fig. 1.1 shows a model wind turbine with blades, each of length L, placed in moving air."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2025ON_52_q01_fig1-1",
+   "caption": "Fig. 1.1"
+  },
+  {
+   "type": "text",
+   "html": "The <b>area</b> of the circle swept by the blades of the turbine is A.",
+   "text": "The area of the circle swept by the blades of the turbine is A."
+  },
+  {
+   "type": "text",
+   "html": "The output of the turbine has two terminals. The turbine is connected to a resistor of resistance R. At a speed v of the moving air, the current in the resistor is I.",
+   "text": "The output of the turbine has two terminals. The turbine is connected to a resistor of resistance R. At a speed v of the moving air, the current in the resistor is I."
+  },
+  {
+   "type": "text",
+   "html": "The atmospheric pressure is P and the thermodynamic temperature of the air is T.",
+   "text": "The atmospheric pressure is P and the thermodynamic temperature of the air is T."
+  },
+  {
+   "type": "text",
+   "html": "It is suggested that I is related to v by the relationship",
+   "text": "It is suggested that I is related to v by the relationship"
+  },
+  {
+   "type": "text",
+   "html": "\\(\\frac{I^{2}R}{Q}\\) = \\(\\frac{^{3}}{\\text{APv}2T}\\)",
+   "text": "(I2R)/(Q) = (3)/(APv2T)"
+  },
+  {
+   "type": "text",
+   "html": "where Q is a constant.",
+   "text": "where Q is a constant."
+  },
+  {
+   "type": "text",
+   "html": "Plan a laboratory experiment to test the relationship between I and v.",
+   "text": "Plan a laboratory experiment to test the relationship between I and v."
+  },
+  {
+   "type": "text",
+   "html": "Draw a diagram showing the arrangement of your equipment.",
+   "text": "Draw a diagram showing the arrangement of your equipment."
+  },
+  {
+   "type": "text",
+   "html": "Explain how the results could be used to determine a value for Q.",
+   "text": "Explain how the results could be used to determine a value for Q."
+  },
+  {
+   "type": "text",
+   "html": "In your plan you should include:",
+   "text": "In your plan you should include:"
+  },
+  {
+   "type": "list",
+   "items": [
+    "the procedure to be followed",
+    "the measurements to be taken",
+    "the control of variables",
+    "the analysis of the data",
+    "any safety precautions to be taken."
+   ]
+  },
+  {
+   "type": "answer",
+   "kind": "space",
+   "height_pt": 52.8
+  },
+  {
+   "type": "text",
+   "html": "Diagram",
+   "text": "Diagram"
+  },
+  {
+   "type": "answer",
+   "kind": "lines",
+   "lines": 15
+  },
+  {
+   "type": "answer",
+   "kind": "lines",
+   "lines": 28
+  },
+  {
+   "type": "marks",
+   "value": 15
+  }
+ ]
+}

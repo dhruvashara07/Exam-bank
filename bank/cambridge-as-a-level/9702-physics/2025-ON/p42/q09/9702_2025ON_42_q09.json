@@ -1,0 +1,415 @@
+{
+ "id": "9702_2025ON_42_q09",
+ "number": 9,
+ "segments": [],
+ "text": "",
+ "marks": 13,
+ "figures": [
+  {
+   "caption": "Table 9.1",
+   "page": 20,
+   "bbox": [
+    163.0,
+    269.5,
+    432.0,
+    387.0
+   ],
+   "id": "9702_2025ON_42_q09b_table9-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 20,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      158.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 15.0,
+      "height_pt": 98.2
+     }
+    }
+   ],
+   "text": "9\n(a) State what is meant by the mass defect of a nucleus.\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [2]",
+   "marks": 2,
+   "path": "9(a)",
+   "mark_scheme": [
+    {
+     "label": "9(a)",
+     "text": "difference between mass of nucleus and mass of (constituent) nucleons\nwhen nucleons are separated to infinity",
+     "codes": [
+      "M1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        58.0,
+        76.4,
+        783.5999755859375,
+        123.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "State what is meant by the mass defect of a nucleus.",
+     "text": "State what is meant by the mass defect of a nucleus."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 20,
+     "bbox": [
+      30.0,
+      163.8,
+      570.0,
+      582.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "energy =  …… J [4]",
+      "working_gap_pt": 158.0,
+      "height_pt": 418.7
+     }
+    }
+   ],
+   "text": "The nuclear fusion reaction for the formation of helium-4 from deuterium is represented by\n2\n1H + 2\n4\n1H\n2He.\nTable 9.1 shows the masses of the nuclides involved in this reaction.\nnuclide\nnuclide mass / u\n2\n2.013 553\n1H\n4\n4.001 505\n2He\nCalculate the energy released in the formation of 1.00 mol of helium-4.\nenergy =  ...................................................... J [4]",
+   "marks": 4,
+   "path": "9(b)",
+   "mark_scheme": [
+    {
+     "label": "9(b)",
+     "text": "Δm = (2 × 2.013553) – (4.001505) (u)\n( = 0.025601 u)\nE = c Δm\n2\nenergy from one He-4 nucleus= 0.025601 × 1.66 × 10\n× (3.00 × 10 )\n–27\n8 2\n(= 3.82 × 10\n–12\nJ)\nenergy to form 1.00 mol= 3.82 × 10\n× 6.02 × 10\n–12\n23\n= 2.30 × 10\n12\nJ",
+     "codes": [
+      "C1",
+      "C1",
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        58.0,
+        125.2,
+        783.5999755859375,
+        302.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The nuclear fusion reaction for the formation of helium-4 from deuterium is represented by",
+     "text": "The nuclear fusion reaction for the formation of helium-4 from deuterium is represented by"
+    },
+    {
+     "type": "text",
+     "html": "<sup>2</sup><sub>1</sub>H +<sup>2</sup><sub>1</sub>H<sup>4</sup><sub>2</sub>He.",
+     "text": "21H +21H42He."
+    },
+    {
+     "type": "text",
+     "html": "Table 9.1 shows the masses of the nuclides involved in this reaction.",
+     "text": "Table 9.1 shows the masses of the nuclides involved in this reaction."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2025ON_42_q09b_table9-1",
+     "caption": "Table 9.1"
+    },
+    {
+     "type": "text",
+     "html": "Calculate the energy released in the formation of 1.00 mol of helium-4.",
+     "text": "Calculate the energy released in the formation of 1.00 mol of helium-4."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "energy =",
+     "unit": "J"
+    },
+    {
+     "type": "marks",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 21,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      106.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 2.4,
+      "height_pt": 46.2
+     }
+    }
+   ],
+   "text": "The star Sirius has a radius of 1.19 × 109 m and loses mass due to nuclear fusion at a rate of\n1.09 × 1011 kg s–1. Assume that the power of the radiation emitted by the star is equal to the\npower released by this process.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 21,
+       "bbox": [
+        30.0,
+        111.8,
+        570.0,
+        262.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "luminosity =  …… unit …… [2]",
+        "working_gap_pt": 119.0,
+        "height_pt": 150.2
+       }
+      }
+     ],
+     "text": "Determine a value for the luminosity of Sirius. Give a unit with your answer.\nluminosity =  ..................................... unit ............ [2]",
+     "marks": 2,
+     "path": "9(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "9(c)(i)",
+       "text": "L = 1.09 × 10\n× (3.00 × 10 )\n11\n8 2\n= 9.81 × 10\nW\n27",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 16,
+         "bbox": [
+          58.0,
+          303.9,
+          783.5999755859375,
+          352.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine a value for the luminosity of Sirius. Give a unit with your answer.",
+       "text": "Determine a value for the luminosity of Sirius. Give a unit with your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "luminosity ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 21,
+       "bbox": [
+        30.0,
+        267.8,
+        570.0,
+        431.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "surface temperature =  …… K [2]",
+        "working_gap_pt": 132.0,
+        "height_pt": 163.2
+       }
+      }
+     ],
+     "text": "Use your answer in (c)(i) to determine the surface temperature of Sirius.\nsurface temperature =  ...................................................... K [2]",
+     "marks": 2,
+     "path": "9(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "9(c)(ii)",
+       "text": "L = 4πσ r T\n2 4\n9.81 × 10\n= 4π × 5.67 × 10\n× (1.19 × 10 ) × T\n27\n–8\n9 2\n4\nT = 9930 K",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 16,
+         "bbox": [
+          58.0,
+          355.1,
+          783.5999755859375,
+          428.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Use your answer in (c)(i) to determine the surface temperature of Sirius.",
+       "text": "Use your answer in (c)(i) to determine the surface temperature of Sirius."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "surface temperature =",
+       "unit": "K"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "9(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The star Sirius has a radius of 1.19 × 10<sup>9</sup> m and loses mass due to nuclear fusion at a rate of 1.09 × 10<sup>11</sup> kg s<sup>–1</sup>. Assume that the power of the radiation emitted by the star is equal to the power released by this process.",
+     "text": "The star Sirius has a radius of 1.19 × 109 m and loses mass due to nuclear fusion at a rate of 1.09 × 1011 kg s–1. Assume that the power of the radiation emitted by the star is equal to the power released by this process."
+    }
+   ]
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 21,
+     "bbox": [
+      30.0,
+      436.8,
+      570.0,
+      626.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 5,
+      "answer_line": null,
+      "working_gap_pt": 15.0,
+      "height_pt": 189.2
+     }
+    }
+   ],
+   "text": "Explain how cosmologists use standard candles to estimate the distance of a galaxy from the\nEarth.\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [3]\n[Total: 13]",
+   "marks": 3,
+   "path": "9(d)",
+   "mark_scheme": [
+    {
+     "label": "9(d)",
+     "text": "standard candles have known luminosity\nradiant flux intensity (from star) measured (on the Earth)\ndistance found from F = L / (4πd )\n2",
+     "codes": [
+      "B1",
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        58.0,
+        430.4,
+        783.5999755859375,
+        503.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Explain how cosmologists use standard candles to estimate the distance of a galaxy from the Earth.",
+     "text": "Explain how cosmologists use standard candles to estimate the distance of a galaxy from the Earth."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 5
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "total_marks": 13,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2025,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

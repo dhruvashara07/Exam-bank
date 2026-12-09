@@ -1,0 +1,438 @@
+{
+ "id": "9702_2025ON_41_q05",
+ "number": 5,
+ "segments": [],
+ "text": "",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 5.1",
+   "page": 12,
+   "bbox": [
+    166.5,
+    203.5,
+    429.0,
+    299.0
+   ],
+   "id": "9702_2025ON_41_q05b_fig5-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2025ON_41_q05biv_grid1",
+   "caption": null,
+   "page": 13,
+   "bbox": [
+    124.3,
+    86.5,
+    471.1,
+    357.5
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(b)(iv)"
+  },
+  {
+   "caption": "Fig. 5.2",
+   "page": 13,
+   "bbox": [
+    124.5,
+    86.5,
+    471.5,
+    359.0
+   ],
+   "id": "9702_2025ON_41_q05biv_fig5-2",
+   "part": "(b)(iv)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 12,
+     "bbox": [
+      30.0,
+      59.8,
+      570.0,
+      158.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 15.0,
+      "height_pt": 98.2
+     }
+    }
+   ],
+   "text": "5\n(a) Define electric potential at a point.\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [2]",
+   "marks": 2,
+   "path": "5(a)",
+   "mark_scheme": [
+    {
+     "label": "5(a)",
+     "text": "work done per unit charge\nwork (done) moving positive charge from infinity (to the point)",
+     "codes": [
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        58.0,
+        78.8,
+        783.5999755859375,
+        127.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Define electric potential at a point.",
+     "text": "Define electric potential at a point."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 12,
+     "bbox": [
+      30.0,
+      163.8,
+      570.0,
+      366.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 26.5,
+      "height_pt": 202.2
+     }
+    }
+   ],
+   "text": "A hydrogen atom may be considered to consist of a proton and an electron separated by a\ndistance of 120 pm, as shown in Fig. 5.1.\nproton\nP\nelectron\nx\n120pm\nThe two particles may be considered as point charges.\nPoint P lies on the line joining the electron and the proton and is at a variable distance x from\nthe proton.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        30.0,
+        371.6,
+        570.0,
+        524.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 121.3,
+        "height_pt": 152.9
+       }
+      }
+     ],
+     "text": "Show that the electric potential V at point P when x = 10 pm is equal to 130 V.\n[2]",
+     "marks": 2,
+     "path": "5(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(i)",
+       "text": "potential (due to proton) = (1.60 × 10\n) / (4π × 8.85 × 10\n× 10 × 10\n)\n–19\n–12\n–12\nor\npotential (due to electron) = (–1.60 × 10\n) / (4π × 8.85 × 10\n× 110 × 10\n)\n–19\n–12\n–12\nV = [(1.60 × 10\n) / (4π × 8.85 × 10\n)] × [(10\n– 110 ) × 10 ] = 130 V\n–19\n–12\n–1\n–1\n12",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          132.4,
+          783.5999755859375,
+          244.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Show that the electric potential V at point P when x = 10 pm is equal to 130 V.",
+       "text": "Show that the electric potential V at point P when x = 10 pm is equal to 130 V."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 121.3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        30.0,
+        530.0,
+        570.0,
+        682.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "V =  ……V [2]",
+        "working_gap_pt": 121.3,
+        "height_pt": 152.5
+       }
+      }
+     ],
+     "text": "Calculate, to two significant figures, V when x = 30 pm.\nV =  .......................................................V [2]",
+     "marks": 2,
+     "path": "5(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(ii)",
+       "text": "V = [(1.60 × 10\n) / (4π × 8.85 × 10\n)] × [(30\n– 90 ) × 10 ]\n–19\n–12\n–1\n–1\n12\n= (+) 32 V",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          248.6,
+          783.5999755859375,
+          299.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate, to two significant figures, V when x = 30 pm.",
+       "text": "Calculate, to two significant figures, V when x = 30 pm."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "V =",
+       "unit": "V"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        30.0,
+        688.3,
+        570.0,
+        721.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 33.2
+       }
+      }
+     ],
+     "text": "On Fig. 5.1, draw a cross (×) at one position, other than infinity, where the electric\npotential is zero.\n[1]",
+     "marks": 1,
+     "path": "5(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(iii)",
+       "text": "cross drawn midway between the electron and the proton",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          303.1,
+          783.5999755859375,
+          325.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "On Fig. 5.1, draw a cross (×) at one position, other than infinity, where the electric potential is zero.",
+       "text": "On Fig. 5.1, draw a cross (×) at one position, other than infinity, where the electric potential is zero."
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        30.0,
+        59.8,
+        570.0,
+        400.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 46.2,
+        "height_pt": 340.2
+       }
+      }
+     ],
+     "text": "On Fig. 5.2, sketch the variation of V with x between x = 10 pm and x = 110 pm.\n160\nV/V\n80\n0\n10\n30\n50\n70\n90\n110\nx/pm\n–80\n–160\n[3]\n[Total: 10]",
+     "marks": 3,
+     "path": "5(b)(iv)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(iv)",
+       "text": "line from (10, +130) to (110, –130)\ncurve getting shallower until x = 60 pm, crossing V = 0 at (60, 0) and then getting steeper after x = 60 pm\ncurve passing through (30, ±32) and (90, ±32)",
+       "codes": [
+        "B1",
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          329.5,
+          783.5999755859375,
+          405.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "On Fig. 5.2, sketch the variation of V with x between x = 10 pm and x = 110 pm.",
+       "text": "On Fig. 5.2, sketch the variation of V with x between x = 10 pm and x = 110 pm."
+      },
+      {
+       "type": "figure",
+       "id": "9702_2025ON_41_q05biv_grid1",
+       "caption": null
+      },
+      {
+       "type": "figure",
+       "id": "9702_2025ON_41_q05biv_fig5-2",
+       "caption": "Fig. 5.2"
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 46.2
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "5(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A hydrogen atom may be considered to consist of a proton and an electron separated by a distance of 120 pm, as shown in Fig. 5.1.",
+     "text": "A hydrogen atom may be considered to consist of a proton and an electron separated by a distance of 120 pm, as shown in Fig. 5.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2025ON_41_q05b_fig5-1",
+     "caption": "Fig. 5.1"
+    },
+    {
+     "type": "text",
+     "html": "The two particles may be considered as point charges.",
+     "text": "The two particles may be considered as point charges."
+    },
+    {
+     "type": "text",
+     "html": "Point P lies on the line joining the electron and the proton and is at a variable distance x from the proton.",
+     "text": "Point P lies on the line joining the electron and the proton and is at a variable distance x from the proton."
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2025,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 1,
+ "paper_code": "9702/41",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}
