@@ -93,7 +93,7 @@ def is_blank_page(page):
     if rest and '/0620/' in (page.parent.name or '').replace('\\', '/'):   # chemistry 2016 MJ 33 p9: 'BLANK PAGE / TURN OVER TO
         rest = [l for l in rest if not re.fullmatch(r'TURN OVER TO CONTINUE', l['text'].strip())]   # CONTINUE' went into 3(e) (428)
     if rest and subjects.is_alevel(subjects.path_syl(page.parent.name) or ''):   # 9702 2009: 'BLANK PAGE / Please turn over
-        rest = [l for l in rest if not re.fullmatch(r'Please turn over for Question \d+\.?', l['text'].strip())]   # for Question 2.'
+        rest = [l for l in rest if not re.fullmatch(r'Please turn over for (Question \d+|Section [AB])\.?', l['text'].strip())]   # for Question 2.'
     return len(rest) == 0
 
 

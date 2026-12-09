@@ -10,15 +10,11 @@ messages short.
 
 # Pipeline track: AS & A Level Physics 9702 (its own chat)
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: you are
-the PIPELINE track; read docs/ALEVEL_PLAN.md first, PROGRESS 'PIPELINE NEXT'. Section 5 (usage budget) applies.
-Task: 9702 is uploaded (branch store-as-phy -> Releases; check raw/manifest.json and the 'Upload batch' run for files
-the filer did not understand). Do ALEVEL_PLAN section 3 before building anything: fetch one session per layout family
-and look at every paper type (MCQ 1x, AS 2x, practical 3x, A2 4x, planning 5x, old papers 1-6 of 2002-2008) and its
-mark scheme; go through what we learned in maths 0607 and chemistry 0620 and decide which gated rules 9702 needs from
-the start; do the IGCSE-path refactor first (board_exam in subjects.py). Write the plan (changes table, pilot sessions,
-decisions for me with options), then run pilot A0 with the full cycle. Everything new gated to 9702; 0625 / 0607 /
-0620 must not move (golden 0). Tell me the missing PDFs (ALEVEL_PLAN 1). Ask me with options only for real decisions.
-Keep messages short.
+the PIPELINE track; read docs/ALEVEL_PLAN.md first (sections 3b-7), PROGRESS 'PIPELINE NEXT'. Section 5 (usage budget) applies.
+Task: round 64 (9702 pilot A0) - read my answers (feedback_r64 on the shared review page), fix wrong items as classes
+(9702-gated, golden 0, 0625 / 0607 / 0620 must not move), fix 2026 MJ 44 q1 tick table (ERROR_PATTERNS 474) and the
+planning-MS cells (468) as I decided, rebuild (GitHub), approve A0, docs, push. Then batch A1 (2024-FM .. 2026-FM) with the
+full cycle. Ask me with options only for real decisions. Keep messages short.
 
 # Prompt for the next chat
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: git pull,

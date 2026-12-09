@@ -1,7 +1,8 @@
 # AS & A Level Physics 9702 (pipeline track, started 2026-12-08)
 
-Status (2026-12-09): analysis done (section 3b), IGCSE-path refactor + shared rules done (section 4, freeze proven),
-pilot A0 = 4 sessions / 58 papers (section 5) in its cycle. Decisions for Dhruv: section 6.
+Status (2026-12-09): analysis done (3b), refactor + shared rules (4, freeze proven), decisions D1-D4 (7). Pilot A0 built:
+58/58 exact totals after pass 2 (runs 48260611344, 48264254644), fixes ERROR_PATTERNS 461-467 / 472-473, known 468-471 / 474;
+round 64 (19 items) open on the shared page. Approve A0 after it (not 2026 MJ 44 before 474 is fixed).
 
 ## 1. What was uploaded (count from the branch, 2026-12-08)
 - 725 qp, 710 ms, 101 ci + 112 ir (practical instructions: never processed), 52 er, 50 gt, 1 in.

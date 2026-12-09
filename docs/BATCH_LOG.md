@@ -4,6 +4,7 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 
 | Batch | Sessions | Papers | Build | GitHub | Claude 1 | Claude 2 | Fix | Ours | Round items | New errors | Repeats | Tokens |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| A0 | 2005-ON 2009-ON 2019-MJ 2026-MJ | 58 | 10.8 | 13.7 | 22.6 | 0.0 | 0.0 | 33.4 | 19 | 3 | 0 | n/a |
 | C0 | 2005-MJ 2015-MJ 2024-MJ 2026-MJ | 56 | 9.0 | 0.2 | 79.2 | 0.0 | 58.0 | 146.2 | 16 | 26 | 1 | n/a |
 | C1 | 2024-FM 2024-ON 2025-FM 2025-MJ 2025-ON 2026-FM | 70 | 15.5 | 0.2 | 88.1 | 0.0 | 0.4 | 104.0 | 10 | 8 | 2 | n/a |
 | C2a | 2022-ON 2023-FM 2023-MJ 2023-ON | 58 | 14.1 | 0.1 | 52.0 | 0.0 | 0.4 | 66.5 | 10 | 8 | 2 | n/a |
@@ -31,6 +32,11 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 | T0 |  |  | 0.0 | 0 | 0.0 | 0.0 | 0.0 | 0.0 |  | 0 | 0 | n/a |
 
 ## Errors per batch (new = first time, repeat = a pattern seen before: the doc or the fix failed)
+
+### A0
+- [new] pattern 461: MS cover read as table (2009 ON 42) → skip cover in is_column_format (9702) (found by claude)
+- [new] pattern 462: practical marks not printed → marks from MS totals (found by claude)
+- [new] pattern 472: codes glued to dotted leaders → ms_layout split (9702) (found by claude)
 
 ### C0
 - [new] pattern 280: ms_align read chem labels at y 14.0 only → top Q-column word (tool) (found by claude)

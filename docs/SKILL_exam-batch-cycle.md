@@ -218,3 +218,15 @@ MATHS_PLAN.md if the plan changed; docs/NEXT_CHAT.md prompt; `pipeline/push.sh`;
 - Look at a table fix in the print view at full size before pushing: a line dropped at a cut can vanish instead of
   un-doubling (C8 round 63).
 
+
+## AS & A Level Physics 9702 additions (2026-12-09, pilot A0)
+- 9702 runs the PHYSICS path + `subjects.is_alevel` gates + chemistry rules shared BY NAME (`subjects.rule(syl, name)`,
+  list in subjects.py '9702' rules; ALEVEL_PLAN 4). bank/store under `cambridge-as-a-level/9702-physics`
+  (`subjects.store_root`). Selectors `9702/2019-MJ/21`, `SYL=9702` for session tools; dispatch `sessions=9702/<ses>`,
+  reasons with bare sessions.
+- Freeze proof for any shared-code change: old (git stash) vs new LOCAL build of one 0625, one 0620, one 0607 paper = 0 file
+  diffs, then restore bank/store/review; golden 0. Local 9702 builds are for trying fixes; discard them before pushing
+  unless they replace an Action build on purpose (MS layout via ms_rebuild --write = Action).
+- Checker noise is large for 9702 (codes in a Marks column, 4-column 2026 MS): ms_sweep / ms_marksum / ms_align are
+  9702-aware since A0; read classes, not items.
+- Review-round notes: never put ';' inside a --recheck note (it splits the note).

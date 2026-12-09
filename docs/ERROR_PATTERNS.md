@@ -1866,3 +1866,12 @@ local builds of 0625 2005-MJ 02 / 2019-MJ 21, 0620 2005-MJ 02 / 2024-MJ 41, 0607
 470. KNOWN: 2009-2010 'For Examiner's Use' column (rule at x 527, mark boxes 535-564) inside figure crops (2009 ON 34 q2,
      52 q2). Fix with the 2009-2011 batch (like chemistry C8 459 examiner rule, but x 527 and every year to ~2011).
 471. KNOWN: side-by-side figures (2009 ON 41 q12 Fig. 12.2 | 12.3): each crop reaches into the other's labels.
+472. 9702 portrait MS (2009-2016): a code glued to its dotted leader ('...........M1', one token) stayed in the Answer
+     column. ms_layout splits leader + code (9702): the code goes to Marks. KNOWN left: 2009 ON 41 q3 prints codes at two
+     x positions ('(M1)' at 418 and 'A1' at 504): the 504 ones are taken as part totals and DROPPED (3(b)) - fix with the
+     2009-2016 batch (codes column per row, not per question).
+473. Cambridge label slips in 9702 MS: MS_RELABEL entries '9702_<ses>_<pv>' (2009 ON 21 5(b)(iii) -> (ii), 2009 ON 31 2(a)(i)
+     -> 2(a), 2009 ON 33 '(i) and (ii)' head -> 2(h), 2026 MJ 34 1(a)(i)/(ii) -> 1(a), 2005 ON 04 1(b)(i) -> 1(b)). The
+     limitations / improvements table of 2009 practicals marks (i) and (ii) together: grouping kept.
+474. KNOWN, asked in round 64: 2026 MJ 44 q1 1(c) - a tick table inside the Guidance cell breaks the row's columns (ticks
+     in wrong places). Paper 2026 MJ 44 NOT to approve until fixed.

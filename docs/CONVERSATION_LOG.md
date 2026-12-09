@@ -932,3 +932,14 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   syllabi via a new GitHub workflow 'Syllabus' (the session shell cannot reach Cambridge): 3 content eras (<=2015,
   2016-2022, 2023-2029 current; 2026 and 2029 booklets = 2023 content). Two-track rules in START_HERE / CLAUDE.md.
 
+
+## 2026-12-09 - 9702 pipeline chat 1 (analysis, refactor, pilot A0)
+- Dhruv's decisions (ALEVEL_PLAN 7): D1 one course 9702 divided by paper code with AS / A Level boxes - nothing to decide in
+  the pipeline now (paper code + `level` stored); D2 build old Paper 6 Options with the option tagged; D3 leave the 3 scanned
+  QPs out; D4 Unicode + LaTeX only where needed.
+- Done: look at every paper type / era; IGCSE-path refactor (subjects.board_exam, freeze proven by old vs new builds);
+  9702 types / totals / data sheets; chemistry rules shared by name; pilot A0 58 papers 58 exact after pass 2; round 64.
+- Analysis: 90 % of the 1017 pass-1 reasons were checker noise from 0625 assumptions (Marks column of codes, 4-column 2026
+  MS, label y) -> tools made 9702-aware first, then the real classes were clear. Slow part: question-side crop classes
+  (469-471) - 30 min tried, left known. Missing PDFs: s02 / w02 ms_1 (2002 MCQ keys), s26 ms_21; inbox 'et' files of
+  w09 33/34 not filed (not needed).

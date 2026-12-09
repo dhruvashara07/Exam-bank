@@ -174,7 +174,12 @@ def _columns(lines, maths=False):
     return 120, 730
 
 
-MS_RELABEL = {'2006ON_06': {'4(b)': ('4(b)(i)', (4, 'b', 'i')), '4(c)': ('4(b)(ii)', (4, 'b', 'ii')), '4(d)': ('4(b)(iii)', (4, 'b', 'iii'))},
+MS_RELABEL = {'9702_2009ON_21': {'5(b)(iii)': ('5(b)(ii)', (5, 'b', 'ii'))},     # 9702 A0: Cambridge label slips (MS vs paper)
+              '9702_2009ON_31': {'2(a)(i)': ('2(a)', (2, 'a'))},
+              '9702_2009ON_33': {'2(i)': ('2(h)', (2, 'h'))},                 # '(i) and (ii)' head of the limitations table
+              '9702_2026MJ_34': {'1(a)(i)': ('1(a)', (1, 'a')), '1(a)(ii)': ('1(a)', (1, 'a'))},
+              '9702_2005ON_04': {'1(b)(i)': ('1(b)', (1, 'b'))},
+              '2006ON_06': {'4(b)': ('4(b)(i)', (4, 'b', 'i')), '4(c)': ('4(b)(ii)', (4, 'b', 'ii')), '4(d)': ('4(b)(iii)', (4, 'b', 'iii'))},
               '2003ON_03': {'11(a)': ('11(a)(i)', (11, 'a', 'i')), '11(b)': ('11(a)(ii)', (11, 'a', 'ii')),
                             '11(c)(i)': ('11(b)(i)', (11, 'b', 'i')), '11(c)(ii)': ('11(b)(ii)', (11, 'b', 'ii'))},
               # chemistry (C8): the '(iv)' printed after 3(c) is the third mark of 3(d)(iii) (the paper has no (d)(iv))

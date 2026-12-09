@@ -8,11 +8,11 @@ Read this first in every session. Update it before ending a session.
   WAITING FOR DHRUV: check page T0b https://claude.ai/artifact/Pxih5gDxfcj5h4VB1hnWR3 (17 items: 5 rules, 2 unclear,
   10 random). Next: db_list collection T0b, apply answers, write docs/TOPIC_RULES.md, update TOPIC_LESSONS accuracy,
   then batch T1 (E3 by year, newest first) with the same method.
-- PIPELINE NEXT (pipeline track, docs/ALEVEL_PLAN.md): 9702 AS & A Level Physics. PDFs uploaded (store-as-phy, 1758
-  files -> Releases by the 'Upload batch' Action). Next: ALEVEL_PLAN section 3 - analysis of every paper type and its
-  ms, the 0607 / 0620 lessons to adopt early, the IGCSE-path refactor first (subjects.py board_exam), plan sections
-  4-6 with Dhruv's decisions, then pilot A0. Gaps: m23 and s05 fetched 2026-12-09 (ALEVEL_PLAN 1); still missing
-  s02 / w02 ms_1 and s26 ms_21 (not online).
+- PIPELINE NEXT (pipeline track, docs/ALEVEL_PLAN.md): 9702 pilot A0 (2005-ON 2009-ON 2019-MJ 2026-MJ, 58 papers, all exact
+  totals) built (pass 1 + pass 2), every reason resolved (known 468-471, 474), round 64 (19 items) WAITING FOR DHRUV on
+  https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8 (shared account). Next: read feedback_r64 (db_list), fix wrong items as
+  classes (9702-gated), 2026 MJ 44 q1 tick table (474, do not approve 44 before), approve A0, then batch A1 (2024-FM..2026-FM).
+  Decisions D1-D4 recorded (ALEVEL_PLAN 7). Missing PDFs: s02 / w02 ms_1, s26 ms_21; 3 scanned QPs left out (D3).
 
 ## Chemistry 0620 (started 2026-11-25) - plan: docs/CHEM_PLAN.md, entry: docs/START_HERE.md, steps: docs/PLAYBOOK.md
 - 2026-11-25: analysis + CHEM_PLAN.md (Dhruv's decisions D1-D4: Unicode like physics + LaTeX only where needed; MS columns

@@ -914,6 +914,18 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                 out_.append(t)
             return dict(u, text=out_) if skip_ else u
         units = [_brk(u) for u in units]
+    if subjects.is_alevel(q['id']):              # 9702 portrait MS: a code glued to its dotted leader ('.........M1',
+        def _ungl_code(u):                        # '…(A1)'): leader + code as two tokens, so the code goes to Marks (A0 472)
+            out_ = []
+            for t in u['text']:
+                m_ = re.fullmatch(r'(.*?(?:\.{2,}|…+))\s*(\(?[ABCM]\d\)?,?)', t['t'])
+                if m_ and len(t['t']) > len(m_.group(2)) + 1:
+                    w2 = max(9.0, round(t['w'] * len(m_.group(2)) / len(t['t']), 2))
+                    out_ += [dict(t, t=m_.group(1), w=round(t['w'] - w2, 2)), dict(t, t=m_.group(2), x=round(t['x'] + t['w'] - w2, 2), w=w2)]
+                else:
+                    out_.append(t)
+            return dict(u, text=out_) if len(out_) != len(u['text']) else u
+        units = [_ungl_code(u) for u in units]
     qn = str(int(q['id'].rsplit('_q', 1)[1]))
     # 2002-2008 mark schemes (rules 16): codes in their own column (x ~0.8 of the width) and a running part total
     # ('6', '[8]', underlined) to the right of / under them; practical lists end with 'TOTAL 15'.
