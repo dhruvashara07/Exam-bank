@@ -1,12 +1,25 @@
 {
  "paper": "9702_2026MJ_44",
  "pipeline_version": "2.1",
- "checked_at": "2026-12-09T08:53Z",
+ "checked_at": "2026-12-09T10:37Z",
  "clean": true,
- "warnings": 0,
- "problems": [],
+ "warnings": 2,
+ "problems": [
+  {
+   "id": "9702_2026MJ_44_q04",
+   "kind": "figure",
+   "detail": "9702_2026MJ_44_q04c_grid1: crop cut: ink crosses the top edge, 1 text line(s) half inside",
+   "blocking": false
+  },
+  {
+   "id": "9702_2026MJ_44_q09",
+   "kind": "figure",
+   "detail": "9702_2026MJ_44_q09bii_grid1: crop cut: ink crosses the top edge, 1 text line(s) half inside",
+   "blocking": false
+  }
+ ],
  "flags": [],
- "text_score_min": 0.994,
+ "text_score_min": 0.992,
  "text_scores": {
   "9702_2026MJ_44_q01": 1.0,
   "9702_2026MJ_44_q02": 1.0,
@@ -16,7 +29,7 @@
   "9702_2026MJ_44_q06": 1.0,
   "9702_2026MJ_44_q07": 0.996,
   "9702_2026MJ_44_q08": 1.0,
-  "9702_2026MJ_44_q09": 0.994,
+  "9702_2026MJ_44_q09": 0.992,
   "9702_2026MJ_44_q10": 1.0
  }
 }
