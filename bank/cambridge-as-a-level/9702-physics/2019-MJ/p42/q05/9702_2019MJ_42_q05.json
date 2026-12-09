@@ -1,0 +1,373 @@
+{
+ "id": "9702_2019MJ_42_q05",
+ "number": 5,
+ "segments": [],
+ "text": "",
+ "marks": 8,
+ "figures": [
+  {
+   "caption": "Fig. 5.1",
+   "page": 14,
+   "bbox": [
+    109.5,
+    307.0,
+    494.5,
+    486.5
+   ],
+   "id": "9702_2019MJ_42_q05b_fig5-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      80.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 24.4
+     }
+    }
+   ],
+   "text": "5\n(a) For a signal transmitted along an optic fibre, state what is meant by:",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        30.0,
+        82.1,
+        570.0,
+        158.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 76.4
+       }
+      }
+     ],
+     "text": "attenuation\n...........................................................................................................................................\n.......................................................................................................................................[1]",
+     "marks": 1,
+     "path": "5(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "5(a)(i)",
+       "text": "loss of (signal) power/amplitude/intensity",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          49.191001892089844,
+          76.5,
+          792.6510009765625,
+          98.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "<i>attenuation</i>",
+       "text": "attenuation"
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        30.0,
+        160.1,
+        570.0,
+        262.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 102.4
+       }
+      }
+     ],
+     "text": "noise.\n...........................................................................................................................................\n...........................................................................................................................................\n.......................................................................................................................................[2]",
+     "marks": 2,
+     "path": "5(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "5(a)(ii)",
+       "text": "unwanted/random signal\nsuperposed on (transmitted) signal",
+       "codes": [
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          49.191001892089844,
+          100.9,
+          792.6510009765625,
+          147.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "<i>noise</i>.",
+       "text": "noise."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "5(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> For a signal transmitted along an optic fibre, state what is meant by:",
+     "text": "For a signal transmitted along an optic fibre, state what is meant by:"
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      264.2,
+      570.0,
+      553.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 72.2,
+      "height_pt": 289.3
+     }
+    }
+   ],
+   "text": "The initial section of the transmission line for a signal from a telephone exchange is illustrated\nin Fig. 5.1.\n52km\nexchange\namplifier\ngain 115dB\nAt the exchange, the input signal to the transmission line has a power of 2.5 × 10–3 W.\nAfter the signal has travelled a distance of 52 km along the transmission line, the power of the\nsignal is 7.8 × 10–16 W. The signal is then amplified.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        30.0,
+        555.0,
+        570.0,
+        762.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "attenuation per unit length =  …… dB km–1 [3]",
+        "working_gap_pt": 164.7,
+        "height_pt": 207.5
+       }
+      }
+     ],
+     "text": "Calculate the attenuation per unit length, in dB km–1, in the transmission line.\nattenuation per unit length =  ........................................... dB km–1 [3]",
+     "marks": 3,
+     "path": "5(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(i)",
+       "text": "attenuation = 10 lg(P2 / P1)\nattenuation per unit length = (1 / L) × 10 lg(P / P )\n2\n1\n= (1 / 52) × 10 lg [(2.5 × 10 ) / (7.8 × 10\n–3\n–16\n)]\n= 2.4 dB km\n–1",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          49.191001892089844,
+          149.8,
+          792.6510009765625,
+          248.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the attenuation per unit length, in dB km<sup>–1</sup>, in the transmission line.",
+       "text": "Calculate the attenuation per unit length, in dB km–1, in the transmission line."
+      },
+      {
+       "type": "text",
+       "html": "attenuation per unit length = …… dB km<sup>–1</sup>",
+       "text": "attenuation per unit length = …… dB km–1"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        56.1,
+        570.0,
+        287.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "power =  …… W [2]",
+        "working_gap_pt": 137.1,
+        "height_pt": 230.9
+       }
+      }
+     ],
+     "text": "The gain of the amplifier is 115 dB.\nCalculate the power of the signal at the output of the amplifier.\npower =  ..................................................... W [2]\n[Total: 8]",
+     "marks": 2,
+     "path": "5(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(ii)",
+       "text": "gain / dB = 10 lg(P2 / P1)\n115 = 10 lg [P / (7.8 × 10\n–16\n)]\nP = 2.5 × 10\n–4\nW",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          49.191001892089844,
+          250.1,
+          792.6510009765625,
+          323.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The gain of the amplifier is 115 dB. Calculate the power of the signal at the output of the amplifier.",
+       "text": "The gain of the amplifier is 115 dB. Calculate the power of the signal at the output of the amplifier."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "power =",
+       "unit": "W"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "5(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The initial section of the transmission line for a signal from a telephone exchange is illustrated in Fig. 5.1.",
+     "text": "The initial section of the transmission line for a signal from a telephone exchange is illustrated in Fig. 5.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2019MJ_42_q05b_fig5-1",
+     "caption": "Fig. 5.1"
+    },
+    {
+     "type": "text",
+     "html": "At the exchange, the input signal to the transmission line has a power of 2.5 × 10<sup>–3</sup> W. After the signal has travelled a distance of 52 km along the transmission line, the power of the signal is 7.8 × 10<sup>–16</sup> W. The signal is then amplified.",
+     "text": "At the exchange, the input signal to the transmission line has a power of 2.5 × 10–3 W. After the signal has travelled a distance of 52 km along the transmission line, the power of the signal is 7.8 × 10–16 W. The signal is then amplified."
+    }
+   ]
+  }
+ ],
+ "total_marks": 8,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2019,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

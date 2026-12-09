@@ -1,0 +1,305 @@
+{
+ "id": "9702_2019MJ_41_q07",
+ "number": 7,
+ "segments": [
+  {
+   "page": 16,
+   "bbox": [
+    30.0,
+    56.1,
+    570.0,
+    329.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 52.8,
+    "height_pt": 273.4
+   }
+  }
+ ],
+ "text": "7\nThe circuit for an inverting amplifier incorporating an ideal operational amplifier (op-amp) is shown\nin Fig. 7.1.\n5.2k\n+5V\n0.80k\n–\nP\n+\nR\n–5V\nVIN\nVOUT\nD",
+ "marks": 8,
+ "figures": [
+  {
+   "caption": "Fig. 7.1",
+   "page": 16,
+   "bbox": [
+    106.5,
+    103.0,
+    489.5,
+    327.5
+   ],
+   "id": "9702_2019MJ_41_q07_fig7-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      331.2,
+      570.0,
+      355.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 24.3
+     }
+    }
+   ],
+   "text": "For the circuit of Fig. 7.1:",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        30.0,
+        357.2,
+        570.0,
+        485.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 4,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 128.3
+       }
+      }
+     ],
+     "text": "explain why point P is known as a virtual earth\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n..................................................................................................................................... [3]",
+     "marks": 3,
+     "path": "7(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "7(a)(i)",
+       "text": "(amplifier) gain is very large/infinite\nfor amplifier not to saturate, V = V\n+\n–\nor\nfeedback (loop) ensures V = V\n+\n–\nV is at earth/0 V so V is (almost) at earth/0 V\n+\n–",
+       "codes": [
+        "B1",
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          49.13100051879883,
+          358.4,
+          792.7109985351562,
+          454.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "explain why point P is known as a <i>virtual earth</i>",
+       "text": "explain why point P is known as a virtual earth"
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 4
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        30.0,
+        487.2,
+        570.0,
+        666.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gain =  …… [2]",
+        "working_gap_pt": 137.1,
+        "height_pt": 178.8
+       }
+      }
+     ],
+     "text": "calculate the gain of the amplifier.\ngain =  ......................................................... [2]",
+     "marks": 2,
+     "path": "7(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "7(a)(ii)",
+       "text": "gain = (–)5200 / 800 or (–)5.2 / 0.80\n= –6.5",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          49.13100051879883,
+          457.0,
+          792.7109985351562,
+          503.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "calculate the gain of the amplifier.",
+       "text": "calculate the gain of the amplifier."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gain ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "7(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "For the circuit of Fig. 7.1:",
+     "text": "For the circuit of Fig. 7.1:"
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 17,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      300.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "resistance =  …… Ω [3]",
+      "working_gap_pt": 137.1,
+      "height_pt": 243.9
+     }
+    }
+   ],
+   "text": "When the op-amp is saturated, the potential difference across the LED is 2.3 V.\nCalculate the minimum resistance of resistor R so that the current in the LED is limited to\n30 mA.\nresistance =  ..................................................... Ω [3]\n[Total: 8]",
+   "marks": 3,
+   "path": "7(b)",
+   "mark_scheme": [
+    {
+     "label": "7(b)",
+     "text": "(at saturation,) VOUT= 5 V\np.d. across R = 5 – 2.3\n= 2.7 (V)\nresistance = 2.7 / (30 × 10 )\n–3\n= 90 Ω\nor\n= 2.3 / 0.030 = 77 Ω\nR\ndiode\nRtotal = 5.0 / 0.030 = 167 Ω\n(= 167 – 77) = 90 Ω\nR\nresistor\nor\n= 2.3 / 0.030 = 77 Ω\nR\ndiode\n77 / (Rresistor + 77) × 5 = 2.3\n= 90 Ω\nR\nresistor\nor\n= 2.3 / 0.030 = 77 Ω\nR\ndiode\nRresistor = 77 × (2.7 / 2.3)\n= 90 Ω\nR\nresistor",
+     "codes": [
+      "C1",
+      "C1",
+      "A1",
+      "(C1)",
+      "(A1)",
+      "(C1)",
+      "(A1)",
+      "(C1)",
+      "(A1)"
+     ],
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        49.13100051879883,
+        76.5,
+        792.7109985351562,
+        503.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "When the op-amp is saturated, the potential difference across the LED is 2.3 V. Calculate the minimum resistance of resistor R so that the current in the LED is limited to mA.",
+     "text": "When the op-amp is saturated, the potential difference across the LED is 2.3 V. Calculate the minimum resistance of resistor R so that the current in the LED is limited to mA."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "resistance =",
+     "unit": "Ω"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "total_marks": 8,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2019,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 1,
+ "paper_code": "9702/41",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "The circuit for an inverting amplifier incorporating an ideal operational amplifier (op-amp) is shown in Fig. 7.1.",
+   "text": "The circuit for an inverting amplifier incorporating an ideal operational amplifier (op-amp) is shown in Fig. 7.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2019MJ_41_q07_fig7-1",
+   "caption": "Fig. 7.1"
+  }
+ ]
+}

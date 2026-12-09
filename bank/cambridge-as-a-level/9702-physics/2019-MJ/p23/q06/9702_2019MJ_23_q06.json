@@ -1,0 +1,323 @@
+{
+ "id": "9702_2019MJ_23_q06",
+ "number": 6,
+ "segments": [],
+ "text": "",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 6.1",
+   "page": 14,
+   "bbox": [
+    190.0,
+    150.0,
+    405.5,
+    335.0
+   ],
+   "id": "9702_2019MJ_23_q06b_fig6-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      106.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 1,
+      "answer_line": null,
+      "working_gap_pt": 8.4,
+      "height_pt": 50.4
+     }
+    }
+   ],
+   "text": "6\n(a) Define the ohm.\n...............................................................................................................................................[1]",
+   "marks": 1,
+   "path": "6(a)",
+   "mark_scheme": [
+    {
+     "label": "6(a)",
+     "text": "volt / ampere",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        49.13100051879883,
+        76.5,
+        792.7109985351562,
+        98.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> Define the <i>ohm</i>.",
+     "text": "Define the ohm."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 1
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      108.1,
+      570.0,
+      377.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 25.6,
+      "height_pt": 269.4
+     }
+    }
+   ],
+   "text": "A battery of electromotive force (e.m.f.) E and internal resistance 1.5 Ω is connected to a\nnetwork of resistors, as shown in Fig. 6.1.\n1.5\nE\nI\nRZ\n2.0\n1.8A\nY\nZ\n8.0\n0.60A\nX\nResistor X has a resistance of 8.0 Ω. Resistor Y has a resistance of 2.0 Ω. Resistor Z has a\nresistance of RZ. The current in X is 0.60 A and the current in Y is 1.8 A.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        30.0,
+        377.7,
+        570.0,
+        740.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 3,
+        "answer_line": "I =  …… A [1]",
+        "working_gap_pt": 86.2,
+        "height_pt": 362.3
+       }
+      }
+     ],
+     "text": "Calculate:\n1.\nthe current I in the battery\nI =  ....................................................... A [1]\n2.\nresistance RZ\nRZ =  ...................................................... Ω [2]\n3.\ne.m.f. E.\nE =  ...................................................... V [2]",
+     "marks": 5,
+     "path": "6(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(i)",
+       "text": "I = 1.8 + 0.60\n1.\n= 2.4 A\n(8.0 × 0.60) = 1.8 × (2.0 + R )\n2.\nZ\nR = 0.67 Ω\nZ\nE – (2.4 × 1.5) = (0.60 × 8.0)\n3.\nor\nE – (2.4 × 1.5) = 1.8 × (2.0 + 0.67)\nor\nE = 2.4 × [1.5 + (8.0 × 2.67) / (8.0 + 2.67)]\nE = 8.4 V",
+       "codes": [
+        "A1",
+        "C1",
+        "A1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          49.13100051879883,
+          100.9,
+          792.7109985351562,
+          352.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate: <b>1. </b> the current<i> I</i> in the battery",
+       "text": "Calculate: 1. the current I in the battery"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "I =",
+       "unit": "A"
+      },
+      {
+       "type": "text",
+       "html": "<b>2. </b> resistance <i>R</i><sub>Z</sub>",
+       "text": "2. resistance RZ"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "RZ =",
+       "unit": "Ω"
+      },
+      {
+       "type": "text",
+       "html": "<b>3. </b> e.m.f. <i>E</i>.",
+       "text": "3. e.m.f. E."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "E =",
+       "unit": "V"
+      },
+      {
+       "type": "marks",
+       "value": 5
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        56.1,
+        570.0,
+        667.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 2,
+        "answer_line": "ratio =  …… [2]",
+        "working_gap_pt": 155.0,
+        "height_pt": 611.4
+       }
+      }
+     ],
+     "text": "Resistors X and Y are each made of wire. The two wires have the same length and are\nmade of the same metal.\nDetermine the ratio:\ncross-sectional area of wire X\n1.\ncross-sectional area of wire Y\nratio =  .......................................................... [2]\naverage drift speed of free electrons in X\n2.\n.\naverage drift speed of free electrons in Y\nratio =  .......................................................... [2]\n[Total: 10]\nPlease turn over for Question 7.",
+     "marks": 4,
+     "path": "6(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(ii)",
+       "text": "R = ρL / A or R ∝ 1 / A\n1.\nratio = RY / RX = 2.0 / 8.0\n= 0.25\nI ∝ Av or I / I = A v / A v\n2.\nX\nY\nX X\nY Y\nratio = (0.60 / 1.8) × (1 / 0.25)\n= 1.3",
+       "codes": [
+        "C1",
+        "A1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          49.13100051879883,
+          354.5,
+          792.7109985351562,
+          503.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Resistors X and Y are each made of wire. The two wires have the same length and are made of the same metal. Determine the ratio:",
+       "text": "Resistors X and Y are each made of wire. The two wires have the same length and are made of the same metal. Determine the ratio:"
+      },
+      {
+       "type": "text",
+       "html": "<b>1. </b> \\(\\frac{\\text{cross}-\\text{sectional area of wire} X}{\\text{cross}-\\text{sectional area of wire} Y}\\)",
+       "text": "1. (cross-sectional area of wire X)/(cross-sectional area of wire Y)"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "ratio ="
+      },
+      {
+       "type": "text",
+       "html": "average drift speed of free electrons in X <b>2. </b> . average drift speed of free electrons in Y",
+       "text": "average drift speed of free electrons in X 2. . average drift speed of free electrons in Y"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "ratio ="
+      },
+      {
+       "type": "text",
+       "html": "<b>Please turn over for Question 7.</b>",
+       "text": "Please turn over for Question 7."
+      },
+      {
+       "type": "marks",
+       "value": 4
+      }
+     ]
+    }
+   ],
+   "path": "6(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A battery of electromotive force (e.m.f.) <i>E</i> and internal resistance 1.5 Ω is connected to a network of resistors, as shown in Fig. 6.1.",
+     "text": "A battery of electromotive force (e.m.f.) E and internal resistance 1.5 Ω is connected to a network of resistors, as shown in Fig. 6.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2019MJ_23_q06b_fig6-1",
+     "caption": "Fig. 6.1"
+    },
+    {
+     "type": "text",
+     "html": "Resistor X has a resistance of 8.0 Ω. Resistor Y has a resistance of 2.0 Ω. Resistor Z has a resistance of <i>R</i><sub>Z</sub>. The current in X is 0.60 A and the current in Y is 1.8 A.",
+     "text": "Resistor X has a resistance of 8.0 Ω. Resistor Y has a resistance of 2.0 Ω. Resistor Z has a resistance of RZ. The current in X is 0.60 A and the current in Y is 1.8 A."
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2019,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 3,
+ "paper_code": "9702/23",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

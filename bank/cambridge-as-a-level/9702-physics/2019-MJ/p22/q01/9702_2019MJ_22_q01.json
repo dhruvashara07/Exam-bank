@@ -1,0 +1,268 @@
+{
+ "id": "9702_2019MJ_22_q01",
+ "number": 1,
+ "segments": [],
+ "text": "",
+ "marks": 4,
+ "figures": [],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      82.1,
+      570.0,
+      225.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "absolute uncertainty =  …… m [1]",
+      "working_gap_pt": 75.7,
+      "height_pt": 143.4
+     }
+    }
+   ],
+   "text": "1\n(a) The diameter d of a cylinder is measured as 0.0125 m ± 1.6%.\nCalculate the absolute uncertainty in this measurement.\nabsolute uncertainty =  ...................................................... m [1]",
+   "marks": 1,
+   "path": "1(a)",
+   "mark_scheme": [
+    {
+     "label": "1(a)",
+     "text": "absolute uncertainty = (1.6 / 100) × 0.0125\n= 2 × 10\nm\n–4",
+     "codes": [
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        49.13100051879883,
+        76.5,
+        792.7109985351562,
+        125.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> The diameter <i>d</i> of a cylinder is measured as 0.0125 m ± 1.6%.",
+     "text": "The diameter d of a cylinder is measured as 0.0125 m ± 1.6%."
+    },
+    {
+     "type": "text",
+     "html": "Calculate the absolute uncertainty in this measurement.",
+     "text": "Calculate the absolute uncertainty in this measurement."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "absolute uncertainty =",
+     "unit": "m"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      227.5,
+      570.0,
+      329.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 13.5,
+      "height_pt": 102.0
+     }
+    }
+   ],
+   "text": "The cylinder in (a) stands on a horizontal surface. The pressure p exerted on the surface by\nthe cylinder is given by\n4\nW\np =\n.\n2\nd\nπ\nThe measured weight W of the cylinder is 0.38 N ± 2.8%.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        331.5,
+        570.0,
+        433.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "p =  …… N m−2 [1]",
+        "working_gap_pt": 59.6,
+        "height_pt": 102.0
+       }
+      }
+     ],
+     "text": "Calculate the pressure p.\np =  ................................................ N m−2 [1]",
+     "marks": 1,
+     "path": "1(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(i)",
+       "text": "p = (4 × 0.38) / (π × 0.0125 )\n2\n= 3100 N m\n–2",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          49.13100051879883,
+          127.8,
+          792.7109985351562,
+          176.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the pressure <i>p</i>.",
+       "text": "Calculate the pressure p."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "p =",
+       "unit": "N m−2"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        435.5,
+        570.0,
+        631.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "absolute uncertainty =  …… N m−2 [2]",
+        "working_gap_pt": 126.9,
+        "height_pt": 195.5
+       }
+      }
+     ],
+     "text": "Determine the absolute uncertainty in the value of p.\nabsolute uncertainty =  ................................................ N m−2 [2]\n[Total: 4]",
+     "marks": 2,
+     "path": "1(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(ii)",
+       "text": "percentage uncertainty = 2.8 + (2 × 1.6) (= 6%)\nor\nfractional uncertainty = 0.028 + (2 × 0.016) (= 0.06)\nabsolute uncertainty = 0.06 × 3100\n= 190 N m\n–2\n(allow to 1 significant figure)",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          49.13100051879883,
+          178.4,
+          792.7109985351562,
+          278.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the absolute uncertainty in the value of <i>p</i>.",
+       "text": "Determine the absolute uncertainty in the value of p."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "absolute uncertainty =",
+       "unit": "N m−2"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "1(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The cylinder in <b>(a)</b> stands on a horizontal surface. The pressure <i>p</i> exerted on the surface by the cylinder is given by",
+     "text": "The cylinder in (a) stands on a horizontal surface. The pressure p exerted on the surface by the cylinder is given by"
+    },
+    {
+     "type": "text",
+     "html": "<i>p</i> = \\(\\frac{4W}{πd^{2}}\\) .",
+     "text": "p = (4W)/(πd2) ."
+    },
+    {
+     "type": "text",
+     "html": "The measured weight <i>W</i> of the cylinder is 0.38 N ± 2.8%.",
+     "text": "The measured weight W of the cylinder is 0.38 N ± 2.8%."
+    }
+   ]
+  }
+ ],
+ "total_marks": 4,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2019,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 2,
+ "paper_code": "9702/22",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

@@ -1,0 +1,373 @@
+{
+ "id": "9702_2019MJ_41_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 6,
+   "bbox": [
+    30.0,
+    56.1,
+    570.0,
+    211.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 11.7,
+    "height_pt": 155.4
+   }
+  }
+ ],
+ "text": "2\nA fixed mass of an ideal gas has volume 210 cm3 at pressure 3.0 × 105 Pa and temperature 270 K.\nThe volume of the gas is reduced at constant pressure to 140 cm3, as shown in Fig. 2.1.\n210 cm3\n140 cm3\n3.0 × 105 Pa\n3.0 × 105 Pa\nT\n270 K\nThe final temperature of the gas is T.",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 6,
+   "bbox": [
+    155.0,
+    111.0,
+    440.0,
+    183.5
+   ],
+   "id": "9702_2019MJ_41_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      213.4,
+      570.0,
+      237.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 24.1
+     }
+    }
+   ],
+   "text": "Determine:",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        239.5,
+        570.0,
+        418.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "amount =  …… mol [3]",
+        "working_gap_pt": 137.1,
+        "height_pt": 179.0
+       }
+      }
+     ],
+     "text": "the amount of gas\namount =  ................................................... mol [3]",
+     "marks": 3,
+     "path": "2(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(a)(i)",
+       "text": "pV = nRT\nn = (3.0 × 10 × 210 × 10 ) / (8.31 × 270)\n5\n–6\n= 0.028 mol",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          49.13100051879883,
+          76.5,
+          792.7109985351562,
+          148.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the amount of gas",
+       "text": "the amount of gas"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "amount =",
+       "unit": "mol"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        420.2,
+        570.0,
+        599.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "T =  ……K [2]",
+        "working_gap_pt": 136.9,
+        "height_pt": 178.8
+       }
+      }
+     ],
+     "text": "the final temperature T of the gas\nT =  .......................................................K [2]",
+     "marks": 2,
+     "path": "2(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(a)(ii)",
+       "text": "V ∝ T or T = pV / nR with value of n from (i)\nT = (140 / 210) × 270\nor\nT = (3.0 × 10 × 140 ×10 ) / (8.31 × 0.028)\n5\n–6\n= 180 K",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          49.13100051879883,
+          150.6,
+          792.7109985351562,
+          250.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the final temperature <i>T </i>of the gas",
+       "text": "the final temperature T of the gas"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "T =",
+       "unit": "K"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        600.9,
+        570.0,
+        780.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "work done =  …… J [2]",
+        "working_gap_pt": 137.1,
+        "height_pt": 179.1
+       }
+      }
+     ],
+     "text": "the external work done on the gas.\nwork done =  ....................................................... J [2]",
+     "marks": 2,
+     "path": "2(a)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(a)(iii)",
+       "text": "W = p∆V\n= 3.0 × 10 × (210 – 140) × 10\n5\n–6\n= 21 J",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          49.13100051879883,
+          252.6,
+          792.7109985351562,
+          326.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the external work done on the gas.",
+       "text": "the external work done on the gas."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "work done =",
+       "unit": "J"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "2(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Determine:",
+     "text": "Determine:"
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 7,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      287.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "ΔU =  …… J [3]",
+      "working_gap_pt": 136.9,
+      "height_pt": 230.9
+     }
+    }
+   ],
+   "text": "For this change in volume and temperature of the gas, the thermal energy transferred is 53 J.\nDetermine ΔU, the change in internal energy of the gas.\nΔU =  ....................................................... J [3]\n[Total: 10]",
+   "marks": 3,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "∆U = w + q\n= 21 – 53\nor\n∆U = (nN ) × (3 / 2)k∆T\nA\n= (0.0281 × 6.02 × 10 ) × (3 / 2) × 1.38 × 10\n× (180 – 270)\n23\n–23\nor\n∆U = (3 / 2)nR∆T\n= (3 / 2) × 0.0281 × 8.31 × (180 – 270)\n∆U = (–)32 J",
+     "codes": [
+      "C1",
+      "C1",
+      "(C1)",
+      "(C1)",
+      "(C1)",
+      "(C1)",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        49.13100051879883,
+        76.5,
+        792.7109985351562,
+        299.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "For this change in volume and temperature of the gas, the thermal energy transferred is 53 J. Determine Δ<i>U</i>, the change in internal energy of the gas.",
+     "text": "For this change in volume and temperature of the gas, the thermal energy transferred is 53 J. Determine ΔU, the change in internal energy of the gas."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "ΔU =",
+     "unit": "J"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2019,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 1,
+ "paper_code": "9702/41",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A fixed mass of an ideal gas has volume 210 cm<sup>3</sup> at pressure 3.0 × 10<sup>5</sup> Pa and temperature 270 K. The volume of the gas is reduced at constant pressure to 140 cm<sup>3</sup>, as shown in Fig. 2.1.",
+   "text": "A fixed mass of an ideal gas has volume 210 cm3 at pressure 3.0 × 105 Pa and temperature 270 K. The volume of the gas is reduced at constant pressure to 140 cm3, as shown in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2019MJ_41_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "The final temperature of the gas is <i>T</i>.",
+   "text": "The final temperature of the gas is T."
+  }
+ ]
+}

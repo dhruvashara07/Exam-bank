@@ -1,0 +1,463 @@
+{
+ "id": "9702_2019MJ_22_q02",
+ "number": 2,
+ "segments": [],
+ "text": "",
+ "marks": 14,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 6,
+   "bbox": [
+    142.5,
+    179.5,
+    452.0,
+    295.0
+   ],
+   "id": "9702_2019MJ_22_q02b_fig2-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 2.2",
+   "page": 6,
+   "bbox": [
+    121.5,
+    356.0,
+    474.5,
+    622.5
+   ],
+   "id": "9702_2019MJ_22_q02b_fig2-2",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      132.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 8.4,
+      "height_pt": 76.4
+     }
+    }
+   ],
+   "text": "2\n(a) State Newton’s second law of motion.\n...................................................................................................................................................\n...............................................................................................................................................[1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "(resultant) force proportional/equal to/is rate of change of momentum",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        49.13100051879883,
+        76.5,
+        792.7109985351562,
+        98.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> State Newton’s second law of motion.",
+     "text": "State Newton’s second law of motion."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      134.1,
+      570.0,
+      624.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 38.0,
+      "height_pt": 490.4
+     }
+    }
+   ],
+   "text": "A car of mass 850 kg tows a trailer in a straight line along a horizontal road, as shown in\nFig. 2.1.\ncar\ntrailer\ntow-bar\nmass 850kg\nhorizontal road\nThe car and the trailer are connected by a horizontal tow-bar.\nThe variation with time t of the velocity v of the car for a part of its journey is shown in Fig. 2.2.\n15\n14\nv/ms–1\n13\n12\n11\n10\n9\n8\n0\n5\n10\n15\n20\n25\nt/s",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        56.1,
+        570.0,
+        210.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "distance =  …… m [2]",
+        "working_gap_pt": 112.4,
+        "height_pt": 154.4
+       }
+      }
+     ],
+     "text": "Calculate the distance travelled by the car from time t = 0 to t = 10 s.\ndistance =  ...................................................... m [2]",
+     "marks": 2,
+     "path": "2(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(b)(i)",
+       "text": "distance = area under graph or s = ½ (u + v) t\n= ½ × (9 + 13) × 10\nor\ns = ut + ½at\n2\n= (9 × 10) + (½ × 0.40 × 10 )\n2\nor\ns = vt – ½at\n2\n= (13 × 10) – (½ × 0.40 × 10 )\n2\nor\nv\n2\n= u + 2as\n2\n13 = 9 + (2 × 0.40 × s)\n2\n2\ndistance = 110 m",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          49.13100051879883,
+          100.9,
+          792.7109985351562,
+          353.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the distance travelled by the car from time <i>t</i> = 0 to <i>t</i> = 10 s.",
+       "text": "Calculate the distance travelled by the car from time t = 0 to t = 10 s."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "distance =",
+       "unit": "m"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        212.1,
+        570.0,
+        756.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 3,
+        "answer_line": "acceleration =  …… m s−2 [2]",
+        "working_gap_pt": 99.4,
+        "height_pt": 544.4
+       }
+      }
+     ],
+     "text": "At time t = 10 s, the resistive force acting on the car due to air resistance and friction is\n510 N. The tension in the tow-bar is 440 N.\nFor the car at time t = 10 s:\n1.\nuse Fig. 2.2 to calculate the acceleration\nacceleration =  ................................................ m s−2 [2]\n2.\nuse your answer to calculate the resultant force acting on the car\nresultant force =  ...................................................... N [1]\n3.\nshow that a horizontal force of 1300 N is exerted on the car by its engine\n[1]\n4.\ndetermine the useful output power of the engine.\noutput power =  ..................................................... W [2]",
+     "marks": 6,
+     "path": "2(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(b)(ii)",
+       "text": "1. a = gradient or a = (v – u) / t or a = ∆v / (∆)t\ne.g. a = (14 – 9) / 12.5 or (13 – 9) / 10\na = 0.40 m s\n–2\n2. resultant force = 850 × 0.40\n= 340 N\n3. (F =) 510 + 440 + 340 = 1300 (N)\n4. P = Fv\n= 1300 × 13\n= 1.7 × 10 W\n4",
+       "codes": [
+        "C1",
+        "A1",
+        "A1",
+        "A1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          49.13100051879883,
+          76.5,
+          792.7109985351562,
+          300.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "At time <i>t</i> = 10 s, the resistive force acting on the car due to air resistance and friction is 510 N. The tension in the tow-bar is 440 N. For the car at time <i>t</i> = 10 s: <b>1. </b> use Fig. 2.2 to calculate the acceleration",
+       "text": "At time t = 10 s, the resistive force acting on the car due to air resistance and friction is 510 N. The tension in the tow-bar is 440 N. For the car at time t = 10 s: 1. use Fig. 2.2 to calculate the acceleration"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "acceleration =",
+       "unit": "m s−2"
+      },
+      {
+       "type": "text",
+       "html": "<b>2. </b> use your answer to calculate the resultant force acting on the car",
+       "text": "2. use your answer to calculate the resultant force acting on the car"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "resultant force =",
+       "unit": "N"
+      },
+      {
+       "type": "text",
+       "html": "<b>3. </b> show that a horizontal force of 1300 N is exerted on the car by its engine",
+       "text": "3. show that a horizontal force of 1300 N is exerted on the car by its engine"
+      },
+      {
+       "type": "text",
+       "html": "<b>4. </b> determine the useful output power of the engine.",
+       "text": "4. determine the useful output power of the engine."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "output power =",
+       "unit": "W"
+      },
+      {
+       "type": "marks",
+       "value": 6
+      }
+     ]
+    }
+   ],
+   "path": "2(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A car of mass 850 kg tows a trailer in a straight line along a horizontal road, as shown in Fig. 2.1.",
+     "text": "A car of mass 850 kg tows a trailer in a straight line along a horizontal road, as shown in Fig. 2.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2019MJ_22_q02b_fig2-1",
+     "caption": "Fig. 2.1"
+    },
+    {
+     "type": "text",
+     "html": "The car and the trailer are connected by a horizontal tow-bar. The variation with time <i>t</i> of the velocity <i>v</i> of the car for a part of its journey is shown in Fig. 2.2.",
+     "text": "The car and the trailer are connected by a horizontal tow-bar. The variation with time t of the velocity v of the car for a part of its journey is shown in Fig. 2.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2019MJ_22_q02b_fig2-2",
+     "caption": "Fig. 2.2"
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      396.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "extension =  …… m [3]",
+      "working_gap_pt": 140.7,
+      "height_pt": 340.4
+     }
+    }
+   ],
+   "text": "A short time later, the car in (b) is travelling at a constant speed and the tension in the tow-bar\nis 480 N.\nThe tow-bar is a solid metal rod that obeys Hooke’s law. Some data for the tow-bar are listed\nbelow.\nYoung modulus of metal = 2.2 × 1011 Pa\noriginal length of tow-bar = 0.48 m\ncross-sectional area of tow-bar = 3.0 × 10−4  m2\nDetermine the extension of the tow-bar.\nextension =  ...................................................... m [3]",
+   "marks": 3,
+   "path": "2(c)",
+   "mark_scheme": [
+    {
+     "label": "2(c)",
+     "text": "E = σ / ε\nE = (F / A) / (∆L / L) or E = FL / A∆L\n∆L = (480 × 0.48) / (3.0 × 10\n× 2.2 × 10 )\n–4\n11\n= 3.5 × 10\n–6\nm",
+     "codes": [
+      "C1",
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        49.13100051879883,
+        302.4,
+        792.7109985351562,
+        402.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A short time later, the car in <b>(b)</b> is travelling at a constant speed and the tension in the tow-bar is 480 N. The tow-bar is a solid metal rod that obeys Hooke’s law. Some data for the tow-bar are listed below.",
+     "text": "A short time later, the car in (b) is travelling at a constant speed and the tension in the tow-bar is 480 N. The tow-bar is a solid metal rod that obeys Hooke’s law. Some data for the tow-bar are listed below."
+    },
+    {
+     "type": "text",
+     "html": "Young modulus of metal = 2.2 × 10<sup>11</sup> Pa original length of tow-bar = 0.48 m cross-sectional area of tow-bar = 3.0 × 10<sup>−4 </sup>m<sup>2</sup>",
+     "text": "Young modulus of metal = 2.2 × 1011 Pa original length of tow-bar = 0.48 m cross-sectional area of tow-bar = 3.0 × 10−4 m2"
+    },
+    {
+     "type": "text",
+     "html": "Determine the extension of the tow-bar.",
+     "text": "Determine the extension of the tow-bar."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "extension =",
+     "unit": "m"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      398.5,
+      570.0,
+      646.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "frequency =  …… Hz [2]",
+      "working_gap_pt": 127.7,
+      "height_pt": 247.5
+     }
+    }
+   ],
+   "text": "The driver of the car in (b) sees a pedestrian standing directly ahead in the distance. The\ndriver operates the horn of the car from time t = 15 s to t = 17 s. The frequency of the sound\nheard by the pedestrian is 480 Hz. The speed of the sound in the air is 340 m s−1.\nUse Fig. 2.2 to calculate the frequency of the sound emitted by the horn.\nfrequency =  .................................................... Hz [2]\n[Total: 14]",
+   "marks": 2,
+   "path": "2(d)",
+   "mark_scheme": [
+    {
+     "label": "2(d)",
+     "text": "fo = fs v / (v – vs)\n480 = fs × 340 / (340 – 14)\nfs = 460 Hz",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        49.13100051879883,
+        404.3,
+        792.7109985351562,
+        477.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The driver of the car in <b>(b)</b> sees a pedestrian standing directly ahead in the distance. The driver operates the horn of the car from time <i>t </i>= 15 s to <i>t</i> = 17 s. The frequency of the sound heard by the pedestrian is 480 Hz. The speed of the sound in the air is 340 m s<sup>−1</sup>. Use Fig. 2.2 to calculate the frequency of the sound emitted by the horn.",
+     "text": "The driver of the car in (b) sees a pedestrian standing directly ahead in the distance. The driver operates the horn of the car from time t = 15 s to t = 17 s. The frequency of the sound heard by the pedestrian is 480 Hz. The speed of the sound in the air is 340 m s−1. Use Fig. 2.2 to calculate the frequency of the sound emitted by the horn."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "frequency =",
+     "unit": "Hz"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "total_marks": 14,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2019,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 2,
+ "paper_code": "9702/22",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

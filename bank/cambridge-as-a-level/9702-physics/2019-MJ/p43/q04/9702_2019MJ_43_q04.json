@@ -1,0 +1,542 @@
+{
+ "id": "9702_2019MJ_43_q04",
+ "number": 4,
+ "segments": [],
+ "text": "",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 4.1",
+   "page": 10,
+   "bbox": [
+    71.5,
+    417.0,
+    522.5,
+    762.0
+   ],
+   "id": "9702_2019MJ_43_q04c_fig4-1",
+   "part": "(c)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 4.2",
+   "page": 11,
+   "bbox": [
+    78.5,
+    147.5,
+    516.5,
+    243.5
+   ],
+   "id": "9702_2019MJ_43_q04c_fig4-2",
+   "part": "(c)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 4.3",
+   "page": 11,
+   "bbox": [
+    157.0,
+    421.5,
+    439.5,
+    730.0
+   ],
+   "id": "9702_2019MJ_43_q04d_fig4-3",
+   "part": "(d)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 10,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      106.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 8.4,
+      "height_pt": 50.4
+     }
+    }
+   ],
+   "text": "4\n(a) During the transmission of a signal, attenuation occurs and noise is picked up.\nState what is meant by:",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        30.0,
+        108.1,
+        570.0,
+        184.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 76.4
+       }
+      }
+     ],
+     "text": "attenuation\n...........................................................................................................................................\n..................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "4(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "4(a)(i)",
+       "text": "loss of (signal) power/amplitude/intensity",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          49.13100051879883,
+          76.5,
+          792.7109985351562,
+          98.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "<i>attenuation</i>",
+       "text": "attenuation"
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        30.0,
+        186.2,
+        570.0,
+        288.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 102.3
+       }
+      }
+     ],
+     "text": "noise.\n...........................................................................................................................................\n...........................................................................................................................................\n..................................................................................................................................... [2]",
+     "marks": 2,
+     "path": "4(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "4(a)(ii)",
+       "text": "unwanted/random signal\nsuperposed on (transmitted) signal",
+       "codes": [
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          49.13100051879883,
+          100.9,
+          792.7109985351562,
+          147.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "<i>noise</i>.",
+       "text": "noise."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "4(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> During the transmission of a signal, attenuation occurs and noise is picked up.",
+     "text": "During the transmission of a signal, attenuation occurs and noise is picked up."
+    },
+    {
+     "type": "text",
+     "html": "State what is meant by:",
+     "text": "State what is meant by:"
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 10,
+     "bbox": [
+      30.0,
+      290.2,
+      570.0,
+      379.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 8.4,
+      "height_pt": 89.3
+     }
+    }
+   ],
+   "text": "By reference to (a)(ii), explain the advantage of the transmission of the signal in digital form\nrather than in analogue form.\n...................................................................................................................................................\n............................................................................................................................................. [1]",
+   "marks": 1,
+   "path": "4(b)",
+   "mark_scheme": [
+    {
+     "label": "4(b)",
+     "text": "noise can be eliminated (from digital signals)\nor\nsignal can be regenerated (from digital signals)",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        49.13100051879883,
+        149.8,
+        792.7109985351562,
+        197.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "By reference to <b>(a)(ii)</b>, explain the advantage of the transmission of the signal in digital form rather than in analogue form.",
+     "text": "By reference to (a)(ii), explain the advantage of the transmission of the signal in digital form rather than in analogue form."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 10,
+     "bbox": [
+      30.0,
+      381.2,
+      570.0,
+      764.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 37.2,
+      "height_pt": 382.8
+     }
+    },
+    {
+     "page": 11,
+     "bbox": [
+      30.0,
+      61.0,
+      570.0,
+      271.5
+     ],
+     "continued": true,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 9.4,
+      "height_pt": 210.5
+     }
+    }
+   ],
+   "text": "Part of an analogue signal is shown in Fig. 4.1.\n10\nsignal\nvoltage\n/mV\n8\n6\n4\n2\n0\n0\n1\n2\n3\n4\n5\n6\n7\ntime t/ms\nThe signal is to be transmitted in digital form.\nThe analogue signal is sampled at a frequency of 1.0 × 103 Hz using an analogue-to-digital\nconverter (ADC). The ADC produces 4-bit numbers.\nThe times t at which the analogue signal is sampled are shown in Fig. 4.2.\ntime\nt / ms\n0\n1.0\n2.0\n3.0\n4.0\n5.0\n6.0\ndigital\nnumber\n0010\n0110\n0100\n0101\n………\n………\n………\nOn Fig. 4.2:",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        30.0,
+        273.1,
+        570.0,
+        297.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 24.4
+       }
+      }
+     ],
+     "text": "for the digital number at time t = 3.0 ms, underline the least significant bit (LSB)\n[1]",
+     "marks": 1,
+     "path": "4(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "4(c)(i)",
+       "text": "0101",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          49.13100051879883,
+          199.5,
+          792.7109985351562,
+          221.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "for the digital number at time <i>t </i>= 3.0 ms, underline the least significant bit (LSB)",
+       "text": "for the digital number at time t = 3.0 ms, underline the least significant bit (LSB)"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        30.0,
+        299.1,
+        570.0,
+        336.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 37.4
+       }
+      }
+     ],
+     "text": "state the digital numbers corresponding to the sampling times between time t = 4.0 ms\nand time t = 6.0 ms.\n[2]",
+     "marks": 2,
+     "path": "4(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "4(c)(ii)",
+       "text": "1000 at t = 4.0 ms\n0110 at t = 5.0 ms and 0100 at t = 6.0 ms",
+       "codes": [
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          49.13100051879883,
+          224.0,
+          792.7109985351562,
+          270.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "state the digital numbers corresponding to the sampling times between time <i>t</i> = 4.0 ms and time <i>t</i> = 6.0 ms.",
+       "text": "state the digital numbers corresponding to the sampling times between time t = 4.0 ms and time t = 6.0 ms."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "4(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Part of an analogue signal is shown in Fig. 4.1.",
+     "text": "Part of an analogue signal is shown in Fig. 4.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2019MJ_43_q04c_fig4-1",
+     "caption": "Fig. 4.1"
+    },
+    {
+     "type": "text",
+     "html": "The signal is to be transmitted in digital form. The analogue signal is sampled at a frequency of 1.0 × 10<sup>3</sup> Hz using an analogue-to-digital converter (ADC). The ADC produces 4-bit numbers. The times <i>t</i> at which the analogue signal is sampled are shown in Fig. 4.2.",
+     "text": "The signal is to be transmitted in digital form. The analogue signal is sampled at a frequency of 1.0 × 103 Hz using an analogue-to-digital converter (ADC). The ADC produces 4-bit numbers. The times t at which the analogue signal is sampled are shown in Fig. 4.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2019MJ_43_q04c_fig4-2",
+     "caption": "Fig. 4.2"
+    },
+    {
+     "type": "text",
+     "html": "On Fig. 4.2:",
+     "text": "On Fig. 4.2:"
+    }
+   ]
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 11,
+     "bbox": [
+      30.0,
+      338.1,
+      570.0,
+      771.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 37.2,
+      "height_pt": 432.9
+     }
+    }
+   ],
+   "text": "The transmitted digital signal is converted back to an analogue signal using a digital-to-\nanalogue converter (DAC).\nOn Fig. 4.3, show the variation with time t of the output levels of the DAC for time t = 0 to\ntime t = 4.0 ms. Assume that there is negligible time delay in the transmission line.\n8\noutput\nlevel\n6\n4\n2\n0\n0\n1\n2\n3\n4\ntime t/ms\n[3]\n[Total: 10]",
+   "marks": 3,
+   "path": "4(d)",
+   "mark_scheme": [
+    {
+     "label": "4(d)",
+     "text": "series of equally-spaced steps of width 1 ms\neach step in correct time interval (0–1 ms, 1–2 ms, 2–3 ms, 3–4 ms)\ncorrect step heights (2, 6, 4 and 5)",
+     "codes": [
+      "B1",
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        49.13100051879883,
+        272.9,
+        792.7109985351562,
+        344.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The transmitted digital signal is converted back to an analogue signal using a digital-to- analogue converter (DAC). On Fig. 4.3, show the variation with time <i>t</i> of the output levels of the DAC for time <i>t</i> = 0 to time <i>t</i> = 4.0 ms. Assume that there is negligible time delay in the transmission line.",
+     "text": "The transmitted digital signal is converted back to an analogue signal using a digital-to- analogue converter (DAC). On Fig. 4.3, show the variation with time t of the output levels of the DAC for time t = 0 to time t = 4.0 ms. Assume that there is negligible time delay in the transmission line."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2019MJ_43_q04d_fig4-3",
+     "caption": "Fig. 4.3"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2019,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 3,
+ "paper_code": "9702/43",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

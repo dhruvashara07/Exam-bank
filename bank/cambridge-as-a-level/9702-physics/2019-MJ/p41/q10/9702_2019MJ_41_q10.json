@@ -1,0 +1,240 @@
+{
+ "id": "9702_2019MJ_41_q10",
+ "number": 10,
+ "segments": [
+  {
+   "page": 22,
+   "bbox": [
+    30.0,
+    56.1,
+    570.0,
+    531.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 52.4,
+    "height_pt": 475.4
+   }
+  }
+ ],
+ "text": "A bridge rectifier contains four diodes. The output of the rectifier is connected to a resistor R, as\nshown in Fig. 10.1.\nbridge\noutput\ninput\nrectifier\nresistor R\nThe variation with time t of the input e.m.f. E to the rectifier is given by the expression\nE = 15 cos(210t )\nwhere t is measured in seconds and E in volts.\nThe variation with time t of the potential difference V across resistor R is shown in Fig. 10.2.\nV\n0\nt1\nt2\ntime t\nDetermine:",
+ "marks": 4,
+ "figures": [
+  {
+   "caption": "Fig. 10.1",
+   "page": 22,
+   "bbox": [
+    133.5,
+    100.5,
+    462.5,
+    244.0
+   ],
+   "id": "9702_2019MJ_41_q10_fig10-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 10.2",
+   "page": 22,
+   "bbox": [
+    144.0,
+    355.0,
+    457.0,
+    505.5
+   ],
+   "id": "9702_2019MJ_41_q10_fig10-2",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 22,
+     "bbox": [
+      30.0,
+      535.0,
+      570.0,
+      658.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "VMAX =  ……V [1]",
+      "working_gap_pt": 77.7,
+      "height_pt": 123.5
+     }
+    }
+   ],
+   "text": "the maximum potential difference VMAX across resistor R\nVMAX =  .......................................................V [1]",
+   "marks": 1,
+   "path": "10(a)",
+   "mark_scheme": [
+    {
+     "label": "10(a)",
+     "text": "VMAX = 15 V",
+     "codes": [
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        49.13100051879883,
+        281.2,
+        792.7109985351562,
+        303.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "the maximum potential difference <i>V</i><sub>MAX</sub> across resistor R",
+     "text": "the maximum potential difference VMAX across resistor R"
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "VMAX =",
+     "unit": "V"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 23,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      261.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "time =  …… s [3]",
+      "working_gap_pt": 134.6,
+      "height_pt": 204.9
+     }
+    }
+   ],
+   "text": "the time interval, to two significant figures, between time t1 and time t2.\ntime =  ....................................................... s [3]\n[Total: 4]",
+   "marks": 3,
+   "path": "10(b)",
+   "mark_scheme": [
+    {
+     "label": "10(b)",
+     "text": "210 = 2π / T\nT = 0.0299 s\n(t2 – t1) = 0.060 s",
+     "codes": [
+      "C1",
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        49.13100051879883,
+        305.6,
+        792.7109985351562,
+        377.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "the time interval, to two significant figures, between time <i>t</i><sub>1</sub> and time <i>t</i><sub>2</sub>.",
+     "text": "the time interval, to two significant figures, between time t1 and time t2."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "time =",
+     "unit": "s"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "total_marks": 4,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2019,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 1,
+ "paper_code": "9702/41",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A bridge rectifier contains four diodes. The output of the rectifier is connected to a resistor R, as shown in Fig. 10.1.",
+   "text": "A bridge rectifier contains four diodes. The output of the rectifier is connected to a resistor R, as shown in Fig. 10.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2019MJ_41_q10_fig10-1",
+   "caption": "Fig. 10.1"
+  },
+  {
+   "type": "text",
+   "html": "The variation with time <i>t</i> of the input e.m.f. <i>E</i> to the rectifier is given by the expression",
+   "text": "The variation with time t of the input e.m.f. E to the rectifier is given by the expression"
+  },
+  {
+   "type": "text",
+   "html": "<i>E</i> = 15 cos(210<i>t </i>)",
+   "text": "E = 15 cos(210t )"
+  },
+  {
+   "type": "text",
+   "html": "where <i>t</i> is measured in seconds and <i>E</i> in volts. The variation with time <i>t</i> of the potential difference <i>V</i> across resistor R is shown in Fig. 10.2.",
+   "text": "where t is measured in seconds and E in volts. The variation with time t of the potential difference V across resistor R is shown in Fig. 10.2."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2019MJ_41_q10_fig10-2",
+   "caption": "Fig. 10.2"
+  },
+  {
+   "type": "text",
+   "html": "Determine:",
+   "text": "Determine:"
+  }
+ ]
+}

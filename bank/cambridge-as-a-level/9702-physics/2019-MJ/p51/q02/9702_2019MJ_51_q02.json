@@ -1,0 +1,795 @@
+{
+ "id": "9702_2019MJ_51_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    56.1,
+    570.0,
+    566.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 65.5,
+    "height_pt": 509.9
+   }
+  }
+ ],
+ "text": "2\nA student is investigating a rotary variable resistor, as shown in Fig. 2.1.\nspindle\nvariable resistor\nThe variable resistor is connected to a battery of electromotive force (e.m.f.) E and negligible\ninternal resistance, as shown in Fig. 2.2.\nE\nA\nThe student uses a protractor to measure the angle θ through which the spindle of the variable\nresistor is rotated and records the current I.\nThe experiment is repeated for different angles.\nIt is suggested that I and θ are related by the equation\nE = IKθ\nwhere K is a constant.",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 5,
+   "bbox": [
+    192.5,
+    89.5,
+    402.5,
+    208.5
+   ],
+   "id": "9702_2019MJ_51_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 2.2",
+   "page": 5,
+   "bbox": [
+    160.0,
+    258.0,
+    436.5,
+    423.0
+   ],
+   "id": "9702_2019MJ_51_q02_fig2-2",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 2.3",
+   "page": 6,
+   "bbox": [
+    121.5,
+    86.0,
+    473.5,
+    320.5
+   ],
+   "id": "9702_2019MJ_51_q02b_fig2-3",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      570.0,
+      570.0,
+      724.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "gradient =  …… [1]",
+      "working_gap_pt": 86.4,
+      "height_pt": 154.5
+     }
+    }
+   ],
+   "text": "A graph is plotted of 1\nI on the y-axis against θ on the x-axis.\nDetermine an expression for the gradient.\ngradient =  ......................................................... [1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "K\ngradient =\nE",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        49.191001892089844,
+        76.5,
+        792.6510009765625,
+        115.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A graph is plotted of \\(\\frac{1}{I}\\) on the <i>y</i>-axis against θ on the <i>x</i>-axis. Determine an expression for the gradient.",
+     "text": "A graph is plotted of (1)/(I) on the y-axis against θ on the x-axis. Determine an expression for the gradient."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "gradient ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      56.3,
+      570.0,
+      376.3
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 18.9,
+      "height_pt": 320.0
+     }
+    }
+   ],
+   "text": "Values of θ and I are given in Fig. 2.3.\n1\nθ/°\nI/mA\nI /A–1\n95\n5.7 ± 0.1\n115\n4.7 ± 0.1\n135\n4.0 ± 0.1\n155\n3.5 ± 0.1\n175\n3.1 ± 0.1\n195\n2.7 ± 0.1\nCalculate and record values of 1\n/ A–1 in Fig. 2.3.\nI\nInclude the absolute uncertainties in 1\n.\n[2]\nI",
+   "marks": 2,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "1\n/ A\nI\n–1\n180 or 175\n210 or 213\n250\n290 or 286\n320 or 323\n370\n1\nuncertainties in\nfrom ±3 or ±4 to ±10–15\nI",
+     "codes": [
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        49.191001892089844,
+        117.3,
+        792.6510009765625,
+        355.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Values of θ and <i>I</i> are given in Fig. 2.3.",
+     "text": "Values of θ and I are given in Fig. 2.3."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2019MJ_51_q02b_fig2-3",
+     "caption": "Fig. 2.3"
+    },
+    {
+     "type": "text",
+     "html": "Calculate and record values of \\(\\frac{1}{I}\\) / A<sup>–1</sup> in Fig. 2.3. Include the absolute uncertainties in \\(\\frac{1}{I}\\) .",
+     "text": "Calculate and record values of (1)/(I) / A–1 in Fig. 2.3. Include the absolute uncertainties in (1)/(I) ."
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        376.3,
+        570.0,
+        428.3
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": -0.1,
+        "height_pt": 52.0
+       }
+      }
+     ],
+     "text": "Plot a graph of 1\n/ A–1 against θ/°.\nI\nInclude error bars for 1\n/ A–1.\n[2]\nI",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "Six points plotted correctly.\nMust be accurate to the nearest half small square. Diameter of points must be less than half a small square.\n1\nError bars in\nplotted correctly.\nI\nAll error bars to be plotted. Length of bar must be accurate to less than half a small square and symmetrical.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          49.191001892089844,
+          357.8,
+          792.6510009765625,
+          446.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of \\(\\frac{1}{I}\\) / A<sup>–1</sup> against θ/ °.",
+       "text": "Plot a graph of (1)/(I) / A–1 against θ/ °."
+      },
+      {
+       "type": "text",
+       "html": "Include error bars for \\(\\frac{1}{I}\\) / A<sup>–1</sup>.",
+       "text": "Include error bars for (1)/(I) / A–1."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        428.3,
+        570.0,
+        465.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 37.2
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both\nlines should be clearly labelled.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "Line of best fit drawn.\nDo not allow line from top point to bottom point.\nIf points are plotted correctly then lower end of line should pass between (122, 230) and (126, 230) and upper end of line\nshould pass between (186, 350) and (190, 350).\nWorst acceptable line drawn (steepest or shallowest possible line that passes through all the error bars).\nAll error bars must be plotted.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          49.191001892089844,
+          76.5,
+          792.6510009765625,
+          173.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled.",
+       "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        467.3,
+        570.0,
+        699.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient =  …… [2]",
+        "working_gap_pt": 177.4,
+        "height_pt": 232.2
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        65.0,
+        570.0,
+        731.5
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 39.1,
+        "height_pt": 666.5
+       }
+      }
+     ],
+     "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your\nanswer.\ngradient =  ......................................................... [2]\n390\n370\n1\n/A–1\nI\n350\n330\n310\n290\n270\n250\n230\n210\n190\n170\n80\n100\n120\n140\n160\n180\n200\nθ/°",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iii)",
+       "text": "Gradient determined with clear substitution of points from the line into ∆y/∆x.\nDistance between points must be at least half the length of the drawn line.\nuncertainty = gradient of line of best fit – gradient of worst acceptable line\nor\nuncertainty = ½ (steepest worst line gradient – shallowest worst line gradient)",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          49.191001892089844,
+          176.0,
+          792.6510009765625,
+          261.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "text",
+       "html": "390",
+       "text": "390"
+      },
+      {
+       "type": "text",
+       "html": "370",
+       "text": "370"
+      },
+      {
+       "type": "text",
+       "html": "\\(\\frac{1}{I}\\) / A<sup>–1</sup>",
+       "text": "(1)/(I) / A–1"
+      },
+      {
+       "type": "text",
+       "html": "350",
+       "text": "350"
+      },
+      {
+       "type": "text",
+       "html": "330",
+       "text": "330"
+      },
+      {
+       "type": "text",
+       "html": "310",
+       "text": "310"
+      },
+      {
+       "type": "text",
+       "html": "290",
+       "text": "290"
+      },
+      {
+       "type": "text",
+       "html": "270",
+       "text": "270"
+      },
+      {
+       "type": "text",
+       "html": "250",
+       "text": "250"
+      },
+      {
+       "type": "text",
+       "html": "230",
+       "text": "230"
+      },
+      {
+       "type": "text",
+       "html": "210",
+       "text": "210"
+      },
+      {
+       "type": "text",
+       "html": "190",
+       "text": "190"
+      },
+      {
+       "type": "text",
+       "html": "170 100 120 140 160 180 200",
+       "text": "170 100 120 140 160 180 200"
+      },
+      {
+       "type": "text",
+       "html": "θ/ °",
+       "text": "θ/ °"
+      }
+     ]
+    }
+   ],
+   "path": "2(c)"
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      171.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "E =  …… V [1]",
+      "working_gap_pt": 47.2,
+      "height_pt": 115.4
+     }
+    }
+   ],
+   "text": "The student measured the e.m.f. of the battery twice. The student’s values were 9.6 V and\n9.2 V.\nDetermine the average e.m.f. E of the battery. Include the absolute uncertainty in E.\nE =  ...................................................... V [1]",
+   "marks": 1,
+   "path": "2(d)",
+   "mark_scheme": [
+    {
+     "label": "2(d)",
+     "text": "9.4 ± 0.2 (V)",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        49.191001892089844,
+        263.6,
+        792.6510009765625,
+        286.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The student measured the e.m.f. of the battery twice. The student’s values were 9.6 V and 9.2 V. Determine the average e.m.f. <i>E</i> of the battery. Include the absolute uncertainty in <i>E</i>.",
+     "text": "The student measured the e.m.f. of the battery twice. The student’s values were 9.6 V and 9.2 V. Determine the average e.m.f. E of the battery. Include the absolute uncertainty in E."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "E =",
+     "unit": "V"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "e",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        173.1,
+        570.0,
+        368.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "K =  …… [2]",
+        "working_gap_pt": 140.5,
+        "height_pt": 195.4
+       }
+      }
+     ],
+     "text": "Using your answers to (a), (c)(iii) and (d), determine the value of K. Include an\nappropriate unit.\nK =  ......................................................... [2]",
+     "marks": 2,
+     "path": "2(e)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(e)(i)",
+       "text": "K determined from gradient and given to 2 or 3 significant figures.\nK = E × gradient = 9.4 × (c)(iii).\nK determined from gradient with correct unit (Ω / °).",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          49.191001892089844,
+          288.9,
+          792.6510009765625,
+          362.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Using your answers to <b>(a)</b>, <b>(c)(iii)</b> and <b>(d)</b>, determine the value of <i>K</i>. Include an",
+       "text": "Using your answers to (a), (c)(iii) and (d), determine the value of K. Include an"
+      },
+      {
+       "type": "text",
+       "html": "appropriate unit.",
+       "text": "appropriate unit."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "K ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        370.5,
+        570.0,
+        524.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "percentage uncertainty =  ……% [1]",
+        "working_gap_pt": 112.4,
+        "height_pt": 154.0
+       }
+      }
+     ],
+     "text": "Determine the percentage uncertainty in K.\npercentage uncertainty =  ......................................................% [1]",
+     "marks": 1,
+     "path": "2(e)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(e)(ii)",
+       "text": "∆gradient\n∆E \n\n\n% uncertainty in K =\n+\n×100\n\n\n\n\n\ngradient\n\nE\n\n\n\n\n",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          49.191001892089844,
+          364.8,
+          792.6510009765625,
+          410.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the percentage uncertainty in <i>K</i>.",
+       "text": "Determine the percentage uncertainty in K."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "percentage uncertainty =",
+       "unit": "%"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "2(e)"
+  },
+  {
+   "label": "f",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      526.5,
+      570.0,
+      755.8
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "θ =  ……° [2]",
+      "working_gap_pt": 153.7,
+      "height_pt": 229.3
+     }
+    }
+   ],
+   "text": "Determine the angle θ through which the spindle of the variable resistor is rotated so that the\ncurrent is 10.0 mA. Include the absolute uncertainty in your answer.\nθ =  ........................................................° [2]\n[Total: 15]",
+   "marks": 2,
+   "path": "2(f)",
+   "mark_scheme": [
+    {
+     "label": "2(f)",
+     "text": "θ calculated.\nCorrect substitution of numbers required.\nE\n9.4\nθ =\n=\nIK\n0.01× (e)(i)\nor\n1\n1\nθ =\n=\nI×gradient\n0.01×(c)(iii)\nAbsolute uncertainty in θ.\nCorrect substitution of numbers required.\nUse of ∆I not required but allow if included by the candidate.\nUsing E and K:\n∆E\n∆K \n∆I\nuncertainty inθ =\n+\n+\n×θ\n\n\n\nI\nE\nK\n\n\n\n0.2\n(e)(ii)\nuncertainty inθ =\n+\n×θ\n\n\n9.4\n100\n\n\nmaxE\nminE\nmaxθ =\nor minθ =\n0.01 ×minK\n0.01 ×maxK\nUsing gradient:\n∆gradient\n∆I\nuncertainty inθ =\n+\n×θ\n\n\n\nI\ngradient\n\n\n\n1\n1\nmaxθ =\nor minθ =\n0.01 ×mingradient\n0.01 ×maxgradient",
+     "codes": [
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        49.191001892089844,
+        76.5,
+        792.6510009765625,
+        463.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Determine the angle θ through which the spindle of the variable resistor is rotated so that the current is 10.0 mA. Include the absolute uncertainty in your answer.",
+     "text": "Determine the angle θ through which the spindle of the variable resistor is rotated so that the current is 10.0 mA. Include the absolute uncertainty in your answer."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "θ =",
+     "unit": "°"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "total_marks": 15,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2019,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 5,
+ "variant": 1,
+ "paper_code": "9702/51",
+ "paper_type": "planning_analysis_evaluation",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student is investigating a rotary variable resistor, as shown in Fig. 2.1.",
+   "text": "A student is investigating a rotary variable resistor, as shown in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2019MJ_51_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "The variable resistor is connected to a battery of electromotive force (e.m.f.) <i>E</i> and negligible internal resistance, as shown in Fig. 2.2.",
+   "text": "The variable resistor is connected to a battery of electromotive force (e.m.f.) E and negligible internal resistance, as shown in Fig. 2.2."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2019MJ_51_q02_fig2-2",
+   "caption": "Fig. 2.2"
+  },
+  {
+   "type": "text",
+   "html": "The student uses a protractor to measure the angle θ through which the spindle of the variable resistor is rotated and records the current <i>I</i>. The experiment is repeated for different angles. It is suggested that <i>I</i> and θ are related by the equation",
+   "text": "The student uses a protractor to measure the angle θ through which the spindle of the variable resistor is rotated and records the current I. The experiment is repeated for different angles. It is suggested that I and θ are related by the equation"
+  },
+  {
+   "type": "text",
+   "html": "<i>E</i> = <i>I</i><i>K</i>θ",
+   "text": "E = IKθ"
+  },
+  {
+   "type": "text",
+   "html": "where <i>K</i> is a constant.",
+   "text": "where K is a constant."
+  }
+ ]
+}

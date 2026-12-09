@@ -1,0 +1,258 @@
+{
+ "id": "9702_2019MJ_42_q04",
+ "number": 4,
+ "segments": [],
+ "text": "",
+ "marks": 7,
+ "figures": [
+  {
+   "caption": "Fig. 4.1",
+   "page": 13,
+   "bbox": [
+    128.5,
+    204.5,
+    466.5,
+    337.5
+   ],
+   "id": "9702_2019MJ_42_q04b_fig4-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 13,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      158.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 8.4,
+      "height_pt": 102.4
+     }
+    }
+   ],
+   "text": "4\n(a) State what is meant by the specific acoustic impedance of a medium.\n...................................................................................................................................................\n...................................................................................................................................................\n...............................................................................................................................................[2]",
+   "marks": 2,
+   "path": "4(a)",
+   "mark_scheme": [
+    {
+     "label": "4(a)",
+     "text": "product of density and speed\nspeed of sound in medium",
+     "codes": [
+      "M1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        49.191001892089844,
+        220.4,
+        792.6510009765625,
+        267.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> State what is meant by the <i>specific acoustic impedance</i> of a medium.",
+     "text": "State what is meant by the specific acoustic impedance of a medium."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 13,
+     "bbox": [
+      30.0,
+      160.1,
+      570.0,
+      574.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 28.9,
+      "height_pt": 413.9
+     }
+    }
+   ],
+   "text": "A parallel beam of ultrasound of intensity I0 is incident on the boundary between two media\nA and B, as illustrated in Fig. 4.1.\nmedium A\nmedium B\nspecific acoustic impedance ZA\nspecific acoustic impedance ZB\nincident\ntransmitted\nintensity I0\nintensity IT\nThe two media A and B have specific acoustic impedances ZA and ZB respectively.\nThe intensity of the beam transmitted through the boundary is IT.\nState how the ratio\nintensity IT of transmitted beam\nintensity I0 of incident beam\ndepends on the relative magnitudes of ZA and ZB.\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...............................................................................................................................................[2]",
+   "marks": 2,
+   "path": "4(b)",
+   "mark_scheme": [
+    {
+     "label": "4(b)",
+     "text": "Any two from:\n•\nif ZA ≫ ZB then ratio is (nearly) zero\nor if ZB ≫ ZA then ratio is (nearly) zero\nor if ZB and ZA are very different then ratio is (nearly) zero\nor the greater the difference the lower the ratio\n•\nif ZA ≈ ZB then ratio is (nearly) 1\nor if ZA = ZB then ratio is 1\nor the smaller the difference the closer the ratio to 1 (not ‘large’)\n•\nIT / I0 = 1 – [(ZA – ZB) / (ZA + ZB) ]\n2\n2",
+     "codes": [
+      "B2"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        49.191001892089844,
+        269.3,
+        792.6510009765625,
+        433.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A parallel beam of ultrasound of intensity <i>I</i><sub>0</sub> is incident on the boundary between two media A and B, as illustrated in Fig. 4.1.",
+     "text": "A parallel beam of ultrasound of intensity I0 is incident on the boundary between two media A and B, as illustrated in Fig. 4.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2019MJ_42_q04b_fig4-1",
+     "caption": "Fig. 4.1"
+    },
+    {
+     "type": "text",
+     "html": "The two media A and B have specific acoustic impedances <i>Z</i><sub>A</sub> and <i>Z</i><sub>B</sub> respectively. The intensity of the beam transmitted through the boundary is <i>I</i><sub>T</sub>. State how the ratio",
+     "text": "The two media A and B have specific acoustic impedances ZA and ZB respectively. The intensity of the beam transmitted through the boundary is IT. State how the ratio"
+    },
+    {
+     "type": "text",
+     "html": "\\(\\frac{\\text{intensity} I_{T} \\text{of transmitted beam}}{\\text{intensity} I \\text{of incident beam}}\\)",
+     "text": "(intensity IT of transmitted beam)/(intensity I of incident beam)"
+    },
+    {
+     "type": "text",
+     "html": "<sub>0</sub>",
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "html": "depends on the relative magnitudes of <i>Z</i><sub>A</sub> and <i>Z</i><sub>B</sub>.",
+     "text": "depends on the relative magnitudes of ZA and ZB."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 4
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 13,
+     "bbox": [
+      30.0,
+      575.7,
+      570.0,
+      795.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "thickness =  …… m [3]",
+      "working_gap_pt": 112.4,
+      "height_pt": 219.3
+     }
+    }
+   ],
+   "text": "The linear absorption (attenuation) coefficient μ of medium B is 23 m–1.\nCalculate the thickness of medium B required to reduce the intensity of the ultrasound beam\nto 34% of its initial intensity in medium B.\nthickness =  ..................................................... m [3]\n[Total: 7]",
+   "marks": 3,
+   "path": "4(c)",
+   "mark_scheme": [
+    {
+     "label": "4(c)",
+     "text": "I = I e\n–µx\n0\n0.34 = exp(–23 × x)\nx = 0.047 m",
+     "codes": [
+      "C1",
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        49.191001892089844,
+        435.5,
+        792.6510009765625,
+        508.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The linear absorption (attenuation) coefficient μ of medium B is 23 m<sup>–1</sup>. Calculate the thickness of medium B required to reduce the intensity of the ultrasound beam to 34% of its initial intensity in medium B.",
+     "text": "The linear absorption (attenuation) coefficient μ of medium B is 23 m–1. Calculate the thickness of medium B required to reduce the intensity of the ultrasound beam to 34% of its initial intensity in medium B."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "thickness =",
+     "unit": "m"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "total_marks": 7,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2019,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

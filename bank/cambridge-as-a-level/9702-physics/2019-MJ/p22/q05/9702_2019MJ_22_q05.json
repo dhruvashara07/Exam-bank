@@ -1,0 +1,454 @@
+{
+ "id": "9702_2019MJ_22_q05",
+ "number": 5,
+ "segments": [],
+ "text": "",
+ "marks": 13,
+ "figures": [
+  {
+   "caption": "Fig. 5.1",
+   "page": 14,
+   "bbox": [
+    185.0,
+    176.0,
+    410.0,
+    359.0
+   ],
+   "id": "9702_2019MJ_22_q05b_fig5-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 5.2",
+   "page": 15,
+   "bbox": [
+    187.0,
+    311.5,
+    408.5,
+    496.5
+   ],
+   "id": "9702_2019MJ_22_q05c_fig5-2",
+   "part": "(c)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      132.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 8.4,
+      "height_pt": 76.4
+     }
+    }
+   ],
+   "text": "5\n(a) State Kirchhoff’s second law.\n...................................................................................................................................................\n...............................................................................................................................................[2]",
+   "marks": 2,
+   "path": "5(a)",
+   "mark_scheme": [
+    {
+     "label": "5(a)",
+     "text": "sum of e.m.f.(s) = sum of p.d.(s)\naround a loop/around a closed circuit",
+     "codes": [
+      "M1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        49.13100051879883,
+        76.5,
+        792.7109985351562,
+        123.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> State Kirchhoff’s second law.",
+     "text": "State Kirchhoff’s second law."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      134.1,
+      570.0,
+      387.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 37.5,
+      "height_pt": 252.9
+     }
+    }
+   ],
+   "text": "A battery of electromotive force (e.m.f.) 5.6 V and internal resistance r is connected to two\nexternal resistors, as shown in Fig. 5.1.\nr\n5.6V\nV\n90\n18\nThe reading on the voltmeter is 4.8 V.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        30.0,
+        388.6,
+        570.0,
+        675.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 2,
+        "answer_line": "combined resistance =  …… Ω [2]",
+        "working_gap_pt": 99.4,
+        "height_pt": 286.4
+       }
+      }
+     ],
+     "text": "Calculate:\n1.\nthe combined resistance of the two resistors connected in parallel\ncombined resistance =  ...................................................... Ω [2]\n2.\nthe current in the battery.\ncurrent =  ....................................................... A [2]",
+     "marks": 4,
+     "path": "5(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(i)",
+       "text": "1.\n1 / R = 1 / R1 + 1 / R2\n1 / R = 1 / 90 + 1 / 18\nR = 15 Ω\nI = V / R\n2.\nI = 4.8 / 15 or I = 4.8 / 90 + 4.8 / 18\nI = 0.32 A",
+       "codes": [
+        "C1",
+        "A1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          49.13100051879883,
+          125.4,
+          792.7109985351562,
+          274.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate: <b>1. </b> the combined resistance of the two resistors connected in parallel",
+       "text": "Calculate: 1. the combined resistance of the two resistors connected in parallel"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "combined resistance =",
+       "unit": "Ω"
+      },
+      {
+       "type": "text",
+       "html": "<b>2. </b> the current in the battery.",
+       "text": "2. the current in the battery."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "current =",
+       "unit": "A"
+      },
+      {
+       "type": "marks",
+       "value": 4
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        30.0,
+        676.9,
+        570.0,
+        779.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 60.4,
+        "height_pt": 102.1
+       }
+      }
+     ],
+     "text": "Show that the internal resistance r is 2.5 Ω.\n[2]",
+     "marks": 2,
+     "path": "5(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(ii)",
+       "text": "E = V + Ir\nor\nE = I(R + r)\n5.6 = 4.8 + 0.32 r so r = 2.5 (Ω)\nor\n5.6 = 0.32 × (15 + r) so r = 2.5 (Ω)",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          49.13100051879883,
+          276.8,
+          792.7109985351562,
+          427.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Show that the internal resistance <i>r</i> is 2.5 Ω.",
+       "text": "Show that the internal resistance r is 2.5 Ω."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 60.4
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        56.1,
+        570.0,
+        268.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "ratio =  …… [3]",
+        "working_gap_pt": 130.4,
+        "height_pt": 211.9
+       }
+      }
+     ],
+     "text": "Determine the ratio\npower dissipated by internal resistance r\n.\ntotal power produced by battery\nratio =  .......................................................... [3]",
+     "marks": 3,
+     "path": "5(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(iii)",
+       "text": "P = EI or P = VI or P = I R or P = V / R\n2\n2\nratio = (0.32 × 2.5) / (5.6 × 0.32) or 0.256 / 1.792\n2\n= 0.14",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          49.13100051879883,
+          430.0,
+          792.7109985351562,
+          502.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the ratio",
+       "text": "Determine the ratio"
+      },
+      {
+       "type": "text",
+       "html": "power dissipated by internal resistance <i>r</i>",
+       "text": "power dissipated by internal resistance r"
+      },
+      {
+       "type": "text",
+       "html": ".",
+       "text": "."
+      },
+      {
+       "type": "text",
+       "html": "total power produced by battery",
+       "text": "total power produced by battery"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "ratio ="
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "5(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A battery of electromotive force (e.m.f.) 5.6 V and internal resistance <i>r</i> is connected to two external resistors, as shown in Fig. 5.1.",
+     "text": "A battery of electromotive force (e.m.f.) 5.6 V and internal resistance r is connected to two external resistors, as shown in Fig. 5.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2019MJ_22_q05b_fig5-1",
+     "caption": "Fig. 5.1"
+    },
+    {
+     "type": "text",
+     "html": "The reading on the voltmeter is 4.8 V.",
+     "text": "The reading on the voltmeter is 4.8 V."
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 15,
+     "bbox": [
+      30.0,
+      269.8,
+      570.0,
+      706.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "current =  …… A [2]",
+      "working_gap_pt": 138.4,
+      "height_pt": 436.7
+     }
+    }
+   ],
+   "text": "The battery in (b) is now connected to a battery of e.m.f. 7.2 V and internal resistance 3.5 Ω.\nThe new circuit is shown in Fig. 5.2.\n2.5\n5.6V\n3.5\n7.2V\nDetermine the current in the circuit.\ncurrent =  ....................................................... A [2]\n[Total: 13]",
+   "marks": 2,
+   "path": "5(c)",
+   "mark_scheme": [
+    {
+     "label": "5(c)",
+     "text": "7.2 – 5.6 – 2.5I – 3.5I = 0\nI = 0.27 A",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        49.13100051879883,
+        76.5,
+        792.7109985351562,
+        124.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The battery in <b>(b)</b> is now connected to a battery of e.m.f. 7.2 V and internal resistance 3.5 Ω. The new circuit is shown in Fig. 5.2.",
+     "text": "The battery in (b) is now connected to a battery of e.m.f. 7.2 V and internal resistance 3.5 Ω. The new circuit is shown in Fig. 5.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2019MJ_22_q05c_fig5-2",
+     "caption": "Fig. 5.2"
+    },
+    {
+     "type": "text",
+     "html": "Determine the current in the circuit.",
+     "text": "Determine the current in the circuit."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "current =",
+     "unit": "A"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "total_marks": 13,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2019,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 2,
+ "paper_code": "9702/22",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}
