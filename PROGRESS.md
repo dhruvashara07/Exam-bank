@@ -12,7 +12,8 @@ Read this first in every session. Update it before ending a session.
 - PIPELINE NEXT (pipeline track, docs/ALEVEL_PLAN.md): 9702 AS & A Level Physics. PDFs uploaded (store-as-phy, 1758
   files -> Releases by the 'Upload batch' Action). Next: ALEVEL_PLAN section 3 - analysis of every paper type and its
   ms, the 0607 / 0620 lessons to adopt early, the IGCSE-path refactor first (subjects.py board_exam), plan sections
-  4-6 with Dhruv's decisions, then pilot A0. Gaps to tell Dhruv: ALEVEL_PLAN 1.
+  4-6 with Dhruv's decisions, then pilot A0. Gaps: m23 and s05 fetched 2026-12-09 (ALEVEL_PLAN 1); still missing
+  s02 / w02 ms_1 and s26 ms_21 (not online).
 
 ## Chemistry 0620 (started 2026-11-25) - plan: docs/CHEM_PLAN.md, entry: docs/START_HERE.md, steps: docs/PLAYBOOK.md
 - 2026-11-25: analysis + CHEM_PLAN.md (Dhruv's decisions D1-D4: Unicode like physics + LaTeX only where needed; MS columns

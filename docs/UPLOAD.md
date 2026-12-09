@@ -53,3 +53,10 @@ Claude reads them at the next run, fixes the pipeline, and shows anything fixed 
 
 On the website, the **Report a problem** button on a question opens a GitHub issue with the question id
 filled in. Claude reads open issues at every run.
+
+## Missing papers from the web (2026-12-09)
+Actions -> 'Fetch papers' -> Run workflow, names = Cambridge file names separated by spaces (9702_m23_qp_12.pdf ...).
+pipeline/fetch_papers.py tries papacambridge, xtremepapers, gceguide, bestexamhelp; files already stored are skipped;
+what it finds is stored in Releases like a store-* upload (nothing processed). A Claude session can dispatch it with
+`gh api -X POST repos/dhruvashara07/Exam-bank/actions/workflows/fetch.yml/dispatches -f ref=main -f "inputs[names]=..."`.
+

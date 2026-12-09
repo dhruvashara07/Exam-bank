@@ -13,9 +13,11 @@ section 3 is the first chat's job (analysis); nothing built yet.
   - 2009: s09 1, 2, 31, 32, 4, 5; w09 two variants (11, 12, 21, 22, 31-34, 41, 42, 51, 52) + odd `qp_et_33/34`.
   - 2010-2026: 11-13 MCQ, 21-23 AS structured, 31-36 AS practical (Advanced Practical Skills), 41-43 A2 structured,
     51-53 Planning, Analysis and Evaluation. s26 adds variants 14, 24, 37, 38, 44, 54.
-- Gaps (qp without ms or the reverse): s02 / w02 ms_1 missing (MCQ keys); s05 has only ms_2, ms_4, ms_6 (no qp at all);
-  s26 qp_21 missing (ms_21 there); combined ms in 2003-2004 (fine). Dhruv said some PDFs were missed: this list is what
-  to look for. Left on branch store-as-phy (names the filer does not understand): `9702_s10_ir_34-1`,
+- Gaps, checked 2026-12-09 against raw/manifest.json (every session, qp vs ms): fetched by the 'Fetch papers'
+  Action (pipeline/fetch_papers.py, papacambridge) and copied into Dhruv's folder Desktop/A & AS/Phy 9702: the whole
+  m23 session (13 files, folder 2023-march) and s05 qp_1-6 + ms_1/3/5 (folder 2005-jun). Not on any mirror tried
+  (papacambridge, xtremepapers, gceguide, bestexamhelp): s02 ms_1 and w02 ms_1 (MCQ keys of 2002: those two MCQ papers
+  get no answer key unless Dhruv finds them) and s26 ms_21. w26 not sat yet. Combined ms in 2003-2004 (fine).
   `9702_w09_ir_et_33/34`, `9702_w09_qp_et_33/34` ('et' versions of w09 papers 33/34: look at them in the analysis; ir are
   never processed). The branch stays until those are decided.
 
