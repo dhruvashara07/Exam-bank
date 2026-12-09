@@ -1914,7 +1914,8 @@ GitHub pass 1 (run 48311241790): 95/95 exact totals; 270 reasons (fig_overlap 98
 482. (A1, my own 477 too wide) Printed graphs WITH a caption ('Fig. 4.2', a graph to read from) were also taken as graph
      grids: a second crop 'grid1' over the captioned figure, grown up the page over other figures and sentences (90 reasons
      in A1, 46 grids in approved A0 2019-MJ / 2026-MJ / 2009-ON). extract: a grid is skipped when a captioned figure covers
-     it or a 'Fig. n.m' line sits within 45 pt under it. Real grids to plot on (no caption) stay.
+     it (> half of the smaller of the two areas: several graphs side by side made one wide grid, pass 3) or a 'Fig. n.m'
+     line sits within 45 pt under it. Real grids to plot on (no caption) stay.
 483. (tried, reverted) MCQ option crop clamps (store.py sibling clamp, store_options row cut at the letter's edge) changed
      nothing for the A1 cases: the option boxes come from the option splitter before the crop. See 486.
 484. (A1) '(c) (i) Plot a graph of 1/V ...': the cuts for (c) and (c)(i) on one line were 3.0 pt apart; the 3 pt sliver with

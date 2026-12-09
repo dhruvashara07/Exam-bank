@@ -1927,7 +1927,8 @@ def extract(pdf_path, syllabus, year, session, pv):
                 return len(v_) >= 20 and gaps_ and gaps_[len(gaps_) // 2] <= 10
             gb_ = fitz.Rect(min(gx_), min(gy_), max(gx_), max(gy_)) if gx_ and gy_ else fitz.Rect()
             if dense_(hx_) and dense_(vx_) and gb_.width > 120 and gb_.height > 120 and not any(
-                    f_.get('page') == s['page'] and (fitz.Rect(f_['bbox']) & gb_).get_area() > 0.5 * gb_.get_area() for f_ in found) \
+                    f_.get('page') == s['page'] and (fitz.Rect(f_['bbox']) & gb_).get_area() >
+                    0.5 * min(gb_.get_area(), fitz.Rect(f_['bbox']).get_area()) for f_ in found) \
                     and not any(re.match(r'Fig(?:ure|\.)\s*\d', l_['text'].strip()) and 0 <= l_['y0'] - gb_.y1 <= 45
                                 and l_['x0'] < gb_.x1 and l_['x1'] > gb_.x0 for l_ in lines if l_.get('page', s['page']) == s['page']):
                 # (A1 482) a printed graph with its own caption ('Fig. 4.2') is that figure, not a grid to plot on
