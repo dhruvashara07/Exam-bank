@@ -1,0 +1,356 @@
+{
+ "id": "9702_2024FM_42_q01",
+ "number": 1,
+ "segments": [],
+ "text": "",
+ "marks": 10,
+ "figures": [
+  {
+   "id": "9702_2024FM_42_q01b_grid1",
+   "caption": null,
+   "page": 4,
+   "bbox": [
+    27.5,
+    252.8,
+    568.3,
+    676.4
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(b)"
+  },
+  {
+   "caption": "Fig. 1.1",
+   "page": 4,
+   "bbox": [
+    28.0,
+    225.0,
+    569.0,
+    676.0
+   ],
+   "id": "9702_2024FM_42_q01b_fig1-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      57.5,
+      570.0,
+      184.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 11.4,
+      "height_pt": 126.5
+     }
+    }
+   ],
+   "text": "1\n(a) Explain why the gravitational potential near to a point mass is negative.\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [2]",
+   "marks": 2,
+   "path": "1(a)",
+   "mark_scheme": [
+    {
+     "label": "1(a)",
+     "text": "(gravitational) potential is zero at infinity\n(gravitational force between two masses is attractive so)\neither\nwork is done on a mass to move it away from another mass\nor\nwork is done on a mass to move it to infinity",
+     "codes": [
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        58.0,
+        76.4,
+        783.5999755859375,
+        161.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> Explain why the gravitational potential near to a point mass is negative.",
+     "text": "Explain why the gravitational potential near to a point mass is negative."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 4
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      187.5,
+      570.0,
+      678.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 42.1,
+      "height_pt": 490.5
+     }
+    }
+   ],
+   "text": "A planet may be assumed to be a uniform sphere. It has gravitational potential φ at distance r\nfrom the centre of the planet.\nThe variation with 1\nr of φ is shown in Fig. 1.1.\n1\n/10–8m–1\nr\n0\n0.5\n1.0\n1.5\n2.0\n2.5\n3.0\n3.5\n4.0\n0\n–0.4\n–0.8\n–1.2\n–1.6\n/108 Jkg–1\nφ\n–2.0\n–2.4",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        57.5,
+        570.0,
+        178.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 82.8,
+        "height_pt": 120.5
+       }
+      }
+     ],
+     "text": "Show that the mass of the planet is 8.8 × 1025 kg.\n[2]",
+     "marks": 2,
+     "path": "1(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(i)",
+       "text": "M = (–) gradient / G\ne.g. M = (1.76 × 10 ) / (3.0 × 10\n× 6.67 × 10\n) = 8.8 × 10 kg\n8\n–8\n–11\n25",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          58.0,
+          163.7,
+          783.5999755859375,
+          211.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Show that the mass of the planet is 8.8 × 10<sup>25</sup> kg.",
+       "text": "Show that the mass of the planet is 8.8 × 1025 kg."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 82.8
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        181.6,
+        570.0,
+        452.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "R =  …… m [3]",
+        "working_gap_pt": 167.9,
+        "height_pt": 270.9
+       }
+      }
+     ],
+     "text": "The period of rotation of the planet is 0.72 Earth days.\nA satellite in orbit around the planet remains above the same point on the surface of the\nplanet.\nUse the mass of the planet in (b)(i) to determine the radius R of the orbit of the satellite.\nR =  ...................................................... m [3]",
+     "marks": 3,
+     "path": "1(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(ii)",
+       "text": "either GMm / r = mrω\nand ω = 2π / T\n2\n2\nand v = 2πr / T\nor\nGMm / r = mv / r\n2\n2\nGMm / r = 4π mr / T\nor\n2\n2\n2\nR = 6.67 × 10\n× 8.8 × 10\n× (0.72 × 24 × 60 × 60) / 4π\n3\n–11\n25\n2\n2\nR = 8.3 × 10 m\n7",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          58.0,
+          213.3,
+          783.5999755859375,
+          314.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The period of rotation of the planet is 0.72 Earth days. A satellite in orbit around the planet remains above the same point on the surface of the planet. Use the mass of the planet in <b>(b)(i)</b> to determine the radius <i>R</i> of the orbit of the satellite.",
+       "text": "The period of rotation of the planet is 0.72 Earth days. A satellite in orbit around the planet remains above the same point on the surface of the planet. Use the mass of the planet in (b)(i) to determine the radius R of the orbit of the satellite."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "R =",
+       "unit": "m"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        455.7,
+        570.0,
+        770.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "energy required =  …… J [3]",
+        "working_gap_pt": 224.6,
+        "height_pt": 314.3
+       }
+      }
+     ],
+     "text": "The speed of the satellite in (b)(ii) is 8400 m s–1. The mass of the satellite is 1200 kg.\nDetermine the additional energy required to move the satellite from its orbit to infinity.\nenergy required =  ....................................................... J [3]\n[Total: 10]",
+     "marks": 3,
+     "path": "1(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(iii)",
+       "text": "ΔE = (GMm / r) – ½mv\n2\nkinetic energy = (½ × 1200 × 8400 )\n2\npotential energy = (–)[(6.67 × 10\n× 8.8 × 10\n× 1200) / (8.3 × 10 )]\n–11\n25\n7\nΔE = [(6.67 × 10\n× 8.8 × 10\n× 1200) / (8.3 × 10 )]\n–11\n25\n7\n– (½ × 1200 × 8400 )\n2\n= 4.3 × 10\n10\nJ",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          58.0,
+          315.9,
+          783.5999755859375,
+          456.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The speed of the satellite in <b>(b)(ii)</b> is 8400 m s<sup>–1</sup>. The mass of the satellite is 1200 kg. Determine the additional energy required to move the satellite from its orbit to infinity.",
+       "text": "The speed of the satellite in (b)(ii) is 8400 m s–1. The mass of the satellite is 1200 kg. Determine the additional energy required to move the satellite from its orbit to infinity."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "energy required =",
+       "unit": "J"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "1(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A planet may be assumed to be a uniform sphere. It has gravitational potential φ at distance <i>r</i> from the centre of the planet.",
+     "text": "A planet may be assumed to be a uniform sphere. It has gravitational potential φ at distance r from the centre of the planet."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2024FM_42_q01b_fig1-1",
+     "caption": "Fig. 1.1"
+    },
+    {
+     "type": "figure",
+     "id": "9702_2024FM_42_q01b_grid1",
+     "caption": null
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2024,
+ "session": "FM",
+ "season": "February-March",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

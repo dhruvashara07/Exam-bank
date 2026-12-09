@@ -1,0 +1,535 @@
+{
+ "id": "9702_2024FM_42_q04",
+ "number": 4,
+ "segments": [],
+ "text": "",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 4.1",
+   "page": 10,
+   "bbox": [
+    206.5,
+    84.5,
+    389.0,
+    222.5
+   ],
+   "id": "9702_2024FM_42_q04a_fig4-1",
+   "part": "(a)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 4.2",
+   "page": 10,
+   "bbox": [
+    178.0,
+    683.0,
+    418.0,
+    784.5
+   ],
+   "id": "9702_2024FM_42_q04ci_fig4-2",
+   "part": "(c)(i)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 4.3",
+   "page": 11,
+   "bbox": [
+    101.5,
+    86.5,
+    495.0,
+    271.5
+   ],
+   "id": "9702_2024FM_42_q04cii_fig4-3",
+   "part": "(c)(ii)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 10,
+     "bbox": [
+      30.0,
+      57.5,
+      570.0,
+      346.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "capacitance =  …… μF [2]",
+      "working_gap_pt": 83.4,
+      "height_pt": 289.0
+     }
+    }
+   ],
+   "text": "4\n(a) Three capacitors are connected as shown in Fig. 4.1.\n10μF\n45μF\n20μF\nDetermine the total capacitance, in μF, of the network of three capacitors.\ncapacitance =  .................................................... μF [2]",
+   "marks": 2,
+   "path": "4(a)",
+   "mark_scheme": [
+    {
+     "label": "4(a)",
+     "text": "combined capacitance of parallel capacitors = 30 (μF)\ntotal capacitance = (1 / 45 + 1 / 30)\n–1\n= 18 μF",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        292.6,
+        783.5999755859375,
+        353.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> Three capacitors are connected as shown in Fig. 4.1.",
+     "text": "Three capacitors are connected as shown in Fig. 4.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2024FM_42_q04a_fig4-1",
+     "caption": "Fig. 4.1"
+    },
+    {
+     "type": "text",
+     "html": "Determine the total capacitance, in μF, of the network of three capacitors.",
+     "text": "Determine the total capacitance, in μF, of the network of three capacitors."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "capacitance =",
+     "unit": "μF"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 10,
+     "bbox": [
+      30.0,
+      348.8,
+      570.0,
+      605.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "ΔE =  …… J [2]",
+      "working_gap_pt": 168.4,
+      "height_pt": 256.7
+     }
+    }
+   ],
+   "text": "A capacitor of capacitance 45 μF is connected to a variable power supply initially set at 8.0 V.\nThe output of the power supply increases so that the potential difference (p.d.) across the\ncapacitor increases to 9.6 V.\nCalculate the increase in energy ΔE stored in the capacitor.\nΔE =  ....................................................... J [2]",
+   "marks": 2,
+   "path": "4(b)",
+   "mark_scheme": [
+    {
+     "label": "4(b)",
+     "text": "E = ½CV\n2\nΔE = ½ × 45 × 10\n–6\n(9.6 – 8.0 )\n2\n2\n= 6.3 × 10 J\n–4",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        355.9,
+        783.5999755859375,
+        417.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A capacitor of capacitance 45 μF is connected to a variable power supply initially set at 8.0 V. The output of the power supply increases so that the potential difference (p.d.) across the capacitor increases to 9.6 V. Calculate the increase in energy Δ<i>E</i> stored in the capacitor.",
+     "text": "A capacitor of capacitance 45 μF is connected to a variable power supply initially set at 8.0 V. The output of the power supply increases so that the potential difference (p.d.) across the capacitor increases to 9.6 V. Calculate the increase in energy ΔE stored in the capacitor."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "ΔE =",
+     "unit": "J"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 10,
+     "bbox": [
+      30.0,
+      607.9,
+      570.0,
+      643.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 35.6
+     }
+    }
+   ],
+   "text": "A sinusoidal a.c. power supply is connected to the input of a bridge rectifier.\nThe output of the rectifier is connected to a load resistor.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        30.0,
+        644.9,
+        570.0,
+        798.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 25.1,
+        "height_pt": 153.6
+       }
+      }
+     ],
+     "text": "Complete the circuit in Fig. 4.2 by adding a capacitor to smooth the p.d. across the\nload resistor.\nconnections from\nload\noutput of bridge\nresistor\nrectifier\n[1]",
+     "marks": 1,
+     "path": "4(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "4(c)(i)",
+       "text": "gaps in circuit closed and correct symbol for capacitor shown in parallel with load resistor",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          419.2,
+          783.5999755859375,
+          441.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Complete the circuit in Fig. 4.2 by adding a capacitor to smooth the p.d. across the load resistor.",
+       "text": "Complete the circuit in Fig. 4.2 by adding a capacitor to smooth the p.d. across the load resistor."
+      },
+      {
+       "type": "figure",
+       "id": "9702_2024FM_42_q04ci_fig4-2",
+       "caption": "Fig. 4.2"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        30.0,
+        57.5,
+        570.0,
+        454.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "time constant =  …… ms [3]",
+        "working_gap_pt": 139.5,
+        "height_pt": 396.5
+       }
+      }
+     ],
+     "text": "The variation with time t of the p.d. V of the smoothed output is shown in Fig. 4.3.\n4\nV/V\n3\n2\n1\n0\n0\n5\n10\n15\n20\n25\n30\nt/ms\nDetermine the time constant, in ms, of the smoothing circuit.\ntime constant =  .................................................... ms [3]",
+     "marks": 3,
+     "path": "4(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "4(c)(ii)",
+       "text": "two correct pairs of values of t and V read off from within same discharge cycle, e.g. (5.0, 4.0) and (13.0, 3.2)\ncorrect substitution of values of V, V0 and Δt into V = V0 exp (–Δt / )\ne.g. 3.2 = 4.0 exp (–8.0 / )\n = 36 ms",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          444.0,
+          783.5999755859375,
+          530.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The variation with time <i>t</i> of the p.d. <i>V</i> of the smoothed output is shown in Fig. 4.3.",
+       "text": "The variation with time t of the p.d. V of the smoothed output is shown in Fig. 4.3."
+      },
+      {
+       "type": "figure",
+       "id": "9702_2024FM_42_q04cii_fig4-3",
+       "caption": "Fig. 4.3"
+      },
+      {
+       "type": "text",
+       "html": "Determine the time constant, in ms, of the smoothing circuit.",
+       "text": "Determine the time constant, in ms, of the smoothing circuit."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "time constant =",
+       "unit": "ms"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "4(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A sinusoidal a.c. power supply is connected to the input of a bridge rectifier. The output of the rectifier is connected to a load resistor.",
+     "text": "A sinusoidal a.c. power supply is connected to the input of a bridge rectifier. The output of the rectifier is connected to a load resistor."
+    }
+   ]
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 11,
+     "bbox": [
+      30.0,
+      457.5,
+      570.0,
+      506.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 10.8,
+      "height_pt": 48.5
+     }
+    }
+   ],
+   "text": "A sinusoidal a.c. power supply has a maximum power of 16 W.\nState the value of the mean power when the output of the power supply is:",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        30.0,
+        509.5,
+        570.0,
+        571.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "mean power =  …… W [1]",
+        "working_gap_pt": 23.8,
+        "height_pt": 61.5
+       }
+      }
+     ],
+     "text": "full‑wave rectified\nmean power =  ..................................................... W [1]",
+     "marks": 1,
+     "path": "4(d)(i)",
+     "mark_scheme": [
+      {
+       "label": "4(d)(i)",
+       "text": "8.0 W",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          76.4,
+          783.5999755859375,
+          98.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "full‑wave rectified",
+       "text": "full‑wave rectified"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "mean power =",
+       "unit": "W"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        30.0,
+        574.5,
+        570.0,
+        662.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "mean power =  …… W [1]",
+        "working_gap_pt": 23.8,
+        "height_pt": 87.5
+       }
+      }
+     ],
+     "text": "half‑wave rectified.\nmean power =  ..................................................... W [1]\n[Total: 10]",
+     "marks": 1,
+     "path": "4(d)(ii)",
+     "mark_scheme": [
+      {
+       "label": "4(d)(ii)",
+       "text": "4.0 W",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          101.2,
+          783.5999755859375,
+          123.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "half‑wave rectified.",
+       "text": "half‑wave rectified."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "mean power =",
+       "unit": "W"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "4(d)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A sinusoidal a.c. power supply has a maximum power of 16 W. State the value of the mean power when the output of the power supply is:",
+     "text": "A sinusoidal a.c. power supply has a maximum power of 16 W. State the value of the mean power when the output of the power supply is:"
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2024,
+ "session": "FM",
+ "season": "February-March",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

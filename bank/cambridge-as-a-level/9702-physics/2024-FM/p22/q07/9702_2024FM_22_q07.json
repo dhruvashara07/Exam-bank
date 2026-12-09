@@ -1,0 +1,358 @@
+{
+ "id": "9702_2024FM_22_q07",
+ "number": 7,
+ "segments": [],
+ "text": "",
+ "marks": 8,
+ "figures": [
+  {
+   "caption": "Fig. 7.1",
+   "page": 14,
+   "bbox": [
+    194.5,
+    175.5,
+    401.5,
+    396.5
+   ],
+   "id": "9702_2024FM_22_q07b_fig7-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 7.2",
+   "page": 15,
+   "bbox": [
+    170.0,
+    98.0,
+    425.0,
+    291.5
+   ],
+   "id": "9702_2024FM_22_q07c_fig7-2",
+   "part": "(c)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      57.5,
+      570.0,
+      132.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 11.4,
+      "height_pt": 74.5
+     }
+    }
+   ],
+   "text": "7\n(a) Define electric potential difference.\n...................................................................................................................................................\n............................................................................................................................................. [1]",
+   "marks": 1,
+   "path": "7(a)",
+   "mark_scheme": [
+    {
+     "label": "7(a)",
+     "text": "energy (transferred) per (unit) charge",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        58.0,
+        76.4,
+        783.5999755859375,
+        98.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> Define electric potential difference.",
+     "text": "Define electric potential difference."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      135.5,
+      570.0,
+      619.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "r =  …… Ω [3]",
+      "working_gap_pt": 154.4,
+      "height_pt": 484.0
+     }
+    }
+   ],
+   "text": "A cell of electromotive force (e.m.f.) 1.8 V and internal resistance r is connected in parallel\nwith a resistor of resistance 6.0 Ω and a filament lamp, as shown in Fig. 7.1.\n1.8V\nr\nA\n6.0Ω\nS\nThe switch S is open. The ammeter reading is 0.25 A.\nDetermine the internal resistance r of the cell.\nr =  ..................................................... Ω [3]",
+   "marks": 3,
+   "path": "7(b)",
+   "mark_scheme": [
+    {
+     "label": "7(b)",
+     "text": "V = 0.25 × 6\n=1.5\nIr = E – IR\nIr = 1.8 – 1.5\n= 0.3\nr = 0.3 / 0.25\n= 1.2 Ω\nor\n(Total) R = 1.8 / 0.25\n= 7.2\nE / I = (R + r)\n1.8/0.25 = 6 + r\nr = 7.2 – 6\n= 1.2 Ω",
+     "codes": [
+      "C1",
+      "C1",
+      "A1",
+      "(C1)",
+      "(C1)",
+      "(A1)"
+     ],
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        58.0,
+        101.2,
+        783.5999755859375,
+        364.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A cell of electromotive force (e.m.f.) 1.8 V and internal resistance <i>r</i> is connected in parallel with a resistor of resistance 6.0 Ω and a filament lamp, as shown in Fig. 7.1.",
+     "text": "A cell of electromotive force (e.m.f.) 1.8 V and internal resistance r is connected in parallel with a resistor of resistance 6.0 Ω and a filament lamp, as shown in Fig. 7.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2024FM_22_q07b_fig7-1",
+     "caption": "Fig. 7.1"
+    },
+    {
+     "type": "text",
+     "html": "The switch S is open. The ammeter reading is 0.25 A. Determine the internal resistance <i>r</i> of the cell.",
+     "text": "The switch S is open. The ammeter reading is 0.25 A. Determine the internal resistance r of the cell."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "r =",
+     "unit": "Ω"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 15,
+     "bbox": [
+      30.0,
+      57.5,
+      570.0,
+      293.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 85.9,
+      "height_pt": 236.0
+     }
+    }
+   ],
+   "text": "At time t1 switch S in Fig. 7.1 is closed. Fig. 7.2 shows the variation with time t of the\nammeter reading I.\nI\n0\n0\nt1\nt",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        297.0,
+        570.0,
+        358.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 61.5
+       }
+      }
+     ],
+     "text": "State whether the e.m.f. of the cell after t1 is greater than, less than or the same as it was\nbefore t1.\n..................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "7(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "7(c)(i)",
+       "text": "The same",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          366.3,
+          783.5999755859375,
+          388.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State whether the e.m.f. of the cell after <i>t</i><sub>1</sub> is greater than, less than or the same as it was before <i>t</i><sub>1</sub>.",
+       "text": "State whether the e.m.f. of the cell after t1 is greater than, less than or the same as it was before t1."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        362.0,
+        570.0,
+        579.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 6,
+        "answer_line": null,
+        "working_gap_pt": 11.4,
+        "height_pt": 217.5
+       }
+      }
+     ],
+     "text": "By considering the effect of the lamp on the total resistance of the circuit, explain the\nvariation of the ammeter reading shown in Fig. 7.2.\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n..................................................................................................................................... [3]\n[Total: 8]",
+     "marks": 3,
+     "path": "7(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "7(c)(ii)",
+       "text": "Any 3 from:\n•\nbefore t1 / when current constant, the (total) resistance is constant\n•\nat t1 / when current increases, the (total) resistance decreases (due to decrease of external resistance)\n•\n(after t1) temperature (of lamp) increases\n(so the resistance of the lamp increases)\n•\n(after t1) resistance of lamp increases (so total resistance increases so the current in the ammeter decreases)",
+       "codes": [
+        "B3"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          391.2,
+          783.5999755859375,
+          530.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "By considering the effect of the lamp on the total resistance of the circuit, explain the variation of the ammeter reading shown in Fig. 7.2.",
+       "text": "By considering the effect of the lamp on the total resistance of the circuit, explain the variation of the ammeter reading shown in Fig. 7.2."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 6
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "7(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "At time <i>t</i><sub>1</sub> switch S in Fig. 7.1 is closed. Fig. 7.2 shows the variation with time <i>t</i> of the ammeter reading <i>I</i>.",
+     "text": "At time t1 switch S in Fig. 7.1 is closed. Fig. 7.2 shows the variation with time t of the ammeter reading I."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2024FM_22_q07c_fig7-2",
+     "caption": "Fig. 7.2"
+    }
+   ]
+  }
+ ],
+ "total_marks": 8,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2024,
+ "session": "FM",
+ "season": "February-March",
+ "paper": 2,
+ "variant": 2,
+ "paper_code": "9702/22",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}
