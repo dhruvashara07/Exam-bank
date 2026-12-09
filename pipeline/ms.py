@@ -233,9 +233,104 @@ def practical_rows(doc):
     return [r for r in rows if r['segments']]
 
 
+ALEV_LAB = re.compile(r'^\s*(?:(?:Question\s+)?(\d{1,2})(?![\d.])\s*)?(?:Part\s*)?(?:\(([a-z])\s*\d?\s*\)\s*)?(?:\((i{1,3}|iv|vi{0,3}|ix|x)\))?\s*')
+ALEV_CODE = re.compile(r'^\[?(\d{1,2})\]?(?:\s*/\s*\d{1,2})*$')
+
+
+def alevel_practical_rows(doc):
+    """9702 practical tests 2002-2006 (papers 3 and 5, ERROR_PATTERNS 480): no table and no question number on most
+    papers; a label at the left of a line ('Part (b) (ii)', '(c)  (i)', '(e) (i)', '(d1)', 'Question 2') starts a row,
+    criteria under it belong to it (a repeated label continues the row), the part's mark is printed at the right edge
+    ('[2]', '2', '3/2/1/0' = 3). Rows without a right-edge mark count their '(1 mark)' notes."""
+    rows, cur, q, letter = [], None, 1, None
+    W = doc[0].rect.width
+    for pno, page in enumerate(doc):
+        if pno == 0:
+            continue
+        lines = _lines(page)
+        alltext = ' '.join(l['text'] for l in lines)
+        if re.search(r'minimum mark required|MAXIMUM MARK\s*:', alltext):
+            continue                                       # grade thresholds / second cover (2005 MJ)
+        head = [l['y1'] for l in lines if l['y0'] < 100 and re.search(r'Mark Scheme|Syllabus|GCE|Page \d|^\s*Paper\s*$|^\s*9702\s*$|^\s*0?[35]\s*$', l['text'])]
+        top = (max(head) + 4) if head else 66
+        foot = [l['y0'] for l in lines if l['y0'] > page.rect.height - 90 and re.search(r'©|UCLES|University of Cambridge', l['text'])]
+        bottom = (min(foot) if foot else page.rect.height - 40) - 4
+        gt_ = [l['y0'] for l in lines if l['text'].strip().startswith('Grade thresholds')]
+        if gt_:
+            bottom = min(bottom, min(gt_) - 4)
+        lines = sorted([l for l in lines if top <= l['y0'] <= bottom], key=lambda l: (l['y0'], l['x0']))
+        groups = []
+        for l in lines:                                    # one printed row: lines within 3 pt
+            if groups and abs(groups[-1][0]['y0'] - l['y0']) < 3:
+                groups[-1].append(l)
+            else:
+                groups.append([l])
+        words = page.get_text('words')
+        starts = []
+        for g in groups:
+            g.sort(key=lambda l: l['x0'])
+            left = ' '.join(l['text'].strip() for l in g if l['x0'] < 125)
+            m = ALEV_LAB.match(left) if left else None
+            if not m or not (m.group(1) or m.group(2) or m.group(3)) or m.end() == 0:
+                continue
+            nq, lt, rm = m.group(1), m.group(2), m.group(3)
+            if nq and not (lt or rm):
+                if int(nq) != q + 1 or not re.fullmatch(r'\s*(?:Question\s+)?\d{1,2}(?:\s+[A-D]\d(?:/\d)?)?\s*', left) or \
+                        (starts and 0 < g[0]['y0'] - starts[-1][0] < 8):
+                    continue                               # '9 sets of readings ...', a criterion number under '(d 1)'
+            elif nq and int(nq) not in (q, q + 1):
+                continue
+            if lt and not rm and lt in 'ivx' and letter and not (lt == chr(ord(letter) + 1)):
+                lt, rm = None, lt                          # '(i)' after (c): a roman part, not a letter
+            if nq:
+                q, letter = int(nq), None
+            if lt:
+                letter = lt
+            path = (q,) + ((letter,) if letter and (lt or rm) else ()) + ((rm,) if rm else ())
+            starts.append((g[0]['y0'], path))
+        cuts = [(y - 4, p) for y, p in starts]
+        if cur is not None and (not cuts or cuts[0][0] > top + 2):
+            cuts.insert(0, (top - 2, None))
+        for i, (y, path) in enumerate(cuts):
+            y_end = cuts[i + 1][0] if i + 1 < len(cuts) else bottom + 4
+            if path is not None:
+                label = str(path[0]) + ''.join(f'({x})' for x in path[1:])
+                if not (cur is not None and cur['label'] == label):
+                    cur = {'label': label, 'path': path, 'segments': [], 'text': '', 'marks_codes': [], 'notes': 0}
+                    rows.append(cur)
+            if cur is None:
+                continue
+            band = [l for l in lines if y <= l['y0'] < y_end]
+            if not band:
+                continue
+            for l in band:
+                t = l['text'].strip()
+                if l['x0'] >= 440 and ALEV_CODE.match(t):
+                    cur['marks_codes'].append(f'[{ALEV_CODE.match(t).group(1)}]')
+                elif l['x0'] < 440:
+                    cur['text'] = (cur['text'] + '\n' + t).strip()
+                cur['notes'] += sum(int(n) for n in re.findall(r'\((\d) marks?\)', t, re.I))
+            cur['marks_codes'] += [w[4] for w in words      # a '[2]' at the end of a long line (478)
+                                   if y <= w[1] < y_end and w[0] >= 470 and re.fullmatch(r'\[\d{1,2}\]', w[4])
+                                   and not any(l['x0'] >= 440 and abs(l['y0'] - w[1]) < 3 for l in band)]
+            seg_bottom = min(y_end, max(l['y1'] for l in band) + 6)
+            cur['segments'].append({'page': pno + 1, 'bbox': [36.0, round(y, 1), W - 36.0, round(seg_bottom, 1)]})
+    for r in rows:
+        n = r.pop('notes')
+        if not r['marks_codes'] and n:
+            r['marks_codes'] = [f'[{n}]']
+        r['also'] = []
+    return rows
+
+
 def structured_rows(doc, old_practical=False):
     """old_practical: practical test before 2009 (one row per numbered question, ended by its TOTAL)."""
-    rows = practical_rows(doc) if old_practical else []
+    rows = []
+    if old_practical and subjects.is_alevel(subjects.path_syl(doc.name) or '') and \
+            int((re.search(r'/((?:19|20)\d\d)-', doc.name or '') or [0, '9999'])[1]) < 2007:
+        rows = alevel_practical_rows(doc)              # 9702 practical tests 2002-2006 (480)
+    if not rows:
+        rows = practical_rows(doc) if old_practical else []
     if len(rows) < 2:
         rows = structured_rows_columns(doc) if is_column_format(doc) else structured_rows_table(doc)
         if not rows:                   # 2008: the notes page names 'Question/Answer/Mark' but there is no table
@@ -711,6 +806,7 @@ def structured_rows_columns(doc):
     rows, current, cur = [], None, [0, None, None]
     MATHS, mr, qoff = _maths(doc), None, 0
     CHEM_ = subjects.is_chem(subjects.path_syl(doc.name) or "")   # chemistry-only label rules (427)
+    ALEV_ = subjects.is_alevel(subjects.path_syl(doc.name) or "")
     old09_ = int((re.search(r'/((?:19|20)\d\d)-', doc.name or '') or [0, '9999'])[1]) < 2009
     old05_ = int((re.search(r'/((?:19|20)\d\d)-', doc.name or '') or [0, '9999'])[1]) < 2005
     doc_mr = None
@@ -886,6 +982,11 @@ def structured_rows_columns(doc):
                          if y - 1 <= w[1] < y_end - 1 and mr[2] - 2 <= w[0] < mr[3] and re.fullmatch(r'\d{1,2}(?:FT|ft)?|C\d|D?[ABM]\d(?:FT|ft)?|FT\d', w[4])]
             else:
                 codes = [l['text'] for l in band if l['x0'] >= CODE_X and re.fullmatch(r'\(?[ABCM]\d\)?|\d|\[\d\]', l['text'])]
+                if ALEV_:                          # 9702 (478): a '[1]' printed at the END of a long answer line (one span,
+                    codes += [w[4] for w in words  # 2009 ON 31 1(d)(ii) 'A calculated correctly ... value. [1]') - the line
+                              if y - 1 <= w[1] < y_end - 1 and w[0] >= CODE_X and re.fullmatch(r'\[\d{1,2}\]', w[4])
+                              and any(l['x0'] < CODE_X and abs(l['y0'] - w[1]) < 3 for l in band)   # starts left of the codes
+                              and not any(l['x0'] >= CODE_X - 1 and abs(l['y0'] - w[1]) < 3 for l in band)]
                 if CHEM_ and old05_ and not codes:     # (C8) 2004 ON 05/06: the part's mark '(2)' at the right edge ('(1)'s are inline)
                     codes = ['[' + l['text'].strip()[1:-1] + ']' for l in band if l['x0'] >= 480 and re.fullmatch(r'\(\d{1,2}\)', l['text'].strip())]
             drawn = []

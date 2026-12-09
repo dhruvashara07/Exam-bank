@@ -1894,6 +1894,18 @@ local builds of 0625 2005-MJ 02 / 2019-MJ 21, 0620 2005-MJ 02 / 2024-MJ 41, 0607
 476b. (r64 fix, 2026-12-09) The cleaned PDF has lost the 'For Examiner's Use' words and rule: the column is found by its
      mark boxes / circle (drawings with x0 528-560, papers to 2012) and cut at x 527; coverage skips it
      (meta.examiner_column). Graph-grid crops also take any word they would cut (axis titles, rotated labels).
-480. KNOWN, NOT APPROVED: 2005 ON 03 (old practical test): its MS ('Part (b) (ii) ... [2]' text, no table) gives no rows
+480. (closed by 481) 2005 ON 03 (old practical test): its MS ('Part (b) (ii) ... [2]' text, no table) gives no rows
      for the parts ('no mark scheme for 1(b)(ii) ...'); part marks come from it (478) but the MS text is not shown. Fix with
      the old-papers batch (2002-2006 papers 3 / 5). Also not approved: 2009 ON 31 (q1 part marks 19 of 20, 478).
+481. (Task 1, 2026-12-09) Closes 478 / 480. (a) 9702 MS reader: a '[1]' printed at the END of a long answer line (one span,
+     2009 ON 31 1(d)(ii); 2005 ON 05 2 'change pressure [1]') counts (ms.structured_rows_columns, words at x >= CODE_X on a line
+     that starts left of the codes). (b) 9702 practical tests 2002-2006 (papers 3 / 5): no table, no question number, labels
+     'Part (b) (ii)' (2005-ON, 2006-ON 03), '(c)  (i)', '(e) (i)' repeated per criterion (2003-ON), '(d 1)' criterion
+     subscripts (2003-ON 05), '2 A1' planning criteria, marks at the right edge as '[2]', '2' or '3/2/1/0' -> one reader
+     `ms.alevel_practical_rows` (consecutive rows with one label merged); all 16 text MS 2003-2006 give paper totals 25 / 30
+     except 2003-MJ 05 (27/30: its MS page 1 starts mid-part with no label - Cambridge's print; for A7). Display
+     (`ms_layout._alev_old_practical`): printed labels taken out, rows start by an automatic row map from the reader,
+     '(1 mark)' notes stay text (not the marks column - they made '[2]' a 'part total' and dropped it), '3/2/1/0' -> 3.
+     (c) Old portrait MS (9702, pre-2013): a lowercase 'total' inside a sentence ('put a ringed total [4]', 'total internal
+     reflection', 'sum / total momentum') was taken for the printed total: the word and the line's mark were dropped
+     (2009 ON 31 1(b) [4], 1(c)(i); 2009 ON 21 q3, 33 q1; 2005 ON 06 q13). Now kept when a word stands before it.

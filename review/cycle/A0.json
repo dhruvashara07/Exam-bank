@@ -130,6 +130,14 @@
    "fix": "60/40 + table copy",
    "found_by": "dhruv",
    "at": "2026-12-09T10:29:48+00:00"
+  },
+  {
+   "pattern": "481",
+   "kind": "new",
+   "what": "MS mark at a long line end; old practical-test MS (no table) gave no rows; 'total' word dropped",
+   "fix": "9702 reader alevel_practical_rows + auto row map + mid-sentence total kept",
+   "found_by": "claude",
+   "at": "2026-12-09T13:20:25+00:00"
   }
  ],
  "tokens": [],
@@ -261,6 +269,14 @@
   {
    "at": "2026-12-09T11:04:04+00:00",
    "task": "phase A0 fix"
+  },
+  {
+   "at": "2026-12-09T13:20:19+00:00",
+   "task": "error A0 478"
+  },
+  {
+   "at": "2026-12-09T13:20:25+00:00",
+   "task": "error A0 --pattern"
   }
  ]
 }

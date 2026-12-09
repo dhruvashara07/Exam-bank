@@ -805,6 +805,70 @@ def _chem_old_qp_marks(rows, q, M):
                                    's': 11.0, 'f': 'sans', 'b': 0})
 
 
+_AUTO_MAP = {}
+ALEV_LABTOK = re.compile(r'^\((?:[a-h]|i{1,3}|iv|vi{0,3}|ix|x)\)$')
+
+
+def _alev_old_practical(uniq, q):
+    """9702 practical tests 2002-2006 (ERROR_PATTERNS 480): the mark scheme prints 'Part (b) (ii)', '(c)  (i)', '(d 1)',
+    '2 A1' at the left of a line, '(1 mark)' notes inside the text and '3/2/1/0' as a part's mark. The reader (ms.py
+    alevel_practical_rows) already knows each row's label: the printed labels are taken out, each row starts where its
+    first line is (an automatic row map, like ms_map.json), '(1 mark)' stays text, '3/2/1/0' shows its top mark."""
+    out, amap, last = [], [], None
+    for r, u in uniq:
+        u = dict(u, text=[dict(t) for t in u['text']])
+        tx = u['text']
+        lines = {}
+        for t in sorted(tx, key=lambda t: (t['y'], t['x'])):
+            k = next((k_ for k_ in lines if abs(k_ - t['y']) < 2.5), t['y'])
+            lines.setdefault(k, []).append(t)
+        drop = set()
+        for k in sorted(lines):
+            lw = sorted(lines[k], key=lambda t: t['x'])
+            if re.fullmatch(r'\d{1,2} marks in total\.?', ' '.join(t['t'] for t in lw).strip()):
+                drop |= {id(t) for t in lw}           # '25 marks in total.' (our Total row has it)
+                continue
+            i, labelled = 0, False
+            while i < len(lw) and lw[i]['x'] < 0.3 * u['w']:
+                t, nx = lw[i], (lw[i + 1] if i + 1 < len(lw) else None)
+                m_ = re.match(r'^(\((?:[a-h]|i{1,3}|iv|vi{0,3}|ix|x)\))(\S+)$', t['t'])
+                if t['t'] in ('Part', 'Question') or ALEV_LABTOK.match(t['t']) or re.fullmatch(r'\([a-h]\d?|\d?\)', t['t']):
+                    drop.add(id(t)); labelled = True
+                elif re.fullmatch(r'\d{1,2}', t['t']) and nx is not None and (ALEV_LABTOK.match(nx['t']) or re.match(r'\([a-h]', nx['t'])
+                                                                              or re.fullmatch(r'[A-D]\d(?:/\d)?', nx['t']) or nx['t'] == 'Part'):
+                    drop.add(id(t)); labelled = True  # the question number before its label / criterion ('2 A1')
+                elif m_ and not re.match(r'^\((?:i\.e|e\.g)', t['t']):
+                    w1_ = t['w'] * len(m_.group(1)) / max(1, len(t['t']))   # '(iii)Measure' printed as one word
+                    t['t'], t['x'], t['w'] = m_.group(2), round(t['x'] + w1_ + 2, 2), round(t['w'] - w1_, 2)
+                    labelled = True
+                    break
+                else:
+                    break
+                i += 1
+        for t in tx:                                  # the criterion number under '(d' ')' ('(d 1)', 2003 ON 05): small, lower
+            if re.fullmatch(r'\d', t['t']) and t['x'] < 0.3 * u['w'] and id(t) not in drop and any(
+                    id(o) in drop and 0 < t['y'] - o['y'] < 8 and -2 < t['x'] - (o['x'] + o['w']) < 12 for o in tx):
+                drop.add(id(t))
+            mm_ = re.fullmatch(r'\(?(\d)', t['t'])
+            if mm_ and t['t'].startswith('(') and any(o is not t and re.fullmatch(r'marks?\)[.,;]?', o['t']) and abs(o['y'] - t['y']) < 2.5
+                                                      and 0 < o['x'] - (t['x'] + t['w']) < 8 for o in tx):
+                t['nomark'] = True                    # '(1 mark)' inside the text: a note, not the Marks column
+            ms_ = re.fullmatch(r'(\d)(?:/\d){2,}', t['t'])
+            if ms_ and t['x'] > 0.7 * u['w']:
+                t['t'], t['w'] = ms_.group(1), round(t['w'] / len(t['t']), 2)   # '3/2/1/0': the part's 3 marks
+        u['text'] = [t for t in tx if id(t) not in drop]
+        if r.get('label') != last and u['text']:      # the row starts at this unit's first line (the map entry)
+            y0_ = min(t['y'] for t in u['text'])
+            fl_ = sorted((t for t in u['text'] if abs(t['y'] - y0_) < 2.5 and t.get('s', 11) >= 9
+                          and not (t['x'] > 0.7 * u['w'] and MARKISH(t['t']))), key=lambda t: t['x'])
+            if fl_:
+                amap.append([' '.join(t['t'] for t in fl_[:3]), r['label']])
+        last = r.get('label')
+        out.append((r, u))
+    _AUTO_MAP[q['id']] = amap
+    return out
+
+
 def _old_rows(units, q, L=44.0, M=W - 44.0):
     """Old portrait mark schemes (up to 2016 FM: no table, 'n (a) answer ... B1'): put them in OUR table, like every
     other year (Dhruv 2026-11-06: 'we want each ms in our guideline layout, consistency in all ms').
@@ -957,7 +1021,8 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
     tot_x = None                                  # no codes, plain marks '1' + a part-total column right of them (2004 ON 03)
     if pre09 and not code_xs:
         nx = sorted({round(t['x'] / u['w'], 2) for u in units for t in u['text']
-                     if re.fullmatch(r'\(?\d{1,2}\)?', t['t']) and t['x'] > 0.72 * u['w']})
+                     if re.fullmatch(r'\(?\d{1,2}\)?', t['t']) and t['x'] > 0.72 * u['w']
+                     and not (MP.ALEVEL and t.get('nomark'))})   # (9702 480) '(1 mark)' notes are no marks column
         if nx and nx[-1] - nx[0] > 0.04:
             mk_x, tot_x = nx[0] - 0.01, nx[-1] - 0.02
 
@@ -1091,7 +1156,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
             merged.append(u)
     units = merged
     state = {'l': None, 'r': None}
-    MAPQ = MS_MAP.get(q['id']) if (pre09 or _R('ms_map_all')) else None   # Dhruv round 24: rows assigned to the paper's parts by reading them
+    MAPQ = (MS_MAP.get(q['id']) or _AUTO_MAP.get(q['id'])) if (pre09 or _R('ms_map_all')) else None   # Dhruv round 24: rows assigned to the paper's parts by reading them
     if MAPQ is not None:                             # '@original': Cambridge's own grouping kept on purpose (round 26)
         MAPQ = [e for e in MAPQ if not e[0].startswith('@')]
     map_i = [0]
@@ -1131,6 +1196,9 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                     if any(abs(o['y'] - t['y']) < 2.5 and o['x'] > t['x'] and re.search(r'[a-z]{2}', o['t'])
                            and o['t'].lower() not in ('marks', 'mark') for o in ws):
                         continue                  # (C6) '(when total volume is same in all ...) [2]': words, not the total
+                if MP.ALEVEL and t['t'] == 'total' and any(abs(o['y'] - t['y']) < 2.5 and o['x'] < t['x'] and re.search(r'[a-z]{2}', o['t'])
+                                                          for o in ws):
+                    continue                      # (9702 478) '... put a ringed total [4]': a word in the sentence, its mark stays
                 drop.add(id(t))
                 for o in ws:
                     if abs(o['y'] - t['y']) < 2.5 and o['x'] > t['x'] and re.fullmatch(r'[\d\]\[:]+' if not MP.CHEM else r'[\d\]\[:=]+', o['t']):
@@ -2929,6 +2997,8 @@ def build(q, store):
             MP.FORCE_WRAP = True
     uniq = [(r, _tighten(_under_images(_dedupe(_unshrink(_bottom_rule(u)))))) for r, u in uniq]
     uniq = _common_columns(uniq)
+    if MP.ALEVEL and int(q['id'].split('_')[1][:4]) < 2007 and (q.get('paper') or {}).get('paper') in (3, 5):
+        uniq = _alev_old_practical(uniq, q)           # 9702 practical tests 2002-2006: rows by the reader's labels (480)
     units = [u for _, u in uniq]
     if MP.CHEM and int(q['id'].split('_')[1][:4]) >= 2013 and all(u['w'] <= W + 2 for u in units) and _chem_ruled(units):
         MP.CHEM_RULED = True                          # (C4a) a ruled portrait table: re-laid out in our columns like the landscape era
