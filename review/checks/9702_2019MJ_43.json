@@ -1,16 +1,23 @@
 {
  "paper": "9702_2019MJ_43",
  "pipeline_version": "2.1",
- "checked_at": "2026-12-09T08:51Z",
+ "checked_at": "2026-12-09T10:34Z",
  "clean": true,
- "warnings": 0,
- "problems": [],
+ "warnings": 1,
+ "problems": [
+  {
+   "id": "9702_2019MJ_43_q05",
+   "kind": "figure",
+   "detail": "9702_2019MJ_43_q05b_grid1: crop cut: 3 text line(s) half inside",
+   "blocking": false
+  }
+ ],
  "flags": [],
- "text_score_min": 0.985,
+ "text_score_min": 0.982,
  "text_scores": {
   "9702_2019MJ_43_q01": 1.0,
   "9702_2019MJ_43_q02": 1.0,
-  "9702_2019MJ_43_q03": 0.985,
+  "9702_2019MJ_43_q03": 0.982,
   "9702_2019MJ_43_q04": 1.0,
   "9702_2019MJ_43_q05": 1.0,
   "9702_2019MJ_43_q06": 1.0,
