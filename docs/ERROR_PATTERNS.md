@@ -1951,3 +1951,7 @@ Round 65 (2026-12-10): 17 ok / 9 wrong (1 of 5 calibration wrong: 2025 ON 31). F
      with an italic y) - the per-glyph classifier is noisy ('r', 'f', digits flipped in 164 questions); 'y-axis' stays upright
      (known). 2005 grids: as printed (centred in the printed answer area; the blank at
      the right is where the examiner column was) - Dhruv's call asked, kept.
+491. KNOWN (found 2026-12-10, already in approved A0): 2026 MJ 41 q2 2(d)(ii) Guidance - big brackets drawn as lines around
+     '(1/3)(Nm/V)' are torn apart when the Guidance paragraph is re-wrapped (pieces '\/' left at their printed places). Next
+     batch: a Guidance paragraph with tall bracket drawings is kept as one block (or goes under the row) instead of re-wrapped.
+     Underline vs fraction bar (488): a bar is an underline when words of the same line stand outside it.

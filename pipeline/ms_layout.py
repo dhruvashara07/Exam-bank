@@ -815,8 +815,12 @@ def _alev_under(l, bb, pairs):
     new y). Returns the new line dicts, or None when the underline is not under 2+ words."""
     ws_ = [(t, nx, ny) for t, nx, ny in pairs if 0.3 <= bb[1] - t['y'] <= 5 and bb[3] - bb[1] < 1.3
            and t['x'] + 0.5 < bb[2] and t['x'] + t['w'] - 0.5 > bb[0]]
-    if len(ws_) < 2 or any(0 < t['y'] - bb[3] <= 13 and t['x'] + 0.5 < bb[2] and t['x'] + t['w'] - 0.5 > bb[0]
-                           for t, nx, ny in pairs):
+    below_ = [t for t, nx, ny in pairs if -1 <= (t['y'] - 0.75 * t.get('s', 10)) - bb[3] <= 4 and t['x'] + 0.5 < bb[2]
+              and t['x'] + t['w'] - 0.5 > bb[0]]
+    y_ = ws_[0][0]['y'] if ws_ else 0
+    sentence_ = any(abs(t['y'] - y_) < 1 and (t['x'] + t['w'] < bb[0] - 1 or t['x'] > bb[2] + 1) for t, nx, ny in pairs)
+    if len(ws_) < 2 or (not sentence_ and below_ and all(bb[0] - 1.5 <= t['x'] and t['x'] + t['w'] <= bb[2] + 1.5 for t in below_)):
+        #               (words on the same line outside it: an underline in a sentence, not a numerator over a bar)
         return None                                   # (words under it too: a fraction bar, not an underline)
     th = max(0.4, bb[3] - bb[1])
     segs = {}
