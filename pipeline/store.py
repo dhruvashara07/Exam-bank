@@ -302,6 +302,9 @@ def _chem_cell_pictures(doc, pno, clip, store):
 
 
 def unit(doc, pno, clip, figs, cstyle, store, docname, ctx=None):
+    _old_alev_ = bool(re.search(r'[/\\]9702[/\\](?:19|20)(?:0\d)-', str(doc.name or '')))   # 9702 to 2009 (round 65)
+    _alev_run_ = bool(re.search(r'[/\\]9702[/\\]', str(doc.name or ''))) and bool(cstyle)
+    _cst_ = lambda c_: cstyle.get((round(c_['origin'][0], 1), round(c_['origin'][1], 1)), 'r')
     page = doc[pno]
     import layout as _lay_t
     _pre05_t = _lay_t._chem_pre05(page)
@@ -418,6 +421,9 @@ def unit(doc, pno, clip, figs, cstyle, store, docname, ctx=None):
                             runs.append(cur); cur = []
                         elif MATHS and cur and abs(dy) < 0.01 and c['bbox'][0] - cur[-1]['bbox'][2] > 1.5:
                             runs.append(cur); cur = []   # equation editors put '−' '×' of a formula in one run, far apart
+                        elif _alev_run_ and cur and abs(dy) < 0.01 and c['c'].isalnum() and _cst_(c) != _cst_(
+                                next((o for o in reversed(cur) if o['c'].isalnum()), c)):
+                            runs.append(cur); cur = []   # 9702 (round 65): 'y-axis' with an italic y - one style per word piece
                         cur.append(c)
                     elif cur:
                         runs.append(cur); cur = []
@@ -476,6 +482,33 @@ def unit(doc, pno, clip, figs, cstyle, store, docname, ctx=None):
                     if italic or 'i' in st: w['i'] = 1
                     if col != '#000000': w['c'] = col
                     if abs(dy) > 0.01: w['dir'] = [round(dx, 3), round(dy, 3)]
+                    if _old_alev_ and abs(dy) < 0.01 and re.fullmatch(r'[–—-]{3,}', w['t']):
+                        yb_ = round(w['y'] - 0.3 * w['s'], 2)   # 9702 to 2009 (round 65, 2005 ON 05 1(f)): a fraction bar typed as
+                        u['lines'].append({'d': f"M{w['x']:.2f} {yb_:.2f}L{w['x'] + w['w']:.2f} {yb_:.2f}",   # dashes '–––––':
+                                           'stroke': '#000000', 'sw': 0.6, '_late': 1})                       # drawn as a line
+                        continue
+                    if _old_alev_ and abs(dy) < 0.01 and len(w['t']) == 1 and w['t'] in '⎛⎝⎞⎠⎜⎟':
+                        bx0, by0 = tp(m, *chars[0]['bbox'][:2]); bx1, by1 = tp(m, *chars[0]['bbox'][2:])
+                        bx0, bx1, by0, by1 = bx0 - ox, bx1 - ox, by0 - oy, by1 - oy   # (round 65, 2009 ON 31 (e)): the pieces of a
+                        if w['t'] in '⎞⎠⎟':
+                            bx0, bx1 = bx0 + 1.5, bx1 + 1.5   # (our '1' / letters run a little wider than the print's)
+                        hw_, hh_ = bx1 - bx0, by1 - by0                                # tall bracket drawn as one smooth curve
+                        xi_, xo_ = (bx0 + 0.4 * hw_, bx1 - 0.4) if w['t'] in '⎛⎝⎜' else (bx1 - 0.4 * hw_, bx0 + 0.4)
+                        d_ = {'⎛': f"M{xo_:.2f} {by0:.2f}Q{xi_:.2f} {by0 + 0.3 * hh_:.2f} {xi_:.2f} {by1:.2f}",
+                              '⎞': f"M{xo_:.2f} {by0:.2f}Q{xi_:.2f} {by0 + 0.3 * hh_:.2f} {xi_:.2f} {by1:.2f}",
+                              '⎝': f"M{xi_:.2f} {by0:.2f}Q{xi_:.2f} {by0 + 0.7 * hh_:.2f} {xo_:.2f} {by1:.2f}",
+                              '⎠': f"M{xi_:.2f} {by0:.2f}Q{xi_:.2f} {by0 + 0.7 * hh_:.2f} {xo_:.2f} {by1:.2f}",
+                              '⎜': f"M{xi_:.2f} {by0:.2f}L{xi_:.2f} {by1:.2f}", '⎟': f"M{xi_:.2f} {by0:.2f}L{xi_:.2f} {by1:.2f}"}[w['t']]
+                        u['lines'].append({'d': d_, 'stroke': '#000000', 'sw': 0.75, '_late': 1})
+                        continue
+                    if _old_alev_ and abs(dy) < 0.01 and w['t'] == '√' and w['s'] >= 14:
+                        bx0, by0, bx1, by1 = (tp(m, *chars[0]['bbox'][:2])[0] - ox, tp(m, *chars[0]['bbox'][:2])[1] - oy,
+                                              tp(m, *chars[0]['bbox'][2:])[0] - ox, tp(m, *chars[0]['bbox'][2:])[1] - oy)
+                        hw_, hh_ = bx1 - bx0, by1 - by0   # a big Symbol-font root (20 pt): our symbol font draws it small and
+                        u['lines'].append({'d': f"M{bx0:.2f} {by0 + 0.62 * hh_:.2f}L{bx0 + 0.28 * hw_:.2f} {by0 + 0.55 * hh_:.2f}"   # low -
+                                                f"L{bx0 + 0.55 * hw_:.2f} {by1:.2f}L{bx1 - 0.6:.2f} {by0 - 0.11 * hh_:.2f}",          # drawn
+                                           'stroke': '#000000', 'sw': 0.7, '_late': 1})   # as the printed sign, up to its overline
+                        continue
                     u['text'].append(w)
     stack = []
     import layout as _lay
@@ -543,6 +576,9 @@ def unit(doc, pno, clip, figs, cstyle, store, docname, ctx=None):
             if _alev_ and dr.get('lineCap') and max(dr['lineCap'] if isinstance(dr['lineCap'], (list, tuple)) else [dr['lineCap']]) == 1:
                 rec['cap'] = 1            # 9702 (Dhruv r64): dotted graph grids ('[.05 .5]' + round caps) were near invisible
         u['lines'].append(rec)
+    if _old_alev_:                                  # (drawn over the formula's white box, not under it)
+        u['lines'] = [l for l in u['lines'] if not l.get('_late')] + [{k: v for k, v in l.items() if k != '_late'}
+                                                                       for l in u['lines'] if l.get('_late')]
     # pictures that are not part of a figure crop (a photo or sketch inside a mark-scheme cell): 300 dpi PNG
     rects_ = []
     for k, info in enumerate(page.get_image_info()):

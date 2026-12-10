@@ -1928,3 +1928,24 @@ GitHub pass 1 (run 48311241790): 95/95 exact totals; 270 reasons (fig_overlap 98
 486. KNOWN (A1): MCQ option crops reach the neighbour's letter or half of the next option (2024 FM 12 q13, 2024 ON 12 q24,
      2025 MJ 12 q20 fractions as options) and 2024 MJ 12 q19 (question + fraction options as one picture, C and D cut):
      papers 2024-FM 12, 2024-MJ 12, 2024-ON 12, 2025-MJ 12 not approved until fixed (store_options option boxes, 9702-gated; next batch).
+Round 65 (2026-12-10): 17 ok / 9 wrong (1 of 5 calibration wrong: 2025 ON 31). Fixes, all 9702-gated:
+487. MS (4-column / landscape tables): Cambridge repeats the Q label at the top of each new page and per sub-row ('1' x3 in
+     planning MS, '1(d)(i)' twice): a label equal to the one above is shown once and the Q cell continues. A Cambridge
+     label slip put right by MS_RELABEL is shown as the paper's part ('2(g)(ii)' -> '2(f)(ii)'; not for rows merged into their
+     part). 'N max' under a part whose Marks cell shows N is dropped (2026 FM 33).
+488. MS re-wrap: an underline under several words is drawn again under each word where it now stands (it stayed at its
+     printed place and ran into the Marks column: 'bar / rod falling', 2026 MJ 51 D1); a small tick after 'Annotate with'
+     stays on its line; a root's overline goes with the word under it; more room above stacked Guidance lines; chained
+     superscript pieces ('10^{q×y-intercept}') stay one group.
+489. MS cells drawn smaller: rows whose drawings are only roots / brackets (no wide fraction bar, no long superscript) are
+     re-wrapped at the normal size (planning D10, 2025 MJ 54 / 2026 MJ 51); plain words after a formula wrap to a new line
+     under it instead of shrinking the row (2026 MJ 37 1(f)). A tick table in a Guidance cell gets its columns narrowed to
+     their contents and stays in the cell at the normal size; the table's own left border 5 pt right of the Guidance rule
+     no longer counts as a column edge (the B1 marks of 2026 MJ 44 1(c) were in the Answer column).
+490. Questions: clean.py took the last long lines of a graph grid (x 489-512) for the examiner rule and removed them
+     (2009 ON 31-33 grids looked cut on the right): only the outermost long rule on each side is the examiner rule.
+     Old papers (to 2009): a fraction bar typed as dashes '–––––' and a 20 pt Symbol root are drawn as lines; tall bracket
+     pieces ⎛⎝ ⎞⎠ are drawn as smooth curves (2005 ON 05 1(f), 2009 ON 31 (e)). 2025+ merged fonts: a physics variable's
+     most used shape is often its ITALIC one ('T'): slant is measured from the most upright shape; word pieces of another
+     style are split ('y-axis' with an italic y). 2005 grids: as printed (centred in the printed answer area; the blank at
+     the right is where the examiner column was) - Dhruv's call asked, kept.

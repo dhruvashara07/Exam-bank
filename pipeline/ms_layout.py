@@ -809,6 +809,141 @@ _AUTO_MAP = {}
 ALEV_LABTOK = re.compile(r'^\((?:[a-h]|i{1,3}|iv|vi{0,3}|ix|x)\)$')
 
 
+def _alev_under(l, bb, pairs):
+    """9702 (round 65): an underline under several words that were re-wrapped onto other lines / places ('bar / rod falling',
+    2026 MJ 51 D1) is drawn again under each word where it now stands, joined along one line. pairs: (printed word, new x,
+    new y). Returns the new line dicts, or None when the underline is not under 2+ words."""
+    ws_ = [(t, nx, ny) for t, nx, ny in pairs if 0.3 <= bb[1] - t['y'] <= 5 and bb[3] - bb[1] < 1.3
+           and t['x'] + 0.5 < bb[2] and t['x'] + t['w'] - 0.5 > bb[0]]
+    if len(ws_) < 2 or any(0 < t['y'] - bb[3] <= 13 and t['x'] + 0.5 < bb[2] and t['x'] + t['w'] - 0.5 > bb[0]
+                           for t, nx, ny in pairs):
+        return None                                   # (words under it too: a fraction bar, not an underline)
+    th = max(0.4, bb[3] - bb[1])
+    segs = {}
+    for t, nx, ny in ws_:
+        x0_ = nx + max(0.0, bb[0] - t['x']); x1_ = nx + min(t['w'], bb[2] - t['x'])
+        k_ = round(ny + (bb[1] - t['y']), 1)
+        segs.setdefault(k_, []).append((x0_, x1_))
+    out_ = []
+    for y_, xs in segs.items():
+        xs.sort()
+        cur = list(xs[0])
+        for a_, b_ in xs[1:]:
+            if a_ - cur[1] < 6:                       # the space between two underlined words is underlined too
+                cur[1] = max(cur[1], b_)
+            else:
+                out_.append(_rect(cur[0], y_, cur[1], y_ + th)); cur = [a_, b_]
+        out_.append(_rect(cur[0], y_, cur[1], y_ + th))
+    return [{**l, 'd': o['d']} for o in out_]
+
+
+def _alev_tail_wrap(TT, decor, X, right, moves):
+    """9702 (round 65): a cell row too wide for our Answer column only because of plain words printed AFTER a formula on
+    the same line ('Calculation of g = 4pi^2(1+2/sqrt5)/P using candidate's value of'): those words go to a new line under
+    the formula (starting where the line starts), the lines below move down - the formula keeps its printed shape and the
+    normal size. A formula's numerator / denominator lines stay with their line. Fills moves {id(word): (dx, dy)}; False
+    when the row is not of that kind (it is then shrunk as before)."""
+    main = sorted((t for t in TT if t.get('s', 11) >= 8), key=lambda t: t['y'])
+    if not main or any(t.get('s', 11) < 0.85 * max(o.get('s', 11) for o in TT) and len(t['t']) > 3 for t in TT):
+        return False                                  # (long superscripts '10^{gradient×lg(...)}': the cell is kept)
+    lines_ = []
+    for t in main:
+        if lines_ and t['y'] - lines_[-1][-1]['y'] <= 1.5:
+            lines_[-1].append(t)
+        else:
+            lines_.append([t])
+    blocks = []                                       # a text line + the stacked lines of its drawings (fractions, roots)
+    for ln in lines_:
+        y_ = ln[0]['y']
+        if blocks and any(b[1] - 14 <= y_ <= b[3] + 14 and any(b[1] - 14 <= o['y'] <= b[3] + 14 for o in blocks[-1][0])
+                          for l, b in decor):
+            blocks[-1][0].extend(ln)
+        else:
+            blocks.append([list(ln)])
+    s_ = max(t.get('s', 10) for t in main)
+    lh = round(s_ * 1.25, 2)
+    plan, extra, wrapped = {}, 0.0, False
+    for blk in blocks:
+        ws_ = sorted(blk[0], key=lambda t: t['x'])
+        y0_, y1_ = min(t['y'] for t in ws_), max(t['y'] for t in ws_)
+        dec_ = [b for l, b in decor if y0_ - 14 <= b[1] and b[3] <= y1_ + 14]
+        over = [t for t in ws_ if X(t['x']) + t['w'] > right]
+        if not over:
+            for t in ws_:
+                plan[id(t)] = (0.0, extra)
+            continue
+        dx_end = max([b[2] for b in dec_] + [-1e9])
+        host_y = max(set(round(t['y']) for t in ws_), key=lambda y: sum(1 for t in ws_ if round(t['y']) == y))
+        first = min(over, key=lambda t: t['x'])
+        tail = [t for t in ws_ if t['x'] >= first['x'] and abs(t['y'] - host_y) <= 1.5]
+        if not tail or first['x'] <= dx_end or any(abs(t['y'] - host_y) > 1.5 for t in over) or len(tail) == len(ws_):
+            return False
+        for t in ws_:
+            if t not in tail:
+                plan[id(t)] = (0.0, extra)
+        x_ = X(min(t['x'] for t in ws_))
+        ny_ = extra + (y1_ - host_y) + lh            # under the block (under a denominator)
+        for t in tail:
+            if x_ + t['w'] > right:
+                return False
+            plan[id(t)] = (x_ - X(t['x']), ny_ + (host_y - t['y']) * 0)
+            x_ += t['w'] + 3.0
+        extra = ny_ - (y1_ - host_y) + (y1_ - host_y) * 0
+        extra = ny_ - (y1_ - host_y)                  # later lines move down by the new line
+        wrapped = True
+    if not wrapped:
+        return False
+    for t in TT:
+        if id(t) not in plan:
+            near = min(main, key=lambda o: abs(o['y'] - t['y']) + abs(o['x'] - t['x']) * 0.1)
+            plan[id(t)] = plan.get(id(near), (0.0, 0.0))
+    moves.update(plan)
+    return True
+
+
+def _alev_squeeze(ws, lines, avail):
+    """9702 (round 65, 2026 MJ 44 1(c)): a tick table printed across a wide Guidance cell, drawn in our narrower one at the
+    normal size: each column gets the width of its widest word + padding (spare room shared out), words keep their place
+    in their column (centred stays centred), rules move with the column edges. Returns (xmap, [(word, new x)],
+    [(line, new path)]) in table coordinates from 0, or None when it does not fit."""
+    vx = sorted({round(bb[0], 1) for l, bb in lines if bb[2] - bb[0] < 1.3 and bb[3] - bb[1] > 8})
+    if len(vx) < 3:
+        return None
+    while len(vx) >= 3 and not any(vx[-2] <= t['x'] + t['w'] / 2 <= vx[-1] for t in ws):
+        vx = vx[:-1]                                  # an empty strip to the cell's own border is no column
+    cols = list(zip(vx[:-1], vx[1:]))
+    need = []
+    for a, b in cols:
+        cw = [t['w'] for t in ws if a <= t['x'] + t['w'] / 2 <= b]
+        need.append(max(cw + [6.0]) + 7)
+    if sum(need) > avail:
+        return None
+    spare = (avail - sum(need)) * 0.0             # (no stretching: as narrow as its contents)
+    nw = [n + spare / len(need) for n in need]
+    ne = [0.0]
+    for w_ in nw:
+        ne.append(ne[-1] + w_)
+    def xm(x):
+        if x <= vx[0]:
+            return x - vx[0]
+        for i, (a, b) in enumerate(cols):
+            if x <= b + 0.01:
+                return ne[i] + (x - a) * (nw[i] / max(b - a, 0.1))
+        return ne[-1] + (x - vx[-1])
+    txt = []
+    for t in ws:
+        c = t['x'] + t['w'] / 2
+        i = next((i for i, (a, b) in enumerate(cols) if a <= c <= b), None)
+        if i is None:
+            txt.append((t, xm(t['x'])))
+            continue
+        a, b = cols[i]
+        rel = (c - a) / max(b - a, 0.1)
+        txt.append((t, ne[i] + rel * nw[i] - t['w'] / 2))
+    lns = [(l, _map_path(l['d'], xm, lambda y: y)) for l, bb in lines]
+    return xm, txt, lns
+
+
 def _alev_old_practical(uniq, q):
     """9702 practical tests 2002-2006 (ERROR_PATTERNS 480): the mark scheme prints 'Part (b) (ii)', '(c)  (i)', '(d 1)',
     '2 A1' at the left of a line, '(1 mark)' notes inside the text and '3/2/1/0' as a part's mark. The reader (ms.py
@@ -1815,6 +1950,12 @@ def _cell_fallback(u, first):
         if len(full_) >= 2:                                               # cell has rules of its own (2026 MJ 44 1(c), r64)
             full = sorted(set(full_) | {x for x, c in cov.items() if c >= 0.3 * h and 20 < x < u['w'] - 8
                                         and any(abs(x - e) < 6 for e in first['edges'][:3])})   # (segmented column rules)
+            best_ = {}                                # one rule per printed column edge: the tick table's own left border
+            for x in full:                            # 5 pt right of the Guidance rule is not a second column (round 65)
+                e_ = min(first['edges'], key=lambda e: abs(x - e))
+                if e_ not in best_ or abs(x - e_) < abs(best_[e_] - e_):
+                    best_[e_] = x
+            full = sorted(best_.values())
     guide = None
     if first:
         nw = [w for w in first['new_w'] if w >= 20]
@@ -2056,7 +2197,15 @@ def _guide_band(v, gd_t, inb, b0, band0, guide):
             rows[-1].append((k_, f))
         else:
             rows.append([(k_, f)])
+    inline_ = []
     for r in rows:
+        if MP.ALEVEL and len(r) == 1 and (r[0][1].get('h') or 0) < 16 and (r[0][1].get('w') or 0) < 24:
+            f_ = r[0][1]                              # 9702 (round 65): a tick printed after 'Annotate with' stays on that line
+            left_ = [w for w in ws if w['x'] + w['w'] <= f_['x'] + 1 and f_['y'] - 4 <= w['y'] - 0.35 * w.get('s', 10)
+                     <= f_['y'] + (f_.get('h') or 0) + 4]
+            if left_:
+                inline_.append((r[0], max(left_, key=lambda w: w['x'])))
+                continue
         items.append((min(f['y'] for _, f in r), 'r', r))
     items.sort(key=lambda it: it[0])
     bot, moved, prev = band0, [], None
@@ -2093,7 +2242,7 @@ def _guide_band(v, gd_t, inb, b0, band0, guide):
             for j, ln in enumerate(wl):
                 stacked = any('ref_y' in g for g, gx in ln)
                 if stacked:
-                    base += 0.45 * s_                  # room for a fraction's numerator
+                    base += (0.7 if MP.ALEVEL else 0.45) * s_   # room for a fraction's numerator (9702: and a root's overline)
                 for g, gx in ln:
                     m = g['ws'][0]; ref = g.get('ref_y', m['y'])
                     for w in g['ws']:
@@ -2104,9 +2253,28 @@ def _guide_band(v, gd_t, inb, b0, band0, guide):
                         v['text'].append(n); bot = max(bot, n['y'] + 4); moved.append((w, n))
                 if stacked:
                     base += 0.45 * s_                  # ... and for its denominator
+    for (k_, f), w0 in inline_:
+        n0 = next((n for w, n in moved if w['x'] == w0['x'] and w['y'] == w0['y'] and w['t'] == w0['t']), None)
+        if n0 is None:
+            continue
+        g = dict(f); g['x'] = round(n0['x'] + n0['w'] + (f['x'] - (w0['x'] + w0['w'])), 2)
+        g['y'] = round(n0['y'] + (f['y'] - w0['y']), 2)
+        v.setdefault(k_, []).append(g)
     for l, bb in guide.get('lines') or []:            # each drawing moves with the word it touches (or the nearest one)
         if not moved:
             break
+        if MP.ALEVEL:
+            nl_ = _alev_under(l, bb, [(w, n['x'], n['y']) for w, n in moved])
+            if nl_:
+                v['lines'] += nl_
+                continue
+            ov_ = [(w, n) for w, n in moved if bb[3] - bb[1] < 1.3 and -1 <= (w['y'] - 0.75 * w.get('s', 10)) - bb[3] <= 3
+                   and w['x'] < bb[2] and w['x'] + w['w'] > bb[0]]
+            if ov_:                                   # a root's overline goes with the word under it ('M' of sqrt(M/L)), not
+                w, n = min(ov_, key=lambda wn: wn[0]['x'])   # with the end of the text line above it ('graph.', round 65)
+                ddx, ddy = n['x'] - w['x'], n['y'] - w['y']
+                v['lines'].append({**l, 'd': _map_path(l['d'], lambda x: x + ddx, lambda y: y + ddy)})
+                continue
         def dist(w):
             dx_ = max(w['x'] - bb[2], bb[0] - (w['x'] + w['w']), 0)
             dy_ = max((w['y'] - 0.8 * w.get('s', 10)) - bb[3], bb[1] - (w['y'] + 0.25 * w.get('s', 10)), 0)
@@ -2197,6 +2365,17 @@ def _cell_layout(u, h, e1, e2, L, M, has_marks, outer, rr, cov=(), force=None, g
                 x0_, y0_ = min(xs_), min(ys_)
                 kk_ = min(1.0, (W - guide['G'] - 8) / max(1.0, max(xe_) - x0_))
                 gx_, gy_ = guide['G'] + 4, gstate['band0'] + 4
+                sq_ = _alev_squeeze(ws_, g_['lines'], W - guide['G'] - 8) if MP.ALEVEL and kk_ < 0.95 else None
+                if sq_:                                # 9702 (round 65): the table's columns narrowed to their contents - it
+                    xm_, txt_, lns_ = sq_              # fits the Guidance cell at the normal size
+                    for t, nx in txt_:
+                        n_ = dict(t); n_['x'] = round(guide['G'] + 4 + nx, 2); n_['y'] = round(gy_ + (t['y'] - y0_), 2)
+                        v['text'].append(n_)
+                    for l, d_ in lns_:
+                        n_ = dict(l); n_['d'] = _map_path(d_, lambda x: guide['G'] + 4 + x, lambda y: gy_ + (y - y0_))
+                        v['lines'].append(n_)
+                    gstate['start'] = None
+                    return max(cum, gy_ + (max(ye_) - y0_) + 4)
                 if kk_ < 0.8:                          # too small in the Guidance column: under the Answer lines
                     kk_ = min(1.0, (M - L - 12) / max(1.0, max(xe_) - x0_))   # inside the Answer column
                     gx_, gy_ = L + 6, cum + 6
@@ -2342,6 +2521,13 @@ def _cell_layout(u, h, e1, e2, L, M, has_marks, outer, rr, cov=(), force=None, g
                        and all(f.get('w', 0) <= A + 0.5 for k_, f in PP)
                        and not any(f['y'] - 1 < t['y'] and t['y'] - t.get('s', 10) < f['y'] + f.get('h', 0) + 1 for k_, f in PP for t in TT))
         pure = pure or pic_own
+        if MP.ALEVEL and not pure and not PP and not cols and decor and all(   # 9702 (round 65): root signs / big brackets of a
+                under[id(l)] is not None or is_brace(b) or (b[2] - b[0] < 30 and b[3] - b[1] < 30) for l, b in decor) and not any(
+                b[3] - b[1] < 1.3 and sum(1 for t in TT if b[0] - 1 <= t['x'] + t['w'] / 2 <= b[2] + 1 and 0 < b[1] - t['y'] <= 14) > 1
+                for l, b in decor) and not any(t.get('s', 11) < 0.85 * max(o.get('s', 11) for o in TT) and len(t['t']) > 3
+                                               for t in TT):   # (no long superscripts: '10^{gradient×lg(...)}' stays whole)
+            #                                         (a wide fraction bar - a whole formula over P, 2026 MJ 37 1(f) - keeps the cell)
+            pure = True                               # formula move with their words: the row re-wraps at the normal size
         kb, moves, extra = 1.0, {}, 0.0
         tkey = tuple(round(x) for x in vx) if cols else None
         if tkey and not spanning:                      # remember each band's table needs (same design in several sub-rows)
@@ -2474,6 +2660,8 @@ def _cell_layout(u, h, e1, e2, L, M, has_marks, outer, rr, cov=(), force=None, g
                     end_full = cum                    # the row ends on the table's last line (no 2 pt gap under it)
                 continue
             kb = A / need
+        elif MP.ALEVEL and need > A + 0.5 and not cols and not PP and TT and _alev_tail_wrap(TT, decor, X, L + 5 + A, moves):
+            pass                                      # 9702 (round 65, 2026 MJ 37 1(f)): plain words after a formula wrap
         elif need > A + 0.5:
             kb = A / need
         kmin = min(kmin, kb)
@@ -2521,6 +2709,12 @@ def _cell_layout(u, h, e1, e2, L, M, has_marks, outer, rr, cov=(), force=None, g
                     d_ = _map_path(l['d'], lambda x: nr + 4 + (x - b[0]), lambda y: ny0 + (y - b[1]) * sy)
                     v['lines'].append({**l, 'd': d_})
                     lbot = max(lbot, ny1)
+                    continue
+            if MP.ALEVEL and o is not None and moves and not cols:
+                nl_ = _alev_under(l, b, [(t, L + 5 + (tx(t) - e1b) * kb + moves.get(id(t), (0.0, 0.0))[0] + cxs,
+                                         fy(t['y'], moves.get(id(t), (0.0, 0.0))[1])) for t in TT if not note(t)])
+                if nl_:
+                    v['lines'] += nl_
                     continue
             if o is not None and cols and not note(o):   # an underline moves with its word (2024 MJ 42 q1 'vectors')
                 d_ = _map_path(l['d'], lambda x, o=o: L + 5 + (tx(o) + (x - o['x']) - e1b) * kb + dx + cxs, lambda y: fy(y, dy))
@@ -3249,6 +3443,36 @@ def build(q, store):
     if total_row:
         out.append(total_row)
     Lq = first['new_edges'][0] if first else 44.0
+    if MP.ALEVEL:                                     # 9702 (round 65): Cambridge repeats the Q label ('1', '1(d)(i)') at the top
+        last_ = None                                  # of each new page; shown once, the next page's cell continues the Q cell
+        import ms as _ms
+        rel_ = {k: v for k, v in _ms.MS_RELABEL.get(q['id'].rsplit('_', 1)[0], {}).items()
+                if not k.startswith(v[0])}            # (a print slip '2(g)(ii)' -> '2(f)(ii)'; not rows merged into their part)
+        for v in out:
+            if v.get('heading') or 'src' not in v:
+                last_ = None if 'src' not in v else last_
+                continue
+            qt_ = [t for t in v['text'] if t['x'] + t['w'] / 2 < Lq]
+            lab_ = ''.join(t['t'] for t in sorted(qt_, key=lambda t: (t['y'], t['x'])))
+            if lab_ in rel_ and qt_:                  # a Cambridge label slip put right (MS_RELABEL): shown as the paper's part
+                q0_ = min(qt_, key=lambda t: (t['y'], t['x']))
+                q0_['t'] = rel_[lab_][0]; q0_['w'] = round(q0_['w'] * len(q0_['t']) / max(1, len(lab_)), 2)
+                v['text'] = [t for t in v['text'] if t is q0_ or not any(t is o for o in qt_)]
+                qt_ = [q0_]; lab_ = q0_['t']
+            mk_ = {t['t'] for t in v['text'] if t['x'] > Lq and re.fullmatch(r'\d{1,2}', t['t'])}
+            lines_ = {}
+            for t in v['text']:
+                if t['x'] + t['w'] / 2 >= Lq:
+                    lines_.setdefault(round(t['y']), []).append(t)
+            for y_, ws_ in lines_.items():            # '4 max' under a part that shows 4 in its Marks cell (Dhruv r65)
+                tx_ = ' '.join(t['t'] for t in sorted(ws_, key=lambda t: t['x']))
+                m_ = re.fullmatch(r'(\d{1,2}) max|max\.? (\d{1,2})', tx_)
+                if m_ and (m_.group(1) or m_.group(2)) in mk_:
+                    v['text'] = [t for t in v['text'] if not any(t is o for o in ws_)]
+            if lab_ and lab_ == last_:
+                v['text'] = [t for t in v['text'] if not any(t is o for o in qt_)]
+            elif lab_:
+                last_ = lab_
     def continues(v, prev):                           # the same cell carried over to the next page (2020 MJ 31 q11): one Q cell
         return ('src' in v and 'src' in prev and v['src']['page'] != prev['src']['page'] and v['text']
                 and not v.get('heading') and not any(t['x'] + t['w'] / 2 < Lq for t in v['text']))

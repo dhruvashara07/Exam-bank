@@ -84,6 +84,38 @@
    "fix": "keep Marks rule (9702)",
    "found_by": "claude",
    "at": "2026-12-09T13:52:21+00:00"
+  },
+  {
+   "pattern": "487",
+   "kind": "new",
+   "what": "round 65: repeated Q labels, label slip shown, N max",
+   "fix": "9702 MS post-process",
+   "found_by": "dhruv",
+   "at": "2026-12-10T07:53:09+00:00"
+  },
+  {
+   "pattern": "488",
+   "kind": "new",
+   "what": "round 65: underlines/tick/root overline after re-wrap",
+   "fix": "9702 re-wrap",
+   "found_by": "dhruv",
+   "at": "2026-12-10T07:53:09+00:00"
+  },
+  {
+   "pattern": "489",
+   "kind": "new",
+   "what": "round 65: small cells (D10, 1(f)), tick table, B1 in Answer col",
+   "fix": "9702 cell layout",
+   "found_by": "dhruv",
+   "at": "2026-12-10T07:53:09+00:00"
+  },
+  {
+   "pattern": "490",
+   "kind": "new",
+   "what": "round 65: grid lines cut, old roots/brackets, italics in merged fonts",
+   "fix": "clean.py, store.py, store_units 9702",
+   "found_by": "dhruv",
+   "at": "2026-12-10T07:53:10+00:00"
   }
  ],
  "tokens": [],
@@ -147,6 +179,26 @@
   {
    "at": "2026-12-09T14:45:13+00:00",
    "task": "phase A1 review"
+  },
+  {
+   "at": "2026-12-10T07:31:01+00:00",
+   "task": "round 65 answered: read feedback"
+  },
+  {
+   "at": "2026-12-10T07:53:09+00:00",
+   "task": "error A1 --pattern"
+  },
+  {
+   "at": "2026-12-10T07:53:09+00:00",
+   "task": "error A1 --pattern"
+  },
+  {
+   "at": "2026-12-10T07:53:09+00:00",
+   "task": "error A1 --pattern"
+  },
+  {
+   "at": "2026-12-10T07:53:10+00:00",
+   "task": "error A1 --pattern"
   }
  ]
 }

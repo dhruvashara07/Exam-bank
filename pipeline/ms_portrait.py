@@ -106,11 +106,14 @@ def _groups(words):
         x0_ = min(w['x'] for w in ws_)
         G.append({'ws': sorted(ws_, key=lambda w: w['x']), 'x': x0_, 'w': max(w['x'] + w['w'] for w in ws_) - x0_,   # placed by its left-most piece
                   'y': ws_[0]['_hy'], 'ref_y': ws_[0]['_hy']})
-    for s in subs:
+    if globals().get('ALEVEL'):
+        subs.sort(key=lambda w: (round(w['y']), w['x']))   # 9702 (round 65): '10^{q×y-intercept}' printed as two small words:
+    for s in subs:                                            # the second one follows the first (chained), not a group alone
         best = None
         for g in G:
             m = g['ws'][0]
-            if m['y'] - 11 <= s['y'] <= m['y'] + 8 and m['x'] - 1 <= s['x'] <= m['x'] + m['w'] + 4:
+            if m['y'] - 11 <= s['y'] <= m['y'] + 8 and (m['x'] - 1 <= s['x'] <= m['x'] + m['w'] + 4 or (
+                    globals().get('ALEVEL') and len(g['ws']) > 1 and g['x'] + g['w'] - 1 <= s['x'] <= g['x'] + g['w'] + 2.5)):
                 if best is None or abs(g['y'] - s['y']) < abs(best['y'] - s['y']) or (
                         globals().get('CHEM') and abs(g['y'] - s['y']) == abs(best['y'] - s['y']) and m['x'] > best['ws'][0]['x']):
                     best = g          # chemistry: the NEAREST word before it ('C' 'l' '2' of Cl2: the 2 goes with the 'l', C2a 344)

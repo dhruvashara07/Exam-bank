@@ -196,6 +196,10 @@ def strip_examiner_column(path, chem=False):
         rules = [d['rect'] for d in page.get_drawings()
                  if d['rect'].width < wmax_ and d['rect'].height > 0.6 * H
                  and (d['rect'].x0 > 0.8 * W or d['rect'].x1 < 0.2 * W)]
+        if re.search(r'[/\\]9702[/\\]', str(path)):     # 9702 (round 65, 2009 ON 31 p5): a graph grid's last long lines
+            right_ = [r for r in rules if r.x0 > 0.8 * W]   # (x 489-512) are no examiner rule: only the outermost rule
+            left_ = [r for r in rules if r.x1 < 0.2 * W]    # on each side is
+            rules = ([max(right_, key=lambda r: r.x0)] if right_ else []) + ([min(left_, key=lambda r: r.x1)] if left_ else [])
         words = page.get_text('words')
         hits = []
         # 2002-2004 papers: the heading 'For / Examiner's / Use' stays at the top right with no long rule beside it

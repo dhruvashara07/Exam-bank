@@ -187,6 +187,15 @@ def glyph_styles(doc, pages, feats_out=None):
             rw, bw = lib(ch, 'r')[0], lib(ch, 'b')[0]
             base_w = rw if abs(lst[0][2] - rw) <= abs(lst[0][2] - bw) else lst[0][2] / max(bw / max(rw, 1e-6), 1e-6)
             base_s = lib(ch, 'r')[1]
+        elif subjects.is_alevel(subjects.path_syl(doc.name) or ''):
+            # 9702 (round 65, 2025 ON 31 'T'): the most used shape of a physics variable is often its ITALIC one (T, P):
+            # the slant is measured from the most upright shape, or from the upright reference when no shape is upright
+            up_ = min(lst, key=lambda t: t[3])
+            rs_ = lib(ch, 'r')[1]
+            if up_[3] - rs_ < 0.08:
+                base_w, base_s = up_[2], up_[3]
+            else:
+                base_s = rs_
         for n, key, w, sl in lst:
             b = w > base_w * 1.18
             i = sl - base_s > 0.12
