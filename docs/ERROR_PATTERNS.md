@@ -1946,6 +1946,8 @@ Round 65 (2026-12-10): 17 ok / 9 wrong (1 of 5 calibration wrong: 2025 ON 31). F
      (2009 ON 31-33 grids looked cut on the right): only the outermost long rule on each side is the examiner rule.
      Old papers (to 2009): a fraction bar typed as dashes '–––––' and a 20 pt Symbol root are drawn as lines; tall bracket
      pieces ⎛⎝ ⎞⎠ are drawn as smooth curves (2005 ON 05 1(f), 2009 ON 31 (e)). 2025+ merged fonts: a physics variable's
-     most used shape is often its ITALIC one ('T'): slant is measured from the most upright shape; word pieces of another
-     style are split ('y-axis' with an italic y). 2005 grids: as printed (centred in the printed answer area; the blank at
+     most used shape is often its ITALIC one ('T', 'I'): for a letter whose most used shape is slanted, slant is measured from
+     its most upright shape (weight still from the most used). TRIED AND REVERTED: splitting words by glyph style ('y-axis'
+     with an italic y) - the per-glyph classifier is noisy ('r', 'f', digits flipped in 164 questions); 'y-axis' stays upright
+     (known). 2005 grids: as printed (centred in the printed answer area; the blank at
      the right is where the examiner column was) - Dhruv's call asked, kept.

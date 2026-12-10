@@ -192,10 +192,8 @@ def glyph_styles(doc, pages, feats_out=None):
             # the slant is measured from the most upright shape, or from the upright reference when no shape is upright
             up_ = min(lst, key=lambda t: t[3])
             rs_ = lib(ch, 'r')[1]
-            if up_[3] - rs_ < 0.08:
-                base_w, base_s = up_[2], up_[3]
-            else:
-                base_s = rs_
+            if ch.isalpha() and lst[0][3] - rs_ > 0.12 and abs(up_[3] - rs_) < 0.08:
+                base_s = up_[3]                       # (the weight reference stays the most used shape)
         for n, key, w, sl in lst:
             b = w > base_w * 1.18
             i = sl - base_s > 0.12

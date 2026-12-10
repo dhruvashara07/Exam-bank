@@ -303,7 +303,7 @@ def _chem_cell_pictures(doc, pno, clip, store):
 
 def unit(doc, pno, clip, figs, cstyle, store, docname, ctx=None):
     _old_alev_ = bool(re.search(r'[/\\]9702[/\\](?:19|20)(?:0\d)-', str(doc.name or '')))   # 9702 to 2009 (round 65)
-    _alev_run_ = bool(re.search(r'[/\\]9702[/\\]', str(doc.name or ''))) and bool(cstyle)
+    _alev_run_ = False   # (round 65 try: splitting words by glyph style showed the classifier's noise - 'r', 'f' - reverted)
     _cst_ = lambda c_: cstyle.get((round(c_['origin'][0], 1), round(c_['origin'][1], 1)), 'r')
     page = doc[pno]
     import layout as _lay_t
