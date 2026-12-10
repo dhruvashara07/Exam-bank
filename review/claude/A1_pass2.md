@@ -1,6 +1,6 @@
 # A1 pass 2 (diff against pass 1)
 
-Reasons: 293; verified 98, NOT FIXED 0, NEW 23; changed questions 275 (222 collateral).
+Reasons: 293; verified 98, NOT FIXED 0, NEW 0; changed questions 267 (215 collateral).
 
 Look only at: NOT FIXED, NEW and COLLATERAL changes (each is set to fixed / passed / ask).
 
@@ -9,40 +9,9 @@ Look only at: NOT FIXED, NEW and COLLATERAL changes (each is set to fixed / pass
 
 ## NEW
 
-- dcff9c2d92 9702_2024MJ_21_q03 ms_table: row 4: table / graph drawn as lines
-- dc938536fd 9702_2024MJ_51_q01 ms_table: row 2: table / graph drawn as lines
-- 8e4e9d82d3 9702_2024MJ_52_q01 ms_table: row 3: table / graph drawn as lines
-- d57739ce2d 9702_2024ON_43_q01 ms_table: 1(b)(iii): table / graph drawn as lines
-- cfd35df9f0 9702_2024ON_52_q01 ms_table: row 2: table / graph drawn as lines
-- 489b19e134 9702_2024ON_52_q01 ms_table: row 3: table / graph drawn as lines
-- 8d6d5e328c 9702_2024ON_53_q01 ms_table: 1: table / graph drawn as lines
-- f4376e5baf 9702_2024ON_53_q02 ms_table: 2(b): table / graph drawn as lines
-- ed64419161 9702_2025FM_52_q01 ms_table: row 2: table / graph drawn as lines
-- 90db39f0b8 9702_2025MJ_43_q08 verify: 8(d)(iv) ms: missing 0.0% extra 1.1%
-- 77ac56ceae 9702_2025MJ_51_q01 ms_table: row 2: table / graph drawn as lines
-- a701ba5fb0 9702_2025MJ_52_q01 ms_table: row 2: table / graph drawn as lines
-- 075ea8f452 9702_2025MJ_53_q01 ms_table: row 2: table / graph drawn as lines
-- b2a4e10c2f 9702_2025MJ_53_q02 ms_table: 2(b): table / graph drawn as lines
-- 2b2181e471 9702_2025MJ_54_q01 ms_table: row 2: table / graph drawn as lines
-- 33d185d6de 9702_2025ON_43_q06 ms_marksum: Marks column adds up to 8, question has 11 (hint: Guidance / max / OR rows give false hits)
-- 273ea87957 9702_2025ON_43_q01 verify: 1(b)(i) ms: missing 0.0% extra 1.1%
-- a30b034e44 9702_2025ON_43_q01 verify: 1(c)(ii) ms: missing 0.0% extra 1.2%
-- c286ba6a0d 9702_2025ON_52_q01 ms_table: row 2: table / graph drawn as lines
-- 3d68de204b 9702_2025ON_53_q01 ms_table: 1: table / graph drawn as lines
-- 9202d52bbc 9702_2025ON_53_q02 ms_table: 2(b): table / graph drawn as lines
-- 6adcb95acd 9702_2025ON_54_q01 ms_table: row 2: table / graph drawn as lines
-- 92fe169de5 9702_2026FM_52_q01 ms_table: row 2: table / graph drawn as lines
 
 ## Changed questions
 
-- 9702_2024FM_33_q01 [ms] COLLATERAL
-- 9702_2024FM_33_q02 [ms] COLLATERAL
-- 9702_2024FM_52_q01 [ms] COLLATERAL
-- 9702_2024MJ_21_q02 [ms] COLLATERAL
-- 9702_2024MJ_21_q03 [ms] COLLATERAL
-- 9702_2024MJ_42_q04 [ms] expected
-- 9702_2024MJ_51_q01 [ms] COLLATERAL
-- 9702_2024MJ_52_q01 [ms] COLLATERAL
 - 9702_2024ON_21_q01 [q] COLLATERAL
 - 9702_2024ON_21_q02 [q] expected
 - 9702_2024ON_21_q03 [q] COLLATERAL
@@ -66,7 +35,7 @@ Look only at: NOT FIXED, NEW and COLLATERAL changes (each is set to fixed / pass
 - 9702_2024ON_31_q01 [q] COLLATERAL
 - 9702_2024ON_31_q02 [q] COLLATERAL
 - 9702_2024ON_33_q01 [q] COLLATERAL
-- 9702_2024ON_33_q02 [q+ms] COLLATERAL
+- 9702_2024ON_33_q02 [q] COLLATERAL
 - 9702_2024ON_34_q01 [q] COLLATERAL
 - 9702_2024ON_34_q02 [q] COLLATERAL
 - 9702_2024ON_35_q01 [q] COLLATERAL
@@ -84,10 +53,10 @@ Look only at: NOT FIXED, NEW and COLLATERAL changes (each is set to fixed / pass
 - 9702_2024ON_41_q09 [q] COLLATERAL
 - 9702_2024ON_41_q10 [q] COLLATERAL
 - 9702_2024ON_42_q01 [q] COLLATERAL
-- 9702_2024ON_42_q02 [q+ms] COLLATERAL
+- 9702_2024ON_42_q02 [q] COLLATERAL
 - 9702_2024ON_42_q03 [q] COLLATERAL
 - 9702_2024ON_42_q04 [q] expected
-- 9702_2024ON_42_q05 [q+ms] expected
+- 9702_2024ON_42_q05 [q] expected
 - 9702_2024ON_42_q06 [q] expected
 - 9702_2024ON_42_q07 [q] COLLATERAL
 - 9702_2024ON_42_q08 [q] expected
@@ -100,10 +69,10 @@ Look only at: NOT FIXED, NEW and COLLATERAL changes (each is set to fixed / pass
 - 9702_2024ON_43_q07 [q+ms] COLLATERAL
 - 9702_2024ON_43_q08 [q+ms] COLLATERAL
 - 9702_2024ON_43_q10 [q+ms] COLLATERAL
-- 9702_2024ON_51_q01 [q+ms] COLLATERAL
+- 9702_2024ON_51_q01 [q] COLLATERAL
 - 9702_2024ON_51_q02 [q] COLLATERAL
-- 9702_2024ON_52_q01 [q+ms] COLLATERAL
-- 9702_2024ON_52_q02 [q+ms] COLLATERAL
+- 9702_2024ON_52_q01 [q] COLLATERAL
+- 9702_2024ON_52_q02 [q] COLLATERAL
 - 9702_2024ON_53_q01 [q+ms] COLLATERAL
 - 9702_2024ON_53_q02 [q+ms] COLLATERAL
 - 9702_2025FM_22_q01 [q] COLLATERAL
@@ -114,18 +83,18 @@ Look only at: NOT FIXED, NEW and COLLATERAL changes (each is set to fixed / pass
 - 9702_2025FM_22_q06 [q] COLLATERAL
 - 9702_2025FM_22_q07 [q] COLLATERAL
 - 9702_2025FM_33_q01 [q] COLLATERAL
-- 9702_2025FM_33_q02 [q+ms] COLLATERAL
+- 9702_2025FM_33_q02 [q] COLLATERAL
 - 9702_2025FM_42_q01 [q] COLLATERAL
 - 9702_2025FM_42_q02 [q] expected
 - 9702_2025FM_42_q03 [q] expected
-- 9702_2025FM_42_q04 [q+ms] COLLATERAL
+- 9702_2025FM_42_q04 [q] COLLATERAL
 - 9702_2025FM_42_q05 [q] COLLATERAL
 - 9702_2025FM_42_q06 [q] COLLATERAL
 - 9702_2025FM_42_q07 [q] COLLATERAL
 - 9702_2025FM_42_q08 [q] COLLATERAL
 - 9702_2025FM_42_q09 [q] expected
 - 9702_2025FM_42_q10 [q] COLLATERAL
-- 9702_2025FM_52_q01 [q+ms] COLLATERAL
+- 9702_2025FM_52_q01 [q] COLLATERAL
 - 9702_2025FM_52_q02 [q] COLLATERAL
 - 9702_2025MJ_21_q01 [q] COLLATERAL
 - 9702_2025MJ_21_q02 [q] COLLATERAL
@@ -133,7 +102,7 @@ Look only at: NOT FIXED, NEW and COLLATERAL changes (each is set to fixed / pass
 - 9702_2025MJ_21_q04 [q] expected
 - 9702_2025MJ_21_q05 [q] expected
 - 9702_2025MJ_21_q06 [q] COLLATERAL
-- 9702_2025MJ_21_q07 [q+ms] COLLATERAL
+- 9702_2025MJ_21_q07 [q] COLLATERAL
 - 9702_2025MJ_22_q01 [q] COLLATERAL
 - 9702_2025MJ_22_q02 [q] COLLATERAL
 - 9702_2025MJ_22_q03 [q] expected
@@ -204,14 +173,14 @@ Look only at: NOT FIXED, NEW and COLLATERAL changes (each is set to fixed / pass
 - 9702_2025MJ_44_q09 [q] COLLATERAL
 - 9702_2025MJ_44_q10 [q] COLLATERAL
 - 9702_2025MJ_44_q11 [q] COLLATERAL
-- 9702_2025MJ_51_q01 [q+ms] COLLATERAL
-- 9702_2025MJ_51_q02 [q+ms] COLLATERAL
-- 9702_2025MJ_52_q01 [q+ms] expected
+- 9702_2025MJ_51_q01 [q] COLLATERAL
+- 9702_2025MJ_51_q02 [q] COLLATERAL
+- 9702_2025MJ_52_q01 [q] expected
 - 9702_2025MJ_52_q02 [q] COLLATERAL
 - 9702_2025MJ_53_q01 [q+ms] COLLATERAL
 - 9702_2025MJ_53_q02 [q+ms] COLLATERAL
-- 9702_2025MJ_54_q01 [q+ms] expected
-- 9702_2025MJ_54_q02 [q+ms] COLLATERAL
+- 9702_2025MJ_54_q01 [q] expected
+- 9702_2025MJ_54_q02 [q] COLLATERAL
 - 9702_2025ON_21_q01 [q] COLLATERAL
 - 9702_2025ON_21_q02 [q] COLLATERAL
 - 9702_2025ON_21_q03 [q] COLLATERAL
@@ -234,15 +203,15 @@ Look only at: NOT FIXED, NEW and COLLATERAL changes (each is set to fixed / pass
 - 9702_2025ON_24_q04 [q] COLLATERAL
 - 9702_2025ON_24_q05 [q] COLLATERAL
 - 9702_2025ON_24_q06 [q] COLLATERAL
-- 9702_2025ON_31_q01 [q+ms] COLLATERAL
+- 9702_2025ON_31_q01 [q] COLLATERAL
 - 9702_2025ON_31_q02 [q] COLLATERAL
-- 9702_2025ON_33_q01 [q+ms] COLLATERAL
+- 9702_2025ON_33_q01 [q] COLLATERAL
 - 9702_2025ON_33_q02 [q] COLLATERAL
-- 9702_2025ON_34_q01 [q+ms] COLLATERAL
-- 9702_2025ON_34_q02 [q+ms] COLLATERAL
+- 9702_2025ON_34_q01 [q] COLLATERAL
+- 9702_2025ON_34_q02 [q] COLLATERAL
 - 9702_2025ON_35_q01 [q] COLLATERAL
 - 9702_2025ON_35_q02 [q] COLLATERAL
-- 9702_2025ON_36_q01 [q+ms] COLLATERAL
+- 9702_2025ON_36_q01 [q] COLLATERAL
 - 9702_2025ON_36_q02 [q] COLLATERAL
 - 9702_2025ON_41_q01 [q] COLLATERAL
 - 9702_2025ON_41_q02 [q] COLLATERAL
@@ -281,13 +250,13 @@ Look only at: NOT FIXED, NEW and COLLATERAL changes (each is set to fixed / pass
 - 9702_2025ON_44_q08 [q] COLLATERAL
 - 9702_2025ON_44_q09 [q] COLLATERAL
 - 9702_2025ON_44_q10 [q] COLLATERAL
-- 9702_2025ON_51_q01 [q+ms] expected
+- 9702_2025ON_51_q01 [q] expected
 - 9702_2025ON_51_q02 [q] COLLATERAL
-- 9702_2025ON_52_q01 [q+ms] COLLATERAL
+- 9702_2025ON_52_q01 [q] COLLATERAL
 - 9702_2025ON_52_q02 [q] COLLATERAL
 - 9702_2025ON_53_q01 [q+ms] COLLATERAL
 - 9702_2025ON_53_q02 [q+ms] COLLATERAL
-- 9702_2025ON_54_q01 [q+ms] COLLATERAL
+- 9702_2025ON_54_q01 [q] COLLATERAL
 - 9702_2025ON_54_q02 [q] COLLATERAL
 - 9702_2026FM_22_q01 [q] COLLATERAL
 - 9702_2026FM_22_q02 [q] COLLATERAL
@@ -296,8 +265,8 @@ Look only at: NOT FIXED, NEW and COLLATERAL changes (each is set to fixed / pass
 - 9702_2026FM_22_q05 [q] COLLATERAL
 - 9702_2026FM_22_q06 [q] expected
 - 9702_2026FM_22_q07 [q] COLLATERAL
-- 9702_2026FM_33_q01 [q+ms] expected
-- 9702_2026FM_33_q02 [q+ms] expected
+- 9702_2026FM_33_q01 [q] expected
+- 9702_2026FM_33_q02 [q] expected
 - 9702_2026FM_42_q01 [q] COLLATERAL
 - 9702_2026FM_42_q02 [q] COLLATERAL
 - 9702_2026FM_42_q03 [q] COLLATERAL
@@ -308,8 +277,22 @@ Look only at: NOT FIXED, NEW and COLLATERAL changes (each is set to fixed / pass
 - 9702_2026FM_42_q08 [q] COLLATERAL
 - 9702_2026FM_42_q09 [q] expected
 - 9702_2026FM_42_q10 [q] COLLATERAL
-- 9702_2026FM_52_q01 [q+ms] COLLATERAL
+- 9702_2026FM_52_q01 [q] COLLATERAL
 - 9702_2026FM_52_q02 [q] COLLATERAL
+
+## gone (open)
+
+- 9702_2024ON_43_q01 ms_table: 1(b)(iii): table / graph drawn as lines
+- 9702_2024ON_53_q01 ms_table: 1: table / graph drawn as lines
+- 9702_2024ON_53_q02 ms_table: 2(b): table / graph drawn as lines
+- 9702_2025MJ_43_q08 verify: 8(d)(iv) ms: missing 0.0% extra 1.1%
+- 9702_2025MJ_53_q01 ms_table: row 2: table / graph drawn as lines
+- 9702_2025MJ_53_q02 ms_table: 2(b): table / graph drawn as lines
+- 9702_2025ON_43_q01 verify: 1(b)(i) ms: missing 0.0% extra 1.1%
+- 9702_2025ON_43_q01 verify: 1(c)(ii) ms: missing 0.0% extra 1.2%
+- 9702_2025ON_43_q06 ms_marksum: Marks column adds up to 8, question has 11 (hint: Guidance / max / OR rows give false hits)
+- 9702_2025ON_53_q01 ms_table: 1: table / graph drawn as lines
+- 9702_2025ON_53_q02 ms_table: 2(b): table / graph drawn as lines
 
 ## gone (passed)
 
