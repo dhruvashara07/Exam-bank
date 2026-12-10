@@ -959,3 +959,12 @@ the other open items (see earlier entries) still wait for approval; hourly task 
 - Slow: 482 needed 3 rebuilds - the Action's find_figures result differed from the local build; fixed by reading the caption
   from the page. Tried option-crop clamps (483) without effect, reverted after ~20 min. Round 65 published (26 items).
 
+## 2026-12-10 - 9702 pipeline chat 2, day 2 (round 65 read)
+- Dhruv's round 65: 17 ok, 9 wrong - mostly 2026 four-column MS (Q label per page, underlines, tick, small cells, tick
+  table, label slip, '4 max'), old-paper roots / brackets, grid looked cut / off-centre, roots 'bold' (T not italic).
+- Fixed as classes 487-490 (9702-gated, golden 0). Two tries reverted: word split by glyph style (noisy classifier made
+  random letters italic in 164 questions - caught in the collateral check) and the first italic rule (flipped bold numbers).
+  A forced re-wrap broke long superscripts - guarded. Found 491 (already in approved A0) - known.
+- 3 GitHub rebuilds today (all 9702; merged-font sessions again; MS rewrites by ms_rebuild). A1 approved 88/95.
+  Round 66 published (11 items). 2005 grids: kept as printed, asked Dhruv.
+

@@ -8,12 +8,13 @@ Read this first in every session. Update it before ending a session.
   WAITING FOR DHRUV: check page T0b https://claude.ai/artifact/Pxih5gDxfcj5h4VB1hnWR3 (17 items: 5 rules, 2 unclear,
   10 random). Next: db_list collection T0b, apply answers, write docs/TOPIC_RULES.md, update TOPIC_LESSONS accuracy,
   then batch T1 (E3 by year, newest first) with the same method.
-- PIPELINE NEXT (pipeline track, docs/ALEVEL_PLAN.md): 9702 A1 (2024-FM .. 2026-FM, 95 papers, 95 exact) built with 4 GitHub
-  runs (48311241790 pass 1, 48317169293 pass 2, 48323813745 + 48325931416 grid fix), reasons open 0, fixes ERROR_PATTERNS
-  481-485, known 486. Round 65 PUBLISHED (shared page 8YDJDKJCXfURh5QFLnpTw8, 26 items, collection feedback_r65): Task-1
-  papers 2005-ON 03 / 2009-ON 31 (fixed, 481), each round-64 fix once, A1 fixes, 5 calibration, 8 random. WAITING FOR DHRUV.
-  Next: db_list feedback_r65, fix wrong items as classes, approve A1 EXCEPT 2024-FM 12, 2024-MJ 12, 2024-ON 12, 2025-MJ 12
-  (486 option crops), approve 2005-ON 03 / 05, 2009-ON 31, re-approve 2026-MJ 34 35 51 52 54 (484 cut change). Then A2.
+- PIPELINE NEXT (pipeline track, docs/ALEVEL_PLAN.md): 9702 A1 APPROVED 2026-12-10 (88 of 95 + A0 2026-MJ 34 35 52 54
+  re-approved). Round 65: 17 ok / 9 wrong -> fixes 487-490 (Q labels once, underlines / ticks / roots after re-wrap, cells
+  at normal size, tick table in Guidance, grid lines kept, old roots / brackets, italic variables). Round 66 PUBLISHED
+  (shared page 8YDJDKJCXfURh5QFLnpTw8, feedback_r66, 11 items): the 9 fixed items + 2 italic examples. WAITING FOR DHRUV.
+  Held: 2025-MJ 54, 2025-ON 31, 2026-FM 33, 2005-ON 03 / 05, 2009-ON 31, 2026-MJ 51 (round 66) and 2024-FM 12, 2024-MJ 12,
+  2024-ON 12, 2025-MJ 12 (486 MCQ option crops). Known: 491 (2026 MJ 41 q2 Guidance brackets), y of 'y-axis' upright.
+  Next: read round 66, approve the held papers that pass, fix 486 + 491, then A2 (2021-2023).
 
 ## Chemistry 0620 (started 2026-11-25) - plan: docs/CHEM_PLAN.md, entry: docs/START_HERE.md, steps: docs/PLAYBOOK.md
 - 2026-11-25: analysis + CHEM_PLAN.md (Dhruv's decisions D1-D4: Unicode like physics + LaTeX only where needed; MS columns

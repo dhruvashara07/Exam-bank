@@ -5,7 +5,7 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 | Batch | Sessions | Papers | Build | GitHub | Claude 1 | Claude 2 | Fix | Ours | Round items | New errors | Repeats | Tokens |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | A0 | 2005-ON 2009-ON 2019-MJ 2026-MJ | 58 | 10.8 | 21.0 | 22.6 | 0.0 | 51.0 | 84.4 | 19 | 8 | 0 | n/a |
-| A1 | 2024-FM 2024-MJ 2024-ON 2025-FM 2025-MJ 2025-ON 2026-FM | 95 | 20.0 | 3.8 | 8.7 | 0.0 | 0.0 | 28.7 | 26 | 3 | 0 | n/a |
+| A1 | 2024-FM 2024-MJ 2024-ON 2025-FM 2025-MJ 2025-ON 2026-FM | 95 | 45.8 | 4.0 | 8.7 | 0.0 | 0.0 | 54.5 | 26 | 7 | 0 | n/a |
 | C0 | 2005-MJ 2015-MJ 2024-MJ 2026-MJ | 56 | 9.0 | 0.2 | 79.2 | 0.0 | 58.0 | 146.2 | 16 | 26 | 1 | n/a |
 | C1 | 2024-FM 2024-ON 2025-FM 2025-MJ 2025-ON 2026-FM | 70 | 15.5 | 0.2 | 88.1 | 0.0 | 0.4 | 104.0 | 10 | 8 | 2 | n/a |
 | C2a | 2022-ON 2023-FM 2023-MJ 2023-ON | 58 | 14.1 | 0.1 | 52.0 | 0.0 | 0.4 | 66.5 | 10 | 8 | 2 | n/a |
@@ -48,6 +48,10 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 - [new] pattern 482: captioned graphs also taken as graph grids (my 477 too wide) → skip captioned (found by claude)
 - [new] pattern 484: same-line label cuts 3 pt apart: fraction bar dropped → merge same-line cuts (9702) (found by claude)
 - [new] pattern 485: planning D-rows with empty Marks cell laid out in Q column → keep Marks rule (9702) (found by claude)
+- [new] pattern 487: round 65: repeated Q labels, label slip shown, N max → 9702 MS post-process (found by dhruv)
+- [new] pattern 488: round 65: underlines/tick/root overline after re-wrap → 9702 re-wrap (found by dhruv)
+- [new] pattern 489: round 65: small cells (D10, 1(f)), tick table, B1 in Answer col → 9702 cell layout (found by dhruv)
+- [new] pattern 490: round 65: grid lines cut, old roots/brackets, italics in merged fonts → clean.py, store.py, store_units 9702 (found by dhruv)
 
 ### C0
 - [new] pattern 280: ms_align read chem labels at y 14.0 only → top Q-column word (tool) (found by claude)

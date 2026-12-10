@@ -11,10 +11,10 @@ messages short.
 # Pipeline track: AS & A Level Physics 9702 (its own chat)
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: you are
 the PIPELINE track; read docs/ALEVEL_PLAN.md first (sections 3b-7), PROGRESS 'PIPELINE NEXT'. Section 5 (usage budget) applies.
-Task: round 65 (9702 A1) is answered: read it (db_list feedback_r65 on the shared review page 8YDJDKJCXfURh5QFLnpTw8), fix the
-wrong items as classes (9702-gated, golden 0), rebuild once, approve A1 except the 4 MCQ papers held for 486 (fix 486 if it
-fits ~30 min, else keep them held), approve 2005-ON 03 / 05 and 2009-ON 31, re-approve 2026-MJ 34 35 51 52 54. Then batch A2
-(2021-2023, ALEVEL_PLAN 5) with the full cycle. Ask me with options only for real decisions. Keep messages short.
+Task 1: round 66 is answered (db_list feedback_r66 on the shared review page 8YDJDKJCXfURh5QFLnpTw8): fix wrong items as
+classes (9702-gated, golden 0), approve the held papers that pass (PROGRESS lists them). Then fix 486 (MCQ option crops,
+4 papers held) and 491 (Guidance brackets) if each fits ~30 min. Task 2: batch A2 (2021-2023, ALEVEL_PLAN 5), full cycle.
+Ask me with options only for real decisions. Keep messages short.
 
 # Prompt for the next chat
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: git pull,
