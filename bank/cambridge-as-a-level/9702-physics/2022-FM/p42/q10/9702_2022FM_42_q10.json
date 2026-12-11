@@ -1,0 +1,272 @@
+{
+ "id": "9702_2022FM_42_q10",
+ "number": 10,
+ "segments": [
+  {
+   "page": 26,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    132.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 11.0,
+    "height_pt": 75.0
+   }
+  }
+ ],
+ "text": "In an X-ray tube, electrons are accelerated through a potential difference of 75 kV. The electrons\nthen strike a tungsten target of effective mass 15 g.\nThe electron energy is converted into the energy of X-ray photons with an efficiency of 5.0%. The\nrest of the energy is converted into thermal energy.",
+ "marks": 7,
+ "figures": [
+  {
+   "caption": "Table 10.1",
+   "page": 27,
+   "bbox": [
+    181.0,
+    87.5,
+    414.5,
+    201.0
+   ],
+   "id": "9702_2022FM_42_q10c_table10-1",
+   "part": "(c)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 26,
+     "bbox": [
+      30.0,
+      135.0,
+      570.0,
+      379.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "ΔT =  …… K [3]",
+      "working_gap_pt": 154.0,
+      "height_pt": 244.0
+     }
+    }
+   ],
+   "text": "The X-ray tube produces an image using a current of 0.40 A for a time of 20 ms.\nThe specific heat capacity of tungsten is 130 J kg–1 K–1.\nDetermine the temperature rise ΔT of the tungsten target.\nΔT =  ...................................................... K [3]",
+   "marks": 3,
+   "path": "10(a)",
+   "mark_scheme": [
+    {
+     "label": "10(a)",
+     "text": "energy = mcΔ T\nenergy = ItV\n0.40×0.020×75 000 ×0.95\n(Δ T =)\n0.015 ×130\n=290 K",
+     "codes": [
+      "C1",
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        58.0,
+        193.0,
+        784.0,
+        311.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The X-ray tube produces an image using a current of 0.40 A for a time of 20 ms. The specific heat capacity of tungsten is 130 J kg<sup>–1</sup> K<sup>–1</sup>. Determine the temperature rise Δ<i>T</i> of the tungsten target.",
+     "text": "The X-ray tube produces an image using a current of 0.40 A for a time of 20 ms. The specific heat capacity of tungsten is 130 J kg–1 K–1. Determine the temperature rise ΔT of the tungsten target."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "ΔT =",
+     "unit": "K"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 26,
+     "bbox": [
+      30.0,
+      382.0,
+      570.0,
+      600.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "t =  …… cm [2]",
+      "working_gap_pt": 154.0,
+      "height_pt": 218.0
+     }
+    }
+   ],
+   "text": "The linear attenuation coefficient of the X-ray photons in muscle is 0.22 cm–1.\nCalculate the thickness t of muscle that will absorb 80% of the incident X-ray intensity.\nt =  .................................................... cm [2]",
+   "marks": 2,
+   "path": "10(b)",
+   "mark_scheme": [
+    {
+     "label": "10(b)",
+     "text": "I = I e\n−μt\no\n−0.22t\n0.20 = e\nt = 7.3 cm",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        58.0,
+        313.9,
+        784.0,
+        396.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The linear attenuation coefficient of the X-ray photons in muscle is 0.22 cm<sup>–1</sup>. Calculate the thickness <i>t</i> of muscle that will absorb 80% of the incident X-ray intensity.",
+     "text": "The linear attenuation coefficient of the X-ray photons in muscle is 0.22 cm–1. Calculate the thickness t of muscle that will absorb 80% of the incident X-ray intensity."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "t =",
+     "unit": "cm"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 27,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      400.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 17.9,
+      "height_pt": 343.5
+     }
+    }
+   ],
+   "text": "Table 10.1 shows the linear attenuation coefficient μ for the X-ray photons in different tissues.\nμ / cm–1\nbone\n3.0\nblood\n0.23\nmuscle\n0.22\nTwo X-ray images are taken, one of equal thicknesses of bone and muscle and another of\nequal thicknesses of blood and muscle.\nExplain why one of these images has good contrast, but the other does not.\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [2]\n[Total: 7]",
+   "marks": 2,
+   "path": "10(c)",
+   "mark_scheme": [
+    {
+     "label": "10(c)",
+     "text": "either\n(linear) attenuation coefficients / μ very different for bone and muscle\n(very) different amounts (of X-rays) absorbed so good contrast\nor (very) different intensities transmitted so good contrast\nor\n(linear) attenuation coefficients / μ similar for blood and muscle\nsimilar amounts (of X-rays) absorbed so poor contrast\nor similar intensities transmitted so poor contrast",
+     "codes": [
+      "M1",
+      "A1",
+      "(M1)",
+      "(A1)"
+     ],
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        249.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Table 10.1 shows the linear attenuation coefficient μ for the X-ray photons in different tissues.",
+     "text": "Table 10.1 shows the linear attenuation coefficient μ for the X-ray photons in different tissues."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2022FM_42_q10c_table10-1",
+     "caption": "Table 10.1"
+    },
+    {
+     "type": "text",
+     "html": "Two X-ray images are taken, one of equal thicknesses of bone and muscle and another of equal thicknesses of blood and muscle. Explain why one of these images has good contrast, but the other does not.",
+     "text": "Two X-ray images are taken, one of equal thicknesses of bone and muscle and another of equal thicknesses of blood and muscle. Explain why one of these images has good contrast, but the other does not."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 4
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "total_marks": 7,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2022,
+ "session": "FM",
+ "season": "February-March",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "In an X-ray tube, electrons are accelerated through a potential difference of 75 kV. The electrons then strike a tungsten target of effective mass 15 g. The electron energy is converted into the energy of X-ray photons with an efficiency of 5.0%. The rest of the energy is converted into thermal energy.",
+   "text": "In an X-ray tube, electrons are accelerated through a potential difference of 75 kV. The electrons then strike a tungsten target of effective mass 15 g. The electron energy is converted into the energy of X-ray photons with an efficiency of 5.0%. The rest of the energy is converted into thermal energy."
+  }
+ ]
+}

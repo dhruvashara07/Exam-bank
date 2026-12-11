@@ -1,0 +1,743 @@
+{
+ "id": "9702_2022FM_52_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    644.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 240.0,
+    "height_pt": 587.0
+   }
+  }
+ ],
+ "text": "2\nA student investigates a circuit containing a capacitor and a resistor as shown in Fig. 2.1.\nC\na.c.\nto dual-beam\npower\noscilloscope\nsupply\nR\nA dual‑beam oscilloscope is connected across the capacitor of capacitance C and resistor of\nresistance R. The oscilloscope displays two traces as shown in Fig. 2.2.\nThe student determines the phase difference θ between the two traces.\nThe student repeats the experiment with different resistors.\nIt is suggested that θ and R are related by the equation\n1\ntan θ =\n2πfCR\nwhere f is the frequency of the a.c. power supply.",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 5,
+   "bbox": [
+    172.5,
+    85.0,
+    422.5,
+    218.0
+   ],
+   "id": "9702_2022FM_52_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 2.2",
+   "page": 5,
+   "bbox": [
+    188.0,
+    263.5,
+    407.5,
+    512.0
+   ],
+   "id": "9702_2022FM_52_q02_fig2-2",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Table 2.1",
+   "page": 6,
+   "bbox": [
+    92.5,
+    113.5,
+    492.0,
+    437.5
+   ],
+   "id": "9702_2022FM_52_q02b_table2-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2022FM_52_q02ciii_grid1",
+   "caption": null,
+   "page": 7,
+   "bbox": [
+    63.4,
+    61.0,
+    531.9,
+    743.9
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      647.0,
+      570.0,
+      787.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "gradient =  …… [1]",
+      "working_gap_pt": 76.0,
+      "height_pt": 140.0
+     }
+    }
+   ],
+   "text": "A graph is plotted of tan θ on the y‑axis against 1\nR on the x‑axis.\nDetermine an expression for the gradient.\ngradient =  ......................................................... [1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "1\nGradient =\n2 πfC",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        167.7,
+        784.0,
+        206.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A graph is plotted of tan θ on the <i>y</i>‑axis against \\(\\frac{1}{R}\\) on the <i>x</i>‑axis. Determine an expression for the gradient.",
+     "text": "A graph is plotted of tan θ on the y‑axis against (1)/(R) on the x‑axis. Determine an expression for the gradient."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "gradient ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      438.4
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 19.0,
+      "height_pt": 381.4
+     }
+    }
+   ],
+   "text": "Values of R and θ are given in Table 2.1.\nEach value of R has a percentage uncertainty of ± 5%.\n1\nR / 10–3Ω–1\nR / Ω\nθ / °\ntan θ\n12\n80.8\n16\n77.5\n22\n73.0\n33\n65.2\n39\n61.7\n43\n59.3\nCalculate and record values of 1\nR / 10–3Ω–1 and tan θ in Table 2.1.\nInclude the absolute uncertainties in 1\nR.\n[2]",
+   "marks": 2,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "1\nR\n/ 10 Ω\n–3\n–1\ntan θ\n83 or 83.3\n6.17 or 6.174\n63 or 62.5\n4.51 or 4.511\n45 or 45.5\n3.27 or 3.271\n30 or 30.3\n2.16 or 2.164\n26 or 25.6\n1.86 or 1.857\n23 or 23.3\n1.68 or 1.684\n1\nAbsolute uncertainties in\nR\nfrom ± 4 to ± 1",
+     "codes": [
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        208.5,
+        784.0,
+        460.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Values of <i>R</i> and θ are given in Table 2.1. Each value of <i>R</i> has a percentage uncertainty of ± 5%.",
+     "text": "Values of R and θ are given in Table 2.1. Each value of R has a percentage uncertainty of ± 5%."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2022FM_52_q02b_table2-1",
+     "caption": "Table 2.1"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        438.4,
+        570.0,
+        490.4
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": -2.0,
+        "height_pt": 52.0
+       }
+      }
+     ],
+     "text": "Plot a graph of tan θ against 1\nR / 10–3Ω–1.\nInclude error bars for 1\nR.\n[2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "Six points from (b) plotted correctly.\nMust be within half a small square. Diameter of points must be less than half a small square.\n1\nError bars in\nplotted correctly.\nR\nAll error bars to be plotted. Total length of bar must be accurate to less than half a small square and symmetrical.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          76.5,
+          784.0,
+          164.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of tan θ against \\(\\frac{1}{R}\\) / 10<sup>–3</sup> Ω<sup>–1</sup>.",
+       "text": "Plot a graph of tan θ against (1)/(R) / 10–3 Ω–1."
+      },
+      {
+       "type": "text",
+       "html": "Include error bars for \\(\\frac{1}{R}\\).",
+       "text": "Include error bars for (1)/(R)."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        490.4,
+        570.0,
+        526.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 36.1
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label\nboth lines.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "Straight line of best fit drawn.\nPoints must be balanced.\nDo not accept line from top plot to bottom plot.\nLine must pass between\n(33.5, 2.5) and (35.0, 2.5) and\n(74.0, 5.5) and (76.0, 5.5)\nWorst acceptable line drawn.\nSteepest or shallowest possible line that passes through all the error bars.\nAll error bars must be plotted.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          167.1,
+          784.0,
+          302.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label both lines.",
+       "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label both lines."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        529.4,
+        570.0,
+        708.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient =  …… [2]",
+        "working_gap_pt": 128.0,
+        "height_pt": 179.1
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        62.0,
+        570.0,
+        743.5
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 42.1,
+        "height_pt": 681.5
+       }
+      }
+     ],
+     "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your\nanswer.\ngradient =  ......................................................... [2]\n6.5\n6.0\n5.5\n5.0\n4.5\n4.0\ntan   θ\n3.5\n3.0\n2.5\n2.0\n1.5\n1.0\n20\n30\n40\n50\n60\n70\n80\n90\n1\n/10–3Ω–1\nR",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iii)",
+       "text": "Gradient determined with clear substitution of data points into Δy/Δx; distance between data points must be greater than half\nthe length of the drawn line.\nGradient determined of WAL with clear substitution of data points into Δy/Δx;\nuncertainty = (gradient of line of best fit –\ngradient of worst acceptable line)\nor\nuncertainty = ½ (steepest worst line gradient –\nshallowest worst line gradient)",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          304.5,
+          784.0,
+          416.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "figure",
+       "id": "9702_2022FM_52_q02ciii_grid1",
+       "caption": null
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 42.1
+      }
+     ]
+    }
+   ],
+   "path": "2(c)"
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      158.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "f =  …… Hz [1]",
+      "working_gap_pt": 37.0,
+      "height_pt": 101.0
+     }
+    }
+   ],
+   "text": "The student measured the frequency of the a.c. power supply twice. The student’s values\nwere 101 Hz and 97 Hz.\nDetermine the average frequency f of the power supply. Include the absolute uncertainty in f.\nf =  .................................................... Hz [1]",
+   "marks": 1,
+   "path": "2(d)",
+   "mark_scheme": [
+    {
+     "label": "2(d)",
+     "text": "99 ± 2 (Hz)",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        58.0,
+        418.4,
+        784.0,
+        440.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The student measured the frequency of the a.c. power supply twice. The student’s values were 101 Hz and 97 Hz. Determine the average frequency <i>f</i> of the power supply. Include the absolute uncertainty in <i>f</i>.",
+     "text": "The student measured the frequency of the a.c. power supply twice. The student’s values were 101 Hz and 97 Hz. Determine the average frequency f of the power supply. Include the absolute uncertainty in f."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "f =",
+     "unit": "Hz"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "e",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        161.0,
+        570.0,
+        366.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "C =  …… [2]",
+        "working_gap_pt": 154.0,
+        "height_pt": 205.0
+       }
+      }
+     ],
+     "text": "Using your answers to (a), (c)(iii) and (d), determine the value of C. Include an\nappropriate unit.\nC =  ......................................................... [2]",
+     "marks": 2,
+     "path": "2(e)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(e)(i)",
+       "text": "C determined using gradient and C given to two or three significant figures.\n1\n1\nC =\n=\n2πf ×gradient\n2π×(d)×(c)(iii)\nC determined using gradient with correct SI unit and power of ten for C:\nF or s Ω\n–1",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          442.8,
+          784.0,
+          522.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Using your answers to <b>(a)</b>, <b>(c)(iii)</b> and <b>(d)</b>, determine the value of <i>C</i>. Include an",
+       "text": "Using your answers to (a), (c)(iii) and (d), determine the value of C. Include an"
+      },
+      {
+       "type": "text",
+       "html": "appropriate unit.",
+       "text": "appropriate unit."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "C ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        369.0,
+        570.0,
+        509.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "percentage uncertainty in C =  ……% [1]",
+        "working_gap_pt": 101.4,
+        "height_pt": 140.0
+       }
+      }
+     ],
+     "text": "Determine the percentage uncertainty in C.\npercentage uncertainty in C =  ......................................................% [1]",
+     "marks": 1,
+     "path": "2(e)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(e)(ii)",
+       "text": "Percentage uncertainty in C determined with method shown.\n Δf\nΔgradient\n%uncertainty =\n×100\n\n+\n\nf\ngradient\n\n\nOR\nCorrect substitution for max/min methods\n1\nmaxC =\n2π ×minf ×mingradient\n1\nminC =\n2π×maxf ×maxgradient",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          76.5,
+          784.0,
+          218.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the percentage uncertainty in <i>C</i>.",
+       "text": "Determine the percentage uncertainty in C."
+      },
+      {
+       "type": "text",
+       "html": "percentage uncertainty in <i>C</i> = ……%",
+       "text": "percentage uncertainty in C = ……%"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "2(e)"
+  },
+  {
+   "label": "f",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      512.0,
+      570.0,
+      730.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "R =  …… Ω [2]",
+      "working_gap_pt": 128.0,
+      "height_pt": 218.0
+     }
+    }
+   ],
+   "text": "The experiment is repeated using the same power supply and capacitor.\nDetermine the resistance of R that would give a phase difference of 40°. Include the absolute\nuncertainty in your answer.\nR =  ...................................................... Ω [2]\n[Total: 15]",
+   "marks": 2,
+   "path": "2(f)",
+   "mark_scheme": [
+    {
+     "label": "2(f)",
+     "text": "R determined to at least two significant figures with appropriate power of ten from (c)(iii) OR (d) and (e)(i) with correct\nsubstitution seen.\ngradient\n=\n(c)(iii)\nR =\ntanθ\n0.839\nOR\n1\n1\nR =\n=\n2πfCtanθ\n2π×(d)×(e)(i)×0.839\nAbsolute uncertainty in R determined.\nMethod must be consistent with determination of R and correct substitution must be seen.\nFor R determined by using the gradient:\nΔgradient\nΔR =\n×R\ngradient\nOR\nFor R determined by using (d) and (e)(i):\n Δf\nΔC\nΔR =\n×R\n+\n\n\n\nf\nC\n\nOR\nΔR determined by max / min methods.",
+     "codes": [
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        223.5,
+        784.0,
+        508.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The experiment is repeated using the same power supply and capacitor. Determine the resistance of <i>R</i> that would give a phase difference of 40°. Include the absolute uncertainty in your answer.",
+     "text": "The experiment is repeated using the same power supply and capacitor. Determine the resistance of R that would give a phase difference of 40°. Include the absolute uncertainty in your answer."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "R =",
+     "unit": "Ω"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "total_marks": 15,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2022,
+ "session": "FM",
+ "season": "February-March",
+ "paper": 5,
+ "variant": 2,
+ "paper_code": "9702/52",
+ "paper_type": "planning_analysis_evaluation",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student investigates a circuit containing a capacitor and a resistor as shown in Fig. 2.1.",
+   "text": "A student investigates a circuit containing a capacitor and a resistor as shown in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2022FM_52_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "A dual‑beam oscilloscope is connected across the capacitor of capacitance <i>C</i> and resistor of resistance <i>R</i>. The oscilloscope displays two traces as shown in Fig. 2.2.",
+   "text": "A dual‑beam oscilloscope is connected across the capacitor of capacitance C and resistor of resistance R. The oscilloscope displays two traces as shown in Fig. 2.2."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2022FM_52_q02_fig2-2",
+   "caption": "Fig. 2.2"
+  },
+  {
+   "type": "text",
+   "html": "The student determines the phase difference θ between the two traces. The student repeats the experiment with different resistors. It is suggested that θ and <i>R</i> are related by the equation",
+   "text": "The student determines the phase difference θ between the two traces. The student repeats the experiment with different resistors. It is suggested that θ and R are related by the equation"
+  },
+  {
+   "type": "text",
+   "html": "tan θ = \\(\\frac{1}{2π\\text{fCR}}\\)",
+   "text": "tan θ = (1)/(2πfCR)"
+  },
+  {
+   "type": "text",
+   "html": "where <i>f</i> is the frequency of the a.c. power supply.",
+   "text": "where f is the frequency of the a.c. power supply."
+  }
+ ]
+}

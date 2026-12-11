@@ -1,0 +1,390 @@
+{
+ "id": "9702_2022FM_42_q05",
+ "number": 5,
+ "segments": [
+  {
+   "page": 15,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    741.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 33.8,
+    "height_pt": 684.0
+   }
+  }
+ ],
+ "text": "5\nThe variation with potential difference V of the charge Q on one of the plates of a capacitor is\nshown in Fig. 5.1.\n1.8\n1.6\nQ/10–4C\n1.4\n1.2\n1.0\n0.8\n0.6\n0.4\n0.2\n0\n0\n2\n4\n6\n8\n10\n12\nV/V\nThe capacitor is connected to an 8.0 V power supply and two resistors R and S as shown in\nFig. 5.2.\n8.0V\nR\n25kΩ\nX\nY\nS\n220kΩ\nThe resistance of R is 25 kΩ and the resistance of S is 220 kΩ.\nThe switch can be in either position X or position Y.",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 5.1",
+   "page": 15,
+   "bbox": [
+    86.0,
+    99.5,
+    509.5,
+    426.5
+   ],
+   "id": "9702_2022FM_42_q05_fig5-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 5.2",
+   "page": 15,
+   "bbox": [
+    207.5,
+    473.5,
+    388.0,
+    687.0
+   ],
+   "id": "9702_2022FM_42_q05_fig5-2",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      262.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "E =  …… J [2]",
+      "working_gap_pt": 141.0,
+      "height_pt": 205.0
+     }
+    }
+   ],
+   "text": "The switch is in position X so that the capacitor is fully charged.\nCalculate the energy E stored in the capacitor.\nE =  ....................................................... J [2]",
+   "marks": 2,
+   "path": "5(a)",
+   "mark_scheme": [
+    {
+     "label": "5(a)",
+     "text": "(energy stored =) area under line or ½ QV\n= ½ × 8.0 × 1.2 × 10\n-4\n–4\n= 4.8 × 10 J",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        150.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The switch is in position X so that the capacitor is fully charged. Calculate the energy <i>E</i> stored in the capacitor.",
+     "text": "The switch is in position X so that the capacitor is fully charged. Calculate the energy E stored in the capacitor."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "E =",
+     "unit": "J"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      265.0,
+      570.0,
+      288.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 23.0
+     }
+    }
+   ],
+   "text": "The switch is now moved to position Y.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        30.0,
+        291.0,
+        570.0,
+        431.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 101.4,
+        "height_pt": 140.0
+       }
+      }
+     ],
+     "text": "Show that the time constant of the discharge circuit is 3.3 s.\n[2]",
+     "marks": 2,
+     "path": "5(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(i)",
+       "text": "(τ=) RC\n(τ=) 220 × 10 × (1.2 × 10 /8.0) = 3.3 s\n3\n-4",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          152.4,
+          784.0,
+          199.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Show that the time constant of the discharge circuit is 3.3 s.",
+       "text": "Show that the time constant of the discharge circuit is 3.3 s."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 101.4
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        30.0,
+        434.0,
+        570.0,
+        665.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "t =  …… s [4]",
+        "working_gap_pt": 166.4,
+        "height_pt": 231.0
+       }
+      }
+     ],
+     "text": "The fully charged capacitor in (a) stores energy E.\nDetermine the time t taken for the stored energy to decrease from E to E / 9.\nt =  ....................................................... s [4]",
+     "marks": 4,
+     "path": "5(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(ii)",
+       "text": "E ∝ V\n2\n(so time to) Vo / 3\n−t\nV = V e\nRC\no\nV\n−t\no\n= V e\n3.3\no\n3\n1\n−t\n= e\n3.3\n3\nt = 3.6 s",
+       "codes": [
+        "C1",
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          202.1,
+          784.0,
+          392.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The fully charged capacitor in <b>(a)</b> stores energy <i>E</i>. Determine the time <i>t</i> taken for the stored energy to decrease from <i>E</i> to <i>E</i> / 9.",
+       "text": "The fully charged capacitor in (a) stores energy E. Determine the time t taken for the stored energy to decrease from E to E / 9."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "t =",
+       "unit": "s"
+      },
+      {
+       "type": "marks",
+       "value": 4
+      }
+     ]
+    }
+   ],
+   "path": "5(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The switch is now moved to position Y.",
+     "text": "The switch is now moved to position Y."
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 17,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      210.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 153.0
+     }
+    }
+   ],
+   "text": "A second identical capacitor is connected in parallel with the first capacitor.\nState and explain the change, if any, to the time constant of the discharge circuit.\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [2]\n[Total: 10]",
+   "marks": 2,
+   "path": "5(c)",
+   "mark_scheme": [
+    {
+     "label": "5(c)",
+     "text": "(total) capacitance is doubled\ntime constant is doubled",
+     "codes": [
+      "M1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        395.4,
+        784.0,
+        442.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A second identical capacitor is connected in parallel with the first capacitor. State and explain the change, if any, to the time constant of the discharge circuit.",
+     "text": "A second identical capacitor is connected in parallel with the first capacitor. State and explain the change, if any, to the time constant of the discharge circuit."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2022,
+ "session": "FM",
+ "season": "February-March",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "The variation with potential difference <i>V</i> of the charge <i>Q</i> on one of the plates of a capacitor is shown in Fig. 5.1.",
+   "text": "The variation with potential difference V of the charge Q on one of the plates of a capacitor is shown in Fig. 5.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2022FM_42_q05_fig5-1",
+   "caption": "Fig. 5.1"
+  },
+  {
+   "type": "text",
+   "html": "The capacitor is connected to an 8.0 V power supply and two resistors R and S as shown in Fig. 5.2.",
+   "text": "The capacitor is connected to an 8.0 V power supply and two resistors R and S as shown in Fig. 5.2."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2022FM_42_q05_fig5-2",
+   "caption": "Fig. 5.2"
+  },
+  {
+   "type": "text",
+   "html": "The resistance of R is 25 kΩ and the resistance of S is 220 kΩ. The switch can be in either position X or position Y.",
+   "text": "The resistance of R is 25 kΩ and the resistance of S is 220 kΩ. The switch can be in either position X or position Y."
+  }
+ ]
+}
