@@ -17,6 +17,8 @@ def label_text(t):
     """A label cell as printed, tidied: no spaces, Cambridge typos '7(a)((i)' / '3(b((i)' fixed,
     '2(d)(i)&(ii)' read like '2(d)(i),(ii)'."""
     t = t.replace(' ', '').replace('&', ',')
+    if _ALEV_LABELS:                       # 9702 (A2): a Symbol-font space glued to the label ('1(b)\uf020', 2021 ON 33 / 35)
+        t = t.replace('\uf020', '')
     t = re.sub(r'(?<=\d)MP\d+$', '', t)                              # '4 MP1' (practical marking points, 2017 MJ 53)
     t = re.sub(r'\(\(+', '(', t)
     t = re.sub(r'^(\d{1,2})([a-z])(?=\(|$)', r'\1(\2)', t)          # '9b(i)'
@@ -33,6 +35,7 @@ def label_text(t):
 
 
 _CHEM_LABELS = False                       # set by structured_rows_table for a chemistry mark scheme
+_ALEV_LABELS = False                       # set by structured_rows_table for a 9702 mark scheme
 
 
 NONUM = re.compile(r'^\([a-z]\)(\([ivx]+\))?$')     # '(b)(ii)' printed without its question number
@@ -352,6 +355,8 @@ def structured_rows_table(doc):
     CHEM = subjects.is_chem(subjects.path_syl(doc.name) or '')
     global _CHEM_LABELS
     _CHEM_LABELS = subjects.rule(subjects.path_syl(doc.name) or '', 'ms_labels')   # chemistry (+9702) label typos (label_text, ERROR_PATTERNS 342)
+    global _ALEV_LABELS
+    _ALEV_LABELS = subjects.is_alevel(subjects.path_syl(doc.name) or '')
     last_px = 1e9
     qoff = 0                     # maths 2015-2016 paper 6: part B numbers its questions from 1 again (M4, pattern 320)
     for pno, page in enumerate(doc):

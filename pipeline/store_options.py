@@ -331,7 +331,7 @@ def _grow_labels(page, box, gap=16.0):
     return b
 
 
-def diagram_options(page, box, with_labels=False):
+def diagram_options(page, box, with_labels=False, strict=False):
     """with_labels=True -> (regions without the printed letters, {letter: Rect of the letter}).
     Four option drawings A-D side by side / in a grid -> {letter: Rect}, or None (one drawing).
     The crop is cut into the grid the letters are printed in; every drawn piece and word goes to the
@@ -393,8 +393,8 @@ def diagram_options(page, box, with_labels=False):
         if mw[-1][4].endswith('?') or (len(mw) >= 5 and not any(safe[k].contains(h) for k in LETTERS)):
             continue                                  # a sentence of the question (not an option label)
         c = fitz.Point((h.x0 + h.x1) / 2, (h.y0 + h.y1) / 2)
-        if not (box + (0, -12, 0, 12)).contains(c):
-            continue
+        if not (box + ((0, 0, 0, 0) if strict else (0, -12, 0, 12))).contains(c):
+            continue                                  # (strict: 9702 option band, the question line just above is not an option)
         k = cell(c)
         if k:
             if not inside(h, k):
@@ -449,21 +449,37 @@ def diagram_options(page, box, with_labels=False):
 
 
 def alevel_option_band(page, box):
-    """9702 (486): four option letters in ONE row under a question sentence that the same crop holds (a ratio
-    fraction in 'What is the ratio ... ?' drawn with the options): the band of the letter row alone, from letter A
-    to the last word on the band, or None."""
-    lab = labels(page, fitz.Rect(box.x0, box.y0, max(box.x1, page.rect.x1 - 50), box.y1))   # D can stand right of the crop
-    if sorted(lab) != list(LETTERS) or any(len(v) != 1 for v in lab.values()):
+    """9702 (486): four option letters in ONE row cut by, or sharing, a crop with the question line above (a ratio
+    fraction in 'What is the ratio ... ?' drawn with the options, or a crop of fraction options that starts at B):
+    the band of the letter row alone, from letter A to the last word on the row, or None."""
+    lab = labels(page, fitz.Rect(min(box.x0, 45), box.y0, max(box.x1, page.rect.x1 - 50), box.y1))   # A / D can stand
+    if sorted(lab) != list(LETTERS) or any(len(v) != 1 for v in lab.values()):          # outside the crop
         return None
     lab = {k: v[0] for k, v in lab.items()}
     ys = [(r.y0 + r.y1) / 2 for r in lab.values()]
     if max(ys) - min(ys) > 3:
         return None
     cy = sum(ys) / 4
-    q = [fitz.Rect(w[:4]) for w in words(page) if w[4].endswith('?') and box.intersects(fitz.Rect(w[:4])) and w[3] < cy - 8]
-    if not q:
-        return None
-    top = max(cy - 20, max(r.y1 for r in q) + 1)
+    if all(box.contains(r) for r in lab.values()) and not any(
+            w[4].endswith('?') and box.intersects(fitz.Rect(w[:4])) and w[3] < cy - 8 for w in words(page)):
+        return None                                   # (all letters inside and no question line: not this case)
+    lines = {}
+    for w in words(page):                             # sentence lines above the letter row (3+ words on one line)
+        yc = (w[1] + w[3]) / 2
+        if cy - 40 < yc < lab['A'].y0 - 3:
+            lines.setdefault(round(yc), []).append(w)
+    top = cy - 20
+    for k_, ws in lines.items():
+        n = sum(len(v) for kk, v in lines.items() if abs(kk - k_) <= 1)
+        if n >= 3 or any(w[4].endswith('?') for w in ws):
+            top = max(top, max(w[3] for w in ws) + 0.5)
+        q_ = [w for w in ws if w[4].endswith('?')]
+        if q_:                                        # the question's own fraction (T_E over T_M) hangs below its line
+            xa, xb = min(w[0] for w in ws), max(w[2] for w in q_)
+            for v in lines.values():
+                for w in v:
+                    if w[0] >= xa - 1 and w[2] <= xb + 1:
+                        top = max(top, w[3] + 0.5)
     band = [fitz.Rect(w[:4]) for w in words(page) if top <= (w[1] + w[3]) / 2 <= cy + 20 and w[0] >= lab['A'].x0 - 1]
     x1 = max([r.x1 for r in band] + [lab['D'].x1])
     return fitz.Rect(lab['A'].x0 - 2, top, min(x1 + 2, page.rect.x1 - 20), cy + 20)

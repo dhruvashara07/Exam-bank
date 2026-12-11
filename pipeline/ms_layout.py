@@ -1346,6 +1346,10 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                 if MP.ALEVEL and t['t'] == 'total' and any(abs(o['y'] - t['y']) < 2.5 and o['x'] < t['x'] and re.search(r'[a-z]{2}', o['t'])
                                                           for o in ws):
                     continue                      # (9702 478) '... put a ringed total [4]': a word in the sentence, its mark stays
+                if MP.ALEVEL and t['t'] == 'Total':        # (9702 A2) '... plotted.  Total length of bar must ...': a sentence word
+                    nx_ = min((o for o in ws if abs(o['y'] - t['y']) < 2.5 and o['x'] > t['x']), key=lambda o: o['x'], default=None)
+                    if nx_ is not None and re.fullmatch(r'[a-z]{2,}[a-z.,;]*', nx_['t']):
+                        continue
                 drop.add(id(t))
                 for o in ws:
                     if abs(o['y'] - t['y']) < 2.5 and o['x'] > t['x'] and re.fullmatch(r'[\d\]\[:]+' if not MP.CHEM else r'[\d\]\[:=]+', o['t']):
@@ -3450,11 +3454,14 @@ def build(q, store):
             if len(tw) == 1:
                 T = tw[0]
                 same = [t for t in v['text'] if abs(t['y'] - T['y']) < 2.5 and t['x'] > T['x'] and re.fullmatch(r'[\d.,]+', t['t'])]
+            if len(tw) == 1 and MP.ALEVEL and not same:   # (9702 A2) 'plotted.  Total length of bar ...' in a cell row: a word
+                tw = []
+            if len(tw) == 1:
                 v = dict(v); v['text'] = [t for t in v['text'] if t is not T and t not in same[:1]]
                 total_row = _own_total(q['marks'], first, [v]) if q.get('marks') else None
                 if not v['text'] and not v.get('figs') and not v.get('images') and not v.get('glyphs'):
                     continue                          # the row held only the printed total
-        if MP.CHEM and v is not None and first.get('new_edges'):
+        if (MP.CHEM or MP.ALEVEL) and v is not None and first.get('new_edges'):   # (9702 A2: 2022 MJ 41 3(b)(ii) ran into Marks)
             v = _wrap_overrun(v, first['new_edges'])
         fixed.append(v)
     out = []

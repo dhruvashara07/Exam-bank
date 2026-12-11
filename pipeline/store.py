@@ -1620,7 +1620,7 @@ def build(pid):
                     got, b = got_, b_
             if not got and meta.get('is_mcq') and opts is None and _sj_c_.is_alevel(meta['syllabus']):
                 b_ = OPT.alevel_option_band(pg, b)  # (486) a question fraction above one row of fraction options in the same
-                got_ = OPT.diagram_options(pg, b_, with_labels=True) if b_ is not None else None   # crop (2024 MJ 12 q19)
+                got_ = OPT.diagram_options(pg, b_, with_labels=True, strict=True) if b_ is not None else None   # crop (2024 MJ 12 q19)
                 if got_:
                     got, b = got_, b_
             regions, letters = got if got else (None, {})
