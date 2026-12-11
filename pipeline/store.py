@@ -1409,6 +1409,8 @@ def save_figure(f, q, meta, qdoc, store):
                     nb.y0 = min(b.y0, G.y1 + 1)
                 if G.y0 >= b.y1 - 1 and nb.y1 > G.y0:
                     nb.y1 = max(b.y1, G.y0 - 1)
+        if f.get('clamp_y1') is not None and nb.y1 > f['clamp_y1']:
+            nb.y1 = max(b.y1, f['clamp_y1'])     # 9702 (486c): the drawing above an option row never grows into it
         if nb != b:
             f = dict(f, bbox=list(nb), svg=None); b = nb
         clash = bool(FOREIGN)                     # Dhruv, round 17: no clean cut without the neighbour's ink -> nothing is
@@ -1622,6 +1624,11 @@ def build(pid):
                 b_ = OPT.alevel_option_band(pg, b)  # (486) a question fraction above one row of fraction options in the same
                 got_ = OPT.diagram_options(pg, b_, with_labels=True, strict=True) if b_ is not None else None   # crop (2024 MJ 12 q19)
                 if got_:
+                    up_ = fitz.Rect(b.x0, b.y0, b.x1, min(b.y1, b_.y0 - 0.5))   # (486c) the drawing above the option row
+                    if up_.height > 8 and any(not (r.height < 1.6 and r.width > 8) for r in OPT._pieces(pg, up_)):
+                        figs.append(save_figure(dict(f, bbox=list(up_), svg=None, clamp_y1=up_.y1), q, meta, qdoc, store))   # stays a figure
+                    if not OPT._pieces(pg, b_):     # plain options ('12 N', '0.75'): editable text, no pictures
+                        continue
                     got, b = got_, b_
             regions, letters = got if got else (None, {})
             if regions:                             # four option drawings: one figure each, WITHOUT the printed letter A-D

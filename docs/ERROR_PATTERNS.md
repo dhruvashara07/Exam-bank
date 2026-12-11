@@ -1982,3 +1982,28 @@ Round 65 (2026-12-10): 17 ok / 9 wrong (1 of 5 calibration wrong: 2025 ON 31). F
      open at the bottom; the table touched the cell borders. Now: lines outside the table's outer columns are dropped,
      a missing bottom rule is drawn (as thick as the table's rules), padding 10 → 8 → 6 → 4 pt per column (the first that
      fits), centred with 6 pt margins in the Guidance cell.
+## AS & A Level Physics 9702 - batch A2 (2021-FM .. 2023-ON, 117 papers, 2026-12-11)
+GitHub pass 1 (run 48764468252, 17 min): 117/117 exact totals; 170 reasons (ms_table 69, ms_marksum 29, checks.text 23 ...).
+486c. (A2, 486b too narrow) The option-band retry asked for a '?' line INSIDE the crop and all four letters in reach: 5 more
+     questions kept question + fraction options as one cut picture (2022 ON 11 q11 / q33, 2022 ON 13 q06, 2023 MJ 12 q17,
+     2023 ON 12 q11; A0/A1: 2019 MJ 13 q13, 2024 FM 12 q03, 2026 FM 12 q18). Now: letters searched from the page margin to
+     the right edge; the band starts under the last sentence line above (3+ words, or the '?' line and its own hanging
+     fraction T_E / T_M); diagram_options(strict=True) takes only words inside the band. Pass 2 found the band split DROPPED the drawing above
+     the row (2021 MJ 13 q03, 2021 ON 11 q31, 2023 MJ 11 q24): the crop part above the band is saved as the figure (its bottom
+     never regrows into the row), and plain options ('12 N', '0.75', no drawing in the band) stay editable text, not pictures.
+     KNOWN, older: 2021 ON 13 q28 option letters C / D missing in the page view (the site shows the letters).
+495. (A2) 'All error bars must be plotted.  Total length of bar must be ...' (planning MS 2(c)(i), 9 papers): the row is drawn
+     cell-wise and the fallback took the word 'Total' for the printed total and dropped it. 9702: a 'Total' with no number
+     after it on its line is a word.
+496. (A2) 2022 MJ 41 3(b)(ii) (also 2019 MJ 42 q2, 2025 MJ 41 q4): a cell row with an inner table kept its answer lines at the
+     printed width - text ran into the Marks column. 9702 uses chemistry's _wrap_overrun (C-gated before).
+497. (A2) MS labels printed with a Symbol-font space glued on ('1(b)\uf020', 2021 ON 33 / 35, 2023 MJ 31): not read as labels -
+     'no mark scheme for 1(b)' and q1's table took q2's 2(a)(i) rows. label_text drops U+F020 (9702).
+498. KNOWN (A2): 2021 MJ 42 q5 Fig. 5.2 grid crop grew over the question sentence above it (spaces lost in the picture; the
+     sentence is also editable text). 1 question.
+499. KNOWN (A2): two MS rows drawn ENLARGED (2022 MJ 23 7(a)(i) x1.5 with nuclide symbols, 2023 MJ 51 2(e)(ii) x1.26 with
+     big brackets): the only two in all 9702 (scan of every ms_p row); text and marks right. Not found in 30 min (the wrap
+     output is already enlarged; not kb / _scaled).
+500. KNOWN (A2, cosmetic): Answer-cell big brackets around R1R2/(R1+R2) torn when the row is re-wrapped (2021 ON 33 q1, 2 rows;
+     491 fixed the Guidance-cell case only). Greek letter glued to the next word in MS pictures ('θis', 'βconstant'; also in
+     approved 2019 papers): the Symbol glyph's own advance holds the space.
