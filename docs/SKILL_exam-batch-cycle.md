@@ -240,3 +240,5 @@ MATHS_PLAN.md if the plan changed; docs/NEXT_CHAT.md prompt; `pipeline/push.sh`;
   on the cut). Anything moved away from its printed place needs verify to compare it at the printed place (store._ungrid).
 - (A1 r66) Before calling a squeezed / re-drawn table done, look for: the cell's own border taken as a column, a missing
   outer rule (the bottom rule often lies under the printed row), the table touching the cell borders.
+
+- (A2, 2026-12-11) `store.py verify` WRITES repair pictures into store/ and review/store: run it on a clean tree, then `git checkout -- store review/store` before committing local builds. Pass-2 COLLATERAL lists that remove a figure (figA gone) are lost drawings until proven otherwise.
