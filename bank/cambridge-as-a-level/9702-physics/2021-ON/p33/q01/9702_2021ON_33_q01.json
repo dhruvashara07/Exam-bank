@@ -52,10 +52,8 @@
   }
  ],
  "review": {
-  "reasons": [
-   "no mark scheme for 1(b)"
-  ],
-  "status": "flagged"
+  "reasons": [],
+  "status": "auto"
  },
  "parts": [
   {
@@ -85,14 +83,8 @@
    "mark_scheme": [
     {
      "label": "1(a)",
-     "text": "Value of I with unit and in the range 20–120 mA.\nSix (or more) I values with different resistance pairings of R , R without help from the Supervisor scores 5 marks, five sets\n1\n2\nscores 4 marks, etc.\nRange: 33Ω and 47Ω resistors used as a pair and 68Ω and 82Ω resistors used as a pair.\nColumn headings:\nEach column heading must contain a quantity and a unit.\n R R\n\nThe presentation of quantity and unit must conform to accepted scientific convention, e.g. 1 / I / A ,\n1 2\n/ Ω.\n–1\n\n\nR +R\n 1\n2 \nConsistency: All values of I must be given to the nearest 0.1mA or all to the nearest 0.01mA.\n R R\n\n1 2\nSignificant figures: All values of\n\n\nmust be given to 2 s.f. or 3 s.f.\nR +R\n 1\n2 \n R R\n\nCalculation: Values of 1 / I and\n1 2\nare correct.\n\n\nR +R\n 1\n2 ",
+     "text": "Value of I with unit and in the range 20–120 mA.",
      "codes": [
-      "1",
-      "5",
-      "1",
-      "1",
-      "1",
-      "1",
       "1"
      ],
      "segments": [
@@ -102,7 +94,7 @@
         58.0,
         101.9,
         788.6910400390625,
-        383.6
+        124.8
        ]
       }
      ]
@@ -175,6 +167,31 @@
    "text": "R1R2\n(b) Use six different pairs of resistors to provide six different values of\n(R1 + R2).\nR1R2\n(R1 + R2) and 1\nFor each arrangement, record R1, R2 and I in a table. Include values of\nI in\nyour table.\n[10]",
    "marks": 10,
    "path": "1(b)",
+   "mark_scheme": [
+    {
+     "label": "1(b)",
+     "text": "Six (or more) I values with different resistance pairings of R , R without help from the Supervisor scores 5 marks, five sets\n1\n2\nscores 4 marks, etc.\nRange: 33Ω and 47Ω resistors used as a pair and 68Ω and 82Ω resistors used as a pair.\nColumn headings:\nEach column heading must contain a quantity and a unit.\n R R\n\nThe presentation of quantity and unit must conform to accepted scientific convention, e.g. 1 / I / A ,\n1 2\n/ Ω.\n–1\n\n\nR +R\n 1\n2 \nConsistency: All values of I must be given to the nearest 0.1mA or all to the nearest 0.01mA.\n R R\n\n1 2\nSignificant figures: All values of\n\n\nmust be given to 2 s.f. or 3 s.f.\nR +R\n 1\n2 \n R R\n\nCalculation: Values of 1 / I and\n1 2\nare correct.\n\n\nR +R\n 1\n2 ",
+     "codes": [
+      "5",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        58.0,
+        127.1,
+        788.6910400390625,
+        383.6
+       ]
+      }
+     ]
+    }
+   ],
    "content": [
     {
      "type": "text",
@@ -524,10 +541,8 @@
      "mark_scheme": [
       {
        "label": "1(d)(ii)",
-       "text": "E and Z correctly calculated from P and Q using:\nE = 1 / P\nand\nZ = EQ or Z = Q / P\nand\nunits for E (V) and Z (Ω) correct.\nd = 11.0 ± 0.5cm.\nRaw value(s) of d recorded to the nearest millimetre.",
+       "text": "E and Z correctly calculated from P and Q using:\nE = 1 / P\nand\nZ = EQ or Z = Q / P\nand\nunits for E (V) and Z (Ω) correct.",
        "codes": [
-        "1",
-        "1",
         "1"
        ],
        "segments": [
@@ -538,15 +553,6 @@
           337.0,
           788.6910400390625,
           461.2
-         ]
-        },
-        {
-         "page": 8,
-         "bbox": [
-          58.0,
-          71.4,
-          788.6910400390625,
-          123.6
          ]
         }
        ]
