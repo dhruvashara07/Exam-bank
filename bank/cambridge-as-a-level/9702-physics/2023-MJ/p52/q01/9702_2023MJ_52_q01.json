@@ -1,0 +1,215 @@
+{
+ "id": "9702_2023MJ_52_q01",
+ "number": 1,
+ "segments": [
+  {
+   "page": 2,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    609.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 57.3,
+    "height_pt": 552.5
+   }
+  },
+  {
+   "page": 3,
+   "bbox": [
+    30.0,
+    60.5,
+    570.0,
+    779.5
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "lines",
+    "dotted_lines": 14,
+    "answer_line": null,
+    "working_gap_pt": 348.4,
+    "height_pt": 719.0
+   }
+  },
+  {
+   "page": 4,
+   "bbox": [
+    30.0,
+    80.5,
+    570.0,
+    795.0
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "lines",
+    "dotted_lines": 28,
+    "answer_line": null,
+    "working_gap_pt": 11.0,
+    "height_pt": 714.5
+   }
+  }
+ ],
+ "text": "1\nTwo coils, P and Q, are placed close to each other, as shown in Fig. 1.1.\nR\ncoil P\ncoil Q\nA resistor of resistance R is connected in series with coil P.\nA changing magnetic flux of frequency f in coil P causes an electromotive force (e.m.f.) E to be\ninduced across the terminals of coil Q.\nIt is suggested that E is related to R by the relationship\nE = 2πf M (\nR + k)\nV\nwhere V is the potential difference across the resistor and coil P, and k and M are constants.\nPlan a laboratory experiment to test the relationship between E and R.\nDraw a diagram showing the arrangement of your equipment.\nExplain how the results could be used to determine values for k and M.\nIn your plan you should include:\n●\nthe procedure to be followed\n●\nthe measurements to be taken\n●\nthe control of variables\n●\nthe analysis of the data\n●\nany safety precautions to be taken.\nDiagram\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n.......................................................................................................................................................... [15]",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 1.1",
+   "page": 2,
+   "bbox": [
+    216.5,
+    90.0,
+    366.5,
+    238.5
+   ],
+   "id": "9702_2023MJ_52_q01_fig1-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "type": "structured",
+ "mark_scheme": [
+  {
+   "label": "1",
+   "text": "Defining the problem\nR is the independent variable and E is the dependent variable or vary R and measure E\nkeep V constant\nMethods of data collection\nlabelled diagram of workable experiment including:\n\ncoil P placed close to coil Q\n\nseparate workable circuit for coil Q\n\n(a.c.) voltmeter or oscilloscope connected across coil Q\n(Do not accept a power supply connected to coil Q.)\na.c. power supply/signal generator connected to resistor and coil P in series\nworkable circuit with power supply and (a.c.) voltmeter/oscilloscope in parallel with resistor and coil P or across terminals of\npower supply/signal generator\nmethod to determine R, e.g. measure current in R and p.d. across R and use R=V /I or measure R using an ohmmeter\nR",
+   "codes": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      58.0,
+      76.5,
+      784.0,
+      336.3
+     ]
+    }
+   ]
+  },
+  {
+   "label": "1",
+   "text": "Method of Analysis\n1\n1\nagainst R or equivalent (e.g. R against\nplot a graph of\nE\n)\nE\nDo not accept logarithms.\n1\nM =\n2πfV ×gradient\n1\ngradient\n(for R against\nE\n: M =\n)\n2πfV\nk =2πfVM×y-intercept\nor\ny-intercept\nk =\ngradient\n1\n: k = − y-intercept)\n(for R against\nE",
+   "codes": [
+    "1",
+    "1",
+    "1"
+   ],
+   "segments": [
+    {
+     "page": 7,
+     "bbox": [
+      58.0,
+      76.5,
+      784.0,
+      335.0
+     ]
+    }
+   ]
+  },
+  {
+   "label": "1",
+   "text": "Additional detail including safety considerations\nD1\nprecaution linked to hot coil (P) / hot resistor, e.g. use of (heat-proof) gloves, wait until circuit cools down\nor\nprecaution linked to shocks from high voltages e.g. use of (insulating) gloves or switch off supply before touching the\ncircuit (to change R)\nD2\nkeep the number of turns on (both) coils constant\nD3\nkeep f constant\nD4\nkeep distance between the coils constant\nD5\nmethod to keep distance between the coils constant, e.g. fix/clamp coils to bench\nD6\nmethod to measure f, e.g. read from signal generator or use of oscilloscope\nmethod to determine f from oscilloscope, e.g. period from oscilloscope T = time-base × horizontal distance and\nD7\nf = 1/T\nmethod to determine V or E from oscilloscope, e.g. V = y-gain × vertical distance\nD8\nD9\nmethod to increase E e.g. use iron core/more turns on coil Q/high frequency/high p.d. (across R and coil P)\nD10 relationship valid if a straight line is produced (not passing through the origin)\nDo not accept straight line passing through the origin.",
+   "codes": [
+    "6"
+   ],
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      58.0,
+      76.5,
+      784.0,
+      408.2
+     ]
+    }
+   ]
+  }
+ ],
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2023,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 5,
+ "variant": 2,
+ "paper_code": "9702/52",
+ "paper_type": "planning_analysis_evaluation",
+ "total_marks": 15,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "Two coils, P and Q, are placed close to each other, as shown in Fig. 1.1.",
+   "text": "Two coils, P and Q, are placed close to each other, as shown in Fig. 1.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2023MJ_52_q01_fig1-1",
+   "caption": "Fig. 1.1"
+  },
+  {
+   "type": "text",
+   "html": "A resistor of resistance <i>R</i> is connected in series with coil P. A changing magnetic flux of frequency <i>f</i> in coil P causes an electromotive force (e.m.f.) <i>E</i> to be induced across the terminals of coil Q. It is suggested that <i>E</i> is related to <i>R</i> by the relationship",
+   "text": "A resistor of resistance R is connected in series with coil P. A changing magnetic flux of frequency f in coil P causes an electromotive force (e.m.f.) E to be induced across the terminals of coil Q. It is suggested that E is related to R by the relationship"
+  },
+  {
+   "type": "text",
+   "html": "( )",
+   "text": "( )"
+  },
+  {
+   "type": "text",
+   "html": "<i>E</i> = 2π<i>f M </i> \\(\\frac{V}{R + k}\\)",
+   "text": "E = 2πf M (V)/(R + k)"
+  },
+  {
+   "type": "text",
+   "html": "where <i>V</i> is the potential difference across the resistor and coil P, and <i>k</i> and <i>M</i> are constants. Plan a laboratory experiment to test the relationship between <i>E</i> and <i>R</i>. Draw a diagram showing the arrangement of your equipment. Explain how the results could be used to determine values for <i>k</i> and <i>M</i>. In your plan you should include: ● the procedure to be followed ● the measurements to be taken ● the control of variables ● the analysis of the data ● any safety precautions to be taken.",
+   "text": "where V is the potential difference across the resistor and coil P, and k and M are constants. Plan a laboratory experiment to test the relationship between E and R. Draw a diagram showing the arrangement of your equipment. Explain how the results could be used to determine values for k and M. In your plan you should include: ● the procedure to be followed ● the measurements to be taken ● the control of variables ● the analysis of the data ● any safety precautions to be taken."
+  },
+  {
+   "type": "answer",
+   "kind": "space",
+   "height_pt": 57.3
+  },
+  {
+   "type": "text",
+   "html": "<b>Diagram</b>",
+   "text": "Diagram"
+  },
+  {
+   "type": "answer",
+   "kind": "lines",
+   "lines": 14
+  },
+  {
+   "type": "answer",
+   "kind": "lines",
+   "lines": 28
+  },
+  {
+   "type": "marks",
+   "value": 15
+  }
+ ]
+}

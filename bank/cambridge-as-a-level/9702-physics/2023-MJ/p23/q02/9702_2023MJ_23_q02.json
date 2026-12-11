@@ -1,0 +1,300 @@
+{
+ "id": "9702_2023MJ_23_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 6,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    255.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 91.1,
+    "height_pt": 198.5
+   }
+  }
+ ],
+ "text": "A sphere floats in equilibrium on the surface of sea water of density 1050 kg m−3, as shown in\n2\nFig. 2.1.\nsphere\nsea water, density 1050kgm–3",
+ "marks": 8,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 6,
+   "bbox": [
+    130.5,
+    97.5,
+    462.0,
+    253.5
+   ],
+   "id": "9702_2023MJ_23_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      258.5,
+      570.0,
+      452.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "density =  …… kg m−3 [2]",
+      "working_gap_pt": 129.0,
+      "height_pt": 194.0
+     }
+    }
+   ],
+   "text": "21% of the volume of the sphere is below the surface of the water.\nCalculate the density of the sphere.\ndensity =  .............................................. kg m−3 [2]",
+   "marks": 2,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "F = 1050 × 9.81 × 0.21V or W = ρ × 9.81 × V\n0.21V × 1050 (× 9.81) = V (× 9.81) × ρ\n\nρ= 220 kg m\n–3",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        151.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "21% of the volume of the sphere is below the surface of the water. Calculate the density of the sphere.",
+     "text": "21% of the volume of the sphere is below the surface of the water. Calculate the density of the sphere."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "density =",
+     "unit": "kg m−3"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      455.5,
+      570.0,
+      489.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 33.5
+     }
+    }
+   ],
+   "text": "The sphere is now held so that its entire volume is below the surface of the water. The sphere\nis then released.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        494.5,
+        570.0,
+        671.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "acceleration =  …… m s−2 [3]",
+        "working_gap_pt": 137.1,
+        "height_pt": 177.0
+       }
+      }
+     ],
+     "text": "Calculate the initial acceleration of the sphere.\nacceleration =  ................................................ m s−2 [3]",
+     "marks": 3,
+     "path": "2(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(b)(i)",
+       "text": "F = 1050 × 9.81 × V or W = 220 × 9.81 × V\n(V × 1050 × 9.81) – (V × 220 × 9.81) = (V × 220) × a\na = 37 m s\n–2",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          154.1,
+          784.0,
+          226.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the initial acceleration of the sphere.",
+       "text": "Calculate the initial acceleration of the sphere."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "acceleration =",
+       "unit": "m s−2"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        57.0,
+        570.0,
+        244.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 4,
+        "answer_line": null,
+        "working_gap_pt": 11.0,
+        "height_pt": 187.0
+       }
+      }
+     ],
+     "text": "The sphere accelerates upwards but remains entirely below the surface of the water.\nState and explain what happens to the acceleration of the sphere as its velocity begins\nto increase.\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n..................................................................................................................................... [3]\n[Total: 8]",
+     "marks": 3,
+     "path": "2(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(b)(ii)",
+       "text": "the (downward) drag / viscous force increases (with speed)\nresultant force decreases (as upthrust and weight remain the same)\nacceleration decreases (as its velocity increases)",
+       "codes": [
+        "M1",
+        "M1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          229.1,
+          784.0,
+          300.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The sphere accelerates upwards but remains entirely below the surface of the water. State and explain what happens to the acceleration of the sphere as its velocity begins to increase.",
+       "text": "The sphere accelerates upwards but remains entirely below the surface of the water. State and explain what happens to the acceleration of the sphere as its velocity begins to increase."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 4
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "2(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The sphere is now held so that its entire volume is below the surface of the water. The sphere is then released.",
+     "text": "The sphere is now held so that its entire volume is below the surface of the water. The sphere is then released."
+    }
+   ]
+  }
+ ],
+ "total_marks": 8,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2023,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 3,
+ "paper_code": "9702/23",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A sphere floats in equilibrium on the surface of sea water of density 1050 kg m<sup>−3</sup>, as shown in Fig. 2.1.",
+   "text": "A sphere floats in equilibrium on the surface of sea water of density 1050 kg m−3, as shown in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2023MJ_23_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  }
+ ]
+}

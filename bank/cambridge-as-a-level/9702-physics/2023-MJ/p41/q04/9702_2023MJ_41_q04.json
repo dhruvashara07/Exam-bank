@@ -1,0 +1,364 @@
+{
+ "id": "9702_2023MJ_41_q04",
+ "number": 4,
+ "segments": [],
+ "text": "",
+ "marks": 12,
+ "figures": [
+  {
+   "caption": "Fig. 4.1",
+   "page": 10,
+   "bbox": [
+    137.0,
+    461.5,
+    459.0,
+    678.5
+   ],
+   "id": "9702_2023MJ_41_q04bii_fig4-1",
+   "part": "(b)(ii)",
+   "alt": ""
+  },
+  {
+   "caption": "Table 4.1",
+   "page": 11,
+   "bbox": [
+    89.0,
+    152.5,
+    506.5,
+    432.0
+   ],
+   "id": "9702_2023MJ_41_q04biii_table4-1",
+   "part": "(b)(iii)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 10,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      197.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 140.0
+     }
+    }
+   ],
+   "text": "4\n(a) State two of the basic assumptions of the kinetic theory of gases.\n1  ................................................................................................................................................\n...................................................................................................................................................\n2  ................................................................................................................................................\n...................................................................................................................................................\n[2]",
+   "marks": 2,
+   "path": "4(a)",
+   "mark_scheme": [
+    {
+     "label": "4(a)",
+     "text": "\nparticles are in (continuous) random motion\n\nparticles have negligible volume (compared with the gas)\n\nnegligible forces between particles (except during collisions)\n\n(all) collisions (perfectly) elastic\n\ntime of collision negligible (in comparison with time between collisions)\nAny two points, 1 mark each",
+     "codes": [
+      "B2"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        165.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> State <b>two</b> of the basic assumptions of the kinetic theory of gases.",
+     "text": "State two of the basic assumptions of the kinetic theory of gases."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "1"
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "2"
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 10,
+     "bbox": [
+      30.0,
+      200.0,
+      570.0,
+      275.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 75.0
+     }
+    }
+   ],
+   "text": "An ideal gas has amount of substance n.\nThe gas is initially in state X, with pressure 2p and volume V.\nThe gas is cooled at constant volume to state Y, with pressure p.\nThe gas is then heated at constant pressure to state Z, with volume 2V.\nFinally, the gas returns at constant temperature to state X.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        30.0,
+        278.1,
+        570.0,
+        418.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 75.4,
+        "height_pt": 139.9
+       }
+      }
+     ],
+     "text": "Determine an expression for the temperature T of the gas in state X, in terms of n, p\nand V.\nIdentify any other symbols that you use.\n[2]",
+     "marks": 2,
+     "path": "4(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "4(b)(i)",
+       "text": "(general starting equation) pV = nRT\nT = (2pV / nR) where R is the (molar) gas constant",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          168.0,
+          784.0,
+          214.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine an expression for the temperature <i>T</i> of the gas in state X, in terms of <i>n</i>, <i>p</i> and <i>V</i>. Identify any other symbols that you use.",
+       "text": "Determine an expression for the temperature T of the gas in state X, in terms of n, p and V. Identify any other symbols that you use."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 75.4
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        30.0,
+        421.1,
+        570.0,
+        693.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 59.5,
+        "height_pt": 272.4
+       }
+      }
+     ],
+     "text": "On Fig. 4.1, sketch the variation with volume of pressure for the gas as the gas undergoes\nthe three changes. The state X is labelled. Label states Y and Z.\n2p\nX\npressure\np\n0\n0\nV\n2V\nvolume\n[3]",
+     "marks": 3,
+     "path": "4(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "4(b)(ii)",
+       "text": "sketch: straight vertical line XY from (V, 2p) to (V, p)\nstraight horizontal line YZ from (V, p) to (2V, p)\ncurve with gradient increasing from Z to X from (2V, p) to (V, 2p)",
+       "codes": [
+        "B1",
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          216.9,
+          784.0,
+          288.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "On Fig. 4.1, sketch the variation with volume of pressure for the gas as the gas undergoes the three changes. The state X is labelled. Label states Y and Z.",
+       "text": "On Fig. 4.1, sketch the variation with volume of pressure for the gas as the gas undergoes the three changes. The state X is labelled. Label states Y and Z."
+      },
+      {
+       "type": "figure",
+       "id": "9702_2023MJ_41_q04bii_fig4-1",
+       "caption": "Fig. 4.1"
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 59.5
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        30.0,
+        57.0,
+        570.0,
+        475.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 57.8,
+        "height_pt": 418.5
+       }
+      }
+     ],
+     "text": "During the change of state from Y to Z, the increase in internal energy of the gas is U.\nDuring the change of state from Z to X, the work done on the gas is W.\nComplete Table 4.1 to indicate, for each of the three changes of state, the increase in\ninternal energy of the gas, the thermal energy transferred to the gas and the work done\non the gas, in terms of p, V, U and W.\nincrease in internal\nthermal energy\nchange\nwork done on gas\nenergy of gas\ntransferred to gas\nX to Y\nY to Z\n+U\nZ to X\n+W\n[5]\n[Total: 12]",
+     "marks": 5,
+     "path": "4(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "4(b)(iii)",
+       "text": "XY work done on gas correct (= 0)\nZX increase in internal energy correct (= 0)\nYZ work done on gas correct (= –pV)\nXY increase in internal energy such that the increase in internal energy column adds up to zero\nall three thermal energies transferred such that ΔU = q + w in each row\n(completely correct answer:\nΔU\nchange\nQ\nw\nX to Y\n–U\n–U\n0\nY to Z\n[ +U ]\nU + pV\n–pV\nZ to X\n0\n–W\n[ +W ]\n)",
+       "codes": [
+        "B1",
+        "B1",
+        "B1",
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          290.2,
+          784.0,
+          537.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "During the change of state from Y to Z, the increase in internal energy of the gas is <i>U</i>. During the change of state from Z to X, the work done on the gas is <i>W</i>. Complete Table 4.1 to indicate, for each of the three changes of state, the increase in internal energy of the gas, the thermal energy transferred to the gas and the work done on the gas, in terms of <i>p</i>, <i>V</i>, <i>U</i> and <i>W</i>.",
+       "text": "During the change of state from Y to Z, the increase in internal energy of the gas is U. During the change of state from Z to X, the work done on the gas is W. Complete Table 4.1 to indicate, for each of the three changes of state, the increase in internal energy of the gas, the thermal energy transferred to the gas and the work done on the gas, in terms of p, V, U and W."
+      },
+      {
+       "type": "figure",
+       "id": "9702_2023MJ_41_q04biii_table4-1",
+       "caption": "Table 4.1"
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 57.8
+      },
+      {
+       "type": "marks",
+       "value": 5
+      }
+     ]
+    }
+   ],
+   "path": "4(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "An ideal gas has amount of substance <i>n</i>. The gas is initially in state X, with pressure 2<i>p</i> and volume <i>V</i>. The gas is cooled at constant volume to state Y, with pressure <i>p</i>. The gas is then heated at constant pressure to state Z, with volume 2<i>V</i>. Finally, the gas returns at constant temperature to state X.",
+     "text": "An ideal gas has amount of substance n. The gas is initially in state X, with pressure 2p and volume V. The gas is cooled at constant volume to state Y, with pressure p. The gas is then heated at constant pressure to state Z, with volume 2V. Finally, the gas returns at constant temperature to state X."
+    }
+   ]
+  }
+ ],
+ "total_marks": 12,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2023,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 1,
+ "paper_code": "9702/41",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

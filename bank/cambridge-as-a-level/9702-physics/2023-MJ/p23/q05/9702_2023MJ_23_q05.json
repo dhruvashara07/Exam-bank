@@ -1,0 +1,456 @@
+{
+ "id": "9702_2023MJ_23_q05",
+ "number": 5,
+ "segments": [
+  {
+   "page": 14,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    145.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 11.0,
+    "height_pt": 88.0
+   }
+  }
+ ],
+ "text": "5\nA student sets up a circuit with a battery, an ammeter, a heater and a light-dependent resistor\n(LDR) all in series.\nThe battery has negligible internal resistance.\nA voltmeter is connected across (in parallel with) the heater.",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 5.1",
+   "page": 14,
+   "bbox": [
+    261.5,
+    178.5,
+    333.5,
+    367.5
+   ],
+   "id": "9702_2023MJ_23_q05a_fig5-1",
+   "part": "(a)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      148.0,
+      570.0,
+      395.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 182.4,
+      "height_pt": 247.5
+     }
+    }
+   ],
+   "text": "On Fig. 5.1, complete the circuit diagram of this arrangement.\n[3]",
+   "marks": 3,
+   "path": "5(a)",
+   "mark_scheme": [
+    {
+     "label": "5(a)",
+     "text": "correct symbol for the heater or for the LDR\nall correct symbols in series (ignore voltmeter) and no extra symbols\ncorrect symbol for voltmeter and in parallel with the heater",
+     "codes": [
+      "M1",
+      "A1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        147.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "On Fig. 5.1, complete the circuit diagram of this arrangement.",
+     "text": "On Fig. 5.1, complete the circuit diagram of this arrangement."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2023MJ_23_q05a_fig5-1",
+     "caption": "Fig. 5.1"
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 182.4
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      398.2,
+      570.0,
+      484.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 86.3
+     }
+    }
+   ],
+   "text": "The heater is a wire made of metal of resistivity 1.1 × 10−6Ω m. The wire has length 2.0 m and\ncross-sectional area 3.8 × 10−7 m2.\nThe reading on the voltmeter is 4.8 V.\nCalculate:",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        30.0,
+        489.3,
+        570.0,
+        642.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "resistance =  …… Ω [2]",
+        "working_gap_pt": 114.4,
+        "height_pt": 153.2
+       }
+      }
+     ],
+     "text": "the resistance of the heater\nresistance =  ...................................................... Ω [2]",
+     "marks": 2,
+     "path": "5(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(i)",
+       "text": "R = ρL / A\n= (1.1 × 10\n× 2.0) / 3.8 × 10\n−6\n−7\n= 5.8 Ω",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          149.9,
+          784.0,
+          224.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the resistance of the heater",
+       "text": "the resistance of the heater"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "resistance =",
+       "unit": "Ω"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        30.0,
+        645.3,
+        570.0,
+        759.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "reading on ammeter =  …… A [1]",
+        "working_gap_pt": 75.4,
+        "height_pt": 114.2
+       }
+      }
+     ],
+     "text": "the reading on the ammeter.\nreading on ammeter =  ...................................................... A [1]",
+     "marks": 1,
+     "path": "5(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(ii)",
+       "text": "I = 4.8 / 5.8\n= 0.83 A",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          226.6,
+          784.0,
+          274.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the reading on the ammeter.",
+       "text": "the reading on the ammeter."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "reading on ammeter =",
+       "unit": "A"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "5(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The heater is a wire made of metal of resistivity 1.1 × 10<sup>−6</sup> Ω m. The wire has length 2.0 m and cross-sectional area 3.8 × 10<sup>−7</sup> m<sup>2</sup>. The reading on the voltmeter is 4.8 V. Calculate:",
+     "text": "The heater is a wire made of metal of resistivity 1.1 × 10−6 Ω m. The wire has length 2.0 m and cross-sectional area 3.8 × 10−7 m2. The reading on the voltmeter is 4.8 V. Calculate:"
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 15,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      116.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 10.4,
+      "height_pt": 59.5
+     }
+    }
+   ],
+   "text": "The heater is replaced by a new wire. The new wire is made of the same metal as the wire in\n(b) and has the same length but a larger diameter.\nThe resistance of the LDR remains constant.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        122.0,
+        570.0,
+        236.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 11.0,
+        "height_pt": 114.0
+       }
+      }
+     ],
+     "text": "State and explain whether the new wire has a resistance that is greater than, less than or\nthe same as that of the wire in (b).\n...........................................................................................................................................\n...........................................................................................................................................\n..................................................................................................................................... [2]",
+     "marks": 2,
+     "path": "5(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "5(c)(i)",
+       "text": "A larger (for new wire)\nor\nA ∝ d\n2\n(and d larger for new wire)\nor\nR ∝ 1 / d\n2\n(and d larger for new wire)\nso R is less (than that of first wire)",
+       "codes": [
+        "M1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          277.1,
+          784.0,
+          376.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State and explain whether the new wire has a resistance that is greater than, less than or the same as that of the wire in <b>(b)</b>.",
+       "text": "State and explain whether the new wire has a resistance that is greater than, less than or the same as that of the wire in (b)."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        239.1,
+        570.0,
+        379.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 11.0,
+        "height_pt": 139.9
+       }
+      }
+     ],
+     "text": "State and explain whether the new reading on the voltmeter is greater than, less than or\nequal to 4.8 V.\n...........................................................................................................................................\n...........................................................................................................................................\n..................................................................................................................................... [2]\n[Total: 10]",
+     "marks": 2,
+     "path": "5(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "5(c)(ii)",
+       "text": "(heater / total resistance decreases so) current (in circuit) increases (so p.d. across LDR increases)\nor\nheater resistance decreases so it has a smaller share/proportion/fraction of the (total) voltage / e.m.f.\n(so voltmeter) reading is less (than 4.8 V)",
+       "codes": [
+        "M1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          378.2,
+          784.0,
+          450.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State and explain whether the new reading on the voltmeter is greater than, less than or equal to 4.8 V.",
+       "text": "State and explain whether the new reading on the voltmeter is greater than, less than or equal to 4.8 V."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "5(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The heater is replaced by a new wire. The new wire is made of the same metal as the wire in and has the same length but a larger diameter. The resistance of the LDR remains constant.",
+     "text": "The heater is replaced by a new wire. The new wire is made of the same metal as the wire in and has the same length but a larger diameter. The resistance of the LDR remains constant."
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2023,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 3,
+ "paper_code": "9702/23",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student sets up a circuit with a battery, an ammeter, a heater and a light-dependent resistor (LDR) all in series. The battery has negligible internal resistance. A voltmeter is connected across (in parallel with) the heater.",
+   "text": "A student sets up a circuit with a battery, an ammeter, a heater and a light-dependent resistor (LDR) all in series. The battery has negligible internal resistance. A voltmeter is connected across (in parallel with) the heater."
+  }
+ ]
+}

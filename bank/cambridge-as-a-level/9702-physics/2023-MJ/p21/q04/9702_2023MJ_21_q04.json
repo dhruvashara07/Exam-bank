@@ -1,0 +1,389 @@
+{
+ "id": "9702_2023MJ_21_q04",
+ "number": 4,
+ "segments": [
+  {
+   "page": 11,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    279.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 31.1,
+    "height_pt": 222.0
+   }
+  }
+ ],
+ "text": "4\nA beaker in air contains a liquid. The base of the beaker is in contact with the liquid and has\narea A, as shown in Fig. 4.1.\nbeaker\nliquid\nh\nbase area A\nThe liquid has density ρ and fills the beaker to a depth h.",
+ "marks": 8,
+ "figures": [
+  {
+   "caption": "Fig. 4.1",
+   "page": 11,
+   "bbox": [
+    186.5,
+    97.5,
+    409.5,
+    251.0
+   ],
+   "id": "9702_2023MJ_21_q04_fig4-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 4.2",
+   "page": 12,
+   "bbox": [
+    121.5,
+    99.5,
+    473.5,
+    337.5
+   ],
+   "id": "9702_2023MJ_21_q04c_fig4-2",
+   "part": "(c)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 4.3 (not to scale)",
+   "page": 13,
+   "bbox": [
+    153.0,
+    97.5,
+    441.5,
+    266.0
+   ],
+   "id": "9702_2023MJ_21_q04d_fig4-3",
+   "part": "(d)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 11,
+     "bbox": [
+      30.0,
+      281.9,
+      570.0,
+      593.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 208.3,
+      "height_pt": 311.6
+     }
+    }
+   ],
+   "text": "By using the definitions of pressure and density, show that\np = ρ gh\nwhere p is the pressure due to the liquid that is exerted on the base of the beaker and g is the\nacceleration of free fall.\n[3]",
+   "marks": 3,
+   "path": "4(a)",
+   "mark_scheme": [
+    {
+     "label": "4(a)",
+     "text": "ρ = m / V or ρ = m / Ah\np = F / A or p = W / A\nappropriate algebra leading to p = ρgh\ne.g. p = ρAhg / A or ρVg / A or ρVg / (V/h) and (so) p = ρgh",
+     "codes": [
+      "B1",
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        175.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "By using the definitions of pressure and density, show that",
+     "text": "By using the definitions of pressure and density, show that"
+    },
+    {
+     "type": "text",
+     "html": "<i>p</i> = ρ <i>gh</i>",
+     "text": "p = ρ gh"
+    },
+    {
+     "type": "text",
+     "html": "where <i>p</i> is the pressure due to the liquid that is exerted on the base of the beaker and <i>g</i> is the acceleration of free fall.",
+     "text": "where p is the pressure due to the liquid that is exerted on the base of the beaker and g is the acceleration of free fall."
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 208.3
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 11,
+     "bbox": [
+      30.0,
+      596.2,
+      570.0,
+      671.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 75.3
+     }
+    }
+   ],
+   "text": "Suggest why the equation in (a) does not give the total pressure on the base of the beaker.\n...................................................................................................................................................\n............................................................................................................................................. [1]",
+   "marks": 1,
+   "path": "4(b)",
+   "mark_scheme": [
+    {
+     "label": "4(b)",
+     "text": "there is atmospheric / air pressure",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        177.7,
+        784.0,
+        200.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Suggest why the equation in <b>(a)</b> does not give the total pressure on the base of the beaker.",
+     "text": "Suggest why the equation in (a) does not give the total pressure on the base of the beaker."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 12,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      521.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "density =  …… kg m–3 [2]",
+      "working_gap_pt": 140.0,
+      "height_pt": 464.5
+     }
+    }
+   ],
+   "text": "Fig. 4.2 shows the variation of the total pressure inside the liquid with depth x below the\nsurface.\n9.66\n9.65\npressure/104Pa\n9.64\n9.63\n9.62\n9.61\n9.60\n0\n1\n2\n3\n4\n5\n6\n7\n8\nx/cm\nDetermine the density of the liquid.\ndensity =  .............................................. kg m–3 [2]",
+   "marks": 2,
+   "path": "4(c)",
+   "mark_scheme": [
+    {
+     "label": "4(c)",
+     "text": "∆p = ρg∆h\ne.g. (9.66 – 9.60) × 10 / 8.0 × 10\n= ρ × 9.81\n4\n–2\nρ = 760 – 770 kg m\n–3",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        202.1,
+        784.0,
+        276.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Fig. 4.2 shows the variation of the total pressure inside the liquid with depth <i>x</i> below the surface.",
+     "text": "Fig. 4.2 shows the variation of the total pressure inside the liquid with depth x below the surface."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2023MJ_21_q04c_fig4-2",
+     "caption": "Fig. 4.2"
+    },
+    {
+     "type": "text",
+     "html": "Determine the density of the liquid.",
+     "text": "Determine the density of the liquid."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "density =",
+     "unit": "kg m–3"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 13,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      595.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "tension =  …… N [2]",
+      "working_gap_pt": 182.3,
+      "height_pt": 538.0
+     }
+    }
+   ],
+   "text": "A solid cylinder is held stationary by a wire so that the base of the cylinder is level with the\nsurface of the liquid, as shown in Fig. 4.3.\n0.53N\nwire\ncross-sectional area\n3.7 × 10–4m2\ncylinder\n4.0 × 10–2m\nsurface of liquid\nThe cylinder has length 4.0 × 10–2 m and cross‑sectional area 3.7 × 10–4 m2. The tension in\nthe wire is 0.53 N.\nThe cylinder is now lowered and then held stationary by the wire so that the top of the cylinder\nis level with the surface of the liquid.\nCalculate the new tension in the wire.\ntension =  ...................................................... N [2]\n[Total: 8]",
+   "marks": 2,
+   "path": "4(d)",
+   "mark_scheme": [
+    {
+     "label": "4(d)",
+     "text": "F = ρgV\n= 760 × 9.81 × 3.7 × 10\n× 4.0 × 10\n–4\n–2\n(= 0.11 N)\ntension = 0.53 – 0.11\n= 0.42 N\nor\nF = (∆)p × A\n= (9.63 – 9.60) × 10 × 3.7 × 10\n4\n–4\n(= 0.11 N)\ntension = 0.53 – 0.11\n= 0.42 N",
+     "codes": [
+      "C1",
+      "A1",
+      "(C1)",
+      "(A1)"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        278.8,
+        784.0,
+        503.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A solid cylinder is held stationary by a wire so that the base of the cylinder is level with the surface of the liquid, as shown in Fig. 4.3.",
+     "text": "A solid cylinder is held stationary by a wire so that the base of the cylinder is level with the surface of the liquid, as shown in Fig. 4.3."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2023MJ_21_q04d_fig4-3",
+     "caption": "Fig. 4.3 (not to scale)"
+    },
+    {
+     "type": "text",
+     "html": "The cylinder has length 4.0 × 10<sup>–2</sup> m and cross‑sectional area 3.7 × 10<sup>–4</sup> m<sup>2</sup>. The tension in the wire is 0.53 N. The cylinder is now lowered and then held stationary by the wire so that the top of the cylinder is level with the surface of the liquid. Calculate the new tension in the wire.",
+     "text": "The cylinder has length 4.0 × 10–2 m and cross‑sectional area 3.7 × 10–4 m2. The tension in the wire is 0.53 N. The cylinder is now lowered and then held stationary by the wire so that the top of the cylinder is level with the surface of the liquid. Calculate the new tension in the wire."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "tension =",
+     "unit": "N"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "total_marks": 8,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2023,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 1,
+ "paper_code": "9702/21",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A beaker in air contains a liquid. The base of the beaker is in contact with the liquid and has area <i>A</i>, as shown in Fig. 4.1.",
+   "text": "A beaker in air contains a liquid. The base of the beaker is in contact with the liquid and has area A, as shown in Fig. 4.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2023MJ_21_q04_fig4-1",
+   "caption": "Fig. 4.1"
+  },
+  {
+   "type": "text",
+   "html": "The liquid has density ρ and fills the beaker to a depth <i>h</i>.",
+   "text": "The liquid has density ρ and fills the beaker to a depth h."
+  }
+ ]
+}

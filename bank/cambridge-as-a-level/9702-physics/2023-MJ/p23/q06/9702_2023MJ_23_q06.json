@@ -1,0 +1,310 @@
+{
+ "id": "9702_2023MJ_23_q06",
+ "number": 6,
+ "segments": [],
+ "text": "",
+ "marks": 5,
+ "figures": [
+  {
+   "caption": "Fig. 6.1 (not to scale)",
+   "page": 16,
+   "bbox": [
+    183.5,
+    177.5,
+    407.5,
+    347.0
+   ],
+   "id": "9702_2023MJ_23_q06b_fig6-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 6.2",
+   "page": 16,
+   "bbox": [
+    177.5,
+    397.5,
+    413.0,
+    610.0
+   ],
+   "id": "9702_2023MJ_23_q06b_fig6-2",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      132.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 75.0
+     }
+    }
+   ],
+   "text": "6\n(a) Define the Young modulus.\n...................................................................................................................................................\n............................................................................................................................................. [1]",
+   "marks": 1,
+   "path": "6(a)",
+   "mark_scheme": [
+    {
+     "label": "6(a)",
+     "text": "(Young modulus =) stress / strain",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        98.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> Define the Young modulus.",
+     "text": "Define the Young modulus."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      135.0,
+      570.0,
+      635.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 48.5,
+      "height_pt": 500.5
+     }
+    }
+   ],
+   "text": "A uniform wire is suspended from a fixed support. Masses are added to the other end of the\nwire, as shown in Fig. 6.1.\nfixed support\nwire\nmasses\nThe variation of the length l of the wire with the force F applied to the wire by the masses is\nshown in Fig. 6.2.\n2.003\nl/m\n2.002\n2.001\n2.000\n1.999\n1.998\n0\n10\n20\n30\nF/N\nThe cross-sectional area of the wire is 0.95 mm2.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        30.0,
+        640.8,
+        570.0,
+        716.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "unstretched length =  …… m [1]",
+        "working_gap_pt": 36.4,
+        "height_pt": 75.2
+       }
+      }
+     ],
+     "text": "Determine the unstretched length of the wire.\nunstretched length =  ..................................................... m [1]",
+     "marks": 1,
+     "path": "6(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(i)",
+       "text": "unstretched length = 1.9980 m",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          101.0,
+          784.0,
+          123.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the unstretched length of the wire.",
+       "text": "Determine the unstretched length of the wire."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "unstretched length =",
+       "unit": "m"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        57.0,
+        570.0,
+        340.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 2,
+        "answer_line": "stress =  …… Pa",
+        "working_gap_pt": 76.0,
+        "height_pt": 283.0
+       }
+      }
+     ],
+     "text": "For an applied force F of 30 N, determine:\n●\nthe stress in the wire\nstress =  ......................................................... Pa\n●\nthe strain of the wire.\nstrain =  ...............................................................\n[3]\n[Total: 5]",
+     "marks": 3,
+     "path": "6(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(ii)",
+       "text": "stress = F / A\n= 30 / 9.5 × 10\n–7\n= 3.2 × 10 Pa\n7\nstrain = 0.0050 / 1.9980\n= 2.5 × 10\n–3",
+       "codes": [
+        "C1",
+        "A1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          125.4,
+          784.0,
+          249.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "For an applied force <i>F</i> of 30 N, determine: ● the stress in the wire",
+       "text": "For an applied force F of 30 N, determine: ● the stress in the wire"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "stress =",
+       "unit": "Pa"
+      },
+      {
+       "type": "text",
+       "html": "● the strain of the wire.",
+       "text": "● the strain of the wire."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "strain ="
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "6(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A uniform wire is suspended from a fixed support. Masses are added to the other end of the wire, as shown in Fig. 6.1.",
+     "text": "A uniform wire is suspended from a fixed support. Masses are added to the other end of the wire, as shown in Fig. 6.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2023MJ_23_q06b_fig6-1",
+     "caption": "Fig. 6.1 (not to scale)"
+    },
+    {
+     "type": "text",
+     "html": "The variation of the length <i>l</i> of the wire with the force <i>F</i> applied to the wire by the masses is shown in Fig. 6.2.",
+     "text": "The variation of the length l of the wire with the force F applied to the wire by the masses is shown in Fig. 6.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2023MJ_23_q06b_fig6-2",
+     "caption": "Fig. 6.2"
+    },
+    {
+     "type": "text",
+     "html": "The cross-sectional area of the wire is 0.95 mm<sup>2</sup>.",
+     "text": "The cross-sectional area of the wire is 0.95 mm2."
+    }
+   ]
+  }
+ ],
+ "total_marks": 5,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2023,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 3,
+ "paper_code": "9702/23",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

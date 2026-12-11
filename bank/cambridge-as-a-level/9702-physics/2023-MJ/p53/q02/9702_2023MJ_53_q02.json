@@ -1,0 +1,739 @@
+{
+ "id": "9702_2023MJ_53_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    554.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 82.0,
+    "height_pt": 497.5
+   }
+  }
+ ],
+ "text": "2\nA student investigates the discharge of capacitors in the circuit shown in Fig. 2.1.\nCP\nCQ\nV\nR\nThe capacitors have capacitances CP and CQ.\nThe student closes the switch to charge the capacitors and then records the maximum reading V0\non the voltmeter.\nThe switch is opened and a stop‑watch is started. The capacitors discharge through the resistor\nand the reading on the voltmeter decreases. When the reading on the voltmeter is V the time t is\nrecorded. The discharge of the capacitors is repeated and the mean time T is calculated.\nThe experiment is repeated for different values of CP and CQ.\nFor each combination of CP and CQ, the combined capacitance C is calculated.\nIt is suggested that C and T are related by the equation\nln \nV0 = – T\nV\nCR\nwhere R is the resistance of the resistor.",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 5,
+   "bbox": [
+    231.0,
+    84.5,
+    364.0,
+    308.0
+   ],
+   "id": "9702_2023MJ_53_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Table 2.1",
+   "page": 6,
+   "bbox": [
+    63.5,
+    87.5,
+    532.0,
+    442.0
+   ],
+   "id": "9702_2023MJ_53_q02b_table2-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2023MJ_53_q02ciii_grid1",
+   "caption": null,
+   "page": 7,
+   "bbox": [
+    70.1,
+    60.6,
+    525.2,
+    729.6
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      560.1,
+      570.0,
+      754.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "gradient =  …… [1]",
+      "working_gap_pt": 130.3,
+      "height_pt": 194.4
+     }
+    }
+   ],
+   "text": "A graph is plotted of T on the y‑axis against C on the x‑axis.\nDetermine an expression for the gradient.\ngradient =  ......................................................... [1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "V \ngradient = −Rln\n\n\nV\n 0 ",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        122.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A graph is plotted of <i>T</i> on the <i>y</i>‑axis against <i>C</i> on the <i>x</i>‑axis. Determine an expression for the gradient.",
+     "text": "A graph is plotted of T on the y‑axis against C on the x‑axis. Determine an expression for the gradient."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "gradient ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      481.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 26.3,
+      "height_pt": 424.5
+     }
+    }
+   ],
+   "text": "Values of CP , CQ and t are given in Table 2.1.\nCP / 10– 4 F\nCQ / 10– 4 F\nC / 10– 4 F\nt / s\nt / s\nT / s\n2.2\n1.5\n12.9\n14.5\n2.2\n3.3\n21.1\n19.7\n2.2\n5.6\n23.7\n24.9\n3.3\n1.5\n15.3\n16.9\n5.6\n1.5\n19.0\n17.6\n5.6\n3.3\n30.9\n32.1\nThe relationship between C, CP and CQ is\nCPCQ\nC =\n.\nCP+CQ\nCalculate and record values of C / 10– 4 F and T / s in Table 2.1.\nInclude the absolute uncertainties in T.\n[2]",
+   "marks": 2,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "C / 10 F\nT / s\n–4\n0.89 or 0.892\n13.7 ± 0.8\n1.3 or 1.32\n20.4 ± 0.7\n1.6 or 1.58\n24.3 ± 0.6\n16.1 ± 0.8\n1.0 or 1.03\n1.2 or 1.18\n18.3 ± 0.7\n2.1 or 2.08\n31.5 ± 0.6\nValues of C and T correct as shown above.\nAbsolute uncertainties in T correct as shown above.",
+     "codes": [
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        58.0,
+        125.1,
+        784.0,
+        362.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Values of <i>C</i><sub>P </sub>, <i>C</i><sub>Q</sub> and <i>t</i> are given in Table 2.1.",
+     "text": "Values of CP , CQ and t are given in Table 2.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2023MJ_53_q02b_table2-1",
+     "caption": "Table 2.1"
+    },
+    {
+     "type": "text",
+     "html": "Calculate and record values of <i>C</i> / 10<sup>– 4</sup> F and <i>T</i> / s in Table 2.1. Include the absolute uncertainties in <i>T</i>.",
+     "text": "Calculate and record values of C / 10– 4 F and T / s in Table 2.1. Include the absolute uncertainties in T."
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        484.3,
+        570.0,
+        520.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 3.2,
+        "height_pt": 36.2
+       }
+      }
+     ],
+     "text": "Plot a graph of T / s against C / 10– 4 F.\nInclude error bars for T.\n[2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "Six points from (b) plotted correctly.\nMust be within half a small square. Diameter of points must be less than half a small square.\nError bars in T plotted correctly.\nAll error bars to be plotted. Total length of bar must be accurate to less than half a small square and symmetrical.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          364.4,
+          784.0,
+          436.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of <i>T</i> / s against <i>C</i> / 10<sup>– 4</sup> F.",
+       "text": "Plot a graph of T / s against C / 10– 4 F."
+      },
+      {
+       "type": "text",
+       "html": "Include error bars for <i>T</i>.",
+       "text": "Include error bars for T."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        523.3,
+        570.0,
+        559.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 36.2
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label\nboth lines.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "Straight line of best fit drawn.\nDo not accept line from top point to bottom point.\nPoints must be balanced.\nLine must pass between (1.42, 22.0) and (1.45, 22.0) and between (1.95, 30.0) and (2.00, 30.0)\nWorst acceptable line drawn (steepest or shallowest possible line that passes through all the error bars).\nAll error bars must be plotted.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          76.5,
+          784.0,
+          173.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label both lines.",
+       "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label both lines."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        562.3,
+        570.0,
+        741.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient =  …… [2]",
+        "working_gap_pt": 128.0,
+        "height_pt": 179.2
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        62.0,
+        570.0,
+        729.5
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 41.7,
+        "height_pt": 667.5
+       }
+      }
+     ],
+     "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your\nanswer.\ngradient =  ......................................................... [2]\n34\n32\nT/s\n30\n28\n26\n24\n22\n20\n18\n16\n14\n12\n0.8\n1.0\n1.2\n1.4\n1.6\n1.8\n2.0\n2.2\nC/10–4F",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iii)",
+       "text": "Gradient determined with clear substitution of data points into Δy / Δx.\nDistance between data points must be greater than half the length of the drawn line.\nGradient of worst acceptable line determined with clear substitution of data points into Δy / Δx.\nuncertainty = (gradient of line of best fit – gradient of worst acceptable line)\nor\nuncertainty = ½ (steepest worst line gradient – shallowest worst line gradient)",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          176.1,
+          784.0,
+          287.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "figure",
+       "id": "9702_2023MJ_53_q02ciii_grid1",
+       "caption": null
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 41.7
+      }
+     ]
+    }
+   ],
+   "path": "2(c)"
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      225.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "V0 =  …… [1]",
+      "working_gap_pt": 47.4,
+      "height_pt": 168.5
+     }
+    }
+   ],
+   "text": "The values of V0 and V are:\nV0 = (4.8 ± 0.1) V\nV = (2.4 ± 0.1) V.\nCalculate ln \nV0. Include the absolute uncertainty in ln \nV\nV0.\nV\nln \nV0 =  ......................................................... [1]\nV",
+   "marks": 1,
+   "path": "2(d)",
+   "mark_scheme": [
+    {
+     "label": "2(d)",
+     "text": "– 0.69 or – 0.693 and ± 0.06",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        289.8,
+        784.0,
+        313.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The values of <i>V</i><sub>0</sub> and <i>V</i> are: <i>V</i><sub>0</sub> = (4.8 ± 0.1) V <i>V</i> = (2.4 ± 0.1) V. Calculate ln \\(\\frac{V}{V}\\) . Include the absolute uncertainty in ln \\(\\frac{V}{V}\\) .",
+     "text": "The values of V0 and V are: V0 = (4.8 ± 0.1) V V = (2.4 ± 0.1) V. Calculate ln (V)/(V) . Include the absolute uncertainty in ln (V)/(V) ."
+    },
+    {
+     "type": "text",
+     "html": "<sub>0</sub>",
+     "text": "0"
+    },
+    {
+     "type": "text",
+     "html": "<sub>0</sub>",
+     "text": "0"
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "ln (V)/(V) ="
+    },
+    {
+     "type": "text",
+     "html": "<sub>0</sub>",
+     "text": "0"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "e",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        225.5,
+        570.0,
+        391.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "R =  …… [2]",
+        "working_gap_pt": 115.0,
+        "height_pt": 166.0
+       }
+      }
+     ],
+     "text": "Using your answers to (a), (c)(iii) and (d), determine the value of R. Include an\nappropriate unit.\nR =  ......................................................... [2]",
+     "marks": 2,
+     "path": "2(e)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(e)(i)",
+       "text": "R determined using gradient and R given to 2 or 3 significant figures.\ngradient\n(c)(iii)\nR = −\n=\nV \n(d)\nln\n\n\nV\n 0 \nR correctly determined using gradient and SI unit with correct power of ten for R (e.g. Ω).",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          315.2,
+          784.0,
+          424.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Using your answers to <b>(a)</b>, <b>(c)(iii)</b> and <b>(d)</b>, determine the value of <i>R</i>. Include an",
+       "text": "Using your answers to (a), (c)(iii) and (d), determine the value of R. Include an"
+      },
+      {
+       "type": "text",
+       "html": "appropriate unit.",
+       "text": "appropriate unit."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "R ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        393.5,
+        570.0,
+        533.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "percentage uncertainty in R =  ……% [1]",
+        "working_gap_pt": 101.4,
+        "height_pt": 140.0
+       }
+      }
+     ],
+     "text": "Determine the percentage uncertainty in R.\npercentage uncertainty in R =  ......................................................% [1]",
+     "marks": 1,
+     "path": "2(e)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(e)(ii)",
+       "text": "Percentage uncertainty in R with method shown.\n\n\n\n\nV \nΔ ln\n\n\n\n\n\n\nV\nΔgradient\n\n 0 \n\n\npercentage uncertainty =\n+\n×100\n\n\nV \ngradient\n\n\nln\n\n\n\n\nV\n 0 \n\n\nor\nCorrect substitution for max/min methods.",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          58.0,
+          76.5,
+          784.0,
+          222.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the percentage uncertainty in <i>R</i>.",
+       "text": "Determine the percentage uncertainty in R."
+      },
+      {
+       "type": "text",
+       "html": "percentage uncertainty in <i>R</i> = ……%",
+       "text": "percentage uncertainty in R = ……%"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "2(e)"
+  },
+  {
+   "label": "f",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      535.5,
+      570.0,
+      755.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "C =  …… F [2]",
+      "working_gap_pt": 143.3,
+      "height_pt": 219.5
+     }
+    }
+   ],
+   "text": "The experiment is repeated. Determine the value of C that gives a value of T of 60.0 s. Include\nthe absolute uncertainty in your answer.\nC =  ...................................................... F [2]\n[Total: 15]",
+   "marks": 2,
+   "path": "2(f)",
+   "mark_scheme": [
+    {
+     "label": "2(f)",
+     "text": "C determined to a minimum of 2 significant figures from (c)(iii) or (d) and (e)(i) with correct substitution.\nT\n60.0\nC =\n=\ngradient\ngradient\nor\n−T\n−60.0\nC =\n=\n(e)(i)×(d)\nV \n−Rln\n\n\nV\n 0 \nAbsolute uncertainty in C determined with correct method used:\nUsing gradient to determine C:\n Δgradient\nΔC =\n×C\n\n\ngradient\n\n\nAllow using R to determine C:\n\n\n\nV \n\nΔ ln\n\n\n\n\n\n\nV\n\n(e)(ii)\n\n 0 \n\nΔC =\n+\n×C\n\n\nV \n100\n\n\nln\n\n\n\n\nV\n 0 \n\n",
+     "codes": [
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        436.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The experiment is repeated. Determine the value of <i>C</i> that gives a value of <i>T</i> of 60.0 s. Include the absolute uncertainty in your answer.",
+     "text": "The experiment is repeated. Determine the value of C that gives a value of T of 60.0 s. Include the absolute uncertainty in your answer."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "C =",
+     "unit": "F"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "total_marks": 15,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2023,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 5,
+ "variant": 3,
+ "paper_code": "9702/53",
+ "paper_type": "planning_analysis_evaluation",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student investigates the discharge of capacitors in the circuit shown in Fig. 2.1.",
+   "text": "A student investigates the discharge of capacitors in the circuit shown in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2023MJ_53_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "The capacitors have capacitances <i>C</i><sub>P</sub> and <i>C</i><sub>Q</sub>. The student closes the switch to charge the capacitors and then records the maximum reading <i>V</i><sub>0</sub> on the voltmeter. The switch is opened and a stop‑watch is started. The capacitors discharge through the resistor and the reading on the voltmeter decreases. When the reading on the voltmeter is <i>V</i> the time <i>t</i> is recorded. The discharge of the capacitors is repeated and the mean time <i>T</i> is calculated. The experiment is repeated for different values of <i>C</i><sub>P</sub> and <i>C</i><sub>Q</sub>. For each combination of <i>C</i><sub>P</sub> and <i>C</i><sub>Q</sub>, the combined capacitance <i>C</i> is calculated. It is suggested that <i>C</i> and <i>T</i> are related by the equation",
+   "text": "The capacitors have capacitances CP and CQ. The student closes the switch to charge the capacitors and then records the maximum reading V0 on the voltmeter. The switch is opened and a stop‑watch is started. The capacitors discharge through the resistor and the reading on the voltmeter decreases. When the reading on the voltmeter is V the time t is recorded. The discharge of the capacitors is repeated and the mean time T is calculated. The experiment is repeated for different values of CP and CQ. For each combination of CP and CQ, the combined capacitance C is calculated. It is suggested that C and T are related by the equation"
+  },
+  {
+   "type": "text",
+   "html": "ln \\(\\frac{V}{V}\\) = – \\(\\frac{T}{\\text{CR}}\\) <sub>0</sub>",
+   "text": "ln (V)/(V) = – (T)/(CR) 0"
+  },
+  {
+   "type": "text",
+   "html": "where <i>R</i> is the resistance of the resistor.",
+   "text": "where R is the resistance of the resistor."
+  }
+ ]
+}

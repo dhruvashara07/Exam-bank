@@ -1,0 +1,336 @@
+{
+ "id": "9702_2023MJ_42_q06",
+ "number": 6,
+ "segments": [
+  {
+   "page": 14,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    412.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 57.7,
+    "height_pt": 355.5
+   }
+  }
+ ],
+ "text": "6\nA heavy aluminium disc has a radius of 0.36 m. The disc rotates with the wheels of a vehicle and\nforms part of an electromagnetic braking system on the vehicle.\nIn order to activate the braking system, a uniform magnetic field of flux density 0.17 T is switched\non. This magnetic field is perpendicular to the plane of rotation of the disc, as shown in Fig. 6.1.\naluminium disc,\nradius 0.36m\nrim\nrotation of disc\naxle\nmagnetic field,\nflux density 0.17T",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 6.1",
+   "page": 14,
+   "bbox": [
+    91.0,
+    150.0,
+    503.0,
+    410.5
+   ],
+   "id": "9702_2023MJ_42_q06_fig6-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        30.0,
+        415.2,
+        570.0,
+        516.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 11.0,
+        "height_pt": 101.3
+       }
+      }
+     ],
+     "text": "Define magnetic flux.\n...........................................................................................................................................\n...........................................................................................................................................\n..................................................................................................................................... [2]",
+     "marks": 2,
+     "path": "6(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "6(a)(i)",
+       "text": "product of (magnetic) flux density and area\narea perpendicular to the (magnetic) field",
+       "codes": [
+        "M1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          58.0,
+          76.5,
+          784.0,
+          123.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Define magnetic flux.",
+       "text": "Define magnetic flux."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        30.0,
+        519.2,
+        570.0,
+        685.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "magnetic flux = …… unit …… [2]",
+        "working_gap_pt": 127.4,
+        "height_pt": 166.3
+       }
+      }
+     ],
+     "text": "Calculate the magnetic flux through the disc. Give a unit with your answer.\nmagnetic flux = ............................................... unit ................... [2]",
+     "marks": 2,
+     "path": "6(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "6(a)(ii)",
+       "text": "flux = B × πr\n2\n= 0.17 × π × 0.36\n2\n= 6.9 × 10 Wb\n–2",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          58.0,
+          125.4,
+          784.0,
+          200.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the magnetic flux through the disc. Give a unit with your answer.",
+       "text": "Calculate the magnetic flux through the disc. Give a unit with your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "magnetic flux ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "6(a)"
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 15,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      277.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "e.m.f. =  …… V [3]",
+      "working_gap_pt": 143.3,
+      "height_pt": 220.5
+     }
+    }
+   ],
+   "text": "The disc is rotating at a rate of 25 revolutions per second.\nCalculate the magnitude of the electromotive force (e.m.f.) induced between the axle and the\nrim of the disc.\ne.m.f. =  ...................................................... V [3]",
+   "marks": 3,
+   "path": "6(b)",
+   "mark_scheme": [
+    {
+     "label": "6(b)",
+     "text": "time for one revolution = 1 / 25 s\ne.m.f. = rate of cutting flux or ΔΦ / Δt\n= 0.069 × 25\n= 1.7 V",
+     "codes": [
+      "C1",
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        58.0,
+        202.1,
+        784.0,
+        300.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The disc is rotating at a rate of 25 revolutions per second. Calculate the magnitude of the electromotive force (e.m.f.) induced between the axle and the rim of the disc.",
+     "text": "The disc is rotating at a rate of 25 revolutions per second. Calculate the magnitude of the electromotive force (e.m.f.) induced between the axle and the rim of the disc."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "e.m.f. =",
+     "unit": "V"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 15,
+     "bbox": [
+      30.0,
+      280.4,
+      570.0,
+      511.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 5,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 231.1
+     }
+    }
+   ],
+   "text": "The axle and the rim are connected into an external circuit that enables the energy of the\nrotation of the disc to be stored for future use. The direction of rotation is shown in Fig. 6.1.\nUse Lenz’s law of electromagnetic induction to determine whether the current in the disc is\nfrom the rim to the axle or from the axle to the rim. Explain your reasoning.\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [3]\n[Total: 10]",
+   "marks": 3,
+   "path": "6(c)",
+   "mark_scheme": [
+    {
+     "label": "6(c)",
+     "text": "current (in disc) is perpendicular to magnetic field\nor\ncurrent causes force to act on disc\nforce opposes rotation of disc\nleft-hand rule indicates current is from rim to axle",
+     "codes": [
+      "B1",
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        58.0,
+        302.4,
+        784.0,
+        398.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The axle and the rim are connected into an external circuit that enables the energy of the rotation of the disc to be stored for future use. The direction of rotation is shown in Fig. 6.1. Use Lenz’s law of electromagnetic induction to determine whether the current in the disc is from the rim to the axle or from the axle to the rim. Explain your reasoning.",
+     "text": "The axle and the rim are connected into an external circuit that enables the energy of the rotation of the disc to be stored for future use. The direction of rotation is shown in Fig. 6.1. Use Lenz’s law of electromagnetic induction to determine whether the current in the disc is from the rim to the axle or from the axle to the rim. Explain your reasoning."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 5
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2023,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A heavy aluminium disc has a radius of 0.36 m. The disc rotates with the wheels of a vehicle and forms part of an electromagnetic braking system on the vehicle. In order to activate the braking system, a uniform magnetic field of flux density 0.17 T is switched on. This magnetic field is perpendicular to the plane of rotation of the disc, as shown in Fig. 6.1.",
+   "text": "A heavy aluminium disc has a radius of 0.36 m. The disc rotates with the wheels of a vehicle and forms part of an electromagnetic braking system on the vehicle. In order to activate the braking system, a uniform magnetic field of flux density 0.17 T is switched on. This magnetic field is perpendicular to the plane of rotation of the disc, as shown in Fig. 6.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2023MJ_42_q06_fig6-1",
+   "caption": "Fig. 6.1"
+  }
+ ]
+}

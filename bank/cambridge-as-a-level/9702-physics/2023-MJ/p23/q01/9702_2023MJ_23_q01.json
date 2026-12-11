@@ -1,0 +1,305 @@
+{
+ "id": "9702_2023MJ_23_q01",
+ "number": 1,
+ "segments": [
+  {
+   "page": 4,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    348.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 41.1,
+    "height_pt": 291.5
+   }
+  }
+ ],
+ "text": "1\nA well has a depth of 36 m from ground level to the surface of the water in the well, as shown in\nFig. 1.1.\nground\n36m\nwell\nsurface of water\nA student wishes to find the depth of the well. The student plans to drop a stone down the well\nand record the time taken from releasing the stone to hearing the splash made by the stone as it\nenters the water.",
+ "marks": 7,
+ "figures": [
+  {
+   "caption": "Fig. 1.1 (not to scale)",
+   "page": 4,
+   "bbox": [
+    149.0,
+    100.0,
+    435.5,
+    284.0
+   ],
+   "id": "9702_2023MJ_23_q01_fig1-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Table 1.1",
+   "page": 5,
+   "bbox": [
+    128.0,
+    321.5,
+    467.5,
+    398.5
+   ],
+   "id": "9702_2023MJ_23_q01c_table1-1",
+   "part": "(c)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      353.7,
+      570.0,
+      585.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "time =  …… s [2]",
+      "working_gap_pt": 167.0,
+      "height_pt": 231.3
+     }
+    }
+   ],
+   "text": "Assume that air resistance is negligible and that the stone is released from rest.\nCalculate the time taken for the stone to fall from ground level to the surface of the water.\ntime =  ...................................................... s [2]",
+   "marks": 2,
+   "path": "1(a)",
+   "mark_scheme": [
+    {
+     "label": "1(a)",
+     "text": "t\n= √(2s / g)\n= √[(2 × 36) / 9.81]\n= 2.7 s",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        149.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Assume that air resistance is negligible and that the stone is released from rest. Calculate the time taken for the stone to fall from ground level to the surface of the water.",
+     "text": "Assume that air resistance is negligible and that the stone is released from rest. Calculate the time taken for the stone to fall from ground level to the surface of the water."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "time =",
+     "unit": "s"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      275.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 6,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 218.0
+     }
+    }
+   ],
+   "text": "The time recorded by the student using a stop-watch is not equal to the time in (a).\nSuggest three possible reasons, other than the effect of air resistance, for this difference.\n1  ................................................................................................................................................\n...................................................................................................................................................\n2  ................................................................................................................................................\n...................................................................................................................................................\n3  ................................................................................................................................................\n...................................................................................................................................................\n[3]",
+   "marks": 3,
+   "path": "1(b)",
+   "mark_scheme": [
+    {
+     "label": "1(b)",
+     "text": "\nreaction time between hearing the splash and stopping the stop-watch\n\nthe sound (of the splash) takes time to reach the student or the stone hits the water at a different time to the sound\nbeing heard or the sound (of the splash) has to travel to the student\n\nthe student might not let go of the stone from ground level\n\nthe student might not let go of the stone and start the stop-watch at the same time\n\nstop-watch may not be properly calibrated / has a zero error\n\n−2\n(local value of) g is not (exactly) 9.81 (m s )\n\nstone given initial velocity / initial velocity not zero\n\nstone does not fall (exactly) vertically / in a straight line\nAny three points, 1 mark each",
+     "codes": [
+      "B3"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        58.0,
+        151.6,
+        784.0,
+        396.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The time recorded by the student using a stop-watch is not equal to the time in <b>(a)</b>. Suggest <b>three</b> possible reasons, other than the effect of air resistance, for this difference.",
+     "text": "The time recorded by the student using a stop-watch is not equal to the time in (a). Suggest three possible reasons, other than the effect of air resistance, for this difference."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "1"
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "2"
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "3"
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      278.1,
+      570.0,
+      568.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 16.2,
+      "height_pt": 289.9
+     }
+    }
+   ],
+   "text": "The student repeats the experiment three times and uses the results to calculate the depth of\nthe well. The values are shown in Table 1.1.\n1st experiment\n2nd experiment\n3rd experiment\ndepth/m\n54.4\n53.9\n54.1\nThe true depth of the well is 36.0 m. Explain why these results may be described as precise\nbut not accurate.\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [2]\n[Total: 7]",
+   "marks": 2,
+   "path": "1(c)",
+   "mark_scheme": [
+    {
+     "label": "1(c)",
+     "text": "precise: results are close together / have little scatter\nnot accurate: the values are not close to / 50% different / (very) different from the true value",
+     "codes": [
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        58.0,
+        398.3,
+        784.0,
+        445.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The student repeats the experiment three times and uses the results to calculate the depth of the well. The values are shown in Table 1.1.",
+     "text": "The student repeats the experiment three times and uses the results to calculate the depth of the well. The values are shown in Table 1.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2023MJ_23_q01c_table1-1",
+     "caption": "Table 1.1"
+    },
+    {
+     "type": "text",
+     "html": "The true depth of the well is 36.0 m. Explain why these results may be described as precise but not accurate.",
+     "text": "The true depth of the well is 36.0 m. Explain why these results may be described as precise but not accurate."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 4
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "total_marks": 7,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2023,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 3,
+ "paper_code": "9702/23",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A well has a depth of 36 m from ground level to the surface of the water in the well, as shown in Fig. 1.1.",
+   "text": "A well has a depth of 36 m from ground level to the surface of the water in the well, as shown in Fig. 1.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2023MJ_23_q01_fig1-1",
+   "caption": "Fig. 1.1 (not to scale)"
+  },
+  {
+   "type": "text",
+   "html": "A student wishes to find the depth of the well. The student plans to drop a stone down the well and record the time taken from releasing the stone to hearing the splash made by the stone as it enters the water.",
+   "text": "A student wishes to find the depth of the well. The student plans to drop a stone down the well and record the time taken from releasing the stone to hearing the splash made by the stone as it enters the water."
+  }
+ ]
+}

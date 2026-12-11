@@ -1,0 +1,739 @@
+{
+ "id": "9702_2023MJ_52_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    493.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 41.8,
+    "height_pt": 436.5
+   }
+  }
+ ],
+ "text": "2\nA student investigates how the volume of a gas varies with its temperature. Air is trapped in a\ntransparent cylinder of diameter d with a movable piston as shown in Fig. 2.1.\nd\ncylinder\nmovable piston\ntrapped air\nh\nThe distance between the base of the cylinder and the bottom of the piston is h.\nThe trapped air is heated by placing the cylinder in water of temperature θ. The increase in\ntemperature of the trapped air causes the piston to move. When the piston stops moving, the\nvalue of h is measured.\nFor each value of h, the volume V of the trapped air is calculated.\nThe experiment is repeated for different values of θ.\nIt is suggested that V and θ are related by the equation\npV = Yk (θ + Z )\nwhere k is the Boltzmann constant, p is the atmospheric pressure, and Y and Z are constants.",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 5,
+   "bbox": [
+    194.0,
+    103.0,
+    396.5,
+    283.5
+   ],
+   "id": "9702_2023MJ_52_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Table 2.1",
+   "page": 6,
+   "bbox": [
+    92.0,
+    87.5,
+    470.0,
+    438.0
+   ],
+   "id": "9702_2023MJ_52_q02b_table2-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2023MJ_52_q02ciii_grid1",
+   "caption": null,
+   "page": 7,
+   "bbox": [
+    52.9,
+    64.8,
+    532.8,
+    731.5
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      496.6,
+      570.0,
+      727.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "gradient =  ……",
+      "working_gap_pt": 128.0,
+      "height_pt": 230.9
+     }
+    }
+   ],
+   "text": "A graph is plotted of V on the y-axis against θ on the x-axis.\nDetermine expressions for the gradient and y-intercept.\ngradient =  ...............................................................\ny-intercept =  ...............................................................\n[1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "Yk\ngradient =\np\nYkZ\ny-intercept =\np",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        147.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A graph is plotted of <i>V</i> on the <i>y</i>-axis against θ on the <i>x</i>-axis. Determine expressions for the gradient and <i>y</i>-intercept.",
+     "text": "A graph is plotted of V on the y-axis against θ on the x-axis. Determine expressions for the gradient and y-intercept."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "gradient ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "y-intercept ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      521.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 27.5,
+      "height_pt": 464.0
+     }
+    }
+   ],
+   "text": "Values of θ and h are given in Table 2.1.\nV / 10–5 m3\nθ  / °C\nh / mm\n23\n62.4 ± 0.1\n35\n65.2 ± 0.1\n48\n68.1 ± 0.1\n62\n70.9 ± 0.1\n73\n73.3 ± 0.1\n88\n76.1 ± 0.1\nThe value of d is (27.9 ± 0.1) mm.\nThe volume V is calculated using the relationship\nV = πd2h\n.\n4\nCalculate and record values of V / 10–5 m3 in Table 2.1.\nInclude the absolute uncertainties in V.\n[2]",
+   "marks": 2,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "–5\nV / 10\nm\nabsolute uncertainty\n3\n3.81 or 3.815\n± 0.03\n3.99 or 3.986\n± 0.03\n± 0.04\n4.16 or 4.163\n± 0.04\n4.33 or 4.335\n4.48 or 4.481\n± 0.04\n4.65 or 4.652\n± 0.04\nValues of V correct as shown above.\nAbsolute uncertainties in V correct as shown above.",
+     "codes": [
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        58.0,
+        151.4,
+        784.0,
+        387.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Values of θ and <i>h</i> are given in Table 2.1.",
+     "text": "Values of θ and h are given in Table 2.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2023MJ_52_q02b_table2-1",
+     "caption": "Table 2.1"
+    },
+    {
+     "type": "text",
+     "html": "The volume <i>V</i> is calculated using the relationship",
+     "text": "The volume V is calculated using the relationship"
+    },
+    {
+     "type": "text",
+     "html": "<i>V</i> = \\(\\frac{πd^{2}h}{4}\\).",
+     "text": "V = (πd2h)/(4)."
+    },
+    {
+     "type": "text",
+     "html": "Calculate and record values of <i>V</i> / 10<sup>–5</sup> m<sup>3</sup> in Table 2.1. Include the absolute uncertainties in <i>V</i>.",
+     "text": "Calculate and record values of V / 10–5 m3 in Table 2.1. Include the absolute uncertainties in V."
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        524.0,
+        570.0,
+        547.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 3.2,
+        "height_pt": 23.0
+       }
+      }
+     ],
+     "text": "Plot a graph of V / 10–5 m3 against θ  / °C. Include error bars for V.\n[2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "Six points from (b) plotted correctly.\nMust be within half a small square. Diameter of points must be less than half a small square.\nError bars in V plotted correctly.\nAll error bars to be plotted. Total length of bar must be accurate to less than half a small square and symmetrical.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          389.5,
+          784.0,
+          461.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of <i>V</i> / 10<sup>–5</sup> m<sup>3</sup> against θ / °C. Include error bars for <i>V</i>.",
+       "text": "Plot a graph of V / 10–5 m3 against θ / °C. Include error bars for V."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        550.0,
+        570.0,
+        586.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 36.0
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label\nboth lines.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "Straight line of best fit drawn.\nDo not accept line from top point to bottom point.\nPoints must be balanced.\nLine must pass between (27.5, 3.90) and (29.5, 3.90) and between (82.0, 4.60) and (84.0, 4.60).\nWorst acceptable line drawn (steepest or shallowest possible line that passes through all the error bars).\nAll error bars must be plotted.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          76.5,
+          784.0,
+          173.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label both lines.",
+       "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label both lines."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        589.0,
+        570.0,
+        768.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient =  …… [2]",
+        "working_gap_pt": 128.0,
+        "height_pt": 179.0
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        66.0,
+        570.0,
+        731.5
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 42.1,
+        "height_pt": 665.5
+       }
+      }
+     ],
+     "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your\nanswer.\ngradient =  ......................................................... [2]\n4.8\n4.7\nV/10–5m3\n4.6\n4.5\n4.4\n4.3\n4.2\n4.1\n4.0\n3.9\n3.8\n3.7\n20\n30\n40\n50\n60\n70\n80\n90\n/°C\nθ",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iii)",
+       "text": "Gradient determined with clear substitution of data points into Δy / Δx.\nDistance between data points must be greater than half the length of the drawn line.\nGradient of worst acceptable line determined with clear substitution of data points into Δy / Δx.\nuncertainty = (gradient of line of best fit – gradient of worst acceptable line)\nor\nuncertainty = ½ (steepest worst line gradient – shallowest worst line gradient)",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          176.1,
+          784.0,
+          287.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "figure",
+       "id": "9702_2023MJ_52_q02ciii_grid1",
+       "caption": null
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 42.1
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        57.0,
+        570.0,
+        197.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "y-intercept =  …… [2]",
+        "working_gap_pt": 89.0,
+        "height_pt": 140.0
+       }
+      }
+     ],
+     "text": "Determine the y-intercept of the line of best fit. Include the absolute uncertainty in your\nanswer.\ny-intercept =  ......................................................... [2]",
+     "marks": 2,
+     "path": "2(c)(iv)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iv)",
+       "text": "y-intercept determined by substitution of correct point with consistent power of ten in m and y into y = mx + c.\ny-intercept of worst acceptable line determined by substitution into y = mx + c.\nuncertainty = y-intercept of line of best fit – y-intercept of worst acceptable line\nor\nuncertainty = ½ (steepest worst line y-intercept – shallowest worst line y-intercept)\nDo not accept ECF from false origin method.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          289.8,
+          784.0,
+          412.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the <i>y</i>-intercept of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the y-intercept of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "y-intercept ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "2(c)"
+  },
+  {
+   "label": "d",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        200.0,
+        570.0,
+        444.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 2,
+        "answer_line": "Y =  ……",
+        "working_gap_pt": 115.0,
+        "height_pt": 244.0
+       }
+      }
+     ],
+     "text": "Using your answers to (a), (c)(iii) and (c)(iv), determine the values of Y and Z. Include\nappropriate units.\nData:  p = (1.01 ± 0.01) × 105 Pa\nk = 1.38 × 10 –23 J K–1\nY =  ...............................................................\nZ =  ...............................................................\n[2]",
+     "marks": 2,
+     "path": "2(d)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(d)(i)",
+       "text": "Y determined using gradient and Y and Z given to 2 or 3 significant figures.\np×gradient\nY =\n= 7.3188×10\n27\n×gradient\nk\nZ determined using y-intercept and Y and Z given with SI units.\np×y-intercept\ny-intercept\nor Z =\nZ =\nYk\ngradient\nUnits:\nY: no unit\nZ: °C",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          58.0,
+          76.5,
+          784.0,
+          258.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Using your answers to <b>(a)</b>, <b>(c)(iii)</b> and <b>(c)(iv)</b>, determine the values of <i>Y</i> and <i>Z</i>. Include",
+       "text": "Using your answers to (a), (c)(iii) and (c)(iv), determine the values of Y and Z. Include"
+      },
+      {
+       "type": "text",
+       "html": "appropriate units. Data: <i>p</i> = (1.01 ± 0.01) × 10<sup>5</sup> Pa <i>k</i> = 1.38 × 10 <sup>–23</sup> J K<sup>–1</sup>",
+       "text": "appropriate units. Data: p = (1.01 ± 0.01) × 105 Pa k = 1.38 × 10 –23 J K–1"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "Y ="
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "Z ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        447.0,
+        570.0,
+        587.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "percentage uncertainty in Y =  …… % [1]",
+        "working_gap_pt": 101.4,
+        "height_pt": 140.0
+       }
+      }
+     ],
+     "text": "Determine the percentage uncertainty in Y.\npercentage uncertainty in Y =  ..................................................... % [1]",
+     "marks": 1,
+     "path": "2(d)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(d)(ii)",
+       "text": "Percentage uncertainty in Y with method shown.\nΔp\nΔgradient\npercentage uncertainty =\n+\n×100\n\n\np\ngradient\n\n\nor\nCorrect substitution for max/min methods.",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          58.0,
+          260.6,
+          784.0,
+          354.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the percentage uncertainty in <i>Y</i>.",
+       "text": "Determine the percentage uncertainty in Y."
+      },
+      {
+       "type": "text",
+       "html": "percentage uncertainty in <i>Y</i> = …… %",
+       "text": "percentage uncertainty in Y = …… %"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "2(d)"
+  },
+  {
+   "label": "e",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      590.0,
+      570.0,
+      755.8
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "θ =  …… °C [1]",
+      "working_gap_pt": 101.4,
+      "height_pt": 165.7
+     }
+    }
+   ],
+   "text": "The experiment is repeated. Determine the temperature θ that gives a value of h of 60.0 mm.\nθ =  .................................................... °C [1]\n[Total: 15]",
+   "marks": 1,
+   "path": "2(e)",
+   "mark_scheme": [
+    {
+     "label": "2(e)",
+     "text": "θ determined to a minimum of 2 significant figures from (c)(iii) and (c)(iv) or (d)(i) with correct substitution and correct\npowers of ten.\nπ×0.0279 ×0.0600\n2\n−5\nV =\n=3.67×10\n4\nand\nV − y-intercept\npV\nV\n−Z or θ=\n−Z or θ=\nθ=\nYk\ngradient\ngradient\nor using h directly:\nπd h\n2\n−y-intercept\np πd h\n2\nπd h\n2\n4\nθ=\n−Z or θ=\n−Z or θ=\n4×gradient\n4Yk\ngradient",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        296.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The experiment is repeated. Determine the temperature θ that gives a value of <i>h</i> of 60.0 mm.",
+     "text": "The experiment is repeated. Determine the temperature θ that gives a value of h of 60.0 mm."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "θ =",
+     "unit": "°C"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  }
+ ],
+ "total_marks": 15,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2023,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 5,
+ "variant": 2,
+ "paper_code": "9702/52",
+ "paper_type": "planning_analysis_evaluation",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student investigates how the volume of a gas varies with its temperature. Air is trapped in a transparent cylinder of diameter <i>d</i> with a movable piston as shown in Fig. 2.1.",
+   "text": "A student investigates how the volume of a gas varies with its temperature. Air is trapped in a transparent cylinder of diameter d with a movable piston as shown in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2023MJ_52_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "The distance between the base of the cylinder and the bottom of the piston is <i>h</i>. The trapped air is heated by placing the cylinder in water of temperature θ. The increase in temperature of the trapped air causes the piston to move. When the piston stops moving, the value of <i>h</i> is measured. For each value of <i>h</i>, the volume <i>V</i> of the trapped air is calculated. The experiment is repeated for different values of θ. It is suggested that <i>V</i> and θ are related by the equation",
+   "text": "The distance between the base of the cylinder and the bottom of the piston is h. The trapped air is heated by placing the cylinder in water of temperature θ. The increase in temperature of the trapped air causes the piston to move. When the piston stops moving, the value of h is measured. For each value of h, the volume V of the trapped air is calculated. The experiment is repeated for different values of θ. It is suggested that V and θ are related by the equation"
+  },
+  {
+   "type": "text",
+   "html": "<i>pV</i> = <i>Yk </i>(θ + <i>Z </i>)",
+   "text": "pV = Yk (θ + Z )"
+  },
+  {
+   "type": "text",
+   "html": "where <i>k</i> is the Boltzmann constant, <i>p</i> is the atmospheric pressure, and <i>Y</i> and <i>Z</i> are constants.",
+   "text": "where k is the Boltzmann constant, p is the atmospheric pressure, and Y and Z are constants."
+  }
+ ]
+}

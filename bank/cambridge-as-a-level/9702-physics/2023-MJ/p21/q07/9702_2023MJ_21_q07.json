@@ -1,0 +1,487 @@
+{
+ "id": "9702_2023MJ_21_q07",
+ "number": 7,
+ "segments": [
+  {
+   "page": 18,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    327.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 42.7,
+    "height_pt": 270.5
+   }
+  }
+ ],
+ "text": "7\nA battery of electromotive force (e.m.f.) 9.6 V and negligible internal resistance is connected in\nseries with two fixed resistors and a thermistor, as shown in Fig. 7.1.\n9.6V\n5800Ω\nV\n3400Ω\nThe fixed resistors have resistances of 3400 Ω and 5800 Ω. The reading on the voltmeter in the\ncircuit is 6.0 V.",
+ "marks": 9,
+ "figures": [
+  {
+   "caption": "Fig. 7.1",
+   "page": 18,
+   "bbox": [
+    177.0,
+    99.5,
+    418.0,
+    288.5
+   ],
+   "id": "9702_2023MJ_21_q07_fig7-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 18,
+     "bbox": [
+      30.0,
+      332.6,
+      570.0,
+      498.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "current =  …… A [2]",
+      "working_gap_pt": 127.4,
+      "height_pt": 165.9
+     }
+    }
+   ],
+   "text": "Calculate the current in the resistor of resistance 5800 Ω.\ncurrent =  ....................................................... A [2]",
+   "marks": 2,
+   "path": "7(a)",
+   "mark_scheme": [
+    {
+     "label": "7(a)",
+     "text": "9.6 = 6.0 + (I × 5800) or 3.6 = I × 5800\nI = 6.2 × 10\n–4\nA",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        125.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Calculate the current in the resistor of resistance 5800 Ω.",
+     "text": "Calculate the current in the resistor of resistance 5800 Ω."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "current =",
+     "unit": "A"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 18,
+     "bbox": [
+      30.0,
+      501.6,
+      570.0,
+      667.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "resistance =  …… Ω [2]",
+      "working_gap_pt": 127.4,
+      "height_pt": 165.9
+     }
+    }
+   ],
+   "text": "Calculate the resistance of the thermistor.\nresistance =  ...................................................... Ω [2]",
+   "marks": 2,
+   "path": "7(b)",
+   "mark_scheme": [
+    {
+     "label": "7(b)",
+     "text": "9.6 = 6.2 × 10 × (3400 + 5800 + R)\n–4\nor\n6.0 = 6.2 × 10 × (3400 + R)\n–4\nR = 6.3 × 10 Ω\n3",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        58.0,
+        127.1,
+        784.0,
+        226.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Calculate the resistance of the thermistor.",
+     "text": "Calculate the resistance of the thermistor."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "resistance =",
+     "unit": "Ω"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 19,
+     "bbox": [
+      30.0,
+      57.3,
+      570.0,
+      249.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "final stored energy =  …… J [2]",
+      "working_gap_pt": 102.0,
+      "height_pt": 192.2
+     }
+    }
+   ],
+   "text": "The initial energy stored in the battery is 2.6 × 104 J.\nAssume that the e.m.f. of the battery is constant.\nDetermine the final energy stored in the battery after a charge of 330 C has moved through it.\nfinal stored energy =  ....................................................... J [2]",
+   "marks": 2,
+   "path": "7(c)",
+   "mark_scheme": [
+    {
+     "label": "7(c)",
+     "text": "(∆E =) 9.6 × 330 (= 3170 J)\nfinal stored energy = 2.6 × 10 – 3170\n4\n= 2.3 × 10 J\n4",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        58.0,
+        229.1,
+        784.0,
+        303.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The initial energy stored in the battery is 2.6 × 10<sup>4</sup> J. Assume that the e.m.f. of the battery is constant. Determine the final energy stored in the battery after a charge of 330 C has moved through it.",
+     "text": "The initial energy stored in the battery is 2.6 × 104 J. Assume that the e.m.f. of the battery is constant. Determine the final energy stored in the battery after a charge of 330 C has moved through it."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "final stored energy =",
+     "unit": "J"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 19,
+     "bbox": [
+      30.0,
+      252.3,
+      570.0,
+      301.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 10.4,
+      "height_pt": 49.2
+     }
+    }
+   ],
+   "text": "The environmental conditions change causing an increase in the resistance of the thermistor.\nState whether there is a decrease, increase or no change to:",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 19,
+       "bbox": [
+        30.0,
+        304.3,
+        570.0,
+        353.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 10.4,
+        "height_pt": 49.2
+       }
+      }
+     ],
+     "text": "the temperature of the thermistor\n..................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "7(d)(i)",
+     "mark_scheme": [
+      {
+       "label": "7(d)(i)",
+       "text": "decrease",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          305.8,
+          784.0,
+          328.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the temperature of the thermistor",
+       "text": "the temperature of the thermistor"
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 19,
+       "bbox": [
+        30.0,
+        356.3,
+        570.0,
+        405.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 10.4,
+        "height_pt": 49.2
+       }
+      }
+     ],
+     "text": "the current in the thermistor\n..................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "7(d)(ii)",
+     "mark_scheme": [
+      {
+       "label": "7(d)(ii)",
+       "text": "decrease",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          330.2,
+          784.0,
+          352.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the current in the thermistor",
+       "text": "the current in the thermistor"
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 19,
+       "bbox": [
+        30.0,
+        408.3,
+        570.0,
+        483.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 11.0,
+        "height_pt": 75.2
+       }
+      }
+     ],
+     "text": "the potential difference across the thermistor.\n..................................................................................................................................... [1]\n[Total: 9]",
+     "marks": 1,
+     "path": "7(d)(iii)",
+     "mark_scheme": [
+      {
+       "label": "7(d)(iii)",
+       "text": "increase",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          354.6,
+          784.0,
+          376.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the potential difference across the thermistor.",
+       "text": "the potential difference across the thermistor."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "7(d)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The environmental conditions change causing an increase in the resistance of the thermistor. State whether there is a decrease, increase or no change to:",
+     "text": "The environmental conditions change causing an increase in the resistance of the thermistor. State whether there is a decrease, increase or no change to:"
+    }
+   ]
+  }
+ ],
+ "total_marks": 9,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2023,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 1,
+ "paper_code": "9702/21",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A battery of electromotive force (e.m.f.) 9.6 V and negligible internal resistance is connected in series with two fixed resistors and a thermistor, as shown in Fig. 7.1.",
+   "text": "A battery of electromotive force (e.m.f.) 9.6 V and negligible internal resistance is connected in series with two fixed resistors and a thermistor, as shown in Fig. 7.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2023MJ_21_q07_fig7-1",
+   "caption": "Fig. 7.1"
+  },
+  {
+   "type": "text",
+   "html": "The fixed resistors have resistances of 3400 Ω and 5800 Ω. The reading on the voltmeter in the circuit is 6.0 V.",
+   "text": "The fixed resistors have resistances of 3400 Ω and 5800 Ω. The reading on the voltmeter in the circuit is 6.0 V."
+  }
+ ]
+}
