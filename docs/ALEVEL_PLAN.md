@@ -5,7 +5,8 @@ Status (2026-12-09): analysis done (3b), refactor + shared rules (4, freeze prov
 round 64 closed (10 wrong -> fixes 475-479), 56 of 58 approved. 2026-12-09 (chat 2): 2005-ON 03 / 2009-ON 31 fixed (481, old
 practical-test MS reader for all 2002-2006 papers 3 / 5); A1 built (95/95 exact, fixes 482-485, known 486); 2026-12-10: round 65 (9 wrong -> 487-490),
 A1 approved 88/95, round 66 open. 2026-12-11: round 66 (4 wrong -> 492-494: every grid centred, small sign pictures
-re-wrap, tick table closed); A0 58/58 and A1 91/95 approved (4 MCQ papers held for 486). NEXT: 486 / 491, then A2 2021-2023.
+re-wrap, tick table closed); A0 58/58 and A1 91/95 approved (4 MCQ papers held for 486). 2026-12-11 (chat 3): 486 / 491 fixed, A1 95/95; A2 built
+(117/117 exact), round 67 open. NEXT: round 67 answers, approve A2, then A3 2018-2020.
 
 ## 1. What was uploaded (count from the branch, 2026-12-08)
 - 725 qp, 710 ms, 101 ci + 112 ir (practical instructions: never processed), 52 er, 50 gt, 1 in.

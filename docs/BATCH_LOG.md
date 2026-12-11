@@ -5,7 +5,8 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 | Batch | Sessions | Papers | Build | GitHub | Claude 1 | Claude 2 | Fix | Ours | Round items | New errors | Repeats | Tokens |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | A0 | 2005-ON 2009-ON 2019-MJ 2026-MJ | 58 | 10.8 | 21.0 | 22.6 | 0.0 | 51.0 | 84.4 | 19 | 8 | 0 | n/a |
-| A1 | 2024-FM 2024-MJ 2024-ON 2025-FM 2025-MJ 2025-ON 2026-FM | 95 | 45.8 | 4.0 | 8.7 | 0.0 | 0.0 | 54.5 | 26 | 10 | 0 | n/a |
+| A1 | 2024-FM 2024-MJ 2024-ON 2025-FM 2025-MJ 2025-ON 2026-FM | 95 | 45.8 | 4.0 | 8.7 | 0.0 | 0.0 | 54.5 | 26 | 12 | 0 | n/a |
+| A2 | 2021-FM 2021-MJ 2021-ON 2022-FM 2022-MJ 2022-ON 2023-FM 2023-MJ 2023-ON | 117 | 17.5 | 0.2 | 40.3 | 0.0 | 0.0 | 57.8 | 15 | 4 | 0 | n/a |
 | C0 | 2005-MJ 2015-MJ 2024-MJ 2026-MJ | 56 | 9.0 | 0.2 | 79.2 | 0.0 | 58.0 | 146.2 | 16 | 26 | 1 | n/a |
 | C1 | 2024-FM 2024-ON 2025-FM 2025-MJ 2025-ON 2026-FM | 70 | 15.5 | 0.2 | 88.1 | 0.0 | 0.4 | 104.0 | 10 | 8 | 2 | n/a |
 | C2a | 2022-ON 2023-FM 2023-MJ 2023-ON | 58 | 14.1 | 0.1 | 52.0 | 0.0 | 0.4 | 66.5 | 10 | 8 | 2 | n/a |
@@ -55,6 +56,14 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 - [new] pattern 492: graph grids off-centre (examiner-column gap) → store._grid_centre + verify at printed place (found by dhruv)
 - [new] pattern 493: MS row shrunk: small sign pictures inside a line → picture = proxy word in re-wrap (found by dhruv)
 - [new] pattern 494: squeezed tick table open / cell border as column → closed, centred, padded (found by dhruv)
+- [new] pattern 486:  →  (found by claude)
+- [new] pattern 491:  →  (found by claude)
+
+### A2
+- [new] pattern 486:  →  (found by claude)
+- [new] pattern 495:  →  (found by claude)
+- [new] pattern 496:  →  (found by claude)
+- [new] pattern 497:  →  (found by claude)
 
 ### C0
 - [new] pattern 280: ms_align read chem labels at y 14.0 only → top Q-column word (tool) (found by claude)

@@ -978,3 +978,14 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   (ms_rebuild over all 9702 sessions). No GitHub run needed.
 - Approved: the 7 held round-65 papers + 2026-MJ 38 / 53 (approval lost in a rebuild for a 2-3 pt answer-space change,
   missed on day 2). Left: 4 MCQ papers (486).
+
+## 2026-12-11 - 9702 pipeline chat 3 (Task 1 + batch A2, shared account)
+- Dhruv: fix 486 as a class and approve the 4 MCQ papers; 491 if it fits; then A2 (2021-2023) full cycle, show the round-66
+  fixes and the 486 fix once in A2's round.
+- Done: 486 (option pictures re-grown by fit_crop; question + fraction options in one crop -> option-band split) - 4 papers
+  approved, A1 95/95; 491 (Guidance with tall brackets copied as printed, ~81 %). A2: pass 1 170 reasons, pass 2 clean after
+  fixes 486c / 495 / 496 / 497. Round 67 published (7 fixes, 3 shown-once, 5 calibration).
+- Slow / repeat: my first band rule (486b) was too narrow (5 more in A2) and the wider one first DROPPED diagrams above the
+  option row (caught in pass 2's collateral list) and turned plain options into pictures - fixed before the round. A store
+  verify run wrote repair pictures into the working tree twice (local-build noise, reverted). The 2-row enlargement (499) took
+  ~25 min without finding the cause -> known.

@@ -8,11 +8,11 @@ Read this first in every session. Update it before ending a session.
   WAITING FOR DHRUV: check page T0b https://claude.ai/artifact/Pxih5gDxfcj5h4VB1hnWR3 (17 items: 5 rules, 2 unclear,
   10 random). Next: db_list collection T0b, apply answers, write docs/TOPIC_RULES.md, update TOPIC_LESSONS accuracy,
   then batch T1 (E3 by year, newest first) with the same method.
-- PIPELINE NEXT (pipeline track, docs/ALEVEL_PLAN.md): 2026-12-11 round 66 closed (7 ok, 4 wrong -> fixes 492-494: every
-  9702 graph grid centred in the question width, small sign pictures inside an MS line re-wrap at the normal size, the 2026
-  tick table closed / centred in Guidance). A0 58/58 approved, A1 91/95 approved; HELD: MCQ 2024-FM 12, 2024-MJ 12, 2024-ON 12,
-  2025-MJ 12 (486 option crops). NEXT: fix 486 (~30 min, then approve those 4) and 491 (2026 MJ 41 q2 Guidance brackets);
-  then batch A2 = 9702 2021-FM .. 2023-ON (ALEVEL_PLAN 5), full cycle; show the 4 r66 fixes once in A2's round.
+- PIPELINE NEXT (pipeline track, docs/ALEVEL_PLAN.md): 2026-12-11 (chat 3) Task 1 done: 486 (MCQ option crops) + 491
+  (Guidance brackets) fixed, A0 58/58 + A1 95/95 approved. Batch A2 (2021-FM .. 2023-ON, 117 papers, 117/117 exact) built,
+  two passes, Claude check done; fixes 486c / 495-497 (known 498-500, 2023 ON 41 3(c)(ii) superscript ahead of r).
+  WAITING FOR DHRUV: round 67 (15 items) on https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8 (shared account).
+  NEXT: read feedback_r67 (db_list), fix wrong items as classes (9702-gated), approve A2 (117), docs; then A3 2018-2020.
 
 ## Chemistry 0620 (started 2026-11-25) - plan: docs/CHEM_PLAN.md, entry: docs/START_HERE.md, steps: docs/PLAYBOOK.md
 - 2026-11-25: analysis + CHEM_PLAN.md (Dhruv's decisions D1-D4: Unicode like physics + LaTeX only where needed; MS columns
