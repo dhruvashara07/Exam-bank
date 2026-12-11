@@ -1,0 +1,225 @@
+{
+ "id": "9702_2022MJ_21_q04",
+ "number": 4,
+ "segments": [
+  {
+   "page": 10,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    514.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 42.1,
+    "height_pt": 457.0
+   }
+  }
+ ],
+ "text": "4\nA spring is suspended from a fixed point at one end and a vertical force is applied to the other end,\nas shown in Fig. 4.1.\nfixed point\nL\nspring\nF\nThe variation of the applied force F with the length L of the spring is shown in Fig. 4.2.\n30\nF/N\n20\n10\n0\n0\n20\n40\n60\nL/cm",
+ "marks": 5,
+ "figures": [
+  {
+   "caption": "Fig. 4.1",
+   "page": 10,
+   "bbox": [
+    234.5,
+    101.5,
+    361.0,
+    235.5
+   ],
+   "id": "9702_2022MJ_21_q04_fig4-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 4.2",
+   "page": 10,
+   "bbox": [
+    187.5,
+    270.5,
+    408.0,
+    512.0
+   ],
+   "id": "9702_2022MJ_21_q04_fig4-2",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 10,
+     "bbox": [
+      30.0,
+      516.9,
+      570.0,
+      709.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "k =  …… N m–1 [2]",
+      "working_gap_pt": 152.4,
+      "height_pt": 192.1
+     }
+    }
+   ],
+   "text": "Determine the spring constant k of the spring.\nk =  ............................................... N m–1 [2]",
+   "marks": 2,
+   "path": "4(a)",
+   "mark_scheme": [
+    {
+     "label": "4(a)",
+     "text": "k = F / ∆L or F / x or gradient\n= e.g. 30 / (0.60 – 0.20)\n= 75 N m\n–1",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        148.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Determine the spring constant <i>k</i> of the spring.",
+     "text": "Determine the spring constant k of the spring."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "k =",
+     "unit": "N m–1"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 11,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      288.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "elastic potential energy =  …… J [3]",
+      "working_gap_pt": 166.4,
+      "height_pt": 231.0
+     }
+    }
+   ],
+   "text": "Determine the elastic potential energy in the spring when the applied force F is 15 N.\nelastic potential energy =  ...................................................... J [3]\n[Total: 5]",
+   "marks": 3,
+   "path": "4(b)",
+   "mark_scheme": [
+    {
+     "label": "4(b)",
+     "text": "1\n1\n1\n1\nkΔL\n2\nF ΔL or\n2\nE =\n2\n2\nFx or\n2\nor\n2\nkx\nor area under graph\n1\n1\n× 15 × 0.20 or\n× 75 × 0.20\n=\n2\n2\n2\n= 1.5 J",
+     "codes": [
+      "C1",
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        150.8,
+        784.0,
+        253.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Determine the elastic potential energy in the spring when the applied force <i>F</i> is 15 N.",
+     "text": "Determine the elastic potential energy in the spring when the applied force F is 15 N."
+    },
+    {
+     "type": "text",
+     "html": "elastic potential energy = …… J",
+     "text": "elastic potential energy = …… J"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "total_marks": 5,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2022,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 1,
+ "paper_code": "9702/21",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A spring is suspended from a fixed point at one end and a vertical force is applied to the other end, as shown in Fig. 4.1.",
+   "text": "A spring is suspended from a fixed point at one end and a vertical force is applied to the other end, as shown in Fig. 4.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2022MJ_21_q04_fig4-1",
+   "caption": "Fig. 4.1"
+  },
+  {
+   "type": "text",
+   "html": "The variation of the applied force <i>F</i> with the length <i>L</i> of the spring is shown in Fig. 4.2.",
+   "text": "The variation of the applied force F with the length L of the spring is shown in Fig. 4.2."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2022MJ_21_q04_fig4-2",
+   "caption": "Fig. 4.2"
+  }
+ ]
+}

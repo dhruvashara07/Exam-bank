@@ -1,0 +1,660 @@
+{
+ "id": "9702_2022MJ_52_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    415.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 77.5,
+    "height_pt": 358.0
+   }
+  }
+ ],
+ "text": "2\nThe brightness of some stars varies regularly. These stars are called variable stars.\nFig. 2.1 shows the variation of luminosity with time for a variable star.\nperiod\nluminosity\ntime\nA student determines the period T and mean luminosity L of the star.\nThe student repeats the process for different variable stars.\nIt is suggested that L and T are related by the equation\nL = SKT a\nwhere S is the luminosity of the Sun, and a and K are constants.",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 5,
+   "bbox": [
+    155.5,
+    112.5,
+    440.5,
+    283.0
+   ],
+   "id": "9702_2022MJ_52_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Table 2.1",
+   "page": 6,
+   "bbox": [
+    91.5,
+    87.5,
+    503.5,
+    338.5
+   ],
+   "id": "9702_2022MJ_52_q02b_table2-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2022MJ_52_q02ciii_grid1",
+   "caption": null,
+   "page": 7,
+   "bbox": [
+    49.2,
+    61.0,
+    546.1,
+    729.3
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      417.7,
+      570.0,
+      636.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "gradient =  ……",
+      "working_gap_pt": 115.0,
+      "height_pt": 218.3
+     }
+    }
+   ],
+   "text": "A graph is plotted of lg L on the y‑axis against lg T on the x‑axis.\nDetermine expressions for the gradient and y‑intercept.\ngradient =  ...............................................................\ny‑intercept =  ...............................................................\n[1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "gradient = a\ny-intercept = lgSK",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        112.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A graph is plotted of lg <i>L</i> on the <i>y</i>‑axis against lg <i>T</i> on the <i>x</i>‑axis. Determine expressions for the gradient and <i>y</i>‑intercept.",
+     "text": "A graph is plotted of lg L on the y‑axis against lg T on the x‑axis. Determine expressions for the gradient and y‑intercept."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "gradient ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "y‑intercept ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      382.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 23.8,
+      "height_pt": 325.0
+     }
+    }
+   ],
+   "text": "Values of T and L are given in Table 2.1.\nL / 1030 W\nlg (L / 1030 W)\nT / days\nlg (T / days)\n22\n2.9 ± 0.2\n32\n4.9 ± 0.2\n42\n6.9 ± 0.2\n54\n9.8 ± 0.2\n78\n16 ± 2\n97\n21 ± 2\nCalculate and record values of lg (T / days) and lg (L / 1030 W) in Table 2.1.\nInclude the absolute uncertainties in lg (L / 1030 W).\n[2]",
+   "marks": 2,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "lg (T / days)\nlg (L / 10 W)\n30\n1.34 or 1.342\n0.46 or 0.462 ± 0.03\n1.51 or 1.505\n0.69 or 0.690 ± 0.02\n0.84 or 0.839 ± 0.01\n1.62 or 1.623\n1.73 or 1.732\n0.99 or 0.991 ± 0.01\n1.89 or 1.892\n1.20 or 1.204 ± 0.05 or 0.06\n1.99 or 1.987\n1.32 or 1.322 ± 0.04\nValues of lg (T / days) and lg (L / 10 W) correct as shown above.\n30\nAbsolute uncertainties in lg (L / 10 W) correct as shown above.\n30",
+     "codes": [
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        58.0,
+        117.4,
+        784.0,
+        353.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Values of <i>T</i> and <i>L</i> are given in Table 2.1.",
+     "text": "Values of T and L are given in Table 2.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2022MJ_52_q02b_table2-1",
+     "caption": "Table 2.1"
+    },
+    {
+     "type": "text",
+     "html": "Calculate and record values of lg (<i>T</i> / days) and lg (<i>L</i> / 10<sup>30</sup> W) in Table 2.1. Include the absolute uncertainties in lg (<i>L</i> / 10<sup>30</sup> W).",
+     "text": "Calculate and record values of lg (T / days) and lg (L / 1030 W) in Table 2.1. Include the absolute uncertainties in lg (L / 1030 W)."
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        384.7,
+        570.0,
+        421.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 3.2,
+        "height_pt": 36.3
+       }
+      }
+     ],
+     "text": "Plot a graph of lg (L / 1030 W) against lg (T / days).\nInclude error bars for lg (L / 1030 W).\n[2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "Six points from (b) plotted correctly.\nMust be within half a small square. Diameter of points must be less than half a small square.\nError bars in lg (L / 10 W) plotted correctly.\n30\nAll error bars must be plotted. Total length of bar must be accurate to less than half a small square and symmetrical.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          355.6,
+          784.0,
+          427.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of lg (<i>L</i> / 10<sup>30</sup> W) against lg (<i>T</i> / days).",
+       "text": "Plot a graph of lg (L / 1030 W) against lg (T / days)."
+      },
+      {
+       "type": "text",
+       "html": "Include error bars for lg (<i>L</i> / 10<sup>30</sup> W).",
+       "text": "Include error bars for lg (L / 1030 W)."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        423.7,
+        570.0,
+        460.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 36.3
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label\nboth lines.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "Straight line of best fit drawn.\nPoints must be balanced. Do not accept line from top point to bottom point.\nLine must pass between (1.43, 0.60) and (1.45, 0.60) and between (1.84, 1.15) and (1.86, 1.15).\nWorst acceptable line drawn (steepest or shallowest possible line that passes through all the error bars).\nAll error bars must be plotted.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          429.8,
+          784.0,
+          514.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label both lines.",
+       "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label both lines."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        462.7,
+        570.0,
+        670.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient =  …… [2]",
+        "working_gap_pt": 156.3,
+        "height_pt": 207.3
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        62.0,
+        570.0,
+        731.5
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 42.1,
+        "height_pt": 669.5
+       }
+      }
+     ],
+     "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your\nanswer.\ngradient =  ......................................................... [2]\n1.5\n1.4\nlg (L/1030W)\n1.3\n1.2\n1.1\n1.0\n0.9\n0.8\n0.7\n0.6\n0.5\n0.4\n1.3\n1.4\n1.5\n1.6\n1.7\n1.8\n1.9\n2.0\nlg (T/days)",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iii)",
+       "text": "Gradient determined with clear substitution of data points into Δy / Δx.\nDistance between data points must be greater than half the length of the drawn line.\nGradient of worst acceptable line determined.\nuncertainty = (gradient of line of best fit – gradient of worst acceptable line)\nor\nuncertainty = ½ (steepest worst line gradient – shallowest worst line gradient)",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          76.5,
+          784.0,
+          187.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "figure",
+       "id": "9702_2022MJ_52_q02ciii_grid1",
+       "caption": null
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 42.1
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        57.0,
+        570.0,
+        236.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "y‑intercept =  …… [2]",
+        "working_gap_pt": 128.0,
+        "height_pt": 179.0
+       }
+      }
+     ],
+     "text": "Determine the y‑intercept of the line of best fit. Include the absolute uncertainty in your\nanswer.\ny‑intercept =  ......................................................... [2]",
+     "marks": 2,
+     "path": "2(c)(iv)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iv)",
+       "text": "y-intercept determined by substitution into y = mx + c.\ny-intercept of worst acceptable line determined by substitution into y = mx + c.\nuncertainty = y-intercept of line of best fit – y-intercept of worst acceptable line\nor\nuncertainty = ½ (steepest worst line y-intercept – shallowest worst line y-intercept)\nDo not allow methods using a false origin.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          189.5,
+          784.0,
+          312.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the <i>y</i>‑intercept of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the y‑intercept of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "y‑intercept ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "2(c)"
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      239.0,
+      570.0,
+      522.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "a =  ……",
+      "working_gap_pt": 167.0,
+      "height_pt": 283.0
+     }
+    }
+   ],
+   "text": "Using your answers to (a), (c)(iii) and (c)(iv), determine the values of a and K. Include the\nabsolute uncertainties in your values. You need not be concerned with units.\nData: S = 3.85 × 1026 W\na =  ...............................................................\nK =  ...............................................................\n[3]",
+   "marks": 3,
+   "path": "2(d)",
+   "mark_scheme": [
+    {
+     "label": "2(d)",
+     "text": "a = gradient = (c)(iii) and a and K both given to two or three significant figures.\nValue of K determined using y-intercept. Correct method must be seen.\ny-intercept\n×10\n30\n(c)(iv)\n×10\n30\n10\n10\nK =\n=\n3.85 ×10\n26\nS\nor\ny-intercept −lg S\nK =10\n×10\n30\nor\n(c)(iv)−lg 3.85× 10\n26\nK =10\n×10\n30\nabsolute uncertainty in a = absolute uncertainty in gradient\nand\n\n\ny-intercept\n−10\nWAL y-intercept\n×10\n30\n10\nΔK =\nS\nCorrect substitution of numbers must be seen.",
+     "codes": [
+      "1",
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        324.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Using your answers to <b>(a)</b>, <b>(c)(iii)</b> and <b>(c)(iv)</b>, determine the values of <i>a</i> and <i>K</i>. Include the absolute uncertainties in your values. You need not be concerned with units. Data: <i>S</i> = 3.85 × 10<sup>26</sup> W",
+     "text": "Using your answers to (a), (c)(iii) and (c)(iv), determine the values of a and K. Include the absolute uncertainties in your values. You need not be concerned with units. Data: S = 3.85 × 1026 W"
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "a ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "K ="
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "e",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      525.0,
+      570.0,
+      743.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "L =  …… W [1]",
+      "working_gap_pt": 128.0,
+      "height_pt": 218.0
+     }
+    }
+   ],
+   "text": "A variable star has a period of 5.0 days.\nDetermine the luminosity L of this star.\nL =  ..................................................... W [1]\n[Total: 15]",
+   "marks": 1,
+   "path": "2(e)",
+   "mark_scheme": [
+    {
+     "label": "2(e)",
+     "text": "L determined from (d) or (c)(iii) and (c)(iv) with correct substitution and correct power of ten(s).\nDo not accept incorrect POT for a or K.\nL = 3.85 × 10\n× (d) × 5.0\n26\n(c)(iii)\nor\nlgL =(c)(iii)×lg5.0+ y-intercept",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        58.0,
+        326.3,
+        784.0,
+        412.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A variable star has a period of 5.0 days. Determine the luminosity <i>L</i> of this star.",
+     "text": "A variable star has a period of 5.0 days. Determine the luminosity L of this star."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "L =",
+     "unit": "W"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  }
+ ],
+ "total_marks": 15,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2022,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 5,
+ "variant": 2,
+ "paper_code": "9702/52",
+ "paper_type": "planning_analysis_evaluation",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "The brightness of some stars varies regularly. These stars are called variable stars. Fig. 2.1 shows the variation of luminosity with time for a variable star.",
+   "text": "The brightness of some stars varies regularly. These stars are called variable stars. Fig. 2.1 shows the variation of luminosity with time for a variable star."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2022MJ_52_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "A student determines the period <i>T</i> and mean luminosity <i>L</i> of the star. The student repeats the process for different variable stars. It is suggested that <i>L</i> and <i>T</i> are related by the equation",
+   "text": "A student determines the period T and mean luminosity L of the star. The student repeats the process for different variable stars. It is suggested that L and T are related by the equation"
+  },
+  {
+   "type": "text",
+   "html": "<i>L</i> = <i>SKT</i><i><sup> a</sup></i>",
+   "text": "L = SKT a"
+  },
+  {
+   "type": "text",
+   "html": "where <i>S</i> is the luminosity of the Sun, and <i>a</i> and <i>K</i> are constants.",
+   "text": "where S is the luminosity of the Sun, and a and K are constants."
+  }
+ ]
+}

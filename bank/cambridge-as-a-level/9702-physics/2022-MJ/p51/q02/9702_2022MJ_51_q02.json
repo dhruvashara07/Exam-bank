@@ -1,0 +1,637 @@
+{
+ "id": "9702_2022MJ_51_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    171.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 11.0,
+    "height_pt": 114.0
+   }
+  }
+ ],
+ "text": "2\nA student investigates the relationship between the luminosity L of a star and its mass M for a set\nof stars known as main-sequence stars.\nIt is suggested that L and M are related by the equation\nL = SZM n\nwhere S is the luminosity of the Sun, and Z and n are constants.",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Table 2.1",
+   "page": 6,
+   "bbox": [
+    72.0,
+    87.5,
+    523.5,
+    357.0
+   ],
+   "id": "9702_2022MJ_51_q02b_table2-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2022MJ_51_q02ciii_grid1",
+   "caption": null,
+   "page": 7,
+   "bbox": [
+    45.7,
+    63.0,
+    547.2,
+    739.3
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      174.0,
+      570.0,
+      431.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "gradient =  ……",
+      "working_gap_pt": 154.0,
+      "height_pt": 257.0
+     }
+    }
+   ],
+   "text": "A graph is plotted of lg L on the y-axis against lg M on the x-axis.\nDetermine expressions for the gradient and y-intercept.\ngradient =  ...............................................................\ny-intercept =  ...............................................................\n[1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "gradient = n\ny-intercept = lgSZ",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        111.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A graph is plotted of lg <i>L</i> on the <i>y</i>-axis against lg <i>M</i> on the <i>x</i>-axis. Determine expressions for the gradient and <i>y</i>-intercept.",
+     "text": "A graph is plotted of lg L on the y-axis against lg M on the x-axis. Determine expressions for the gradient and y-intercept."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "gradient ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "y-intercept ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      396.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 20.9,
+      "height_pt": 339.5
+     }
+    }
+   ],
+   "text": "Values of M and L are given in Table 2.1.\nM / 1030 kg\nL / 1028 W\nlg (M / 1030 kg)\nlg (L / 1028 W)\n4.8 ± 0.4\n1.4\n6.4 ± 0.4\n3.1\n12 ± 2\n32\n23 ± 2\n350\n43 ± 4\n3600\n91 ± 4\n66 000\nCalculate and record values of lg (M / 1030 kg) and lg (L / 1028 W) in Table 2.1.\nInclude the absolute uncertainties in lg (M / 1030 kg).\n[2]",
+   "marks": 2,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "lg (M / 10 kg)\n30\nlg (L / 10 W)\n28\n0.68 or 0.681 ± 0.03 or 0.04\n0.15 or 0.146\n0.81 or 0.806 ± 0.02 or 0.03\n0.49 or 0.491\n1.08 or 1.079 ± 0.07 or 0.08\n1.51 or 1.505\n1.36 or 1.362 ± 0.04\n2.54 or 2.544\n1.63 or 1.633 ± 0.04\n3.56 or 3.556\n1.96 or 1.959 ± 0.02\n4.82 or 4.820\nValues of lg (M / 10 kg) and lg (L / 10 W) correct as shown above.\n30\n28\nAbsolute uncertainties in lg (M / 10 kg) correct as shown above.\n30",
+     "codes": [
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        116.7,
+        784.0,
+        352.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Values of <i>M</i> and <i>L</i> are given in Table 2.1.",
+     "text": "Values of M and L are given in Table 2.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2022MJ_51_q02b_table2-1",
+     "caption": "Table 2.1"
+    },
+    {
+     "type": "text",
+     "html": "Calculate and record values of lg (<i>M</i> / 10<sup>30</sup> kg) and lg (<i>L</i> / 10<sup>28</sup> W) in Table 2.1. Include the absolute uncertainties in lg (<i>M</i> / 10<sup>30</sup> kg).",
+     "text": "Calculate and record values of lg (M / 1030 kg) and lg (L / 1028 W) in Table 2.1. Include the absolute uncertainties in lg (M / 1030 kg)."
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        399.4,
+        570.0,
+        435.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 3.2,
+        "height_pt": 36.1
+       }
+      }
+     ],
+     "text": "Plot a graph of lg (L / 1028 W) against lg (M / 1030 kg).\nInclude error bars for lg (M / 1030 kg).\n[2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "Six points from (b) plotted correctly.\nMust be within half a small square. Diameter of points must be less than half a small square.\nError bars in lg (M / 10 kg) plotted correctly.\n30\nAll error bars must be plotted. Total length of bar must be accurate to less than half a small square and symmetrical.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          354.9,
+          784.0,
+          426.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of lg (<i>L</i> / 10<sup>28</sup> W) against lg (<i>M</i> / 10<sup>30</sup> kg).",
+       "text": "Plot a graph of lg (L / 1028 W) against lg (M / 1030 kg)."
+      },
+      {
+       "type": "text",
+       "html": "Include error bars for lg (<i>M</i> / 10<sup>30</sup> kg).",
+       "text": "Include error bars for lg (M / 1030 kg)."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        438.4,
+        570.0,
+        474.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 36.1
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label\nboth lines.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "Straight line of best fit drawn.\nPoints must be balanced. Do not accept line from top point to bottom point.\nLine must pass between (0.92, 1.0) and (0.96, 1.0) and between (1.86, 4.5) and (1.90, 4.5)\nWorst acceptable line drawn (steepest or shallowest possible line that passes through all the error bars).\nAll error bars must be plotted.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          429.1,
+          784.0,
+          513.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label both lines.",
+       "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label both lines."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        477.4,
+        570.0,
+        685.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient =  …… [2]",
+        "working_gap_pt": 156.3,
+        "height_pt": 207.6
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        64.5,
+        570.0,
+        741.5
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 41.7,
+        "height_pt": 677.0
+       }
+      }
+     ],
+     "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your\nanswer.\ngradient =  ......................................................... [2]\n5.5\n5.0\nlg (L/1028W)\n4.5\n4.0\n3.5\n3.0\n2.5\n2.0\n1.5\n1.0\n0.5\n0\n0.6\n0.8\n1.0\n1.2\n1.4\n1.6\n1.8\n2.0\nlg (M/1030kg)",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iii)",
+       "text": "Gradient determined with clear substitution of data points into Δy / Δx.\nDistance between data points must be greater than half the length of the drawn line.\nGradient of worst acceptable line determined.\nuncertainty = (gradient of line of best fit – gradient of worst acceptable line)\nor\nuncertainty = ½ (steepest worst line gradient – shallowest worst line gradient)",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          76.5,
+          784.0,
+          187.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "figure",
+       "id": "9702_2022MJ_51_q02ciii_grid1",
+       "caption": null
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 41.7
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        57.0,
+        570.0,
+        236.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "y-intercept =  …… [2]",
+        "working_gap_pt": 128.0,
+        "height_pt": 179.0
+       }
+      }
+     ],
+     "text": "Determine the y-intercept of the line of best fit. Include the absolute uncertainty in your\nanswer.\ny-intercept =  ......................................................... [2]",
+     "marks": 2,
+     "path": "2(c)(iv)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iv)",
+       "text": "y-intercept determined by substitution into y = mx + c.\ny-intercept of worst acceptable line determined by substitution into y = mx + c.\nuncertainty = y-intercept of line of best fit – y-intercept of worst acceptable line\nor\nuncertainty = ½ (steepest worst line y-intercept – shallowest worst line y-intercept)\nDo not allow methods using a false origin.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          189.5,
+          784.0,
+          312.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the <i>y</i>-intercept of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the y-intercept of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "y-intercept ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "2(c)"
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      239.0,
+      570.0,
+      522.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "n =  ……",
+      "working_gap_pt": 167.0,
+      "height_pt": 283.0
+     }
+    }
+   ],
+   "text": "Using your answers to (a), (c)(iii) and (c)(iv), determine the values of n and Z. Include the\nabsolute uncertainties in your values. You need not be concerned with units.\nData:  S = 3.85 × 1026 W\nn =  ...............................................................\nZ =  ...............................................................\n[3]",
+   "marks": 3,
+   "path": "2(d)",
+   "mark_scheme": [
+    {
+     "label": "2(d)",
+     "text": "n =gradient =(c)(iii) and n and Z both given to two or three significant figures.\nValue of Z determined using y-intercept. Correct method must be seen.\ny-intercept\n28\n(c)(iv)\n28\n×10\n×10\n10\n10\nZ =\n=\n3.85 ×10\n26\nS\nor\ny-intercept −lg S\nZ =10\n×10\n28\nor\n26\n(c)(iv)−lg 3.85× 10\n28\nZ =10\n×10\nAbsolute uncertainty in n = absolute uncertainty in gradient\nand\n\n\ny-intercept\nWAL y-intercept\n28\n−10\n×10\n10\nΔZ =\nS\nCorrect substitution of numbers must be seen.",
+     "codes": [
+      "1",
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        327.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Using your answers to <b>(a)</b>, <b>(c)(iii)</b> and <b>(c)(iv)</b>, determine the values of <i>n</i> and <i>Z</i>. Include the absolute uncertainties in your values. You need not be concerned with units. Data: <i>S</i> = 3.85 × 10<sup>26</sup> W",
+     "text": "Using your answers to (a), (c)(iii) and (c)(iv), determine the values of n and Z. Include the absolute uncertainties in your values. You need not be concerned with units. Data: S = 3.85 × 1026 W"
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "n ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "Z ="
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "e",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      525.0,
+      570.0,
+      735.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "L =  …… W [1]",
+      "working_gap_pt": 119.7,
+      "height_pt": 210.0
+     }
+    }
+   ],
+   "text": "Another main-sequence star has a mass of 3.0 × 1030 kg.\nDetermine the luminosity L of this star.\nL =  ..................................................... W [1]\n[Total: 15]",
+   "marks": 1,
+   "path": "2(e)",
+   "mark_scheme": [
+    {
+     "label": "2(e)",
+     "text": "L determined from (d) or (c)(iii) and (c)(iv) with correct substitution and correct power of ten(s).\nDo not accept incorrect POT for n or Z.\nL = 3.85 × 10\n× (d) × 3.0\n(c)(iii)\n26\nor\nlgL =(c)(iii)×lg3.0+ y-intercept",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        329.7,
+        784.0,
+        415.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Another main-sequence star has a mass of 3.0 × 10<sup>30</sup> kg. Determine the luminosit<i>y L</i> of this star.",
+     "text": "Another main-sequence star has a mass of 3.0 × 1030 kg. Determine the luminosity L of this star."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "L =",
+     "unit": "W"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  }
+ ],
+ "total_marks": 15,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2022,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 5,
+ "variant": 1,
+ "paper_code": "9702/51",
+ "paper_type": "planning_analysis_evaluation",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student investigates the relationship between the luminosity <i>L</i> of a star and its mass <i>M</i> for a set of stars known as main-sequence stars. It is suggested that <i>L</i> and <i>M</i> are related by the equation",
+   "text": "A student investigates the relationship between the luminosity L of a star and its mass M for a set of stars known as main-sequence stars. It is suggested that L and M are related by the equation"
+  },
+  {
+   "type": "text",
+   "html": "<i>L = SZM </i><i><sup>n</sup></i>",
+   "text": "L = SZM n"
+  },
+  {
+   "type": "text",
+   "html": "where <i>S</i> is the luminosity of the Sun, and <i>Z</i> and <i>n</i> are constants.",
+   "text": "where S is the luminosity of the Sun, and Z and n are constants."
+  }
+ ]
+}

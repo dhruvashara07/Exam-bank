@@ -1,0 +1,320 @@
+{
+ "id": "9702_2022MJ_22_q01",
+ "number": 1,
+ "segments": [],
+ "text": "",
+ "marks": 5,
+ "figures": [
+  {
+   "caption": "Fig. 1.1",
+   "page": 4,
+   "bbox": [
+    122.5,
+    140.0,
+    472.5,
+    237.0
+   ],
+   "id": "9702_2022MJ_22_q01b_fig1-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Table 1.1",
+   "page": 4,
+   "bbox": [
+    195.0,
+    415.5,
+    400.0,
+    548.5
+   ],
+   "id": "9702_2022MJ_22_q01b_table1-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      57.4,
+      570.0,
+      106.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 10.4,
+      "height_pt": 49.1
+     }
+    }
+   ],
+   "text": "1\n(a) In the following list, underline all units that are SI base units.\nampere   degree Celsius   kilogram   newton\n[1]",
+   "marks": 1,
+   "path": "1(a)",
+   "mark_scheme": [
+    {
+     "label": "1(a)",
+     "text": "only ampere and kilogram underlined",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        98.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> In the following list, underline all units that are SI base units.",
+     "text": "In the following list, underline all units that are SI base units."
+    },
+    {
+     "type": "text",
+     "html": "ampere degree Celsius kilogram newton",
+     "text": "ampere degree Celsius kilogram newton"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      109.4,
+      570.0,
+      574.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 16.4,
+      "height_pt": 464.6
+     }
+    }
+   ],
+   "text": "Fig. 1.1 shows a horizontal beam clamped at one end with a block attached to the other end.\nblock\ndirection\nof oscillations\nclamp\nbeam\nThe block is made to oscillate vertically.\nThe Young modulus E of the material of the beam is given by\nE = kM\nT2\nwhere M is the mass of the block,\nT is the period of the oscillations\nand\nk is a constant.\nA student determines the values and percentage uncertainties of k, M and T.\nTable 1.1 lists the percentage uncertainties.\npercentage\nquantity\nuncertainty\nk\n± 2.1%\n± 0.6%\nM\nT\n± 1.5%\nThe student uses the values of k, M and T to calculate the value of E as 8.245 × 109 Pa.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        30.0,
+        577.9,
+        570.0,
+        757.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "percentage uncertainty =  …… % [2]",
+        "working_gap_pt": 140.4,
+        "height_pt": 179.1
+       }
+      }
+     ],
+     "text": "Calculate the percentage uncertainty in the value of E.\npercentage uncertainty =  ..................................................... % [2]",
+     "marks": 2,
+     "path": "1(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(i)",
+       "text": "percentage uncertainty = 2.1 + 0.6 + (1.5 × 2)\n= 5.7%",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          101.0,
+          784.0,
+          148.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the percentage uncertainty in the value of <i>E</i>.",
+       "text": "Calculate the percentage uncertainty in the value of E."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "percentage uncertainty =",
+       "unit": "%"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        57.0,
+        570.0,
+        288.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "E = (…… ± ……) × 109 Pa [2]",
+        "working_gap_pt": 153.0,
+        "height_pt": 231.0
+       }
+      }
+     ],
+     "text": "Use your answer in (b)(i) to determine the value of E, with its absolute uncertainty, to an\nappropriate number of significant figures.\nE = (..................................... ± .....................................) × 109 Pa [2]\n[Total: 5]",
+     "marks": 2,
+     "path": "1(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(ii)",
+       "text": "= (5.7 / 100) × 8.245 × 10\nabsolute uncertainty\n9\n( = 4.7 × 10 Pa or 0.47 × 10 Pa)\n8\n9\nE = (8.2 ± 0.5) × 10 Pa\n9",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          150.8,
+          784.0,
+          225.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Use your answer in <b>(b)(i)</b> to determine the value of <i>E</i>, with its absolute uncertainty, to an appropriate number of significant figures.",
+       "text": "Use your answer in (b)(i) to determine the value of E, with its absolute uncertainty, to an appropriate number of significant figures."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "E = (",
+       "unit": ") × 109 Pa"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "1(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Fig. 1.1 shows a horizontal beam clamped at one end with a block attached to the other end.",
+     "text": "Fig. 1.1 shows a horizontal beam clamped at one end with a block attached to the other end."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2022MJ_22_q01b_fig1-1",
+     "caption": "Fig. 1.1"
+    },
+    {
+     "type": "text",
+     "html": "The block is made to oscillate vertically. The Young modulus <i>E</i> of the material of the beam is given by",
+     "text": "The block is made to oscillate vertically. The Young modulus E of the material of the beam is given by"
+    },
+    {
+     "type": "text",
+     "html": "<i>E</i> = \\(\\frac{\\text{kM}}{T ^{2}}\\)",
+     "text": "E = (kM)/(T2)"
+    },
+    {
+     "type": "text",
+     "html": "where <i>M</i> is the mass of the block,",
+     "text": "where M is the mass of the block,"
+    },
+    {
+     "type": "text",
+     "html": "<i>T</i> is the period of the oscillations",
+     "text": "T is the period of the oscillations"
+    },
+    {
+     "type": "text",
+     "html": "and <i>k</i> is a constant. A student determines the values and percentage uncertainties of <i>k</i>, <i>M</i> and <i>T</i>. Table 1.1 lists the percentage uncertainties.",
+     "text": "and k is a constant. A student determines the values and percentage uncertainties of k, M and T. Table 1.1 lists the percentage uncertainties."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2022MJ_22_q01b_table1-1",
+     "caption": "Table 1.1"
+    },
+    {
+     "type": "text",
+     "html": "The student uses the values of <i>k</i>, <i>M </i>and <i>T</i> to calculate the value of <i>E</i> as 8.245 × 10<sup>9</sup> Pa.",
+     "text": "The student uses the values of k, M and T to calculate the value of E as 8.245 × 109 Pa."
+    }
+   ]
+  }
+ ],
+ "total_marks": 5,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2022,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 2,
+ "paper_code": "9702/22",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

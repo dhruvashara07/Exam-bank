@@ -1,0 +1,367 @@
+{
+ "id": "9702_2022MJ_41_q04",
+ "number": 4,
+ "segments": [
+  {
+   "page": 10,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    708.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 76.4,
+    "height_pt": 651.0
+   }
+  }
+ ],
+ "text": "4\nA pendulum consists of a bob (small metal sphere) attached to the end of a piece of string. The\nother end of the string is attached to a fixed point. The bob oscillates with small oscillations about\nits equilibrium position, as shown in Fig. 4.1.\nstring\nL\nequilibrium\nbob\nposition\nx\noscillations\nThe length L of the pendulum, measured from the fixed point to the centre of the bob, is 1.24 m.\nThe acceleration a of the bob varies with its displacement x from the equilibrium position as shown\nin Fig. 4.2.\n0.4\na/ms–2\n0.2\n0 0\n–0.06\n–0.04\n–0.02\n0.02\n0.04\n0.06\nx/m\n–0.2\n–0.4",
+ "marks": 8,
+ "figures": [
+  {
+   "caption": "Fig. 4.1 (not to scale)",
+   "page": 10,
+   "bbox": [
+    126.0,
+    114.0,
+    451.5,
+    354.0
+   ],
+   "id": "9702_2022MJ_41_q04_fig4-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 4.2",
+   "page": 10,
+   "bbox": [
+    108.0,
+    431.0,
+    478.0,
+    706.0
+   ],
+   "id": "9702_2022MJ_41_q04_fig4-2",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 11,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      158.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 101.0
+     }
+    }
+   ],
+   "text": "State how Fig. 4.2 shows that the motion of the pendulum is simple harmonic.\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [2]",
+   "marks": 2,
+   "path": "4(a)",
+   "mark_scheme": [
+    {
+     "label": "4(a)",
+     "text": "straight line through origin shows that a is proportional to x\nnegative gradient shows that a is in opposite direction to x",
+     "codes": [
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        123.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "State how Fig. 4.2 shows that the motion of the pendulum is simple harmonic.",
+     "text": "State how Fig. 4.2 shows that the motion of the pendulum is simple harmonic."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        30.0,
+        161.0,
+        570.0,
+        329.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "ω =  …… rad s–1 [2]",
+        "working_gap_pt": 128.8,
+        "height_pt": 168.5
+       }
+      }
+     ],
+     "text": "Use Fig. 4.2 to determine the angular frequency ω of the oscillations.\nω =  .............................................. rad s–1 [2]",
+     "marks": 2,
+     "path": "4(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "4(b)(i)",
+       "text": "a = ω x\n2\n0\n0\nor\na = –ω x\n2\nor\nω = – gradient\n2\nω = √(0.40 / 0.050)\n= 2.8 rad s\n–1",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          125.4,
+          784.0,
+          251.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Use Fig. 4.2 to determine the angular frequency ω of the oscillations.",
+       "text": "Use Fig. 4.2 to determine the angular frequency ω of the oscillations."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "ω =",
+       "unit": "rad s–1"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        30.0,
+        332.4,
+        570.0,
+        579.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "k =  …… unit …… [2]",
+        "working_gap_pt": 129.8,
+        "height_pt": 246.6
+       }
+      }
+     ],
+     "text": "The angular frequency ω is related to the length L of the pendulum by\nk\nω  =\nL\nwhere k is a constant.\nUse your answer in (b)(i) to determine k. Give a unit with your answer.\nk =  .................................... unit .............. [2]",
+     "marks": 2,
+     "path": "4(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "4(b)(ii)",
+       "text": "k = ω L\n2\n= 2.8 × 1.24\n2\n= 9.7 m s\n–2",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          253.5,
+          784.0,
+          327.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The angular frequency ω is related to the length <i>L</i> of the pendulum by",
+       "text": "The angular frequency ω is related to the length L of the pendulum by"
+      },
+      {
+       "type": "text",
+       "html": "ω = \\(\\frac{k}{L}\\)",
+       "text": "ω = (k)/(L)"
+      },
+      {
+       "type": "text",
+       "html": "where <i>k</i> is a constant. Use your answer in <b>(b)(i)</b> to determine <i>k</i>. Give a unit with your answer.",
+       "text": "where k is a constant. Use your answer in (b)(i) to determine k. Give a unit with your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "k ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "4(b)"
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 11,
+     "bbox": [
+      30.0,
+      581.7,
+      570.0,
+      748.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 166.3
+     }
+    }
+   ],
+   "text": "While the pendulum is oscillating, the length of the string is increased in such a way that the\ntotal energy of the oscillations remains constant.\nSuggest and explain the qualitative effect of this change on the amplitude of the oscillations.\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [2]\n[Total: 8]",
+   "marks": 2,
+   "path": "4(c)",
+   "mark_scheme": [
+    {
+     "label": "4(c)",
+     "text": "(increasing L causes) ω to decrease\nor\nenergy (= ½ mωx0 ) = ½ mkx0 / L (and L increases)\n2 2\n2\nso amplitude increases",
+     "codes": [
+      "M1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        329.4,
+        784.0,
+        403.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "While the pendulum is oscillating, the length of the string is increased in such a way that the total energy of the oscillations remains constant. Suggest and explain the qualitative effect of this change on the amplitude of the oscillations.",
+     "text": "While the pendulum is oscillating, the length of the string is increased in such a way that the total energy of the oscillations remains constant. Suggest and explain the qualitative effect of this change on the amplitude of the oscillations."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "total_marks": 8,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2022,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 1,
+ "paper_code": "9702/41",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A pendulum consists of a bob (small metal sphere) attached to the end of a piece of string. The other end of the string is attached to a fixed point. The bob oscillates with small oscillations about its equilibrium position, as shown in Fig. 4.1.",
+   "text": "A pendulum consists of a bob (small metal sphere) attached to the end of a piece of string. The other end of the string is attached to a fixed point. The bob oscillates with small oscillations about its equilibrium position, as shown in Fig. 4.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2022MJ_41_q04_fig4-1",
+   "caption": "Fig. 4.1 (not to scale)"
+  },
+  {
+   "type": "text",
+   "html": "The length <i>L</i> of the pendulum, measured from the fixed point to the centre of the bob, is 1.24 m. The acceleration <i>a</i> of the bob varies with its displacement <i>x</i> from the equilibrium position as shown in Fig. 4.2.",
+   "text": "The length L of the pendulum, measured from the fixed point to the centre of the bob, is 1.24 m. The acceleration a of the bob varies with its displacement x from the equilibrium position as shown in Fig. 4.2."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2022MJ_41_q04_fig4-2",
+   "caption": "Fig. 4.2"
+  }
+ ]
+}

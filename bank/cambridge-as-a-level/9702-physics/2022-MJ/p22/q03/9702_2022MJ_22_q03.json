@@ -1,0 +1,504 @@
+{
+ "id": "9702_2022MJ_22_q03",
+ "number": 3,
+ "segments": [
+  {
+   "page": 8,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    329.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 46.6,
+    "height_pt": 272.0
+   }
+  }
+ ],
+ "text": "A man standing on a wall throws a small ball vertically upwards with a velocity of 5.6 m s–1. The\n3\nball leaves his hand when it is at a height of 3.1 m above the ground, as shown in Fig. 3.1.\nball\nvelocity 5.6ms–1\nman\n3.1m\nwall\nground\nAssume that air resistance is negligible.",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 3.1 (not to scale)",
+   "page": 8,
+   "bbox": [
+    194.0,
+    101.5,
+    400.0,
+    301.0
+   ],
+   "id": "9702_2022MJ_22_q03_fig3-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 3.2",
+   "page": 9,
+   "bbox": [
+    180.0,
+    140.5,
+    410.0,
+    366.0
+   ],
+   "id": "9702_2022MJ_22_q03c_fig3-2",
+   "part": "(c)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      331.7,
+      570.0,
+      537.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 166.4,
+      "height_pt": 205.3
+     }
+    }
+   ],
+   "text": "Show that the ball reaches a maximum height above the ground of 4.7 m.\n[2]",
+   "marks": 2,
+   "path": "3(a)",
+   "mark_scheme": [
+    {
+     "label": "3(a)",
+     "text": "v = u + 2as\n2\n2\ns = 5.6 / (2 × 9.81)\n2\n(max height =) 3.1 + 5.6 / (2 × 9.81) = 4.7 (m)\n2",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        150.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Show that the ball reaches a maximum height above the ground of 4.7 m.",
+     "text": "Show that the ball reaches a maximum height above the ground of 4.7 m."
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 166.4
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      539.7,
+      570.0,
+      745.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "time taken =  …… s [2]",
+      "working_gap_pt": 141.0,
+      "height_pt": 205.3
+     }
+    }
+   ],
+   "text": "The man does not catch the ball as it falls.\nCalculate the time taken for the ball to fall from its maximum height to the ground.\ntime taken =  ...................................................... s [2]",
+   "marks": 2,
+   "path": "3(b)",
+   "mark_scheme": [
+    {
+     "label": "3(b)",
+     "text": "1\ns =ut +\n2\nat\n2\n1\n4.7 =\n×9.81×t\n2\n2\nt = 0.98 s",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        152.4,
+        784.0,
+        256.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The man does not catch the ball as it falls. Calculate the time taken for the ball to fall from its maximum height to the ground.",
+     "text": "The man does not catch the ball as it falls. Calculate the time taken for the ball to fall from its maximum height to the ground."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "time taken =",
+     "unit": "s"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 9,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      381.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 79.4,
+      "height_pt": 324.0
+     }
+    }
+   ],
+   "text": "The ball leaves the man’s hand at time t = 0 and hits the ground at time t = T.\nOn Fig. 3.2, sketch a graph to show the variation of the velocity v of the ball with time t from\nt = 0 to t = T. Numerical values of v and t are not required. Assume that v is positive in the\nupward direction.\nv\n0\n0\nT\nt\n[3]",
+   "marks": 3,
+   "path": "3(c)",
+   "mark_scheme": [
+    {
+     "label": "3(c)",
+     "text": "line drawn from a non-zero speed at t = 0 to a greater speed at t = T\na single sloping straight line drawn from t = 0 to t = T\nline starts with a positive non-zero value of v and ends with a negative non-zero value of v",
+     "codes": [
+      "B1",
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        258.3,
+        784.0,
+        329.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The ball leaves the man’s hand at time <i>t</i> = 0 and hits the ground at time <i>t</i> = <i>T</i>. On Fig. 3.2, sketch a graph to show the variation of the velocity <i>v</i> of the ball with time <i>t</i> from <i>t</i> = 0 to <i>t</i> = <i>T</i>. Numerical values of <i>v</i> and <i>t</i> are not required. Assume that <i>v</i> is positive in the upward direction.",
+     "text": "The ball leaves the man’s hand at time t = 0 and hits the ground at time t = T. On Fig. 3.2, sketch a graph to show the variation of the velocity v of the ball with time t from t = 0 to t = T. Numerical values of v and t are not required. Assume that v is positive in the upward direction."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2022MJ_22_q03c_fig3-2",
+     "caption": "Fig. 3.2"
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 79.4
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 9,
+     "bbox": [
+      30.0,
+      383.9,
+      570.0,
+      433.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 1,
+      "answer_line": null,
+      "working_gap_pt": 10.4,
+      "height_pt": 49.1
+     }
+    }
+   ],
+   "text": "State what is represented by the gradient of the graph in (c).\n............................................................................................................................................. [1]",
+   "marks": 1,
+   "path": "3(d)",
+   "mark_scheme": [
+    {
+     "label": "3(d)",
+     "text": "acceleration (of the ball)",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        331.7,
+        784.0,
+        353.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "State what is represented by the gradient of the graph in <b>(c)</b>.",
+     "text": "State what is represented by the gradient of the graph in (c)."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 1
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "e",
+   "segments": [
+    {
+     "page": 9,
+     "bbox": [
+      30.0,
+      435.9,
+      570.0,
+      511.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 75.1
+     }
+    }
+   ],
+   "text": "The man now throws a second ball with the same velocity and from the same height as the\nfirst ball. The mass of the second ball is greater than that of the first ball. Assume that air\nresistance is still negligible.\nFor the first and second balls, compare:",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        30.0,
+        513.9,
+        570.0,
+        563.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 10.4,
+        "height_pt": 49.1
+       }
+      }
+     ],
+     "text": "the magnitudes of their accelerations\n..................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "3(e)(i)",
+     "mark_scheme": [
+      {
+       "label": "3(e)(i)",
+       "text": "(magnitudes of accelerations are) equal / same",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          356.1,
+          784.0,
+          378.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the magnitudes of their accelerations",
+       "text": "the magnitudes of their accelerations"
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        30.0,
+        565.9,
+        570.0,
+        641.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 11.0,
+        "height_pt": 75.1
+       }
+      }
+     ],
+     "text": "the speeds with which they hit the ground.\n..................................................................................................................................... [1]\n[Total: 10]",
+     "marks": 1,
+     "path": "3(e)(ii)",
+     "mark_scheme": [
+      {
+       "label": "3(e)(ii)",
+       "text": "(speeds are) equal / same",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          380.6,
+          784.0,
+          402.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the speeds with which they hit the ground.",
+       "text": "the speeds with which they hit the ground."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "3(e)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The man now throws a second ball with the same velocity and from the same height as the first ball. The mass of the second ball is greater than that of the first ball. Assume that air resistance is still negligible. For the first and second balls, compare:",
+     "text": "The man now throws a second ball with the same velocity and from the same height as the first ball. The mass of the second ball is greater than that of the first ball. Assume that air resistance is still negligible. For the first and second balls, compare:"
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2022,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 2,
+ "paper_code": "9702/22",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A man standing on a wall throws a small ball vertically upwards with a velocity of 5.6 m s<sup>–1</sup>. The ball leaves his hand when it is at a height of 3.1 m above the ground, as shown in Fig. 3.1.",
+   "text": "A man standing on a wall throws a small ball vertically upwards with a velocity of 5.6 m s–1. The ball leaves his hand when it is at a height of 3.1 m above the ground, as shown in Fig. 3.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2022MJ_22_q03_fig3-1",
+   "caption": "Fig. 3.1 (not to scale)"
+  },
+  {
+   "type": "text",
+   "html": "Assume that air resistance is negligible.",
+   "text": "Assume that air resistance is negligible."
+  }
+ ]
+}

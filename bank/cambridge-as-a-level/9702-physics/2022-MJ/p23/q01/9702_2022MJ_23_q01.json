@@ -1,0 +1,184 @@
+{
+ "id": "9702_2022MJ_23_q01",
+ "number": 1,
+ "segments": [
+  {
+   "page": 3,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    80.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 4.0,
+    "height_pt": 23.0
+   }
+  }
+ ],
+ "text": "1\nA solid metal sphere has a diameter of (3.42 ± 0.02) cm and a mass of (67 ± 2) g.",
+ "marks": 5,
+ "figures": [],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 3,
+     "bbox": [
+      30.0,
+      83.0,
+      570.0,
+      275.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "density =  …… g cm–3 [3]",
+      "working_gap_pt": 152.4,
+      "height_pt": 192.0
+     }
+    }
+   ],
+   "text": "Calculate the density, in g cm–3, of the metal.\ndensity =  .............................................. g cm–3 [3]",
+   "marks": 3,
+   "path": "1(a)",
+   "mark_scheme": [
+    {
+     "label": "1(a)",
+     "text": "ρ = m / V\nV = (4 / 3) × π × r\n3\n= (4 / 3) × π × (3.42 / 2)\n3\n( = 20.9 cm )\n3\nρ = 67 / 20.9\n= 3.2 g cm\n−3",
+     "codes": [
+      "C1",
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        89.3,
+        784.0,
+        239.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Calculate the density, in g cm<sup>–3</sup>, of the metal.",
+     "text": "Calculate the density, in g cm–3, of the metal."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "density =",
+     "unit": "g cm–3"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 3,
+     "bbox": [
+      30.0,
+      278.0,
+      570.0,
+      509.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "percentage uncertainty =  ……% [2]",
+      "working_gap_pt": 166.4,
+      "height_pt": 231.0
+     }
+    }
+   ],
+   "text": "Determine the percentage uncertainty in the density.\npercentage uncertainty =  ......................................................% [2]\n[Total: 5]",
+   "marks": 2,
+   "path": "1(b)",
+   "mark_scheme": [
+    {
+     "label": "1(b)",
+     "text": "%ρ = %m + 3 × %d\n= [(2 / 67) × 100] + [3 × (0.02 / 3.42) × 100]\n= 3.0% + 3 × 0.58%\n= 4.7% or 5%",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        241.8,
+        784.0,
+        341.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Determine the percentage uncertainty in the density.",
+     "text": "Determine the percentage uncertainty in the density."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "percentage uncertainty =",
+     "unit": "%"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "total_marks": 5,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2022,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 3,
+ "paper_code": "9702/23",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A solid metal sphere has a diameter of (3.42 ± 0.02) cm and a mass of (67 ± 2) g.",
+   "text": "A solid metal sphere has a diameter of (3.42 ± 0.02) cm and a mass of (67 ± 2) g."
+  }
+ ]
+}

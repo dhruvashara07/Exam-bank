@@ -1,0 +1,369 @@
+{
+ "id": "9702_2022MJ_22_q06",
+ "number": 6,
+ "segments": [],
+ "text": "",
+ "marks": 9,
+ "figures": [
+  {
+   "caption": "Fig. 6.1",
+   "page": 14,
+   "bbox": [
+    104.5,
+    87.5,
+    491.5,
+    198.5
+   ],
+   "id": "9702_2022MJ_22_q06a_fig6-1",
+   "part": "(a)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 6.2",
+   "page": 14,
+   "bbox": [
+    195.5,
+    495.5,
+    398.5,
+    705.0
+   ],
+   "id": "9702_2022MJ_22_q06b_fig6-2",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      447.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 138.0,
+      "height_pt": 390.5
+     }
+    }
+   ],
+   "text": "6\n(a) A network of three resistors of resistances R1, R2 and R3 is shown in Fig. 6.1.\nR1\nR2\nR3\nI\nV1\nV2\nV3\nV\nThe individual potential differences across the resistors are V1, V2 and V3. The current in the\ncombination of resistors is I and the total potential difference across the combination is V.\nShow that the combined resistance R of the network is given by\nR = R1 + R2 + R3.\n[2]",
+   "marks": 2,
+   "path": "6(a)",
+   "mark_scheme": [
+    {
+     "label": "6(a)",
+     "text": "V = V1 + V2 + V3\nIR = IR + IR + IR\nor (V / I) = (V / I) + (V / I) + (V / I)\n1\n2\n3\n1\n2\n3\nand\nR = R1 + R2 + R3",
+     "codes": [
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        58.0,
+        76.1,
+        784.0,
+        174.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> A network of three resistors of resistances <i>R</i><sub>1</sub>, <i>R</i><sub>2</sub> and <i>R</i><sub>3</sub> is shown in Fig. 6.1.",
+     "text": "A network of three resistors of resistances R1, R2 and R3 is shown in Fig. 6.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2022MJ_22_q06a_fig6-1",
+     "caption": "Fig. 6.1"
+    },
+    {
+     "type": "text",
+     "html": "The individual potential differences across the resistors are <i>V</i><sub>1</sub>, <i>V</i><sub>2</sub> and <i>V</i><sub>3</sub>. The current in the combination of resistors is <i>I</i> and the total potential difference across the combination is <i>V</i>. Show that the combined resistance <i>R</i> of the network is given by",
+     "text": "The individual potential differences across the resistors are V1, V2 and V3. The current in the combination of resistors is I and the total potential difference across the combination is V. Show that the combined resistance R of the network is given by"
+    },
+    {
+     "type": "text",
+     "html": "<i>R</i> = <i>R</i><sub>1</sub> + <i>R</i><sub>2</sub> + <i>R</i><sub>3</sub>.",
+     "text": "R = R1 + R2 + R3."
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 138.0
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      450.6,
+      570.0,
+      734.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 57.8,
+      "height_pt": 283.9
+     }
+    }
+   ],
+   "text": "A battery of electromotive force (e.m.f.) 8.0 V and negligible internal resistance is connected\nto a thermistor, a switch X and two fixed resistors, as shown in Fig. 6.2.\nR1\n6.0kΩ\nX\n8.0V\n4.0kΩ\nR2\nResistor R1 has resistance 6.0 kΩ and resistor R2 has resistance 4.0 kΩ.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        57.0,
+        570.0,
+        223.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "potential difference =  …… V [2]",
+        "working_gap_pt": 99.0,
+        "height_pt": 166.0
+       }
+      }
+     ],
+     "text": "Switch X is open.\nCalculate the potential difference across R1.\npotential difference =  ...................................................... V [2]",
+     "marks": 2,
+     "path": "6(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(i)",
+       "text": "V / 8.0 = 6.0 × 10 / (4.0 × 10 + 6.0 × 10 )\n3\n3\n3\nor\nI = 8.0 / (4.0 × 10 + 6.0 × 10 ) = 8.0 × 10\n3\n3\n–4\nV = 8.0 × 10\n× 6.0 × 10\n–4\n3\nV = 4.8 V",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          176.3,
+          784.0,
+          301.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Switch X is open. Calculate the potential difference across R<sub>1</sub>.",
+       "text": "Switch X is open. Calculate the potential difference across R1."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "potential difference =",
+       "unit": "V"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        226.0,
+        570.0,
+        462.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "current =  …… A [2]",
+        "working_gap_pt": 171.1,
+        "height_pt": 236.0
+       }
+      }
+     ],
+     "text": "Switch X is now closed. The resistance of the thermistor is 12.0 kΩ.\nCalculate the current in the battery.\ncurrent =  ...................................................... A [2]",
+     "marks": 2,
+     "path": "6(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(ii)",
+       "text": "total resistance in parallel = 3.0 × 10 (Ω) or 3.0 (kΩ)\n3\ncurrent = 8.0 / (3.0 × 10 + 6.0 × 10 )\n3\n3\n= 8.9 × 10 A\n–4",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          303.6,
+          784.0,
+          378.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Switch X is now closed. The resistance of the thermistor is 12.0 kΩ. Calculate the current in the battery.",
+       "text": "Switch X is now closed. The resistance of the thermistor is 12.0 kΩ. Calculate the current in the battery."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "current =",
+       "unit": "A"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "6(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A battery of electromotive force (e.m.f.) 8.0 V and negligible internal resistance is connected to a thermistor, a switch X and two fixed resistors, as shown in Fig. 6.2.",
+     "text": "A battery of electromotive force (e.m.f.) 8.0 V and negligible internal resistance is connected to a thermistor, a switch X and two fixed resistors, as shown in Fig. 6.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2022MJ_22_q06b_fig6-2",
+     "caption": "Fig. 6.2"
+    },
+    {
+     "type": "text",
+     "html": "Resistor R<sub>1</sub> has resistance 6.0 kΩ and resistor R<sub>2</sub> has resistance 4.0 kΩ.",
+     "text": "Resistor R1 has resistance 6.0 kΩ and resistor R2 has resistance 4.0 kΩ."
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 15,
+     "bbox": [
+      30.0,
+      464.7,
+      570.0,
+      683.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 5,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 218.3
+     }
+    }
+   ],
+   "text": "The switch X in the circuit in (b) remains closed. The temperature of the thermistor decreases.\nBy reference to the current in the battery, state and explain the effect, if any, of the decrease\nin temperature on the power produced by the battery.\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [3]\n[Total: 9]",
+   "marks": 3,
+   "path": "6(c)",
+   "mark_scheme": [
+    {
+     "label": "6(c)",
+     "text": "thermistor resistance increases\n(thermistor resistance increases so total resistance increases so) current decreases (in battery)\n(P = EI and E constant so) power decreases",
+     "codes": [
+      "B1",
+      "M1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        58.0,
+        380.3,
+        784.0,
+        452.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The switch X in the circuit in <b>(b) </b>remains closed. The temperature of the thermistor decreases. By reference to the current in the battery, state and explain the effect, if any, of the decrease in temperature on the power produced by the battery.",
+     "text": "The switch X in the circuit in (b) remains closed. The temperature of the thermistor decreases. By reference to the current in the battery, state and explain the effect, if any, of the decrease in temperature on the power produced by the battery."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 5
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "total_marks": 9,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2022,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 2,
+ "paper_code": "9702/22",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

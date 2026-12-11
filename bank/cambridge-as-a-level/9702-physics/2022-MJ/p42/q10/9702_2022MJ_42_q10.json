@@ -1,0 +1,503 @@
+{
+ "id": "9702_2022MJ_42_q10",
+ "number": 10,
+ "segments": [],
+ "text": "",
+ "marks": 11,
+ "figures": [
+  {
+   "caption": "Fig. 10.1",
+   "page": 20,
+   "bbox": [
+    94.5,
+    272.5,
+    499.5,
+    567.5
+   ],
+   "id": "9702_2022MJ_42_q10bi_fig10-1",
+   "part": "(b)(i)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 10.2",
+   "page": 21,
+   "bbox": [
+    157.0,
+    102.5,
+    442.0,
+    280.0
+   ],
+   "id": "9702_2022MJ_42_q10bii_fig10-2",
+   "part": "(b)(ii)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 20,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      158.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 101.0
+     }
+    }
+   ],
+   "text": "State what is meant by radioactive decay.\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [2]",
+   "marks": 2,
+   "path": "10(a)",
+   "mark_scheme": [
+    {
+     "label": "10(a)",
+     "text": "spontaneous emission of (ionising) radiation\nemission from unstable nucleus",
+     "codes": [
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        123.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "State what is meant by radioactive decay.",
+     "text": "State what is meant by radioactive decay."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 20,
+     "bbox": [
+      30.0,
+      161.0,
+      570.0,
+      224.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 63.5
+     }
+    }
+   ],
+   "text": "A radioactive sample consists of an isotope X of half-life T that decays to form a stable\nproduct. Only X and the stable product are present in the sample.\nAt time t = 0, the sample has an activity of A0 and contains N0 nuclei of X.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 20,
+       "bbox": [
+        30.0,
+        226.0,
+        570.0,
+        582.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 39.4,
+        "height_pt": 356.5
+       }
+      }
+     ],
+     "text": "On Fig. 10.1, sketch the variation with t of the number N of nuclei of X present in the\nsample. Your line should extend from time t = 0 to time t = 3T.\n1.00N0\nN\n0.75N0\n0.50N0\n0.25N0\n0\n0\nT\n2T\n3T\nt\n[3]",
+     "marks": 3,
+     "path": "10(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "10(b)(i)",
+       "text": "curve with decreasing negative gradient passing through (0, N0)\ncurve passing through (T, 0.5N0)\ncurve passing through (2T, 0.25N0) and (3T, 0.125N0)",
+       "codes": [
+        "B1",
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 16,
+         "bbox": [
+          58.0,
+          125.4,
+          784.0,
+          196.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "On Fig. 10.1, sketch the variation with <i>t</i> of the number<i> N</i> of nuclei of X present in the sample. Your line should extend from time <i>t</i> = 0 to time <i>t</i> = 3<i>T</i>.",
+       "text": "On Fig. 10.1, sketch the variation with t of the number N of nuclei of X present in the sample. Your line should extend from time t = 0 to time t = 3T."
+      },
+      {
+       "type": "figure",
+       "id": "9702_2022MJ_42_q10bi_fig10-1",
+       "caption": "Fig. 10.1"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 21,
+       "bbox": [
+        30.0,
+        57.0,
+        570.0,
+        295.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 40.6,
+        "height_pt": 238.0
+       }
+      }
+     ],
+     "text": "On Fig. 10.2, sketch the variation with N of the activity A of the sample for values of N\nbetween N = 0 and N = N0.\n1.0A0\nA\n0.5A0\n0\n0\n0.5N0\n1.0N0\nN\n[2]",
+     "marks": 2,
+     "path": "10(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "10(b)(ii)",
+       "text": "line through origin with positive gradient\nstraight line passing through (N0, A0)",
+       "codes": [
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 16,
+         "bbox": [
+          58.0,
+          198.8,
+          784.0,
+          245.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "On Fig. 10.2, sketch the variation with <i>N</i> of the activity <i>A</i> of the sample for values of <i>N</i> between <i>N</i> = 0 and <i>N</i> = <i>N</i><sub>0</sub>.",
+       "text": "On Fig. 10.2, sketch the variation with N of the activity A of the sample for values of N between N = 0 and N = N0."
+      },
+      {
+       "type": "figure",
+       "id": "9702_2022MJ_42_q10bii_fig10-2",
+       "caption": "Fig. 10.2"
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 40.6
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "10(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A radioactive sample consists of an isotope X of half-life <i>T</i> that decays to form a stable product. Only X and the stable product are present in the sample. At time <i>t</i> = 0, the sample has an activity of <i>A</i><sub>0</sub> and contains <i>N</i><sub>0</sub> nuclei of X.",
+     "text": "A radioactive sample consists of an isotope X of half-life T that decays to form a stable product. Only X and the stable product are present in the sample. At time t = 0, the sample has an activity of A0 and contains N0 nuclei of X."
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 21,
+     "bbox": [
+      30.0,
+      298.0,
+      570.0,
+      321.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 23.0
+     }
+    }
+   ],
+   "text": "State the name of the quantity represented by the gradient of your line in:",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 21,
+       "bbox": [
+        30.0,
+        324.0,
+        570.0,
+        373.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 10.4,
+        "height_pt": 49.0
+       }
+      }
+     ],
+     "text": "Fig. 10.1\n..................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "10(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "10(c)(i)",
+       "text": "activity",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 16,
+         "bbox": [
+          58.0,
+          247.7,
+          784.0,
+          270.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Fig. 10.1",
+       "text": "Fig. 10.1"
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 21,
+       "bbox": [
+        30.0,
+        376.0,
+        570.0,
+        425.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 10.4,
+        "height_pt": 49.0
+       }
+      }
+     ],
+     "text": "Fig. 10.2.\n..................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "10(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "10(c)(ii)",
+       "text": "decay constant",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 16,
+         "bbox": [
+          58.0,
+          272.1,
+          784.0,
+          294.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Fig. 10.2.",
+       "text": "Fig. 10.2."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "10(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "State the name of the quantity represented by the gradient of your line in:",
+     "text": "State the name of the quantity represented by the gradient of your line in:"
+    }
+   ]
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 21,
+     "bbox": [
+      30.0,
+      427.0,
+      570.0,
+      646.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "=  …… [2]",
+      "working_gap_pt": 138.5,
+      "height_pt": 219.0
+     }
+    }
+   ],
+   "text": "For the sample in (b), calculate the fraction N\nat time t = 1.70T.\nN0\nN\n=  ......................................................... [2]\nN0\n[Total: 11]",
+   "marks": 2,
+   "path": "10(d)",
+   "mark_scheme": [
+    {
+     "label": "10(d)",
+     "text": "N = N exp (– ln 2 × 1.70T / T)\n0\nN / N0 = 0.31",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        58.0,
+        296.6,
+        784.0,
+        344.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "For the sample in<b> (b)</b>, calculate the fraction \\(\\frac{N}{N_{0}}\\) at time<i> t</i> = 1.70<i>T</i>.",
+     "text": "For the sample in (b), calculate the fraction (N)/(N0) at time t = 1.70T."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "(N)/(N0) ="
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "total_marks": 11,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2022,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}
