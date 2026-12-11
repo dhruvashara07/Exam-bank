@@ -1,0 +1,198 @@
+{
+ "id": "9702_2022ON_53_q01",
+ "number": 1,
+ "segments": [
+  {
+   "page": 2,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    714.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 74.1,
+    "height_pt": 657.5
+   }
+  },
+  {
+   "page": 3,
+   "bbox": [
+    30.0,
+    60.5,
+    570.0,
+    779.5
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "lines",
+    "dotted_lines": 14,
+    "answer_line": null,
+    "working_gap_pt": 348.4,
+    "height_pt": 719.0
+   }
+  },
+  {
+   "page": 4,
+   "bbox": [
+    30.0,
+    80.5,
+    570.0,
+    769.0
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "lines",
+    "dotted_lines": 27,
+    "answer_line": null,
+    "working_gap_pt": 11.0,
+    "height_pt": 688.5
+   }
+  }
+ ],
+ "text": "1\nA thin copper sheet is suspended from a small hole near the top of the sheet and placed in a\nmagnetic field, as shown in Fig. 1.1.\nt\nhole\ncopper sheet\narea A\ndirection of\nmagnetic field\nThe sheet has area A and thickness t.\nThe sheet is displaced from its equilibrium position through a horizontal distance s0 and then\nreleased so that it oscillates perpendicular to the direction of the magnetic field. The horizontal\ndistance s of the sheet from its equilibrium position is measured after five complete oscillations.\nIt is suggested that s is related to A by the relationship\ns = s0e–ABKt\nwhere B is the magnetic flux density of the field and K is a constant.\nPlan a laboratory experiment to test the relationship between s and A.\nDraw a diagram showing the arrangement of your equipment.\nExplain how the results could be used to determine a value for K.\nIn your plan you should include:\nthe procedure to be followed\n●\nthe measurements to be taken\n●\nthe control of variables\n●\nthe analysis of the data\n●\nany safety precautions to be taken.\n●\nDiagram\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n.......................................................................................................................................................... [15]",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 1.1 (not to scale)",
+   "page": 2,
+   "bbox": [
+    139.5,
+    103.0,
+    457.5,
+    329.0
+   ],
+   "id": "9702_2022ON_53_q01_fig1-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "type": "structured",
+ "mark_scheme": [
+  {
+   "label": "1",
+   "text": "Defining the problem\nA is the independent variable and s is the dependent variable or vary A and measure s\nkeep B and t constant\nMethods of data collection\nlabelled diagram of workable experiment including:\n•\npin / rod through hole\n•\nsupported by a stand\n•\nsheet able to oscillate freely\n•\nat least one label from copper/sheet, hole, clamp, stand, rod, pin.\ndrawn clamped rule(r) parallel to the direction of the oscillations (by eye) (to measure s)\nuse rule(r) to measure lengths to determine A\nand\nA = length × breadth\nuse of micrometer to measure t\nMethod of Analysis\nplot a graph of ln s against A or equivalent\nrelationship valid if a straight line (with y-intercept = ln s0) is produced\ngradient\nK = −\nBt\n1\n(K = −\nfor A against ln s)\nBt×gradient",
+   "codes": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      58.0,
+      76.6,
+      783.9199829101562,
+      504.4
+     ]
+    }
+   ]
+  },
+  {
+   "label": "1",
+   "text": "Additional detail including safety considerations\nD1\nuse of cushion/sand box in case sheet falls\nor\nuse gloves to protect hands from cuts / sharp edges\nD2\nkeep (initial) distance between (copper) sheet and (poles of) magnet constant\nor\nkeep (initial) distance between (copper) sheet and coil(s) constant\nD3\nkeep s0 constant\nD4\nmethod to ensure s0 is constant, e.g. initially line up (corner of) plate with fiducial marker / vertical pin to keep s0\nconstant\nD5\nmethod to determine s using video camera:\n•\nrule(r) in a position to measure s in the diagram\n•\nvideo camera shown in diagram or description of use of video camera\n•\nplayback video recording by frame by frame / slow motion (to measure s)\nD6\nrepeat measurements of t in different positions and average t\nD7\nmeasure B/magnetic flux density using a (calibrated) Hall probe\nD8\nadditional detail on use of Hall probe, e.g. adjust probe until maximum value\nor\nmeasure B using Hall probe first in one direction and then in the opposite direction and average\nD9\ndrawn method to create a magnetic field perpendicular to the area of the sheet, e.g. pair of magnets/horseshoe\nmagnet/pair of coils connected to a (d.c.) supply\nD10 repeat experiment for each A and average s",
+   "codes": [
+    "6"
+   ],
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      58.0,
+      76.6,
+      783.9199829101562,
+      484.7
+     ]
+    }
+   ]
+  }
+ ],
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2022,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 5,
+ "variant": 3,
+ "paper_code": "9702/53",
+ "paper_type": "planning_analysis_evaluation",
+ "total_marks": 15,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A thin copper sheet is suspended from a small hole near the top of the sheet and placed in a magnetic field, as shown in Fig. 1.1.",
+   "text": "A thin copper sheet is suspended from a small hole near the top of the sheet and placed in a magnetic field, as shown in Fig. 1.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2022ON_53_q01_fig1-1",
+   "caption": "Fig. 1.1 (not to scale)"
+  },
+  {
+   "type": "text",
+   "html": "The sheet has area <i>A</i> and thickness <i>t</i>. The sheet is displaced from its equilibrium position through a horizontal distance <i>s</i><sub>0</sub> and then released so that it oscillates perpendicular to the direction of the magnetic field. The horizontal distance <i>s</i> of the sheet from its equilibrium position is measured after five complete oscillations. It is suggested that <i>s</i> is related to <i>A</i> by the relationship",
+   "text": "The sheet has area A and thickness t. The sheet is displaced from its equilibrium position through a horizontal distance s0 and then released so that it oscillates perpendicular to the direction of the magnetic field. The horizontal distance s of the sheet from its equilibrium position is measured after five complete oscillations. It is suggested that s is related to A by the relationship"
+  },
+  {
+   "type": "text",
+   "html": "<i>s</i> = <i>s</i><sub>0</sub>e<sup>–</sup>",
+   "text": "s = s0e–"
+  },
+  {
+   "type": "text",
+   "html": "<i>ABKt</i>",
+   "text": "ABKt"
+  },
+  {
+   "type": "text",
+   "html": "where <i>B</i> is the magnetic flux density of the field and <i>K</i> is a constant. Plan a laboratory experiment to test the relationship between <i>s</i> and <i>A</i>. Draw a diagram showing the arrangement of your equipment. Explain how the results could be used to determine a value for <i>K</i>. In your plan you should include: ● the procedure to be followed ● the measurements to be taken ● the control of variables ● the analysis of the data ● any safety precautions to be taken.",
+   "text": "where B is the magnetic flux density of the field and K is a constant. Plan a laboratory experiment to test the relationship between s and A. Draw a diagram showing the arrangement of your equipment. Explain how the results could be used to determine a value for K. In your plan you should include: ● the procedure to be followed ● the measurements to be taken ● the control of variables ● the analysis of the data ● any safety precautions to be taken."
+  },
+  {
+   "type": "answer",
+   "kind": "space",
+   "height_pt": 74.1
+  },
+  {
+   "type": "text",
+   "html": "<b>Diagram</b>",
+   "text": "Diagram"
+  },
+  {
+   "type": "answer",
+   "kind": "lines",
+   "lines": 14
+  },
+  {
+   "type": "answer",
+   "kind": "lines",
+   "lines": 27
+  },
+  {
+   "type": "marks",
+   "value": 15
+  }
+ ]
+}

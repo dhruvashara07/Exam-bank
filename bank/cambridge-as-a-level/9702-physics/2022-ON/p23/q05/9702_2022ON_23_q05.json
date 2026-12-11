@@ -1,0 +1,535 @@
+{
+ "id": "9702_2022ON_23_q05",
+ "number": 5,
+ "segments": [],
+ "text": "",
+ "marks": 14,
+ "figures": [
+  {
+   "caption": "Fig. 5.1",
+   "page": 12,
+   "bbox": [
+    208.5,
+    204.5,
+    386.5,
+    500.5
+   ],
+   "id": "9702_2022ON_23_q05b_fig5-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 12,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      158.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 101.0
+     }
+    }
+   ],
+   "text": "5\n(a) State Kirchhoff’s second law.\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [2]",
+   "marks": 2,
+   "path": "5(a)",
+   "mark_scheme": [
+    {
+     "label": "5(a)",
+     "text": "sum of e.m.f.(s) = sum of p.d.(s)\nor\n(algebraic) sum of e.m.f.(s) and p.d.(s) is zero\naround a loop / around a closed circuit",
+     "codes": [
+      "M1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        58.0,
+        76.6,
+        783.9199829101562,
+        148.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> State Kirchhoff’s second law.",
+     "text": "State Kirchhoff’s second law."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 12,
+     "bbox": [
+      30.0,
+      161.0,
+      570.0,
+      552.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 50.4,
+      "height_pt": 391.5
+     }
+    }
+   ],
+   "text": "Three identical cells, each of electromotive force (e.m.f.) 1.5 V and internal resistance 590 mΩ,\nare connected in parallel across a conductor, as shown in Fig. 5.1.\n1.5V\n590mΩ\n1.5V\n590mΩ\n1.5V\n590mΩ\nconductor\nA\nB\nThe conductor is composed of two cylindrical sections A and B.\nThe total resistance of the circuit is 2.2 Ω.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        30.0,
+        557.6,
+        570.0,
+        736.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 140.4,
+        "height_pt": 178.9
+       }
+      }
+     ],
+     "text": "Show that the resistance of the conductor is 2.0 Ω.\n[2]",
+     "marks": 2,
+     "path": "5(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(i)",
+       "text": "1 / r(T) = 1 / 0.59 + 1 / 0.59 + 1 / 0.59\n=) 0.197 (Ω)\n(r\n(T)\n(R =) 2.2 – 0.197 = 2.0 Ω\nor\nI = 1.5 / 2.2 (= 0.68 A) and i = 0.68 / 3 (where I is the circuit current and i is the current from each cell)\n(E = IR + ir =) 1.5 = 0.68R + (0.68 / 3) × 0.59 and R = 2.0 Ω",
+       "codes": [
+        "B1",
+        "A1",
+        "(B1)",
+        "(A1)"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          58.0,
+          150.8,
+          783.9199829101562,
+          299.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Show that the resistance of the conductor is 2.0 Ω.",
+       "text": "Show that the resistance of the conductor is 2.0 Ω."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 140.4
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        30.0,
+        57.0,
+        570.0,
+        171.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "current =  …… A [2]",
+        "working_gap_pt": 75.4,
+        "height_pt": 114.0
+       }
+      }
+     ],
+     "text": "Calculate the current in the conductor.\ncurrent =  ...................................................... A [2]",
+     "marks": 2,
+     "path": "5(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(ii)",
+       "text": "current = 1.5 / 2.2\n= 0.68 A\nor\np.d. across cell = p.d. across conductor\n1.5 – 0.59I = 3I × 2.0 so I = 0.228 A (where I is current in cell)\ncurrent = 3 × 0.228\n= 0.68 A\nor\ncurrent in conductor = 3 × current in cell\nV / 2.0 = 3 × (1.5 – V) / 0.59 (where V is p.d. across conductor)\nV = 1.37 V\ncurrent = 1.37 / 2.0\n= 0.68 A",
+       "codes": [
+        "C1",
+        "A1",
+        "(C1)",
+        "(A1)",
+        "(C1)",
+        "(A1)"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          76.6,
+          783.9199829101562,
+          399.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the current in the conductor.",
+       "text": "Calculate the current in the conductor."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "current =",
+       "unit": "A"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "5(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Three identical cells, each of electromotive force (e.m.f.) 1.5 V and internal resistance 590 mΩ, are connected in parallel across a conductor, as shown in Fig. 5.1.",
+     "text": "Three identical cells, each of electromotive force (e.m.f.) 1.5 V and internal resistance 590 mΩ, are connected in parallel across a conductor, as shown in Fig. 5.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2022ON_23_q05b_fig5-1",
+     "caption": "Fig. 5.1"
+    },
+    {
+     "type": "text",
+     "html": "The conductor is composed of two cylindrical sections A and B. The total resistance of the circuit is 2.2 Ω.",
+     "text": "The conductor is composed of two cylindrical sections A and B. The total resistance of the circuit is 2.2 Ω."
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 13,
+     "bbox": [
+      30.0,
+      174.0,
+      570.0,
+      237.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 63.5
+     }
+    }
+   ],
+   "text": "The two cylindrical sections A and B of the conductor in Fig. 5.1 are made from the same\nmaterial and have the same length.\nThe diameter of section A is 4.3 mm and the diameter of section B is 7.6 mm.\nThe resistance of section A is RA and the resistance of section B is RB.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        30.0,
+        238.0,
+        570.0,
+        413.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "=  …… [3]",
+        "working_gap_pt": 108.5,
+        "height_pt": 175.5
+       }
+      }
+     ],
+     "text": "Calculate the ratio RA\n.\nRB\nRA\n=  ......................................................... [3]\nRB",
+     "marks": 3,
+     "path": "5(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "5(c)(i)",
+       "text": "R = ρL / A\nR = 4ρL / πd\n2\n(ρ and L are the same so)\nRA / RB = 7.6 / 4.3\n2\n2\n= 3.1",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          402.0,
+          783.9199829101562,
+          526.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the ratio \\(\\frac{R_{A}}{R}\\) .",
+       "text": "Calculate the ratio (RA)/(R) ."
+      },
+      {
+       "type": "text",
+       "html": "<sub>B</sub>",
+       "text": "B"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "(RA)/(R) ="
+      },
+      {
+       "type": "text",
+       "html": "<sub>B</sub>",
+       "text": "B"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        30.0,
+        421.0,
+        570.0,
+        665.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "ratio =  …… [2]",
+        "working_gap_pt": 142.4,
+        "height_pt": 244.5
+       }
+      }
+     ],
+     "text": "Calculate the ratio\naverage drift speed of free electrons in section A\naverage drift speed of free electrons in section B .\nExplain your reasoning.\nratio =  ......................................................... [2]",
+     "marks": 2,
+     "path": "5(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "5(c)(ii)",
+       "text": "I = Anvq and I, n, q are same / equal / constant\n2\nv\nA\nd\nA\nB\nB\n=\n=\nv\nA\n2\nd\nB\nA\nA\nratio = 7.6 / 4.3\n2\n2\n= 3.1",
+       "codes": [
+        "B1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          76.6,
+          783.9199829101562,
+          197.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the ratio",
+       "text": "Calculate the ratio"
+      },
+      {
+       "type": "text",
+       "html": "average drift speed of free electrons in section A",
+       "text": "average drift speed of free electrons in section A"
+      },
+      {
+       "type": "text",
+       "html": ".",
+       "text": "."
+      },
+      {
+       "type": "text",
+       "html": "average drift speed of free electrons in section B",
+       "text": "average drift speed of free electrons in section B"
+      },
+      {
+       "type": "text",
+       "html": "Explain your reasoning.",
+       "text": "Explain your reasoning."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "ratio ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "5(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The two cylindrical sections A and B of the conductor in Fig. 5.1 are made from the same material and have the same length. The diameter of section A is 4.3 mm and the diameter of section B is 7.6 mm. The resistance of section A is <i>R</i><sub>A</sub> and the resistance of section B is <i>R</i><sub>B</sub>.",
+     "text": "The two cylindrical sections A and B of the conductor in Fig. 5.1 are made from the same material and have the same length. The diameter of section A is 4.3 mm and the diameter of section B is 7.6 mm. The resistance of section A is RA and the resistance of section B is RB."
+    }
+   ]
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      275.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 5,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 218.0
+     }
+    }
+   ],
+   "text": "The circuit of Fig. 5.1 is altered by removing one of the cells.\nState and explain the effect, if any, of this change on the potential difference across the\nconductor.\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [3]\n[Total: 14]",
+   "marks": 3,
+   "path": "5(d)",
+   "mark_scheme": [
+    {
+     "label": "5(d)",
+     "text": "combined internal resistance (of the cells) will be greater\nor\ntotal / circuit resistance (of circuit) greater (because a parallel resistance removed)\nmore ‘lost volts’ (inside each cell) or internal resistances take a greater share of total p.d. or conductor gets a smaller share\nof the total p.d. or current in conductor/total current decreases\n(so) potential difference (across conductor) decreases",
+     "codes": [
+      "B1",
+      "M1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        58.0,
+        199.5,
+        783.9199829101562,
+        308.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The circuit of Fig. 5.1 is altered by removing one of the cells. State and explain the effect, if any, of this change on the potential difference across the conductor.",
+     "text": "The circuit of Fig. 5.1 is altered by removing one of the cells. State and explain the effect, if any, of this change on the potential difference across the conductor."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 5
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "total_marks": 14,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2022,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 2,
+ "variant": 3,
+ "paper_code": "9702/23",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

@@ -1,0 +1,756 @@
+{
+ "id": "9702_2022ON_31_q01",
+ "number": 1,
+ "segments": [
+  {
+   "page": 2,
+   "bbox": [
+    30.0,
+    83.0,
+    570.0,
+    106.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 4.0,
+    "height_pt": 23.0
+   }
+  }
+ ],
+ "text": "1\nIn this experiment, you will investigate oscillations of card shapes.",
+ "marks": 20,
+ "figures": [
+  {
+   "caption": "Fig. 1.1 (not to scale)",
+   "page": 2,
+   "bbox": [
+    190.5,
+    162.5,
+    404.0,
+    343.5
+   ],
+   "id": "9702_2022ON_31_q01a_fig1-1",
+   "part": "(a)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 1.2 (not to scale)",
+   "page": 2,
+   "bbox": [
+    139.5,
+    389.0,
+    455.5,
+    548.5
+   ],
+   "id": "9702_2022ON_31_q01a_fig1-2",
+   "part": "(a)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 1.3",
+   "page": 3,
+   "bbox": [
+    144.0,
+    99.5,
+    451.0,
+    245.0
+   ],
+   "id": "9702_2022ON_31_q01a_fig1-3",
+   "part": "(a)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 1.4",
+   "page": 3,
+   "bbox": [
+    124.0,
+    381.5,
+    471.0,
+    551.5
+   ],
+   "id": "9702_2022ON_31_q01b_fig1-4",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2022ON_31_q01diii_grid1",
+   "caption": null,
+   "page": 5,
+   "bbox": [
+    68.9,
+    63.0,
+    526.4,
+    747.3
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(d)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 2,
+     "bbox": [
+      30.0,
+      109.0,
+      570.0,
+      550.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 104.3,
+      "height_pt": 441.5
+     }
+    },
+    {
+     "page": 3,
+     "bbox": [
+      30.0,
+      60.5,
+      570.0,
+      312.0
+     ],
+     "continued": true,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "d =  …… [1]",
+      "working_gap_pt": 70.9,
+      "height_pt": 251.5
+     }
+    }
+   ],
+   "text": "You have been provided with a circular card of radius 10.0 cm.\nDraw a circle on the card of radius 9.0 cm, as shown in Fig. 1.1.\n●\ncard\n9.0cm\nFold the card in half. Cut carefully along the line, as shown in Fig. 1.2, and keep both\n●\nparts of the card.\nfolded edge\nfolded edge\nThe distance between the centre of one side of the card shape and the centre of the\n●\nother side is d, as shown in Fig. 1.3.\nd\nfolded edge\nfolded edge\ncard shape\nMeasure and record d.\nd =  ......................................................... [1]",
+   "marks": 1,
+   "path": "1(a)",
+   "mark_scheme": [
+    {
+     "label": "1(a)",
+     "text": "Value of d with unit and in the range 18.0–20.0 cm.",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        58.0,
+        76.6,
+        783.9199829101562,
+        98.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "You have been provided with a circular card of radius 10.0 cm. ● Draw a circle on the card of radius 9.0 cm, as shown in Fig. 1.1.",
+     "text": "You have been provided with a circular card of radius 10.0 cm. ● Draw a circle on the card of radius 9.0 cm, as shown in Fig. 1.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2022ON_31_q01a_fig1-1",
+     "caption": "Fig. 1.1 (not to scale)"
+    },
+    {
+     "type": "text",
+     "html": "● Fold the card in half. Cut carefully along the line, as shown in Fig. 1.2, and keep both parts of the card.",
+     "text": "● Fold the card in half. Cut carefully along the line, as shown in Fig. 1.2, and keep both parts of the card."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2022ON_31_q01a_fig1-2",
+     "caption": "Fig. 1.2 (not to scale)"
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 104.3
+    },
+    {
+     "type": "text",
+     "html": "● The distance between the centre of one side of the card shape and the centre of the other side is <i>d</i>, as shown in Fig. 1.3.",
+     "text": "● The distance between the centre of one side of the card shape and the centre of the other side is d, as shown in Fig. 1.3."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2022ON_31_q01a_fig1-3",
+     "caption": "Fig. 1.3"
+    },
+    {
+     "type": "text",
+     "html": "Measure and record <i>d</i>.",
+     "text": "Measure and record d."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "d ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 3,
+     "bbox": [
+      30.0,
+      315.0,
+      570.0,
+      727.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "T =  …… [2]",
+      "working_gap_pt": 93.7,
+      "height_pt": 412.5
+     }
+    }
+   ],
+   "text": "●\nStand the card shape on the bench.\nAdjust the loops of card until the distance between the points where the loops touch the\n●\nbench is approximately 3 cm, as shown in Fig. 1.4.\nloops of card\nbench\n≈ 3cm\nGently press down one side of the card shape through a short distance. Release the\n●\ncard shape so that it oscillates.\nDetermine the period T of these oscillations.\n●\nT =  ......................................................... [2]",
+   "marks": 2,
+   "path": "1(b)",
+   "mark_scheme": [
+    {
+     "label": "1(b)",
+     "text": "Value of T on the answer line with unit and in the range 0.4–1.0 s.\nEvidence of repeat readings: at least two values of at least 5T.",
+     "codes": [
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        58.0,
+        101.0,
+        783.9199829101562,
+        147.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "● Stand the card shape on the bench. ● Adjust the loops of card until the distance between the points where the loops touch the",
+     "text": "● Stand the card shape on the bench. ● Adjust the loops of card until the distance between the points where the loops touch the"
+    },
+    {
+     "type": "text",
+     "html": "bench is approximately 3 cm, as shown in Fig. 1.4.",
+     "text": "bench is approximately 3 cm, as shown in Fig. 1.4."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2022ON_31_q01b_fig1-4",
+     "caption": "Fig. 1.4"
+    },
+    {
+     "type": "text",
+     "html": "● Gently press down one side of the card shape through a short distance. Release the card shape so that it oscillates. ● Determine the period <i>T</i> of these oscillations.",
+     "text": "● Gently press down one side of the card shape through a short distance. Release the card shape so that it oscillates. ● Determine the period T of these oscillations."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "T ="
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      431.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 271.0,
+      "height_pt": 374.0
+     }
+    }
+   ],
+   "text": "Use the remaining card to cut out shapes of smaller radius, each with the same width of\n1.0 cm.\nFor each card shape, measure d and repeat (b). Repeat until you have five sets of values of\nd and T.\nRecord your results in a table. Include values of T2 in your table.\n[8]",
+   "marks": 8,
+   "path": "1(c)",
+   "mark_scheme": [
+    {
+     "label": "1(c)",
+     "text": "Five sets of readings of d (different values) and time with correct trend (as d decreases, time decreases) and without help\nfrom the Supervisor scores 4 marks, four sets scores 3 marks etc.\nRange: dmin ⩽ 9.5 cm.\nColumn headings:\nEach column heading must contain a quantity and a unit where appropriate.\nThe presentation of quantity and unit must conform to accepted scientific convention e.g. d / cm , T / s,T / s .\n2\n2\nConsistency:\nAll values of raw d must be given to the nearest mm.\nCalculation: Values of T are correct.\n2",
+     "codes": [
+      "4",
+      "1",
+      "1",
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        58.0,
+        149.9,
+        783.9199829101562,
+        320.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Use the remaining card to cut out shapes of smaller radius, each with the same width of 1.0 cm. For each card shape, measure <i>d</i> and repeat <b>(b)</b>. Repeat until you have five sets of values of <i>d</i> and <i>T</i>. Record your results in a table. Include values of <i>T</i><sup>2</sup> in your table.",
+     "text": "Use the remaining card to cut out shapes of smaller radius, each with the same width of 1.0 cm. For each card shape, measure d and repeat (b). Repeat until you have five sets of values of d and T. Record your results in a table. Include values of T2 in your table."
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 271.0
+    },
+    {
+     "type": "marks",
+     "value": 8
+    }
+   ]
+  },
+  {
+   "label": "d",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        30.0,
+        434.0,
+        570.0,
+        457.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 3.2,
+        "height_pt": 23.0
+       }
+      }
+     ],
+     "text": "Plot a graph of T2 on the y‑axis against d on the x‑axis.\n[3]",
+     "marks": 3,
+     "path": "1(d)(i)",
+     "mark_scheme": [
+      {
+       "label": "1(d)(i)",
+       "text": "Axes:\nSensible scales must be used, no awkward scales (e.g. 3:10 or fractions).\nScales must be chosen so that the plotted points occupy at least half the graph grid in both the x and y directions.\nAxes must be labelled with the quantity that is being plotted.\nScale markings must be no more than 2 cm (one large square) apart.\nPlotting of points:\nAll observations in the table must be plotted on the grid.\nDiameter of plotted points must be ⩽ half a small square.\nPoints must be plotted to an accuracy of half a small square in both x and y directions.\nQuality:\nAll points in the table must be plotted (at least 4) on the grid for this mark to be awarded.\nTrend of points must be positive.\nIt must be possible to draw a straight line that is within ± 1.0 cm (± 0.01 m) (to scale) on the d axis of all plotted points.",
+       "codes": [
+        "1",
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          58.0,
+          323.1,
+          783.9199829101562,
+          520.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of <i>T</i><sup>2</sup> on the <i>y</i>‑axis against <i>d</i> on the <i>x</i>‑axis.",
+       "text": "Plot a graph of T2 on the y‑axis against d on the x‑axis."
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        30.0,
+        460.0,
+        570.0,
+        483.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 23.0
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit.\n[1]",
+     "marks": 1,
+     "path": "1(d)(ii)",
+     "mark_scheme": [
+      {
+       "label": "1(d)(ii)",
+       "text": "Line of best fit:\n‘Best fit’ is judged by the balance of all points on the grid (at least 4) about the candidate’s line. There must be an even\ndistribution of points either side of the line along the full length.\nCandidates do not need to identify an anomalous point. However if there is a point off trend, it may be identified as\nanomalous by circling or labelling it. There must be at least 4 points left after one anomalous point is disregarded.\nLines must not be kinked or thicker than half a small square.",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          58.0,
+          76.6,
+          783.9199829101562,
+          162.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit.",
+       "text": "Draw the straight line of best fit."
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        30.0,
+        486.0,
+        570.0,
+        717.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 2,
+        "answer_line": "gradient =  ……",
+        "working_gap_pt": 153.4,
+        "height_pt": 231.0
+       }
+      },
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        60.5,
+        570.0,
+        751.0
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 0,
+        "height_pt": 690.5
+       }
+      }
+     ],
+     "text": "Determine the gradient and y‑intercept of this line.\ngradient =  ...............................................................\ny‑intercept =  ...............................................................\n[2]",
+     "marks": 2,
+     "path": "1(d)(iii)",
+     "mark_scheme": [
+      {
+       "label": "1(d)(iii)",
+       "text": "Gradient:\nThe hypotenuse of the triangle used must be greater than half the length of the drawn line.\nBoth read-offs must be accurate to half a small square in both the x and y directions.\nMethod of calculation must be correct (not Δx / Δy).\nGradient sign on answer line matches graph drawn.",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          58.0,
+          164.3,
+          783.9199829101562,
+          237.9
+         ]
+        }
+       ]
+      },
+      {
+       "label": "1(d)(iii)",
+       "text": "y-intercept:\nCorrect read-off from a point on the line and substituted into y = mx + c or an equivalent expression.\nRead-off accurate to half a small square in both x and y directions.\nor\nIntercept read directly from the graph, with read-off at d = 0, accurate to half a small square.",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          58.0,
+          240.2,
+          783.9199829101562,
+          313.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient and <i>y</i>‑intercept of this line.",
+       "text": "Determine the gradient and y‑intercept of this line."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "y‑intercept ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "figure",
+       "id": "9702_2022ON_31_q01diii_grid1",
+       "caption": null
+      }
+     ]
+    }
+   ],
+   "path": "1(d)"
+  },
+  {
+   "label": "e",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      288.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "A =  ……",
+      "working_gap_pt": 63.0,
+      "height_pt": 231.0
+     }
+    }
+   ],
+   "text": "It is suggested that the quantities T and d are related by the equation\nT2 = Ad + B\nwhere A and B are constants.\nUsing your answers in (d)(iii), determine the values of A and B.\nGive appropriate units.\nA =  ...............................................................\nB =  ...............................................................\n[2]",
+   "marks": 2,
+   "path": "1(e)",
+   "mark_scheme": [
+    {
+     "label": "1(e)",
+     "text": "Value of A = candidate’s gradient and value of B = candidate’s intercept.\nValues must not be written as fractions.\nUnit for A correct e.g. s cm\n2\n–1\nor s m\n2\n–1\nor s mm\n2\n–1\nand unit for B is s .\n2",
+     "codes": [
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        58.0,
+        315.2,
+        783.9199829101562,
+        374.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "It is suggested that the quantities <i>T</i> and <i>d</i> are related by the equation",
+     "text": "It is suggested that the quantities T and d are related by the equation"
+    },
+    {
+     "type": "text",
+     "html": "<i>T</i><sup>2</sup> = <i>Ad</i> + <i>B</i>",
+     "text": "T2 = Ad + B"
+    },
+    {
+     "type": "text",
+     "html": "where <i>A</i> and <i>B</i> are constants. Using your answers in <b>(d)(iii)</b>, determine the values of <i>A</i> and <i>B</i>. Give appropriate units.",
+     "text": "where A and B are constants. Using your answers in (d)(iii), determine the values of A and B. Give appropriate units."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "A ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "B ="
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "f",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      291.0,
+      570.0,
+      524.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "g =  …… [1]",
+      "working_gap_pt": 78.3,
+      "height_pt": 233.5
+     }
+    }
+   ],
+   "text": "Theory suggests that\nA = 2π2\ng\nwhere g is the acceleration of free fall.\nUse your value of A in (e) to determine a value for g.\nGive an appropriate unit.\ng =  ......................................................... [1]\n[Total: 20]",
+   "marks": 1,
+   "path": "1(f)",
+   "mark_scheme": [
+    {
+     "label": "1(f)",
+     "text": "g correctly calculated with a consistent unit.",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        58.0,
+        376.8,
+        783.9199829101562,
+        399.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Theory suggests that",
+     "text": "Theory suggests that"
+    },
+    {
+     "type": "text",
+     "html": "<i>A</i> = \\(\\frac{2π^{2}}{g}\\)",
+     "text": "A = (2π2)/(g)"
+    },
+    {
+     "type": "text",
+     "html": "where <i>g</i> is the acceleration of free fall. Use your value of <i>A</i> in <b>(e)</b> to determine a value for <i>g</i>. Give an appropriate unit.",
+     "text": "where g is the acceleration of free fall. Use your value of A in (e) to determine a value for g. Give an appropriate unit."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "g ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  }
+ ],
+ "total_marks": 20,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2022,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 3,
+ "variant": 1,
+ "paper_code": "9702/31",
+ "paper_type": "advanced_practical_skills",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "In this experiment, you will investigate oscillations of card shapes.",
+   "text": "In this experiment, you will investigate oscillations of card shapes."
+  }
+ ]
+}

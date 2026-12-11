@@ -1,0 +1,428 @@
+{
+ "id": "9702_2022ON_42_q06",
+ "number": 6,
+ "segments": [
+  {
+   "page": 14,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    546.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 114.4,
+    "height_pt": 489.5
+   }
+  }
+ ],
+ "text": "6\nA capacitor of capacitance C and a resistor of resistance R are connected as shown in Fig. 6.1.\nC\nR\nInitially, the capacitor is charged and the switch is open.\nThe switch is closed at time t = 0.\nFig. 6.2 and Fig. 6.3 show, respectively, the variations with t of the charge Q on the capacitor and\nthe potential difference (p.d.) V across the resistor.\n1.0\n10\nQ/mC\nV/V\n0.5\n5\n0\n0\n0\n5\n10\n15\n0\n5\n10\n15\nt/s\nt/s",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 6.1",
+   "page": 14,
+   "bbox": [
+    192.0,
+    88.0,
+    402.5,
+    263.0
+   ],
+   "id": "9702_2022ON_42_q06_fig6-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 6.2",
+   "page": 14,
+   "bbox": [
+    66.0,
+    365.5,
+    528.4,
+    544.5
+   ],
+   "id": "9702_2022ON_42_q06_fig6-2",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 6.3",
+   "page": 14,
+   "bbox": [
+    328.9,
+    362.2,
+    528.0,
+    544.5
+   ],
+   "id": "9702_2022ON_42_q06_fig6-3",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      549.5,
+      570.0,
+      702.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 5,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 153.0
+     }
+    }
+   ],
+   "text": "Explain the shape of the line in Fig. 6.3 representing the variation of V with t.\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [3]",
+   "marks": 3,
+   "path": "6(a)",
+   "mark_scheme": [
+    {
+     "label": "6(a)",
+     "text": "•\np.d. across resistor = p.d. across capacitor\n•\ncurrent (in resistor) proportional to p.d. across it\n•\ncurrent causes capacitor to lose charge\n•\ncharge (on capacitor) proportional to p.d. so p.d. decreases\nAny two points, 1 mark each\nrate of change of p.d. decreases as p.d. decreases",
+     "codes": [
+      "B2",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        58.0,
+        76.6,
+        783.9199829101562,
+        176.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Explain the shape of the line in Fig. 6.3 representing the variation of <i>V</i> with <i>t</i>.",
+     "text": "Explain the shape of the line in Fig. 6.3 representing the variation of V with t."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 5
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 15,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      238.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 142.8,
+      "height_pt": 181.5
+     }
+    }
+   ],
+   "text": "Use Fig. 6.2 to show that the time constant of the circuit in Fig. 6.1 is 5.5 s.\n[3]",
+   "marks": 3,
+   "path": "6(b)",
+   "mark_scheme": [
+    {
+     "label": "6(b)",
+     "text": "Q0 = 0.90 mC and at t = one time constant, Q = Q0 exp (–1)\nat t = one time constant, Q = 0.90 exp (–1) = 0.33 mC\nevidence of graph reading: when Q = 0.33 mC, t = 5.5 s\nor\nevidence of two correct sets of readings for Q and t from the graph\ncorrect substitution of Q and t values into Q = Q exp [(t – t ) / ]\n2\n1\n1\n2\ncalculation to give  = 5.5 s\nor\nread-off of half-life as 3.75 s\nuse of Q = Q exp (–t / ) to show that  = half-life / ln 2\n0\n = 3.75 / ln 2 = 5.4 s",
+     "codes": [
+      "B1",
+      "M1",
+      "A1",
+      "(B1)",
+      "(M1)",
+      "(A1)",
+      "(B1)",
+      "(M1)",
+      "(A1)"
+     ],
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        58.0,
+        179.0,
+        783.9199829101562,
+        449.1
+       ]
+      }
+     ]
+    },
+    {
+     "label": "6(b)",
+     "text": "or\ntangent drawn on Q–t graph and value of Q at exact same time as tangent read from graph\ngradient of tangent correctly calculated\n = Q / gradient used to correctly calculate a value for  as 5.5 s",
+     "codes": [
+      "(M1)",
+      "(A1)",
+      "(A1)"
+     ],
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        58.0,
+        76.6,
+        783.9199829101562,
+        173.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Use Fig. 6.2 to show that the time constant of the circuit in Fig. 6.1 is 5.5 s.",
+     "text": "Use Fig. 6.2 to show that the time constant of the circuit in Fig. 6.1 is 5.5 s."
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 142.8
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 15,
+     "bbox": [
+      30.0,
+      241.4,
+      570.0,
+      264.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 23.1
+     }
+    }
+   ],
+   "text": "Use Fig. 6.2, Fig. 6.3 and the information in (b) to determine:",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        267.4,
+        570.0,
+        407.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "C =  …… μF [2]",
+        "working_gap_pt": 101.4,
+        "height_pt": 140.1
+       }
+      }
+     ],
+     "text": "capacitance C, in μF\nC =  .................................................... μF [2]",
+     "marks": 2,
+     "path": "6(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "6(c)(i)",
+       "text": "C = Q / V\n= [(0.90 × 10 ) / 7.5] = 1.2 × 10\nC\n–3\n–4\n= 120 μF",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          175.2,
+          783.9199829101562,
+          248.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "capacitance <i>C</i>, in μF",
+       "text": "capacitance C, in μF"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "C =",
+       "unit": "μF"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        410.4,
+        570.0,
+        563.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "R =  …… kΩ [2]",
+        "working_gap_pt": 88.4,
+        "height_pt": 153.1
+       }
+      }
+     ],
+     "text": "resistance R, in kΩ.\nR =  ................................................... kΩ [2]\n[Total: 10]",
+     "marks": 2,
+     "path": "6(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "6(c)(ii)",
+       "text": "R = τ / C\n= 5.5 / (1.2 × 10 ) (= 45 800 Ω)\n–4\n= 46 kΩ",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          251.1,
+          783.9199829101562,
+          324.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "resistance <i>R</i>, in kΩ.",
+       "text": "resistance R, in kΩ."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "R =",
+       "unit": "kΩ"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "6(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Use Fig. 6.2, Fig. 6.3 and the information in <b>(b)</b> to determine:",
+     "text": "Use Fig. 6.2, Fig. 6.3 and the information in (b) to determine:"
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2022,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A capacitor of capacitance <i>C</i> and a resistor of resistance <i>R</i> are connected as shown in Fig. 6.1.",
+   "text": "A capacitor of capacitance C and a resistor of resistance R are connected as shown in Fig. 6.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2022ON_42_q06_fig6-1",
+   "caption": "Fig. 6.1"
+  },
+  {
+   "type": "text",
+   "html": "Initially, the capacitor is charged and the switch is open. The switch is closed at time <i>t</i> = 0. Fig. 6.2 and Fig. 6.3 show, respectively, the variations with <i>t</i> of the charge <i>Q</i> on the capacitor and the potential difference (p.d.) <i>V</i> across the resistor.",
+   "text": "Initially, the capacitor is charged and the switch is open. The switch is closed at time t = 0. Fig. 6.2 and Fig. 6.3 show, respectively, the variations with t of the charge Q on the capacitor and the potential difference (p.d.) V across the resistor."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2022ON_42_q06_fig6-3",
+   "caption": "Fig. 6.3"
+  },
+  {
+   "type": "figure",
+   "id": "9702_2022ON_42_q06_fig6-2",
+   "caption": "Fig. 6.2"
+  }
+ ]
+}

@@ -1,0 +1,725 @@
+{
+ "id": "9702_2022ON_53_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    536.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 74.5,
+    "height_pt": 479.5
+   }
+  }
+ ],
+ "text": "2\nA student investigates a circuit containing resistors and a metal wire as shown in Fig. 2.1.\nZ\nP\nQ\ncrocodile clips\nV\nmetal wire\nY\nL\nResistors Y and Z have resistances Y and Z respectively.\nThe student connects a resistor of resistance R between P and Q.\nThe student then adjusts the length of the wire between the crocodile clips until the voltmeter\nreads zero. The student measures the length L of wire between the crocodile clips.\nThe student repeats the experiment with different values of R.\nIt is suggested that L and R are related by the equation\nR = 4ρL\nZ\nπYd 2\nwhere d is the diameter of the wire and ρ is the resistivity of the metal.",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 5,
+   "bbox": [
+    139.5,
+    87.5,
+    467.5,
+    314.5
+   ],
+   "id": "9702_2022ON_53_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Table 2.1",
+   "page": 6,
+   "bbox": [
+    92.5,
+    105.5,
+    458.0,
+    496.0
+   ],
+   "id": "9702_2022ON_53_q02b_table2-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2022ON_53_q02ciii_grid1",
+   "caption": null,
+   "page": 7,
+   "bbox": [
+    64.0,
+    64.8,
+    519.8,
+    746.1
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      538.4,
+      570.0,
+      705.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "gradient =  …… [1]",
+      "working_gap_pt": 102.0,
+      "height_pt": 167.1
+     }
+    }
+   ],
+   "text": "A graph is plotted of L on the y-axis against 1\nR on the x-axis.\nDetermine an expression for the gradient.\ngradient =  ......................................................... [1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "πYZd\n2\ngradient =\n4ρ",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        58.0,
+        76.6,
+        783.9199829101562,
+        116.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A graph is plotted of <i>L</i> on the <i>y</i>-axis against \\(\\frac{1}{R}\\) on the <i>x</i>-axis. Determine an expression for the gradient.",
+     "text": "A graph is plotted of L on the y-axis against (1)/(R) on the x-axis. Determine an expression for the gradient."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "gradient ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      498.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 27.5,
+      "height_pt": 441.0
+     }
+    }
+   ],
+   "text": "Values of R and L are given in Table 2.1.\nEach resistance value R has a percentage uncertainty of ± 5%.\n1\nR / Ω\nL / cm\nR / 10–3 Ω–1\n22\n71.0\n27\n57.5\n33\n45.0\n39\n36.5\n47\n27.5\n54\n23.0\nCalculate and record values of 1\nR / 10–3 Ω–1 in Table 2.1.\nInclude the absolute uncertainties in 1\nR.\n[2]",
+   "marks": 2,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "1\n/ 10 Ω\nR\n–3 –1\n45 or 45.5\n37 or 37.0\n30 or 30.3\n26 or 25.6\n21 or 21.3\n19 or 18.5\n1\nAbsolute uncertainties in\nR\nfrom ± 2 to ± 0.9 or ± 1.",
+     "codes": [
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        58.0,
+        121.4,
+        783.9199829101562,
+        358.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Values of <i>R</i> and <i>L</i> are given in Table 2.1. Each resistance value <i>R</i> has a percentage uncertainty of ± 5%.",
+     "text": "Values of R and L are given in Table 2.1. Each resistance value R has a percentage uncertainty of ± 5%."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2022ON_53_q02b_table2-1",
+     "caption": "Table 2.1"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        505.0,
+        570.0,
+        558.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": -2.5,
+        "height_pt": 53.0
+       }
+      }
+     ],
+     "text": "Plot a graph of L / cm against 1\nR / 10–3 Ω–1.\nInclude error bars for 1\nR.\n[2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "Six points from (b) plotted correctly.\nMust be within half a small square. Diameter of points must be less than half a small square.\n1\nError bars in\nplotted correctly.\nR\nAll error bars to be plotted. Total length of bar must be accurate to less than half a small square and symmetrical.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          361.0,
+          783.9199829101562,
+          448.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of <i>L</i> / cm against \\(\\frac{1}{R}\\) / 10<sup>–3 </sup>Ω<sup>–1</sup>.",
+       "text": "Plot a graph of L / cm against (1)/(R) / 10–3 Ω–1."
+      },
+      {
+       "type": "text",
+       "html": "Include error bars for \\(\\frac{1}{R}\\) .",
+       "text": "Include error bars for (1)/(R) ."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        558.0,
+        570.0,
+        594.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 36.0
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label\nboth lines.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "Straight line of best fit drawn.\nPoints must be balanced. Do not accept line from top point to bottom point.\nLine must pass between (22.0, 30.0) and (23.0, 30.0) and (40.5, 65.0) and (42.0, 65.0).\nWorst acceptable line drawn (steepest or shallowest possible line that passes through all the error bars).\nAll error bars must be plotted.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          451.1,
+          783.9199829101562,
+          535.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label both lines.",
+       "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label both lines."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        597.0,
+        570.0,
+        798.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient =  …… [2]",
+        "working_gap_pt": 150.7,
+        "height_pt": 201.5
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        66.0,
+        570.0,
+        745.5
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 42.1,
+        "height_pt": 679.5
+       }
+      }
+     ],
+     "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your\nanswer.\ngradient =  ......................................................... [2]\n75\n70\nL/cm\n65\n60\n55\n50\n45\n40\n35\n30\n25\n20\n15\n20\n25\n30\n35\n40\n45\n50\n1\nR/10–3Ω–1",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iii)",
+       "text": "Gradient determined with clear substitution of data points into Δy / Δx.\nDistance between data points must be greater than half the length of the drawn line.\nGradient of worst acceptable line determined with clear substitution of data points into Δy / Δx.\nuncertainty = (gradient of line of best fit – gradient of worst acceptable line)\nor\nuncertainty = ½ (steepest worst line gradient – shallowest worst line gradient)",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          76.6,
+          783.9199829101562,
+          188.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "figure",
+       "id": "9702_2022ON_53_q02ciii_grid1",
+       "caption": null
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 42.1
+      }
+     ]
+    }
+   ],
+   "path": "2(c)"
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      210.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "d =  …… mm [1]",
+      "working_gap_pt": 63.0,
+      "height_pt": 153.0
+     }
+    }
+   ],
+   "text": "The student measures the diameter of the wire. The student’s values are:\n0.263 mm  0.262 mm  0.263 mm  0.257 mm  0.262 mm  0.259 mm.\nDetermine the average diameter d. Include the absolute uncertainty in d.\nd =  .................................................. mm [1]",
+   "marks": 1,
+   "path": "2(d)",
+   "mark_scheme": [
+    {
+     "label": "2(d)",
+     "text": "0.261 ± 0.003 (mm)",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        190.4,
+        783.9199829101562,
+        212.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The student measures the diameter of the wire. The student’s values are:",
+     "text": "The student measures the diameter of the wire. The student’s values are:"
+    },
+    {
+     "type": "text",
+     "html": "0.263 mm 0.262 mm 0.263 mm 0.257 mm 0.262 mm 0.259 mm. Determine the average diameter <i>d</i>. Include the absolute uncertainty in <i>d</i>.",
+     "text": "0.263 mm 0.262 mm 0.263 mm 0.257 mm 0.262 mm 0.259 mm. Determine the average diameter d. Include the absolute uncertainty in d."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "d =",
+     "unit": "mm"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "e",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        213.0,
+        570.0,
+        403.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "ρ =  …… [2]",
+        "working_gap_pt": 113.0,
+        "height_pt": 190.0
+       }
+      }
+     ],
+     "text": "Resistors Y and Z each have a resistance of 22 Ω ± 5%.\nUsing your answers to (a), (c)(iii) and (d), determine the value of ρ. Include an appropriate\nunit.\nρ =  ......................................................... [2]",
+     "marks": 2,
+     "path": "2(e)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(e)(i)",
+       "text": "ρ determined using gradient and ρ given to two or three significant figures.\n2\n2\nπYZd\nπ×22×22×(d)\nρ=\n=\n4×gradient\n4×(c)(iii)\nρ determined using gradient and given with correct SI unit (Ω m) and correct power of ten",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          214.9,
+          783.9199829101562,
+          310.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Resistors Y and Z each have a resistance of 22 Ω ± 5%.",
+       "text": "Resistors Y and Z each have a resistance of 22 Ω ± 5%."
+      },
+      {
+       "type": "text",
+       "html": "Using your answers to <b>(a)</b>, <b>(c)(iii)</b> and <b>(d)</b>, determine the value of ρ. Include an appropriate unit.",
+       "text": "Using your answers to (a), (c)(iii) and (d), determine the value of ρ. Include an appropriate unit."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "ρ ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        406.0,
+        570.0,
+        546.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "percentage uncertainty in ρ =  …… % [1]",
+        "working_gap_pt": 101.4,
+        "height_pt": 140.0
+       }
+      }
+     ],
+     "text": "Determine the percentage uncertainty in ρ.\npercentage uncertainty in ρ =  ..................................................... % [1]",
+     "marks": 1,
+     "path": "2(e)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(e)(ii)",
+       "text": "percentage uncertainty in ρ:\n 2×Δd\nΔgradient\n\npercentage uncertainty=\n+\n+0.05+0.05 ×100\n\n\nd\ngradient\n\n\nor\ncorrect substitution for max/min methods\nπ×(1.05×22) ×(1.05×22) ×(d + Δd)\n2\nmaxρ=\n4×min gradient\nπ×(0.95×22) ×(0.95×22) ×(d −Δd)\n2\nminρ=\n4×max gradient",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          312.6,
+          783.9199829101562,
+          498.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the percentage uncertainty in ρ.",
+       "text": "Determine the percentage uncertainty in ρ."
+      },
+      {
+       "type": "text",
+       "html": "percentage uncertainty in ρ = …… %",
+       "text": "percentage uncertainty in ρ = …… %"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "2(e)"
+  },
+  {
+   "label": "f",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      549.0,
+      570.0,
+      754.9
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "R =  …… Ω [2]",
+      "working_gap_pt": 130.0,
+      "height_pt": 205.9
+     }
+    }
+   ],
+   "text": "Determine the resistance R that would give a value of L of 95.0 cm. Include the absolute\nuncertainty in your answer.\nR =  ..................................................... Ω [2]\n[Total: 15]",
+   "marks": 2,
+   "path": "2(f)",
+   "mark_scheme": [
+    {
+     "label": "2(f)",
+     "text": "R determined to at least two significant figures from (c)(iii) or (d) and (e)(i) with correct substitution seen.\ngradient\nR =\n0.950\nor\nπYZd\n2\nπ×22×22×(d)\n2\nR =\n=\n4ρL\n4×(e)(i)×0.950\nAbsolute uncertainty in R determined.\nMethod must be consistent with determination of R and correct substitution must be seen.\nfor R determined using the gradient:\nΔgradient\nΔR =\n×R\ngradient\nor\nfor R determined using (d) and (e)(i):\n 2×Δd\nΔρ\n\nΔR =\n+\n+0.05+0.05 ×R\n\n\nρ\nd\n\n\nor\ncorrect substitution for max/min methods:\nπ×(1.05×22) ×(1.05×22) ×(d + Δd)\n2\nmaxR =\n4×minρ×0.950\nπ×(0.95×22) ×(0.95×22) ×(d −Δd)\n2\nmin R =\n4×maxρ×0.950",
+     "codes": [
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        58.0,
+        76.6,
+        783.9199829101562,
+        476.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Determine the resistance <i>R</i> that would give a value of <i>L</i> of 95.0 cm. Include the absolute uncertainty in your answer.",
+     "text": "Determine the resistance R that would give a value of L of 95.0 cm. Include the absolute uncertainty in your answer."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "R =",
+     "unit": "Ω"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "total_marks": 15,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2022,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 5,
+ "variant": 3,
+ "paper_code": "9702/53",
+ "paper_type": "planning_analysis_evaluation",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student investigates a circuit containing resistors and a metal wire as shown in Fig. 2.1.",
+   "text": "A student investigates a circuit containing resistors and a metal wire as shown in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2022ON_53_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "Resistors Y and Z have resistances <i>Y</i> and <i>Z</i> respectively. The student connects a resistor of resistance <i>R</i> between P and Q. The student then adjusts the length of the wire between the crocodile clips until the voltmeter reads zero. The student measures the length <i>L</i> of wire between the crocodile clips. The student repeats the experiment with different values of <i>R</i>. It is suggested that <i>L</i> and <i>R</i> are related by the equation",
+   "text": "Resistors Y and Z have resistances Y and Z respectively. The student connects a resistor of resistance R between P and Q. The student then adjusts the length of the wire between the crocodile clips until the voltmeter reads zero. The student measures the length L of wire between the crocodile clips. The student repeats the experiment with different values of R. It is suggested that L and R are related by the equation"
+  },
+  {
+   "type": "text",
+   "html": "\\(\\frac{Z}{R}\\) = 4\\(\\frac{ρL}{π\\text{Yd} _{2}}\\)",
+   "text": "(Z)/(R) = 4(ρL)/(πYd 2)"
+  },
+  {
+   "type": "text",
+   "html": "where <i>d</i> is the diameter of the wire and ρ is the resistivity of the metal.",
+   "text": "where d is the diameter of the wire and ρ is the resistivity of the metal."
+  }
+ ]
+}

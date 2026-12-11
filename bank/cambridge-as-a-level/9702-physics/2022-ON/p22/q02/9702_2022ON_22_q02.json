@@ -1,0 +1,380 @@
+{
+ "id": "9702_2022ON_22_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 4,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    324.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 43.6,
+    "height_pt": 267.0
+   }
+  }
+ ],
+ "text": "2\nA spherical balloon is filled with a fixed mass of gas. A small block is connected by a string to the\nballoon, as shown in Fig. 2.1.\nballoon\nstring\nblock\nground\nThe block is held on the ground by an external force so that the string is vertical. The density of\nthe air surrounding the balloon is 1.2 kg m–3. The upthrust acting on the balloon is 0.071 N. The\nupthrust acting on the string and block is negligible.",
+ "marks": 9,
+ "figures": [
+  {
+   "caption": "Fig. 2.1 (not to scale)",
+   "page": 4,
+   "bbox": [
+    186.0,
+    97.5,
+    409.5,
+    270.0
+   ],
+   "id": "9702_2022ON_22_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 2.2",
+   "page": 5,
+   "bbox": [
+    170.0,
+    465.5,
+    426.0,
+    738.0
+   ],
+   "id": "9702_2022ON_22_q02cii_fig2-2",
+   "part": "(c)(ii)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      326.7,
+      570.0,
+      493.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "r =  …… m [2]",
+      "working_gap_pt": 127.4,
+      "height_pt": 166.3
+     }
+    }
+   ],
+   "text": "By using Archimedes’ principle, calculate the radius r of the balloon.\nr =  ..................................................... m [2]",
+   "marks": 2,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "F = ρgV\n0.071 = 1.2 × 9.81 × V\n(V = 6.03 × 10\n–3\nm )\n3\n4/3 × π × r = 6.03 × 10\n3\n–3\nr = 0.11 m",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        58.0,
+        76.6,
+        783.9199829101562,
+        202.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "By using Archimedes’ principle, calculate the radius <i>r</i> of the balloon.",
+     "text": "By using Archimedes’ principle, calculate the radius r of the balloon."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "r =",
+     "unit": "m"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      495.7,
+      570.0,
+      740.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "acceleration =  …… m s–2 [3]",
+      "working_gap_pt": 140.0,
+      "height_pt": 244.3
+     }
+    }
+   ],
+   "text": "The total weight of the balloon, string and block is 0.053 N.\nThe external force holding the block on the ground is removed so that the released block is\nlifted vertically upwards by the balloon.\nCalculate the acceleration of the block immediately after it is released.\nacceleration =  ................................................ m s–2 [3]",
+   "marks": 3,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "m = 0.053 / 9.81\n( = 5.4 × 10\n–3\nkg)\nF = 0.071 – 0.053\n( = 0.018 N)\na = (0.071 – 0.053) / (0.053 / 9.81)\n= 3.3 m s\n–2",
+     "codes": [
+      "C1",
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        58.0,
+        204.7,
+        783.9199829101562,
+        352.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The total weight of the balloon, string and block is 0.053 N. The external force holding the block on the ground is removed so that the released block is lifted vertically upwards by the balloon. Calculate the acceleration of the block immediately after it is released.",
+     "text": "The total weight of the balloon, string and block is 0.053 N. The external force holding the block on the ground is removed so that the released block is lifted vertically upwards by the balloon. Calculate the acceleration of the block immediately after it is released."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "acceleration =",
+     "unit": "m s–2"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      145.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 88.0
+     }
+    }
+   ],
+   "text": "The balloon continues to lift the block. The string breaks as the block is moving vertically\nupwards with a speed of 1.4 m s–1. After the string breaks, the detached block briefly continues\nmoving upwards before falling vertically downwards to the ground. The block hits the ground\nwith a speed of 3.6 m s–1.\nAssume that the air resistance on the block is negligible.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        148.0,
+        570.0,
+        368.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "height =  …… m [2]",
+        "working_gap_pt": 169.3,
+        "height_pt": 220.5
+       }
+      }
+     ],
+     "text": "By considering the motion of the block after the string breaks, calculate the height of the\nblock above the ground when the string breaks.\nheight =  ..................................................... m [2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "v\n2\n= u\n2\n+ 2as\n3.6 = (–1.4) + 2 × 9.81 × s or 3.6 = 1.4 + 2 × 9.81 × s\n2\n2\n2\n2\ns = 0.56 m",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          354.8,
+          783.9199829101562,
+          427.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "By considering the motion of the block after the string breaks, calculate the height of the block above the ground when the string breaks.",
+       "text": "By considering the motion of the block after the string breaks, calculate the height of the block above the ground when the string breaks."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "height =",
+       "unit": "m"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        371.4,
+        570.0,
+        779.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 14.4,
+        "height_pt": 407.6
+       }
+      }
+     ],
+     "text": "The string breaks at time t = 0 and the block hits the ground at time t = T.\nOn Fig. 2.2, sketch a graph to show the variation of the velocity v of the block with time t\nfrom t = 0 to t = T.\nNumerical values of t are not required. Assume that v is positive in the upward direction.\n4\n3\nv/ms–1\n2\n1\n0\n0\nT\nt\n–1\n–2\n–3\n–4\n[2]\n[Total: 9]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "single straight line from any positive non-zero value of v at t = 0 to any negative non-zero value of v at t = T\nline starting at (0, 1.4) and ending at (T, –3.6)",
+       "codes": [
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          429.8,
+          783.9199829101562,
+          476.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The string breaks at time <i>t</i> = 0 and the block hits the ground at time <i>t</i> = <i>T</i>. On Fig. 2.2, sketch a graph to show the variation of the velocity <i>v</i> of the block with time <i>t</i> from<i> t</i> = 0 to <i>t</i> = <i>T</i>. Numerical values of <i>t</i> are not required. Assume that <i>v</i> is positive in the upward direction.",
+       "text": "The string breaks at time t = 0 and the block hits the ground at time t = T. On Fig. 2.2, sketch a graph to show the variation of the velocity v of the block with time t from t = 0 to t = T. Numerical values of t are not required. Assume that v is positive in the upward direction."
+      },
+      {
+       "type": "figure",
+       "id": "9702_2022ON_22_q02cii_fig2-2",
+       "caption": "Fig. 2.2"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "2(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The balloon continues to lift the block. The string breaks as the block is moving vertically upwards with a speed of 1.4 m s<sup>–1</sup>. After the string breaks, the detached block briefly continues moving upwards before falling vertically downwards to the ground. The block hits the ground with a speed of 3.6 m s<sup>–1</sup>. Assume that the air resistance on the block is negligible.",
+     "text": "The balloon continues to lift the block. The string breaks as the block is moving vertically upwards with a speed of 1.4 m s–1. After the string breaks, the detached block briefly continues moving upwards before falling vertically downwards to the ground. The block hits the ground with a speed of 3.6 m s–1. Assume that the air resistance on the block is negligible."
+    }
+   ]
+  }
+ ],
+ "total_marks": 9,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2022,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 2,
+ "variant": 2,
+ "paper_code": "9702/22",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A spherical balloon is filled with a fixed mass of gas. A small block is connected by a string to the balloon, as shown in Fig. 2.1.",
+   "text": "A spherical balloon is filled with a fixed mass of gas. A small block is connected by a string to the balloon, as shown in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2022ON_22_q02_fig2-1",
+   "caption": "Fig. 2.1 (not to scale)"
+  },
+  {
+   "type": "text",
+   "html": "The block is held on the ground by an external force so that the string is vertical. The density of the air surrounding the balloon is 1.2 kg m<sup>–3</sup>. The upthrust acting on the balloon is 0.071 N. The upthrust acting on the string and block is negligible.",
+   "text": "The block is held on the ground by an external force so that the string is vertical. The density of the air surrounding the balloon is 1.2 kg m–3. The upthrust acting on the balloon is 0.071 N. The upthrust acting on the string and block is negligible."
+  }
+ ]
+}

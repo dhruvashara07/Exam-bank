@@ -1,0 +1,448 @@
+{
+ "id": "9702_2022ON_43_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 6,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    268.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 44.0,
+    "height_pt": 211.0
+   }
+  }
+ ],
+ "text": "2\nFig. 2.1 shows a laboratory thermometer that is calibrated to measure temperature in degrees\nCelsius.\nglass tube\nbulb\n-10\n0\n10\n20\n30\n40\n50\nmercury\ncapillary\nThe thermometer makes use of the fact that the density of mercury varies with temperature.",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 6,
+   "bbox": [
+    113.0,
+    102.5,
+    490.0,
+    240.0
+   ],
+   "id": "9702_2022ON_43_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      270.7,
+      570.0,
+      372.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 101.3
+     }
+    }
+   ],
+   "text": "State two other physical properties of materials, apart from the density of a liquid, that can be\nused for measuring temperature.\n1  ................................................................................................................................................\n2  ................................................................................................................................................\n[2]",
+   "marks": 2,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "•\nresistance of a metal\n•\nvolume of a gas at constant pressure\n•\ne.m.f. of a thermocouple\nAny two points, 1 mark each",
+     "codes": [
+      "B2"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        58.0,
+        76.6,
+        783.9199829101562,
+        139.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "State <b>two</b> other physical properties of materials, apart from the density of a liquid, that can be used for measuring temperature.",
+     "text": "State two other physical properties of materials, apart from the density of a liquid, that can be used for measuring temperature."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "1"
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "2"
+    },
+    {
+     "type": "answer",
+     "kind": "lines"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      374.8,
+      570.0,
+      528.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 153.2
+     }
+    }
+   ],
+   "text": "The thermometer is initially at 23.0 °C, as shown in Fig. 2.1. It is used to measure the\ntemperature of an insulated beaker of water that is at 37.4 °C. The bulb of the thermometer is\ninserted into the water, and the water is stirred until the reading on the thermometer becomes\nsteady.\nThe mass of water in the beaker is 18.7 g.\nThe mass of mercury in the thermometer is 6.94 g.\nThe specific heat capacity of water is 4.18 J g–1 K–1.\nThe specific heat capacity of mercury is 0.140 J g–1 K–1.\nThe glass of the thermometer and the beaker containing the water can be considered to have\nnegligible heat capacity.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        530.7,
+        570.0,
+        751.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "temperature =  …… °C [4]",
+        "working_gap_pt": 169.3,
+        "height_pt": 220.3
+       }
+      }
+     ],
+     "text": "Calculate, to three significant figures, the final steady temperature indicated by the\nthermometer in the water.\ntemperature =  .................................................... °C [4]",
+     "marks": 4,
+     "path": "2(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(b)(i)",
+       "text": "Q = mcΔT\nevidence of realisation that Q lost by water = Q gained by mercury\n18.7 × 4.18 × (37.4 – T) = 6.94 × 0.140 × (T – 23.0)\nT = 37.2 °C",
+       "codes": [
+        "C1",
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          141.2,
+          783.9199829101562,
+          238.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate, to three significant figures, the final steady temperature indicated by the thermometer in the water.",
+       "text": "Calculate, to three significant figures, the final steady temperature indicated by the thermometer in the water."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "temperature =",
+       "unit": "°C"
+      },
+      {
+       "type": "marks",
+       "value": 4
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        57.0,
+        570.0,
+        145.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 11.0,
+        "height_pt": 88.0
+       }
+      }
+     ],
+     "text": "Suggest one change that could be made to the design of the thermometer that would\nenable it to give a more accurate measurement of temperature.\n...........................................................................................................................................\n..................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "2(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(b)(ii)",
+       "text": "use a liquid with a lower (specific) heat capacity (than mercury)\nor\nuse a smaller mass of mercury",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          240.7,
+          783.9199829101562,
+          288.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Suggest <b>one</b> change that could be made to the design of the thermometer that would enable it to give a more accurate measurement of temperature.",
+       "text": "Suggest one change that could be made to the design of the thermometer that would enable it to give a more accurate measurement of temperature."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "2(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The thermometer is initially at 23.0 °C, as shown in Fig. 2.1. It is used to measure the temperature of an insulated beaker of water that is at 37.4 °C. The bulb of the thermometer is inserted into the water, and the water is stirred until the reading on the thermometer becomes steady. The mass of water in the beaker is 18.7 g. The mass of mercury in the thermometer is 6.94 g. The specific heat capacity of water is 4.18 J g<sup>–1</sup> K<sup>–1</sup>. The specific heat capacity of mercury is 0.140 J g<sup>–1</sup> K<sup>–1</sup>. The glass of the thermometer and the beaker containing the water can be considered to have negligible heat capacity.",
+     "text": "The thermometer is initially at 23.0 °C, as shown in Fig. 2.1. It is used to measure the temperature of an insulated beaker of water that is at 37.4 °C. The bulb of the thermometer is inserted into the water, and the water is stirred until the reading on the thermometer becomes steady. The mass of water in the beaker is 18.7 g. The mass of mercury in the thermometer is 6.94 g. The specific heat capacity of water is 4.18 J g–1 K–1. The specific heat capacity of mercury is 0.140 J g–1 K–1. The glass of the thermometer and the beaker containing the water can be considered to have negligible heat capacity."
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        148.0,
+        570.0,
+        262.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 11.0,
+        "height_pt": 114.0
+       }
+      }
+     ],
+     "text": "Explain why the thermometer in Fig. 2.1 does not provide a direct measurement of\nthermodynamic temperature.\n...........................................................................................................................................\n...........................................................................................................................................\n..................................................................................................................................... [2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "depends on properties of a real substance\n0 °C is not absolute zero",
+       "codes": [
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          290.4,
+          783.9199829101562,
+          337.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Explain why the thermometer in Fig. 2.1 does <b>not</b> provide a direct measurement of",
+       "text": "Explain why the thermometer in Fig. 2.1 does not provide a direct measurement of"
+      },
+      {
+       "type": "text",
+       "html": "thermodynamic temperature.",
+       "text": "thermodynamic temperature."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        265.1,
+        570.0,
+        379.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 11.0,
+        "height_pt": 113.9
+       }
+      }
+     ],
+     "text": "Thermodynamic temperature T may be determined by the behaviour of a type of\nsubstance for which T is proportional to the product of pressure and volume.\nState the name of this type of substance.\n..................................................................................................................................... [1]\n[Total: 10]",
+     "marks": 1,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "ideal gas",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          339.3,
+          783.9199829101562,
+          361.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Thermodynamic temperature <i>T</i> may be determined by the behaviour of a type of substance for which <i>T</i> is proportional to the product of pressure and volume. State the name of this type of substance.",
+       "text": "Thermodynamic temperature T may be determined by the behaviour of a type of substance for which T is proportional to the product of pressure and volume. State the name of this type of substance."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "2(c)"
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2022,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 3,
+ "paper_code": "9702/43",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "Fig. 2.1 shows a laboratory thermometer that is calibrated to measure temperature in degrees Celsius.",
+   "text": "Fig. 2.1 shows a laboratory thermometer that is calibrated to measure temperature in degrees Celsius."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2022ON_43_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "The thermometer makes use of the fact that the density of mercury varies with temperature.",
+   "text": "The thermometer makes use of the fact that the density of mercury varies with temperature."
+  }
+ ]
+}

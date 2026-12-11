@@ -1,0 +1,391 @@
+{
+ "id": "9702_2022ON_42_q08",
+ "number": 8,
+ "segments": [],
+ "text": "",
+ "marks": 11,
+ "figures": [
+  {
+   "caption": "Fig. 8.1",
+   "page": 18,
+   "bbox": [
+    119.5,
+    192.5,
+    475.5,
+    369.5
+   ],
+   "id": "9702_2022ON_42_q08b_fig8-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 8.2",
+   "page": 18,
+   "bbox": [
+    155.0,
+    409.0,
+    441.0,
+    689.0
+   ],
+   "id": "9702_2022ON_42_q08b_fig8-2",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 8.3",
+   "page": 19,
+   "bbox": [
+    153.0,
+    348.0,
+    441.0,
+    623.0
+   ],
+   "id": "9702_2022ON_42_q08bii_fig8-3",
+   "part": "(b)(ii)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 18,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      158.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 101.0
+     }
+    }
+   ],
+   "text": "8\n(a) State Lenz’s law of electromagnetic induction.\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [2]",
+   "marks": 2,
+   "path": "8(a)",
+   "mark_scheme": [
+    {
+     "label": "8(a)",
+     "text": "direction of induced e.m.f.\nsuch as to (produce effects that) oppose the change that caused it",
+     "codes": [
+      "M1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        58.0,
+        76.6,
+        783.9199829101562,
+        123.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> State Lenz’s law of electromagnetic induction.",
+     "text": "State Lenz’s law of electromagnetic induction."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 18,
+     "bbox": [
+      30.0,
+      161.0,
+      570.0,
+      691.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 57.9,
+      "height_pt": 530.0
+     }
+    }
+   ],
+   "text": "Two coils of insulated wire are wound on an iron bar, as shown in Fig. 8.1.\ncoil 1\ncoil 2\niron bar\nI1\nV\nV2\nThere is a current I1 in coil 1 that varies with time t as shown in Fig. 8.2.\n1.0\nI1/A\n0.5\n0\n0\n0.02\n0.04\n0.06\n0.08\nt/s\n–0.5\n–1.0",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 19,
+       "bbox": [
+        30.0,
+        57.4,
+        570.0,
+        236.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 2,
+        "answer_line": "X = …… unit ……",
+        "working_gap_pt": 23.4,
+        "height_pt": 179.1
+       }
+      }
+     ],
+     "text": "The variation with t of I1 can be represented by the equation\nI1 = X sin Yt\nwhere X and Y are constants.\nUse Fig. 8.2 to determine the values of X and Y. Give units with your answers.\nX = ........................................... unit ...................\nY = ........................................... unit ...................\n[3]",
+     "marks": 3,
+     "path": "8(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "8(b)(i)",
+       "text": "X\n= 0.85 A\n= 2π / 0.040\nY\n= 160 rad s\n–1",
+       "codes": [
+        "A1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 14,
+         "bbox": [
+          58.0,
+          125.5,
+          783.9199829101562,
+          197.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The variation with <i>t</i> of <i>I</i><sub>1</sub> can be represented by the equation",
+       "text": "The variation with t of I1 can be represented by the equation"
+      },
+      {
+       "type": "text",
+       "html": "<i>I</i><sub>1</sub> = <i>X</i> sin <i>Yt</i>",
+       "text": "I1 = X sin Yt"
+      },
+      {
+       "type": "text",
+       "html": "where <i>X</i> and <i>Y</i> are constants. Use Fig. 8.2 to determine the values of <i>X</i> and <i>Y</i>. Give units with your answers.",
+       "text": "where X and Y are constants. Use Fig. 8.2 to determine the values of X and Y. Give units with your answers."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "X ="
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "Y ="
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 19,
+       "bbox": [
+        30.0,
+        239.4,
+        570.0,
+        638.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 42.7,
+        "height_pt": 398.6
+       }
+      }
+     ],
+     "text": "The current in coil 1 gives rise to a magnetic field in the iron bar.\nAssume that the flux density of this magnetic field is proportional to I1.\nAn alternating electromotive force (e.m.f.) is induced across coil 2. The p.d. across coil 2\nis measured using the voltmeter and has a root-mean-square (r.m.s.) value of 4.6 V.\nOn Fig. 8.3, sketch a line to show the variation with t of V2 between t = 0 and t = 0.08 s.\n10\nV2/V\n5\n0\n0\n0.02\n0.04\n0.06\n0.08\nt/s\n–5\n–10\n[3]",
+     "marks": 3,
+     "path": "8(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "8(b)(ii)",
+       "text": "two cycles of a sinusoidal curve with a period of 0.040 s\ncorrect phase (i.e. V2 max / min at t = 0, 0.02, 0.04, 0.06 and 0.08 s, and V2 zero at t = 0.01, 0.03, 0.05, 0.07 s)\nmaximum / minimum V2 shown (consistently) at ± 6.5 V",
+       "codes": [
+        "B1",
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 14,
+         "bbox": [
+          58.0,
+          199.7,
+          783.9199829101562,
+          271.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The current in coil 1 gives rise to a magnetic field in the iron bar. Assume that the flux density of this magnetic field is proportional to <i>I</i><sub>1</sub>. An alternating electromotive force (e.m.f.) is induced across coil 2. The p.d. across coil 2 is measured using the voltmeter and has a root-mean-square (r.m.s.) value of 4.6 V. On Fig. 8.3, sketch a line to show the variation with <i>t</i> of <i>V</i><sub>2</sub> between <i>t</i> = 0 and <i>t</i> = 0.08 s.",
+       "text": "The current in coil 1 gives rise to a magnetic field in the iron bar. Assume that the flux density of this magnetic field is proportional to I1. An alternating electromotive force (e.m.f.) is induced across coil 2. The p.d. across coil 2 is measured using the voltmeter and has a root-mean-square (r.m.s.) value of 4.6 V. On Fig. 8.3, sketch a line to show the variation with t of V2 between t = 0 and t = 0.08 s."
+      },
+      {
+       "type": "figure",
+       "id": "9702_2022ON_42_q08bii_fig8-3",
+       "caption": "Fig. 8.3"
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 42.7
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 19,
+       "bbox": [
+        30.0,
+        641.0,
+        570.0,
+        794.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 4,
+        "answer_line": null,
+        "working_gap_pt": 11.0,
+        "height_pt": 153.0
+       }
+      }
+     ],
+     "text": "Use the laws of electromagnetic induction to explain the shape of your line in (b)(ii).\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n..................................................................................................................................... [3]\n[Total: 11]",
+     "marks": 3,
+     "path": "8(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "8(b)(iii)",
+       "text": "(magnitude of) V2 is proportional to rate of change of (magnetic) flux\n•\nV is proportional to gradient of I –t curve\n2\n1\n•\nV2 has maximum magnitude when I1–t curve is steepest\n•\nV2 is zero when I1–t curve is horizontal / a maximum or minimum\n•\nV2 changes sign when sign of gradient of I1–t curve changes\nAny two points, 1 mark each",
+       "codes": [
+        "B1",
+        "B2"
+       ],
+       "segments": [
+        {
+         "page": 14,
+         "bbox": [
+          58.0,
+          273.0,
+          783.9199829101562,
+          373.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Use the laws of electromagnetic induction to explain the shape of your line in <b>(b)(ii)</b>.",
+       "text": "Use the laws of electromagnetic induction to explain the shape of your line in (b)(ii)."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 4
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "8(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Two coils of insulated wire are wound on an iron bar, as shown in Fig. 8.1.",
+     "text": "Two coils of insulated wire are wound on an iron bar, as shown in Fig. 8.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2022ON_42_q08b_fig8-1",
+     "caption": "Fig. 8.1"
+    },
+    {
+     "type": "text",
+     "html": "There is a current <i>I</i><sub>1</sub> in coil 1 that varies with time <i>t</i> as shown in Fig. 8.2.",
+     "text": "There is a current I1 in coil 1 that varies with time t as shown in Fig. 8.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2022ON_42_q08b_fig8-2",
+     "caption": "Fig. 8.2"
+    }
+   ]
+  }
+ ],
+ "total_marks": 11,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2022,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}
