@@ -906,24 +906,25 @@ def _alev_tail_wrap(TT, decor, X, right, moves):
 
 
 def _alev_squeeze(ws, lines, avail):
-    """9702 (round 65, 2026 MJ 44 1(c)): a tick table printed across a wide Guidance cell, drawn in our narrower one at the
-    normal size: each column gets the width of its widest word + padding (spare room shared out), words keep their place
-    in their column (centred stays centred), rules move with the column edges. Returns (xmap, [(word, new x)],
-    [(line, new path)]) in table coordinates from 0, or None when it does not fit."""
+    """9702 (rounds 65-66, 2026 MJ 44 1(c)): a tick table printed across a wide Guidance cell, drawn in our narrower one at the
+    normal size: each column gets the width of its widest word + padding (spare room shared out, a little), words keep their
+    place in their column (centred stays centred), rules move with the column edges. The table is closed all round (its
+    bottom rule may lie under the printed row) and the Guidance cell's own border is no column. Returns (xmap, [(word, new x)],
+    [(line, new path)], width) in table coordinates from 0, or None when it does not fit."""
     vx = sorted({round(bb[0], 1) for l, bb in lines if bb[2] - bb[0] < 1.3 and bb[3] - bb[1] > 8})
     if len(vx) < 3:
         return None
     while len(vx) >= 3 and not any(vx[-2] <= t['x'] + t['w'] / 2 <= vx[-1] for t in ws):
         vx = vx[:-1]                                  # an empty strip to the cell's own border is no column
+    lines = [(l, bb) for l, bb in lines if bb[0] >= vx[0] - 1.5 and bb[2] <= vx[-1] + 1.5]
     cols = list(zip(vx[:-1], vx[1:]))
-    need = []
-    for a, b in cols:
-        cw = [t['w'] for t in ws if a <= t['x'] + t['w'] / 2 <= b]
-        need.append(max(cw + [6.0]) + 7)
-    if sum(need) > avail:
+    wide = [max([t['w'] for t in ws if a <= t['x'] + t['w'] / 2 <= b] + [6.0]) for a, b in cols]
+    pad = next((p_ for p_ in (10, 8, 6, 4) if sum(wide) + p_ * len(wide) <= avail), None)
+    if pad is None:
         return None
-    spare = (avail - sum(need)) * 0.0             # (no stretching: as narrow as its contents)
-    nw = [n + spare / len(need) for n in need]
+    need = [w_ + pad for w_ in wide]
+    spare = min((avail - sum(need)) / len(need), 8.0)
+    nw = [n + spare for n in need]
     ne = [0.0]
     for w_ in nw:
         ne.append(ne[-1] + w_)
@@ -945,7 +946,14 @@ def _alev_squeeze(ws, lines, avail):
         rel = (c - a) / max(b - a, 0.1)
         txt.append((t, ne[i] + rel * nw[i] - t['w'] / 2))
     lns = [(l, _map_path(l['d'], xm, lambda y: y)) for l, bb in lines]
-    return xm, txt, lns
+    vb = [bb for l, bb in lines if bb[2] - bb[0] < 1.3 and bb[3] - bb[1] > 3]
+    ybot = max(bb[3] for bb in vb) if vb else None
+    if ybot is not None and not any(bb[3] - bb[1] < 1.3 and bb[2] - bb[0] > 5 and abs(bb[3] - ybot) < 1.5 for l, bb in lines):
+        ref = min(vb, key=lambda bb: bb[2] - bb[0])
+        lw = max(0.3, min(1.0, ref[2] - ref[0]))      # the missing bottom rule, as thick as the table's own rules
+        l_ = _rect(vx[0], ybot - lw, vx[-1] + lw, ybot, fill=lines[0][0].get('fill') or FRAME)
+        lns.append((l_, _map_path(l_['d'], xm, lambda y: y)))
+    return xm, txt, lns, ne[-1] + 0.5
 
 
 def _alev_old_practical(uniq, q):
@@ -2369,17 +2377,23 @@ def _cell_layout(u, h, e1, e2, L, M, has_marks, outer, rr, cov=(), force=None, g
                 x0_, y0_ = min(xs_), min(ys_)
                 kk_ = min(1.0, (W - guide['G'] - 8) / max(1.0, max(xe_) - x0_))
                 gx_, gy_ = guide['G'] + 4, gstate['band0'] + 4
-                sq_ = _alev_squeeze(ws_, g_['lines'], W - guide['G'] - 8) if MP.ALEVEL and kk_ < 0.95 else None
-                if sq_:                                # 9702 (round 65): the table's columns narrowed to their contents - it
-                    xm_, txt_, lns_ = sq_              # fits the Guidance cell at the normal size
+                sq_ = _alev_squeeze(ws_, g_['lines'], W - guide['G'] - 12) if MP.ALEVEL and kk_ < 0.95 else None
+                if sq_:                                # 9702 (rounds 65-66): the table's columns narrowed to their contents - it
+                    xm_, txt_, lns_, tw_ = sq_         # fits the Guidance cell at the normal size, centred in it, closed all round
+                    ox_ = guide['G'] + 6 + max(0.0, (W - guide['G'] - 12 - tw_) / 2)
+                    ybt_ = gy_
                     for t, nx in txt_:
-                        n_ = dict(t); n_['x'] = round(guide['G'] + 4 + nx, 2); n_['y'] = round(gy_ + (t['y'] - y0_), 2)
+                        n_ = dict(t); n_['x'] = round(ox_ + nx, 2); n_['y'] = round(gy_ + (t['y'] - y0_), 2)
                         v['text'].append(n_)
+                        ybt_ = max(ybt_, n_['y'] + 3)
                     for l, d_ in lns_:
-                        n_ = dict(l); n_['d'] = _map_path(d_, lambda x: guide['G'] + 4 + x, lambda y: gy_ + (y - y0_))
+                        n_ = dict(l); n_['d'] = _map_path(d_, lambda x: ox_ + x, lambda y: gy_ + (y - y0_))
                         v['lines'].append(n_)
+                        bb_ = MP._bbox(n_['d'])
+                        if bb_:
+                            ybt_ = max(ybt_, bb_[3])
                     gstate['start'] = None
-                    return max(cum, gy_ + (max(ye_) - y0_) + 4)
+                    return max(cum, ybt_ + 6)
                 if kk_ < 0.8:                          # too small in the Guidance column: under the Answer lines
                     kk_ = min(1.0, (M - L - 12) / max(1.0, max(xe_) - x0_))   # inside the Answer column
                     gx_, gy_ = L + 6, cum + 6
@@ -2504,6 +2518,20 @@ def _cell_layout(u, h, e1, e2, L, M, has_marks, outer, rr, cov=(), force=None, g
         tab_y0 = min([b[1] for b in vys] + [1e9]); tab_y1 = max([b[3] for b in vys] + [-1e9])
         tab_rows = lambda t: tab_y0 - 2 <= t['y'] - 0.35 * t.get('s', 10) <= tab_y1 + 2
         note = lambda t: bool(cols) and not tab_rows(t)   # a note above/below an inner table ('1 mark for each correct response')
+        proxies = {}
+        if MP.ALEVEL and PP and not cols:            # 9702 (Dhruv r66, 2025 ON 31 1(c)): a small sign printed as a picture inside a
+            big_ = [t for t in TT if t.get('s', 11) >= 8]   # line ('increases ↑') is a word of that line: the row re-wraps at the
+            keep_ = []                                 # normal size and the sign moves with its place in the line (never shrunk)
+            for k_, f in PP:
+                fw_, fh_ = f.get('w', 0), f.get('h', 0)
+                on_ = [t for t in big_ if t['y'] - t.get('s', 10) - 1 <= f['y'] + fh_ / 2 <= t['y'] + 2]
+                if 0 < fw_ < 14 and 0 < fh_ < 14 and on_:
+                    o_ = min(on_, key=lambda t: abs(t['x'] - f['x']))
+                    p_ = {'t': '\u2191', 'x': f['x'], 'w': fw_, 'y': o_['y'], 's': o_.get('s', 10), '_proxy': (k_, f)}
+                    TT = TT + [p_]
+                else:
+                    keep_.append((k_, f))
+            PP = keep_
         R = max([tx(t) + t['w'] for t in TT] + [fxc(b[2]) for l, b in LL] + [fxc(f['x']) + f.get('w', 0) for k_, f in PP] + [e1b])
         need = R - e1b
         e1b0 = e1b
@@ -2688,6 +2716,15 @@ def _cell_layout(u, h, e1, e2, L, M, has_marks, outer, rr, cov=(), force=None, g
             n = dict(t); dx, dy = moves.get(id(t), (0.0, 0.0))
             n['x'] = round(L + 5 + (tx(t) - e1b) * kb + dx + cxs, 2) if not note(t) else round(L + 5 + (t['x'] - e1b0) * kb + dx, 2)
             n['y'] = round(fy(t['y'], dy), 2)
+            if t.get('_proxy'):                       # the sign's picture, where its proxy word went
+                k_, f = t['_proxy']; g = dict(f)
+                g['x'] = n['x']; g['y'] = round(n['y'] - (t['y'] - f['y']) * kb, 2)
+                if kb < 1:
+                    if 'w' in g: g['w'] = round(g['w'] * kb, 2)
+                    if 'h' in g: g['h'] = round(g['h'] * kb, 2)
+                    if k_ == 'figs': g['k'] = round(f.get('k', 1) * kb, 4)
+                v.setdefault(k_, []).append(g)
+                continue
             if kb < 1:
                 n['s'] = round(t['s'] * kb, 2); n['w'] = round(t['w'] * kb, 2)
             v['text'].append(n)

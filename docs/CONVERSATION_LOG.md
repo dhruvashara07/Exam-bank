@@ -968,3 +968,13 @@ the other open items (see earlier entries) still wait for approval; hourly task 
 - 3 GitHub rebuilds today (all 9702; merged-font sessions again; MS rewrites by ms_rebuild). A1 approved 88/95.
   Round 66 published (11 items). 2005 grids: kept as printed, asked Dhruv.
 
+
+## 2026-12-11 - 9702 pipeline chat 2, day 3 (round 66 read)
+- Dhruv's round 66: 7 ok, 4 wrong - centre every grid ('don't check for every one'), 2025 ON 31 1(c) first row small,
+  2026 MJ 44 1(c) tick table still poor ('make it good, all info preserved'). Asked: fix, then give the A2 prompt.
+- Fixed as classes 492-494 (9702-gated, golden 0). Grid centring is store-only: built locally for the 62 papers with grids,
+  JSON diff old vs new showed only the grid fields (after store dupes restored same_as / stubs); verify compares a moved
+  grid at its printed place (store._ungrid) - checked: no repair on any grid unit. MS fixes only change their 2 targets
+  (ms_rebuild over all 9702 sessions). No GitHub run needed.
+- Approved: the 7 held round-65 papers + 2026-MJ 38 / 53 (approval lost in a rebuild for a 2-3 pt answer-space change,
+  missed on day 2). Left: 4 MCQ papers (486).

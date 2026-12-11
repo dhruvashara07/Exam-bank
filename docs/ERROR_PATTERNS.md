@@ -1955,3 +1955,18 @@ Round 65 (2026-12-10): 17 ok / 9 wrong (1 of 5 calibration wrong: 2025 ON 31). F
      '(1/3)(Nm/V)' are torn apart when the Guidance paragraph is re-wrapped (pieces '\/' left at their printed places). Next
      batch: a Guidance paragraph with tall bracket drawings is kept as one block (or goes under the row) instead of re-wrapped.
      Underline vs fraction bar (488): a bar is an underline when words of the same line stand outside it.
+492. (Dhruv r66) Graph grids off-centre (2005 ON 03 / 05: the grid stayed where the cut examiner column left it): every 9702
+     graph grid alone in its unit (no words) is moved sideways to the middle of the question's width (widest unit); its
+     background box moves with it and the unit widens (store._grid_centre, 9702 only, not MCQ). The unit keeps
+     grid_dx [dx, printed w, moved line indexes]: store.verify compares the page with the grid at its PRINTED place
+     (store._ungrid) - otherwise the repair step would replace the centred unit by the exact page picture.
+     Dhruv: 'make the grid centre, don't ask for every one' - applies to all 9702 grids, no per-paper check.
+493. (Dhruv r66, 2025 ON 31 1(c)) An MS row shrunk to 69 %: the arrows '↑' are small pictures inside the text line, and any
+     picture stopped the re-wrap. 9702: a picture < 14 x 14 pt sitting on a text line is a proxy word of that line - the row
+     re-wraps at the normal size and the picture goes where its proxy word went. Printed line breaks stay (as in every
+     re-wrapped row).
+494. (Dhruv r66, 2026 MJ 44 1(c), second time) The squeezed tick table in the Guidance cell: the Guidance cell's own right
+     border was taken for a column; the table's bottom rule lies under the printed row (not in the unit) so the table was
+     open at the bottom; the table touched the cell borders. Now: lines outside the table's outer columns are dropped,
+     a missing bottom rule is drawn (as thick as the table's rules), padding 10 → 8 → 6 → 4 pt per column (the first that
+     fits), centred with 6 pt margins in the Guidance cell.

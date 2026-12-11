@@ -235,3 +235,8 @@ MATHS_PLAN.md if the plan changed; docs/NEXT_CHAT.md prompt; `pipeline/push.sh`;
   figures of the question (overlaps = duplicates) across ALL approved batches before approving.
 - (A1) claude_check q_font / ms_mode hits are maths-only rules: physics-path noise. 9702 rounds: --recheck items only
   (fixes, calibration, a few random), flagged checker noise is passed in the reasons file, not shown.
+- (A1 r66) A store-only layout change (no cut change: grid centring 492) can be built locally with store.build for the papers
+  it touches and kept on purpose when the JSON diff (old vs new) shows only the intended fields; approvals stay (they key
+  on the cut). Anything moved away from its printed place needs verify to compare it at the printed place (store._ungrid).
+- (A1 r66) Before calling a squeezed / re-drawn table done, look for: the cell's own border taken as a column, a missing
+  outer rule (the bottom rule often lies under the printed row), the table touching the cell borders.

@@ -24,6 +24,7 @@ from store_text import family, unpua, hexcol, span_len, odd, symbol_family, math
 import store_text as _stx_
 from store_units import glyph_styles, char_styles, tp, drawing_d, nodes, scale_note
 import store_options as OPT
+import subjects as _sj_c_
 import store_v5 as V5
 import ms_layout as ML
 
@@ -1480,6 +1481,49 @@ def row_marks(codes):
     if coded:
         return sum(coded)
     return sum(int(x) for c in codes for x in re.findall(r'\d+', c)[-1:])
+def _grid_centre(rec):
+    """9702 (Dhruv r66 'make every grid centre'): a graph grid alone in its unit (no words) moves sideways so that it sits in
+    the middle of the question's width (the widest unit); its background box moves with it and the unit widens to hold it."""
+    from ms_maths import _shift, _bbox
+    grids = {f['id']: f for f in rec.get('figures', []) if f.get('kind') == 'graph_grid' or '_grid' in f['id']}
+    us = [u for p in rec['parts'] for u in p['layout']]
+    if not grids or not us:
+        return
+    W = max(u['w'] for u in us)
+    for u in us:
+        gs = [g for g in u.get('figs', []) if g['id'] in grids]
+        if len(gs) != 1 or u.get('text'):
+            continue
+        g = gs[0]
+        b = grids[g['id']]['source']['box']
+        fw = b[2] - b[0]
+        dx = round((W - fw) / 2 - g['x'], 2)
+        if fw >= W or abs(dx) < 0.5:
+            continue
+        keep, moved = [], []
+        for i, l in enumerate(u.get('lines', [])):
+            bb = _bbox(l['d'])
+            if bb and bb[0] >= g['x'] - 6 and bb[2] <= g['x'] + fw + 6:
+                l = dict(l, d=_shift(l['d'], dx, 0.0)); moved.append(i)
+            keep.append(l)
+        u['lines'] = keep
+        g['x'] = round(g['x'] + dx, 2)
+        u['grid_dx'] = [dx, u['w'], moved]                # verify compares the page with the grid at its printed place
+        u['w'] = min(W, max(u['w'], round(g['x'] + fw + 1, 1)))
+
+
+def _ungrid(u):
+    """The unit as printed (a centred graph grid moved back): what verify compares with the page."""
+    if not u.get('grid_dx'):
+        return u
+    from ms_maths import _shift
+    dx, w0, moved = u['grid_dx']
+    v = dict(u, w=w0, figs=[dict(g, x=round(g['x'] - dx, 2)) for g in u.get('figs', [])],
+             lines=[dict(l, d=_shift(l['d'], -dx, 0.0)) if i in moved else l for i, l in enumerate(u.get('lines', []))])
+    v.pop('grid_dx')
+    return v
+
+
 def plain(units):
     return ' '.join(w['t'] for u in units for w in u['text'] if w.get('role') not in ('qnum', 'total'))
 
@@ -1643,6 +1687,8 @@ def build(pid):
             parent = re.sub(r'\([^()]*\)$', '', path) if '(' in path else None
             rec['parts'].append({'path': path, 'label': n.get('label'), 'parent': parent, 'marks': n['marks'],
                                  'text': plain(lay), 'layout': lay, 'ms': ms})
+        if _sj_c_.is_alevel(meta['syllabus']) and not meta.get('is_mcq'):   # 9702 (Dhruv r66): every graph grid centred
+            _grid_centre(rec)                      # in the question's width (old papers kept the examiner-column gap)
         if meta.get('is_mcq'):
             if opts is None:
                 opts = OPT.text_options([u for p in rec['parts'] for u in p['layout']])
@@ -2144,9 +2190,10 @@ def verify(pids, show=12, repair=True):
                 key = f"{q['id']}_{k}"
                 svg = os.path.join(vdir, key + '.svg')
                 M = 3                              # margin, so rules on the piece's edge are inside both renders
-                open(svg, 'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" width="{u["w"] + 2 * M}" height="{u["h"] + 2 * M}" viewBox="{-M} {-M} {u["w"] + 2 * M} {u["h"] + 2 * M}">'
-                                     f'<rect width="100%" height="100%" fill="#fff"/>' + unit_svg(u, 'file://' + store, figs=figs) + '</svg>')
-                jobs.append([svg, svg[:-4] + '.png', u['w'] + 2 * M, u['h'] + 2 * M])
+                uv = _ungrid(u)                    # (9702: a centred grid is compared at its printed place)
+                open(svg, 'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" width="{uv["w"] + 2 * M}" height="{uv["h"] + 2 * M}" viewBox="{-M} {-M} {uv["w"] + 2 * M} {uv["h"] + 2 * M}">'
+                                     f'<rect width="100%" height="100%" fill="#fff"/>' + unit_svg(uv, 'file://' + store, figs=figs) + '</svg>')
+                jobs.append([svg, svg[:-4] + '.png', uv['w'] + 2 * M, uv['h'] + 2 * M])
                 meta_rows.append((pid, q['id'], name, u, svg[:-4] + '.png', key))
         shoot(jobs)
         patched = set()
