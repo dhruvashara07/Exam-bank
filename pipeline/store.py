@@ -1395,7 +1395,8 @@ def save_figure(f, q, meta, qdoc, store):
             b_ = _chem_trim_prose(pg, b)          # question sentences above the drawn table are text, not picture (300)
             if b_ != b:                           # (the layout reads the figure's own box: keep it in step, round 42)
                 b = b_; f = dict(f, bbox=list(b), svg=None)
-        if subjects.is_chem(meta['syllabus']) and ('_opt' in f['id'] or f.get('cell')):   # (+ a structure cut to its table cell)
+        if (subjects.is_chem(meta['syllabus']) and ('_opt' in f['id'] or f.get('cell'))) \
+                or (subjects.is_alevel(meta['syllabus']) and '_opt' in f['id']):   # (+ a structure cut to its table cell; 9702 486)
             nb = fitz.Rect(b)     # chemistry MCQ option pictures: diagram_options cut them exactly; growing pulled the NEXT
         else:                     # option's atoms in, row after row (2026 MJ 23 q36, ERROR_PATTERNS 299)
             nb = fit_crop(pg, b, maths=mx_, chem=subjects.is_chem(meta['syllabus']) and ('dia' if '_diagram' in f['id'] else True))
@@ -1615,6 +1616,11 @@ def build(pid):
             if not got and meta.get('is_mcq') and opts is None and subjects.is_chem(meta['syllabus']) and OPT_EDGE_WORDS:
                 b_ = edge_atoms(pg, b)              # (379) an end atom wholly outside: retry the split; keep the wider box only if it works
                 got_ = OPT.diagram_options(pg, b_, with_labels=True) if b_ != b else None
+                if got_:
+                    got, b = got_, b_
+            if not got and meta.get('is_mcq') and opts is None and _sj_c_.is_alevel(meta['syllabus']):
+                b_ = OPT.alevel_option_band(pg, b)  # (486) a question fraction above one row of fraction options in the same
+                got_ = OPT.diagram_options(pg, b_, with_labels=True) if b_ is not None else None   # crop (2024 MJ 12 q19)
                 if got_:
                     got, b = got_, b_
             regions, letters = got if got else (None, {})

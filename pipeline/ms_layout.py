@@ -2366,9 +2366,17 @@ def _cell_layout(u, h, e1, e2, L, M, has_marks, outer, rr, cov=(), force=None, g
         guide['lines'] = [(l, bb) for l, bb in glines if inb_g((bb[1] + bb[3]) / 2)]
         g_ = dict(guide); g_['anchors'] = [a for a in guide['anchors'] if a[0] >= gstate['lo_y'] - 1]
         tv_ = {round(bb[0]) for l, bb in g_['lines'] if bb[2] - bb[0] < 1.3 and bb[3] - bb[1] > 8}
-        if MP.ALEVEL and len(tv_) >= 2:               # 9702 (r64, 2026 MJ 44 1(c)): a TABLE in the Guidance cell keeps its
+        br_ = [t for t in gd_t if inb_g(t['y'] - 0.35 * t.get('s', 10)) and set(t['t']) & set('⎛⎜⎝⎞⎟⎠')] if MP.ALEVEL else []
+        if MP.ALEVEL and (len(tv_) >= 2 or len(br_) >= 3):   # 9702 (r64, 2026 MJ 44 1(c)): a TABLE in the Guidance cell keeps its
+            # (491) so do tall bracket drawings '(1/3)(Nm/V)' (2026 MJ 41 2(d)(ii)): a re-wrap tore them from their words
             ws_ = [t for t in gd_t if inb_g(t['y'] - 0.35 * t.get('s', 10))]     # layout: one uniform copy, never re-wrapped
             g_['lines'] = [(l, bb) for l, bb in g_['lines'] if not (bb[2] - bb[0] < 1.3 and bb[0] >= guide['xr'] - 4)]   # (not the cell border)
+            if len(tv_) < 2:                         # (491) brackets, no table: the Guidance cell's own rules are not part of it
+                gw_ = max(1.0, guide['xr'] - min(bb[0] for l, bb in g_['lines'])) if g_['lines'] else 1.0
+                g_['lines'] = [(l, bb) for l, bb in g_['lines'] if not (bb[3] - bb[1] < 1.3 and bb[2] - bb[0] > 0.8 * gw_)
+                               and not (bb[2] - bb[0] < 1.3 and bb[3] - bb[1] > 20)]
+                tx1_ = max([t['x'] + t['w'] for t in gd_t if inb_g(t['y'] - 0.35 * t.get('s', 10))] or [guide['xr']])
+                g_['lines'] = [(l, bb) for l, bb in g_['lines'] if bb[0] <= tx1_ + 2]   # (corner stubs of the cell border)
             xs_ = [t['x'] for t in ws_] + [bb[0] for l, bb in g_['lines']]
             xe_ = [t['x'] + t['w'] for t in ws_] + [bb[2] for l, bb in g_['lines']]
             ys_ = [t['y'] - t.get('s', 10) for t in ws_] + [bb[1] for l, bb in g_['lines']]
@@ -2377,7 +2385,7 @@ def _cell_layout(u, h, e1, e2, L, M, has_marks, outer, rr, cov=(), force=None, g
                 x0_, y0_ = min(xs_), min(ys_)
                 kk_ = min(1.0, (W - guide['G'] - 8) / max(1.0, max(xe_) - x0_))
                 gx_, gy_ = guide['G'] + 4, gstate['band0'] + 4
-                sq_ = _alev_squeeze(ws_, g_['lines'], W - guide['G'] - 12) if MP.ALEVEL and kk_ < 0.95 else None
+                sq_ = _alev_squeeze(ws_, g_['lines'], W - guide['G'] - 12) if MP.ALEVEL and kk_ < 0.95 and len(tv_) >= 2 else None
                 if sq_:                                # 9702 (rounds 65-66): the table's columns narrowed to their contents - it
                     xm_, txt_, lns_, tw_ = sq_         # fits the Guidance cell at the normal size, centred in it, closed all round
                     ox_ = guide['G'] + 6 + max(0.0, (W - guide['G'] - 12 - tw_) / 2)

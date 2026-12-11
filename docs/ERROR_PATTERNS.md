@@ -1928,6 +1928,14 @@ GitHub pass 1 (run 48311241790): 95/95 exact totals; 270 reasons (fig_overlap 98
 486. KNOWN (A1): MCQ option crops reach the neighbour's letter or half of the next option (2024 FM 12 q13, 2024 ON 12 q24,
      2025 MJ 12 q20 fractions as options) and 2024 MJ 12 q19 (question + fraction options as one picture, C and D cut):
      papers 2024-FM 12, 2024-MJ 12, 2024-ON 12, 2025-MJ 12 not approved until fixed (store_options option boxes, 9702-gated; next batch).
+486b. (2026-12-11, closes 486) Two causes. (a) diagram_options cuts the option drawings exactly (ink + 1.5 pt, final test: every
+     piece whole in one picture), then save_figure's fit_crop GREW each option back into its neighbour (the letter and top of the
+     next row; 2024 FM 12 q13, 2024 ON 12 q24, 2025 MJ 12 q20 stacked fraction options): 9702 '_opt' pictures are not grown (as
+     chemistry 299). (b) A question line with a ratio fraction ('What is the ratio d_Q / d_P ?') in the same extract crop as one
+     row of fraction options (2024 MJ 12 q19; also 2024 ON 11 q13, 2025 MJ 11 q29, unseen: options stored with EMPTY text):
+     store_options.alevel_option_band retries the split on the letter row alone (from letter A to the last word on the row,
+     below the line ending '?'); the question fraction stays page text + rules. Blast: all 27 built 9702 MCQ papers rebuilt,
+     47 questions changed - only option pictures (tighter, no neighbour letter); looked at every one. 9702 only.
 Round 65 (2026-12-10): 17 ok / 9 wrong (1 of 5 calibration wrong: 2025 ON 31). Fixes, all 9702-gated:
 487. MS (4-column / landscape tables): Cambridge repeats the Q label at the top of each new page and per sub-row ('1' x3 in
      planning MS, '1(d)(i)' twice): a label equal to the one above is shown once and the Q cell continues. A Cambridge
@@ -1955,6 +1963,10 @@ Round 65 (2026-12-10): 17 ok / 9 wrong (1 of 5 calibration wrong: 2025 ON 31). F
      '(1/3)(Nm/V)' are torn apart when the Guidance paragraph is re-wrapped (pieces '\/' left at their printed places). Next
      batch: a Guidance paragraph with tall bracket drawings is kept as one block (or goes under the row) instead of re-wrapped.
      Underline vs fraction bar (488): a bar is an underline when words of the same line stand outside it.
+491b. (2026-12-11, closes 491) A Guidance cell whose text holds tall bracket pieces (⎛⎜⎝⎞⎟⎠ tokens, 3+) takes the 'copy as
+     printed' branch of the tick-table rule (479): one uniform copy, never re-wrapped, without the cell's own rules and corner
+     stubs (they had made the block 300 pt wide and pushed it under the Answer). 2026 MJ 41 2(d)(ii): brackets whole, block in the
+     Guidance cell at ~81 % (the printed lines are wider than our Guidance column). Blast: ms_rebuild over every 9702 MS: only it.
 492. (Dhruv r66) Graph grids off-centre (2005 ON 03 / 05: the grid stayed where the cut examiner column left it): every 9702
      graph grid alone in its unit (no words) is moved sideways to the middle of the question's width (widest unit); its
      background box moves with it and the unit widens (store._grid_centre, 9702 only, not MCQ). The unit keeps

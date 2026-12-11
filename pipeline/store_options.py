@@ -448,6 +448,27 @@ def diagram_options(page, box, with_labels=False):
     return regions
 
 
+def alevel_option_band(page, box):
+    """9702 (486): four option letters in ONE row under a question sentence that the same crop holds (a ratio
+    fraction in 'What is the ratio ... ?' drawn with the options): the band of the letter row alone, from letter A
+    to the last word on the band, or None."""
+    lab = labels(page, fitz.Rect(box.x0, box.y0, max(box.x1, page.rect.x1 - 50), box.y1))   # D can stand right of the crop
+    if sorted(lab) != list(LETTERS) or any(len(v) != 1 for v in lab.values()):
+        return None
+    lab = {k: v[0] for k, v in lab.items()}
+    ys = [(r.y0 + r.y1) / 2 for r in lab.values()]
+    if max(ys) - min(ys) > 3:
+        return None
+    cy = sum(ys) / 4
+    q = [fitz.Rect(w[:4]) for w in words(page) if w[4].endswith('?') and box.intersects(fitz.Rect(w[:4])) and w[3] < cy - 8]
+    if not q:
+        return None
+    top = max(cy - 20, max(r.y1 for r in q) + 1)
+    band = [fitz.Rect(w[:4]) for w in words(page) if top <= (w[1] + w[3]) / 2 <= cy + 20 and w[0] >= lab['A'].x0 - 1]
+    x1 = max([r.x1 for r in band] + [lab['D'].x1])
+    return fitz.Rect(lab['A'].x0 - 2, top, min(x1 + 2, page.rect.x1 - 20), cy + 20)
+
+
 def _one_row_or_col(lab):
     ys = [r.y0 for r in lab.values()]
     xs = [r.x0 for r in lab.values()]
