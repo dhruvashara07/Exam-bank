@@ -1,0 +1,404 @@
+{
+ "id": "9702_2021MJ_43_q01",
+ "number": 1,
+ "segments": [
+  {
+   "page": 4,
+   "bbox": [
+    30.0,
+    91.2,
+    570.0,
+    163.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 10.5,
+    "height_pt": 71.8
+   }
+  }
+ ],
+ "text": "The Earth may be assumed to be an isolated uniform sphere with its mass of 6.0 × 1024 kg\n1\nconcentrated at its centre.\nA satellite of mass 1200 kg is in a circular orbit about the Earth in the Earth’s gravitational field.\nThe period of the orbit is 94 minutes.",
+ "marks": 10,
+ "figures": [],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      165.5,
+      570.0,
+      237.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 10.5,
+      "height_pt": 71.5
+     }
+    }
+   ],
+   "text": "Define gravitational field strength.\n...................................................................................................................................................\n............................................................................................................................................. [1]",
+   "marks": 1,
+   "path": "1(a)",
+   "mark_scheme": [
+    {
+     "label": "1(a)",
+     "text": "force per unit mass",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        87.3,
+        784.0,
+        109.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Define <i>gravitational field strength</i>.",
+     "text": "Define gravitational field strength."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      239.8,
+      570.0,
+      433.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "radius =  …… m [3]",
+      "working_gap_pt": 156.5,
+      "height_pt": 193.2
+     }
+    }
+   ],
+   "text": "Calculate the radius of the orbit of the satellite.\nradius =  ..................................................... m [3]",
+   "marks": 3,
+   "path": "1(b)",
+   "mark_scheme": [
+    {
+     "label": "1(b)",
+     "text": "GMm / r = mrω and ω = 2π/T\n2\n2\nor\nGMm / r = mv / r and v = 2πr / T\n2\n2\n6.67 × 10\n–11\n× 6.0 × 10\n24\n= r × [2π / (94 × 60)]\n3\n2\nr = 6.9 × 10 m\n6",
+     "codes": [
+      "C1",
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        111.8,
+        784.0,
+        211.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Calculate the radius of the orbit of the satellite.",
+     "text": "Calculate the radius of the orbit of the satellite."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "radius =",
+     "unit": "m"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      435.9,
+      570.0,
+      483.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 47.1
+     }
+    }
+   ],
+   "text": "Rockets on the satellite are fired so that the satellite enters a different circular orbit that has\na period of 150 minutes. The change in the mass of the satellite may be assumed to be\nnegligible.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        30.0,
+        485.4,
+        570.0,
+        643.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 121.3,
+        "height_pt": 158.1
+       }
+      }
+     ],
+     "text": "Show that the radius of the new orbit is 9.4 × 106 m.\n[2]",
+     "marks": 2,
+     "path": "1(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "1(c)(i)",
+       "text": "r ω = constant or r T = constant\n3 2\n3 / 2\nr / (6.9 × 10 ) = (150 / 94) so r = 9.4 × 10 m\n3\n6 3\n2\n6\nor\nGMT /4π = r\nand clear that M is 6.0 × 10\n2\n2\n3\n24\n6.67 × 10\n–11\n× 6.0 × 10\n24\n= r × [2π / (150 × 60)]\n3\n2\nso r = 9.4 × 10 m\n6",
+       "codes": [
+        "C1",
+        "A1",
+        "(C1)",
+        "(A1)"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          213.7,
+          784.0,
+          350.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Show that the radius of the new orbit is 9.4 × 10<sup>6</sup> m.",
+       "text": "Show that the radius of the new orbit is 9.4 × 106 m."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 121.3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        30.0,
+        646.4,
+        570.0,
+        730.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 10.5,
+        "height_pt": 84.1
+       }
+      }
+     ],
+     "text": "State, with a reason, whether the gravitational potential energy of the satellite increases\nor decreases.\n...........................................................................................................................................\n..................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "1(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "1(c)(ii)",
+       "text": "separation increases so (potential energy) increases\nor\nmovement is against gravitational force so (potential energy) increases",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          352.7,
+          784.0,
+          400.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State, with a reason, whether the gravitational potential energy of the satellite increases or decreases.",
+       "text": "State, with a reason, whether the gravitational potential energy of the satellite increases or decreases."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        54.1,
+        570.0,
+        284.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "change in potential energy =  …… J [3]",
+        "working_gap_pt": 157.0,
+        "height_pt": 230.4
+       }
+      }
+     ],
+     "text": "Determine the magnitude of the change in the gravitational potential energy of the\nsatellite.\nchange in potential energy =  ...................................................... J [3]\n[Total: 10]",
+     "marks": 3,
+     "path": "1(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "1(c)(iii)",
+       "text": "potential energy = (–)GMm / r\nΔE\n= 6.67 × 10\n–11\n× 6.0 × 10\n24\n× 1200 × [(6.9 × 10 )\n6 –1\n– (9.4 × 10 ) ]\n6 –1\nP\n= 1.9 × 10 J\n10",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          402.5,
+          784.0,
+          475.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the magnitude of the change in the gravitational potential energy of the satellite.",
+       "text": "Determine the magnitude of the change in the gravitational potential energy of the satellite."
+      },
+      {
+       "type": "text",
+       "html": "change in potential energy = …… J",
+       "text": "change in potential energy = …… J"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "1(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Rockets on the satellite are fired so that the satellite enters a different circular orbit that has a period of 150 minutes. The change in the mass of the satellite may be assumed to be negligible.",
+     "text": "Rockets on the satellite are fired so that the satellite enters a different circular orbit that has a period of 150 minutes. The change in the mass of the satellite may be assumed to be negligible."
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2021,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 3,
+ "paper_code": "9702/43",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "The Earth may be assumed to be an isolated uniform sphere with its mass of 6.0 × 10<sup>24</sup> kg concentrated at its centre. A satellite of mass 1200 kg is in a circular orbit about the Earth in the Earth’s gravitational field. The period of the orbit is 94 minutes.",
+   "text": "The Earth may be assumed to be an isolated uniform sphere with its mass of 6.0 × 1024 kg concentrated at its centre. A satellite of mass 1200 kg is in a circular orbit about the Earth in the Earth’s gravitational field. The period of the orbit is 94 minutes."
+  }
+ ]
+}

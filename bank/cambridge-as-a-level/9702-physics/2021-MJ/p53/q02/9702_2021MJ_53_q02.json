@@ -1,0 +1,734 @@
+{
+ "id": "9702_2021MJ_53_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    54.1,
+    570.0,
+    427.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 35.0,
+    "height_pt": 373.4
+   }
+  }
+ ],
+ "text": "2\nA student investigates the collision of two gliders A and B on a linear air-track. A card is attached to\nglider B, as shown in Fig. 2.1.\ncard\nlight gate connected to data logger\nglider B\nglider A\nair-track\nbench\nGlider B has a mass M. A mass m is added to glider B.\nGlider A travels at a constant velocity u towards the stationary glider B. The gliders then collide\nand move together towards the light gate.\nThe card passes through the light gate which is connected to a data logger. The student records\nthe velocity v of the two gliders from the data logger.\nThe student changes the mass m and repeats the experiment.\nIt is suggested that v and m are related by the equation\nAu = (M + m + A)v\nwhere A is the mass of glider A.",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 5,
+   "bbox": [
+    101.0,
+    98.0,
+    456.5,
+    227.0
+   ],
+   "id": "9702_2021MJ_53_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Table 2.1",
+   "page": 6,
+   "bbox": [
+    95.5,
+    120.5,
+    471.5,
+    387.0
+   ],
+   "id": "9702_2021MJ_53_q02b_table2-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2021MJ_53_q02ciii_grid1",
+   "caption": null,
+   "page": 7,
+   "bbox": [
+    50.9,
+    61.6,
+    516.9,
+    703.7
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      428.5,
+      570.0,
+      637.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "gradient =  ……",
+      "working_gap_pt": 109.5,
+      "height_pt": 209.0
+     }
+    }
+   ],
+   "text": "A graph is plotted of 1\nv on the y-axis against (M + m) on the x-axis.\nDetermine expressions for the gradient and y-intercept.\ngradient =  ...............................................................\ny-intercept =  ...............................................................\n[1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "1\ngradient =\nuA\n1\ny-intercept =\nu",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        76.5,
+        788.4509887695312,
+        144.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A graph is plotted of \\(\\frac{1}{v}\\) on the <i>y</i>-axis against (<i>M</i> + <i>m</i>) on the <i>x</i>-axis. Determine expressions for the gradient and <i>y</i>-intercept.",
+     "text": "A graph is plotted of (1)/(v) on the y-axis against (M + m) on the x-axis. Determine expressions for the gradient and y-intercept."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "gradient ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "y-intercept ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      54.1,
+      570.0,
+      427.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 19.4,
+      "height_pt": 373.4
+     }
+    }
+   ],
+   "text": "Values of m and v are given in Table 2.1.\nThe value of M is 330 g ± 5%.\nEach value of m has a percentage uncertainty of ± 5%.\n1\nv / cm s–1\nm / g\n(M + m) / g\nv / s cm–1\n50\n4.42\n150\n3.92\n250\n3.40\n350\n3.02\n500\n2.58\n600\n2.33\nCalculate and record values of (M + m) / g and 1\nv / s cm–1 in Table 2.1.\nInclude the absolute uncertainties in (M + m).\n[2]",
+   "marks": 2,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "1\n(M + m) / g\nv\n/ scm\n–1\n380\n0.226 or 0.2262\n480\n0.255 or 0.2551\n580\n0.294 or 0.2941\n680\n0.331 or 0.3311\n830\n0.388 or 0.3876\n930\n0.429 or 0.4292\n1\nValues of (M + m) and\nas shown above.\nv\nAbsolute uncertainties in (M + m) from ± (19 or 20) to ± (46.5 or 47 or 50).",
+     "codes": [
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        146.8,
+        788.4509887695312,
+        398.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Values of <i>m</i> and <i>v</i> are given in Table 2.1. The value of <i>M</i> is 330 g ± 5%. Each value of <i>m</i> has a percentage uncertainty of ± 5%.",
+     "text": "Values of m and v are given in Table 2.1. The value of M is 330 g ± 5%. Each value of m has a percentage uncertainty of ± 5%."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2021MJ_53_q02b_table2-1",
+     "caption": "Table 2.1"
+    },
+    {
+     "type": "text",
+     "html": "Calculate and record values of (<i>M</i> + <i>m</i>) / g and \\(\\frac{1}{v}\\) / s cm<sup>–1</sup> in Table 2.1. Include the absolute uncertainties in (<i>M</i> + <i>m</i>).",
+     "text": "Calculate and record values of (M + m) / g and (1)/(v) / s cm–1 in Table 2.1. Include the absolute uncertainties in (M + m)."
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        428.7,
+        570.0,
+        477.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 5.5,
+        "height_pt": 48.3
+       }
+      }
+     ],
+     "text": "Plot a graph of 1\nv / s cm–1 against (M + m) / g.\nInclude error bars for (M + m).\n[2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "Six points plotted correctly.\nMust be accurate to the nearest half a small square. Diameter of points must be less than half a small square.\nError bars in (M + m) plotted correctly.\nAll error bars must be plotted. Total length of bar must be accurate to less than half a small square and symmetrical.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          400.4,
+          788.4509887695312,
+          472.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of \\(\\frac{1}{v}\\) / s cm<sup>–1</sup> against (<i>M</i> + <i>m</i>) / g.",
+       "text": "Plot a graph of (1)/(v) / s cm–1 against (M + m) / g."
+      },
+      {
+       "type": "text",
+       "html": "Include error bars for (<i>M</i> + <i>m</i>).",
+       "text": "Include error bars for (M + m)."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        479.2,
+        570.0,
+        514.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 34.8
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both\nlines should be clearly labelled.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "Line of best fit drawn covers all points.\nPoints must be balanced. Do not allow line from top point to bottom point.\nLine must pass between (425, 0.240) and (440, 0.240) and between (850, 0.400) and (865, 0.400).\nWorst acceptable line drawn (steepest or shallowest possible line that passes through all error bars).\nAll error bars must be plotted.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          76.5,
+          788.4509887695312,
+          161.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled.",
+       "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        516.3,
+        570.0,
+        714.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient =  …… [2]",
+        "working_gap_pt": 148.9,
+        "height_pt": 198.2
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        62.5,
+        570.0,
+        706.0
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 40.1,
+        "height_pt": 643.5
+       }
+      }
+     ],
+     "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your\nanswer.\ngradient =  ......................................................... [2]\n0.44\n0.42\n1 /scm\n–1\nv\n0.40\n0.38\n0.36\n0.34\n0.32\n0.30\n0.28\n0.26\n0.24\n0.22\n300\n400\n500\n600\n700\n800\n900\n1000\n(M + m)/g",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iii)",
+       "text": "Gradient determined with clear substitution of data points into Δy / Δx.\nDistance between data points must be at least half the length of the drawn line.\nGradient of worst acceptable line determined.\nuncertainty = (gradient of line of best fit – gradient of worst acceptable line)\nor\nuncertainty = ½ (steepest worst line gradient – shallowest worst line gradient)",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          163.4,
+          788.4509887695312,
+          274.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "figure",
+       "id": "9702_2021MJ_53_q02ciii_grid1",
+       "caption": null
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 40.1
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        54.1,
+        570.0,
+        197.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "y-intercept =  …… [2]",
+        "working_gap_pt": 94.3,
+        "height_pt": 143.4
+       }
+      }
+     ],
+     "text": "Determine the y-intercept of the line of best fit. Include the absolute uncertainty in your\nanswer.\ny-intercept =  ......................................................... [2]",
+     "marks": 2,
+     "path": "2(c)(iv)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iv)",
+       "text": "y-intercept determined by substitution of correct point into y = mx + c.\ny-intercept of worst acceptable line determined by substitution into y = mx + c.\nuncertainty = (y-intercept of line of best fit – y-intercept of worst acceptable line)\nor\nuncertainty = ½ (steepest worst line y-intercept – shallowest worst line y-intercept)\nDo not allow ECF from false origin method.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          276.4,
+          788.4509887695312,
+          399.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the <i>y</i>-intercept of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the y-intercept of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "y-intercept ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "2(c)"
+  },
+  {
+   "label": "d",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        199.8,
+        570.0,
+        416.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 2,
+        "answer_line": "u =  ……",
+        "working_gap_pt": 129.9,
+        "height_pt": 216.2
+       }
+      }
+     ],
+     "text": "Using your answers to (a), (c)(iii) and (c)(iv), determine the values of u and A.\nInclude appropriate units.\nu =  ...............................................................\nA =  ...............................................................\n[2]",
+     "marks": 2,
+     "path": "2(d)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(d)(i)",
+       "text": "u determined using y-intercept and u and A given to two or three significant figures.\n1\nu =\ny-intercept\nA determined using gradient with correct substitution and units with correct power of ten for u and A.\ny-intercept\n1\nA =\nor A =\ngradient\nu× gradient",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          401.2,
+          788.4509887695312,
+          525.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Using your answers to <b>(a)</b>, <b>(c)(iii)</b> and <b>(c)(iv)</b>, determine the values of <i>u</i> and <i>A</i>.",
+       "text": "Using your answers to (a), (c)(iii) and (c)(iv), determine the values of u and A."
+      },
+      {
+       "type": "text",
+       "html": "Include appropriate units.",
+       "text": "Include appropriate units."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "u ="
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "A ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        418.9,
+        570.0,
+        550.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "percentage uncertainty in A =  …… % [1]",
+        "working_gap_pt": 93.7,
+        "height_pt": 131.1
+       }
+      }
+     ],
+     "text": "Determine the percentage uncertainty in A.\npercentage uncertainty in A =  ..................................................... % [1]",
+     "marks": 1,
+     "path": "2(d)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(d)(ii)",
+       "text": "Percentage uncertainty in A determined, e.g.\nΔgradient\nΔy-intercept\npercentage uncertainty in A=\n+\n\n\ngradient\ny-intercept\n\n\nor\nΔu clearly determined using the value of u and\nΔgradient\nΔu\npercentage uncertainty in A=\n×100\n+\n\n\ngradient\nu\n\n\nor\ncorrect substitution for max/min methods e.g.\n1\nmaxA =\nminu×min gradient\n1\nminA =\nmaxu×max gradient",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          76.5,
+          788.4509887695312,
+          322.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the percentage uncertainty in <i>A</i>.",
+       "text": "Determine the percentage uncertainty in A."
+      },
+      {
+       "type": "text",
+       "html": "percentage uncertainty in <i>A</i> = …… %",
+       "text": "percentage uncertainty in A = …… %"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "2(d)"
+  },
+  {
+   "label": "e",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      552.2,
+      570.0,
+      710.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "m =  …… g [1]",
+      "working_gap_pt": 84.7,
+      "height_pt": 158.3
+     }
+    }
+   ],
+   "text": "The experiment is repeated. Determine the value of m that would give a velocity v of\n2.0 cm s–1.\nm =  ...................................................... g [1]\n[Total: 15]",
+   "marks": 1,
+   "path": "2(e)",
+   "mark_scheme": [
+    {
+     "label": "2(e)",
+     "text": "Value of m determined from (d)(i) or (c)(iii) and (c)(iv), with correct number substitution and correct power of ten.\nA×u\n−(330+ A)\nm =\n2\nor\n0.5− y-intercept\n−330\nm =\ngradient",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        327.9,
+        788.4509887695312,
+        426.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The experiment is repeated. Determine the value of <i>m</i> that would give a velocity <i>v</i> of 2.0 cm s<sup>–1</sup>.",
+     "text": "The experiment is repeated. Determine the value of m that would give a velocity v of 2.0 cm s–1."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "m =",
+     "unit": "g"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  }
+ ],
+ "total_marks": 15,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2021,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 5,
+ "variant": 3,
+ "paper_code": "9702/53",
+ "paper_type": "planning_analysis_evaluation",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student investigates the collision of two gliders A and B on a linear air-track. A card is attached to glider B, as shown in Fig. 2.1.",
+   "text": "A student investigates the collision of two gliders A and B on a linear air-track. A card is attached to glider B, as shown in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2021MJ_53_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "Glider B has a mass <i>M</i>. A mass <i>m</i> is added to glider B. Glider A travels at a constant velocity <i>u</i> towards the stationary glider B. The gliders then collide and move together towards the light gate. The card passes through the light gate which is connected to a data logger. The student records the velocity <i>v</i> of the two gliders from the data logger. The student changes the mass <i>m</i> and repeats the experiment. It is suggested that <i>v</i> and <i>m</i> are related by the equation",
+   "text": "Glider B has a mass M. A mass m is added to glider B. Glider A travels at a constant velocity u towards the stationary glider B. The gliders then collide and move together towards the light gate. The card passes through the light gate which is connected to a data logger. The student records the velocity v of the two gliders from the data logger. The student changes the mass m and repeats the experiment. It is suggested that v and m are related by the equation"
+  },
+  {
+   "type": "text",
+   "html": "<i>Au</i> = (<i>M</i> + <i>m</i> + <i>A</i>)<i>v</i>",
+   "text": "Au = (M + m + A)v"
+  },
+  {
+   "type": "text",
+   "html": "where <i>A</i> is the mass of glider A.",
+   "text": "where A is the mass of glider A."
+  }
+ ]
+}

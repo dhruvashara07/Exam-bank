@@ -1,0 +1,346 @@
+{
+ "id": "9702_2021MJ_43_q07",
+ "number": 7,
+ "segments": [],
+ "text": "",
+ "marks": 9,
+ "figures": [
+  {
+   "caption": "Fig. 7.1",
+   "page": 16,
+   "bbox": [
+    152.5,
+    181.0,
+    416.0,
+    341.5
+   ],
+   "id": "9702_2021MJ_43_q07b_fig7-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      54.1,
+      570.0,
+      150.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 10.5,
+      "height_pt": 96.4
+     }
+    }
+   ],
+   "text": "7\n(a) State what is meant by the capacitance of a parallel plate capacitor.\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [2]",
+   "marks": 2,
+   "path": "7(a)",
+   "mark_scheme": [
+    {
+     "label": "7(a)",
+     "text": "charge / potential\ncharge is on one plate, potential is p.d. between the plates",
+     "codes": [
+      "M1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        58.0,
+        87.3,
+        784.0,
+        134.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> State what is meant by the <i>capacitance</i> of a parallel plate capacitor.",
+     "text": "State what is meant by the capacitance of a parallel plate capacitor."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      153.2,
+      570.0,
+      442.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 46.8,
+      "height_pt": 289.3
+     }
+    }
+   ],
+   "text": "A capacitor of capacitance C is connected into the circuit shown in Fig. 7.1.\nA\nB\nsensitive\n+\nammeter\nV\nA\n–\nC\nWhen the two-way switch is in position A, the capacitor is charged so that the potential\ndifference across it is V.\nThe switch moves to position B and the capacitor fully discharges through the sensitive\nammeter.\nThe switch moves repeatedly between A and B so that the capacitor charges and then\ndischarges with frequency f.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        30.0,
+        444.7,
+        570.0,
+        627.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 121.9,
+        "height_pt": 182.8
+       }
+      }
+     ],
+     "text": "Show that the average current I in the ammeter is given by the expression\nI = fCV.\n[2]",
+     "marks": 2,
+     "path": "7(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(i)",
+       "text": "I = Q / t\ncharge = CV and time = 1 / f leading to I = fCV",
+       "codes": [
+        "M1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          136.2,
+          784.0,
+          184.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Show that the average current <i>I</i> in the ammeter is given by the expression",
+       "text": "Show that the average current I in the ammeter is given by the expression"
+      },
+      {
+       "type": "text",
+       "html": "<i>I</i> = <i>fCV</i>.",
+       "text": "I = fCV."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 121.9
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        54.1,
+        570.0,
+        257.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "capacitance =  …… pF [2]",
+        "working_gap_pt": 129.5,
+        "height_pt": 203.4
+       }
+      }
+     ],
+     "text": "For a potential difference V of 150 V and a frequency f of 60 Hz, the average current in\nthe ammeter is 4.8 μA.\nCalculate the capacitance, in pF, of the capacitor.\ncapacitance =  .................................................... pF [2]",
+     "marks": 2,
+     "path": "7(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(ii)",
+       "text": "4.8 × 10\n–6\n= 150 × 60 × C\nC = 530 pF",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          186.6,
+          784.0,
+          234.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "For a potential difference <i>V</i> of 150 V and a frequency <i>f</i> of 60 Hz, the average current in the ammeter is 4.8 μA. Calculate the capacitance, in pF, of the capacitor.",
+       "text": "For a potential difference V of 150 V and a frequency f of 60 Hz, the average current in the ammeter is 4.8 μA. Calculate the capacitance, in pF, of the capacitor."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "capacitance =",
+       "unit": "pF"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "7(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A capacitor of capacitance <i>C</i> is connected into the circuit shown in Fig. 7.1.",
+     "text": "A capacitor of capacitance C is connected into the circuit shown in Fig. 7.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2021MJ_43_q07b_fig7-1",
+     "caption": "Fig. 7.1"
+    },
+    {
+     "type": "text",
+     "html": "When the two-way switch is in position A, the capacitor is charged so that the potential difference across it is <i>V</i>. The switch moves to position B and the capacitor fully discharges through the sensitive ammeter. The switch moves repeatedly between A and B so that the capacitor charges and then discharges with frequency <i>f</i>.",
+     "text": "When the two-way switch is in position A, the capacitor is charged so that the potential difference across it is V. The switch moves to position B and the capacitor fully discharges through the sensitive ammeter. The switch moves repeatedly between A and B so that the capacitor charges and then discharges with frequency f."
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 17,
+     "bbox": [
+      30.0,
+      260.3,
+      570.0,
+      443.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 4,
+      "answer_line": "new reading =  …… μA",
+      "working_gap_pt": 10.5,
+      "height_pt": 183.2
+     }
+    }
+   ],
+   "text": "A second capacitor, having the same capacitance as the capacitor in (b), is connected into\nthe circuit of Fig. 7.1. The two capacitors are connected in series.\nState and explain the new reading on the ammeter.\nnew reading =  ......................................................... μA\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [3]\n[Total: 9]",
+   "marks": 3,
+   "path": "7(c)",
+   "mark_scheme": [
+    {
+     "label": "7(c)",
+     "text": "(total) capacitance is halved\ncharge (for each cycle/discharge) is halved\nor\nsince f and V are constant, current is proportional to capacitance\ncurrent = 2.4 μA",
+     "codes": [
+      "B1",
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        58.0,
+        236.3,
+        784.0,
+        333.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A second capacitor, having the same capacitance as the capacitor in <b>(b)</b>, is connected into the circuit of Fig. 7.1. The two capacitors are connected in series. State and explain the new reading on the ammeter.",
+     "text": "A second capacitor, having the same capacitance as the capacitor in (b), is connected into the circuit of Fig. 7.1. The two capacitors are connected in series. State and explain the new reading on the ammeter."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "new reading =",
+     "unit": "μA"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "total_marks": 9,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2021,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 3,
+ "paper_code": "9702/43",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

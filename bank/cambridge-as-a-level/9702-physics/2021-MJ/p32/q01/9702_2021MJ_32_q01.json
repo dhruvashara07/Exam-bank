@@ -1,0 +1,686 @@
+{
+ "id": "9702_2021MJ_32_q01",
+ "number": 1,
+ "segments": [
+  {
+   "page": 2,
+   "bbox": [
+    30.0,
+    78.9,
+    570.0,
+    101.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 4.0,
+    "height_pt": 22.6
+   }
+  }
+ ],
+ "text": "1\nIn this experiment, you will investigate the patterns produced by overlaid grids.",
+ "marks": 20,
+ "figures": [
+  {
+   "caption": "Fig. 1.1",
+   "page": 2,
+   "bbox": [
+    143.0,
+    182.0,
+    420.0,
+    512.0
+   ],
+   "id": "9702_2021MJ_32_q01a_fig1-1",
+   "part": "(a)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 1.2",
+   "page": 3,
+   "bbox": [
+    104.0,
+    144.5,
+    458.5,
+    446.0
+   ],
+   "id": "9702_2021MJ_32_q01b_fig1-2",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2021MJ_32_q01diii_grid1",
+   "caption": null,
+   "page": 5,
+   "bbox": [
+    65.5,
+    61.8,
+    501.5,
+    713.8
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(d)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 2,
+     "bbox": [
+      30.0,
+      103.6,
+      570.0,
+      664.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "sA=  ……mm [2]",
+      "working_gap_pt": 214.7,
+      "height_pt": 560.4
+     }
+    }
+   ],
+   "text": "Grid A is the grid of parallel, equally spaced lines shown in Fig. 1.1.\ngrid A\nTake measurements to determine the average spacing sA between the centres of the lines on\ngrid A.\nsA=  ...................................................mm [2]",
+   "marks": 2,
+   "path": "1(a)",
+   "mark_scheme": [
+    {
+     "label": "1(a)",
+     "text": "Final value of sA to at least two significant figures and in the range 1.05–1.10 mm.\nEvidence that sA has been correctly calculated from a measurement of at least 10sA.",
+     "codes": [
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        123.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Grid A is the grid of parallel, equally spaced lines shown in Fig. 1.1.",
+     "text": "Grid A is the grid of parallel, equally spaced lines shown in Fig. 1.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2021MJ_32_q01a_fig1-1",
+     "caption": "Fig. 1.1"
+    },
+    {
+     "type": "text",
+     "html": "Take measurements to determine the average spacing <i>s</i><sub>A</sub> between the centres of the lines on grid A.",
+     "text": "Take measurements to determine the average spacing sA between the centres of the lines on grid A."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "sA =",
+     "unit": "mm"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 3,
+     "bbox": [
+      30.0,
+      54.1,
+      570.0,
+      658.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "G =  …… °",
+      "working_gap_pt": 91.6,
+      "height_pt": 603.9
+     }
+    }
+   ],
+   "text": "You have been provided with a second grid (labelled grid B) printed on a transparent sheet.\n●\nPlace grid B on top of grid A in Fig. 1.1.\n●\nTurn grid B so that there is a small angle G between the grids. A pattern of fringes will be\nproduced, as shown in the example in Fig. 1.2.\nF\nfringes\ngrid A\ngrid B\nG\nDo not take measurements from Fig. 1.2.\n●\nMeasure and record your value of Gfrom Fig. 1.1.\nG =  ............................................................ °\n●\nThe fringes make an angle F with grid A, as shown in Fig. 1.2.\nMeasure and record your value of F from Fig. 1.1.\nF =  ............................................................ °\n[1]",
+   "marks": 1,
+   "path": "1(b)",
+   "mark_scheme": [
+    {
+     "label": "1(b)",
+     "text": "Value of G in range 0°–45°.",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        58.0,
+        125.4,
+        784.0,
+        147.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "You have been provided with a second grid (labelled grid B) printed on a transparent sheet. ● Place grid B on top of grid A <b>in Fig. 1.1</b>. ● Turn grid B so that there is a small angle <i>G </i>between the grids. A pattern of fringes will be",
+     "text": "You have been provided with a second grid (labelled grid B) printed on a transparent sheet. ● Place grid B on top of grid A in Fig. 1.1. ● Turn grid B so that there is a small angle G between the grids. A pattern of fringes will be"
+    },
+    {
+     "type": "text",
+     "html": "produced, as shown in the example in Fig. 1.2.",
+     "text": "produced, as shown in the example in Fig. 1.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2021MJ_32_q01b_fig1-2",
+     "caption": "Fig. 1.2"
+    },
+    {
+     "type": "text",
+     "html": "● <b>Do not take measurements from Fig. 1.2</b>. Measure and record your value of <i>G</i> <b>from Fig. 1.1</b>.",
+     "text": "● Do not take measurements from Fig. 1.2. Measure and record your value of G from Fig. 1.1."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "G =",
+     "unit": "°"
+    },
+    {
+     "type": "text",
+     "html": "● The fringes make an angle <i>F</i> with grid A, as shown in Fig. 1.2. Measure and record your value of <i>F </i><b>from Fig. 1.1</b><i>.</i>",
+     "text": "● The fringes make an angle F with grid A, as shown in Fig. 1.2. Measure and record your value of F from Fig. 1.1."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "F =",
+     "unit": "°"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      54.1,
+      570.0,
+      447.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 307.6,
+      "height_pt": 393.4
+     }
+    }
+   ],
+   "text": "Rotate grid B and repeat (b) until you have six sets of values of G and F.\nUse values of G in the range 0° to 20°.\nRecord your results in a table. Include values of sin F and sin (F – G) in your table.\n[8]",
+   "marks": 8,
+   "path": "1(c)",
+   "mark_scheme": [
+    {
+     "label": "1(c)",
+     "text": "Six (or more) sets of readings of G and F (different values) with correct trend (F increases as G increases) and without help\nfrom the Supervisor scores 3 marks, five sets scores 2 marks, four or fewer sets scores 1 mark.\nRange: Gmin ⩽ 3° and Gmax ⩾ 17°.\nColumn headings:\nEach column heading must contain a quantity and a unit where appropriate.\nHeadings for sin F and sin (F–G) must have no unit.\nThe presentation of quantity and unit must conform to accepted scientific convention e.g. F / °.\nConsistency: All values of raw G and raw F must be given to the nearest degree.\nSignificant figures:\nValues of sin F should be to the same number of significant figures as, or one greater than, the number of significant\nfigures in the corresponding value(s) of raw F.\nCalculation: Values of sin (F–G) calculated correctly.",
+     "codes": [
+      "3",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        58.0,
+        149.9,
+        784.0,
+        370.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Rotate grid B and repeat <b>(b)</b> until you have six sets of values of <i>G </i>and <i>F</i>. Use values of <i>G</i> in the range 0° to 20°. Record your results in a table. Include values of sin <i>F</i> and sin (<i>F </i>– <i>G</i>) in your table.",
+     "text": "Rotate grid B and repeat (b) until you have six sets of values of G and F. Use values of G in the range 0° to 20°. Record your results in a table. Include values of sin F and sin (F – G) in your table."
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 307.6
+    },
+    {
+     "type": "marks",
+     "value": 8
+    }
+   ]
+  },
+  {
+   "label": "d",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        30.0,
+        450.3,
+        570.0,
+        473.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 22.7
+       }
+      }
+     ],
+     "text": "Plot a graph of sin (F – G)on the y-axis against sin F on the x-axis.\n[3]",
+     "marks": 3,
+     "path": "1(d)(i)",
+     "mark_scheme": [
+      {
+       "label": "1(d)(i)",
+       "text": "Axes:\nSensible scales must be used, no awkward scales (e.g. 3:10 or fractions).\nScales are chosen so that the plotted points occupy at least half the graph grid in both x and y directions\nAxes must be labelled with the quantity that is being plotted.\nScale markings should be no more than three large squares apart.\nPlotting of points:\nAll observations in the table must be plotted on the grid.\nDiameter of plotted points are ⩽ half a small square.\nPoints must be plotted to an accuracy of half a small square.\nQuality:\nAll points in the table must be plotted (at least 5) on the grid.\nTrend of points on graph must be correct.\nIt must be possible to draw a straight line that is within ± 0.02 on the sin F axis of all plotted points.",
+       "codes": [
+        "1",
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          58.0,
+          76.5,
+          784.0,
+          274.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of sin (<i>F </i>– <i>G</i>) on the <i>y</i>-axis against sin<i> F </i>on the <i>x</i>-axis.",
+       "text": "Plot a graph of sin (F – G) on the y-axis against sin F on the x-axis."
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        30.0,
+        475.1,
+        570.0,
+        497.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 22.4
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit.\n[1]",
+     "marks": 1,
+     "path": "1(d)(ii)",
+     "mark_scheme": [
+      {
+       "label": "1(d)(ii)",
+       "text": "Line of best fit:\nJudge by balance of all points on the grid about the candidate’s line (at least 5 points). There must be an even distribution\nof points either side of the line along the full length.\nAllow one anomalous point only if clearly indicated by the candidate. There must be at least five points left after the\nanomalous point is disregarded.\nLines must not be kinked or thicker than half a small square.",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          58.0,
+          276.6,
+          784.0,
+          362.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit.",
+       "text": "Draw the straight line of best fit."
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        30.0,
+        499.8,
+        570.0,
+        732.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 2,
+        "answer_line": "gradient =  ……",
+        "working_gap_pt": 158.5,
+        "height_pt": 232.7
+       }
+      },
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        59.5,
+        570.0,
+        717.5
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 0,
+        "height_pt": 658.0
+       }
+      }
+     ],
+     "text": "Determine the gradient and y-intercept of this line.\ngradient =  ...............................................................\ny-intercept =  ...............................................................\n[2]",
+     "marks": 2,
+     "path": "1(d)(iii)",
+     "mark_scheme": [
+      {
+       "label": "1(d)(iii)",
+       "text": "Gradient:\nThe hypotenuse of the triangle used must be greater than half the length of the drawn line.\nMethod of calculation must be correct, i.e. Δy / Δx.\nGradient sign on answer line matches graph drawn.\nBoth read-offs must be accurate to half a small square in both the x and y directions.\ny-intercept:\nCorrect read-off from a point on the line and substituted into y = mx + c.\nRead-off must be accurate to half a small square in both x and y directions.\nor\nIntercept read directly from the graph at x = 0, accurate to half a small square.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          58.0,
+          364.4,
+          784.0,
+          513.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient and <i>y</i>-intercept of this line.",
+       "text": "Determine the gradient and y-intercept of this line."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "y-intercept ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "figure",
+       "id": "9702_2021MJ_32_q01diii_grid1",
+       "caption": null
+      }
+     ]
+    }
+   ],
+   "path": "1(d)"
+  },
+  {
+   "label": "e",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      54.1,
+      570.0,
+      299.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "p =  ……",
+      "working_gap_pt": 96.6,
+      "height_pt": 244.9
+     }
+    }
+   ],
+   "text": "It is suggested that the quantities F and G are related by the equation\nsin (F – G)= p sin F + q\nwhere p and q are constants.\nUse your answers in (d)(iii) todetermine the values of p and q.\np =  ...............................................................\nq =  ...............................................................\n[2]",
+   "marks": 2,
+   "path": "1(e)",
+   "mark_scheme": [
+    {
+     "label": "1(e)",
+     "text": "Value of p equal to candidate’s gradient and value of q equal to candidate’s intercept. Values must not be written as\nfractions.\nValues for p and q both given without a unit.",
+     "codes": [
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        135.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "It is suggested that the quantities <i>F </i>and <i>G </i>are related by the equation",
+     "text": "It is suggested that the quantities F and G are related by the equation"
+    },
+    {
+     "type": "text",
+     "html": "sin (<i>F </i>– <i>G</i>) = <i>p </i>sin <i>F </i>+ <i>q</i>",
+     "text": "sin (F – G) = p sin F + q"
+    },
+    {
+     "type": "text",
+     "html": "where <i>p</i> and <i>q</i> are constants. Use your answers in <b>(d)(iii) </b>to determine the values of <i>p</i> and <i>q</i>.",
+     "text": "where p and q are constants. Use your answers in (d)(iii) to determine the values of p and q."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "p ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "q ="
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "f",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      301.7,
+      570.0,
+      534.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "sB=  ……mm [1]",
+      "working_gap_pt": 94.3,
+      "height_pt": 232.8
+     }
+    }
+   ],
+   "text": "The constant p is related to the spacing of the lines of grids A and B by\nsB\np =\nsA\nwhere sB is the line spacing of grid B.\nUse your values of p and sA to calculate sB.\nsB=  ...................................................mm [1]\n[Total: 20]",
+   "marks": 1,
+   "path": "1(f)",
+   "mark_scheme": [
+    {
+     "label": "1(f)",
+     "text": "Correct calculation of sB using sB = psA.",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        58.0,
+        138.1,
+        784.0,
+        160.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The constant <i>p</i> is related to the spacing of the lines of grids A and B by",
+     "text": "The constant p is related to the spacing of the lines of grids A and B by"
+    },
+    {
+     "type": "text",
+     "html": "<i>p</i> = \\(\\frac{s_{B}}{s_{A}}\\)",
+     "text": "p = (sB)/(sA)"
+    },
+    {
+     "type": "text",
+     "html": "where <i>s</i><sub>B</sub> is the line spacing of grid B. Use your values of <i>p</i> and <i>s</i><sub>A</sub> to calculate <i>s</i><sub>B</sub>.",
+     "text": "where sB is the line spacing of grid B. Use your values of p and sA to calculate sB."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "sB =",
+     "unit": "mm"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  }
+ ],
+ "total_marks": 20,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2021,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 3,
+ "variant": 2,
+ "paper_code": "9702/32",
+ "paper_type": "advanced_practical_skills",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "In this experiment, you will investigate the patterns produced by overlaid grids.",
+   "text": "In this experiment, you will investigate the patterns produced by overlaid grids."
+  }
+ ]
+}

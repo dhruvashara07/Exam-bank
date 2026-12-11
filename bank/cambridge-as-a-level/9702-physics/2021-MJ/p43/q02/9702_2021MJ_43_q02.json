@@ -1,0 +1,396 @@
+{
+ "id": "9702_2021MJ_43_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 6,
+   "bbox": [
+    30.0,
+    54.1,
+    570.0,
+    309.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 52.9,
+    "height_pt": 255.4
+   }
+  }
+ ],
+ "text": "2\nAn ideal gas is contained in a cylinder by means of a movable frictionless piston, as illustrated in\nFig. 2.1.\ncylinder\nmovement\nof piston\npiston\ngas\nmolecule\nInitially, the gas has a volume of 1.8 × 10−3 m3 at a pressure of 3.3 × 105 Pa and a temperature of\n310 K.",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 6,
+   "bbox": [
+    95.5,
+    94.5,
+    472.5,
+    273.0
+   ],
+   "id": "9702_2021MJ_43_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 2.2",
+   "page": 7,
+   "bbox": [
+    159.0,
+    91.0,
+    408.5,
+    190.5
+   ],
+   "id": "9702_2021MJ_43_q02c_fig2-2",
+   "part": "(c)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      314.2,
+      570.0,
+      472.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 121.4,
+      "height_pt": 158.3
+     }
+    }
+   ],
+   "text": "Show that the number of gas molecules in the cylinder is 1.4 × 1023.\n[2]",
+   "marks": 2,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "pV = NkT\nN = (1.8 × 10 × 3.3 × 10 ) / (1.38 × 10\n–3\n5\n–23\n× 310) = 1.4 × 10\n23\nor\npV = nRT and nNA = N\nN = (1.8 × 10\n–3\n× 3.3 × 10 × 6.02 × 10 ) / (8.31 × 310) = 1.4 × 10\n5\n23\n23",
+     "codes": [
+      "C1",
+      "A1",
+      "(C1)",
+      "(A1)"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        58.0,
+        87.3,
+        784.0,
+        209.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Show that the number of gas molecules in the cylinder is 1.4 × 10<sup>23</sup>.",
+     "text": "Show that the number of gas molecules in the cylinder is 1.4 × 1023."
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 121.4
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      475.1,
+      570.0,
+      608.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 10.5,
+      "height_pt": 133.4
+     }
+    }
+   ],
+   "text": "Use kinetic theory to explain why, when the piston is moved so that the gas expands, this\ncauses a decrease in the temperature of the gas.\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [3]",
+   "marks": 3,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "speed of molecule decreases on impact with moving piston\nmean square speed (directly) proportional to (thermodynamic) temperature\nor\nmean square speed (directly) proportional to kinetic energy (of molecules)\nor\nkinetic energy (of molecules) (directly) proportional to (thermodynamic) temperature\nkinetic energy (of molecules) decreases (so temperature decreases)",
+     "codes": [
+      "B1",
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        58.0,
+        211.2,
+        784.0,
+        333.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Use kinetic theory to explain why, when the piston is moved so that the gas expands, this causes a decrease in the temperature of the gas.",
+     "text": "Use kinetic theory to explain why, when the piston is moved so that the gas expands, this causes a decrease in the temperature of the gas."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 4
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 7,
+     "bbox": [
+      30.0,
+      54.2,
+      570.0,
+      192.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 18.6,
+      "height_pt": 138.3
+     }
+    }
+   ],
+   "text": "The gas expands so that its volume increases to 2.4 × 10−3 m3 at a pressure of 2.3 × 105 Pa\nand a temperature of 288 K, as shown in Fig. 2.2.\n1.8 × 10−3 m3\n2.4 × 10−3 m3\n3.3 × 105 Pa\n2.3 × 105 Pa\n310 K\n288 K",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        194.6,
+        570.0,
+        427.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "ΔU =  …… J [3]",
+        "working_gap_pt": 121.4,
+        "height_pt": 232.4
+       }
+      }
+     ],
+     "text": "The average translational kinetic energy EK of a molecule of an ideal gas is given by\nEK = 3\n2kT\nwhere k is the Boltzmann constant and T is the thermodynamic temperature.\nCalculate the increase in internal energy ΔU of the gas during the expansion.\nΔU =  ...................................................... J [3]",
+     "marks": 3,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "ΔU = 3/2 × k × ΔT × N\n= 3/2 × 1.38 × 10\n–23\n× (288 – 310) × 1.4 × 10\n23\n= – 64 J",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          335.1,
+          784.0,
+          408.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The average translational kinetic energy <i>E</i><sub>K</sub> of a molecule of an ideal gas is given by",
+       "text": "The average translational kinetic energy EK of a molecule of an ideal gas is given by"
+      },
+      {
+       "type": "text",
+       "html": "<i>E</i><sub>K</sub> = \\(\\frac{3}{2}\\) <i>kT</i>",
+       "text": "EK = (3)/(2) kT"
+      },
+      {
+       "type": "text",
+       "html": "where <i>k</i> is the Boltzmann constant and <i>T</i> is the thermodynamic temperature. Calculate the increase in internal energy Δ<i>U</i> of the gas during the expansion.",
+       "text": "where k is the Boltzmann constant and T is the thermodynamic temperature. Calculate the increase in internal energy ΔU of the gas during the expansion."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "ΔU =",
+       "unit": "J"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        429.9,
+        570.0,
+        588.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 10.5,
+        "height_pt": 158.1
+       }
+      }
+     ],
+     "text": "The work done by the gas during the expansion is 76 J.\nUse your answer in (i) to explain whether thermal energy is transferred to or from the gas\nduring the expansion.\n...........................................................................................................................................\n...........................................................................................................................................\n..................................................................................................................................... [2]\n[Total: 10]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "decrease in internal energy is less than work done by gas\n(thermal energy is) transferred to the gas (during the expansion)",
+       "codes": [
+        "M1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          410.1,
+          784.0,
+          456.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The work done by the gas during the expansion is 76 J. Use your answer in <b>(i)</b> to explain whether thermal energy is transferred to or from the gas during the expansion.",
+       "text": "The work done by the gas during the expansion is 76 J. Use your answer in (i) to explain whether thermal energy is transferred to or from the gas during the expansion."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "2(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The gas expands so that its volume increases to 2.4 × 10<sup>−3</sup> m<sup>3</sup> at a pressure of 2.3 × 10<sup>5</sup> Pa and a temperature of 288 K, as shown in Fig. 2.2.",
+     "text": "The gas expands so that its volume increases to 2.4 × 10−3 m3 at a pressure of 2.3 × 105 Pa and a temperature of 288 K, as shown in Fig. 2.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2021MJ_43_q02c_fig2-2",
+     "caption": "Fig. 2.2"
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2021,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 3,
+ "paper_code": "9702/43",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "An ideal gas is contained in a cylinder by means of a movable frictionless piston, as illustrated in Fig. 2.1.",
+   "text": "An ideal gas is contained in a cylinder by means of a movable frictionless piston, as illustrated in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2021MJ_43_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "Initially, the gas has a volume of 1.8 × 10<sup>−3</sup> m<sup>3</sup> at a pressure of 3.3 × 10<sup>5</sup> Pa and a temperature of 310 K.",
+   "text": "Initially, the gas has a volume of 1.8 × 10−3 m3 at a pressure of 3.3 × 105 Pa and a temperature of 310 K."
+  }
+ ]
+}

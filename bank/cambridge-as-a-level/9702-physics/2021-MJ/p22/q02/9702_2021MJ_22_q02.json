@@ -1,0 +1,564 @@
+{
+ "id": "9702_2021MJ_22_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 6,
+   "bbox": [
+    30.0,
+    54.1,
+    570.0,
+    262.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 19.9,
+    "height_pt": 208.4
+   }
+  }
+ ],
+ "text": "2\nA ball is thrown vertically downwards to the ground, as illustrated in Fig. 2.1.\nball\nspeed u\npath of\nball\n1.5m\nspeed 8.7ms–1\nground\nThe ball is thrown with speed u from a height of 1.5 m. The ball then hits the ground with speed\n8.7 m s–1. Assume that air resistance is negligible.",
+ "marks": 12,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 6,
+   "bbox": [
+    185.5,
+    82.0,
+    381.0,
+    223.5
+   ],
+   "id": "9702_2021MJ_22_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 2.2",
+   "page": 7,
+   "bbox": [
+    208.0,
+    390.5,
+    359.0,
+    529.0
+   ],
+   "id": "9702_2021MJ_22_q02d_fig2-2",
+   "part": "(d)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      264.6,
+      570.0,
+      410.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "u =  …… m s–1 [2]",
+      "working_gap_pt": 108.0,
+      "height_pt": 145.9
+     }
+    }
+   ],
+   "text": "Calculate speed u.\nu =  ................................................. m s–1 [2]",
+   "marks": 2,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "v = u + 2as\n2\n2\nu = 8.7 – (2 × 9.81 × 1.5)\n2\n2\nu = 6.8 m s\n–1",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        149.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Calculate speed <i>u</i>.",
+     "text": "Calculate speed u."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "u =",
+     "unit": "m s–1"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      413.2,
+      570.0,
+      534.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 10.5,
+      "height_pt": 121.3
+     }
+    }
+   ],
+   "text": "State how Newton’s third law applies to the collision between the ball and the ground.\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [2]",
+   "marks": 2,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "(magnitude of) force on ball (by ground) equal to force on ground (by ball)\n(direction of) force on ball (by ground) opposite to force on ground (by ball)",
+     "codes": [
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        151.6,
+        784.0,
+        198.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "State how Newton’s third law applies to the collision between the ball and the ground.",
+     "text": "State how Newton’s third law applies to the collision between the ball and the ground."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 4
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      537.0,
+      570.0,
+      572.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 35.0
+     }
+    }
+   ],
+   "text": "The ball is in contact with the ground for a time of 0.091 s. The ball rebounds vertically and\nleaves the ground with speed 5.4 m s–1. The mass of the ball is 0.059 kg.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        574.1,
+        570.0,
+        708.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "change in momentum =  …… N s [2]",
+        "working_gap_pt": 96.6,
+        "height_pt": 133.9
+       }
+      }
+     ],
+     "text": "Calculate the magnitude of the change in momentum of the ball during the collision.\nchange in momentum =  .................................................... N s [2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "(p = ) 0.059 × 8.7 or 0.059 × 5.4\nchange in momentum = 0.059 (8.7 + 5.4)\n= 0.83 N s",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          200.5,
+          784.0,
+          273.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the magnitude of the change in momentum of the ball during the collision.",
+       "text": "Calculate the magnitude of the change in momentum of the ball during the collision."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "change in momentum =",
+       "unit": "N s"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        54.1,
+        570.0,
+        163.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "average resultant force =  …… N [1]",
+        "working_gap_pt": 60.0,
+        "height_pt": 109.4
+       }
+      }
+     ],
+     "text": "Determine the magnitude of the average resultant force that acts on the ball during the\ncollision.\naverage resultant force =  ...................................................... N [1]",
+     "marks": 1,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "resultant force = 0.83 / 0.091 or 0.059 [(8.7 + 5.4) / 0.091]\n= 9.1 N",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          275.5,
+          784.0,
+          323.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the magnitude of the average resultant force that acts on the ball during the collision.",
+       "text": "Determine the magnitude of the average resultant force that acts on the ball during the collision."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "average resultant force =",
+       "unit": "N"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        165.5,
+        570.0,
+        324.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "average force =  …… N [2]",
+        "working_gap_pt": 109.5,
+        "height_pt": 159.0
+       }
+      }
+     ],
+     "text": "Use your answer in (c)(ii) to calculate the magnitude of the average force exerted by the\nground on the ball during the collision.\naverage force =  ...................................................... N [2]",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iii)",
+       "text": "(W =) 0.059 × 9.81\n(W =) 0.58 (N)\nforce = 9.1 + 0.58\n= 9.7 N",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          325.2,
+          784.0,
+          423.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Use your answer in <b>(c)(ii) </b>to calculate the magnitude of the average force exerted by the ground on the ball during the collision.",
+       "text": "Use your answer in (c)(ii) to calculate the magnitude of the average force exerted by the ground on the ball during the collision."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "average force =",
+       "unit": "N"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "2(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The ball is in contact with the ground for a time of 0.091 s. The ball rebounds vertically and leaves the ground with speed 5.4 m s<sup>–1</sup>. The mass of the ball is 0.059 kg.",
+     "text": "The ball is in contact with the ground for a time of 0.091 s. The ball rebounds vertically and leaves the ground with speed 5.4 m s–1. The mass of the ball is 0.059 kg."
+    }
+   ]
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 7,
+     "bbox": [
+      30.0,
+      326.5,
+      570.0,
+      543.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 38.0,
+      "height_pt": 216.5
+     }
+    }
+   ],
+   "text": "The ball was thrown downwards at time t = 0 and hits the ground at time t = T.\nOn Fig. 2.2, sketch a graph to show the variation of the speed of the ball with time t from t = 0\nto t = T. Numerical values are not required.\nspeed\n0\n0\nT\nt\n[1]",
+   "marks": 1,
+   "path": "2(d)",
+   "mark_scheme": [
+    {
+     "label": "2(d)",
+     "text": "straight line with a positive gradient and starting from a non-zero value of speed at t = 0 and ending when t = T",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        425.6,
+        784.0,
+        447.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The ball was thrown downwards at time <i>t</i> = 0 and hits the ground at time <i>t</i> = <i>T</i>. On Fig. 2.2, sketch a graph to show the variation of the speed of the ball with time <i>t</i> from <i>t</i> = 0 to <i>t</i> = <i>T</i>. Numerical values are not required.",
+     "text": "The ball was thrown downwards at time t = 0 and hits the ground at time t = T. On Fig. 2.2, sketch a graph to show the variation of the speed of the ball with time t from t = 0 to t = T. Numerical values are not required."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2021MJ_22_q02d_fig2-2",
+     "caption": "Fig. 2.2"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "e",
+   "segments": [
+    {
+     "page": 7,
+     "bbox": [
+      30.0,
+      545.6,
+      570.0,
+      728.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 10.5,
+      "height_pt": 182.9
+     }
+    }
+   ],
+   "text": "In practice, air resistance is not negligible.\nState and explain the variation, if any, with time t of the gradient of the graph in (d) when air\nresistance is not negligible.\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [2]\n[Total: 12]",
+   "marks": 2,
+   "path": "2(e)",
+   "mark_scheme": [
+    {
+     "label": "2(e)",
+     "text": "air resistance increases\nresultant force/acceleration decreases so gradient (of curve) decreases",
+     "codes": [
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        450.0,
+        784.0,
+        496.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "In practice, air resistance is not negligible. State and explain the variation, if any, with time <i>t </i>of the gradient of the graph in <b>(d)</b> when air resistance is not negligible.",
+     "text": "In practice, air resistance is not negligible. State and explain the variation, if any, with time t of the gradient of the graph in (d) when air resistance is not negligible."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 4
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "total_marks": 12,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2021,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 2,
+ "paper_code": "9702/22",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A ball is thrown vertically downwards to the ground, as illustrated in Fig. 2.1.",
+   "text": "A ball is thrown vertically downwards to the ground, as illustrated in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2021MJ_22_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "The ball is thrown with speed <i>u</i> from a height of 1.5 m. The ball then hits the ground with speed 8.7 m s<sup>–1</sup>. Assume that air resistance is negligible.",
+   "text": "The ball is thrown with speed u from a height of 1.5 m. The ball then hits the ground with speed 8.7 m s–1. Assume that air resistance is negligible."
+  }
+ ]
+}

@@ -1,0 +1,350 @@
+{
+ "id": "9702_2021MJ_43_q08",
+ "number": 8,
+ "segments": [
+  {
+   "page": 18,
+   "bbox": [
+    30.0,
+    54.1,
+    570.0,
+    668.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 92.1,
+    "height_pt": 613.9
+   }
+  }
+ ],
+ "text": "8\nThe variation with temperature of the resistance of a thermistor is shown in Fig. 8.1.\n4.0\n3.0\nresistance/kΩ\n2.0\n1.0\n0\n0\n10\n20\n30\ntemperature/°C\nA student includes the thermistor and an ideal operational amplifier (op-amp) in the circuit of\nFig. 8.2.\n+3.0V\n2.5kΩ\n+\n–\n+\n–\n3.0kΩ\n5.0kΩ",
+ "marks": 9,
+ "figures": [
+  {
+   "caption": "Fig. 8.1",
+   "page": 18,
+   "bbox": [
+    70.5,
+    82.0,
+    497.0,
+    362.0
+   ],
+   "id": "9702_2021MJ_43_q08_fig8-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 8.2",
+   "page": 18,
+   "bbox": [
+    92.0,
+    407.0,
+    475.5,
+    666.0
+   ],
+   "id": "9702_2021MJ_43_q08_fig8-2",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 19,
+     "bbox": [
+      30.0,
+      54.1,
+      570.0,
+      212.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "V + =  …… V [2]",
+      "working_gap_pt": 120.4,
+      "height_pt": 158.4
+     }
+    }
+   ],
+   "text": "Calculate the potential V + at the non-inverting input of the op-amp.\nV + =  ...................................................... V [2]",
+   "marks": 2,
+   "path": "8(a)",
+   "mark_scheme": [
+    {
+     "label": "8(a)",
+     "text": "V\n+\n= 3.0 × 3.0 / (2.5 + 3.0)\n= 1.6 V",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        58.0,
+        87.3,
+        784.0,
+        134.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Calculate the potential <i>V </i><sup>+</sup> at the non-inverting input of the op-amp.",
+     "text": "Calculate the potential V + at the non-inverting input of the op-amp."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "V + =",
+     "unit": "V"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 19,
+     "bbox": [
+      30.0,
+      215.1,
+      570.0,
+      336.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 10.5,
+      "height_pt": 120.9
+     }
+    }
+   ],
+   "text": "At 10 °C, the resistance of the thermistor is 2.5 kΩ.\nState and explain whether the light-emitting diode (LED) is emitting light.\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [2]",
+   "marks": 2,
+   "path": "8(b)",
+   "mark_scheme": [
+    {
+     "label": "8(b)",
+     "text": "V is +2.0 V\n–\nor\nV > V\n–\n+\noutput is negative so (LED) does not emit light",
+     "codes": [
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        58.0,
+        137.0,
+        784.0,
+        209.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "At 10 °C, the resistance of the thermistor is 2.5 kΩ. State and explain whether the light-emitting diode (LED) is emitting light.",
+     "text": "At 10 °C, the resistance of the thermistor is 2.5 kΩ. State and explain whether the light-emitting diode (LED) is emitting light."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 19,
+     "bbox": [
+      30.0,
+      338.9,
+      570.0,
+      435.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 10.5,
+      "height_pt": 96.6
+     }
+    }
+   ],
+   "text": "Explain why the student’s circuit will not indicate any change in temperature above 0 °C.\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [2]",
+   "marks": 2,
+   "path": "8(c)",
+   "mark_scheme": [
+    {
+     "label": "8(c)",
+     "text": "at 0 °C, V = 1.7 V\n–\nor\nfor all temperatures above 0 °C, resistance of thermistor < 4.2 kΩ\nV always greater than V (so no switching)\n–\n+",
+     "codes": [
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        58.0,
+        211.2,
+        784.0,
+        284.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Explain why the student’s circuit will not indicate any change in temperature above 0 °C.",
+     "text": "Explain why the student’s circuit will not indicate any change in temperature above 0 °C."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 19,
+     "bbox": [
+      30.0,
+      438.0,
+      570.0,
+      666.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "R =  …… kΩ [3]",
+      "working_gap_pt": 130.0,
+      "height_pt": 228.0
+     }
+    }
+   ],
+   "text": "The resistor of resistance 5.0 kΩ is changed to a resistor of resistance R so that the LED\nswitches on or off at a temperature of 20 °C.\nDetermine R in kΩ.\nR =  .................................................... kΩ [3]\n[Total: 9]",
+   "marks": 3,
+   "path": "8(d)",
+   "mark_scheme": [
+    {
+     "label": "8(d)",
+     "text": "(at 20 °C,) R = 1.8 kΩ\nT\n2.5 / 3.0 = 1.8 / R\nor\n[R / (R + 1.8)] × 3.0 = 1.6\nR = 2.2 kΩ",
+     "codes": [
+      "C1",
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        58.0,
+        286.2,
+        784.0,
+        410.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The resistor of resistance 5.0 kΩ is changed to a resistor of resistance <i>R</i> so that the LED switches on or off at a temperature of 20 °C. Determine <i>R</i> in kΩ.",
+     "text": "The resistor of resistance 5.0 kΩ is changed to a resistor of resistance R so that the LED switches on or off at a temperature of 20 °C. Determine R in kΩ."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "R =",
+     "unit": "kΩ"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "total_marks": 9,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2021,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 3,
+ "paper_code": "9702/43",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "The variation with temperature of the resistance of a thermistor is shown in Fig. 8.1.",
+   "text": "The variation with temperature of the resistance of a thermistor is shown in Fig. 8.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2021MJ_43_q08_fig8-1",
+   "caption": "Fig. 8.1"
+  },
+  {
+   "type": "text",
+   "html": "A student includes the thermistor and an ideal operational amplifier (op-amp) in the circuit of Fig. 8.2.",
+   "text": "A student includes the thermistor and an ideal operational amplifier (op-amp) in the circuit of Fig. 8.2."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2021MJ_43_q08_fig8-2",
+   "caption": "Fig. 8.2"
+  }
+ ]
+}

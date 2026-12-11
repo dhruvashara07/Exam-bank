@@ -1,0 +1,350 @@
+{
+ "id": "9702_2021MJ_42_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 6,
+   "bbox": [
+    30.0,
+    54.1,
+    570.0,
+    230.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 15.4,
+    "height_pt": 175.9
+   }
+  }
+ ],
+ "text": "An ideal gas has a volume of 3.1 × 10−3 m3 at a pressure of 8.5 × 105 Pa and a temperature of\n2\n290 K, as shown in Fig. 2.1.\nvolume 3.1 × 10−3 m3\nvolume 6.3 × 10−3 m3\npressure 8.5 × 105 Pa\npressure 2.7 × 105 Pa\ntemperature 290 K\ntemperature TF\nThe gas suddenly expands to a volume of 6.3 × 10−3 m3. During the expansion, no thermal energy\nis transferred. The final pressure of the gas is 2.7 × 105 Pa at temperature TF, as shown in Fig. 2.1.",
+ "marks": 9,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 6,
+   "bbox": [
+    118.0,
+    91.0,
+    449.0,
+    189.5
+   ],
+   "id": "9702_2021MJ_42_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      230.8,
+      570.0,
+      401.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 133.7,
+      "height_pt": 170.7
+     }
+    }
+   ],
+   "text": "Show that the number of gas molecules is 6.6 × 1023.\n[3]",
+   "marks": 3,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "pV = nRT\npV = nRT and N = nNA\nor\npV = NkT\n3.1 × 10\n–3\n× 8.5 × 10 = (N × 290 × 8.31) / (6.02 × 10 )\n5\n23\nso N = 6.6 × 10\n23\nor\n3.1 × 10\n–3\n× 8.5 × 10 = N × 1.38 × 10\n5\n–23\n× 290\nso N = 6.6 × 10\n23",
+     "codes": [
+      "C1",
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        58.0,
+        87.3,
+        784.0,
+        262.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Show that the number of gas molecules is 6.6 × 10<sup>23</sup>.",
+     "text": "Show that the number of gas molecules is 6.6 × 1023."
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 133.7
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        404.1,
+        570.0,
+        550.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 106.7,
+        "height_pt": 145.9
+       }
+      }
+     ],
+     "text": "Show that the final temperature TF of the gas is 190 K.\n[1]",
+     "marks": 1,
+     "path": "2(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(b)(i)",
+       "text": "(3.1 × 10\n–3\n× 8.5 × 10 ) / 290 = (6.3 × 10\n5\n–3\n× 2.7 × 10 ) / T\n5\nso T = 190 K\nor\n6.3 × 10\n–3\n× 2.7 × 10 = 6.6 × 10\n5\n23\n× 1.38 × 10\n–23\n× T\nso T = 190 K",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          265.2,
+          784.0,
+          365.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Show that the final temperature <i>T</i><sub>F</sub> of the gas is 190 K.",
+       "text": "Show that the final temperature TF of the gas is 190 K."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 106.7
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        54.1,
+        570.0,
+        299.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "ΔU =  …… J [3]",
+        "working_gap_pt": 133.7,
+        "height_pt": 244.9
+       }
+      }
+     ],
+     "text": "The average translational kinetic energy EK of a molecule of an ideal gas is given by\nEK = 3\n2kT\nwhere T is the thermodynamic temperature and k is the Boltzmann constant.\nCalculate the increase in internal energy ΔU of the gas.\nΔU =  ...................................................... J [3]",
+     "marks": 3,
+     "path": "2(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(b)(ii)",
+       "text": "ΔU = 3/2 × k × ΔT × N\n= 3/2 × 1.38 × 10\n–23\n× (190 – 290) × 6.6 × 10\n23\n= –1400 J",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          367.2,
+          784.0,
+          440.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The average translational kinetic energy <i>E</i><sub>K</sub> of a molecule of an ideal gas is given by",
+       "text": "The average translational kinetic energy EK of a molecule of an ideal gas is given by"
+      },
+      {
+       "type": "text",
+       "html": "<i>E</i><sub>K</sub> = \\(\\frac{3}{2}\\) <i>kT</i>",
+       "text": "EK = (3)/(2) kT"
+      },
+      {
+       "type": "text",
+       "html": "where <i>T</i> is the thermodynamic temperature and <i>k</i> is the Boltzmann constant. Calculate the increase in internal energy Δ<i>U</i> of the gas.",
+       "text": "where T is the thermodynamic temperature and k is the Boltzmann constant. Calculate the increase in internal energy ΔU of the gas."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "ΔU =",
+       "unit": "J"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "2(b)"
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 7,
+     "bbox": [
+      30.0,
+      301.7,
+      570.0,
+      435.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 10.5,
+      "height_pt": 133.8
+     }
+    }
+   ],
+   "text": "Use the first law of thermodynamics to explain why the external work w done on the gas\nduring the expansion is equal to the increase in internal energy in (b)(ii).\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [2]\n[Total: 9]",
+   "marks": 2,
+   "path": "2(c)",
+   "mark_scheme": [
+    {
+     "label": "2(c)",
+     "text": "ΔU = q + w\nq = 0 so ΔU = w",
+     "codes": [
+      "M1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        58.0,
+        442.2,
+        784.0,
+        490.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Use the first law of thermodynamics to explain why the external work <i>w</i> done on the gas during the expansion is equal to the increase in internal energy in <b>(b)(ii)</b>.",
+     "text": "Use the first law of thermodynamics to explain why the external work w done on the gas during the expansion is equal to the increase in internal energy in (b)(ii)."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "total_marks": 9,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2021,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "An ideal gas has a volume of 3.1 × 10<sup>−3</sup> m<sup>3</sup> at a pressure of 8.5 × 10<sup>5</sup> Pa and a temperature of 290 K, as shown in Fig. 2.1.",
+   "text": "An ideal gas has a volume of 3.1 × 10−3 m3 at a pressure of 8.5 × 105 Pa and a temperature of 290 K, as shown in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2021MJ_42_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "The gas suddenly expands to a volume of 6.3 × 10<sup>−3</sup> m<sup>3</sup>. During the expansion, no thermal energy is transferred. The final pressure of the gas is 2.7 × 10<sup>5</sup> Pa at temperature <i>T</i><sub>F</sub>, as shown in Fig. 2.1.",
+   "text": "The gas suddenly expands to a volume of 6.3 × 10−3 m3. During the expansion, no thermal energy is transferred. The final pressure of the gas is 2.7 × 105 Pa at temperature TF, as shown in Fig. 2.1."
+  }
+ ]
+}

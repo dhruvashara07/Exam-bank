@@ -1,0 +1,188 @@
+{
+ "id": "9702_2021MJ_51_q01",
+ "number": 1,
+ "segments": [
+  {
+   "page": 2,
+   "bbox": [
+    30.0,
+    54.1,
+    570.0,
+    521.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 26.8,
+    "height_pt": 466.9
+   }
+  },
+  {
+   "page": 3,
+   "bbox": [
+    30.0,
+    57.5,
+    570.0,
+    743.0
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "lines",
+    "dotted_lines": 15,
+    "answer_line": null,
+    "working_gap_pt": 307.1,
+    "height_pt": 685.5
+   }
+  },
+  {
+   "page": 4,
+   "bbox": [
+    30.0,
+    76.5,
+    570.0,
+    757.0
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "lines",
+    "dotted_lines": 28,
+    "answer_line": null,
+    "working_gap_pt": 10.5,
+    "height_pt": 680.5
+   }
+  }
+ ],
+ "text": "1\nA student investigates the current in a coil and a resistor connected in series, as shown in Fig. 1.1.\ncoil\nR\nThe student connects a high-voltage d.c. power supply and a switch across the series combination.\nWhen the switch is closed, it takes time t for the current in the resistor of resistance R to reach a\nmaximum value. The time t is a few milliseconds.\nThere are a number of different unmarked resistors available.\nIt is suggested that the relationship between t and R is\nt = KN2A\nLR\nwhere N is the number of turns of wire on the coil, A is the cross-sectional area of the coil, L is the\nlength of the coil and K is a constant.\nDesign a laboratory experiment to test the relationship between t and R.\nExplain how your results could be used to determine a value for K.\nYou should draw a diagram, on page 3, showing the arrangement of your equipment. In your\naccount you should pay particular attention to:\n●\nthe procedure to be followed\n●\nthe measurements to be taken\n●\nthe control of variables\n●\nthe analysis of the data\n●\nany safety precautions to be taken.\nDiagram\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n.......................................................................................................................................................... [15]",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 1.1",
+   "page": 2,
+   "bbox": [
+    162.0,
+    86.0,
+    405.0,
+    154.0
+   ],
+   "id": "9702_2021MJ_51_q01_fig1-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "type": "structured",
+ "mark_scheme": [
+  {
+   "label": "1",
+   "text": "Defining the problem\nR is the independent variable and t is the dependent variable or vary R and measure t\nkeep the number of turns on the coil/N constant\nMethods of data collection\nlabelled diagram or correct symbols including:\n•\nlabelled (d.c.) power supply\n•\nswitch in series with power supply, resistor and coil\n•\ncomplete workable circuit\ncircuit diagram to measure R, e.g. ammeter and voltmeter correctly positioned or R connected to ohmmeter with no other\nconnections (not ohmmeter in main circuit)\nmethod to determine t (of a few milliseconds) e.g. use (storage) oscilloscope or current/voltage sensor connected to\ndatalogger/computer\nmethod to determine A, e.g. micrometer/calipers to determine diameter of coil and A = πd / 4\n2\nMethod of analysis\nplot a graph of t against 1 / R\n(allow log t against log R)\nrelationship valid if a straight line passing through the origin is produced\n(allow gradient = –1 for graph of log t against log R)\ngradient×L\nK =\n.\n2\nAN",
+   "codes": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      58.0,
+      76.5,
+      788.4509887695312,
+      476.2
+     ]
+    }
+   ]
+  },
+  {
+   "label": "1",
+   "text": "Additional detail including safety considerations\nD1\nopen switch/switch off (high voltage) circuit before changing the resistor/touching components or\nensure no bare wires/use shrouded connectors\nD2\nwear (insulating) gloves to prevent electric shock/electrocution\nD3\nkeep A and L constant\nD4\nuse ruler/calipers to measure L\nD5\nrepeat measurements of diameter in different directions/at points along the coil and average\nmethod to determine R e.g. R = V / I linked to correct circuit diagram for ammeter/voltmeter method or measure\nD6\nresistance using ohmmeter\nD7\nrepeat experiment for each value of R and average t\nD8\nmethod to determine t:\nuse of time-base from oscilloscope explained\nor\nuse of time axis of output from data logger/computer explained\nuse smaller values of R to increase I\nD9\nD10\nreduce L or increase N or increase A to increase t",
+   "codes": [
+    "6"
+   ],
+   "segments": [
+    {
+     "page": 7,
+     "bbox": [
+      58.0,
+      76.5,
+      788.4509887695312,
+      408.0
+     ]
+    }
+   ]
+  }
+ ],
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2021,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 5,
+ "variant": 1,
+ "paper_code": "9702/51",
+ "paper_type": "planning_analysis_evaluation",
+ "total_marks": 15,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student investigates the current in a coil and a resistor connected in series, as shown in Fig. 1.1.",
+   "text": "A student investigates the current in a coil and a resistor connected in series, as shown in Fig. 1.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2021MJ_51_q01_fig1-1",
+   "caption": "Fig. 1.1"
+  },
+  {
+   "type": "text",
+   "html": "The student connects a high-voltage d.c. power supply and a switch across the series combination. When the switch is closed, it takes time <i>t</i> for the current in the resistor of resistance <i>R</i> to reach a maximum value. The time <i>t</i> is a few milliseconds. There are a number of different unmarked resistors available. It is suggested that the relationship between <i>t</i> and <i>R</i> is",
+   "text": "The student connects a high-voltage d.c. power supply and a switch across the series combination. When the switch is closed, it takes time t for the current in the resistor of resistance R to reach a maximum value. The time t is a few milliseconds. There are a number of different unmarked resistors available. It is suggested that the relationship between t and R is"
+  },
+  {
+   "type": "text",
+   "html": "<i>t</i> = \\(\\frac{\\text{KN}^{2}A}{\\text{LR}}\\)",
+   "text": "t = (KN2A)/(LR)"
+  },
+  {
+   "type": "text",
+   "html": "where <i>N</i> is the number of turns of wire on the coil, <i>A</i> is the cross-sectional area of the coil, <i>L</i> is the length of the coil and <i>K</i> is a constant. Design a laboratory experiment to test the relationship between <i>t</i> and <i>R</i>. Explain how your results could be used to determine a value for <i>K</i>. You should draw a diagram, on page 3, showing the arrangement of your equipment. In your account you should pay particular attention to: ● the procedure to be followed ● the measurements to be taken ● the control of variables ● the analysis of the data ● any safety precautions to be taken.",
+   "text": "where N is the number of turns of wire on the coil, A is the cross-sectional area of the coil, L is the length of the coil and K is a constant. Design a laboratory experiment to test the relationship between t and R. Explain how your results could be used to determine a value for K. You should draw a diagram, on page 3, showing the arrangement of your equipment. In your account you should pay particular attention to: ● the procedure to be followed ● the measurements to be taken ● the control of variables ● the analysis of the data ● any safety precautions to be taken."
+  },
+  {
+   "type": "text",
+   "html": "<b>Diagram</b>",
+   "text": "Diagram"
+  },
+  {
+   "type": "answer",
+   "kind": "lines",
+   "lines": 15
+  },
+  {
+   "type": "answer",
+   "kind": "lines",
+   "lines": 28
+  },
+  {
+   "type": "marks",
+   "value": 15
+  }
+ ]
+}

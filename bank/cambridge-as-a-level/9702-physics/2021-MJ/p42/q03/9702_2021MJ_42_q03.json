@@ -1,0 +1,309 @@
+{
+ "id": "9702_2021MJ_42_q03",
+ "number": 3,
+ "segments": [
+  {
+   "page": 8,
+   "bbox": [
+    30.0,
+    54.1,
+    570.0,
+    409.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 78.4,
+    "height_pt": 354.9
+   }
+  }
+ ],
+ "text": "3\nA U-shaped tube contains some liquid. The liquid column in each half of the tube has length L, as\nshown in Fig. 3.1.\nx\nx\nL\nL\nThe liquid columns are displaced vertically. The liquid then oscillates in the tube. The liquid levels\nare displaced from the equilibrium positions as shown in Fig. 3.2.\nThe acceleration a of the liquid in the tube is related to the displacement x by the expression\na = − ⎛ ⎞\ng\nLx\n⎝ ⎠\nwhere g is the acceleration of free fall.",
+ "marks": 9,
+ "figures": [
+  {
+   "caption": "Fig. 3.1",
+   "page": 8,
+   "bbox": [
+    109.0,
+    93.0,
+    233.5,
+    295.5
+   ],
+   "id": "9702_2021MJ_42_q03_fig3-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 3.2",
+   "page": 8,
+   "bbox": [
+    319.5,
+    93.0,
+    466.5,
+    295.5
+   ],
+   "id": "9702_2021MJ_42_q03_fig3-2",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      411.2,
+      570.0,
+      569.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 5,
+      "answer_line": null,
+      "working_gap_pt": 10.5,
+      "height_pt": 158.3
+     }
+    }
+   ],
+   "text": "Explain how the expression shows that the liquid in the tube is undergoing simple harmonic\nmotion.\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [3]",
+   "marks": 3,
+   "path": "3(a)",
+   "mark_scheme": [
+    {
+     "label": "3(a)",
+     "text": "acceleration in opposite direction to displacement shown by – sign\ng / L is constant\n(so) acceleration is (directly) proportional to displacement",
+     "codes": [
+      "B1",
+      "M1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        87.3,
+        784.0,
+        158.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Explain how the expression shows that the liquid in the tube is undergoing simple harmonic motion.",
+     "text": "Explain how the expression shows that the liquid in the tube is undergoing simple harmonic motion."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 5
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      572.2,
+      570.0,
+      755.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "T =  …… s [3]",
+      "working_gap_pt": 121.9,
+      "height_pt": 182.8
+     }
+    }
+   ],
+   "text": "The length L of each liquid column is 18 cm.\nDetermine the period T of the oscillations.\nT =  ...................................................... s [3]",
+   "marks": 3,
+   "path": "3(b)",
+   "mark_scheme": [
+    {
+     "label": "3(b)",
+     "text": "ω = g / L\n2\nω = 2π / T\nor\nω = 2πf and f = 1 / T\n(2π / T) = 9.81 / 0.18\n2\nT = 0.85 s",
+     "codes": [
+      "C1",
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        160.7,
+        784.0,
+        285.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The length <i>L</i> of each liquid column is 18 cm. Determine the period <i>T</i> of the oscillations.",
+     "text": "The length L of each liquid column is 18 cm. Determine the period T of the oscillations."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "T =",
+     "unit": "s"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 9,
+     "bbox": [
+      30.0,
+      54.1,
+      570.0,
+      333.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "ratio =  …… [3]",
+      "working_gap_pt": 134.3,
+      "height_pt": 279.4
+     }
+    }
+   ],
+   "text": "The oscillations of the liquid in the tube are damped.\nIn any one complete cycle of the oscillations, the amplitude decreases by 6.0% of its value at\nthe beginning of the oscillation.\nDetermine the ratio\nenergy of oscillations after 3 cycles\n.\ninitial energy of oscillations\nratio =  ......................................................... [3]\n[Total: 9]",
+   "marks": 3,
+   "path": "3(c)",
+   "mark_scheme": [
+    {
+     "label": "3(c)",
+     "text": "energy ∝ x\n2\n0\n(after 3 cycles,) amplitude = (0.94) x0\n3\n= 0.83x0\nratio final energy / initial energy = 0.83\n2\n= 0.69",
+     "codes": [
+      "C1",
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        287.9,
+        784.0,
+        410.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The oscillations of the liquid in the tube are damped. In any one complete cycle of the oscillations, the amplitude decreases by 6.0% of its value at the beginning of the oscillation. Determine the ratio",
+     "text": "The oscillations of the liquid in the tube are damped. In any one complete cycle of the oscillations, the amplitude decreases by 6.0% of its value at the beginning of the oscillation. Determine the ratio"
+    },
+    {
+     "type": "text",
+     "html": "\\(\\frac{\\text{energy of oscillations after} 3 \\text{cycles}}{\\text{initial energy of oscillations}}\\) .",
+     "text": "(energy of oscillations after 3 cycles)/(initial energy of oscillations) ."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "ratio ="
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "total_marks": 9,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2021,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A U-shaped tube contains some liquid. The liquid column in each half of the tube has length <i>L</i>, as shown in Fig. 3.1.",
+   "text": "A U-shaped tube contains some liquid. The liquid column in each half of the tube has length L, as shown in Fig. 3.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2021MJ_42_q03_fig3-1",
+   "caption": "Fig. 3.1"
+  },
+  {
+   "type": "figure",
+   "id": "9702_2021MJ_42_q03_fig3-2",
+   "caption": "Fig. 3.2"
+  },
+  {
+   "type": "text",
+   "html": "<b>Fig. 3.1 Fig. 3.2</b>",
+   "text": "Fig. 3.1 Fig. 3.2"
+  },
+  {
+   "type": "text",
+   "html": "The liquid columns are displaced vertically. The liquid then oscillates in the tube. The liquid levels are displaced from the equilibrium positions as shown in Fig. 3.2. The acceleration <i>a</i> of the liquid in the tube is related to the displacement <i>x</i> by the expression",
+   "text": "The liquid columns are displaced vertically. The liquid then oscillates in the tube. The liquid levels are displaced from the equilibrium positions as shown in Fig. 3.2. The acceleration a of the liquid in the tube is related to the displacement x by the expression"
+  },
+  {
+   "type": "text",
+   "html": "⎛ ⎞ <i>a</i> = − \\(\\frac{g}{L}\\) <i>x</i> ⎝ ⎠",
+   "text": "⎛ ⎞ a = − (g)/(L) x ⎝ ⎠"
+  },
+  {
+   "type": "text",
+   "html": "where <i>g</i> is the acceleration of free fall.",
+   "text": "where g is the acceleration of free fall."
+  }
+ ]
+}

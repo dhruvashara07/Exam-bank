@@ -1,0 +1,378 @@
+{
+ "id": "9702_2021MJ_21_q01",
+ "number": 1,
+ "segments": [],
+ "text": "",
+ "marks": 7,
+ "figures": [
+  {
+   "caption": "Fig. 1.1",
+   "page": 4,
+   "bbox": [
+    180.5,
+    181.0,
+    385.0,
+    333.0
+   ],
+   "id": "9702_2021MJ_21_q01b_fig1-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Table 1.1",
+   "page": 4,
+   "bbox": [
+    135.0,
+    466.0,
+    431.5,
+    587.5
+   ],
+   "id": "9702_2021MJ_21_q01b_table1-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      78.9,
+      570.0,
+      150.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 10.5,
+      "height_pt": 71.6
+     }
+    }
+   ],
+   "text": "1\n(a) Define density.\n...................................................................................................................................................\n............................................................................................................................................. [1]",
+   "marks": 1,
+   "path": "1(a)",
+   "mark_scheme": [
+    {
+     "label": "1(a)",
+     "text": "mass / volume",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        98.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> Define <i>density</i>.",
+     "text": "Define density."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      153.2,
+      570.0,
+      589.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 19.9,
+      "height_pt": 436.3
+     }
+    }
+   ],
+   "text": "Fig. 1.1 shows a solid pyramid with a square base.\npyramid,\ndensity\nρ\nmass m\nh\nx\nx\nThe mass m of the pyramid is given by\nm = 1\n3ρhx2\nwhere ρ is the density of the material of the pyramid,\nh is the height, and\nx is the length of each side of the base.\nMeasurements are taken as shown in Table 1.1.\npercentage\nquantity\nmeasurement\nuncertainty\nm\n19.5 g\n± 2%\nx\n4.0 cm\n± 5%\n4.8 cm\n± 4%\nh",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        30.0,
+        590.1,
+        570.0,
+        724.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "absolute uncertainty =  …… cm [1]",
+        "working_gap_pt": 96.6,
+        "height_pt": 133.9
+       }
+      }
+     ],
+     "text": "Calculate the absolute uncertainty in length x.\nabsolute uncertainty =  ................................................... cm [1]",
+     "marks": 1,
+     "path": "1(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(i)",
+       "text": "absolute uncertainty = 4.0 × (5 / 100)\n= (±) 0.2 cm",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          101.0,
+          784.0,
+          150.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the absolute uncertainty in length <i>x</i>.",
+       "text": "Calculate the absolute uncertainty in length x."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "absolute uncertainty =",
+       "unit": "cm"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        54.1,
+        570.0,
+        262.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "percentage uncertainty =  …… % [2]",
+        "working_gap_pt": 146.1,
+        "height_pt": 208.4
+       }
+      }
+     ],
+     "text": "The density ρ is calculated from the measurements in Table 1.1.\nDetermine the percentage uncertainty in the calculated value of ρ.\npercentage uncertainty =  ..................................................... % [2]",
+     "marks": 2,
+     "path": "1(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(ii)",
+       "text": "percentage uncertainty = 2 + 4 + (5 × 2)\n= (±) 16%",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          152.4,
+          784.0,
+          200.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The density ρ is calculated from the measurements in Table 1.1. Determine the percentage uncertainty in the calculated value of ρ.",
+       "text": "The density ρ is calculated from the measurements in Table 1.1. Determine the percentage uncertainty in the calculated value of ρ."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "percentage uncertainty =",
+       "unit": "%"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "1(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Fig. 1.1 shows a solid pyramid with a square base.",
+     "text": "Fig. 1.1 shows a solid pyramid with a square base."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2021MJ_21_q01b_fig1-1",
+     "caption": "Fig. 1.1"
+    },
+    {
+     "type": "text",
+     "html": "The mass <i>m</i> of the pyramid is given by",
+     "text": "The mass m of the pyramid is given by"
+    },
+    {
+     "type": "text",
+     "html": "<i>m</i> = \\(\\frac{1}{3}\\)ρ<i>hx</i><sup>2</sup>",
+     "text": "m = (1)/(3)ρhx2"
+    },
+    {
+     "type": "text",
+     "html": "where ρ is the density of the material of the pyramid,",
+     "text": "where ρ is the density of the material of the pyramid,"
+    },
+    {
+     "type": "text",
+     "html": "<i>h</i> is the height, and <i>x</i> is the length of each side of the base.",
+     "text": "h is the height, and x is the length of each side of the base."
+    },
+    {
+     "type": "text",
+     "html": "Measurements are taken as shown in Table 1.1.",
+     "text": "Measurements are taken as shown in Table 1.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2021MJ_21_q01b_table1-1",
+     "caption": "Table 1.1"
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      264.6,
+      570.0,
+      522.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "pressure =  …… Pa [3]",
+      "working_gap_pt": 159.0,
+      "height_pt": 257.4
+     }
+    }
+   ],
+   "text": "The square base of the pyramid in (b) rests on the horizontal surface of a bench.\nUse data from Table 1.1 to calculate the average pressure of the pyramid on the surface of\nthe bench. The uncertainty in your answer is not required.\npressure =  .................................................... Pa [3]\n[Total: 7]",
+   "marks": 3,
+   "path": "1(c)",
+   "mark_scheme": [
+    {
+     "label": "1(c)",
+     "text": "p = F / A or p = W / A\np = (19.5 × 10\n–3\n× 9.81) / (4.0 × 10 )\n–2 2\n= 120 Pa",
+     "codes": [
+      "C1",
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        58.0,
+        203.0,
+        784.0,
+        275.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The square base of the pyramid in <b>(b)</b> rests on the horizontal surface of a bench. Use data from Table 1.1 to calculate the average pressure of the pyramid on the surface of the bench. The uncertainty in your answer is not required.",
+     "text": "The square base of the pyramid in (b) rests on the horizontal surface of a bench. Use data from Table 1.1 to calculate the average pressure of the pyramid on the surface of the bench. The uncertainty in your answer is not required."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "pressure =",
+     "unit": "Pa"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "total_marks": 7,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2021,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 1,
+ "paper_code": "9702/21",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

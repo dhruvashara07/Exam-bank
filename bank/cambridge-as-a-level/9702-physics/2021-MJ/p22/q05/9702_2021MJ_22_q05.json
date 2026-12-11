@@ -1,0 +1,440 @@
+{
+ "id": "9702_2021MJ_22_q05",
+ "number": 5,
+ "segments": [],
+ "text": "",
+ "marks": 8,
+ "figures": [
+  {
+   "caption": "Fig. 5.1",
+   "page": 12,
+   "bbox": [
+    200.5,
+    353.0,
+    366.5,
+    515.0
+   ],
+   "id": "9702_2021MJ_22_q05c_fig5-1",
+   "part": "(c)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 5.2",
+   "page": 13,
+   "bbox": [
+    180.0,
+    107.5,
+    388.0,
+    330.5
+   ],
+   "id": "9702_2021MJ_22_q05c_fig5-2",
+   "part": "(c)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 12,
+     "bbox": [
+      30.0,
+      54.1,
+      570.0,
+      125.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 10.5,
+      "height_pt": 71.4
+     }
+    }
+   ],
+   "text": "5\n(a) Define the ohm.\n...................................................................................................................................................\n............................................................................................................................................. [1]",
+   "marks": 1,
+   "path": "5(a)",
+   "mark_scheme": [
+    {
+     "label": "5(a)",
+     "text": "volt / ampere",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        98.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> Define the <i>ohm</i>.",
+     "text": "Define the ohm."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 12,
+     "bbox": [
+      30.0,
+      128.4,
+      570.0,
+      311.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 109.5,
+      "height_pt": 183.1
+     }
+    }
+   ],
+   "text": "A wire is made of metal of resistivity ρ. The length L of the wire is gradually increased. Assume\nthat the volume V of the wire remains constant as its length is increased.\nShow that the resistance R of the extending wire is proportional to L2.\n[2]",
+   "marks": 2,
+   "path": "5(b)",
+   "mark_scheme": [
+    {
+     "label": "5(b)",
+     "text": "R = ρL / A\n(A = V / L)\n(so) R = ρL / V (with ρ and V constant so R ∝ L )\n2\n2",
+     "codes": [
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        58.0,
+        101.0,
+        784.0,
+        174.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A wire is made of metal of resistivity ρ. The length <i>L</i> of the wire is gradually increased. Assume that the volume <i>V</i> of the wire remains constant as its length is increased. Show that the resistance <i>R</i> of the extending wire is proportional to <i>L</i><sup>2</sup>.",
+     "text": "A wire is made of metal of resistivity ρ. The length L of the wire is gradually increased. Assume that the volume V of the wire remains constant as its length is increased. Show that the resistance R of the extending wire is proportional to L2."
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 109.5
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 12,
+     "bbox": [
+      30.0,
+      314.1,
+      570.0,
+      551.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 30.4,
+      "height_pt": 237.4
+     }
+    },
+    {
+     "page": 13,
+     "bbox": [
+      30.0,
+      58.0,
+      570.0,
+      332.5
+     ],
+     "continued": true,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 40.1,
+      "height_pt": 274.5
+     }
+    }
+   ],
+   "text": "A battery of electromotive force (e.m.f.) E and internal resistance r is connected to a variable\nresistor of resistance R, as shown in Fig. 5.1.\nE\nr\nI\nA\nR\nV\nV\nAn ammeter measures the current I in the circuit. A voltmeter measures the potential\ndifference V across the variable resistor.\nThe resistance R is now varied to change the values of I and V.\nThe variation with I of V is shown in Fig. 5.2.\n3\nV/V\n2\n1\n0\n0\n2\n4\n6\nI/A",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        30.0,
+        334.5,
+        570.0,
+        393.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "E =  …… V [1]",
+        "working_gap_pt": 22.3,
+        "height_pt": 59.0
+       }
+      }
+     ],
+     "text": "Use Fig. 5.2 to state the e.m.f. E of the battery.\nE =  ....................................................... V [1]",
+     "marks": 1,
+     "path": "5(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "5(c)(i)",
+       "text": "E = 2.4 V",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          58.0,
+          176.9,
+          784.0,
+          199.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Use Fig. 5.2 to state the e.m.f. <i>E</i> of the battery.",
+       "text": "Use Fig. 5.2 to state the e.m.f. E of the battery."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "E =",
+       "unit": "V"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        30.0,
+        396.4,
+        570.0,
+        594.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "power =  …… W [3]",
+        "working_gap_pt": 148.9,
+        "height_pt": 197.6
+       }
+      }
+     ],
+     "text": "Use Fig. 5.2 to determine the power dissipated in the variable resistor when there is a\ncurrent of 5.0 A.\npower =  ...................................................... W [3]",
+     "marks": 3,
+     "path": "5(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "5(c)(ii)",
+       "text": "P = VI or I R or V / R\n2\n2\n= 1.3 × 5.0 or 5.0 × 0.26 or 1.3 / 0.26\n2\n2\n= 6.5 W",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          58.0,
+          201.3,
+          784.0,
+          274.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Use Fig. 5.2 to determine the power dissipated in the variable resistor when there is a current of 5.0 A.",
+       "text": "Use Fig. 5.2 to determine the power dissipated in the variable resistor when there is a current of 5.0 A."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "power =",
+       "unit": "W"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        30.0,
+        596.8,
+        570.0,
+        668.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 10.5,
+        "height_pt": 71.7
+       }
+      }
+     ],
+     "text": "State what is represented by the value of the gradient of the graph.\n..................................................................................................................................... [1]\n[Total: 8]",
+     "marks": 1,
+     "path": "5(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "5(c)(iii)",
+       "text": "(–) internal resistance or (–) r",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          58.0,
+          276.2,
+          784.0,
+          298.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State what is represented by the value of the gradient of the graph.",
+       "text": "State what is represented by the value of the gradient of the graph."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "5(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A battery of electromotive force (e.m.f.) <i>E</i> and internal resistance <i>r</i> is connected to a variable resistor of resistance <i>R</i>, as shown in Fig. 5.1.",
+     "text": "A battery of electromotive force (e.m.f.) E and internal resistance r is connected to a variable resistor of resistance R, as shown in Fig. 5.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2021MJ_22_q05c_fig5-1",
+     "caption": "Fig. 5.1"
+    },
+    {
+     "type": "text",
+     "html": "An ammeter measures the current <i>I</i> in the circuit. A voltmeter measures the potential difference <i>V</i> across the variable resistor.",
+     "text": "An ammeter measures the current I in the circuit. A voltmeter measures the potential difference V across the variable resistor."
+    },
+    {
+     "type": "text",
+     "html": "The resistance <i>R</i> is now varied to change the values of <i>I</i> and <i>V</i>. The variation with <i>I</i> of <i>V</i> is shown in Fig. 5.2.",
+     "text": "The resistance R is now varied to change the values of I and V. The variation with I of V is shown in Fig. 5.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2021MJ_22_q05c_fig5-2",
+     "caption": "Fig. 5.2"
+    }
+   ]
+  }
+ ],
+ "total_marks": 8,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2021,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 2,
+ "paper_code": "9702/22",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

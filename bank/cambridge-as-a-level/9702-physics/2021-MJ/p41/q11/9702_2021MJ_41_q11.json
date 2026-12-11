@@ -1,0 +1,394 @@
+{
+ "id": "9702_2021MJ_41_q11",
+ "number": 11,
+ "segments": [],
+ "text": "",
+ "marks": 7,
+ "figures": [
+  {
+   "caption": "Fig. 11.1",
+   "page": 24,
+   "bbox": [
+    113.0,
+    230.5,
+    453.5,
+    458.5
+   ],
+   "id": "9702_2021MJ_41_q11b_fig11-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Table 11.1",
+   "page": 24,
+   "bbox": [
+    206.0,
+    541.5,
+    361.0,
+    632.5
+   ],
+   "id": "9702_2021MJ_41_q11b_table11-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 24,
+     "bbox": [
+      30.0,
+      54.1,
+      570.0,
+      200.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 10.5,
+      "height_pt": 145.9
+     }
+    }
+   ],
+   "text": "State how, in a modern X-ray tube, the intensity of the X-ray beam and its hardness are\ncontrolled.\nintensity:  ...................................................................................................................................\n...................................................................................................................................................\nhardness:  ..................................................................................................................................\n...................................................................................................................................................\n[2]",
+   "marks": 2,
+   "path": "11(a)",
+   "mark_scheme": [
+    {
+     "label": "11(a)",
+     "text": "intensity: vary filament current/p.d. across filament\nhardness: vary accelerating potential difference",
+     "codes": [
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        58.0,
+        87.3,
+        784.0,
+        134.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "State how, in a modern X-ray tube, the intensity of the X-ray beam and its hardness are",
+     "text": "State how, in a modern X-ray tube, the intensity of the X-ray beam and its hardness are"
+    },
+    {
+     "type": "text",
+     "html": "controlled.",
+     "text": "controlled."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "intensity:"
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "hardness:"
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 24,
+     "bbox": [
+      30.0,
+      202.7,
+      570.0,
+      634.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 48.0,
+      "height_pt": 431.8
+     }
+    },
+    {
+     "page": 25,
+     "bbox": [
+      30.0,
+      58.0,
+      570.0,
+      103.0
+     ],
+     "continued": true,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 7.5,
+      "height_pt": 45.0
+     }
+    }
+   ],
+   "text": "A model of a limb consists of soft tissue and bone, as illustrated in Fig. 11.1.\n3.0cm\nI0\nIC\nincident\ntransmitted\nintensity\nintensity\nI0\nIS\nbone\nsoft\ntissue\n9.0cm\nThe soft tissue has a thickness of 9.0 cm. The bone within the soft tissue has a thickness of\n3.0 cm.\nData for the linear attenuation (absorption) coefficient μ of X-rays in soft tissue and in bone\nare shown in Table 11.1.\nμ / cm−1\nsoft tissue\n0.92\nbone\n2.90\nA parallel beam of X-rays of intensity I0 is incident normally on the model.\nCalculate, in terms of I0:",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 25,
+       "bbox": [
+        30.0,
+        104.0,
+        570.0,
+        272.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "IS =  …… I0 [2]",
+        "working_gap_pt": 127.1,
+        "height_pt": 168.0
+       }
+      }
+     ],
+     "text": "the transmitted intensity IS through soft tissue alone\nIS =  ..................................................... I0 [2]",
+     "marks": 2,
+     "path": "11(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "11(b)(i)",
+       "text": "I = I e\n–μx\n0\nI = I exp(–0.92 × 9.0)\nS\n0\nI0\n= 2.5 × 10\n–4",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 17,
+         "bbox": [
+          58.0,
+          136.2,
+          784.0,
+          210.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the transmitted intensity <i>I</i><sub>S</sub> through soft tissue alone",
+       "text": "the transmitted intensity IS through soft tissue alone"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "IS =",
+       "unit": "I0"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 25,
+       "bbox": [
+        30.0,
+        273.1,
+        570.0,
+        441.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "IC =  …… I0 [2]",
+        "working_gap_pt": 127.1,
+        "height_pt": 167.9
+       }
+      }
+     ],
+     "text": "the transmitted intensity IC through soft tissue and bone.\nIC =  ..................................................... I0 [2]",
+     "marks": 2,
+     "path": "11(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "11(b)(ii)",
+       "text": "I = [exp(–0.92 × 6.0) × exp(–2.9 × 3.0)] I\nC\n0\nI\n= 6.7 × 10\n–7\n0",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 17,
+         "bbox": [
+          58.0,
+          212.9,
+          784.0,
+          261.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the transmitted intensity <i>I</i><sub>C</sub> through soft tissue and bone.",
+       "text": "the transmitted intensity IC through soft tissue and bone."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "IC =",
+       "unit": "I0"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "11(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A model of a limb consists of soft tissue and bone, as illustrated in Fig. 11.1.",
+     "text": "A model of a limb consists of soft tissue and bone, as illustrated in Fig. 11.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2021MJ_41_q11b_fig11-1",
+     "caption": "Fig. 11.1"
+    },
+    {
+     "type": "text",
+     "html": "The soft tissue has a thickness of 9.0 cm. The bone within the soft tissue has a thickness of 3.0 cm. Data for the linear attenuation (absorption) coefficient μ of X-rays in soft tissue and in bone are shown in Table 11.1.",
+     "text": "The soft tissue has a thickness of 9.0 cm. The bone within the soft tissue has a thickness of 3.0 cm. Data for the linear attenuation (absorption) coefficient μ of X-rays in soft tissue and in bone are shown in Table 11.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2021MJ_41_q11b_table11-1",
+     "caption": "Table 11.1"
+    },
+    {
+     "type": "text",
+     "html": "A parallel beam of X-rays of intensity <i>I</i><sub>0</sub> is incident normally on the model. Calculate, in terms of <i>I</i><sub>0</sub>:",
+     "text": "A parallel beam of X-rays of intensity I0 is incident normally on the model. Calculate, in terms of I0:"
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 25,
+     "bbox": [
+      30.0,
+      442.1,
+      570.0,
+      551.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 10.5,
+      "height_pt": 108.9
+     }
+    }
+   ],
+   "text": "By reference to your answers in (b), suggest, with a reason, whether good contrast on an\nX-ray image would be obtained.\n...................................................................................................................................................\n............................................................................................................................................. [1]\n[Total: 7]",
+   "marks": 1,
+   "path": "11(c)",
+   "mark_scheme": [
+    {
+     "label": "11(c)",
+     "text": "conclusion consistent with values in (b)(i) and (b)(ii)\ne.g. IS ≫ IC so good contrast",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        58.0,
+        263.4,
+        784.0,
+        299.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "By reference to your answers in <b>(b)</b>, suggest, with a reason, whether good contrast on an X-ray image would be obtained.",
+     "text": "By reference to your answers in (b), suggest, with a reason, whether good contrast on an X-ray image would be obtained."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  }
+ ],
+ "total_marks": 7,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2021,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 1,
+ "paper_code": "9702/41",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

@@ -1,0 +1,494 @@
+{
+ "id": "9702_2021MJ_42_q07",
+ "number": 7,
+ "segments": [],
+ "text": "",
+ "marks": 9,
+ "figures": [
+  {
+   "caption": "Fig. 7.1",
+   "page": 16,
+   "bbox": [
+    102.0,
+    303.5,
+    466.0,
+    516.5
+   ],
+   "id": "9702_2021MJ_42_q07b_fig7-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      54.1,
+      570.0,
+      114.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 10.5,
+      "height_pt": 59.9
+     }
+    }
+   ],
+   "text": "7\n(a) Two properties of an ideal operational amplifier (op-amp) are infinite input impedance and\ninfinite bandwidth.\nState what is meant by:",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        30.0,
+        116.0,
+        570.0,
+        187.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 10.5,
+        "height_pt": 71.5
+       }
+      }
+     ],
+     "text": "infinite input impedance\n...........................................................................................................................................\n..................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "7(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "7(a)(i)",
+       "text": "no current enters/leaves the input",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 14,
+         "bbox": [
+          58.0,
+          87.3,
+          784.0,
+          109.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "<i>infinite input impedance</i>",
+       "text": "infinite input impedance"
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        30.0,
+        190.3,
+        570.0,
+        262.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 10.5,
+        "height_pt": 71.7
+       }
+      }
+     ],
+     "text": "infinite bandwidth.\n...........................................................................................................................................\n..................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "7(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "7(a)(ii)",
+       "text": "gain is the same for all frequencies",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 14,
+         "bbox": [
+          58.0,
+          111.8,
+          784.0,
+          134.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "<i>infinite bandwidth</i>.",
+       "text": "infinite bandwidth."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "7(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> Two properties of an ideal operational amplifier (op-amp) are infinite input impedance and",
+     "text": "Two properties of an ideal operational amplifier (op-amp) are infinite input impedance and"
+    },
+    {
+     "type": "text",
+     "html": "infinite bandwidth. State what is meant by:",
+     "text": "infinite bandwidth. State what is meant by:"
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      264.6,
+      570.0,
+      518.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 61.4,
+      "height_pt": 253.9
+     }
+    }
+   ],
+   "text": "A student uses a negative temperature coefficient thermistor in the circuit of Fig. 7.1 to\nindicate changes in temperature.\n100kΩ\n1100Ω\n+5.0V\n96kΩ\nX\n1.5V\n–\n+\n400Ω\n–5.0V\nV",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        30.0,
+        520.5,
+        570.0,
+        679.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 121.4,
+        "height_pt": 158.5
+       }
+      }
+     ],
+     "text": "Show that the potential at point X is 0.40 V.\n[1]",
+     "marks": 1,
+     "path": "7(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(i)",
+       "text": "V\n= 1.5 × 400 / (400 + 1100) = 0.40 V\nIN\nor\nVIN = 1.5 – (1.5 × 1100 / 1500) = 0.40 V\nor\n(1.5 – VIN) / 1100 = VIN / 400 so VIN = 0.40 V",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 14,
+         "bbox": [
+          58.0,
+          136.2,
+          784.0,
+          211.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Show that the potential at point X is 0.40 V.",
+       "text": "Show that the potential at point X is 0.40 V."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 121.4
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        54.1,
+        570.0,
+        250.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "voltmeter reading =  …… V [3]",
+        "working_gap_pt": 121.9,
+        "height_pt": 195.9
+       }
+      }
+     ],
+     "text": "The thermistor has a resistance of 360 kΩ at a particular temperature.\nFor this temperature of the thermistor, calculate the magnitude of the reading on the\nvoltmeter.\nvoltmeter reading =  ...................................................... V [3]",
+     "marks": 3,
+     "path": "7(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(ii)",
+       "text": "gain = (–) Rf/Ri\nVOUT/0.40 = (360 + 100) / 96\nVOUT = 1.9 V",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 14,
+         "bbox": [
+          58.0,
+          212.9,
+          784.0,
+          284.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The thermistor has a resistance of 360 kΩ at a particular temperature. For this temperature of the thermistor, calculate the magnitude of the reading on the voltmeter.",
+       "text": "The thermistor has a resistance of 360 kΩ at a particular temperature. For this temperature of the thermistor, calculate the magnitude of the reading on the voltmeter."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "voltmeter reading =",
+       "unit": "V"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        252.2,
+        570.0,
+        385.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 10.5,
+        "height_pt": 133.3
+       }
+      }
+     ],
+     "text": "The temperature of the thermistor increases.\nState and explain the effect of this change on the magnitude of the reading on the\nvoltmeter.\n...........................................................................................................................................\n...........................................................................................................................................\n..................................................................................................................................... [2]",
+     "marks": 2,
+     "path": "7(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(iii)",
+       "text": "resistance of thermistor decreases\n(magnitude of) gain decreases so reading decreases",
+       "codes": [
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 14,
+         "bbox": [
+          58.0,
+          286.2,
+          784.0,
+          333.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The temperature of the thermistor increases. State and explain the effect of this change on the magnitude of the reading on the voltmeter.",
+       "text": "The temperature of the thermistor increases. State and explain the effect of this change on the magnitude of the reading on the voltmeter."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        388.4,
+        570.0,
+        497.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 10.5,
+        "height_pt": 108.6
+       }
+      }
+     ],
+     "text": "Explain why the amplifier circuit will no longer indicate temperature changes when the\nmagnitude of the gain of the circuit is greater than 12.5.\n...........................................................................................................................................\n..................................................................................................................................... [1]\n[Total: 9]",
+     "marks": 1,
+     "path": "7(b)(iv)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(iv)",
+       "text": "(at gain 12.5) VOUT is 5.0 V, so (above gain 12.5) output becomes saturated",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 14,
+         "bbox": [
+          58.0,
+          335.1,
+          784.0,
+          357.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Explain why the amplifier circuit will no longer indicate temperature changes when the magnitude of the gain of the circuit is greater than 12.5.",
+       "text": "Explain why the amplifier circuit will no longer indicate temperature changes when the magnitude of the gain of the circuit is greater than 12.5."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "7(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A student uses a negative temperature coefficient thermistor in the circuit of Fig. 7.1 to indicate changes in temperature.",
+     "text": "A student uses a negative temperature coefficient thermistor in the circuit of Fig. 7.1 to indicate changes in temperature."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2021MJ_42_q07b_fig7-1",
+     "caption": "Fig. 7.1"
+    }
+   ]
+  }
+ ],
+ "total_marks": 9,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2021,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}
