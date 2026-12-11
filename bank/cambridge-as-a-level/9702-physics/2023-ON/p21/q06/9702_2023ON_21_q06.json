@@ -1,0 +1,383 @@
+{
+ "id": "9702_2023ON_21_q06",
+ "number": 6,
+ "segments": [
+  {
+   "page": 12,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    312.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 63.4,
+    "height_pt": 255.0
+   }
+  }
+ ],
+ "text": "6\nA battery is connected in a circuit with a light-dependent resistor (LDR), two fixed resistors and a\nvoltmeter, as shown in Fig. 6.1.\n25V\n320Ω\nV\n240Ω\nThe battery has an electromotive force (e.m.f.) of 25 V and negligible internal resistance.\nThe resistors have resistances of 320 Ω and 240 Ω.",
+ "marks": 9,
+ "figures": [
+  {
+   "caption": "Fig. 6.1",
+   "page": 12,
+   "bbox": [
+    196.5,
+    103.0,
+    398.5,
+    273.0
+   ],
+   "id": "9702_2023ON_21_q06_fig6-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 12,
+     "bbox": [
+      30.0,
+      316.9,
+      570.0,
+      340.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 23.1
+     }
+    }
+   ],
+   "text": "The voltmeter displays a reading of 16 V.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        30.0,
+        342.9,
+        570.0,
+        470.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 88.4,
+        "height_pt": 127.1
+       }
+      }
+     ],
+     "text": "Show that the current in the battery is 0.050 A.\n[1]",
+     "marks": 1,
+     "path": "6(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "6(a)(i)",
+       "text": "(I =) 16 / 320 = 0.050 (A)",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          76.5,
+          783.9199829101562,
+          99.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Show that the current in the battery is 0.050 A.",
+       "text": "Show that the current in the battery is 0.050 A."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 88.4
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        30.0,
+        472.9,
+        570.0,
+        678.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "resistance =  …… Ω [3]",
+        "working_gap_pt": 166.4,
+        "height_pt": 205.1
+       }
+      }
+     ],
+     "text": "Calculate the resistance of the LDR.\nresistance =  ..................................................... Ω [3]",
+     "marks": 3,
+     "path": "6(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "6(a)(ii)",
+       "text": "R = (25 – 16) / 0.050\nor\nR = (9 / 16) × 320\nor\nR = (25 / 0.050) – 320\nR = 180 (Ω)\nR(LDR) = [(1 / 180) – (1 / 240)]\n–1\n= 720 Ω\nor\nI = (25 – 16) / 240\n( = 0.0375 A)\nI\n= 0.050 – 0.0375\n(LDR)\n( = 0.0125 A)\nR(LDR) = 9.0 / 0.0125\n= 720 Ω",
+       "codes": [
+        "C1",
+        "C1",
+        "A1",
+        "(C1)",
+        "(C1)",
+        "(A1)"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          101.7,
+          783.9199829101562,
+          427.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the resistance of the LDR.",
+       "text": "Calculate the resistance of the LDR."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "resistance =",
+       "unit": "Ω"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        30.0,
+        57.0,
+        570.0,
+        236.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "ratio =  …… [2]",
+        "working_gap_pt": 107.4,
+        "height_pt": 179.0
+       }
+      }
+     ],
+     "text": "Determine the ratio\npower dissipated in the LDR\npower dissipated in the 240 Ω resistor.\nratio =  ......................................................... [2]",
+     "marks": 2,
+     "path": "6(a)(iii)",
+     "mark_scheme": [
+      {
+       "label": "6(a)(iii)",
+       "text": "P = V / R or P = VI or P = I R\n2\n2\n2\n2\nratio = (9 / 720) / (9 / 240)\nor\nratio = (9 × 0.0125) / (9 × 0.0375)\nor\nratio = (0.0125 × 720) / (0.0375 × 240)\n2\n2\nratio = 0.1125 / 0.3375\n= 0.33",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          76.5,
+          783.9199829101562,
+          226.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the ratio",
+       "text": "Determine the ratio"
+      },
+      {
+       "type": "text",
+       "html": "power dissipated in the LDR",
+       "text": "power dissipated in the LDR"
+      },
+      {
+       "type": "text",
+       "html": ".",
+       "text": "."
+      },
+      {
+       "type": "text",
+       "html": "power dissipated in the 240 Ω resistor",
+       "text": "power dissipated in the 240 Ω resistor"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "ratio ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "6(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The voltmeter displays a reading of 16 V.",
+     "text": "The voltmeter displays a reading of 16 V."
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 13,
+     "bbox": [
+      30.0,
+      239.0,
+      570.0,
+      418.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 179.0
+     }
+    }
+   ],
+   "text": "The intensity of the light incident on the LDR increases.\nState and explain what happens to the voltmeter reading.\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [3]\n[Total: 9]",
+   "marks": 3,
+   "path": "6(b)",
+   "mark_scheme": [
+    {
+     "label": "6(b)",
+     "text": "resistance of LDR decreases\nresistance of parallel combination decreases\nor\ntotal resistance (of circuit) decreases\nor\ncurrent in resistor of resistance 320 Ω increases\nor\npotential difference across parallel combination / LDR / 240 Ω resistor decreases\nvoltmeter reading increases",
+     "codes": [
+      "B1",
+      "M1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        58.0,
+        229.1,
+        783.9199829101562,
+        377.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The intensity of the light incident on the LDR increases. State and explain what happens to the voltmeter reading.",
+     "text": "The intensity of the light incident on the LDR increases. State and explain what happens to the voltmeter reading."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 4
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "total_marks": 9,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2023,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 2,
+ "variant": 1,
+ "paper_code": "9702/21",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A battery is connected in a circuit with a light-dependent resistor (LDR), two fixed resistors and a voltmeter, as shown in Fig. 6.1.",
+   "text": "A battery is connected in a circuit with a light-dependent resistor (LDR), two fixed resistors and a voltmeter, as shown in Fig. 6.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2023ON_21_q06_fig6-1",
+   "caption": "Fig. 6.1"
+  },
+  {
+   "type": "text",
+   "html": "The battery has an electromotive force (e.m.f.) of 25 V and negligible internal resistance. The resistors have resistances of 320 Ω and 240 Ω.",
+   "text": "The battery has an electromotive force (e.m.f.) of 25 V and negligible internal resistance. The resistors have resistances of 320 Ω and 240 Ω."
+  }
+ ]
+}

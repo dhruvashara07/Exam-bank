@@ -1,0 +1,332 @@
+{
+ "id": "9702_2023ON_23_q06",
+ "number": 6,
+ "segments": [
+  {
+   "page": 14,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    243.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 37.8,
+    "height_pt": 186.5
+   }
+  }
+ ],
+ "text": "6\nA train travels at constant speed along a straight horizontal track towards an observer standing\nadjacent to the track, as shown in Fig. 6.1.\ntrain\nobserver\ntrack\nThe train sounds its horn continuously as it approaches the observer. The horn emits a sound of\nconstant frequency 251 Hz. The frequency of sound heard by the observer is 291 Hz. The speed\nof sound in air is 340 m s–1.",
+ "marks": 5,
+ "figures": [
+  {
+   "caption": "Fig. 6.1",
+   "page": 14,
+   "bbox": [
+    78.0,
+    99.5,
+    517.0,
+    191.5
+   ],
+   "id": "9702_2023ON_23_q06_fig6-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 6.2",
+   "page": 15,
+   "bbox": [
+    54.5,
+    164.5,
+    286.0,
+    524.5
+   ],
+   "id": "9702_2023ON_23_q06b_fig6-2",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 6.3",
+   "page": 15,
+   "bbox": [
+    303.5,
+    164.5,
+    540.0,
+    524.5
+   ],
+   "id": "9702_2023ON_23_q06b_fig6-3",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      248.6,
+      570.0,
+      401.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "speed =  …… m s–1 [2]",
+      "working_gap_pt": 113.4,
+      "height_pt": 152.9
+     }
+    }
+   ],
+   "text": "Calculate the speed of the train.\nspeed =  ................................................ m s–1 [2]",
+   "marks": 2,
+   "path": "6(a)",
+   "mark_scheme": [
+    {
+     "label": "6(a)",
+     "text": "291 = 251 × 340 / (340–v )\n(s)\nvs = 47 m s\n–1",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        329.6,
+        783.9199829101562,
+        377.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Calculate the speed of the train.",
+     "text": "Calculate the speed of the train."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "speed =",
+     "unit": "m s–1"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 15,
+     "bbox": [
+      30.0,
+      57.4,
+      570.0,
+      526.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 42.1,
+      "height_pt": 469.1
+     }
+    }
+   ],
+   "text": "The train approaches and then passes the observer. The intensity I of the sound heard by the\nobserver varies with the distance d of the horn from the observer.\nWhen the horn is at a distance x0 from the observer, the intensity I of the sound heard is I0\nand the amplitude A of the sound wave at the observer is A0.\nFig. 6.2 shows the variation with d / x0 of I / I0 as the train moves away from the observer.\n1.0\n1.0\nI/I0\nA/A0\n0.8\n0.8\n0.6\n0.6\n0.4\n0.4\n0.2\n0.2\n0\n0\n1\n2\n3\n4\n1\n2\n3\n4\nd/x0\nd/x0",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        529.2,
+        570.0,
+        578.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 10.4,
+        "height_pt": 49.3
+       }
+      }
+     ],
+     "text": "State the relationship between amplitude A and intensity I for a progressive wave.\n..................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "6(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(i)",
+       "text": "I ∝ A\n2",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          379.3,
+          783.9199829101562,
+          402.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State the relationship between amplitude <i>A</i> and intensity <i>I</i> for a progressive wave.",
+       "text": "State the relationship between amplitude A and intensity I for a progressive wave."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        581.2,
+        570.0,
+        630.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 8.0,
+        "height_pt": 49.3
+       }
+      }
+     ],
+     "text": "On Fig. 6.3, sketch the variation with d / x0 of A / A0.\n[2]\n[Total: 5]",
+     "marks": 2,
+     "path": "6(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(ii)",
+       "text": "sketch: line starts at (1.0, 1.0)\napproximately straight line drawn with negative gradient and line ends at (4.0, 0.25)",
+       "codes": [
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          404.6,
+          783.9199829101562,
+          451.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "On Fig. 6.3, sketch the variation with <i>d</i> / <i>x</i><sub>0</sub> of <i>A</i> / <i>A</i><sub>0</sub>.",
+       "text": "On Fig. 6.3, sketch the variation with d / x0 of A / A0."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "6(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The train approaches and then passes the observer. The intensity <i>I</i> of the sound heard by the observer varies with the distance <i>d</i> of the horn from the observer. When the horn is at a distance <i>x</i><sub>0</sub> from the observer, the intensity <i>I</i> of the sound heard is <i>I</i><sub>0</sub> and the amplitude <i>A</i> of the sound wave at the observer is <i>A</i><sub>0</sub>. Fig. 6.2 shows the variation with <i>d</i> / <i>x</i><sub>0</sub> of <i>I</i> / <i>I</i><sub>0</sub> as the train moves away from the observer.",
+     "text": "The train approaches and then passes the observer. The intensity I of the sound heard by the observer varies with the distance d of the horn from the observer. When the horn is at a distance x0 from the observer, the intensity I of the sound heard is I0 and the amplitude A of the sound wave at the observer is A0. Fig. 6.2 shows the variation with d / x0 of I / I0 as the train moves away from the observer."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2023ON_23_q06b_fig6-2",
+     "caption": "Fig. 6.2"
+    },
+    {
+     "type": "figure",
+     "id": "9702_2023ON_23_q06b_fig6-3",
+     "caption": "Fig. 6.3"
+    }
+   ]
+  }
+ ],
+ "total_marks": 5,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2023,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 2,
+ "variant": 3,
+ "paper_code": "9702/23",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A train travels at constant speed along a straight horizontal track towards an observer standing adjacent to the track, as shown in Fig. 6.1.",
+   "text": "A train travels at constant speed along a straight horizontal track towards an observer standing adjacent to the track, as shown in Fig. 6.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2023ON_23_q06_fig6-1",
+   "caption": "Fig. 6.1"
+  },
+  {
+   "type": "text",
+   "html": "The train sounds its horn continuously as it approaches the observer. The horn emits a sound of constant frequency 251 Hz. The frequency of sound heard by the observer is 291 Hz. The speed of sound in air is 340 m s<sup>–1</sup>.",
+   "text": "The train sounds its horn continuously as it approaches the observer. The horn emits a sound of constant frequency 251 Hz. The frequency of sound heard by the observer is 291 Hz. The speed of sound in air is 340 m s–1."
+  }
+ ]
+}

@@ -1,0 +1,496 @@
+{
+ "id": "9702_2023ON_42_q06",
+ "number": 6,
+ "segments": [
+  {
+   "page": 14,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    261.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 32.8,
+    "height_pt": 204.5
+   }
+  }
+ ],
+ "text": "6\nA capacitor C is charged so that the potential difference (p.d.) V across its terminals is 8.0 V.\nThe capacitor is connected into the circuit of Fig. 6.1.\nC\n8.0V\nR\nThe switch is initially open. The switch is closed at time t = 0.",
+ "marks": 9,
+ "figures": [
+  {
+   "caption": "Fig. 6.1",
+   "page": 14,
+   "bbox": [
+    223.0,
+    99.5,
+    372.5,
+    233.5
+   ],
+   "id": "9702_2023ON_42_q06_fig6-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 6.2",
+   "page": 14,
+   "bbox": [
+    185.5,
+    306.5,
+    410.5,
+    485.0
+   ],
+   "id": "9702_2023ON_42_q06a_fig6-2",
+   "part": "(a)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 6.3",
+   "page": 15,
+   "bbox": [
+    148.5,
+    99.5,
+    446.0,
+    275.5
+   ],
+   "id": "9702_2023ON_42_q06b_fig6-3",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      264.4,
+      570.0,
+      487.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 41.5,
+      "height_pt": 222.6
+     }
+    }
+   ],
+   "text": "Fig. 6.2 shows the variation of V with the charge Q on the plates of capacitor C as the\ncapacitor discharges.\n8\nV/V\n4\n0\n0\n200\n400\n600\nQ/μC",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        30.0,
+        489.8,
+        570.0,
+        619.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 90.8,
+        "height_pt": 129.7
+       }
+      }
+     ],
+     "text": "Show that the energy stored in capacitor C at time t = 0 is 1.8 mJ.\n[2]",
+     "marks": 2,
+     "path": "6(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "6(a)(i)",
+       "text": "energy stored = area under graph\n= ½ × 450 × 10\n–6\n× 8.0 = 1.8 × 10 J or 1.8 mJ\n–3",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          58.0,
+          76.5,
+          783.9199829101562,
+          124.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Show that the energy stored in capacitor C at time <i>t</i> = 0 is 1.8 mJ.",
+       "text": "Show that the energy stored in capacitor C at time t = 0 is 1.8 mJ."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 90.8
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        30.0,
+        622.2,
+        570.0,
+        764.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "capacitance =  …… unit ……  [2]",
+        "working_gap_pt": 103.8,
+        "height_pt": 142.3
+       }
+      }
+     ],
+     "text": "Determine the capacitance of capacitor C. Give a unit with your answer.\ncapacitance =  ................................. unit ................  [2]",
+     "marks": 2,
+     "path": "6(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "6(a)(ii)",
+       "text": "C = Q / V or E = ½CV\n2\nC = (450 × 10 ) / 8.0 or (2 × 1.8 × 10 ) / 8.0\n–6\n–3\n2\n= 5.6 × 10 F\n–5",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          58.0,
+          126.3,
+          783.9199829101562,
+          200.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the capacitance of capacitor C. Give a unit with your answer.",
+       "text": "Determine the capacitance of capacitor C. Give a unit with your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "capacitance ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "6(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Fig. 6.2 shows the variation of <i>V</i> with the charge <i>Q</i> on the plates of capacitor C as the capacitor discharges.",
+     "text": "Fig. 6.2 shows the variation of V with the charge Q on the plates of capacitor C as the capacitor discharges."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2023ON_42_q06a_fig6-2",
+     "caption": "Fig. 6.2"
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 15,
+     "bbox": [
+      30.0,
+      62.5,
+      570.0,
+      277.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 41.5,
+      "height_pt": 215.0
+     }
+    }
+   ],
+   "text": "Fig. 6.3 shows the variation with t of –ln \n8.0 V.\nV\n2.0\nV\n1\n2\n–ln\n8.0 V\n1.0\n0\n0\n2\n4\n6\n8\nt/s",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        279.4,
+        570.0,
+        447.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 122.7,
+        "height_pt": 168.1
+       }
+      }
+     ],
+     "text": "Show that, when t is equal to one time constant, the value of –ln \n8.0 V is equal to 1.0.\nV\n[2]",
+     "marks": 2,
+     "path": "6(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(i)",
+       "text": "V = V exp (– t / RC) and  = RC\n0\nV = V exp (– t / )\n0\nV0 = 8.0 V, and at one time constant, t = \nV / 8.0 = exp (– / ), so ln (V / 8.0) = –1.0 or –ln (V / 8.0) = 1.0",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          58.0,
+          202.2,
+          783.9199829101562,
+          302.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Show that, when <i>t</i> is equal to one time constant, the value of –ln \\(\\frac{V}{8.0 V}\\) is equal to 1.0.",
+       "text": "Show that, when t is equal to one time constant, the value of –ln (V)/(8.0 V) is equal to 1.0."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 122.7
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        450.6,
+        570.0,
+        566.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "τ =  …… s [1]",
+        "working_gap_pt": 76.6,
+        "height_pt": 115.4
+       }
+      }
+     ],
+     "text": "Determine the time constant τ of the circuit in Fig. 6.1.\nτ =  ....................................................... s [1]",
+     "marks": 1,
+     "path": "6(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(ii)",
+       "text": "[t read from graph at –ln (V / 8.0) = 1.0]:  = 3.2 s",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          58.0,
+          304.9,
+          783.9199829101562,
+          328.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the time constant τ of the circuit in Fig. 6.1.",
+       "text": "Determine the time constant τ of the circuit in Fig. 6.1."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "τ =",
+       "unit": "s"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        568.8,
+        570.0,
+        736.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "resistance =  …… Ω [2]",
+        "working_gap_pt": 102.6,
+        "height_pt": 167.2
+       }
+      }
+     ],
+     "text": "Calculate the resistance of resistor R.\nresistance =  ...................................................... Ω [2]\n[Total: 9]",
+     "marks": 2,
+     "path": "6(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(iii)",
+       "text": " = RC\nR = 3.2 / (5.6 × 10 )\n–5\n= 5.7 × 10 Ω\n4",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          58.0,
+          330.2,
+          783.9199829101562,
+          404.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the resistance of resistor R.",
+       "text": "Calculate the resistance of resistor R."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "resistance =",
+       "unit": "Ω"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "6(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Fig. 6.3 shows the variation with <i>t</i> of –ln \\(\\frac{V}{8.0 V}\\) .",
+     "text": "Fig. 6.3 shows the variation with t of –ln (V)/(8.0 V) ."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2023ON_42_q06b_fig6-3",
+     "caption": "Fig. 6.3"
+    }
+   ]
+  }
+ ],
+ "total_marks": 9,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2023,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A capacitor C is charged so that the potential difference (p.d.) <i>V</i> across its terminals is 8.0 V. The capacitor is connected into the circuit of Fig. 6.1.",
+   "text": "A capacitor C is charged so that the potential difference (p.d.) V across its terminals is 8.0 V. The capacitor is connected into the circuit of Fig. 6.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2023ON_42_q06_fig6-1",
+   "caption": "Fig. 6.1"
+  },
+  {
+   "type": "text",
+   "html": "The switch is initially open. The switch is closed at time <i>t</i> = 0.",
+   "text": "The switch is initially open. The switch is closed at time t = 0."
+  }
+ ]
+}

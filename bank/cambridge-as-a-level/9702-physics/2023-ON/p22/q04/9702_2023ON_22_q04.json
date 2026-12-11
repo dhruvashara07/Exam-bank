@@ -1,0 +1,394 @@
+{
+ "id": "9702_2023ON_22_q04",
+ "number": 4,
+ "segments": [],
+ "text": "",
+ "marks": 6,
+ "figures": [
+  {
+   "caption": "Fig. 4.1 (not to scale)",
+   "page": 10,
+   "bbox": [
+    71.0,
+    141.0,
+    258.5,
+    275.0
+   ],
+   "id": "9702_2023ON_22_q04a_fig4-1",
+   "part": "(a)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 4.2 (not to scale)",
+   "page": 10,
+   "bbox": [
+    337.0,
+    98.5,
+    523.5,
+    275.0
+   ],
+   "id": "9702_2023ON_22_q04a_fig4-2",
+   "part": "(a)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 4.3",
+   "page": 11,
+   "bbox": [
+    199.0,
+    231.5,
+    396.5,
+    294.5
+   ],
+   "id": "9702_2023ON_22_q04b_fig4-3",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 10,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      355.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 23.6,
+      "height_pt": 298.0
+     }
+    }
+   ],
+   "text": "4\n(a) A ball Y moves along a horizontal frictionless surface and collides with a ball Z, as illustrated\nin the views from above in Fig. 4.1 and Fig. 4.2.\n0.25kg\n3.7ms–1\nY\n27°\nP\nQ\nP\nQ\nY\nZ\n44°\n0.25kg\nmZ\nZ\n5.5ms–1\nmZ\nBEFORE COLLISION\nAFTER COLLISION\nBall Y has a mass of 0.25 kg and initially moves along a line PQ.\nBall Z has a mass mZ and is initially stationary.\nAfter the collision, ball Y has a final velocity of 3.7 m s–1 at an angle of 27° to line PQ and\nball Z has a final velocity of 5.5 m s–1 at an angle of 44° to line PQ.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        30.0,
+        357.7,
+        570.0,
+        524.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "component of momentum =  …… N s [2]",
+        "working_gap_pt": 115.0,
+        "height_pt": 166.3
+       }
+      }
+     ],
+     "text": "Calculate the component of the final momentum of ball Y in the direction perpendicular\nto line PQ.\ncomponent of momentum =  .................................................... N s [2]",
+     "marks": 2,
+     "path": "4(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "4(a)(i)",
+       "text": "component of momentum = 0.25 × 3.7 × sin 27°\n= 0.42 N s",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          76.5,
+          783.9199829101562,
+          124.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the component of the final momentum of ball Y in the direction perpendicular to line PQ.",
+       "text": "Calculate the component of the final momentum of ball Y in the direction perpendicular to line PQ."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "component of momentum =",
+       "unit": "N s"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        30.0,
+        526.7,
+        570.0,
+        694.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "mZ =  …… kg [1]",
+        "working_gap_pt": 112.0,
+        "height_pt": 167.3
+       }
+      }
+     ],
+     "text": "By considering the component of the final momentum of each ball in the direction\nperpendicular to line PQ, calculate mZ.\nmZ =  ..................................................... kg [1]",
+     "marks": 1,
+     "path": "4(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "4(a)(ii)",
+       "text": "× 5.5 × sin 44° = 0.42\nm\n(Z)\nor\nm(Z) × 5.5 × sin 44° = 0.25 × 3.7 × sin 27°\nmZ = 0.11 kg",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          126.3,
+          783.9199829101562,
+          201.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "By considering the component of the final momentum of each ball in the direction perpendicular to line PQ, calculate <i>m</i><sub>Z</sub>.",
+       "text": "By considering the component of the final momentum of each ball in the direction perpendicular to line PQ, calculate mZ."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "mZ =",
+       "unit": "kg"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        30.0,
+        57.0,
+        570.0,
+        184.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 11.0,
+        "height_pt": 127.0
+       }
+      }
+     ],
+     "text": "During the collision, the average force exerted on Y by Z is FY and the average force\nexerted on Z by Y is FZ.\nCompare the magnitudes and directions of FY and FZ. Numerical values are not required.\nmagnitudes:  .......................................................................................................................\ndirections:  ..........................................................................................................................\n[2]",
+     "marks": 2,
+     "path": "4(a)(iii)",
+     "mark_scheme": [
+      {
+       "label": "4(a)(iii)",
+       "text": "magnitudes: equal\ndirections: opposite",
+       "codes": [
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          203.0,
+          783.9199829101562,
+          249.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "During the collision, the average force exerted on Y by Z is <i>F</i><sub>Y</sub> and the average force exerted on Z by Y is <i>F</i><sub>Z</sub>. Compare the magnitudes and directions of <i>F</i><sub>Y</sub> and <i>F</i><sub>Z</sub>. Numerical values are not required.",
+       "text": "During the collision, the average force exerted on Y by Z is FY and the average force exerted on Z by Y is FZ. Compare the magnitudes and directions of FY and FZ. Numerical values are not required."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "magnitudes:"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "directions:"
+      },
+      {
+       "type": "answer",
+       "kind": "lines"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "4(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> A ball Y moves along a horizontal frictionless surface and collides with a ball Z, as illustrated",
+     "text": "A ball Y moves along a horizontal frictionless surface and collides with a ball Z, as illustrated"
+    },
+    {
+     "type": "text",
+     "html": "in the views from above in Fig. 4.1 and Fig. 4.2.",
+     "text": "in the views from above in Fig. 4.1 and Fig. 4.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2023ON_22_q04a_fig4-2",
+     "caption": "Fig. 4.2 (not to scale)"
+    },
+    {
+     "type": "figure",
+     "id": "9702_2023ON_22_q04a_fig4-1",
+     "caption": "Fig. 4.1 (not to scale)"
+    },
+    {
+     "type": "text",
+     "html": "Ball Y has a mass of 0.25 kg and initially moves along a line PQ. Ball Z has a mass <i>m</i><sub>Z</sub> and is initially stationary. After the collision, ball Y has a final velocity of 3.7 m s<sup>–1</sup> at an angle of 27° to line PQ and ball Z has a final velocity of 5.5 m s<sup>–1</sup> at an angle of 44° to line PQ.",
+     "text": "Ball Y has a mass of 0.25 kg and initially moves along a line PQ. Ball Z has a mass mZ and is initially stationary. After the collision, ball Y has a final velocity of 3.7 m s–1 at an angle of 27° to line PQ and ball Z has a final velocity of 5.5 m s–1 at an angle of 44° to line PQ."
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 11,
+     "bbox": [
+      30.0,
+      187.0,
+      570.0,
+      491.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "speed =  …… m s–1 [1]",
+      "working_gap_pt": 75.0,
+      "height_pt": 304.5
+     }
+    }
+   ],
+   "text": "Two blocks, A and B, move directly towards each other along a horizontal frictionless surface,\nas shown in the view from above in Fig. 4.3.\n4ms–1\n6ms–1\nA\nB\nThe blocks collide perfectly elastically. Before the collision, block A has a speed of 4 m s–1 and\nblock B has a speed of 6 m s–1. After the collision, block B moves back along its original path\nwith a speed of 2 m s–1.\nCalculate the speed of block A after the collision.\nspeed =  ................................................ m s–1 [1]\n[Total: 6]",
+   "marks": 1,
+   "path": "4(b)",
+   "mark_scheme": [
+    {
+     "label": "4(b)",
+     "text": "4 + 6 = 2 + v\nv = 8 m s\n–1",
+     "codes": [
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        58.0,
+        251.9,
+        783.9199829101562,
+        299.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Two blocks, A and B, move directly towards each other along a horizontal frictionless surface, as shown in the view from above in Fig. 4.3.",
+     "text": "Two blocks, A and B, move directly towards each other along a horizontal frictionless surface, as shown in the view from above in Fig. 4.3."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2023ON_22_q04b_fig4-3",
+     "caption": "Fig. 4.3"
+    },
+    {
+     "type": "text",
+     "html": "The blocks collide perfectly elastically. Before the collision, block A has a speed of 4 m s<sup>–1</sup> and block B has a speed of 6 m s<sup>–1</sup>. After the collision, block B moves back along its original path with a speed of 2 m s<sup>–1</sup>. Calculate the speed of block A after the collision.",
+     "text": "The blocks collide perfectly elastically. Before the collision, block A has a speed of 4 m s–1 and block B has a speed of 6 m s–1. After the collision, block B moves back along its original path with a speed of 2 m s–1. Calculate the speed of block A after the collision."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "speed =",
+     "unit": "m s–1"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  }
+ ],
+ "total_marks": 6,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2023,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 2,
+ "variant": 2,
+ "paper_code": "9702/22",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

@@ -1,0 +1,498 @@
+{
+ "id": "9702_2023ON_43_q07",
+ "number": 7,
+ "segments": [
+  {
+   "page": 16,
+   "bbox": [
+    30.0,
+    57.4,
+    570.0,
+    521.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 56.2,
+    "height_pt": 463.6
+   }
+  }
+ ],
+ "text": "7\nA varying current I passes through a resistor of resistance R in the circuit shown in Fig. 7.1.\nI\nR\nFig. 7.2 shows the variation with time t of I.\n3I0\nI\n2I0\nI0\n0\n0\n0.5T\n1.0T\n1.5T\n2.0T\nt\n–I0\n–2I0\n–3I0\nThe current has magnitude 2I0 when it is in the positive direction and I0 when it is in the negative\ndirection. The period of the variation of the current is T.",
+ "marks": 8,
+ "figures": [
+  {
+   "caption": "Fig. 7.1",
+   "page": 16,
+   "bbox": [
+    144.0,
+    89.5,
+    447.0,
+    231.0
+   ],
+   "id": "9702_2023ON_43_q07_fig7-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 7.2",
+   "page": 16,
+   "bbox": [
+    160.5,
+    269.5,
+    440.0,
+    480.0
+   ],
+   "id": "9702_2023ON_43_q07_fig7-2",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 7.3",
+   "page": 17,
+   "bbox": [
+    163.0,
+    111.0,
+    433.5,
+    285.5
+   ],
+   "id": "9702_2023ON_43_q07b_fig7-3",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      524.0,
+      570.0,
+      557.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 33.5
+     }
+    }
+   ],
+   "text": "Determine expressions, in terms of I0 and R, for the power P dissipated in the resistor for the\ntimes when:",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        30.0,
+        563.0,
+        570.0,
+        652.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "P =  …… [1]",
+        "working_gap_pt": 50.4,
+        "height_pt": 89.0
+       }
+      }
+     ],
+     "text": "the current is in the negative direction\nP =  ......................................................... [1]",
+     "marks": 1,
+     "path": "7(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "7(a)(i)",
+       "text": "P = I R\n2\n0",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          76.5,
+          783.9199829101562,
+          99.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the current is in the negative direction",
+       "text": "the current is in the negative direction"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "P ="
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        30.0,
+        655.0,
+        570.0,
+        745.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "P =  …… [1]",
+        "working_gap_pt": 51.4,
+        "height_pt": 90.0
+       }
+      }
+     ],
+     "text": "the current is in the positive direction.\nP =  ......................................................... [1]",
+     "marks": 1,
+     "path": "7(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "7(a)(ii)",
+       "text": "P = 4I R\n2\n0",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          101.7,
+          783.9199829101562,
+          125.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the current is in the positive direction.",
+       "text": "the current is in the positive direction."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "P ="
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "7(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Determine expressions, in terms of <i>I</i><sub>0</sub> and <i>R</i>, for the power <i>P</i> dissipated in the resistor for the times when:",
+     "text": "Determine expressions, in terms of I0 and R, for the power P dissipated in the resistor for the times when:"
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 17,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      300.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 70.2,
+      "height_pt": 243.5
+     }
+    }
+   ],
+   "text": "On Fig. 7.3, sketch the variation of P with t between t = 0 and t = 2.0T. Label the power axis\nwith an appropriate scale.\nP\n0\n0\n0.5T\n1.0T\n1.5T\n2.0T\nt\n[3]",
+   "marks": 3,
+   "path": "7(b)",
+   "mark_scheme": [
+    {
+     "label": "7(b)",
+     "text": "sketch: square wave of period T, with P always non-zero\nhorizontal lines, from 0 to 0.5T and from 1.0T to 1.5T, all at the same level that the scale indicates to be I R\n2\n0\nhorizontal lines, from 0.5T to 1.0T and from 1.5T to 2.0T, at a level that is four times higher than the lower lines",
+     "codes": [
+      "B1",
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        58.0,
+        126.9,
+        783.9199829101562,
+        198.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "On Fig. 7.3, sketch the variation of <i>P</i> with<i> t</i> between <i>t</i> = 0 and <i>t</i> = 2.0<i>T</i>. Label the power axis with an appropriate scale.",
+     "text": "On Fig. 7.3, sketch the variation of P with t between t = 0 and t = 2.0T. Label the power axis with an appropriate scale."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2023ON_43_q07b_fig7-3",
+     "caption": "Fig. 7.3"
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 70.2
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 17,
+     "bbox": [
+      30.0,
+      303.2,
+      570.0,
+      327.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 24.3
+     }
+    }
+   ],
+   "text": "Use your answer in (b) to determine an expression, in terms of I0 and R, for:",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        329.2,
+        570.0,
+        472.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "〈P 〉 =  …… [1]",
+        "working_gap_pt": 103.4,
+        "height_pt": 142.8
+       }
+      }
+     ],
+     "text": "the mean power 〈P 〉 in the resistor\n〈P 〉 =  ......................................................... [1]",
+     "marks": 1,
+     "path": "7(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "7(c)(i)",
+       "text": "<P> = (5/2)I R\n2\n0",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          201.1,
+          783.9199829101562,
+          224.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the mean power 〈<i>P </i>〉 in the resistor",
+       "text": "the mean power 〈P 〉 in the resistor"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "〈P 〉 ="
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        474.2,
+        570.0,
+        655.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "Ir.m.s. =  …… [2]",
+        "working_gap_pt": 113.9,
+        "height_pt": 181.3
+       }
+      }
+     ],
+     "text": "the root-mean-square (r.m.s.) current Ir.m.s. in the resistor.\nIr.m.s. =  ......................................................... [2]\n[Total: 8]",
+     "marks": 2,
+     "path": "7(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "7(c)(ii)",
+       "text": "<P> = I\n2\nR\nr.m.s.\nI\nR = (5/2)I R\n2\n2\nr.m.s.\n0\nIr.m.s. = √(5/2) I0",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          226.2,
+          783.9199829101562,
+          301.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the root-mean-square (r.m.s.) current <i>I</i><sub>r.m.s.</sub> in the resistor.",
+       "text": "the root-mean-square (r.m.s.) current Ir.m.s. in the resistor."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "Ir.m.s. ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "7(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Use your answer in <b>(b)</b> to determine an expression, in terms of <i>I</i><sub>0</sub> and <i>R</i>, for:",
+     "text": "Use your answer in (b) to determine an expression, in terms of I0 and R, for:"
+    }
+   ]
+  }
+ ],
+ "total_marks": 8,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2023,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 3,
+ "paper_code": "9702/43",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A varying current <i>I</i> passes through a resistor of resistance <i>R</i> in the circuit shown in Fig. 7.1.",
+   "text": "A varying current I passes through a resistor of resistance R in the circuit shown in Fig. 7.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2023ON_43_q07_fig7-1",
+   "caption": "Fig. 7.1"
+  },
+  {
+   "type": "text",
+   "html": "Fig. 7.2 shows the variation with time <i>t</i> of <i>I</i>.",
+   "text": "Fig. 7.2 shows the variation with time t of I."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2023ON_43_q07_fig7-2",
+   "caption": "Fig. 7.2"
+  },
+  {
+   "type": "text",
+   "html": "The current has magnitude 2<i>I</i><sub>0 </sub>when it is in the positive direction and <i>I</i><sub>0</sub> when it is in the negative direction. The period of the variation of the current is <i>T</i>.",
+   "text": "The current has magnitude 2I0 when it is in the positive direction and I0 when it is in the negative direction. The period of the variation of the current is T."
+  }
+ ]
+}

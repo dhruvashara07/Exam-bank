@@ -1,0 +1,224 @@
+{
+ "id": "9702_2023ON_21_q05",
+ "number": 5,
+ "segments": [
+  {
+   "page": 11,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    254.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 40.1,
+    "height_pt": 197.5
+   }
+  }
+ ],
+ "text": "5\nA train travels at a constant high speed along a straight horizontal track towards an observer\nstanding adjacent to the track, as shown in Fig. 5.1.\ntrain\nobserver\ntrack\nThe train sounds its horn continuously as it approaches the observer, from time t = 0 until it is well\npast the observer at time t = t2. The train passes the observer at time t = t1.\nThe horn emits a sound wave of constant frequency fS.",
+ "marks": 4,
+ "figures": [
+  {
+   "caption": "Fig. 5.1",
+   "page": 11,
+   "bbox": [
+    100.5,
+    103.0,
+    479.0,
+    199.5
+   ],
+   "id": "9702_2023ON_21_q05_fig5-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 5.2",
+   "page": 11,
+   "bbox": [
+    189.5,
+    300.0,
+    414.5,
+    500.0
+   ],
+   "id": "9702_2023ON_21_q05a_fig5-2",
+   "part": "(a)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 11,
+     "bbox": [
+      30.0,
+      256.2,
+      570.0,
+      515.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 54.0,
+      "height_pt": 258.8
+     }
+    }
+   ],
+   "text": "On Fig. 5.2, sketch the variation of the frequency of sound heard by the observer with time t,\nfrom time t = 0 to t = t2.\nfrequency\nfS\n0\n0\nt1\nt2\nt\n[1]",
+   "marks": 1,
+   "path": "5(a)",
+   "mark_scheme": [
+    {
+     "label": "5(a)",
+     "text": "sketch: approximately horizontal line above horizontal dashed line from t = 0 to t = t1\nand\napproximately horizontal line below horizontal dashed line from t = t1 to t = t2",
+     "codes": [
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        58.0,
+        76.5,
+        783.9199829101562,
+        124.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "On Fig. 5.2, sketch the variation of the frequency of sound heard by the observer with time <i>t</i>, from time <i>t</i> = 0 to <i>t</i> = <i>t</i><sub>2</sub>.",
+     "text": "On Fig. 5.2, sketch the variation of the frequency of sound heard by the observer with time t, from time t = 0 to t = t2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2023ON_21_q05a_fig5-2",
+     "caption": "Fig. 5.2"
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 54.0
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 11,
+     "bbox": [
+      30.0,
+      518.1,
+      570.0,
+      764.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "P =  …… W [3]",
+      "working_gap_pt": 143.3,
+      "height_pt": 246.4
+     }
+    }
+   ],
+   "text": "At a particular time, the sound waves at the observer have an intensity of 4.7 × 10–3 W m–2.\nThe waves at the observer are incident at right angles on a circular detector of radius 2.8 cm.\nCalculate the power P of the waves incident on the detector.\nP =  ..................................................... W [3]\n[Total: 4]",
+   "marks": 3,
+   "path": "5(b)",
+   "mark_scheme": [
+    {
+     "label": "5(b)",
+     "text": "I = P / A\nA = π × 0.028\nor π × 2.8\n2\n2\n( = 2.46 × 10\n–3\nor 24.6)\nP = 4.7 × 10\n–3\n× 2.46 × 10\n–3\n= 1.2 × 10\n–5\nW",
+     "codes": [
+      "C1",
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        58.0,
+        126.3,
+        783.9199829101562,
+        252.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "At a particular time, the sound waves at the observer have an intensity of 4.7 × 10<sup>–3</sup> W m<sup>–2</sup>. The waves at the observer are incident at right angles on a circular detector of radius 2.8 cm. Calculate the power <i>P</i> of the waves incident on the detector.",
+     "text": "At a particular time, the sound waves at the observer have an intensity of 4.7 × 10–3 W m–2. The waves at the observer are incident at right angles on a circular detector of radius 2.8 cm. Calculate the power P of the waves incident on the detector."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "P =",
+     "unit": "W"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "total_marks": 4,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2023,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 2,
+ "variant": 1,
+ "paper_code": "9702/21",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A train travels at a constant high speed along a straight horizontal track towards an observer standing adjacent to the track, as shown in Fig. 5.1.",
+   "text": "A train travels at a constant high speed along a straight horizontal track towards an observer standing adjacent to the track, as shown in Fig. 5.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2023ON_21_q05_fig5-1",
+   "caption": "Fig. 5.1"
+  },
+  {
+   "type": "text",
+   "html": "The train sounds its horn continuously as it approaches the observer, from time <i>t</i> = 0 until it is well past the observer at time <i>t</i> = <i>t</i><sub>2</sub>. The train passes the observer at time <i>t</i> = <i>t</i><sub>1</sub>. The horn emits a sound wave of constant frequency <i>f</i><sub>S</sub>.",
+   "text": "The train sounds its horn continuously as it approaches the observer, from time t = 0 until it is well past the observer at time t = t2. The train passes the observer at time t = t1. The horn emits a sound wave of constant frequency fS."
+  }
+ ]
+}
