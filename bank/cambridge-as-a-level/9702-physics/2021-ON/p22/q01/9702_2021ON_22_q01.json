@@ -1,0 +1,393 @@
+{
+ "id": "9702_2021ON_22_q01",
+ "number": 1,
+ "segments": [],
+ "text": "",
+ "marks": 6,
+ "figures": [
+  {
+   "caption": "Table1.1",
+   "page": 4,
+   "bbox": [
+    162.0,
+    152.5,
+    433.5,
+    280.0
+   ],
+   "id": "9702_2021ON_22_q01a_table1-1",
+   "part": "(a)",
+   "alt": ""
+  },
+  {
+   "caption": "Table1.2",
+   "page": 4,
+   "bbox": [
+    192.5,
+    509.0,
+    402.5,
+    644.5
+   ],
+   "id": "9702_2021ON_22_q01c_table1-2",
+   "part": "(c)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      83.0,
+      570.0,
+      293.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 15.2,
+      "height_pt": 210.5
+     }
+    }
+   ],
+   "text": "1\n(a) A unit may be stated with a prefix that represents a power-of-ten multiple or submultiple.\nComplete Table 1.1 to show the name and symbol of each prefix and the corresponding\npower-of-ten multiple or submultiple.\npower-of-ten multiple\nprefix\nor submultiple\n103\nkilo (k)\ntera (T)\n10–12\n(   )\n[2]",
+   "marks": 2,
+   "path": "1(a)",
+   "mark_scheme": [
+    {
+     "label": "1(a)",
+     "text": "10\n12\npico (p)",
+     "codes": [
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        123.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> A unit may be stated with a prefix that represents a power-of-ten multiple or submultiple.",
+     "text": "A unit may be stated with a prefix that represents a power-of-ten multiple or submultiple."
+    },
+    {
+     "type": "text",
+     "html": "Complete Table 1.1 to show the name and symbol of each prefix and the corresponding power-of-ten multiple or submultiple.",
+     "text": "Complete Table 1.1 to show the name and symbol of each prefix and the corresponding power-of-ten multiple or submultiple."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2021ON_22_q01a_table1-1",
+     "caption": "Table1.1"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      296.4,
+      570.0,
+      345.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 10.4,
+      "height_pt": 49.1
+     }
+    }
+   ],
+   "text": "In the following list, underline all the units that are SIbase units.\nampere    coulomb    metre    newton\n[1]",
+   "marks": 1,
+   "path": "1(b)",
+   "mark_scheme": [
+    {
+     "label": "1(b)",
+     "text": "ampere and metre both underlined (and no other units underlined)",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        58.0,
+        125.4,
+        784.0,
+        147.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "In the following list, underline all the units that are SI base units.",
+     "text": "In the following list, underline all the units that are SI base units."
+    },
+    {
+     "type": "text",
+     "html": "ampere coulomb metre newton",
+     "text": "ampere coulomb metre newton"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      348.4,
+      570.0,
+      646.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 15.2,
+      "height_pt": 298.1
+     }
+    },
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      59.0,
+      570.0,
+      106.0
+     ],
+     "continued": true,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 47.0
+     }
+    }
+   ],
+   "text": "The potential difference V between the two ends of a uniform metal wire is given by\nV = 4ρLI\nπd 2\nwhere d is the diameter of the wire,\nIis the current in the wire,\nL is the length of the wire,\nand\nρ is the resistivity of the metal.\nFor a particular wire, the percentage uncertainties in the values of some of the above\nquantities are listed in Table1.2.\nquantity\npercentage uncertainty\n± 3.0%\nd\nI\n± 2.0%\n± 2.5%\nL\nV\n± 3.5%\nThe quantities listed in Table 1.2 have values that are used to calculate ρ as 4.1 × 10–7Ω m.\nFor this value of ρ, calculate:",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        109.0,
+        570.0,
+        249.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "percentage uncertainty =  ……% [2]",
+        "working_gap_pt": 101.4,
+        "height_pt": 140.0
+       }
+      }
+     ],
+     "text": "the percentage uncertainty\npercentage uncertainty =  ......................................................% [2]",
+     "marks": 2,
+     "path": "1(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "1(c)(i)",
+       "text": "percentage uncertainty = 3.5 + (3.0 × 2) + 2.5 + 2.0\n= 14%",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          149.9,
+          784.0,
+          197.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the percentage uncertainty",
+       "text": "the percentage uncertainty"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "percentage uncertainty =",
+       "unit": "%"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        252.0,
+        570.0,
+        392.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "absolute uncertainty =  …… Ω m [1]",
+        "working_gap_pt": 75.4,
+        "height_pt": 140.0
+       }
+      }
+     ],
+     "text": "the absolute uncertainty.\nabsolute uncertainty =  .................................................. Ω m [1]\n[Total: 6]",
+     "marks": 1,
+     "path": "1(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "1(c)(ii)",
+       "text": "absolute uncertainty = 4.1 × 10\n–7\n× 14 / 100\n= 6 × 10\n–8\nΩ m",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          199.7,
+          784.0,
+          248.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the absolute uncertainty.",
+       "text": "the absolute uncertainty."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "absolute uncertainty =",
+       "unit": "Ω m"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "1(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The potential difference <i>V</i> between the two ends of a uniform metal wire is given by",
+     "text": "The potential difference V between the two ends of a uniform metal wire is given by"
+    },
+    {
+     "type": "text",
+     "html": "<i>V</i> = \\(\\frac{4ρ\\text{LI}}{πd _{2}}\\)",
+     "text": "V = (4ρLI)/(πd 2)"
+    },
+    {
+     "type": "text",
+     "html": "where <i>d</i> is the diameter of the wire,",
+     "text": "where d is the diameter of the wire,"
+    },
+    {
+     "type": "text",
+     "html": "<i>I</i> is the current in the wire, <i>L</i> is the length of the wire,",
+     "text": "I is the current in the wire, L is the length of the wire,"
+    },
+    {
+     "type": "text",
+     "html": "and ρ is the resistivity of the metal. For a particular wire, the percentage uncertainties in the values of some of the above quantities are listed in Table 1.2.",
+     "text": "and ρ is the resistivity of the metal. For a particular wire, the percentage uncertainties in the values of some of the above quantities are listed in Table 1.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2021ON_22_q01c_table1-2",
+     "caption": "Table1.2"
+    },
+    {
+     "type": "text",
+     "html": "The quantities listed in Table 1.2 have values that are used to calculate ρ as 4.1 × 10<sup>–7</sup> Ω m. For this value of ρ, calculate:",
+     "text": "The quantities listed in Table 1.2 have values that are used to calculate ρ as 4.1 × 10–7 Ω m. For this value of ρ, calculate:"
+    }
+   ]
+  }
+ ],
+ "total_marks": 6,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2021,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 2,
+ "variant": 2,
+ "paper_code": "9702/22",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

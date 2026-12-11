@@ -1,0 +1,665 @@
+{
+ "id": "9702_2021ON_52_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    397.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 31.4,
+    "height_pt": 340.0
+   }
+  }
+ ],
+ "text": "2\nA Geiger–Müller (G–M) tube is a device that can detect beta-radiation. A student places paper\nbetween a radioactive source emitting beta-radiation and a G–M tube, as shown in Fig. 2.1.\nG–M tube\npaper\nradioactive source\nto rate-meter\nbench\nThe G–M tube is connected to a rate-meter which records the count rate R.\nThe thickness t of the paper is measured in two different places using a micrometer.\nThe student repeats the experiment for different thicknesses of paper.\nIt is suggested that R and t are related by the equation\nR = R0e−μt\nwhere R0 is the count rate without any paper and μ is a constant.",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 5,
+   "bbox": [
+    78.0,
+    99.5,
+    517.0,
+    237.5
+   ],
+   "id": "9702_2021ON_52_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Table 2.1",
+   "page": 6,
+   "bbox": [
+    46.5,
+    87.5,
+    549.0,
+    368.5
+   ],
+   "id": "9702_2021ON_52_q02b_table2-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2021ON_52_q02ciii_grid1",
+   "caption": null,
+   "page": 7,
+   "bbox": [
+    59.9,
+    61.0,
+    535.4,
+    730.2
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      398.3,
+      570.0,
+      616.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "gradient =  ……",
+      "working_gap_pt": 115.0,
+      "height_pt": 218.2
+     }
+    }
+   ],
+   "text": "A graph is plotted of ln R on the y-axis against t on the x-axis.\nDetermine expressions for the gradient and y-intercept.\ngradient =  ...............................................................\ny-intercept =  ...............................................................\n[1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "gradient = –μ\ny-intercept = ln R0",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        112.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A graph is plotted of ln <i>R</i> on the <i>y</i>-axis against <i>t</i> on the <i>x</i>-axis. Determine expressions for the gradient and <i>y</i>-intercept.",
+     "text": "A graph is plotted of ln R on the y-axis against t on the x-axis. Determine expressions for the gradient and y-intercept."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "gradient ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "y-intercept ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      421.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 34.3,
+      "height_pt": 364.0
+     }
+    }
+   ],
+   "text": "The two measurements of thickness are t1 and t2. Values of t1, t2 and R are given in Table 2.1.\nR / s−1\nln (R / s−1)\nt1 / mm\nt2 / mm\naverage t / mm\n0.19\n0.13\n47.7\n0.22\n0.28\n44.0\n0.39\n0.45\n38.2\n0.58\n0.54\n34.3\n0.64\n0.68\n31.7\n0.78\n0.74\n29.7\nCalculate and record values of average t / mm and ln (R / s−1) in Table 2.1.\nInclude the absolute uncertainties in average t.\n[2]",
+   "marks": 2,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "average t / mm\nln (R / s )\n–1\n3.865 or 3.8649\n0.16 ± 0.03\n3.784 or 3.7842\n0.25 ± 0.03\n0.42 ± 0.03\n3.643 or 3.6428\n3.535 or 3.5351\n0.56 ± 0.02\n3.456 or 3.4563\n0.66 ± 0.02\n3.391 or 3.3911\n0.76 ± 0.02\nValues of average t and ln R correct as shown above.\nAbsolute uncertainties in average t correct as shown above.",
+     "codes": [
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        114.5,
+        784.0,
+        350.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The two measurements of thickness are <i>t</i><sub>1</sub> and <i>t</i><sub>2</sub>. Values of <i>t</i><sub>1</sub>, <i>t</i><sub>2</sub> and <i>R</i> are given in Table 2.1.",
+     "text": "The two measurements of thickness are t1 and t2. Values of t1, t2 and R are given in Table 2.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2021ON_52_q02b_table2-1",
+     "caption": "Table 2.1"
+    },
+    {
+     "type": "text",
+     "html": "Calculate and record values of average <i>t</i> / mm and ln (<i>R</i> / s<sup>−1</sup>) in Table 2.1. Include the absolute uncertainties in average <i>t</i>.",
+     "text": "Calculate and record values of average t / mm and ln (R / s−1) in Table 2.1. Include the absolute uncertainties in average t."
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        423.8,
+        570.0,
+        460.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 3.2,
+        "height_pt": 36.2
+       }
+      }
+     ],
+     "text": "Plot a graph of ln (R / s−1) against average t / mm.\nInclude error bars for average t.\n[2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "Six points plotted correctly.\nMust be accurate to nearest half a small square. Diameter of points must be less than half a small square.\nError bars in average t plotted correctly.\nAll error bars must be plotted. Total length of bar must be accurate to less than half a small square and symmetrical.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          352.7,
+          784.0,
+          424.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of ln (<i>R</i> / s<sup>−1</sup>) against average <i>t</i> / mm.",
+       "text": "Plot a graph of ln (R / s−1) against average t / mm."
+      },
+      {
+       "type": "text",
+       "html": "Include error bars for average <i>t</i>.",
+       "text": "Include error bars for average t."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        462.8,
+        570.0,
+        499.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 36.2
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both\nlines should be clearly labelled.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "Line of best fit drawn.\nPoints must be balanced. Do not accept line from top point to bottom point.\nLine must pass between (0.22, 3.80) and (0.24, 3.80) and between (0.60, 3.50) and (0.62, 3.50).\nWorst acceptable line drawn (steepest or shallowest possible line that passes through all error bars).\nAll error bars must be plotted.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          76.5,
+          784.0,
+          161.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled.",
+       "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        501.8,
+        570.0,
+        724.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient =  …… [2]",
+        "working_gap_pt": 171.7,
+        "height_pt": 222.7
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        62.0,
+        570.0,
+        730.0
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 42.1,
+        "height_pt": 668.0
+       }
+      }
+     ],
+     "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your\nanswer.\ngradient =  ......................................................... [2]\n3.90\n3.85\n3.80\nIn(R/s–1)\n3.75\n3.70\n3.65\n3.60\n3.55\n3.50\n3.45\n3.40\n3.35\n0.1\n0.2\n0.3\n0.4\n0.5\n0.6\n0.7\n0.8\nt/mm",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iii)",
+       "text": "Negative gradient determined with clear substitution of data points into Δy / Δx.\nDistance between data points must be at least half the length of the drawn line.\nGradient of worst acceptable line determined.\nuncertainty = (gradient of line of best fit – gradient of worst acceptable line)\nor\nuncertainty = ½ (steepest worst line gradient – shallowest worst line gradient)",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          163.4,
+          784.0,
+          274.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "figure",
+       "id": "9702_2021ON_52_q02ciii_grid1",
+       "caption": null
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 42.1
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        57.0,
+        570.0,
+        238.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "y-intercept =  …… [2]",
+        "working_gap_pt": 130.3,
+        "height_pt": 181.5
+       }
+      }
+     ],
+     "text": "Determine the y-intercept of the line of best fit. Include the absolute uncertainty in your\nanswer.\ny-intercept =  ......................................................... [2]",
+     "marks": 2,
+     "path": "2(c)(iv)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iv)",
+       "text": "y-intercept determined by substitution of point on line into y = mx + c.\ny-intercept of worst acceptable line determined by substitution of point on line into y = mx + c.\nuncertainty = y-intercept of line of best fit – y-intercept of worst acceptable line\nor\nuncertainty = ½ (steepest worst line y-intercept – shallowest worst line y-intercept)\nDo not accept ECF from false origin method.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          276.4,
+          784.0,
+          399.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the <i>y</i>-intercept of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the y-intercept of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "y-intercept ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "2(c)"
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      241.4,
+      570.0,
+      485.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "μ =  ……",
+      "working_gap_pt": 154.0,
+      "height_pt": 244.1
+     }
+    }
+   ],
+   "text": "Using your answers to (a), (c)(iii) and (c)(iv), determine the values of μ and R0. Include the\nabsolute uncertainties in your values and include appropriate units.\nμ =  ...............................................................\nR0 =  ...............................................................\n[3]",
+   "marks": 3,
+   "path": "2(d)",
+   "mark_scheme": [
+    {
+     "label": "2(d)",
+     "text": "μ = – gradient value\nDo not accept negative values (from a negative gradient).\nR determined using y-intercept and μ and R both given with valid SI unit.\n0\n0\ny-intercept\nR = e\n0\nunit of μ: mm\n–1\nunit of R0: s\n–1\nabsolute uncertainty in μ = absolute uncertainty in gradient\nand\ny−intercept of WAL\nabsolute uncertainty in R0 = e\n−R\n0\nCorrect substitution of numbers must be seen.",
+     "codes": [
+      "1",
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        251.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Using your answers to <b>(a)</b>, <b>(c)(iii)</b> and <b>(c)(iv)</b>, determine the values of μ and <i>R</i><sub>0</sub>. Include the absolute uncertainties in your values and include appropriate units.",
+     "text": "Using your answers to (a), (c)(iii) and (c)(iv), determine the values of μ and R0. Include the absolute uncertainties in your values and include appropriate units."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "μ ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "R0 ="
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "e",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      488.4,
+      570.0,
+      689.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "t =  …… mm [1]",
+      "working_gap_pt": 111.2,
+      "height_pt": 201.1
+     }
+    }
+   ],
+   "text": "The experiment is repeated using a different thickness of paper.\nDetermine the value of t that would give a value of R of 20.0 s−1.\nt =  .................................................. mm [1]\n[Total: 15]",
+   "marks": 1,
+   "path": "2(e)",
+   "mark_scheme": [
+    {
+     "label": "2(e)",
+     "text": "Value of t determined to two or three significant figures from (d) or (c)(iii) and (c)(iv) with correct substitution and correct\npower of ten(s).\nDo not accept ECF for POT from (c)(iii), (c)(iv) or (d).\nlnR −lnR\nln20−lnR\n0\n0\nt =\n=\n−μ\n−μ\nor\nln20−y-intercept\n2.996−(c)(iv)\nt =\n=\ngradient\n(c)(iii)",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        254.0,
+        784.0,
+        386.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The experiment is repeated using a different thickness of paper. Determine the value of <i>t</i> that would give a value of <i>R</i> of 20.0 s<sup>−1</sup>.",
+     "text": "The experiment is repeated using a different thickness of paper. Determine the value of t that would give a value of R of 20.0 s−1."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "t =",
+     "unit": "mm"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  }
+ ],
+ "total_marks": 15,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2021,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 5,
+ "variant": 2,
+ "paper_code": "9702/52",
+ "paper_type": "planning_analysis_evaluation",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A Geiger–Müller (G–M) tube is a device that can detect beta-radiation. A student places paper between a radioactive source emitting beta-radiation and a G–M tube, as shown in Fig. 2.1.",
+   "text": "A Geiger–Müller (G–M) tube is a device that can detect beta-radiation. A student places paper between a radioactive source emitting beta-radiation and a G–M tube, as shown in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2021ON_52_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "The G–M tube is connected to a rate-meter which records the count rate <i>R</i>. The thickness <i>t</i> of the paper is measured in two different places using a micrometer. The student repeats the experiment for different thicknesses of paper. It is suggested that <i>R</i> and <i>t</i> are related by the equation",
+   "text": "The G–M tube is connected to a rate-meter which records the count rate R. The thickness t of the paper is measured in two different places using a micrometer. The student repeats the experiment for different thicknesses of paper. It is suggested that R and t are related by the equation"
+  },
+  {
+   "type": "text",
+   "html": "<i>R </i>= <i>R</i><sub>0</sub>e<sup>−</sup>",
+   "text": "R = R0e−"
+  },
+  {
+   "type": "text",
+   "html": "μ<i>t</i>",
+   "text": "μt"
+  },
+  {
+   "type": "text",
+   "html": "where <i>R</i><sub>0</sub> is the count rate without any paper and μ is a constant.",
+   "text": "where R0 is the count rate without any paper and μ is a constant."
+  }
+ ]
+}

@@ -1,0 +1,740 @@
+{
+ "id": "9702_2021ON_51_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    488.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 49.7,
+    "height_pt": 431.5
+   }
+  }
+ ],
+ "text": "2\nA student investigates the discharge of a capacitor in the circuit shown in Fig. 2.1.\nE\nC\nV\nR1\nR2\nP\nQ\nThe student closes the switch and charges the capacitor.\nThe switch is opened and a stop-watch is started. The capacitor discharges through the two\nresistors of resistance R1 and R2 connected between P and Q. At a fixed time t the potential\ndifference V across the capacitor is measured.\nThe experiment is repeated for different values of R1 and R2.\nIt is suggested that V, R1 and R2 are related by the equation\n⎛⎞\nV\nt\nln= –\n⎝⎠\nC(R1 + R2)\nE\nwhere E is the electromotive force (e.m.f.) of the battery and C is the capacitance of the capacitor.",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 5,
+   "bbox": [
+    225.0,
+    86.5,
+    370.5,
+    293.5
+   ],
+   "id": "9702_2021ON_51_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Table 2.1",
+   "page": 6,
+   "bbox": [
+    67.5,
+    113.5,
+    527.5,
+    414.0
+   ],
+   "id": "9702_2021ON_51_q02b_table2-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2021ON_51_q02ciii_grid1",
+   "caption": null,
+   "page": 7,
+   "bbox": [
+    64.5,
+    61.0,
+    530.8,
+    746.7
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      491.1,
+      570.0,
+      722.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "gradient =  ……",
+      "working_gap_pt": 128.0,
+      "height_pt": 231.4
+     }
+    }
+   ],
+   "text": "1\n(a) A graph is plotted of ln V on the y-axis against\non the x-axis.\nR1 + R2\nDetermine expressions for the gradient and y-intercept.\ngradient =  ...............................................................\ny-intercept =  ...............................................................\n[1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "t\ngradient = –\nC\ny-intercept = ln E",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        127.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A graph is plotted of ln <i>V</i> on the <i>y</i>-axis against \\(\\frac{1}{R_{1} + R_{2}}\\) on the <i>x</i>-axis. Determine expressions for the gradient and <i>y</i>-intercept.",
+     "text": "A graph is plotted of ln V on the y-axis against (1)/(R1 + R2) on the x-axis. Determine expressions for the gradient and y-intercept."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "gradient ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "y-intercept ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      478.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 26.2,
+      "height_pt": 421.5
+     }
+    }
+   ],
+   "text": "Values of R1, R2, V and ln V are given in Table 2.1.\nEach resistance value has a percentage uncertainty of ± 5%.\n1\nR1 / kΩ\nR2 / kΩ\n(R1 + R2) / kΩ\n/ 10−6Ω−1\nV / V\nln (V / V)\nR1 + R2\n22\n33\n1.28\n0.247\n22\n47\n1.98\n0.683\n22\n68\n2.87\n1.054\n33\n47\n2.39\n0.871\n33\n68\n3.28\n1.188\n47\n68\n3.55\n1.267\n1\n/ 10−6Ω−1 in Table 2.1.\nCalculate and record values of (R1 + R2) / kΩ and\nR1 + R2\n1\nInclude the absolute uncertainties in (R1 + R2) and\n.\n[2]\nR1 + R2",
+   "marks": 2,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "(R1 + R2) / kΩ\n1\n/ 10 Ω\n–6\nR +R\n1\n2\n55 (± 3)\n18 or 18.2 ± 0.9\n69 (± 3 or 4)\n14 or 14.5 ± 0.7\n90 (± 4 or 5)\n11 or 11.1 ± 0.6\n80 (± 4)\n13 or 12.5 ± 0.6\n101 (± 5)\n9.9 or 9.90 or 9.901 ± 0.5\n115 (± 6)\n8.7 or 8.70 or 8.696 ± 0.4\n1\nValues of (R1 + R2) and\ncorrect as shown above.\nR +R\n1\n2\n1\nAbsolute uncertainties in\nfrom ± 0.9 or ± 1 to ± 0.4 or ± 0.5.\nR +R\n1\n2",
+     "codes": [
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        58.0,
+        130.0,
+        784.0,
+        422.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Values of <i>R</i><sub>1</sub>, <i>R</i><sub>2</sub>, <i>V</i> and ln <i>V</i> are given in Table 2.1. Each resistance value has a percentage uncertainty of ± 5%.",
+     "text": "Values of R1, R2, V and ln V are given in Table 2.1. Each resistance value has a percentage uncertainty of ± 5%."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2021ON_51_q02b_table2-1",
+     "caption": "Table 2.1"
+    },
+    {
+     "type": "text",
+     "html": "Calculate and record values of (<i>R</i><sub>1</sub> + <i>R</i><sub>2</sub>) / kΩ and \\(\\frac{1}{R_{1} + R_{2}}\\) / 10<sup>−6</sup> Ω<sup>−1</sup> in Table 2.1.",
+     "text": "Calculate and record values of (R1 + R2) / kΩ and (1)/(R1 + R2) / 10−6 Ω−1 in Table 2.1."
+    },
+    {
+     "type": "text",
+     "html": "Include the absolute uncertainties in (<i>R</i><sub>1</sub> + <i>R</i><sub>2</sub>) and \\(\\frac{1}{R_{1} + R_{2}}\\).",
+     "text": "Include the absolute uncertainties in (R1 + R2) and (1)/(R1 + R2)."
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        486.6,
+        570.0,
+        539.1
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": -2.3,
+        "height_pt": 52.5
+       }
+      }
+     ],
+     "text": "1\n/ 10−6Ω−1.\n(c) (i) Plot a graph of ln (V / V) against\nR1 + R2\n1\nInclude error bars for\n.\n[2]\nR1 + R2",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "Six points plotted correctly.\nMust be accurate to half a small square. Diameter of points must be less than half a small square.\n1\nError bars in\nplotted correctly.\nR +R\n1\n2\nAll error bars must be plotted. Total length of bar must be accurate to less than half a small square and symmetrical.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          425.6,
+          784.0,
+          516.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of ln (<i>V</i> / V) against \\(\\frac{1}{R_{1} + R_{2}}\\) / 10<sup>−6</sup> Ω<sup>−1</sup>.",
+       "text": "Plot a graph of ln (V / V) against (1)/(R1 + R2) / 10−6 Ω−1."
+      },
+      {
+       "type": "text",
+       "html": "Include error bars for \\(\\frac{1}{R_{1} + R_{2}}\\).",
+       "text": "Include error bars for (1)/(R1 + R2)."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        539.1,
+        570.0,
+        575.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 35.9
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both\nlines should be clearly labelled.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "Line of best fit drawn.\nPoints must be balanced. Do not accept line from top point to bottom point.\nLine must pass between (10.2, 1.10) and (10.8, 1.10) and between (16.7, 0.40) and (17.2, 0.40).\nWorst acceptable line drawn (steepest or shallowest possible line that passes through all error bars).\nAll error bars must be plotted.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          76.5,
+          784.0,
+          161.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled.",
+       "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        578.1,
+        570.0,
+        772.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient =  …… [2]",
+        "working_gap_pt": 143.3,
+        "height_pt": 194.4
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        62.0,
+        570.0,
+        747.0
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 42.1,
+        "height_pt": 685.0
+       }
+      }
+     ],
+     "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your\nanswer.\ngradient =  ......................................................... [2]\n1.3\n1.2\n1.1\nIn(V/V)\n1.0\n0.9\n0.8\n0.7\n0.6\n0.5\n0.4\n0.3\n0.2\n6\n8\n10\n12\n14\n16\n18\n20\n1\n/10–6 Ω–1\nR1 + R2",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iii)",
+       "text": "Negative gradient determined with clear substitution of data points into Δy / Δx.\nDistance between data points must be at least half the length of the drawn line.\nGradient of worst acceptable line determined.\nuncertainty = (gradient of line of best fit – gradient of worst acceptable line)\nor\nuncertainty = ½ (steepest worst line gradient – shallowest worst line gradient)",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          163.4,
+          784.0,
+          274.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "figure",
+       "id": "9702_2021ON_51_q02ciii_grid1",
+       "caption": null
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 42.1
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        57.0,
+        570.0,
+        197.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "y-intercept =  …… [2]",
+        "working_gap_pt": 89.0,
+        "height_pt": 140.0
+       }
+      }
+     ],
+     "text": "Determine the y-intercept of the line of best fit. Include the absolute uncertainty in your\nanswer.\ny-intercept =  ......................................................... [2]",
+     "marks": 2,
+     "path": "2(c)(iv)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iv)",
+       "text": "y-intercept determined by substitution of point on line into y = mx + c.\ny-intercept of worst acceptable line determined by substitution of point on line into y = mx + c.\nuncertainty = y-intercept of line of best fit – y-intercept of worst acceptable line\nor\nuncertainty = ½ (steepest worst line y-intercept – shallowest worst line y-intercept)\nDo not accept ECF from false origin method.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          276.4,
+          784.0,
+          399.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the <i>y</i>-intercept of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the y-intercept of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "y-intercept ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "2(c)"
+  },
+  {
+   "label": "d",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        200.0,
+        570.0,
+        431.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 2,
+        "answer_line": "C =  ……",
+        "working_gap_pt": 115.0,
+        "height_pt": 231.0
+       }
+      }
+     ],
+     "text": "Using your answers to (a), (c)(iii) and (c)(iv), determine the values of C and E. Include\nappropriate units.\nData: t = (60 ± 1) s\nC =  ...............................................................\nE =  ...............................................................\n[2]",
+     "marks": 2,
+     "path": "2(d)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(d)(i)",
+       "text": "C determined using gradient and C and E both given to two or three significant figures.\nt\n60\nC = −\n= −\ngradient\n(c)(iii)\nE determined using y-intercept and C and E both given with correct SI unit.\ny-intercept\nE =e\nunit of C: F or CV\nor s Ω\n–1\n–1\nunit of E: V",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          401.2,
+          784.0,
+          522.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Using your answers to <b>(a)</b>, <b>(c)(iii)</b> and <b>(c)(iv)</b>, determine the values of <i>C</i> and <i>E</i>. Include",
+       "text": "Using your answers to (a), (c)(iii) and (c)(iv), determine the values of C and E. Include"
+      },
+      {
+       "type": "text",
+       "html": "appropriate units. Data: <i>t</i> = (60 ± 1) s",
+       "text": "appropriate units. Data: t = (60 ± 1) s"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "C ="
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "E ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        434.0,
+        570.0,
+        579.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "percentage uncertainty =  …… % [1]",
+        "working_gap_pt": 106.1,
+        "height_pt": 145.0
+       }
+      }
+     ],
+     "text": "Determine the percentage uncertainty in C.\npercentage uncertainty =  ..................................................... % [1]",
+     "marks": 1,
+     "path": "2(d)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(d)(ii)",
+       "text": "Percentage uncertainty determined with method shown.\n 1\nΔgradient\npercentage uncertainty =\n×100\n\n+\n\n60\ngradient\n\n\nClear substitution must be shown for maximum/minimum methods.",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          58.0,
+          76.5,
+          784.0,
+          145.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the percentage uncertainty in <i>C</i>.",
+       "text": "Determine the percentage uncertainty in C."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "percentage uncertainty =",
+       "unit": "%"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "2(d)"
+  },
+  {
+   "label": "e",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      581.7,
+      570.0,
+      755.8
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "(R1 + R2) =  …… Ω [1]",
+      "working_gap_pt": 98.7,
+      "height_pt": 174.0
+     }
+    }
+   ],
+   "text": "The experiment is repeated using the same capacitor. Determine the value of (R1 + R2) that\nwould give a value of V of 5.0 V at time t = 60 s.\n(R1 + R2) =  ..................................................... Ω [1]\n[Total: 15]",
+   "marks": 1,
+   "path": "2(e)",
+   "mark_scheme": [
+    {
+     "label": "2(e)",
+     "text": "(R1 + R2) determined to at least two significant figures from (d)(i) or (c)(iii) and (c)(iv) with correct substitution including\nsigns and correct power of ten(s).\nDo not accept ECF for POT from (c)(iii), (c)(iv) or (d).\nt\n1\n60\n1\n(R +R )= −\n= −\n×\n×\n1\n2\nV\nC\nC\nlnV −lnE\nln\nE\nor\ngradient\n(c)(iii)\n(R +R ) =\n=\n1\n2\nln5.0−y-intercept\n1.61−(c)(iv)",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        58.0,
+        147.3,
+        784.0,
+        292.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The experiment is repeated using the same capacitor. Determine the value of (<i>R</i><sub>1</sub> + <i>R</i><sub>2</sub>) that would give a value of <i>V</i> of 5.0 V at time <i>t</i> = 60 s.",
+     "text": "The experiment is repeated using the same capacitor. Determine the value of (R1 + R2) that would give a value of V of 5.0 V at time t = 60 s."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "(R1 + R2) =",
+     "unit": "Ω"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  }
+ ],
+ "total_marks": 15,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2021,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 5,
+ "variant": 1,
+ "paper_code": "9702/51",
+ "paper_type": "planning_analysis_evaluation",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student investigates the discharge of a capacitor in the circuit shown in Fig. 2.1.",
+   "text": "A student investigates the discharge of a capacitor in the circuit shown in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2021ON_51_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "The student closes the switch and charges the capacitor. The switch is opened and a stop-watch is started. The capacitor discharges through the two resistors of resistance <i>R</i><sub>1</sub> and <i>R</i><sub>2</sub> connected between P and Q. At a fixed time <i>t</i> the potential difference <i>V</i> across the capacitor is measured. The experiment is repeated for different values of <i>R</i><sub>1</sub> and <i>R</i><sub>2</sub>. It is suggested that <i>V</i>, <i>R</i><sub>1</sub> and <i>R</i><sub>2</sub> are related by the equation",
+   "text": "The student closes the switch and charges the capacitor. The switch is opened and a stop-watch is started. The capacitor discharges through the two resistors of resistance R1 and R2 connected between P and Q. At a fixed time t the potential difference V across the capacitor is measured. The experiment is repeated for different values of R1 and R2. It is suggested that V, R1 and R2 are related by the equation"
+  },
+  {
+   "type": "text",
+   "html": "⎛⎞ ln \\(\\frac{V}{E}\\) = – \\(\\frac{t}{C(R_{1} + R_{2})}\\) ⎝⎠",
+   "text": "⎛⎞ ln (V)/(E) = – (t)/(C(R1 + R2)) ⎝⎠"
+  },
+  {
+   "type": "text",
+   "html": "where <i>E</i> is the electromotive force (e.m.f.) of the battery and <i>C</i> is the capacitance of the capacitor.",
+   "text": "where E is the electromotive force (e.m.f.) of the battery and C is the capacitance of the capacitor."
+  }
+ ]
+}

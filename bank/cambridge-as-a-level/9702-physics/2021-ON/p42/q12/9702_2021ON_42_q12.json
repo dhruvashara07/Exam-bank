@@ -1,0 +1,379 @@
+{
+ "id": "9702_2021ON_42_q12",
+ "number": 12,
+ "segments": [],
+ "text": "",
+ "marks": 8,
+ "figures": [
+  {
+   "caption": "Fig. 12.1",
+   "page": 22,
+   "bbox": [
+    114.5,
+    309.5,
+    477.5,
+    602.5
+   ],
+   "id": "9702_2021ON_42_q12b_fig12-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 22,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      106.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 10.4,
+      "height_pt": 49.0
+     }
+    }
+   ],
+   "text": "Radioactive decay is both random and spontaneous.\nState what is meant by:",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 22,
+       "bbox": [
+        30.0,
+        109.0,
+        570.0,
+        184.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 11.0,
+        "height_pt": 75.0
+       }
+      }
+     ],
+     "text": "random\n...........................................................................................................................................\n..................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "12(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "12(a)(i)",
+       "text": "cannot predict when a particular nucleus will decay\nor\ncannot predict which nucleus will decay next",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 18,
+         "bbox": [
+          58.0,
+          76.5,
+          784.0,
+          124.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "<i>random</i>",
+       "text": "random"
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 22,
+       "bbox": [
+        30.0,
+        187.0,
+        570.0,
+        262.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 11.0,
+        "height_pt": 75.0
+       }
+      }
+     ],
+     "text": "spontaneous.\n...........................................................................................................................................\n..................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "12(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "12(a)(ii)",
+       "text": "(decay is) not affected by external (environmental) factors",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 18,
+         "bbox": [
+          58.0,
+          126.3,
+          784.0,
+          148.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "<i>spontaneous</i>.",
+       "text": "spontaneous."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "12(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Radioactive decay is both random and spontaneous.",
+     "text": "Radioactive decay is both random and spontaneous."
+    },
+    {
+     "type": "text",
+     "html": "State what is meant by:",
+     "text": "State what is meant by:"
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 22,
+     "bbox": [
+      30.0,
+      265.1,
+      570.0,
+      604.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 42.1,
+      "height_pt": 339.4
+     }
+    }
+   ],
+   "text": "A sample of radioactive material contains atoms of an unstable nuclide X. The activity of the\nsample due to the atoms of X is A. The variation with time t of ln A is shown in Fig. 12.1.\n36.6\nIn(A/Bq)\n36.2\n35.8\n35.4\n35.00\n5\n10\n15\n20\n25\nt/min",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 23,
+       "bbox": [
+        30.0,
+        57.0,
+        570.0,
+        267.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "half-life =  …… min [3]",
+        "working_gap_pt": 171.1,
+        "height_pt": 210.0
+       }
+      }
+     ],
+     "text": "Use Fig. 12.1 to determine the half-life, in minutes, of nuclide X.\nhalf-life =  .................................................. min [3]",
+     "marks": 3,
+     "path": "12(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "12(b)(i)",
+       "text": "A = A exp (–λt) and so ln A = ln A – λt\n0\n0\ngradient of line = (–)λ\nλ = (36.4 – 35.0) / (20 – 0)\n( = 0.07(0) min )\n–1\nhalf-life = ln 2 / λ\n= ln 2 / 0.070\n= 10 min\nor\nA = exp (–36.4) = 6.43 × 10\n15\n(Bq)\n0\nA / 2 = 3.21 × 10\n15\n(Bq), so ln (A / 2) = 35.7\n0\n0\nread off half-life = 10 min\nor\n(at one half-life,) ln A = 36.4 – ln 2\n= 35.7\nread off half-life = 10 min",
+       "codes": [
+        "C1",
+        "C1",
+        "A1",
+        "(C1)",
+        "(C1)",
+        "(A1)",
+        "(C1)",
+        "(C1)",
+        "(A1)"
+       ],
+       "segments": [
+        {
+         "page": 18,
+         "bbox": [
+          58.0,
+          150.8,
+          784.0,
+          523.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Use Fig. 12.1 to determine the half-life, in minutes, of nuclide X.",
+       "text": "Use Fig. 12.1 to determine the half-life, in minutes, of nuclide X."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "half-life =",
+       "unit": "min"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 23,
+       "bbox": [
+        30.0,
+        269.7,
+        570.0,
+        547.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "nucleon number =  …… [3]",
+        "working_gap_pt": 186.5,
+        "height_pt": 277.3
+       }
+      }
+     ],
+     "text": "At time t = 0, the mass of the atoms of X in the sample is 5.66 × 10–7 kg.\nDetermine the nucleon number of X.\nnucleon number =  ......................................................... [3]\n[Total: 8]",
+     "marks": 3,
+     "path": "12(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "12(b)(ii)",
+       "text": "A = λN\nN = mass / (nucleon number × u)\nor\nN = (mass / nucleon number) × NA\nexp(36.4) = (1.17 × 10\n–3\n× 5.66 × 10 ) / (nucleon number × 1.66 × 10\n–7\n–27\n)\nor\nexp(36.4) = (1.17 × 10\n–3\n× 5.66 × 10\n–4\n× 6.02 × 10 ) / nucleon number\n23\nnucleon number = 62",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 19,
+         "bbox": [
+          58.0,
+          76.5,
+          784.0,
+          227.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "At time <i>t</i> = 0, the mass of the atoms of X in the sample is 5.66 × 10<sup>–7</sup> kg. Determine the nucleon number of X.",
+       "text": "At time t = 0, the mass of the atoms of X in the sample is 5.66 × 10–7 kg. Determine the nucleon number of X."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "nucleon number ="
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "12(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A sample of radioactive material contains atoms of an unstable nuclide X. The activity of the sample due to the atoms of X is <i>A</i>. The variation with time <i>t</i> of ln <i>A</i> is shown in Fig. 12.1.",
+     "text": "A sample of radioactive material contains atoms of an unstable nuclide X. The activity of the sample due to the atoms of X is A. The variation with time t of ln A is shown in Fig. 12.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2021ON_42_q12b_fig12-1",
+     "caption": "Fig. 12.1"
+    }
+   ]
+  }
+ ],
+ "total_marks": 8,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2021,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

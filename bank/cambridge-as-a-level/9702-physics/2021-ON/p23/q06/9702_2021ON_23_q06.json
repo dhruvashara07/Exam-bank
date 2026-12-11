@@ -1,0 +1,433 @@
+{
+ "id": "9702_2021ON_23_q06",
+ "number": 6,
+ "segments": [],
+ "text": "",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 6.1",
+   "page": 14,
+   "bbox": [
+    202.5,
+    292.5,
+    392.5,
+    466.5
+   ],
+   "id": "9702_2021ON_23_q06b_fig6-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 6.2",
+   "page": 15,
+   "bbox": [
+    202.5,
+    96.5,
+    392.5,
+    293.5
+   ],
+   "id": "9702_2021ON_23_q06c_fig6-2",
+   "part": "(c)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      249.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 115.0,
+      "height_pt": 192.0
+     }
+    }
+   ],
+   "text": "A resistance wire of uniform cross-sectional area 3.3 × 10–7 m2 and length 2.0 m is made of\n6\nmetal of resistivity 5.0 × 10–7Ω m.\nShow that the resistance of the wire is 3.0 Ω.\n[2]",
+   "marks": 2,
+   "path": "6(a)",
+   "mark_scheme": [
+    {
+     "label": "6(a)",
+     "text": "R = ρL / A\n(R =) 5(.0) × 10\n–7\n× 2(.0) / 3.3 × 10\n–7\n= 3.0 Ω",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        124.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> A resistance wire of uniform cross-sectional area 3.3 × 10<sup>–7</sup> m<sup>2</sup> and length 2.0 m is made of",
+     "text": "A resistance wire of uniform cross-sectional area 3.3 × 10–7 m2 and length 2.0 m is made of"
+    },
+    {
+     "type": "text",
+     "html": "metal of resistivity 5.0 × 10<sup>–7</sup> Ω m. Show that the resistance of the wire is 3.0 Ω.",
+     "text": "metal of resistivity 5.0 × 10–7 Ω m. Show that the resistance of the wire is 3.0 Ω."
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 115.0
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      252.0,
+      570.0,
+      531.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 70.9,
+      "height_pt": 279.5
+     }
+    }
+   ],
+   "text": "The ends of the resistance wire in (a) are connected to the terminals X and Y in the circuit\nshown in Fig. 6.1.\n1.50V\nr\nX\nY\nuniform metal wire,\nresistance 3.0Ω\nThe cell has an electromotive force (e.m.f.) of 1.50 V and internal resistance r. The potential\ndifference between X and Y is 1.20 V.\nCalculate:",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        30.0,
+        536.3,
+        570.0,
+        637.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "current =  …… A [1]",
+        "working_gap_pt": 62.4,
+        "height_pt": 101.2
+       }
+      }
+     ],
+     "text": "the current in the circuit\ncurrent =  ...................................................... A [1]",
+     "marks": 1,
+     "path": "6(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(i)",
+       "text": "I = 1.2 / 3.0\n= 0.40 A",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          127.1,
+          784.0,
+          175.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the current in the circuit",
+       "text": "the current in the circuit"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "current =",
+       "unit": "A"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        30.0,
+        640.3,
+        570.0,
+        780.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "r =  …… Ω [2]",
+        "working_gap_pt": 101.4,
+        "height_pt": 140.2
+       }
+      }
+     ],
+     "text": "the internal resistance r.\nr =  ..................................................... Ω [2]",
+     "marks": 2,
+     "path": "6(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(ii)",
+       "text": "r = (1.50 – 1.20) / 0.40 or 1.50 / 0.40 – 3.0\n= 0.75 Ω",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          177.6,
+          784.0,
+          225.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the internal resistance <i>r</i>.",
+       "text": "the internal resistance r."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "r =",
+       "unit": "Ω"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "6(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The ends of the resistance wire in <b>(a)</b> are connected to the terminals X and Y in the circuit shown in Fig. 6.1.",
+     "text": "The ends of the resistance wire in (a) are connected to the terminals X and Y in the circuit shown in Fig. 6.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2021ON_23_q06b_fig6-1",
+     "caption": "Fig. 6.1"
+    },
+    {
+     "type": "text",
+     "html": "The cell has an electromotive force (e.m.f.) of 1.50 V and internal resistance <i>r</i>. The potential difference between X and Y is 1.20 V. Calculate:",
+     "text": "The cell has an electromotive force (e.m.f.) of 1.50 V and internal resistance r. The potential difference between X and Y is 1.20 V. Calculate:"
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 15,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      502.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "E =  …… V [2]",
+      "working_gap_pt": 128.0,
+      "height_pt": 445.5
+     }
+    }
+   ],
+   "text": "A galvanometer and a cell of e.m.f. E with negligible internal resistance are connected to the\ncircuit in (b), as shown in Fig. 6.2.\n1.50V\nr\nP\nX\nY\nE\nThe resistance wire between X and Y has a length of 2.0 m. The galvanometer has a reading\nof zero when the connection P is adjusted so that the length XP is 1.4 m.\nDetermine the e.m.f. E of the cell.\nE =  ...................................................... V [2]",
+   "marks": 2,
+   "path": "6(c)",
+   "mark_scheme": [
+    {
+     "label": "6(c)",
+     "text": "E / 1.20 = 1.4 / 2.0\nE = 0.84 V\nor\nR\n= (1.4 / 2.0) × 3.0 (= 2.1 Ω)\nXP\nE = 2.1 × 0.40\nE = 0.84 V",
+     "codes": [
+      "C1",
+      "A1",
+      "(C1)",
+      "(A1)"
+     ],
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        58.0,
+        227.3,
+        784.0,
+        374.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A galvanometer and a cell of e.m.f. <i>E</i> with negligible internal resistance are connected to the circuit in <b>(b)</b>, as shown in Fig. 6.2.",
+     "text": "A galvanometer and a cell of e.m.f. E with negligible internal resistance are connected to the circuit in (b), as shown in Fig. 6.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2021ON_23_q06c_fig6-2",
+     "caption": "Fig. 6.2"
+    },
+    {
+     "type": "text",
+     "html": "The resistance wire between X and Y has a length of 2.0 m. The galvanometer has a reading of zero when the connection P is adjusted so that the length XP is 1.4 m. Determine the e.m.f. <i>E</i> of the cell.",
+     "text": "The resistance wire between X and Y has a length of 2.0 m. The galvanometer has a reading of zero when the connection P is adjusted so that the length XP is 1.4 m. Determine the e.m.f. E of the cell."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "E =",
+     "unit": "V"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 15,
+     "bbox": [
+      30.0,
+      504.5,
+      570.0,
+      796.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 5,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 292.0
+     }
+    }
+   ],
+   "text": "The circuit in Fig. 6.2 is modified by replacing the original resistance wire with a second\nresistance wire. The second wire has the same length as the original wire and is made of the\nsame metal.\nThe second wire has a smaller cross-sectional area than the original wire.\nConnection P is adjusted on the second wire so that the galvanometer has a reading of zero.\nState and explain whether length XP for the second wire is shorter than, longer than or the\nsame as length XP for the original wire when the galvanometer reading is zero.\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [3]\n[Total:10]",
+   "marks": 3,
+   "path": "6(d)",
+   "mark_scheme": [
+    {
+     "label": "6(d)",
+     "text": "(second wire has) larger resistance/resistance increases\np.d. across XY is larger/increases (for second wire)\nor\np.d. across the (second) wire is larger/increases\n(so) length XP (for second wire) is shorter",
+     "codes": [
+      "M1",
+      "M1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        58.0,
+        376.5,
+        784.0,
+        473.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The circuit in Fig. 6.2 is modified by replacing the original resistance wire with a second resistance wire. The second wire has the same length as the original wire and is made of the same metal. The second wire has a smaller cross-sectional area than the original wire. Connection P is adjusted on the second wire so that the galvanometer has a reading of zero. State and explain whether length XP for the second wire is shorter than, longer than or the same as length XP for the original wire when the galvanometer reading is zero.",
+     "text": "The circuit in Fig. 6.2 is modified by replacing the original resistance wire with a second resistance wire. The second wire has the same length as the original wire and is made of the same metal. The second wire has a smaller cross-sectional area than the original wire. Connection P is adjusted on the second wire so that the galvanometer has a reading of zero. State and explain whether length XP for the second wire is shorter than, longer than or the same as length XP for the original wire when the galvanometer reading is zero."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 5
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2021,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 2,
+ "variant": 3,
+ "paper_code": "9702/23",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

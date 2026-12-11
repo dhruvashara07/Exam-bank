@@ -1,0 +1,514 @@
+{
+ "id": "9702_2021ON_42_q10",
+ "number": 10,
+ "segments": [
+  {
+   "page": 18,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    381.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 100.4,
+    "height_pt": 324.0
+   }
+  }
+ ],
+ "text": "Fig. 10.1 shows a simple laminated iron-cored transformer consisting of a primary coil of 25 000\nturns and a secondary coil of 625 turns.\nlaminated iron core\n25000\n625\nVIN\nVOUT\n640Ω\nturns\nturns\nThe output potential difference (p.d.) VOUT is applied to a load resistor of resistance 640 Ω.",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 10.1",
+   "page": 18,
+   "bbox": [
+    86.0,
+    101.0,
+    513.0,
+    352.0
+   ],
+   "id": "9702_2021ON_42_q10_fig10-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 10.2",
+   "page": 19,
+   "bbox": [
+    147.5,
+    220.0,
+    426.0,
+    494.5
+   ],
+   "id": "9702_2021ON_42_q10biii_fig10-2",
+   "part": "(b)(iii)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 18,
+       "bbox": [
+        30.0,
+        382.7,
+        570.0,
+        458.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 11.0,
+        "height_pt": 75.3
+       }
+      }
+     ],
+     "text": "State the function of the iron core.\n...........................................................................................................................................\n..................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "10(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "10(a)(i)",
+       "text": "to increase the magnetic flux linkage (between the coils)",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 16,
+         "bbox": [
+          58.0,
+          76.5,
+          784.0,
+          98.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State the function of the iron core.",
+       "text": "State the function of the iron core."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 18,
+       "bbox": [
+        30.0,
+        460.7,
+        570.0,
+        562.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 11.0,
+        "height_pt": 101.3
+       }
+      }
+     ],
+     "text": "Explain why the iron core is laminated.\n...........................................................................................................................................\n...........................................................................................................................................\n..................................................................................................................................... [2]",
+     "marks": 2,
+     "path": "10(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "10(a)(ii)",
+       "text": "to reduce energy losses\nby reducing induced currents",
+       "codes": [
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 16,
+         "bbox": [
+          58.0,
+          101.0,
+          784.0,
+          147.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Explain why the iron core is laminated.",
+       "text": "Explain why the iron core is laminated."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "10(a)"
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 18,
+     "bbox": [
+      30.0,
+      564.7,
+      570.0,
+      589.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 24.3
+     }
+    }
+   ],
+   "text": "The input p.d. VIN is a sinusoidal alternating voltage of peak value 12 kV and period 40 ms.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 18,
+       "bbox": [
+        30.0,
+        590.7,
+        570.0,
+        706.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "maximum VOUT =  …… V [1]",
+        "working_gap_pt": 73.0,
+        "height_pt": 115.3
+       }
+      }
+     ],
+     "text": "Calculate the maximum value of VOUT.\nmaximum VOUT =  ...................................................... V [1]",
+     "marks": 1,
+     "path": "10(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "10(b)(i)",
+       "text": "maximum V\n= 12 000 × (625 / 25 000)\nOUT\n= 300 V",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 16,
+         "bbox": [
+          58.0,
+          149.9,
+          784.0,
+          198.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the maximum value of <i>V</i><sub>OUT</sub>.",
+       "text": "Calculate the maximum value of VOUT."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "maximum VOUT =",
+       "unit": "V"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 19,
+       "bbox": [
+        30.0,
+        57.0,
+        570.0,
+        171.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "r.m.s. current =  …… A [1]",
+        "working_gap_pt": 75.4,
+        "height_pt": 114.0
+       }
+      }
+     ],
+     "text": "Calculate the root-mean-square (r.m.s.) current in the load resistor.\nr.m.s. current =  ...................................................... A [1]",
+     "marks": 1,
+     "path": "10(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "10(b)(ii)",
+       "text": "r.m.s. current = 300 / (640 × √2)\n= 0.33 A",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 16,
+         "bbox": [
+          58.0,
+          200.5,
+          784.0,
+          248.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the root-mean-square (r.m.s.) current in the load resistor.",
+       "text": "Calculate the root-mean-square (r.m.s.) current in the load resistor."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "r.m.s. current =",
+       "unit": "A"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 19,
+       "bbox": [
+        30.0,
+        174.0,
+        570.0,
+        509.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 42.8,
+        "height_pt": 335.5
+       }
+      }
+     ],
+     "text": "On Fig. 10.2, sketch the variation with time t of the power P dissipated in the load resistor\nfor time t = 0 to t = 40 ms. Assume that P = 0 when t = 0.\n200\nP/W\n100\n0\n0\n10\n20\n30\n40\nt/ms\n–100\n–200\n[3]",
+     "marks": 3,
+     "path": "10(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "10(b)(iii)",
+       "text": "sketch: sinusoidal shape in positive half of the graph, sitting with ‘minima’ resting on the time-axis (at P = 0)\neach ‘cycle’ shown repeating every 20 ms\nmaximum P shown as 140 W",
+       "codes": [
+        "B1",
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 16,
+         "bbox": [
+          58.0,
+          251.1,
+          784.0,
+          322.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "On Fig. 10.2, sketch the variation with time <i>t</i> of the power <i>P</i> dissipated in the load resistor for time <i>t</i> = 0 to <i>t</i> = 40 ms. Assume that <i>P</i> = 0 when <i>t</i> = 0.",
+       "text": "On Fig. 10.2, sketch the variation with time t of the power P dissipated in the load resistor for time t = 0 to t = 40 ms. Assume that P = 0 when t = 0."
+      },
+      {
+       "type": "figure",
+       "id": "9702_2021ON_42_q10biii_fig10-2",
+       "caption": "Fig. 10.2"
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 42.8
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "10(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The input p.d. <i>V</i><sub>IN</sub> is a sinusoidal alternating voltage of peak value 12 kV and period 40 ms.",
+     "text": "The input p.d. VIN is a sinusoidal alternating voltage of peak value 12 kV and period 40 ms."
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 19,
+     "bbox": [
+      30.0,
+      512.4,
+      570.0,
+      665.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 153.1
+     }
+    }
+   ],
+   "text": "Explain, with reference to Fig.10.2, why the mean power in the load resistor is 70 W.\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [2]\n[Total: 10]",
+   "marks": 2,
+   "path": "10(c)",
+   "mark_scheme": [
+    {
+     "label": "10(c)",
+     "text": "power curve is symmetrical about the midpoint (on the power axis)\nmean power is half the peak power",
+     "codes": [
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        58.0,
+        324.4,
+        784.0,
+        371.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Explain, with reference to Fig.10.2, why the mean power in the load resistor is 70 W.",
+     "text": "Explain, with reference to Fig.10.2, why the mean power in the load resistor is 70 W."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 4
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2021,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "Fig. 10.1 shows a simple laminated iron-cored transformer consisting of a primary coil of 25 000 turns and a secondary coil of 625 turns.",
+   "text": "Fig. 10.1 shows a simple laminated iron-cored transformer consisting of a primary coil of 25 000 turns and a secondary coil of 625 turns."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2021ON_42_q10_fig10-1",
+   "caption": "Fig. 10.1"
+  },
+  {
+   "type": "text",
+   "html": "The output potential difference (p.d.) <i>V</i><sub>OUT</sub> is applied to a load resistor of resistance 640 Ω.",
+   "text": "The output potential difference (p.d.) VOUT is applied to a load resistor of resistance 640 Ω."
+  }
+ ]
+}

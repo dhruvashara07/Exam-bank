@@ -1,0 +1,434 @@
+{
+ "id": "9702_2021ON_41_q05",
+ "number": 5,
+ "segments": [
+  {
+   "page": 13,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    210.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 29.9,
+    "height_pt": 153.5
+   }
+  }
+ ],
+ "text": "5\nAn analogue signal is to be transmitted to a receiver. Before transmission, the signal passes\nthrough an analogue-to-digital converter (ADC). After transmission it passes through a\ndigital-to-analogue converter (DAC) before finally reaching the receiver, as shown in Fig. 5.1.\ntransmission line\ninput\nreceiver\nADC\nDAC\nsignal",
+ "marks": 8,
+ "figures": [
+  {
+   "caption": "Fig. 5.1",
+   "page": 13,
+   "bbox": [
+    98.5,
+    113.0,
+    494.5,
+    208.5
+   ],
+   "id": "9702_2021ON_41_q05_fig5-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 5.2",
+   "page": 13,
+   "bbox": [
+    92.5,
+    385.5,
+    502.5,
+    683.0
+   ],
+   "id": "9702_2021ON_41_q05b_fig5-2",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 5.3",
+   "page": 14,
+   "bbox": [
+    94.5,
+    100.5,
+    504.0,
+    397.5
+   ],
+   "id": "9702_2021ON_41_q05bii_fig5-3",
+   "part": "(b)(ii)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 5.4",
+   "page": 15,
+   "bbox": [
+    93.0,
+    139.5,
+    503.0,
+    437.0
+   ],
+   "id": "9702_2021ON_41_q05c_fig5-4",
+   "part": "(c)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 13,
+     "bbox": [
+      30.0,
+      212.4,
+      570.0,
+      352.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 140.1
+     }
+    }
+   ],
+   "text": "State two advantages of converting the signal into digital form for transmission.\n1.  ...............................................................................................................................................\n...................................................................................................................................................\n2.  ...............................................................................................................................................\n...................................................................................................................................................\n[2]",
+   "marks": 2,
+   "path": "5(a)",
+   "mark_scheme": [
+    {
+     "label": "5(a)",
+     "text": "•\nnoise can be removed/signal can be regenerated\n•\nextra bits can be added for error-checking\n•\nsignal can be encrypted (for increased security)\n•\ndata compression/multiplexing is possible\nAny two points, 1 mark each",
+     "codes": [
+      "B2"
+     ],
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        58.0,
+        76.1,
+        784.0,
+        151.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "State <b>two</b> advantages of converting the signal into digital form for transmission.",
+     "text": "State two advantages of converting the signal into digital form for transmission."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "1."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "2."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 13,
+     "bbox": [
+      30.0,
+      355.5,
+      570.0,
+      734.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 42.1,
+      "height_pt": 379.0
+     }
+    }
+   ],
+   "text": "The variation with time of the potential difference (p.d.) of the input signal is shown in Fig. 5.2.\n8\np.d./mV\n6\n4\n2\n0\n0\n2\n4\n6\n8\n10\n12\ntime/ms\nThe ADC has a sampling frequency of 250 Hz and uses 4-bit sampling, with the least\nsignificant bit corresponding to 1 mV. The signal is first sampled at time 0, when the sampled\nbits are 0001.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        30.0,
+        739.6,
+        570.0,
+        789.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 10.4,
+        "height_pt": 49.4
+       }
+      }
+     ],
+     "text": "State the sampled bits at time 4 ms and time 8 ms.\n4 ms: .............................................        8 ms: .............................................\n[1]",
+     "marks": 1,
+     "path": "5(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(i)",
+       "text": "4 ms: 0101 and 8 ms: 0100",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          58.0,
+          154.1,
+          784.0,
+          176.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State the sampled bits at time 4 ms and time 8 ms.",
+       "text": "State the sampled bits at time 4 ms and time 8 ms."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "4 ms:"
+      },
+      {
+       "type": "answer",
+       "kind": "lines"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        30.0,
+        57.0,
+        570.0,
+        425.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 42.1,
+        "height_pt": 368.5
+       }
+      }
+     ],
+     "text": "Part of the signal received by the receiver, after the sampled signal has passed through\nthe DAC, is shown in Fig. 5.3.\n8\np.d./mV\n6\n4\n2\n0\n0\n2\n4\n6\n8\n10\n12\ntime/ms\nOn Fig. 5.3, complete the line to show the received signal for time 0 to time 12 ms.\n[2]",
+     "marks": 2,
+     "path": "5(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(ii)",
+       "text": "sketch: horizontal line continues to 8 ms, then new horizontal line from 8 ms to 12 ms\nlevel of line after 8 ms is 4 mV",
+       "codes": [
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          58.0,
+          178.5,
+          784.0,
+          225.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Part of the signal received by the receiver, after the sampled signal has passed through the DAC, is shown in Fig. 5.3.",
+       "text": "Part of the signal received by the receiver, after the sampled signal has passed through the DAC, is shown in Fig. 5.3."
+      },
+      {
+       "type": "figure",
+       "id": "9702_2021ON_41_q05bii_fig5-3",
+       "caption": "Fig. 5.3"
+      },
+      {
+       "type": "text",
+       "html": "On Fig. 5.3, complete the line to show the received signal for time 0 to time 12 ms.",
+       "text": "On Fig. 5.3, complete the line to show the received signal for time 0 to time 12 ms."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 42.1
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "5(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The variation with time of the potential difference (p.d.) of the input signal is shown in Fig. 5.2.",
+     "text": "The variation with time of the potential difference (p.d.) of the input signal is shown in Fig. 5.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2021ON_41_q05b_fig5-2",
+     "caption": "Fig. 5.2"
+    },
+    {
+     "type": "text",
+     "html": "The ADC has a sampling frequency of 250 Hz and uses 4-bit sampling, with the least significant bit corresponding to 1 mV. The signal is first sampled at time 0, when the sampled bits are 0001.",
+     "text": "The ADC has a sampling frequency of 250 Hz and uses 4-bit sampling, with the least significant bit corresponding to 1 mV. The signal is first sampled at time 0, when the sampled bits are 0001."
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 15,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      478.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 42.1,
+      "height_pt": 421.0
+     }
+    }
+   ],
+   "text": "The ADC in (b) is replaced with one that has a sampling frequency of 500 Hz and uses 3-bit\nsampling, with the least significant bit corresponding to 2 mV.\nOn Fig. 5.4, sketch the signal that is now received, after passing through the DAC, from\ntime 0 to time 12 ms.\n8\np.d./mV\n6\n4\n2\n0\n0\n2\n4\n6\n8\n10\n12\ntime/ms\n[3]\n[Total: 8]",
+   "marks": 3,
+   "path": "5(c)",
+   "mark_scheme": [
+    {
+     "label": "5(c)",
+     "text": "sketch: series of steps of width 2 ms\nstep heights at 0, 2, 4, 6, 4, 6 mV\n2 marks if all correct, 1 mark if only one incorrect",
+     "codes": [
+      "B1",
+      "B2"
+     ],
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        58.0,
+        227.4,
+        784.0,
+        286.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The ADC in <b>(b)</b> is replaced with one that has a sampling frequency of 500 Hz and uses 3-bit sampling, with the least significant bit corresponding to 2 mV. On Fig. 5.4, sketch the signal that is now received, after passing through the DAC, from time 0 to time 12 ms.",
+     "text": "The ADC in (b) is replaced with one that has a sampling frequency of 500 Hz and uses 3-bit sampling, with the least significant bit corresponding to 2 mV. On Fig. 5.4, sketch the signal that is now received, after passing through the DAC, from time 0 to time 12 ms."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2021ON_41_q05c_fig5-4",
+     "caption": "Fig. 5.4"
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 42.1
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "total_marks": 8,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2021,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 1,
+ "paper_code": "9702/41",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "An analogue signal is to be transmitted to a receiver. Before transmission, the signal passes through an analogue-to-digital converter (ADC). After transmission it passes through a digital-to-analogue converter (DAC) before finally reaching the receiver, as shown in Fig. 5.1.",
+   "text": "An analogue signal is to be transmitted to a receiver. Before transmission, the signal passes through an analogue-to-digital converter (ADC). After transmission it passes through a digital-to-analogue converter (DAC) before finally reaching the receiver, as shown in Fig. 5.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2021ON_41_q05_fig5-1",
+   "caption": "Fig. 5.1"
+  }
+ ]
+}

@@ -1,0 +1,447 @@
+{
+ "id": "9702_2021ON_43_q07",
+ "number": 7,
+ "segments": [],
+ "text": "",
+ "marks": 9,
+ "figures": [
+  {
+   "caption": "Fig. 7.1",
+   "page": 18,
+   "bbox": [
+    121.5,
+    231.5,
+    475.0,
+    468.5
+   ],
+   "id": "9702_2021ON_43_q07b_fig7-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 18,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      197.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 140.0
+     }
+    }
+   ],
+   "text": "7\n(a)  State two properties of an ideal operational amplifier (op-amp).\n1. . ..............................................................................................................................................\n...................................................................................................................................................\n2. . ..............................................................................................................................................\n...................................................................................................................................................\n[2]",
+   "marks": 2,
+   "path": "7(a)",
+   "mark_scheme": [
+    {
+     "label": "7(a)",
+     "text": "•\ninfinite (open-loop) gain\n•\ninfinite slew rate\n•\ninfinite input impedance\n•\nzero output impedance\n•\ninfinite bandwidth\nAny two points, 1 mark each",
+     "codes": [
+      "B2"
+     ],
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        165.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> State <b>two</b> properties of an ideal operational amplifier (op-amp).",
+     "text": "State two properties of an ideal operational amplifier (op-amp)."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "1. ."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "2. ."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 18,
+     "bbox": [
+      30.0,
+      200.0,
+      570.0,
+      522.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 1,
+      "answer_line": null,
+      "working_gap_pt": 24.0,
+      "height_pt": 322.5
+     }
+    }
+   ],
+   "text": "Fig. 7.1 shows a circuit that includes an ideal op-amp and two identical resistors R.\n+5V\nR\nV\nL\n–\n+\nY\nR\nX\n–5V\nState the names of components X and Y.\nX: ............................................               Y: ............................................\n[1]",
+   "marks": 1,
+   "path": "7(b)",
+   "mark_scheme": [
+    {
+     "label": "7(b)",
+     "text": "X: thermistor and Y: relay",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        58.0,
+        168.0,
+        784.0,
+        190.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Fig. 7.1 shows a circuit that includes an ideal op-amp and two identical resistors R.",
+     "text": "Fig. 7.1 shows a circuit that includes an ideal op-amp and two identical resistors R."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2021ON_43_q07b_fig7-1",
+     "caption": "Fig. 7.1"
+    },
+    {
+     "type": "text",
+     "html": "State the names of components X and Y.",
+     "text": "State the names of components X and Y."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "X:"
+    },
+    {
+     "type": "answer",
+     "kind": "lines"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 18,
+       "bbox": [
+        30.0,
+        525.4,
+        570.0,
+        652.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 4,
+        "answer_line": null,
+        "working_gap_pt": 11.0,
+        "height_pt": 127.1
+       }
+      }
+     ],
+     "text": "Explain why the op-amp in Fig. 7.1 has only two possible output states.\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n..................................................................................................................................... [2]",
+     "marks": 2,
+     "path": "7(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "7(c)(i)",
+       "text": "(any) difference in voltage at the inputs causes output to saturate (because gain is very large)\nsaturates positively if V > V and saturates negatively if V < V\n+\n–\n+\n–",
+       "codes": [
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          192.4,
+          784.0,
+          239.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Explain why the op-amp in Fig. 7.1 has only two possible output states.",
+       "text": "Explain why the op-amp in Fig. 7.1 has only two possible output states."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 4
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 18,
+       "bbox": [
+        30.0,
+        655.4,
+        570.0,
+        704.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 10.4,
+        "height_pt": 49.1
+       }
+      }
+     ],
+     "text": "State the name of the type of op-amp circuit in which the op-amp behaves as in (c)(i).\n..................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "7(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "7(c)(ii)",
+       "text": "comparator",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          241.3,
+          784.0,
+          263.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State the name of the type of op-amp circuit in which the op-amp behaves as in <b>(c)(i)</b>.",
+       "text": "State the name of the type of op-amp circuit in which the op-amp behaves as in (c)(i)."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 19,
+       "bbox": [
+        30.0,
+        57.0,
+        570.0,
+        158.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 11.0,
+        "height_pt": 101.0
+       }
+      }
+     ],
+     "text": "Describe the environmental condition under which the lamp L in Fig. 7.1 will light.\n...........................................................................................................................................\n...........................................................................................................................................\n..................................................................................................................................... [2]",
+     "marks": 2,
+     "path": "7(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "7(c)(iii)",
+       "text": "temperature\nabove a particular value",
+       "codes": [
+        "M1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          265.8,
+          784.0,
+          312.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Describe the environmental condition under which the lamp L in Fig. 7.1 will light.",
+       "text": "Describe the environmental condition under which the lamp L in Fig. 7.1 will light."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 19,
+       "bbox": [
+        30.0,
+        161.0,
+        570.0,
+        262.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 11.0,
+        "height_pt": 101.0
+       }
+      }
+     ],
+     "text": "Suggest the purpose of the variable resistor V in the circuit.\n...........................................................................................................................................\n..................................................................................................................................... [1]\n[Total: 9]",
+     "marks": 1,
+     "path": "7(c)(iv)",
+     "mark_scheme": [
+      {
+       "label": "7(c)(iv)",
+       "text": "to adjust the temperature (at which the lamp illuminates/extinguishes)",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          314.7,
+          784.0,
+          336.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Suggest the purpose of the variable resistor V in the circuit.",
+       "text": "Suggest the purpose of the variable resistor V in the circuit."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "7(c)"
+  }
+ ],
+ "total_marks": 9,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2021,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 3,
+ "paper_code": "9702/43",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}
