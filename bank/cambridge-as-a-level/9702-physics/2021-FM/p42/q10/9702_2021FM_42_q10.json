@@ -1,0 +1,438 @@
+{
+ "id": "9702_2021FM_42_q10",
+ "number": 10,
+ "segments": [
+  {
+   "page": 23,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    132.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 11.0,
+    "height_pt": 75.0
+   }
+  }
+ ],
+ "text": "The output potential difference (p.d.) of an alternating power supply is represented by\nV = 320 sin(100 πt)\nwhere V is the p.d. in volts and t is the time in seconds.",
+ "marks": 8,
+ "figures": [
+  {
+   "caption": "Fig. 10.1",
+   "page": 23,
+   "bbox": [
+    223.0,
+    348.5,
+    369.5,
+    495.0
+   ],
+   "id": "9702_2021FM_42_q10c_fig10-1",
+   "part": "(c)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 10.2",
+   "page": 24,
+   "bbox": [
+    152.5,
+    104.5,
+    436.5,
+    382.5
+   ],
+   "id": "9702_2021FM_42_q10cii_fig10-2",
+   "part": "(c)(ii)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 23,
+     "bbox": [
+      30.0,
+      135.0,
+      570.0,
+      212.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "r.m.s. p.d. =  …… V [1]",
+      "working_gap_pt": 38.8,
+      "height_pt": 77.5
+     }
+    }
+   ],
+   "text": "Determine the root-mean-square (r.m.s.) p.d. of the power supply.\nr.m.s. p.d. =  ...................................................... V [1]",
+   "marks": 1,
+   "path": "10(a)",
+   "mark_scheme": [
+    {
+     "label": "10(a)",
+     "text": "230 V",
+     "codes": [
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        58.0,
+        228.5,
+        784.0,
+        250.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Determine the root-mean-square (r.m.s.) p.d. of the power supply.",
+     "text": "Determine the root-mean-square (r.m.s.) p.d. of the power supply."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "r.m.s. p.d. =",
+     "unit": "V"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 23,
+     "bbox": [
+      30.0,
+      215.4,
+      570.0,
+      316.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "T =  …… s [2]",
+      "working_gap_pt": 62.4,
+      "height_pt": 101.1
+     }
+    }
+   ],
+   "text": "Determine the period T of the output.\nT =  ...................................................... s [2]",
+   "marks": 2,
+   "path": "10(b)",
+   "mark_scheme": [
+    {
+     "label": "10(b)",
+     "text": "ω = 100π\n2π\n2π\nT =\n=\n100π\nω\n=0.020 s",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        58.0,
+        252.9,
+        784.0,
+        342.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Determine the period <i>T</i> of the output.",
+     "text": "Determine the period T of the output."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "T =",
+     "unit": "s"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 23,
+     "bbox": [
+      30.0,
+      319.4,
+      570.0,
+      497.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 62.1,
+      "height_pt": 177.6
+     }
+    }
+   ],
+   "text": "The power supply is connected to resistor R and a diode in the circuit shown in Fig. 10.1.\nR\nV",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 23,
+       "bbox": [
+        30.0,
+        500.0,
+        570.0,
+        549.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 10.4,
+        "height_pt": 49.0
+       }
+      }
+     ],
+     "text": "State the name of the type of rectification produced by the diode in Fig. 10.1.\n..................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "10(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "10(c)(i)",
+       "text": "half-wave (rectification)",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 17,
+         "bbox": [
+          58.0,
+          344.7,
+          784.0,
+          367.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State the name of the type of rectification produced by the diode in Fig. 10.1.",
+       "text": "State the name of the type of rectification produced by the diode in Fig. 10.1."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 24,
+       "bbox": [
+        30.0,
+        57.0,
+        570.0,
+        397.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 19.4,
+        "height_pt": 340.5
+       }
+      }
+     ],
+     "text": "On Fig. 10.2 sketch the variation with time t of the p.d. VR across R from time t = 0 to\ntime t = 40 ms.\n400\n300\nV/V\n200\n100\n0\n0\n10\n20\n30\n40\nt/ms\n–100\n–200\n–300\n–400\n[3]",
+     "marks": 3,
+     "path": "10(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "10(c)(ii)",
+       "text": "sinusoidal half waves in positive V only or negative V only, peak at 320 V\nline at zero for second half of cycle\ntwo time periods shown, each of 0.020 s",
+       "codes": [
+        "B1",
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 17,
+         "bbox": [
+          58.0,
+          369.2,
+          784.0,
+          440.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "On Fig. 10.2 sketch the variation with time <i>t</i> of the p.d. <i>V</i><sub>R</sub> across R from time <i>t</i> = 0 to time <i>t</i> = 40 ms.",
+       "text": "On Fig. 10.2 sketch the variation with time t of the p.d. VR across R from time t = 0 to time t = 40 ms."
+      },
+      {
+       "type": "figure",
+       "id": "9702_2021FM_42_q10cii_fig10-2",
+       "caption": "Fig. 10.2"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 24,
+       "bbox": [
+        30.0,
+        400.2,
+        570.0,
+        475.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 11.0,
+        "height_pt": 75.3
+       }
+      }
+     ],
+     "text": "On Fig. 10.1, draw the symbol for a component that may be connected to produce\nsmoothing of VR.\n[1]\n[Total: 8]",
+     "marks": 1,
+     "path": "10(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "10(c)(iii)",
+       "text": "capacitor added in parallel with resistor",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 17,
+         "bbox": [
+          58.0,
+          442.5,
+          784.0,
+          464.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "On Fig. 10.1, draw the symbol for a component that may be connected to produce smoothing of <i>V</i><sub>R</sub>.",
+       "text": "On Fig. 10.1, draw the symbol for a component that may be connected to produce smoothing of VR."
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "10(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The power supply is connected to resistor R and a diode in the circuit shown in Fig. 10.1.",
+     "text": "The power supply is connected to resistor R and a diode in the circuit shown in Fig. 10.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2021FM_42_q10c_fig10-1",
+     "caption": "Fig. 10.1"
+    }
+   ]
+  }
+ ],
+ "total_marks": 8,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2021,
+ "session": "FM",
+ "season": "February-March",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "The output potential difference (p.d.) of an alternating power supply is represented by",
+   "text": "The output potential difference (p.d.) of an alternating power supply is represented by"
+  },
+  {
+   "type": "text",
+   "html": "<i>V</i> = 320 sin(100 π<i>t</i>)",
+   "text": "V = 320 sin(100 πt)"
+  },
+  {
+   "type": "text",
+   "html": "where <i>V</i> is the p.d. in volts and <i>t</i> is the time in seconds.",
+   "text": "where V is the p.d. in volts and t is the time in seconds."
+  }
+ ]
+}

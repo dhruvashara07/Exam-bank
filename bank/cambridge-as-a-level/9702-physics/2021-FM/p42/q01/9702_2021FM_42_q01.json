@@ -1,0 +1,435 @@
+{
+ "id": "9702_2021FM_42_q01",
+ "number": 1,
+ "segments": [],
+ "text": "",
+ "marks": 12,
+ "figures": [
+  {
+   "caption": "Fig. 1.1",
+   "page": 4,
+   "bbox": [
+    82.0,
+    274.5,
+    509.5,
+    719.0
+   ],
+   "id": "9702_2021FM_42_q01b_fig1-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      83.0,
+      570.0,
+      184.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 101.0
+     }
+    }
+   ],
+   "text": "1\n(a) State Newton’s law of gravitation.\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [2]",
+   "marks": 2,
+   "path": "1(a)",
+   "mark_scheme": [
+    {
+     "label": "1(a)",
+     "text": "(gravitational) force is (directly) proportional to product of masses\nforce (between point masses) is inversely proportional to the square of their separation",
+     "codes": [
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        123.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> State Newton’s law of gravitation.",
+     "text": "State Newton’s law of gravitation."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      187.0,
+      570.0,
+      721.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 29.0,
+      "height_pt": 534.0
+     }
+    },
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      60.5,
+      570.0,
+      301.0
+     ],
+     "continued": true,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "M =  …… kg [3]",
+      "working_gap_pt": 115.0,
+      "height_pt": 240.5
+     }
+    }
+   ],
+   "text": "Planets have been observed orbiting a star in another solar system. Measurements are made\nof the orbital radius r and the time period T of each of these planets.\nThe variation with R3 of T2 is shown in Fig. 1.1.\n2.6\n2.4\n2.2\nT2/year2\n2.0\n1.8\n1.6\n1.4\n1.2\n1.0\n0.8\n0.6\n0.4\n0.2\n0\n0\n0.1\n0.2\n0.3\n0.4\n0.5\n0.6\n0.7\n0.8\n0.9\n1.0\n1.1\n1.2\nR3/1034m3\nThe relationship between T and R is given by\nT2 = 4π2R3\nGM\nwhere G is the gravitational constant and M is the mass of the star.\nDetermine the mass M.\nM =  .................................................... kg [3]",
+   "marks": 3,
+   "path": "1(b)",
+   "mark_scheme": [
+    {
+     "label": "1(b)",
+     "text": "correct read offs from the graph with correct power of ten for R\n3\n2\n34\n4×π ×1.2 ×10\nM =\n2\n−11\n×2.4×(365×24×3600)\n6.67×10\n30\n= 3.0 ×10 kg",
+     "codes": [
+      "C1",
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        125.4,
+        784.0,
+        223.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Planets have been observed orbiting a star in another solar system. Measurements are made of the orbital radius <i>r</i> and the time period <i>T</i> of each of these planets. The variation with <i>R</i><sup>3</sup> of <i>T</i><sup>2</sup> is shown in Fig. 1.1.",
+     "text": "Planets have been observed orbiting a star in another solar system. Measurements are made of the orbital radius r and the time period T of each of these planets. The variation with R3 of T2 is shown in Fig. 1.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2021FM_42_q01b_fig1-1",
+     "caption": "Fig. 1.1"
+    },
+    {
+     "type": "text",
+     "html": "The relationship between <i>T</i> and <i>R</i> is given by",
+     "text": "The relationship between T and R is given by"
+    },
+    {
+     "type": "text",
+     "html": "<i>T</i><sup>2</sup> = \\(\\frac{4π^{2}R^{3}}{\\text{GM}}\\)",
+     "text": "T2 = (4π2R3)/(GM)"
+    },
+    {
+     "type": "text",
+     "html": "where <i>G</i> is the gravitational constant and <i>M</i> is the mass of the star. Determine the mass <i>M</i>.",
+     "text": "where G is the gravitational constant and M is the mass of the star. Determine the mass M."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "M =",
+     "unit": "kg"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      304.0,
+      570.0,
+      327.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 23.0
+     }
+    }
+   ],
+   "text": "A rock of mass m is also in orbit around the star in (b). The radius of the orbit is r.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        330.0,
+        570.0,
+        457.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 4,
+        "answer_line": null,
+        "working_gap_pt": 11.0,
+        "height_pt": 127.0
+       }
+      }
+     ],
+     "text": "Explain why the gravitational potential energy of the rock is negative.\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n..................................................................................................................................... [3]",
+     "marks": 3,
+     "path": "1(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "1(c)(i)",
+       "text": "potential energy is zero at infinity\n(gravitational) forces are attractive\nwork must be done on the rock to move it to infinity",
+       "codes": [
+        "B1",
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          228.6,
+          784.0,
+          299.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Explain why the gravitational potential energy of the rock is negative.",
+       "text": "Explain why the gravitational potential energy of the rock is negative."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 4
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        460.0,
+        570.0,
+        587.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 53.4,
+        "height_pt": 127.0
+       }
+      }
+     ],
+     "text": "Show that the kinetic energy Ek of the rock is given by\nEk = GMm\n2r.\n[2]",
+     "marks": 2,
+     "path": "1(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "1(c)(ii)",
+       "text": "2\nGMm\nmv\nGM\nGM\n2\nv =\n=\nO R\nv =\nO R\n2\nr\nr\nr\nr\nGMm\nuse of ½ mv (e.g. multiplication by ½ m) leading to\n2\n2r",
+       "codes": [
+        "M1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          301.9,
+          784.0,
+          384.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Show that the kinetic energy <i>E</i><sub>k</sub> of the rock is given by",
+       "text": "Show that the kinetic energy Ek of the rock is given by"
+      },
+      {
+       "type": "text",
+       "html": "<i>E</i><sub>k</sub> = \\(\\frac{\\text{GMm}}{2r}\\) .",
+       "text": "Ek = (GMm)/(2r) ."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 53.4
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        590.0,
+        570.0,
+        717.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 62.4,
+        "height_pt": 127.0
+       }
+      }
+     ],
+     "text": "Use the expression in (c)(ii) to derive an expression for the total energy of the rock.\n[2]\n[Total: 12]",
+     "marks": 2,
+     "path": "1(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "1(c)(iii)",
+       "text": "−GM\n−GMm\nEp = φ m and φ =\nor E =\np\nr\nr\nTotal energy = Ek + Ep\nGMm\n−GMm\n−GMm\nTotal energy =\n=\n+\n2r\nr\n2r",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          386.6,
+          784.0,
+          491.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Use the expression in <b>(c)(ii)</b> to derive an expression for the total energy of the rock.",
+       "text": "Use the expression in (c)(ii) to derive an expression for the total energy of the rock."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 62.4
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "1(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A rock of mass <i>m</i> is also in orbit around the star in <b>(b)</b>. The radius of the orbit is <i>r</i>.",
+     "text": "A rock of mass m is also in orbit around the star in (b). The radius of the orbit is r."
+    }
+   ]
+  }
+ ],
+ "total_marks": 12,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2021,
+ "session": "FM",
+ "season": "February-March",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

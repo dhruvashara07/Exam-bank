@@ -1,0 +1,524 @@
+{
+ "id": "9702_2021FM_42_q07",
+ "number": 7,
+ "segments": [],
+ "text": "",
+ "marks": 9,
+ "figures": [
+  {
+   "caption": "Fig. 7.1",
+   "page": 16,
+   "bbox": [
+    128.5,
+    93.5,
+    463.5,
+    319.0
+   ],
+   "id": "9702_2021FM_42_q07a_fig7-1",
+   "part": "(a)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 7.2",
+   "page": 17,
+   "bbox": [
+    149.0,
+    98.5,
+    445.5,
+    319.5
+   ],
+   "id": "9702_2021FM_42_q07aiii_fig7-2",
+   "part": "(a)(iii)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 7.3",
+   "page": 17,
+   "bbox": [
+    98.5,
+    573.5,
+    502.5,
+    754.5
+   ],
+   "id": "9702_2021FM_42_q07bii_fig7-3",
+   "part": "(b)(ii)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      321.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 67.4,
+      "height_pt": 264.0
+     }
+    }
+   ],
+   "text": "7\n(a) Fig. 7.1 shows the circuit diagram containing an operational amplifier (op-amp).\n3.6kΩ\n+ 3.0V\n–\n+\n– 3.0V\nVOUT\nVIN\n0.72kΩ",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        30.0,
+        324.1,
+        570.0,
+        373.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 10.4,
+        "height_pt": 48.9
+       }
+      }
+     ],
+     "text": "State the name of this type of amplifier.\n..................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "7(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "7(a)(i)",
+       "text": "non-inverting (amplifier)",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 15,
+         "bbox": [
+          58.0,
+          76.5,
+          784.0,
+          98.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State the name of this type of amplifier.",
+       "text": "State the name of this type of amplifier."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        30.0,
+        376.1,
+        570.0,
+        555.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 140.4,
+        "height_pt": 178.9
+       }
+      }
+     ],
+     "text": "Show that the gain of the amplifier is 6.0.\n[1]",
+     "marks": 1,
+     "path": "7(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "7(a)(ii)",
+       "text": "R\nf\ngain=\n+1\nR\n3.6\ngain=\n+1=6.0\n0.72",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 15,
+         "bbox": [
+          58.0,
+          101.0,
+          784.0,
+          181.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Show that the gain of the amplifier is 6.0.",
+       "text": "Show that the gain of the amplifier is 6.0."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 140.4
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        57.0,
+        570.0,
+        361.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 13.7,
+        "height_pt": 304.5
+       }
+      }
+     ],
+     "text": "At time t = 0 the input potential VIN is zero. VIN then gradually increases with time t as\nshown in Fig. 7.2.\n6\n5\npotential\n/V\n4\n3\n2\n1\n0\nT\nt\nOn Fig. 7.2 sketch a line to show the variation with time t of the output potential\nVOUT from time t = 0 to time t = T.\n[2]",
+     "marks": 2,
+     "path": "7(a)(iii)",
+     "mark_scheme": [
+      {
+       "label": "7(a)(iii)",
+       "text": "straight line from (0,0) to (T / 2, 3)\nline from origin to 3.0 V then horizontal line at 3.0 V to T",
+       "codes": [
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 15,
+         "bbox": [
+          58.0,
+          183.9,
+          784.0,
+          230.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "At time <i>t</i> = 0 the input potential <i>V</i><sub>IN</sub> is zero. <i>V</i><sub>IN</sub> then gradually increases with time <i>t</i> as shown in Fig. 7.2.",
+       "text": "At time t = 0 the input potential VIN is zero. VIN then gradually increases with time t as shown in Fig. 7.2."
+      },
+      {
+       "type": "figure",
+       "id": "9702_2021FM_42_q07aiii_fig7-2",
+       "caption": "Fig. 7.2"
+      },
+      {
+       "type": "text",
+       "html": "On Fig. 7.2 sketch a line to show the variation with time <i>t</i> of the output potential <i>V</i><sub>OUT</sub> from time <i>t</i> = 0 to time <i>t</i> = <i>T</i>.",
+       "text": "On Fig. 7.2 sketch a line to show the variation with time t of the output potential VOUT from time t = 0 to time t = T."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        363.1,
+        570.0,
+        451.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 11.0,
+        "height_pt": 88.4
+       }
+      }
+     ],
+     "text": "State how the circuit of Fig. 7.1 may be changed so that the gain of the amplifier is\ndependent on light intensity.\n...........................................................................................................................................\n..................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "7(a)(iv)",
+     "mark_scheme": [
+      {
+       "label": "7(a)(iv)",
+       "text": "ldr / light dependent resistor replaces one of the two resistors",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 15,
+         "bbox": [
+          58.0,
+          232.8,
+          784.0,
+          255.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State how the circuit of Fig. 7.1 may be changed so that the gain of the amplifier is dependent on light intensity.",
+       "text": "State how the circuit of Fig. 7.1 may be changed so that the gain of the amplifier is dependent on light intensity."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "7(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> Fig. 7.1 shows the circuit diagram containing an operational amplifier (op-amp).",
+     "text": "Fig. 7.1 shows the circuit diagram containing an operational amplifier (op-amp)."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2021FM_42_q07a_fig7-1",
+     "caption": "Fig. 7.1"
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 17,
+     "bbox": [
+      30.0,
+      454.2,
+      570.0,
+      477.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 23.3
+     }
+    }
+   ],
+   "text": "An op-amp is to be used to switch on a high-voltage heater.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        480.2,
+        570.0,
+        529.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 10.4,
+        "height_pt": 49.3
+       }
+      }
+     ],
+     "text": "State the name of the component used as the output device of the op-amp.\n..................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "7(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(i)",
+       "text": "relay coil",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 15,
+         "bbox": [
+          58.0,
+          257.2,
+          784.0,
+          279.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State the name of the component used as the output device of the op-amp.",
+       "text": "State the name of the component used as the output device of the op-amp."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        532.2,
+        570.0,
+        795.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 62.4,
+        "height_pt": 263.3
+       }
+      }
+     ],
+     "text": "Complete Fig. 7.3 using the device named in (i) and a diode so that the heater may be\nswitched on when the output of the op-amp is positive.\n+\n–\n+\n–\nconnections to\nhigh-voltage heater\n[3]\n[Total: 9]",
+     "marks": 3,
+     "path": "7(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(ii)",
+       "text": "relay coil between op-amp and earth\ndiode with correct polarity (pointing away from output) connected between output and device and no other connections\nor diode with correct polarity (pointing towards earth) between device and earth and no other connections\nswitch connected to high voltage circuit",
+       "codes": [
+        "B1",
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 15,
+         "bbox": [
+          58.0,
+          281.7,
+          784.0,
+          365.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Complete Fig. 7.3 using the device named in <b>(i)</b> and a diode so that the heater may be switched on when the output of the op-amp is positive.",
+       "text": "Complete Fig. 7.3 using the device named in (i) and a diode so that the heater may be switched on when the output of the op-amp is positive."
+      },
+      {
+       "type": "figure",
+       "id": "9702_2021FM_42_q07bii_fig7-3",
+       "caption": "Fig. 7.3"
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 62.4
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "7(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "An op-amp is to be used to switch on a high-voltage heater.",
+     "text": "An op-amp is to be used to switch on a high-voltage heater."
+    }
+   ]
+  }
+ ],
+ "total_marks": 9,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2021,
+ "session": "FM",
+ "season": "February-March",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

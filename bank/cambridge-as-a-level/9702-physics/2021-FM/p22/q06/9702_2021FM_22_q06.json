@@ -1,0 +1,477 @@
+{
+ "id": "9702_2021FM_22_q06",
+ "number": 6,
+ "segments": [],
+ "text": "",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 6.1",
+   "page": 16,
+   "bbox": [
+    200.0,
+    175.5,
+    395.5,
+    349.5
+   ],
+   "id": "9702_2021FM_22_q06b_fig6-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 6.2",
+   "page": 16,
+   "bbox": [
+    181.5,
+    396.5,
+    413.0,
+    687.5
+   ],
+   "id": "9702_2021FM_22_q06b_fig6-2",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 6.3 (not to scale)",
+   "page": 18,
+   "bbox": [
+    172.5,
+    99.5,
+    422.0,
+    224.5
+   ],
+   "id": "9702_2021FM_22_q06biv_fig6-3",
+   "part": "(b)(iv)",
+   "alt": ""
+  },
+  {
+   "caption": "Table 6.1",
+   "page": 18,
+   "bbox": [
+    103.0,
+    273.0,
+    492.0,
+    394.5
+   ],
+   "id": "9702_2021FM_22_q06biv_table6-1",
+   "part": "(b)(iv)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      132.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 75.0
+     }
+    }
+   ],
+   "text": "6\n(a) State Kirchhoff’s first law.\n...................................................................................................................................................\n............................................................................................................................................. [1]",
+   "marks": 1,
+   "path": "6(a)",
+   "mark_scheme": [
+    {
+     "label": "6(a)",
+     "text": "sum of current(s) into junction = sum of current(s) out of junction\nor\n(algebraic) sum of current(s) at a junction is zero",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        124.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> State Kirchhoff’s first law.",
+     "text": "State Kirchhoff’s first law."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      135.0,
+      570.0,
+      689.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 64.4,
+      "height_pt": 554.5
+     }
+    }
+   ],
+   "text": "A battery of electromotive force (e.m.f.) 12.0 V and internal resistance r is connected to a\nfilament lamp and a resistor, as shown in Fig. 6.1.\n12.0V\nr\n3.6A\n2.1A\nThe current in the battery is 3.6 A and the current in the resistor is 2.1 A. The I-V characteristic\nfor the lamp is shown in Fig. 6.2.\n2.0\n1.5\nI/A\n1.0\n0.5\n0\n0\n2.0\n4.0\n6.0\nV/V",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        57.0,
+        570.0,
+        236.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "resistance =  …… Ω [3]",
+        "working_gap_pt": 140.4,
+        "height_pt": 179.0
+       }
+      }
+     ],
+     "text": "Determine the resistance of the lamp in Fig. 6.1.\nresistance =  ..................................................... Ω [3]",
+     "marks": 3,
+     "path": "6(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(i)",
+       "text": "I = 3.6 – 2.1\n= 1.5\nV = 4.4\nR = 4.4 / 1.5\n= 2.9 Ω",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          126.3,
+          784.0,
+          224.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the resistance of the lamp in Fig. 6.1.",
+       "text": "Determine the resistance of the lamp in Fig. 6.1."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "resistance =",
+       "unit": "Ω"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        239.0,
+        570.0,
+        392.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "r =  …… Ω [2]",
+        "working_gap_pt": 114.4,
+        "height_pt": 153.0
+       }
+      }
+     ],
+     "text": "Determine the internal resistance r of the battery.\nr =  ..................................................... Ω [2]",
+     "marks": 2,
+     "path": "6(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(ii)",
+       "text": "12.0 = 4.4 + 3.6r or 12.0 = 3.6 (1.2 + r )\nr = 2.1 Ω",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          226.5,
+          784.0,
+          274.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the internal resistance <i>r</i> of the battery.",
+       "text": "Determine the internal resistance r of the battery."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "r =",
+       "unit": "Ω"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        395.0,
+        570.0,
+        613.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "time =  …… s [2]",
+        "working_gap_pt": 140.4,
+        "height_pt": 218.0
+       }
+      }
+     ],
+     "text": "The initial energy stored in the battery is 470 kJ. Assume that the e.m.f. and the current\nin the battery do not change with time.\nCalculate the time taken for the energy stored in the battery to become 240 kJ.\ntime =  ...................................................... s [2]",
+     "marks": 2,
+     "path": "6(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(iii)",
+       "text": "t = (470 × 10 – 240 × 10 ) / (12 × 3.6)\n3\n3\n= 5300 s",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          276.3,
+          784.0,
+          323.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The initial energy stored in the battery is 470 kJ. Assume that the e.m.f. and the current in the battery do not change with time. Calculate the time taken for the energy stored in the battery to become 240 kJ.",
+       "text": "The initial energy stored in the battery is 470 kJ. Assume that the e.m.f. and the current in the battery do not change with time. Calculate the time taken for the energy stored in the battery to become 240 kJ."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "time =",
+       "unit": "s"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 18,
+       "bbox": [
+        30.0,
+        57.0,
+        570.0,
+        710.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "ratio =  …… [2]",
+        "working_gap_pt": 232.0,
+        "height_pt": 653.5
+       }
+      }
+     ],
+     "text": "The filament wire of the lamp is connected in series with the adjacent copper connecting\nwire of the circuit, as illustrated in Fig. 6.3.\nfilament wire\ncopper wire\nSome data for the filament wire and the adjacent copper connecting wire are given in\nTable 6.1.\nfilament wire\ncopper wire\ncross-sectional area\nA\n360 A\nnumber density of free electrons\nn\n2.5 n\nCalculate the ratio\naverage drift speed of free electrons in filament wire\n.\naverage drift speed of free electrons in copper wire\nratio =  ......................................................... [2]\n[Total: 10]",
+     "marks": 2,
+     "path": "6(b)(iv)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(iv)",
+       "text": "I = Anvq\nratio = (360A / A) × (2.5n / n) or 360 × 2.5\n= 900",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          326.0,
+          784.0,
+          399.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The filament wire of the lamp is connected in series with the adjacent copper connecting wire of the circuit, as illustrated in Fig. 6.3.",
+       "text": "The filament wire of the lamp is connected in series with the adjacent copper connecting wire of the circuit, as illustrated in Fig. 6.3."
+      },
+      {
+       "type": "figure",
+       "id": "9702_2021FM_22_q06biv_fig6-3",
+       "caption": "Fig. 6.3 (not to scale)"
+      },
+      {
+       "type": "text",
+       "html": "Some data for the filament wire and the adjacent copper connecting wire are given in Table 6.1.",
+       "text": "Some data for the filament wire and the adjacent copper connecting wire are given in Table 6.1."
+      },
+      {
+       "type": "figure",
+       "id": "9702_2021FM_22_q06biv_table6-1",
+       "caption": "Table 6.1"
+      },
+      {
+       "type": "text",
+       "html": "average drift speed of free electrons in filament wire",
+       "text": "average drift speed of free electrons in filament wire"
+      },
+      {
+       "type": "text",
+       "html": ".",
+       "text": "."
+      },
+      {
+       "type": "text",
+       "html": "average drift speed of free electrons in copper wire",
+       "text": "average drift speed of free electrons in copper wire"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "ratio ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "6(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A battery of electromotive force (e.m.f.) 12.0 V and internal resistance <i>r</i> is connected to a filament lamp and a resistor, as shown in Fig. 6.1.",
+     "text": "A battery of electromotive force (e.m.f.) 12.0 V and internal resistance r is connected to a filament lamp and a resistor, as shown in Fig. 6.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2021FM_22_q06b_fig6-1",
+     "caption": "Fig. 6.1"
+    },
+    {
+     "type": "text",
+     "html": "The current in the battery is 3.6 A and the current in the resistor is 2.1 A. The <i>I</i>-<i>V</i> characteristic for the lamp is shown in Fig. 6.2.",
+     "text": "The current in the battery is 3.6 A and the current in the resistor is 2.1 A. The I-V characteristic for the lamp is shown in Fig. 6.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2021FM_22_q06b_fig6-2",
+     "caption": "Fig. 6.2"
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2021,
+ "session": "FM",
+ "season": "February-March",
+ "paper": 2,
+ "variant": 2,
+ "paper_code": "9702/22",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}
