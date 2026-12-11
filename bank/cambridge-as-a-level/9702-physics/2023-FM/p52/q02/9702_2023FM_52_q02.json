@@ -1,0 +1,654 @@
+{
+ "id": "9702_2023FM_52_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    588.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 63.6,
+    "height_pt": 531.5
+   }
+  }
+ ],
+ "text": "2\nA student investigates standing waves in water. A sound source is placed at the bottom of a\ncylinder containing water. A microphone, attached to a rod, is placed above the sound source, as\nshown in Fig. 2.1.\nrod\nto oscilloscope\nto signal generator\nwater\nmicrophone\nsound source\nbench\nThe sound source is connected to a signal generator. The microphone is connected to an\noscilloscope.\nThe signal generator is set to a frequency f. The microphone is moved up away from the sound\nsource until the maximum amplitude is observed on the oscilloscope screen. The distance d1\nbetween the microphone and sound source is measured.\nThe microphone is moved up a further 2.0 cm. The microphone is then moved down until the\nmaximum amplitude is observed on the oscilloscope screen. A second value d2 is measured. The\naverage value of d is calculated.\nThe experiment is repeated for different values of f.\nIt is suggested that f and d are related by the equation\nv\nf = 4 (d + k)\nwhere v is the speed of sound in water and k is a constant.",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 5,
+   "bbox": [
+    165.0,
+    114.0,
+    429.0,
+    339.5
+   ],
+   "id": "9702_2023FM_52_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Table 2.1",
+   "page": 6,
+   "bbox": [
+    67.5,
+    87.5,
+    527.5,
+    405.0
+   ],
+   "id": "9702_2023FM_52_q02b_table2-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2023FM_52_q02ciii_grid1",
+   "caption": null,
+   "page": 7,
+   "bbox": [
+    60.0,
+    64.8,
+    523.8,
+    744.1
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      591.4,
+      570.0,
+      783.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "gradient =  ……",
+      "working_gap_pt": 89.0,
+      "height_pt": 192.1
+     }
+    }
+   ],
+   "text": "A graph is plotted of d on the y-axis against 1\nf on the x-axis.\nDetermine expressions for the gradient and the y-intercept.\ngradient =  ...............................................................\ny-intercept =  ...............................................................\n[1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "v\ngradient =\n4\ny-intercept = −k",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        58.0,
+        155.1,
+        783.9199829101562,
+        207.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A graph is plotted of <i>d</i> on the <i>y</i>-axis against \\(\\frac{1}{f}\\) on the <i>x</i>-axis. Determine expressions for the gradient and the <i>y</i>-intercept.",
+     "text": "A graph is plotted of d on the y-axis against (1)/(f) on the x-axis. Determine expressions for the gradient and the y-intercept."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "gradient ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "y-intercept ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      409.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 19.0,
+      "height_pt": 352.5
+     }
+    }
+   ],
+   "text": "Values of f, d1 and d2 are given in Table 2.1.\n1\nf / 103 Hz\nf / 10–3 Hz–1\nd1 / cm\nd2 / cm\nd / cm\n1.5\n24.9\n24.5\n2.1\n17.2\n17.6\n2.8\n12.4\n13.0\n4.1\n8.1\n8.7\n5.2\n6.2\n7.0\n7.6\n5.0\n4.2\nCalculate and record values of 1\nf / 10–3 Hz–1 and d / cm in Table 2.1.\nInclude the absolute uncertainties in d.\n[2]",
+   "marks": 2,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "–1\n1/f / 10\n–3\nHz\nd / cm\n0.67 or 0.667\n24.7 ± 0.2\n0.48 or 0.476\n17.4 ± 0.2\n12.7 ± 0.3\n0.36 or 0.357\n0.24 or 0.244\n8.4 ± 0.3\n0.19 or 0.192\n6.6 ± 0.4\n4.6 ± 0.4\n0.13 or 0.132\nFirst mark: values of 1 / f and d correct as shown.\nSecond mark: uncertainties in d correct as shown.",
+     "codes": [
+      "2"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        58.0,
+        208.5,
+        783.9199829101562,
+        432.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Values of <i>f</i>, <i>d</i><sub>1</sub> and <i>d</i><sub>2</sub> are given in Table 2.1.",
+     "text": "Values of f, d1 and d2 are given in Table 2.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2023FM_52_q02b_table2-1",
+     "caption": "Table 2.1"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        412.4,
+        570.0,
+        461.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 3.8,
+        "height_pt": 49.1
+       }
+      }
+     ],
+     "text": "Plot a graph of d / cm against  1\nf / 10–3 Hz–1.\nInclude error bars for d.\n[2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "Six points from (b) plotted correctly.\nMust be within half a small square. Diameter of points must be less than half a small square.\nError bars in d / cm plotted correctly.\nAll error bars to be plotted. Total length of bar must be accurate to less than half a small square and symmetrical.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          435.0,
+          783.9199829101562,
+          507.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of <i>d</i> / cm against \\(\\frac{1}{f}\\) / 10<sup>–3</sup> Hz<sup>–1</sup>.",
+       "text": "Plot a graph of d / cm against (1)/(f) / 10–3 Hz–1."
+      },
+      {
+       "type": "text",
+       "html": "Include error bars for <i>d</i>.",
+       "text": "Include error bars for d."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        464.4,
+        570.0,
+        500.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 36.1
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label\nboth lines.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "Straight line of best fit drawn.\nDo not accept line from top plot to bottom plot.\nPoints must be balanced.\nLine must pass between (0.170, 6.0) and (0.185, 6.0) and between (0.590, 22.0) and (0.610, 22.0)\nWorst acceptable line drawn.\nSteepest or shallowest possible line that passes through all the error bars.\nAll error bars must be plotted.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          76.5,
+          783.9199829101562,
+          186.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label both lines.",
+       "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Label both lines."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        503.4,
+        570.0,
+        682.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient =  …… [2]",
+        "working_gap_pt": 128.0,
+        "height_pt": 179.1
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        66.0,
+        570.0,
+        743.5
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 42.1,
+        "height_pt": 677.5
+       }
+      }
+     ],
+     "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your\nanswer.\ngradient =  ......................................................... [2]\n26.0\n24.0\nd/cm\n22.0\n20.0\n18.0\n16.0\n14.0\n12.0\n10.0\n8.0\n6.0\n4.0\n0\n0.1\n0.2\n0.3\n0.4\n0.5\n0.6\n0.7\n1\n/10–3Hz–1\nf",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iii)",
+       "text": "Gradient determined with clear substitution of data points into Δy / Δx; distance between data points must be greater than\nhalf the length of the drawn line.\nGradient determined of worst acceptable line uncertainty = (gradient of line of best fit – gradient of worst acceptable line)\nor\nuncertainty = ½ (steepest worst line gradient – shallowest worst line gradient)",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          188.7,
+          783.9199829101562,
+          274.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "figure",
+       "id": "9702_2023FM_52_q02ciii_grid1",
+       "caption": null
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 42.1
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        57.0,
+        570.0,
+        184.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "y-intercept = …… [2]",
+        "working_gap_pt": 76.0,
+        "height_pt": 127.0
+       }
+      }
+     ],
+     "text": "Determine the y-intercept of the line of best fit. Include the absolute uncertainty in your\nanswer.\ny-intercept = .......................................................... [2]",
+     "marks": 2,
+     "path": "2(c)(iv)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iv)",
+       "text": "y-intercept determined by substitution of correct point with consistent power of ten in m and x into y = mx + c.\nExpect y-intercept to be negative.\ny-intercept of worst acceptable line determined by substitution into y = mx + c.\nuncertainty = y-intercept of line of best fit – y-intercept of worst acceptable line, or\nuncertainty = ½ (steepest worst line y-intercept – shallowest worst line y-intercept)",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          276.3,
+          783.9199829101562,
+          373.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the <i>y</i>-intercept of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the y-intercept of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "y-intercept ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "2(c)"
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      187.0,
+      570.0,
+      457.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "v =  ……",
+      "working_gap_pt": 180.0,
+      "height_pt": 270.0
+     }
+    }
+   ],
+   "text": "Using your answers to (a), (c)(iii) and (c)(iv), determine the values of v and k. Include\nappropriate units and include the absolute uncertainties in your answers.\nv =  ...............................................................\nk =  ...............................................................\n[3]",
+   "marks": 3,
+   "path": "2(d)",
+   "mark_scheme": [
+    {
+     "label": "2(d)",
+     "text": "v determined using gradient and v and k given to 2 or 3 sf.\nv =4×gradient =4×(c)(iii)\nk determined using y-intercept and units for v and k\nk = −y-intercept = −(c)(iv)\nUnits:\nv: m s , cms\n–1\n–1\nk: m, cm\nAbsolute uncertainties in v and k.\nΔ gradient\nΔv:\n×v with correct substitution or Δv: 4 × uncertainty in gradient\ngradient\nand\nΔk: uncertainty in y-intercept",
+     "codes": [
+      "1",
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        58.0,
+        76.5,
+        783.9199829101562,
+        284.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Using your answers to <b>(a)</b>, <b>(c)(iii)</b> and <b>(c)(iv)</b>, determine the values of <i>v</i> and <i>k</i>. Include appropriate units and include the absolute uncertainties in your answers.",
+     "text": "Using your answers to (a), (c)(iii) and (c)(iv), determine the values of v and k. Include appropriate units and include the absolute uncertainties in your answers."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "v ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "k ="
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "e",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      460.0,
+      570.0,
+      626.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "f =  …… Hz [1]",
+      "working_gap_pt": 101.4,
+      "height_pt": 166.0
+     }
+    }
+   ],
+   "text": "The experiment is repeated. Determine the frequency f that gives a value of d of 30.0 cm.\nf =  .................................................... Hz [1]\n[Total: 15]",
+   "marks": 1,
+   "path": "2(e)",
+   "mark_scheme": [
+    {
+     "label": "2(e)",
+     "text": "f determined to a minimum of 2 significant figures from (c)(iii) and (c)(iv) OR (d) with correct substitution and correct\npowers of ten used for all quantities.\nv\nf =\n4×(d +k)\nor\ngradient\nf =\nd −(y-intercept)",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        58.0,
+        286.5,
+        783.9199829101562,
+        397.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The experiment is repeated. Determine the frequency <i>f</i> that gives a value of <i>d</i> of 30.0 cm.",
+     "text": "The experiment is repeated. Determine the frequency f that gives a value of d of 30.0 cm."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "f =",
+     "unit": "Hz"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  }
+ ],
+ "total_marks": 15,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2023,
+ "session": "FM",
+ "season": "February-March",
+ "paper": 5,
+ "variant": 2,
+ "paper_code": "9702/52",
+ "paper_type": "planning_analysis_evaluation",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student investigates standing waves in water. A sound source is placed at the bottom of a cylinder containing water. A microphone, attached to a rod, is placed above the sound source, as shown in Fig. 2.1.",
+   "text": "A student investigates standing waves in water. A sound source is placed at the bottom of a cylinder containing water. A microphone, attached to a rod, is placed above the sound source, as shown in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2023FM_52_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "The sound source is connected to a signal generator. The microphone is connected to an oscilloscope. The signal generator is set to a frequency <i>f</i>. The microphone is moved up away from the sound source until the maximum amplitude is observed on the oscilloscope screen. The distance <i>d</i><sub>1</sub> between the microphone and sound source is measured. The microphone is moved up a further 2.0 cm. The microphone is then moved down until the maximum amplitude is observed on the oscilloscope screen. A second value <i>d</i><sub>2</sub> is measured. The average value of <i>d</i> is calculated. The experiment is repeated for different values of <i>f</i>. It is suggested that <i>f</i> and <i>d</i> are related by the equation",
+   "text": "The sound source is connected to a signal generator. The microphone is connected to an oscilloscope. The signal generator is set to a frequency f. The microphone is moved up away from the sound source until the maximum amplitude is observed on the oscilloscope screen. The distance d1 between the microphone and sound source is measured. The microphone is moved up a further 2.0 cm. The microphone is then moved down until the maximum amplitude is observed on the oscilloscope screen. A second value d2 is measured. The average value of d is calculated. The experiment is repeated for different values of f. It is suggested that f and d are related by the equation"
+  },
+  {
+   "type": "text",
+   "html": "frac{v}{f}\\) = 4 (<i>d</i> + <i>k</i>)",
+   "text": "/(f) = 4 (d + k)"
+  },
+  {
+   "type": "text",
+   "html": "where <i>v</i> is the speed of sound in water and <i>k</i> is a constant.",
+   "text": "where v is the speed of sound in water and k is a constant."
+  }
+ ]
+}

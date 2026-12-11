@@ -1,0 +1,353 @@
+{
+ "id": "9702_2023FM_42_q05",
+ "number": 5,
+ "segments": [
+  {
+   "page": 18,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    628.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 66.7,
+    "height_pt": 571.5
+   }
+  }
+ ],
+ "text": "5\nA capacitor, a battery of electromotive force (e.m.f.) 12 V, a resistor R and a two-way switch are\nconnected in the circuit shown in Fig. 5.1.\nR\nT\nS\n12V\nThe switch is initially in position S. When the capacitor is fully charged, the switch is moved to\nposition T so that the capacitor discharges. At time t after the switch is moved the charge on the\ncapacitor is Q.\nThe variation with t of ln (Q / μC) is shown in Fig. 5.2.\n3\nln(Q/μC)\n2\n1\n0\n0\n1\n2\n3\n4\n5\nt/s",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 5.1",
+   "page": 18,
+   "bbox": [
+    224.0,
+    97.5,
+    372.0,
+    306.0
+   ],
+   "id": "9702_2023FM_42_q05_fig5-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 5.2",
+   "page": 18,
+   "bbox": [
+    108.5,
+    392.0,
+    487.5,
+    626.5
+   ],
+   "id": "9702_2023FM_42_q05_fig5-2",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 18,
+     "bbox": [
+      30.0,
+      631.4,
+      570.0,
+      758.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 88.4,
+      "height_pt": 127.1
+     }
+    }
+   ],
+   "text": "Show that the capacitance of the capacitor is 1.5 μF.\n[3]",
+   "marks": 3,
+   "path": "5(a)",
+   "mark_scheme": [
+    {
+     "label": "5(a)",
+     "text": "from graph ln Q = 2.9\n(so Q = 18.2 μC)\nC = Q / V\n= 18.2 / 12 = 1.5 μF",
+     "codes": [
+      "B1",
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        58.0,
+        76.5,
+        783.9199829101562,
+        174.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Show that the capacitance of the capacitor is 1.5 μF.",
+     "text": "Show that the capacitance of the capacitor is 1.5 μF."
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 88.4
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 19,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      223.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "resistance =  …… Ω [3]",
+      "working_gap_pt": 127.4,
+      "height_pt": 166.0
+     }
+    }
+   ],
+   "text": "Determine the resistance of R.\nresistance =  ..................................................... Ω [3]",
+   "marks": 3,
+   "path": "5(b)",
+   "mark_scheme": [
+    {
+     "label": "5(b)",
+     "text": "gradient = –0.25\ngradient = –1 / RC\nR = 1 / (0.25 × 1.5 × 10 )\n–6\n= 2.7 × 10 Ω\n6\n−t\nQ\n−t\n= e\nor\nCR\nor ln Q – ln Q0 =\nQ\nCR\n0\n−5.2\n(\n)\n4.95\n−6\n1.5 ×10 R\ne.g.\n= e\nor 1.6 – 2.9 = 5.2 / (1.5 × 10 R)\n–6\n18.2\nR = 2.7 × 10 Ω\n6",
+     "codes": [
+      "C1",
+      "C1",
+      "A1",
+      "(C1)",
+      "(C1)",
+      "(A1)"
+     ],
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        58.0,
+        176.9,
+        783.9199829101562,
+        390.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Determine the resistance of R.",
+     "text": "Determine the resistance of R."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "resistance =",
+     "unit": "Ω"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 19,
+     "bbox": [
+      30.0,
+      226.0,
+      570.0,
+      366.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "energy =  …… J [2]",
+      "working_gap_pt": 101.4,
+      "height_pt": 140.0
+     }
+    }
+   ],
+   "text": "Calculate the energy stored in the capacitor at time t = 0.\nenergy =  ...................................................... J [2]",
+   "marks": 2,
+   "path": "5(c)",
+   "mark_scheme": [
+    {
+     "label": "5(c)",
+     "text": "W = ½ QV\n= ½ × 18.2 × 10\n–6\n× 12\n= 1.1 × 10 4 J\n–\nor W = ½ CV\n2\n= ½ × 1.5 × 10\n× 12\n–6\n2\n= 1.1 × 10 4 J\n–\nor W = ½ Q / C\n2\n= ½ × (18.2 × 10 ) / 1.5 × 10\n–6 2\n–6\n= 1.1 × 10 4 J\n–",
+     "codes": [
+      "C1",
+      "A1",
+      "(C1)",
+      "(A1)",
+      "(C1)",
+      "(A1)"
+     ],
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        58.0,
+        76.5,
+        783.9199829101562,
+        302.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Calculate the energy stored in the capacitor at time <i>t</i> = 0.",
+     "text": "Calculate the energy stored in the capacitor at time t = 0."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "energy =",
+     "unit": "J"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 19,
+     "bbox": [
+      30.0,
+      369.0,
+      570.0,
+      509.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 140.0
+     }
+    }
+   ],
+   "text": "A second identical resistor is now connected in parallel with R.\nThe switch is initially in position S. When the capacitor is fully charged, the switch is moved to\nposition T so that the capacitor discharges. At time t after the switch is moved the charge on\nthe capacitor is Q.\nOn Fig. 5.2, sketch a line to show the variation of ln (Q / μC) with t between time t = 0 and\ntime t = 5.0 s.\n[2]\n[Total: 10]",
+   "marks": 2,
+   "path": "5(d)",
+   "mark_scheme": [
+    {
+     "label": "5(d)",
+     "text": "straight line with different negative gradient starting from (0, 2.9)\nstraight line between t = 0 and at least t = 5.0 s with twice the gradient of the original line",
+     "codes": [
+      "M1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        58.0,
+        304.2,
+        783.9199829101562,
+        350.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A second identical resistor is now connected in parallel with R. The switch is initially in position S. When the capacitor is fully charged, the switch is moved to position T so that the capacitor discharges. At time <i>t</i> after the switch is moved the charge on the capacitor is <i>Q</i>. On Fig. 5.2, sketch a line to show the variation of ln (<i>Q</i> / μC) with <i>t</i> between time <i>t</i> = 0 and time <i>t</i> = 5.0 s.",
+     "text": "A second identical resistor is now connected in parallel with R. The switch is initially in position S. When the capacitor is fully charged, the switch is moved to position T so that the capacitor discharges. At time t after the switch is moved the charge on the capacitor is Q. On Fig. 5.2, sketch a line to show the variation of ln (Q / μC) with t between time t = 0 and time t = 5.0 s."
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2023,
+ "session": "FM",
+ "season": "February-March",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A capacitor, a battery of electromotive force (e.m.f.) 12 V, a resistor R and a two-way switch are connected in the circuit shown in Fig. 5.1.",
+   "text": "A capacitor, a battery of electromotive force (e.m.f.) 12 V, a resistor R and a two-way switch are connected in the circuit shown in Fig. 5.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2023FM_42_q05_fig5-1",
+   "caption": "Fig. 5.1"
+  },
+  {
+   "type": "text",
+   "html": "The switch is initially in position S. When the capacitor is fully charged, the switch is moved to position T so that the capacitor discharges. At time <i>t</i> after the switch is moved the charge on the capacitor is <i>Q</i>. The variation with <i>t</i> of ln (<i>Q</i> / μC) is shown in Fig. 5.2.",
+   "text": "The switch is initially in position S. When the capacitor is fully charged, the switch is moved to position T so that the capacitor discharges. At time t after the switch is moved the charge on the capacitor is Q. The variation with t of ln (Q / μC) is shown in Fig. 5.2."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2023FM_42_q05_fig5-2",
+   "caption": "Fig. 5.2"
+  }
+ ]
+}

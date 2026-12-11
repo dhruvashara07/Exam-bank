@@ -1,0 +1,449 @@
+{
+ "id": "9702_2023FM_22_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 6,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    364.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 28.6,
+    "height_pt": 307.5
+   }
+  }
+ ],
+ "text": "2\nA motor uses a wire to raise a block, as illustrated in Fig. 2.1.\nmotor\nwire\nZ\nY\nblock,\nweight 1.4 × 104N\nX\nThe base of the block takes a time of 0.49 s to move vertically upwards from level X to level Y at a\nconstant speed of 0.64 m s–1. During this time the wire has a strain of 0.0012. The wire is made of\nmetal of Young modulus 2.2 × 1011 Pa and has a uniform cross-section.\nThe block has a weight of 1.4 × 104 N. Assume that the weight of the wire is negligible.",
+ "marks": 13,
+ "figures": [
+  {
+   "caption": "Fig. 2.1 (not to scale)",
+   "page": 6,
+   "bbox": [
+    183.0,
+    85.0,
+    408.5,
+    284.5
+   ],
+   "id": "9702_2023FM_22_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 2.2",
+   "page": 7,
+   "bbox": [
+    197.5,
+    501.0,
+    398.0,
+    723.5
+   ],
+   "id": "9702_2023FM_22_q02d_fig2-2",
+   "part": "(d)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      367.3,
+      570.0,
+      390.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 23.2
+     }
+    }
+   ],
+   "text": "Calculate:",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        393.3,
+        570.0,
+        546.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "A =  …… m2 [2]",
+        "working_gap_pt": 113.4,
+        "height_pt": 153.2
+       }
+      }
+     ],
+     "text": "the cross-sectional area A of the wire\nA =  .................................................... m2 [2]",
+     "marks": 2,
+     "path": "2(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(a)(i)",
+       "text": "E = σ / ε or E = F / Aε\nA = 1.4 × 10 / (2.2 × 10\n× 0.0012)\n4\n11\n= 5.3 × 10 m\n–5\n2",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          76.5,
+          783.9199829101562,
+          151.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the cross-sectional area <i>A</i> of the wire",
+       "text": "the cross-sectional area A of the wire"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "A =",
+       "unit": "m2"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        549.3,
+        570.0,
+        730.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "increase in gravitational potential energy =  …… J [3]",
+        "working_gap_pt": 130.3,
+        "height_pt": 181.2
+       }
+      }
+     ],
+     "text": "the increase in the gravitational potential energy of the block for the movement of its\nbase from X to Y.\nincrease in gravitational potential energy =  ....................................................... J [3]",
+     "marks": 3,
+     "path": "2(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(a)(ii)",
+       "text": "(∆)h = 0.64 × 0.49 (= 0.3136)\n(∆)E = mg(∆)h or W(∆)h\n= 1.4 × 10 × 0.64 × 0.49\n4\n= 4.4 × 10 J\n3",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          153.2,
+          783.9199829101562,
+          252.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the increase in the gravitational potential energy of the block for the movement of its base from X to Y.",
+       "text": "the increase in the gravitational potential energy of the block for the movement of its base from X to Y."
+      },
+      {
+       "type": "text",
+       "html": "increase in gravitational potential energy = …… J",
+       "text": "increase in gravitational potential energy = …… J"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "2(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Calculate:",
+     "text": "Calculate:"
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 7,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      236.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "input power =  …… W [3]",
+      "working_gap_pt": 115.0,
+      "height_pt": 179.0
+     }
+    }
+   ],
+   "text": "The motor has an efficiency of 56%.\nCalculate the input power to the motor as the base of the block moves from X to Y.\ninput power =  ..................................................... W [3]",
+   "marks": 3,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "P = Fv or W / t\n= (1.4 × 10 × 0.64) / 0.56 or (4.4 × 10 / 0.49) / 0.56\n4\n3\n= 1.6 × 10 W\n4",
+     "codes": [
+      "C1",
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        58.0,
+        254.4,
+        783.9199829101562,
+        327.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The motor has an efficiency of 56%. Calculate the input power to the motor as the base of the block moves from X to Y.",
+     "text": "The motor has an efficiency of 56%. Calculate the input power to the motor as the base of the block moves from X to Y."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "input power =",
+     "unit": "W"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 7,
+     "bbox": [
+      30.0,
+      239.0,
+      570.0,
+      431.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "T =  …… N [3]",
+      "working_gap_pt": 115.0,
+      "height_pt": 192.0
+     }
+    }
+   ],
+   "text": "The base of the block now has a uniform deceleration of magnitude 1.3 m s–2 from level Y\nuntil the base of the block stops at level Z.\nCalculate the tension T in the wire as the base of the block moves from Y to Z.\nT =  ...................................................... N [3]",
+   "marks": 3,
+   "path": "2(c)",
+   "mark_scheme": [
+    {
+     "label": "2(c)",
+     "text": "m = 1.4 × 10 / 9.81\n4\n( = 1427 kg)\n(resultant) F = (1.4 × 10 / 9.81) × 1.3\n4\n( = 1855 N)\nT = 1.4 × 10 – 1855 or (1.4×10 / 9.81) × (9.81 – 1.3)\n4\n4\n= 1.2 × 10 N\n4",
+     "codes": [
+      "C1",
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        58.0,
+        329.4,
+        783.9199829101562,
+        479.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The base of the block now has a uniform deceleration of magnitude 1.3 m s<sup>–2</sup> from level Y until the base of the block stops at level Z. Calculate the tension <i>T</i> in the wire as the base of the block moves from Y to Z.",
+     "text": "The base of the block now has a uniform deceleration of magnitude 1.3 m s–2 from level Y until the base of the block stops at level Z. Calculate the tension T in the wire as the base of the block moves from Y to Z."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "T =",
+     "unit": "N"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 7,
+     "bbox": [
+      30.0,
+      434.0,
+      570.0,
+      764.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 87.7,
+      "height_pt": 330.5
+     }
+    }
+   ],
+   "text": "The base of the block is at levels X, Y and Z at times tX, tY and tZ respectively.\nOn Fig. 2.2, sketch a graph to show the variation with time t of the distance d of the base of\nthe block from level X. Numerical values of d and t are not required.\nd\n0\ntX\ntY\ntZ\nt\n[2]\n[Total: 13]",
+   "marks": 2,
+   "path": "2(d)",
+   "mark_scheme": [
+    {
+     "label": "2(d)",
+     "text": "upward sloping straight line from (tX, 0) to tY\nfrom tY to tZ: an upward sloping curve with decreasing magnitude of gradient (that is horizontal at tZ)",
+     "codes": [
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        58.0,
+        481.9,
+        783.9199829101562,
+        528.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The base of the block is at levels X, Y and Z at times <i>t</i><sub>X</sub>, <i>t</i><sub>Y</sub> and <i>t</i><sub>Z</sub> respectively. On Fig. 2.2, sketch a graph to show the variation with time <i>t</i> of the distance <i>d</i> of the base of the block from level X. Numerical values of <i>d</i> and <i>t</i> are not required.",
+     "text": "The base of the block is at levels X, Y and Z at times tX, tY and tZ respectively. On Fig. 2.2, sketch a graph to show the variation with time t of the distance d of the base of the block from level X. Numerical values of d and t are not required."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2023FM_22_q02d_fig2-2",
+     "caption": "Fig. 2.2"
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 87.7
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "total_marks": 13,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2023,
+ "session": "FM",
+ "season": "February-March",
+ "paper": 2,
+ "variant": 2,
+ "paper_code": "9702/22",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A motor uses a wire to raise a block, as illustrated in Fig. 2.1.",
+   "text": "A motor uses a wire to raise a block, as illustrated in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2023FM_22_q02_fig2-1",
+   "caption": "Fig. 2.1 (not to scale)"
+  },
+  {
+   "type": "text",
+   "html": "The base of the block takes a time of 0.49 s to move vertically upwards from level X to level Y at a constant speed of 0.64 m s<sup>–1</sup>. During this time the wire has a strain of 0.0012. The wire is made of metal of Young modulus 2.2 × 10<sup>11</sup> Pa and has a uniform cross-section. The block has a weight of 1.4 × 10<sup>4</sup> N. Assume that the weight of the wire is negligible.",
+   "text": "The base of the block takes a time of 0.49 s to move vertically upwards from level X to level Y at a constant speed of 0.64 m s–1. During this time the wire has a strain of 0.0012. The wire is made of metal of Young modulus 2.2 × 1011 Pa and has a uniform cross-section. The block has a weight of 1.4 × 104 N. Assume that the weight of the wire is negligible."
+  }
+ ]
+}

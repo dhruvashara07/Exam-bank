@@ -1,0 +1,288 @@
+{
+ "id": "9702_2023FM_22_q04",
+ "number": 4,
+ "segments": [
+  {
+   "page": 10,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    290.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 24.4,
+    "height_pt": 233.5
+   }
+  }
+ ],
+ "text": "4\nTwo blocks slide directly towards each other along a frictionless horizontal surface, as shown in\nFig. 4.1. The blocks collide and then move as shown in Fig. 4.2.\n0.37kgms–1\n0.65kgms–1\n0.13kgms–1\nX\nY\nX\nY\nBEFORE COLLISION\nAFTER COLLISION\nBlock X initially moves to the right with a momentum of 0.37 kg m s–1. Block Y initially moves to\nthe left with a momentum of 0.65 kg m s–1. After the blocks collide, block X moves to the left back\nalong its original path with a momentum of 0.13 kg m s–1. Block Y also moves to the left after the\ncollision.",
+ "marks": 6,
+ "figures": [
+  {
+   "caption": "Fig. 4.1",
+   "page": 10,
+   "bbox": [
+    110.0,
+    101.5,
+    277.0,
+    226.0
+   ],
+   "id": "9702_2023FM_22_q04_fig4-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 4.2",
+   "page": 10,
+   "bbox": [
+    318.5,
+    101.5,
+    485.5,
+    226.0
+   ],
+   "id": "9702_2023FM_22_q04_fig4-2",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 10,
+     "bbox": [
+      30.0,
+      295.9,
+      570.0,
+      527.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "mass =  …… kg [3]",
+      "working_gap_pt": 167.0,
+      "height_pt": 231.1
+     }
+    }
+   ],
+   "text": "Block X has an initial kinetic energy of 0.30 J.\nCalculate the mass of block X.\nmass =  ..................................................... kg [3]",
+   "marks": 3,
+   "path": "4(a)",
+   "mark_scheme": [
+    {
+     "label": "4(a)",
+     "text": "2\nE = ½mv\np = mv\nm = 0.37 / (2 × 0.30) or 0.37 / 1.6 or (0.30 × 2) / 1.6\n2\n2\n= 0.23 kg",
+     "codes": [
+      "C1",
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        58.0,
+        76.5,
+        783.9199829101562,
+        173.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Block X has an initial kinetic energy of 0.30 J. Calculate the mass of block X.",
+     "text": "Block X has an initial kinetic energy of 0.30 J. Calculate the mass of block X."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "mass =",
+     "unit": "kg"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 10,
+     "bbox": [
+      30.0,
+      529.9,
+      570.0,
+      670.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "momentum =  …… kg m s–1 [1]",
+      "working_gap_pt": 100.4,
+      "height_pt": 140.1
+     }
+    }
+   ],
+   "text": "Determine the magnitude of the momentum of block Y after the collision.\nmomentum =  ............................................ kg m s–1 [1]",
+   "marks": 1,
+   "path": "4(b)",
+   "mark_scheme": [
+    {
+     "label": "4(b)",
+     "text": "0.37 – 0.65 = –0.13 – p\np = 0.15 kg m s\n–1",
+     "codes": [
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        58.0,
+        176.0,
+        783.9199829101562,
+        223.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Determine the magnitude of the momentum of block Y after the collision.",
+     "text": "Determine the magnitude of the momentum of block Y after the collision."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "momentum =",
+     "unit": "kg m s–1"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 11,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      277.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "time =  …… s [2]",
+      "working_gap_pt": 130.3,
+      "height_pt": 220.5
+     }
+    }
+   ],
+   "text": "Block X exerts an average force of 7.7 N on block Y during the collision.\nCalculate the time that the blocks are in contact with each other.\ntime =  ....................................................... s [2]\n[Total: 6]",
+   "marks": 2,
+   "path": "4(c)",
+   "mark_scheme": [
+    {
+     "label": "4(c)",
+     "text": "7.7 = (0.13 + 0.37) / (∆)t\nor\n7.7 = (0.65 – 0.15) / (∆)t\ntime = 0.065 s",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        58.0,
+        225.8,
+        783.9199829101562,
+        323.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Block X exerts an average force of 7.7 N on block Y during the collision. Calculate the time that the blocks are in contact with each other.",
+     "text": "Block X exerts an average force of 7.7 N on block Y during the collision. Calculate the time that the blocks are in contact with each other."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "time =",
+     "unit": "s"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "total_marks": 6,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2023,
+ "session": "FM",
+ "season": "February-March",
+ "paper": 2,
+ "variant": 2,
+ "paper_code": "9702/22",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "Two blocks slide directly towards each other along a frictionless horizontal surface, as shown in Fig. 4.1. The blocks collide and then move as shown in Fig. 4.2.",
+   "text": "Two blocks slide directly towards each other along a frictionless horizontal surface, as shown in Fig. 4.1. The blocks collide and then move as shown in Fig. 4.2."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2023FM_22_q04_fig4-1",
+   "caption": "Fig. 4.1"
+  },
+  {
+   "type": "figure",
+   "id": "9702_2023FM_22_q04_fig4-2",
+   "caption": "Fig. 4.2"
+  },
+  {
+   "type": "text",
+   "html": "Block X initially moves to the right with a momentum of 0.37 kg m s<sup>–1</sup>. Block Y initially moves to the left with a momentum of 0.65 kg m s<sup>–1</sup>. After the blocks collide, block X moves to the left back along its original path with a momentum of 0.13 kg m s<sup>–1</sup>. Block Y also moves to the left after the collision.",
+   "text": "Block X initially moves to the right with a momentum of 0.37 kg m s–1. Block Y initially moves to the left with a momentum of 0.65 kg m s–1. After the blocks collide, block X moves to the left back along its original path with a momentum of 0.13 kg m s–1. Block Y also moves to the left after the collision."
+  }
+ ]
+}

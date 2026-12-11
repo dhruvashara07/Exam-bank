@@ -1,0 +1,400 @@
+{
+ "id": "9702_2023FM_22_q03",
+ "number": 3,
+ "segments": [
+  {
+   "page": 8,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    324.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 14.4,
+    "height_pt": 267.0
+   }
+  }
+ ],
+ "text": "3\nA uniform beam AB is attached by a hinge to a wall at end A, as shown in Fig. 3.1.\nC\n17N\n0.35m\n0.15m\nstring\n50°\nhorizontal\nA\nB\nhinge\nbeam\nW\n12N\nThe beam has length 0.50 m and weight W. A block of weight 12 N rests on the beam at a distance\nof 0.15 m from end B.\nThe beam is held horizontal and in equilibrium by a string attached between end B and a fixed\npoint C. The string has a tension of 17 N and is at an angle of 50° to the horizontal.",
+ "marks": 7,
+ "figures": [
+  {
+   "caption": "Fig. 3.1 (not to scale)",
+   "page": 8,
+   "bbox": [
+    115.0,
+    85.0,
+    480.5,
+    244.0
+   ],
+   "id": "9702_2023FM_22_q03_fig3-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      327.1,
+      570.0,
+      467.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 139.9
+     }
+    }
+   ],
+   "text": "State two conditions for an object to be in equilibrium.\n1  ................................................................................................................................................\n...................................................................................................................................................\n2  ................................................................................................................................................\n...................................................................................................................................................\n[2]",
+   "marks": 2,
+   "path": "3(a)",
+   "mark_scheme": [
+    {
+     "label": "3(a)",
+     "text": "resultant force (in any direction) is zero\nresultant moment/torque (about any point) is zero",
+     "codes": [
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        76.5,
+        783.9199829101562,
+        123.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "State <b>two</b> conditions for an object to be in equilibrium.",
+     "text": "State two conditions for an object to be in equilibrium."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "1"
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "2"
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      470.1,
+      570.0,
+      558.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 49.4,
+      "height_pt": 87.9
+     }
+    }
+   ],
+   "text": "Show that the vertical component of the tension in the string is 13 N.\n[1]",
+   "marks": 1,
+   "path": "3(b)",
+   "mark_scheme": [
+    {
+     "label": "3(b)",
+     "text": "(component =) 17sin50°= 13 (N)\nor\n17cos40° = 13 (N)",
+     "codes": [
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        125.5,
+        783.9199829101562,
+        174.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Show that the vertical component of the tension in the string is 13 N.",
+     "text": "Show that the vertical component of the tension in the string is 13 N."
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 49.4
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      561.1,
+      570.0,
+      753.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "W =  …… N [2]",
+      "working_gap_pt": 153.4,
+      "height_pt": 191.9
+     }
+    }
+   ],
+   "text": "By taking moments about end A, calculate the weight W of the beam.\nW =  ...................................................... N [2]",
+   "marks": 2,
+   "path": "3(c)",
+   "mark_scheme": [
+    {
+     "label": "3(c)",
+     "text": "(W × 0.25) or (12 × 0.35) or (13 × 0.50)\n(W × 0.25) + (12 × 0.35) = (13 × 0.50)\nW = 9.2 N",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        176.9,
+        783.9199829101562,
+        250.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "By taking moments about end A, calculate the weight <i>W</i> of the beam.",
+     "text": "By taking moments about end A, calculate the weight W of the beam."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "W =",
+     "unit": "N"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 9,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      158.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "force =  …… N [1]",
+      "working_gap_pt": 50.0,
+      "height_pt": 101.0
+     }
+    }
+   ],
+   "text": "Calculate the magnitude of the vertical component of the force exerted on the beam by the\nhinge.\nforce =  ...................................................... N [1]",
+   "marks": 1,
+   "path": "3(d)",
+   "mark_scheme": [
+    {
+     "label": "3(d)",
+     "text": "F = 9.2 + 12 – 13\n= 8 N",
+     "codes": [
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        252.7,
+        783.9199829101562,
+        300.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Calculate the magnitude of the vertical component of the force exerted on the beam by the hinge.",
+     "text": "Calculate the magnitude of the vertical component of the force exerted on the beam by the hinge."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "force =",
+     "unit": "N"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "e",
+   "segments": [
+    {
+     "page": 9,
+     "bbox": [
+      30.0,
+      161.0,
+      570.0,
+      288.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 1,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 127.0
+     }
+    }
+   ],
+   "text": "The block is now moved closer to end A of the beam. Assume that the beam remains\nhorizontal.\nState whether this change will increase, decrease or have no effect on the horizontal\ncomponent of the force exerted on the beam by the hinge.\n............................................................................................................................................. [1]\n[Total: 7]",
+   "marks": 1,
+   "path": "3(e)",
+   "mark_scheme": [
+    {
+     "label": "3(e)",
+     "text": "decrease",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        302.5,
+        783.9199829101562,
+        324.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The block is now moved closer to end A of the beam. Assume that the beam remains horizontal. State whether this change will increase, decrease or have no effect on the horizontal component of the force exerted on the beam by the hinge.",
+     "text": "The block is now moved closer to end A of the beam. Assume that the beam remains horizontal. State whether this change will increase, decrease or have no effect on the horizontal component of the force exerted on the beam by the hinge."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 1
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  }
+ ],
+ "total_marks": 7,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2023,
+ "session": "FM",
+ "season": "February-March",
+ "paper": 2,
+ "variant": 2,
+ "paper_code": "9702/22",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A uniform beam AB is attached by a hinge to a wall at end A, as shown in Fig. 3.1.",
+   "text": "A uniform beam AB is attached by a hinge to a wall at end A, as shown in Fig. 3.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2023FM_22_q03_fig3-1",
+   "caption": "Fig. 3.1 (not to scale)"
+  },
+  {
+   "type": "text",
+   "html": "The beam has length 0.50 m and weight <i>W</i>. A block of weight 12 N rests on the beam at a distance of 0.15 m from end B. The beam is held horizontal and in equilibrium by a string attached between end B and a fixed point C. The string has a tension of 17 N and is at an angle of 50° to the horizontal.",
+   "text": "The beam has length 0.50 m and weight W. A block of weight 12 N rests on the beam at a distance of 0.15 m from end B. The beam is held horizontal and in equilibrium by a string attached between end B and a fixed point C. The string has a tension of 17 N and is at an angle of 50° to the horizontal."
+  }
+ ]
+}

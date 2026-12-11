@@ -1,0 +1,455 @@
+{
+ "id": "9702_2023FM_42_q03",
+ "number": 3,
+ "segments": [
+  {
+   "page": 10,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    798.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 58.8,
+    "height_pt": 741.0
+   }
+  },
+  {
+   "page": 11,
+   "bbox": [
+    30.0,
+    60.5,
+    570.0,
+    93.0
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 0.7,
+    "height_pt": 32.5
+   }
+  }
+ ],
+ "text": "3\nAn object is suspended from a vertical spring as shown in Fig. 3.1.\nspring\nobject\noscillation\nThe object is displaced vertically and then released so that it oscillates, undergoing simple\nharmonic motion.\nFig. 3.2 shows the variation with displacement x of the energy E of the oscillations.\n7.0\nP\n6.0\n5.0\n4.0\nQ\nE/mJ\n3.0\nR\n2.0\n1.0\n0\n–1.6\n–1.2\n–0.8\n–0.4\n0\n0.4\n0.8\n1.2\n1.6\nx/cm\nThe kinetic energy, the potential energy and the total energy of the oscillations are each\nrepresented by one of the lines P, Q and R.",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 3.1",
+   "page": 10,
+   "bbox": [
+    207.5,
+    85.0,
+    387.5,
+    254.5
+   ],
+   "id": "9702_2023FM_42_q03_fig3-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 3.2",
+   "page": 10,
+   "bbox": [
+    58.5,
+    327.5,
+    536.0,
+    796.0
+   ],
+   "id": "9702_2023FM_42_q03_fig3-2",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 11,
+     "bbox": [
+      30.0,
+      96.0,
+      570.0,
+      210.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 114.0
+     }
+    }
+   ],
+   "text": "State the energy that is represented by each of the lines P, Q and R.\nP  ...............................................................................................................................................\nQ  ...............................................................................................................................................\nR  ...............................................................................................................................................\n[2]",
+   "marks": 2,
+   "path": "3(a)",
+   "mark_scheme": [
+    {
+     "label": "3(a)",
+     "text": "P: total energy\nQ: potential energy\nR: kinetic energy",
+     "codes": [
+      "B2"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        58.0,
+        76.5,
+        783.9199829101562,
+        124.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "State the energy that is represented by each of the lines P, Q and R.",
+     "text": "State the energy that is represented by each of the lines P, Q and R."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "P"
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "Q"
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "R"
+    },
+    {
+     "type": "answer",
+     "kind": "lines"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 11,
+     "bbox": [
+      30.0,
+      213.0,
+      570.0,
+      392.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "period =  …… s [4]",
+      "working_gap_pt": 128.0,
+      "height_pt": 179.0
+     }
+    }
+   ],
+   "text": "The object has a mass of 130 g.\nDetermine the period of the oscillations.\nperiod =  ...................................................... s [4]",
+   "marks": 4,
+   "path": "3(b)",
+   "mark_scheme": [
+    {
+     "label": "3(b)",
+     "text": "E = ½mωx\nand v = ωx\n2 2\nor E = ½mv\n2\n0\n0\n0\n0\n−3\n1\n6.4 ×10\n=\n×0.130×ω ×0.015\n2\n2\n2\n(ω = 438)\n2\n(ω = 20.9)\nT = 2π / ω\n= 2π / 20.9\n= 0.30 s",
+     "codes": [
+      "C1",
+      "C1",
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        58.0,
+        126.3,
+        783.9199829101562,
+        288.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The object has a mass of 130 g. Determine the period of the oscillations.",
+     "text": "The object has a mass of 130 g. Determine the period of the oscillations."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "period =",
+     "unit": "s"
+    },
+    {
+     "type": "marks",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        30.0,
+        395.1,
+        570.0,
+        470.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 11.0,
+        "height_pt": 74.9
+       }
+      }
+     ],
+     "text": "State the cause of damping.\n...........................................................................................................................................\n..................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "3(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "3(c)(i)",
+       "text": "resistive forces",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          290.1,
+          783.9199829101562,
+          312.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State the cause of damping.",
+       "text": "State the cause of damping."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        30.0,
+        473.1,
+        570.0,
+        730.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "energy lost =  …… mJ [2]",
+        "working_gap_pt": 154.0,
+        "height_pt": 256.9
+       }
+      }
+     ],
+     "text": "A light card is attached to the object. The object is displaced with the same initial\namplitude and then released. During each complete oscillation the total energy of the\nsystem decreases by 8.0% of the total energy at the start of that oscillation.\nDetermine the decrease in total energy, in mJ, of the system by the end of the first 6\ncomplete oscillations.\nenergy lost =  ................................................... mJ [2]",
+     "marks": 2,
+     "path": "3(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "3(c)(ii)",
+       "text": "6\n0.92\ndecrease in energy = 6.4 – (6.4 × 0.92 )\n6\n= 2.5 mJ",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          314.6,
+          783.9199829101562,
+          387.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "A light card is attached to the object. The object is displaced with the same initial amplitude and then released. During each complete oscillation the total energy of the system decreases by 8.0% of the total energy at the start of that oscillation. Determine the decrease in total energy, in mJ, of the system by the end of the first 6 complete oscillations.",
+       "text": "A light card is attached to the object. The object is displaced with the same initial amplitude and then released. During each complete oscillation the total energy of the system decreases by 8.0% of the total energy at the start of that oscillation. Determine the decrease in total energy, in mJ, of the system by the end of the first 6 complete oscillations."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "energy lost =",
+       "unit": "mJ"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        30.0,
+        57.0,
+        570.0,
+        184.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 11.0,
+        "height_pt": 127.0
+       }
+      }
+     ],
+     "text": "State, with a reason, the type of damping that the card introduces into the system.\n...........................................................................................................................................\n...........................................................................................................................................\n..................................................................................................................................... [1]\n[Total: 10]",
+     "marks": 1,
+     "path": "3(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "3(c)(iii)",
+       "text": "light damping because the amplitude of oscillations gradually reduces\nor\nlight damping because the system still oscillates",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          389.6,
+          783.9199829101562,
+          437.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State, with a reason, the type of damping that the card introduces into the system.",
+       "text": "State, with a reason, the type of damping that the card introduces into the system."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "3(c)"
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2023,
+ "session": "FM",
+ "season": "February-March",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "An object is suspended from a vertical spring as shown in Fig. 3.1.",
+   "text": "An object is suspended from a vertical spring as shown in Fig. 3.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2023FM_42_q03_fig3-1",
+   "caption": "Fig. 3.1"
+  },
+  {
+   "type": "text",
+   "html": "The object is displaced vertically and then released so that it oscillates, undergoing simple harmonic motion. Fig. 3.2 shows the variation with displacement <i>x</i> of the energy <i>E</i> of the oscillations.",
+   "text": "The object is displaced vertically and then released so that it oscillates, undergoing simple harmonic motion. Fig. 3.2 shows the variation with displacement x of the energy E of the oscillations."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2023FM_42_q03_fig3-2",
+   "caption": "Fig. 3.2"
+  },
+  {
+   "type": "text",
+   "html": "The kinetic energy, the potential energy and the total energy of the oscillations are each represented by one of the lines P, Q and R.",
+   "text": "The kinetic energy, the potential energy and the total energy of the oscillations are each represented by one of the lines P, Q and R."
+  }
+ ]
+}
