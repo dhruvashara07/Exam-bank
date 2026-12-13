@@ -22,21 +22,7 @@
  ],
  "text": "A boat requires a power P to move through still water with a constant velocity.\nThere is a drag force F acting on the boat.\nWhat is the velocity of the boat?\nF\nP\nP\nP×F\nA\nB\nC\nD\nF\nP\nF",
  "marks": 1,
- "figures": [
-  {
-   "page": 9,
-   "bbox": [
-    167.0,
-    672.5,
-    219.3,
-    707.7
-   ],
-   "id": "9702_2026FM_12_q18_figA",
-   "caption": null,
-   "part": "",
-   "alt": ""
-  }
- ],
+ "figures": [],
  "review": {
   "reasons": [],
   "status": "auto"
@@ -45,19 +31,23 @@
  "options": [
   {
    "label": "A",
-   "text": ""
+   "text": "F/P",
+   "tex": "\\frac{F}{P}"
   },
   {
    "label": "B",
-   "text": ""
+   "text": "√(P/F)",
+   "tex": "\\sqrt{\\frac{P}{F}}"
   },
   {
    "label": "C",
-   "text": ""
+   "text": "P/F",
+   "tex": "\\frac{P}{F}"
   },
   {
    "label": "D",
-   "text": "P×F"
+   "text": "P× F",
+   "tex": "P\\times F"
   }
  ],
  "has_diagram": false,
@@ -96,16 +86,27 @@
    "text": "What is the velocity of the boat?"
   },
   {
-   "type": "figure",
-   "id": "9702_2026FM_12_q18_figA",
-   "caption": null
-  },
-  {
    "type": "options",
    "options": [
     {
      "label": "A",
-     "html": "\\(\\frac{F}{P}\\) <b>C</b> \\(\\frac{P}{F}\\) <b>D</b> <i>P</i> × <i>F</i>"
+     "html": "\\(\\frac{F}{P}\\)",
+     "text": "F/P"
+    },
+    {
+     "label": "B",
+     "html": "\\(\\sqrt{\\frac{P}{F}}\\)",
+     "text": "√(P/F)"
+    },
+    {
+     "label": "C",
+     "html": "\\(\\frac{P}{F}\\)",
+     "text": "P/F"
+    },
+    {
+     "label": "D",
+     "html": "\\(P\\times F\\)",
+     "text": "P× F"
     }
    ]
   }
