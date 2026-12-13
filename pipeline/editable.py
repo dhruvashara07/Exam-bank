@@ -129,13 +129,16 @@ def fraction_tokens(page, rect, spans, figure_rects):
         def tex(ids):
             ss = sorted((spans[i] for i in ids), key=lambda s: s['bbox'].x0)
             return html_to_tex(tok_html([(inline(s, spans), s['text'], s['bbox'].x0, s['bbox'].x1) for s in ss]))
-        used.update(num); used.update(den)
         if ALEV:
             import alevel_tex as _AT
             fr_ = f'\\frac{{{tex(num)}}}{{{tex(den)}}}'
+            if re.search(r'[\x00-\x1f]', fr_):    # glyphs with no Unicode (2009 ON): KaTeX cannot show them - stays text
+                continue
+            used.update(num); used.update(den)
             toks.append({'html': f'\\({fr_}\\)', 'text': _AT.plain_of(fr_),
                          'bbox': fitz.Rect(r.x0, r.y0 - 6, r.x1, r.y1 + 6), 'oy': y + 2.7, 'size': 11})
             continue
+        used.update(num); used.update(den)
         toks.append({'html': f'\\(\\frac{{{tex(num)}}}{{{tex(den)}}}\\)', 'text': f'({plain(num, spans)})/({plain(den, spans)})',
                      'bbox': fitz.Rect(r.x0, r.y0 - 6, r.x1, r.y1 + 6), 'oy': y + 2.7, 'size': 11})
     return toks, used

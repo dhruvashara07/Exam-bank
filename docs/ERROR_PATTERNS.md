@@ -2035,4 +2035,5 @@ Round 67 (Dhruv, 2026-12-13, A2 round: 8 ok, 7 wrong; calibration 4/5) - fixed a
      \text{} (\text{mgs sin}), words ran into the next letter in KaTeX ('forceF', \text edges are trimmed), the plain text
      lost its spaces ('changeinresistivity') and MCQ options read this way kept an empty options[].text. 9702 now: italic
      = maths letters, upright words and units in \text{} with '\ ' at the edges, text = alevel_tex.plain_of; empty option
-     text filled from the options block (run.py). editable._alev_html_to_tex, ALEV only (0607 untouched).
+     text filled from the options block (run.py). editable._alev_html_to_tex, ALEV only (0607 untouched). A fraction
+     holding glyphs with no Unicode (2009 ON 22 q1, 42 q5: control characters) stays flat text (KaTeX cannot show it).
