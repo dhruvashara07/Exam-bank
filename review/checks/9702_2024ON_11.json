@@ -1,17 +1,10 @@
 {
  "paper": "9702_2024ON_11",
  "pipeline_version": "2.1",
- "checked_at": "2026-12-13T16:28Z",
+ "checked_at": "2026-12-13T16:56Z",
  "clean": true,
- "warnings": 1,
- "problems": [
-  {
-   "id": "9702_2024ON_11_q30",
-   "kind": "text",
-   "detail": "editable text has 92% of the printed words",
-   "blocking": false
-  }
- ],
+ "warnings": 0,
+ "problems": [],
  "flags": [
   {
    "id": "9702_2024ON_11_q09",
@@ -19,7 +12,7 @@
    "detail": "options not found as text (likely in a table or diagrams)"
   }
  ],
- "text_score_min": 0.915,
+ "text_score_min": 1.0,
  "text_scores": {
   "9702_2024ON_11_q01": 1.0,
   "9702_2024ON_11_q02": 1.0,
@@ -50,7 +43,7 @@
   "9702_2024ON_11_q27": 1.0,
   "9702_2024ON_11_q28": 1.0,
   "9702_2024ON_11_q29": 1.0,
-  "9702_2024ON_11_q30": 0.915,
+  "9702_2024ON_11_q30": 1.0,
   "9702_2024ON_11_q31": 1.0,
   "9702_2024ON_11_q32": 1.0,
   "9702_2024ON_11_q33": 1.0,
