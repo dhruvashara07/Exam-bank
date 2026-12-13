@@ -35,19 +35,6 @@
    "caption": null,
    "part": "",
    "alt": ""
-  },
-  {
-   "page": 9,
-   "bbox": [
-    91.0,
-    674.2,
-    301.0,
-    710.4
-   ],
-   "id": "9702_2023MJ_12_q17_figB",
-   "caption": null,
-   "part": "",
-   "alt": ""
   }
  ],
  "review": {
@@ -58,19 +45,23 @@
  "options": [
   {
    "label": "A",
-   "text": ""
+   "text": "√((gx sin θ)/2)",
+   "tex": "\\sqrt{\\frac{gx\\ \\sin \\theta}{2}}"
   },
   {
    "label": "B",
-   "text": "2gx sin θ"
+   "text": "√(2gx sin θ)",
+   "tex": "\\sqrt{2gx\\ \\sin \\theta}"
   },
   {
    "label": "C",
-   "text": "2 gx"
+   "text": "√(2gx)",
+   "tex": "\\sqrt{2gx}"
   },
   {
    "label": "D",
-   "text": "2gx sinθ"
+   "text": "2gx sin θ",
+   "tex": "2gx\\ \\sin \\theta"
   }
  ],
  "has_diagram": true,
@@ -124,16 +115,27 @@
    "text": "Which expression gives the final speed of the block?"
   },
   {
-   "type": "figure",
-   "id": "9702_2023MJ_12_q17_figB",
-   "caption": null
-  },
-  {
    "type": "options",
    "options": [
     {
      "label": "A",
-     "html": "2<i>gx</i> <b>D</b> 2<i>gx</i> sinθ"
+     "html": "\\(\\sqrt{\\frac{gx\\ \\sin \\theta}{2}}\\)",
+     "text": "√((gx sin θ)/2)"
+    },
+    {
+     "label": "B",
+     "html": "\\(\\sqrt{2gx\\ \\sin \\theta}\\)",
+     "text": "√(2gx sin θ)"
+    },
+    {
+     "label": "C",
+     "html": "\\(\\sqrt{2gx}\\)",
+     "text": "√(2gx)"
+    },
+    {
+     "label": "D",
+     "html": "\\(2gx\\ \\sin \\theta\\)",
+     "text": "2gx sin θ"
     }
    ]
   }

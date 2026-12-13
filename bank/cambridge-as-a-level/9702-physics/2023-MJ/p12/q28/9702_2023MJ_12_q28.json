@@ -35,19 +35,6 @@
    "caption": null,
    "part": "",
    "alt": ""
-  },
-  {
-   "page": 14,
-   "bbox": [
-    67.9,
-    322.0,
-    317.5,
-    355.8
-   ],
-   "id": "9702_2023MJ_12_q28_figB",
-   "caption": null,
-   "part": "",
-   "alt": ""
   }
  ],
  "review": {
@@ -58,19 +45,23 @@
  "options": [
   {
    "label": "A",
-   "text": ""
+   "text": "I/(√2)",
+   "tex": "\\frac{I}{\\sqrt{2}}"
   },
   {
    "label": "B",
-   "text": ""
+   "text": "I/2",
+   "tex": "\\frac{I}{2}"
   },
   {
    "label": "C",
-   "text": ""
+   "text": "I/(2√2)",
+   "tex": "\\frac{I}{2\\sqrt{2}}"
   },
   {
    "label": "D",
-   "text": ""
+   "text": "I/4",
+   "tex": "\\frac{I}{4}"
   }
  ],
  "has_diagram": true,
@@ -119,14 +110,29 @@
    "text": "When one of the slits is covered, what is the intensity at the same point on the screen?"
   },
   {
-   "type": "figure",
-   "id": "9702_2023MJ_12_q28_figB",
-   "caption": null
-  },
-  {
-   "type": "text",
-   "html": "<b>D</b> \\(\\frac{I}{4}\\)",
-   "text": "D (I)/(4)"
+   "type": "options",
+   "options": [
+    {
+     "label": "A",
+     "html": "\\(\\frac{I}{\\sqrt{2}}\\)",
+     "text": "I/(√2)"
+    },
+    {
+     "label": "B",
+     "html": "\\(\\frac{I}{2}\\)",
+     "text": "I/2"
+    },
+    {
+     "label": "C",
+     "html": "\\(\\frac{I}{2\\sqrt{2}}\\)",
+     "text": "I/(2√2)"
+    },
+    {
+     "label": "D",
+     "html": "\\(\\frac{I}{4}\\)",
+     "text": "I/4"
+    }
+   ]
   }
  ]
 }
