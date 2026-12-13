@@ -572,6 +572,16 @@ def process(qp_path):
             try:
                 import alevel_tex
                 alevel_tex.bank_options(doc, q)
+                ob_ = [b for b in q.get('content', []) if b.get('type') == 'options' and len(b.get('options', [])) == 4]
+                if ob_ and q.get('options') and not any((o.get('text') or '').strip() for o in q['options']):
+                    # options read as fractions by editable: the record's option text was left empty (r67)
+                    for o, b_ in zip(q['options'], ob_[0]['options']):
+                        m_ = re.fullmatch(r'\\\((.*)\\\)', (b_.get('html') or '').strip())
+                        if m_:
+                            o['tex'] = m_.group(1)
+                            o['text'] = alevel_tex.plain_of(m_.group(1))
+                        else:
+                            o['text'] = re.sub(r'<[^>]+>', '', b_.get('html') or '')
             except Exception as e:
                 q['review']['reasons'].append(f'LaTeX options failed: {type(e).__name__}: {e}')
         OPT = 'options not found as text (likely in a table or diagrams)'

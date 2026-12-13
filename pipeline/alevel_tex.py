@@ -315,8 +315,8 @@ def plain_of(tex):
         p = re.sub(r'\\sqrt\{([^{}]*)\}', lambda m: '√' + (m.group(1) if re.fullmatch(r'\d+|\w', m.group(1)) else '(' + m.group(1) + ')'), p)
         p = re.sub(r'\\(?:text|mathrm)\{([^{}]*)\}', r'\1', p)
     rep = {r'\theta': 'θ', r'\pi': 'π', r'\omega': 'ω', r'\lambda': 'λ', r'\mu': 'μ', r'\rho': 'ρ', r'\sigma': 'σ',
-           r'\Delta': 'Δ', r'\times': '×', r'\div': '÷', r'\left(': '(', r'\right)': ')', r'\sin': 'sin', r'\cos': 'cos',
-           r'\tan': 'tan', r'\ln': 'ln', r'\lg': 'lg', r'\log': 'log', r'\ ': ' ', r'\,': ' ', r'\propto': '∝',
+           r'\Delta': 'Δ', r'\times': '×', r'\div': '÷', r'\left(': '(', r'\right)': ')', r'\sin': ' sin', r'\cos': ' cos',
+           r'\tan': ' tan', r'\ln': ' ln', r'\lg': ' lg', r'\log': ' log', r'\ ': ' ', r'\,': ' ', r'\propto': '∝',
            r'\alpha': 'α', r'\beta': 'β', r'\gamma': 'γ', r'\varepsilon': 'ε', r'\phi': 'φ', r'\Omega': 'Ω'}
     for k, v in rep.items():
         p = p.replace(k, v)

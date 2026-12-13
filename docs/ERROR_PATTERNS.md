@@ -2031,3 +2031,8 @@ Round 67 (Dhruv, 2026-12-13, A2 round: 8 ok, 7 wrong; calibration 4/5) - fixed a
      Bank (run.py): q['options'] with tex and an 'options' content block \( ... \); the question line that sat in the
      dropped crop is added as a text block. 40/40 options of the 10 band cases read right, all parse in KaTeX.
 
+507. (r67 blast, 9702 bank) fractions read by editable (now that zero-height bars count, 506): italic letters went into
+     \text{} (\text{mgs sin}), words ran into the next letter in KaTeX ('forceF', \text edges are trimmed), the plain text
+     lost its spaces ('changeinresistivity') and MCQ options read this way kept an empty options[].text. 9702 now: italic
+     = maths letters, upright words and units in \text{} with '\ ' at the edges, text = alevel_tex.plain_of; empty option
+     text filled from the options block (run.py). editable._alev_html_to_tex, ALEV only (0607 untouched).

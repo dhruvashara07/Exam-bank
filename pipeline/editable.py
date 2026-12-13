@@ -130,6 +130,12 @@ def fraction_tokens(page, rect, spans, figure_rects):
             ss = sorted((spans[i] for i in ids), key=lambda s: s['bbox'].x0)
             return html_to_tex(tok_html([(inline(s, spans), s['text'], s['bbox'].x0, s['bbox'].x1) for s in ss]))
         used.update(num); used.update(den)
+        if ALEV:
+            import alevel_tex as _AT
+            fr_ = f'\\frac{{{tex(num)}}}{{{tex(den)}}}'
+            toks.append({'html': f'\\({fr_}\\)', 'text': _AT.plain_of(fr_),
+                         'bbox': fitz.Rect(r.x0, r.y0 - 6, r.x1, r.y1 + 6), 'oy': y + 2.7, 'size': 11})
+            continue
         toks.append({'html': f'\\(\\frac{{{tex(num)}}}{{{tex(den)}}}\\)', 'text': f'({plain(num, spans)})/({plain(den, spans)})',
                      'bbox': fitz.Rect(r.x0, r.y0 - 6, r.x1, r.y1 + 6), 'oy': y + 2.7, 'size': 11})
     return toks, used
@@ -137,6 +143,8 @@ def fraction_tokens(page, rect, spans, figure_rects):
 
 def html_to_tex(h):
     """Inline HTML of a numerator/denominator -> LaTeX: words in \\text{}, sub/sup as _{} ^{}."""
+    if ALEV:
+        return _alev_html_to_tex(h)
     h = htmlmod.unescape(re.sub(r'</?(b|i)>', '', h))
     h = re.sub(r'<sub>(.*?)</sub>', lambda m: '_{' + m.group(1) + '}', h)
     h = re.sub(r'<sup>(.*?)</sup>', lambda m: '^{' + m.group(1) + '}', h)
@@ -148,6 +156,30 @@ def html_to_tex(h):
     h = re.sub(r'[A-Za-z]{2,}(?:\s+[A-Za-z]{2,})*', word, h)
     h = h.replace('%', '\\%').replace('×', '\\times ').replace('÷', '\\div ')
     return re.sub(r'\s+', ' ', h).strip()
+
+
+def _alev_html_to_tex(h):
+    """9702 (r67): italic letters stay maths variables (mgs -> m g s, not \\text{mgs}); upright words go in \\text{}
+    with the spaces around them kept inside, so 'force <i>F</i>' does not read 'forceF'."""
+    h = re.sub(r'</?b>', '', h)
+    h = re.sub(r'<sub>(.*?)</sub>', lambda m: '_{' + m.group(1) + '}', h)
+    h = re.sub(r'<sup>(.*?)</sup>', lambda m: '^{' + m.group(1) + '}', h)
+    out = []
+    for k, seg in enumerate(re.split(r'<i>(.*?)</i>', h)):
+        seg = htmlmod.unescape(seg)
+        if k % 2:      # italic: maths letters
+            out.append(re.sub(r'\s+', ' ', seg).strip())
+            continue
+        def word(m):
+            w = m.group(0)
+            if w.strip() in ('sin', 'cos', 'tan', 'log', 'ln'):
+                return '\\' + w.strip() + ' '
+            return '\\text{' + re.sub(r'\s+', ' ', w) + '}'
+        out.append(re.sub(r'\s*[A-Za-z][A-Za-z.\-]*(?:\s+[A-Za-z(][A-Za-z.()\-]*)*\s*', word, seg))   # upright, units too
+    t = ''.join(out).replace('%', '\\%').replace('×', '\\times ').replace('÷', '\\div ')
+    t = re.sub(r'\\text\{ ', r'\\ \\text{', t)        # a leading space -> a maths space (KaTeX trims \text edges)
+    t = re.sub(r' \}', r'}\\ ', t)
+    return re.sub(r'\s+', ' ', t).strip().rstrip('\\').strip()
 
 
 def plain(ids, spans):
