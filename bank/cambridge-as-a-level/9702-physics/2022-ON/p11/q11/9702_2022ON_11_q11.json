@@ -35,19 +35,6 @@
    "caption": null,
    "part": "",
    "alt": ""
-  },
-  {
-   "page": 6,
-   "bbox": [
-    190.0,
-    591.7,
-    407.0,
-    626.7
-   ],
-   "id": "9702_2022ON_11_q11_figB",
-   "caption": null,
-   "part": "",
-   "alt": ""
   }
  ],
  "review": {
@@ -58,19 +45,23 @@
  "options": [
   {
    "label": "A",
-   "text": "0"
+   "text": "0",
+   "tex": "0"
   },
   {
    "label": "B",
-   "text": ""
+   "text": "x/(√2)",
+   "tex": "\\frac{x}{\\sqrt{2}}"
   },
   {
    "label": "C",
-   "text": "x"
+   "text": "x",
+   "tex": "x"
   },
   {
    "label": "D",
-   "text": "x 2"
+   "text": "x√2",
+   "tex": "x\\sqrt{2}"
   }
  ],
  "has_diagram": true,
@@ -119,20 +110,27 @@
    "text": "What is the vertical distance between the positions of the centres of gravity of the two boards?"
   },
   {
-   "type": "figure",
-   "id": "9702_2022ON_11_q11_figB",
-   "caption": null
-  },
-  {
    "type": "options",
    "options": [
     {
      "label": "A",
-     "html": "0"
+     "html": "\\(0\\)",
+     "text": "0"
     },
     {
      "label": "B",
-     "html": "2"
+     "html": "\\(\\frac{x}{\\sqrt{2}}\\)",
+     "text": "x/(√2)"
+    },
+    {
+     "label": "C",
+     "html": "\\(x\\)",
+     "text": "x"
+    },
+    {
+     "label": "D",
+     "html": "\\(x\\sqrt{2}\\)",
+     "text": "x√2"
     }
    ]
   }

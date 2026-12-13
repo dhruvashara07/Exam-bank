@@ -22,21 +22,7 @@
  ],
  "text": "A copper wire is to be replaced by an aluminium alloy wire of the same length and resistance.\nCopper has half the resistivity of the alloy.\ndiameter\nof\nalloy wire\nWhat is the ratio\n?\ndiameter\nof\ncopper\nwire\n2\n2\n2\nA\nB\n2\nC\nD\n4",
  "marks": 1,
- "figures": [
-  {
-   "page": 14,
-   "bbox": [
-    67.9,
-    494.6,
-    307.0,
-    548.5
-   ],
-   "id": "9702_2022ON_11_q33_figA",
-   "caption": null,
-   "part": "",
-   "alt": ""
-  }
- ],
+ "figures": [],
  "review": {
   "reasons": [],
   "status": "auto"
@@ -45,19 +31,23 @@
  "options": [
   {
    "label": "A",
-   "text": "2"
+   "text": "√2",
+   "tex": "\\sqrt{2}"
   },
   {
    "label": "B",
-   "text": "2"
+   "text": "2",
+   "tex": "2"
   },
   {
    "label": "C",
-   "text": "2 2"
+   "text": "2√2",
+   "tex": "2\\sqrt{2}"
   },
   {
    "label": "D",
-   "text": "4"
+   "text": "4",
+   "tex": "4"
   }
  ],
  "has_diagram": false,
@@ -86,14 +76,34 @@
    "text": "A copper wire is to be replaced by an aluminium alloy wire of the same length and resistance. Copper has half the resistivity of the alloy."
   },
   {
-   "type": "figure",
-   "id": "9702_2022ON_11_q33_figA",
-   "caption": null
+   "type": "text",
+   "html": "\\(\\text{What is the ratio}\\ \\frac{\\text{diameter of alloy wire}}{\\text{diameter of copper wire}}\\ ?\\)",
+   "text": "What is the ratio (diameter of alloy wire)/(diameter of copper wire) ?"
   },
   {
-   "type": "text",
-   "html": "<b>D</b> 4",
-   "text": "D 4"
+   "type": "options",
+   "options": [
+    {
+     "label": "A",
+     "html": "\\(\\sqrt{2}\\)",
+     "text": "√2"
+    },
+    {
+     "label": "B",
+     "html": "\\(2\\)",
+     "text": "2"
+    },
+    {
+     "label": "C",
+     "html": "\\(2\\sqrt{2}\\)",
+     "text": "2√2"
+    },
+    {
+     "label": "D",
+     "html": "\\(4\\)",
+     "text": "4"
+    }
+   ]
   }
  ]
 }

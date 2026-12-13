@@ -22,21 +22,7 @@
  ],
  "text": "6\nOn the Earth, an object takes time TE to fall from rest through a vertical distance h.\nOn the Moon, the same object takes time TM to fall from rest through the same vertical distance h.\naccelerati\non\nof\nfree\nfall\non\nthe\nEarth\nThe ratio\nis equal to 6.\naccelerati\non\nof\nfree\nfall\non\nthe\nMoon\nAir resistance is negligible for the object on the Earth and on the Moon.\nT?\nE\nWhat is the ratio\nT\nM\n1\n1\nA\nB\nC\n6\nD\n6\n6\n6",
  "marks": 1,
- "figures": [
-  {
-   "page": 4,
-   "bbox": [
-    67.9,
-    580.3,
-    301.0,
-    641.4
-   ],
-   "id": "9702_2022ON_13_q06_figA",
-   "caption": null,
-   "part": "",
-   "alt": ""
-  }
- ],
+ "figures": [],
  "review": {
   "reasons": [],
   "status": "auto"
@@ -45,19 +31,23 @@
  "options": [
   {
    "label": "A",
-   "text": ""
+   "text": "1/6",
+   "tex": "\\frac{1}{6}"
   },
   {
    "label": "B",
-   "text": ""
+   "text": "1/(√6)",
+   "tex": "\\frac{1}{\\sqrt{6}}"
   },
   {
    "label": "C",
-   "text": "6"
+   "text": "√6",
+   "tex": "\\sqrt{6}"
   },
   {
    "label": "D",
-   "text": "6"
+   "text": "6",
+   "tex": "6"
   }
  ],
  "has_diagram": false,
@@ -92,18 +82,8 @@
   },
   {
    "type": "text",
-   "html": "acceleration of free fall on the Earth",
-   "text": "acceleration of free fall on the Earth"
-  },
-  {
-   "type": "text",
-   "html": "The ratio is equal to 6.",
-   "text": "The ratio is equal to 6."
-  },
-  {
-   "type": "text",
-   "html": "acceleration of free fall on the Moon",
-   "text": "acceleration of free fall on the Moon"
+   "html": "The ratio \\(\\frac{\\text{acceleration of free fall on the Earth}}{\\text{acceleration of free fall on the Moon}}\\) is equal to 6.",
+   "text": "The ratio (accelerationoffreefallontheEarth)/(accelerationoffreefallontheMoon) is equal to 6."
   },
   {
    "type": "text",
@@ -111,14 +91,34 @@
    "text": "Air resistance is negligible for the object on the Earth and on the Moon."
   },
   {
-   "type": "figure",
-   "id": "9702_2022ON_13_q06_figA",
-   "caption": null
+   "type": "text",
+   "html": "\\(\\text{What is the ratio}\\ \\frac{T_{\\mathrm{E}}}{T_{\\mathrm{M}}}\\ ?\\)",
+   "text": "What is the ratio T_E/T_M ?"
   },
   {
-   "type": "text",
-   "html": "<b>D</b> 6",
-   "text": "D 6"
+   "type": "options",
+   "options": [
+    {
+     "label": "A",
+     "html": "\\(\\frac{1}{6}\\)",
+     "text": "1/6"
+    },
+    {
+     "label": "B",
+     "html": "\\(\\frac{1}{\\sqrt{6}}\\)",
+     "text": "1/(√6)"
+    },
+    {
+     "label": "C",
+     "html": "\\(\\sqrt{6}\\)",
+     "text": "√6"
+    },
+    {
+     "label": "D",
+     "html": "\\(6\\)",
+     "text": "6"
+    }
+   ]
   }
  ]
 }
