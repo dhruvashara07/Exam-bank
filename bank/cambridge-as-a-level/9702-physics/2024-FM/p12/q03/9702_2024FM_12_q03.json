@@ -35,19 +35,6 @@
    "caption": null,
    "part": "",
    "alt": ""
-  },
-  {
-   "page": 3,
-   "bbox": [
-    122.0,
-    634.5,
-    451.2,
-    671.1
-   ],
-   "id": "9702_2024FM_12_q03_figB",
-   "caption": null,
-   "part": "",
-   "alt": ""
   }
  ],
  "review": {
@@ -58,19 +45,23 @@
  "options": [
   {
    "label": "A",
-   "text": "T = 2π  "
+   "text": "T=2π (k/m)",
+   "tex": "T=2\\pi \\left(\\frac{k}{m}\\right)"
   },
   {
    "label": "B",
-   "text": "T = 2π  "
+   "text": "T=2π (m/k)",
+   "tex": "T=2\\pi \\left(\\frac{m}{k}\\right)"
   },
   {
    "label": "C",
-   "text": "T = 2π"
+   "text": "T=2π √(k/m)",
+   "tex": "T=2\\pi \\sqrt{\\frac{k}{m}}"
   },
   {
    "label": "D",
-   "text": "T = 2π"
+   "text": "T=2π √(m/k)",
+   "tex": "T=2\\pi \\sqrt{\\frac{m}{k}}"
   }
  ],
  "has_diagram": true,
@@ -114,16 +105,27 @@
    "text": "Which equation for T is homogeneous with respect to base units?"
   },
   {
-   "type": "figure",
-   "id": "9702_2024FM_12_q03_figB",
-   "caption": null
-  },
-  {
    "type": "options",
    "options": [
     {
      "label": "A",
-     "html": "<i>T</i> = 2π"
+     "html": "\\(T=2\\pi \\left(\\frac{k}{m}\\right)\\)",
+     "text": "T=2π (k/m)"
+    },
+    {
+     "label": "B",
+     "html": "\\(T=2\\pi \\left(\\frac{m}{k}\\right)\\)",
+     "text": "T=2π (m/k)"
+    },
+    {
+     "label": "C",
+     "html": "\\(T=2\\pi \\sqrt{\\frac{k}{m}}\\)",
+     "text": "T=2π √(k/m)"
+    },
+    {
+     "label": "D",
+     "html": "\\(T=2\\pi \\sqrt{\\frac{m}{k}}\\)",
+     "text": "T=2π √(m/k)"
     }
    ]
   }
