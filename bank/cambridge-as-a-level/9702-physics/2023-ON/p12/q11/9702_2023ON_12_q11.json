@@ -35,19 +35,6 @@
    "caption": null,
    "part": "",
    "alt": ""
-  },
-  {
-   "page": 6,
-   "bbox": [
-    92.0,
-    407.2,
-    315.0,
-    441.7
-   ],
-   "id": "9702_2023ON_12_q11_figB",
-   "caption": null,
-   "part": "",
-   "alt": ""
   }
  ],
  "review": {
@@ -58,19 +45,23 @@
  "options": [
   {
    "label": "A",
-   "text": ""
+   "text": "Fd/(√2)",
+   "tex": "\\frac{Fd}{\\sqrt{2}}"
   },
   {
    "label": "B",
-   "text": "Fd"
+   "text": "Fd",
+   "tex": "Fd"
   },
   {
    "label": "C",
-   "text": "Fd 2"
+   "text": "Fd√2",
+   "tex": "Fd\\sqrt{2}"
   },
   {
    "label": "D",
-   "text": "2Fd"
+   "text": "2Fd",
+   "tex": "2Fd"
   }
  ],
  "has_diagram": true,
@@ -109,16 +100,27 @@
    "text": "What is the moment of the force about the pivot?"
   },
   {
-   "type": "figure",
-   "id": "9702_2023ON_12_q11_figB",
-   "caption": null
-  },
-  {
    "type": "options",
    "options": [
     {
      "label": "A",
-     "html": "2 <b>D</b> 2<i>Fd</i>"
+     "html": "\\(\\frac{Fd}{\\sqrt{2}}\\)",
+     "text": "Fd/(√2)"
+    },
+    {
+     "label": "B",
+     "html": "\\(Fd\\)",
+     "text": "Fd"
+    },
+    {
+     "label": "C",
+     "html": "\\(Fd\\sqrt{2}\\)",
+     "text": "Fd√2"
+    },
+    {
+     "label": "D",
+     "html": "\\(2Fd\\)",
+     "text": "2Fd"
     }
    ]
   }
