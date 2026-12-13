@@ -31,19 +31,23 @@
  "options": [
   {
    "label": "A",
-   "text": ""
+   "text": "extension/(original length)",
+   "tex": "\\frac{\\text{extension}}{\\text{original length}}"
   },
   {
    "label": "B",
-   "text": ""
+   "text": "force/(cross-sectional area)",
+   "tex": "\\frac{\\text{force}}{\\text{cross-sectional area}}"
   },
   {
    "label": "C",
-   "text": ""
+   "text": "force/extension",
+   "tex": "\\frac{\\text{force}}{\\text{extension}}"
   },
   {
    "label": "D",
-   "text": ""
+   "text": "(Young modulus)/(original length)",
+   "tex": "\\frac{\\text{Young modulus}}{\\text{original length}}"
   }
  ],
  "has_diagram": false,
@@ -80,7 +84,7 @@
     },
     {
      "label": "B",
-     "html": "\\(\\frac{\\text{force}}{\\text{cross}-\\text{sectional area}}\\)"
+     "html": "\\(\\frac{\\text{force}}{\\text{cross-sectional area}}\\)"
     },
     {
      "label": "C",
