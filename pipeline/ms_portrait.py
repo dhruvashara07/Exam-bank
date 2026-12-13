@@ -401,7 +401,19 @@ def portrait_unit(u, W=523.0, widths=None, sizes=None, probe=False):
         ys = sorted({round(w['y']) for w in ws if w['s'] >= 9})
         ps += [y2 - y1 for y1, y2 in zip(ys, ys[1:]) if 11 <= y2 - y1 <= 17]
     pitch = statistics.median(ps) if ps else PITCH
-    # re-wrap the flexible columns: paragraphs per (band, column); 'cum' = extra lines added above a paragraph
+    if globals().get('ALEVEL'):                   # 9702 (Dhruv r67, 2026 MJ 41 2(b)(i)): an Answer / Guidance cell printed a blank
+        for b_ in range(nb):                      # line under the row top starts level with the row's first line
+            top_ = [t['y'] for (bb, cc), ws in cells.items() if bb == b_ for t in ws if t.get('s', 10) >= 8]
+            if not top_:
+                continue
+            y0_ = min(top_)
+            for (bb, cc), ws in list(cells.items()):
+                if bb != b_ or fixed[cc] or not ws:
+                    continue
+                d_ = min(t['y'] for t in ws if t.get('s', 10) >= 8) - y0_ if any(t.get('s', 10) >= 8 for t in ws) else 0
+                if d_ > 1.6 * pitch and not any(cx0(cc) - 1 <= r_[0] < cx0(cc) + old_w[cc] and bounds[b_] <= r_[1] < bounds[b_ + 1]
+                                                for r_ in decor):   # (underlines / bars stay with their words: not moved)
+                    cells[(bb, cc)] = [dict(t, y=round(t['y'] - d_, 2)) for t in ws]
     paras_of, band_extra = {}, [0] * nb
     for (b, c), ws in cells.items():
         if fixed[c]:
@@ -575,8 +587,8 @@ def portrait_unit(u, W=523.0, widths=None, sizes=None, probe=False):
             else:
                 v['lines'].append(rect(cur[0], cur[2], cur[1], cur[2] + cur[3])); cur = a[:]
         v['lines'].append(rect(cur[0], cur[2], cur[1], cur[2] + cur[3]))
-    if globals().get('CHEM'):                     # chemistry (Dhruv round 41, 2015 MJ 21 7(a)): the print's empty band under the
-        _trim_bottom(v)                           # content is not kept once the lines are re-wrapped (ERROR_PATTERNS 292)
+    if globals().get('CHEM') or globals().get('ALEVEL'):   # chemistry (Dhruv round 41, 2015 MJ 21 7(a)): the print's empty band under the
+        _trim_bottom(v)                           # (9702: Dhruv r67, 2026 MJ 41 2(b)(i) 'empty space')                           # content is not kept once the lines are re-wrapped (ERROR_PATTERNS 292)
     return v, {'mode': 'wrap', 'why': '', 'extra_lines': int(sum(band_extra)), 'cols': ncol, 'bands': nb,
                'edges': edges, 'new_edges': new_edges, 'new_w': new_w, 'old_w': old_w}
 

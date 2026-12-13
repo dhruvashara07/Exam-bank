@@ -2007,3 +2007,27 @@ GitHub pass 1 (run 48764468252, 17 min): 117/117 exact totals; 170 reasons (ms_t
 500. KNOWN (A2, cosmetic): Answer-cell big brackets around R1R2/(R1+R2) torn when the row is re-wrapped (2021 ON 33 q1, 2 rows;
      491 fixed the Guidance-cell case only). Greek letter glued to the next word in MS pictures ('θis', 'βconstant'; also in
      approved 2019 papers): the Symbol glyph's own advance holds the space.
+Round 67 (Dhruv, 2026-12-13, A2 round: 8 ok, 7 wrong; calibration 4/5) - fixed as classes, 9702-gated:
+501. (r67, 2023 MJ 11 q24) the drawing kept above an option row (486c) still held the question sentence ('What is the ratio
+     ... ?'): the figure now stops above the first sentence line (3+ words or the '?' line) under its lowest drawn piece.
+502. (r67, 2022 MJ 41 3(b)(ii)) '(Fully correct table: <table> )': the brackets around an inner table go (a lone ')' line
+     after 2+ table rules and its '(' word above, same x) - ms_layout._alev_paren_table, main row loop.
+503. (r67, 2026 MJ 41 2(d)(ii), 2021 ON 33 1(b)/1(c)) big brackets: Guidance with tall bracket pieces is laid out at FULL
+     size (491 had shrunk it to 81 %): its printed lines are kept whole and an overwide line breaks only at a gap outside
+     any bracket pair and not next to = + - x (_alev_line_wrap). Answer cells (cell re-wrap): a pair of big brackets with
+     everything between them is one token on its host line (the line with words outside the group). Empty space: a cell
+     printed with a blank first line starts at the row top (portrait wrap, not when underlines / bars are in it - that
+     sent 2026 MJ 33/37 1(d)(iii) to the cell fallback, caught in the blast), and 9702 rows trim an empty bottom band
+     (chemistry's _trim_bottom).
+504. (r67, 2026 MJ 44 1(c)) a Guidance cell that is ONLY a tick table (✓ under decreases / same / increases) repeats the
+     Answer: dropped, with the sub-row lines it spanned (Answer and Marks).
+505. (r67, 2022 FM 42 4(b)(iii)) scanned pictures in a mark scheme (3 in 2022 FM 42): paper brightness divided out (max
+     filter, blurred), strokes darkened (gamma 2.2), the paper white; an ink strip cut by the top/bottom edge with a blank
+     band between is whitened. Not a redraw - a vector redraw of a scan is not done automatically.
+506. (r67, 2022 ON 13 q06) fraction / root options as LaTeX text, not pictures: pipeline/alevel_tex.py reads words (italic,
+     Symbol Greek, sub/sup), stacked fractions (zero-height bars: an empty rect is never 'contained' - also fixed in
+     editable.fraction_tokens for 9702, bars up to 320 pt), root signs (tick + diagonal + overline), big Symbol brackets;
+     anything else -> None (pictures stay). Store: options {label, text (plain), tex}; the row is drawn from the page.
+     Bank (run.py): q['options'] with tex and an 'options' content block \( ... \); the question line that sat in the
+     dropped crop is added as a text block. 40/40 options of the 10 band cases read right, all parse in KaTeX.
+

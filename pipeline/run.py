@@ -568,6 +568,12 @@ def process(qp_path):
             editable.build(doc, q, msdoc)
         except Exception as e:                 # never lose a paper over it; the exact SVGs are the master copy
             q['review']['reasons'].append(f'editable content failed: {type(e).__name__}: {e}')
+        if q['type'] == 'mcq' and subjects.is_alevel(syl):   # 9702 (Dhruv r67): fraction / root options as LaTeX text
+            try:
+                import alevel_tex
+                alevel_tex.bank_options(doc, q)
+            except Exception as e:
+                q['review']['reasons'].append(f'LaTeX options failed: {type(e).__name__}: {e}')
         OPT = 'options not found as text (likely in a table or diagrams)'
         if q['type'] == 'mcq' and OPT in q['review']['reasons']:
             blocks = q.get('content', [])

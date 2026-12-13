@@ -109,6 +109,42 @@ def glyph_name_mark(doc, page, font, code):
     return '✓' if 'check' in n else '✗' if ('xmark' in n or 'cross' in n) else '→' if 'arrow' in n else None
 
 
+def _clean_scan(im):
+    """9702 (Dhruv r67, 2022 FM 42 4(b)(iii)): a scanned picture in a mark scheme (grey paper, shadows). The paper's
+    brightness is measured around every pixel (max filter, blurred) and divided out: the paper becomes white, the
+    strokes keep their colour and get darker. A clean picture (white paper already) is returned as it was."""
+    import numpy as np
+    from PIL import Image as _I, ImageFilter as _F
+    a = np.asarray(im.convert('RGB')).astype(np.float32)
+    L = a.mean(axis=2)
+    grey = ((L > 150) & (L < 243)).mean()
+    if grey < 0.35:                               # mostly white paper (or a dark photo): not a scan
+        return None
+    g = _I.fromarray(L.astype(np.uint8))
+    sm = g.resize((max(1, g.width // 4), max(1, g.height // 4)))
+    bg = sm.filter(_F.MaxFilter(9)).filter(_F.GaussianBlur(3)).resize(g.size)
+    bg = np.maximum(np.asarray(bg).astype(np.float32), 60.0)
+    out = np.clip(a * (255.0 / bg)[..., None], 0, 255)
+    Ln = out.mean(axis=2)
+    paper = Ln > 226
+    out = 255.0 * (out / 255.0) ** 2.2                # strokes darker (thin grey lines of the scan stay visible)
+    out[paper] = 255.0                             # the paper: white
+    ink = (~paper).any(axis=1)                     # a strip of ink cut by the top / bottom edge (the next sentence of the
+    H = len(ink)                                   # page, 2022 FM 42 Fig. 4.2): whitened when a blank band separates it
+    for rows in (range(H - 1, -1, -1), range(H)):
+        rows = list(rows)
+        k = 0
+        while k < len(rows) and ink[rows[k]]:
+            k += 1
+        b = k
+        while b < len(rows) and not ink[rows[b]]:
+            b += 1
+        if 0 < k <= 0.07 * H and b - k >= 0.02 * H and b < len(rows):
+            for r_ in rows[:k]:
+                out[r_] = 255.0
+    return _I.fromarray(out.astype(np.uint8), 'RGB')
+
+
 def _is_chem_doc(doc):
     import subjects
     return subjects.is_chem(subjects.path_syl(doc.name) or '')
@@ -612,7 +648,11 @@ def unit(doc, pno, clip, figs, cstyle, store, docname, ctx=None):
         #  and they were drawn twice = looked bold, 2025 ON 61 q4 / 51 q4, M1 round 32)
         if docname == 'ms':                   # white paper is transparent, so our lines stay visible around the picture
             from PIL import Image as _I
-            im_ = _I.frombytes('RGB', (pix.width, pix.height), pix.samples).convert('RGBA')
+            im_ = _I.frombytes('RGB', (pix.width, pix.height), pix.samples)
+            import subjects as _sj_s
+            if _sj_s.is_alevel(_sj_s.path_syl(doc.name) or ''):
+                im_ = _clean_scan(im_) or im_          # (r67) a scanned picture: white paper, no shadows
+            im_ = im_.convert('RGBA')
             px = [(rr, gg, bb, 0 if rr > 245 and gg > 245 and bb > 245 else 255) for rr, gg, bb, aa in im_.getdata()]
             im_.putdata(px); im_.save(os.path.join(store, 'figures', name))
         else:
@@ -1625,9 +1665,24 @@ def build(pid):
                 got_ = OPT.diagram_options(pg, b_, with_labels=True, strict=True) if b_ is not None else None   # crop (2024 MJ 12 q19)
                 if got_:
                     up_ = fitz.Rect(b.x0, b.y0, b.x1, min(b.y1, b_.y0 - 0.5))   # (486c) the drawing above the option row
+                    dr_ = [r for r in OPT._pieces(pg, up_) if not (r.height < 1.6 and r.width > 8)]
+                    if dr_:                         # (r67, 2023 MJ 11 q24) not the question sentence under the drawing
+                        lo_ = max(r.y1 for r in dr_)
+                        ln_ = {}
+                        for w in OPT.words(pg):
+                            if up_.contains(fitz.Rect(w[:4])) and w[1] > lo_ + 1:
+                                ln_.setdefault(round((w[1] + w[3]) / 2), []).append(w)
+                        st_ = [k for k, v in ln_.items() if len(v) >= 3 or any(w[4].endswith('?') for w in v)]
+                        if st_:
+                            up_.y1 = min(min(w[1] for w in ln_[k]) for k in st_) - 1
                     if up_.height > 8 and any(not (r.height < 1.6 and r.width > 8) for r in OPT._pieces(pg, up_)):
                         figs.append(save_figure(dict(f, bbox=list(up_), svg=None, clamp_y1=up_.y1), q, meta, qdoc, store))   # stays a figure
                     if not OPT._pieces(pg, b_):     # plain options ('12 N', '0.75'): editable text, no pictures
+                        continue
+                    import alevel_tex as _AT        # (Dhruv r67, 2022 ON 13 q06) fractions / roots read as LaTeX: the options
+                    tx_ = {k_: _AT.region_tex(pg, fitz.Rect(r_)) for k_, r_ in got_[0].items()}   # are text, not pictures
+                    if len(tx_) == 4 and all(tx_.values()):
+                        opts = [{'label': k_, 'text': tx_[k_][1], 'tex': tx_[k_][0]} for k_ in OPT.LETTERS]
                         continue
                     got, b = got_, b_
             regions, letters = got if got else (None, {})

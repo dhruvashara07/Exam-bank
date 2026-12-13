@@ -28,6 +28,8 @@ PUA = re.compile('[\ue000-\uf8ff]')
 
 
 # ---------------------------------------------------------------------------------------------------
+ALEV = False                       # 9702 (set by build)
+
 def spans_in(page, rect):
     """Text pieces whose centre lies inside rect: dicts with text, bbox, size, origin, bold, italic.
     Normal PDFs: one piece per span (font name tells bold/italic). Merged-font PDFs ('AllAndNone',
@@ -112,8 +114,9 @@ def fraction_tokens(page, rect, spans, figure_rects):
     toks, used = [], set()
     for d in page.get_drawings():
         r = d['rect']
-        if not (r.height < 1.6 and 4 < r.width < 170 and rect.contains(r)):
-            continue
+        inside_ = rect.contains(r) or (ALEV and r.height < 1.6 and rect.x0 <= r.x0 and r.x1 <= rect.x1 and rect.y0 <= r.y0 <= rect.y1)
+        if not (r.height < 1.6 and 4 < r.width < (320 if ALEV else 170) and inside_):   # (9702 r67: a zero-height bar is an empty rect,
+            continue                                                # never 'contained' - the fraction was read as flat text)
         if any(f.intersects(r) for f in figure_rects):
             continue
         y = (r.y0 + r.y1) / 2                       # baselines: numerator just above the bar, denominator below
@@ -512,9 +515,10 @@ def _chem_codes(doc):
 
 
 def build(doc, q, msdoc=None):
-    global CHEM
+    global CHEM, ALEV
     import subjects
     CHEM = subjects.is_chem(q.get('syllabus') or '')
+    ALEV = subjects.is_alevel(q.get('syllabus') or '')
     build_node(doc, q, q)
     if CHEM:                      # chemistry 2015+ PDFs put a BEL (\x07) before each paragraph: never in stored text (348)
         cm_ = {}

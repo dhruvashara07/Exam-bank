@@ -1016,6 +1016,103 @@ def _alev_old_practical(uniq, q):
     return out
 
 
+def _alev_paren_table(u):                     # (Dhruv r67, 2022 MJ 41 3(b)(ii)) '(Fully correct table: <table> )': the
+    ts_ = u['text']                       # brackets around an inner table go - a lone ')' line after the rules
+    cl_ = [t for t in ts_ if t['t'] == ')' and not any(o is not t and abs(o['y'] - t['y']) < 2.5 for o in ts_)]
+    if not cl_:
+        return u
+    c_ = cl_[0]
+    op_ = [t for t in ts_ if t['t'].startswith('(') and ')' not in t['t'] and t['y'] < c_['y'] - 20
+           and abs(t['x'] - c_['x']) < 6]
+    if not op_:
+        return u
+    o_ = max(op_, key=lambda t: t['y'])
+    hr_ = 0
+    for l in u.get('lines', []):
+        bb = MP._bbox(l['d']) if hasattr(MP, '_bbox') else None
+        if bb and bb[3] - bb[1] < 1.6 and bb[2] - bb[0] > 40 and o_['y'] < bb[1] < c_['y']:
+            hr_ += 1
+    if hr_ < 2:
+        return u
+    w1_ = o_['w'] / max(1, len(o_['t']))
+    out_ = [dict(t, t=t['t'][1:], x=round(t['x'] + w1_, 2), w=round(t['w'] - w1_, 2)) if t is o_ else t
+            for t in ts_ if t is not c_]
+    return dict(u, text=out_)
+
+
+def _alev_line_wrap(ws, lns, avail):
+    """9702 (Dhruv r67, 2026 MJ 41 2(d)(ii)): a Guidance block with tall brackets / stacked fractions at FULL size. Its
+    printed lines (a line = items whose heights overlap, so a bracket holds its fraction) are kept whole; a line wider than
+    the cell breaks only at a gap no item crosses ('Allow pV = NkT and' | 'p = (1/3)(Nm/V)<c2>'). Returns
+    [(dx, dy, item)] moves for tokens ('t') and lines ('l'), and the height; None when a piece cannot fit."""
+    items = [('t', t, t['x'], t['y'] - 0.78 * t.get('s', 10), t['x'] + t['w'], t['y'] + 0.25 * t.get('s', 10)) for t in ws]
+    items += [('l', l, bb[0], bb[1], bb[2], bb[3]) for l, bb in lns]
+    if not items:
+        return None
+    items.sort(key=lambda it: it[3])
+    rows = []
+    for it in items:                                   # vertical overlap = one printed line
+        if rows and it[3] < rows[-1]['y1'] - 0.5:
+            rows[-1]['its'].append(it); rows[-1]['y1'] = max(rows[-1]['y1'], it[5])
+        else:
+            rows.append({'its': [it], 'y0': it[3], 'y1': it[5]})
+    x0 = min(it[2] for it in items)
+    moves, cur = [], 0.0
+    prev_y1 = None
+    for r in rows:
+        gap = 0.0 if prev_y1 is None else max(2.0, r['y0'] - prev_y1)
+        cur += gap
+        its = sorted(r['its'], key=lambda it: it[2])
+        while its:
+            right = max(it[4] for it in its)
+            start = min(it[2] for it in its)
+            if right - start <= avail + 0.5:
+                cut = None
+            else:
+                spans = sorted((it[2], it[4]) for it in its)
+                holes, reach = [], spans[0][1]
+                for a, b in spans[1:]:
+                    if a > reach + 1.5:
+                        holes.append((reach, a))
+                    reach = max(reach, b)
+                ev = []                                # inside a pair of big brackets: no break
+                for it in its:
+                    if it[0] == 't':
+                        tt = it[1]['t']
+                        if '⎛' in tt or '⎞' in tt:
+                            ev.append((it[2], tt.count('⎛') - tt.count('⎞'), '⎞' in tt and '⎛' in tt))
+                def depth(x):
+                    d = 0
+                    for ex, de, both in sorted(ev):
+                        if ex < x:
+                            d += de
+                            if both:
+                                d = max(d, 1)
+                    return d
+                ops = {'=', '+', '−', '–', '-', '×', '/', '<', '>'}
+                def near(h, side):
+                    c = [it for it in its if it[0] == 't' and (abs(it[4] - h[0]) < 0.6 if side < 0 else abs(it[2] - h[1]) < 0.6)]
+                    return c[0][1]['t'] if c else ''
+                ok = [h for h in holes if h[0] - start <= avail + 0.5 and depth((h[0] + h[1]) / 2) == 0
+                      and near(h, -1) not in ops and near(h, 1) not in ops]
+                if not ok:
+                    return None
+                cut = ok[-1]
+            part = its if cut is None else [it for it in its if it[4] <= cut[0] + 0.1]
+            rest = [] if cut is None else [it for it in its if it[2] >= cut[1] - 0.1]
+            py0 = min(it[3] for it in part); py1 = max(it[5] for it in part)
+            dx = x0 - start
+            for it in part:
+                moves.append((it[0], it[1], dx, cur - py0))
+            cur += py1 - py0
+            if rest:
+                cur += 2.0
+            its = rest
+        prev_y1 = r['y1']
+    return moves, cur
+
+
+
 def _old_rows(units, q, L=44.0, M=W - 44.0):
     """Old portrait mark schemes (up to 2016 FM: no table, 'n (a) answer ... B1'): put them in OUR table, like every
     other year (Dhruv 2026-11-06: 'we want each ms in our guideline layout, consistency in all ms').
@@ -1151,6 +1248,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
             out_ = out2_
             return dict(u, text=out_) if out_ != u['text'] else u
         units = [_ungl_code(u) for u in units]
+
     qn = str(int(q['id'].rsplit('_q', 1)[1]))
     # 2002-2008 mark schemes (rules 16): codes in their own column (x ~0.8 of the width) and a running part total
     # ('6', '[8]', underlined) to the right of / under them; practical lists end with 'TOTAL 15'.
@@ -2363,6 +2461,9 @@ def _cell_layout(u, h, e1, e2, L, M, has_marks, outer, rr, cov=(), force=None, g
     def g_close(i, cum):
         if not guide or gstate['start'] is None or i < gstate['end']:
             return cum
+        if gstate['start'] in drop_g:                  # (r67) a tick table repeating the Answer: not drawn
+            gstate['start'] = None
+            return cum
         lo, hi = bounds[gstate['start']], bounds[gstate['end'] + 1]
         last = gstate['end'] + 1 == len(bounds) - 1
         inb_g = lambda y: lo <= y < hi or (last and y >= hi)
@@ -2406,6 +2507,18 @@ def _cell_layout(u, h, e1, e2, L, M, has_marks, outer, rr, cov=(), force=None, g
                             ybt_ = max(ybt_, bb_[3])
                     gstate['start'] = None
                     return max(cum, ybt_ + 6)
+                lw_ = _alev_line_wrap(ws_, g_['lines'], W - guide['G'] - 12) if MP.ALEVEL and len(tv_) < 2 and kk_ < 0.999 else None
+                if lw_:                                # (Dhruv r67) brackets at full size: lines broken between groups, not shrunk
+                    mv_, hgt_ = lw_
+                    for kind_, it_, dx_, dy_ in mv_:
+                        if kind_ == 't':
+                            n_ = dict(it_); n_['x'] = round(gx_ + it_['x'] + dx_ - x0_, 2); n_['y'] = round(gy_ + it_['y'] + dy_, 2)
+                            v['text'].append(n_)
+                        else:
+                            n_ = dict(it_); n_['d'] = _map_path(it_['d'], lambda x, d=dx_: gx_ + (x + d - x0_), lambda y, d=dy_: gy_ + y + d)
+                            v['lines'].append(n_)
+                    gstate['start'] = None
+                    return max(cum, gy_ + hgt_ + 4)
                 if kk_ < 0.8:                          # too small in the Guidance column: under the Answer lines
                     kk_ = min(1.0, (M - L - 12) / max(1.0, max(xe_) - x0_))   # inside the Answer column
                     gx_, gy_ = L + 6, cum + 6
@@ -2453,6 +2566,20 @@ def _cell_layout(u, h, e1, e2, L, M, has_marks, outer, rr, cov=(), force=None, g
         lines_l.setdefault(round(t['y']), []).append(t)
     span = lambda ws: (min(w['x'] for w in ws), max(w['x'] + w['w'] for w in ws))
     cum, sep_new, kmin, end_full = 0.0, [], 1.0, None
+    drop_g, drop_sep = [], set()                       # 9702 (Dhruv r67, 2026 MJ 44 1(c)): a Guidance cell that is ONLY a tick
+    if guide and MP.ALEVEL:                            # table (✓ under 'decreases / same / increases') repeats the Answer: it
+        i_ = 0                                         # goes, and so do the sub-row lines it spanned
+        while i_ < len(bounds) - 1:
+            j_ = i_
+            while j_ < len(seps) and not sep_g.get(seps[j_], True):
+                j_ += 1
+            lo_, hi_ = bounds[i_], bounds[min(j_ + 1, len(bounds) - 1)]
+            gt_ = [t for t in gd_t if lo_ <= t['y'] - 0.35 * t.get('s', 10) < hi_]
+            gv_ = {round(bb[0]) for l, bb in glines if lo_ <= (bb[1] + bb[3]) / 2 < hi_ and bb[2] - bb[0] < 1.3 and bb[3] - bb[1] > 8}
+            if gt_ and any('✓' in t['t'] for t in gt_) and len(gv_) >= 2 and len(gt_) <= 16 and all(len(t['t']) <= 10 for t in gt_):
+                drop_g.append(i_)
+                drop_sep |= {bounds[k + 1] for k in range(i_, j_)}
+            i_ = j_ + 1
     tabs = {}                                          # inner-table design (its column rules) -> [mins per band], reflowed?
     for i in range(len(bounds) - 1):
         b0, b1 = bounds[i], bounds[i + 1]
@@ -2602,7 +2729,38 @@ def _cell_layout(u, h, e1, e2, L, M, has_marks, outer, rr, cov=(), force=None, g
                         hy = line_of[id(min(host, key=lambda t: abs(t['y'] - (b[1] + 3))))]
                         for t in num + den:
                             line_of[id(t)] = hy
+            gid_ = {}
+            if MP.ALEVEL:                               # (Dhruv r67, 2021 ON 33 1(c)) a pair of BIG brackets and all between them
+                bp_ = sorted((t for t in TT if set(t['t']) & set('⎛⎜⎝⎞⎟⎠')), key=lambda t: t['x'])   # (a fraction) is ONE
+                cols_ = []                              # token on its host line: the wrap never tears it
+                for t in bp_:
+                    if cols_ and abs(t['x'] - cols_[-1][0]['x']) < 2:
+                        cols_[-1].append(t)
+                    else:
+                        cols_.append([t])
+                stk_, pairs_ = [], []
+                for c_ in cols_:
+                    tt_ = ''.join(t['t'] for t in c_)
+                    if '⎞' in tt_ and stk_:
+                        pairs_.append((stk_.pop(), c_))
+                    if '⎛' in tt_:
+                        stk_.append(c_)
+                for k_, (o_, c_) in enumerate(pairs_):
+                    top_ = min(t['y'] - t.get('s', 10) for t in o_ + c_); bot_ = max(t['y'] for t in o_ + c_)
+                    xa_, xb_ = min(t['x'] for t in o_), max(t['x'] + t['w'] for t in c_)
+                    mid_ = (top_ + bot_) / 2
+                    ing_ = lambda t: xa_ - 0.5 <= t['x'] + t['w'] / 2 <= xb_ + 0.5 and top_ - 1 <= t['y'] - 0.35 * t.get('s', 10) <= bot_ + 1
+                    hosts_ = [r for r in ref_y if top_ < r[0] < bot_ + 1 and any(
+                        not ing_(o) and o.get('s', 11) >= 8 and abs(o['y'] - r[0]) <= 1.5 for o in TT)]
+                    if not hosts_:
+                        continue
+                    hy_ = min(hosts_, key=lambda r: abs(r[0] - 3 - mid_))[1]
+                    for t in TT:
+                        if ing_(t):
+                            line_of[id(t)] = hy_; gid_[id(t)] = k_
             for t in TT:                                # a sub/superscript follows the word it is attached to ('2.8×10ᴺ')
+                if id(t) in gid_:
+                    continue
                 if t.get('s', 11) < 8:
                     base = [o for o in TT if o.get('s', 11) >= 8 and abs(o['y'] - t['y']) <= 7
                             and t['x'] - 3 <= o['x'] + o['w'] <= t['x'] + 1]
@@ -2616,7 +2774,9 @@ def _cell_layout(u, h, e1, e2, L, M, has_marks, outer, rr, cov=(), force=None, g
                 # pieces stacked over each other (a fraction) move as one token
                 toks = []
                 for t in sorted(ws, key=lambda t: t['x']):
-                    if toks and t['x'] < max(o['x'] + o['w'] for o in toks[-1]) - 0.5 and abs(t['y'] - toks[-1][0]['y']) > 2:
+                    if toks and id(t) in gid_ and any(gid_.get(id(o)) == gid_[id(t)] for o in toks[-1]):
+                        toks[-1].append(t)                 # (r67) inside one pair of big brackets
+                    elif toks and t['x'] < max(o['x'] + o['w'] for o in toks[-1]) - 0.5 and abs(t['y'] - toks[-1][0]['y']) > 2:
                         toks[-1].append(t)
                     elif toks and t['x'] - max(o['x'] + o['w'] for o in toks[-1]) < 2.0:
                         toks[-1].append(t)                 # no space between them ('2.8×10ᴺ'): never split
@@ -2624,6 +2784,8 @@ def _cell_layout(u, h, e1, e2, L, M, has_marks, outer, rr, cov=(), force=None, g
                         toks.append([t])
                 tx0 = lambda tk: min(o['x'] for o in tk); tw_ = lambda tk: max(o['x'] + o['w'] for o in tk) - tx0(tk)
                 span_y = max(t['y'] for t in ws) - min(t['y'] for t in ws)
+                if any(id(t) in gid_ for t in ws):       # (r67) a bracket group hangs ~1 line below its host line, not 2
+                    span_y = max(0.0, max(t['y'] for t in ws) - y_)
                 start = X(tx0(toks[0])); dx = 0.0; lh = max(t.get('s', 10) for t in ws) * 1.25 + span_y; prev = None; hang = None
                 for tk in toks:
                     if prev is not None:
@@ -2699,7 +2861,7 @@ def _cell_layout(u, h, e1, e2, L, M, has_marks, outer, rr, cov=(), force=None, g
                         if bb_ and bb_[2] - bb_[0] < 1.3 and abs(bb_[3] - tb) < 0.6:
                             v['lines'].append(_rect(bb_[0], tb, bb_[2], cum))
                 if i < len(bounds) - 2:
-                    sep_new.append((cum, (sep_m.get(bounds[i + 1], False), sep_g.get(bounds[i + 1], False)) if guide else sep_m.get(bounds[i + 1], False)))
+                    sep_new.append((cum, (sep_m.get(bounds[i + 1], False), sep_g.get(bounds[i + 1], False)) if guide else sep_m.get(bounds[i + 1], False))) if bounds[i + 1] not in drop_sep else None
                 elif full_:
                     end_full = cum                    # the row ends on the table's last line (no 2 pt gap under it)
                 continue
@@ -2818,7 +2980,7 @@ def _cell_layout(u, h, e1, e2, L, M, has_marks, outer, rr, cov=(), force=None, g
         cum = max([(b1 - b0) * kb + extra + cum] + [y for y in bot] + ([lbot + 6] if cols else []))   # room under an inner table's edge
         cum = g_close(i, cum)
         if i < len(bounds) - 2:
-            sep_new.append((cum, (sep_m.get(bounds[i + 1], False), sep_g.get(bounds[i + 1], False)) if guide else sep_m.get(bounds[i + 1], False)))
+            sep_new.append((cum, (sep_m.get(bounds[i + 1], False), sep_g.get(bounds[i + 1], False)) if guide else sep_m.get(bounds[i + 1], False))) if bounds[i + 1] not in drop_sep else None
     if force is None:
         # Dhruv, round 18 (2023 FM 42 q1): the same inner table in several sub-rows keeps ONE design - if one of them has
         # to be re-wrapped, all of them are, with the same column widths (the widest each column needs)
@@ -3365,6 +3527,8 @@ def build(q, store):
                 del names_[i_]
         expected = len(names_) if len(names_) >= 3 else None   # Question | Answer | Marks (| Guidance)
     for i, (r, u) in enumerate(uniq):
+        if MP.ALEVEL:
+            u = _alev_paren_table(u)
         v, info = MP.portrait_unit(u, widths=widths, sizes=sizes)
         if info['mode'] == 'wrap' and MP.ALEVEL and expected == 4 and len(info.get('edges') or []) >= 3:
             # 9702 2026 (Dhruv r64, 2026 MJ 44 1(c)): a tick table INSIDE the Guidance cell - its rules were moved line by line
