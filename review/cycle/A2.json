@@ -32,6 +32,10 @@
    {
     "start": "2026-12-11T11:29:38+00:00",
     "end": null
+   },
+   {
+    "start": "2026-12-13T17:06:09+00:00",
+    "end": null
    }
   ],
   "fix": []
@@ -54,6 +58,24 @@
    "start": "2026-12-11T11:04:48Z",
    "end": "2026-12-11T11:04:54Z",
    "minutes": 0.1
+  },
+  {
+   "id": 49132352198,
+   "name": "Question bank",
+   "branch": "main",
+   "conclusion": "failure",
+   "start": "2026-12-13T16:10:41Z",
+   "end": "2026-12-13T16:35:26Z",
+   "minutes": 24.8
+  },
+  {
+   "id": 49135389062,
+   "name": "Question bank",
+   "branch": "main",
+   "conclusion": "success",
+   "start": "2026-12-13T16:39:04Z",
+   "end": "2026-12-13T17:03:28Z",
+   "minutes": 24.4
   }
  ],
  "counts": {
@@ -150,6 +172,62 @@
    "fix": "",
    "found_by": "claude",
    "at": "2026-12-13T16:38:59+00:00"
+  },
+  {
+   "pattern": "501",
+   "kind": "new",
+   "what": "question sentence inside option-row figure",
+   "fix": "store: figure stops above sentence lines",
+   "found_by": "claude",
+   "at": "2026-12-13T17:06:09+00:00"
+  },
+  {
+   "pattern": "502",
+   "kind": "new",
+   "what": "( ) around an inner MS table",
+   "fix": "ms_layout._alev_paren_table",
+   "found_by": "claude",
+   "at": "2026-12-13T17:06:09+00:00"
+  },
+  {
+   "pattern": "503",
+   "kind": "repeat",
+   "what": "big brackets torn / shrunk Guidance / blank cell space",
+   "fix": "full-size line wrap, bracket group token, blank-led shift, trim bottom",
+   "found_by": "claude",
+   "at": "2026-12-13T17:06:09+00:00"
+  },
+  {
+   "pattern": "504",
+   "kind": "new",
+   "what": "Guidance tick table repeating the Answer",
+   "fix": "ms_layout drop_g",
+   "found_by": "claude",
+   "at": "2026-12-13T17:06:09+00:00"
+  },
+  {
+   "pattern": "505",
+   "kind": "new",
+   "what": "scanned MS pictures grey",
+   "fix": "store._clean_scan",
+   "found_by": "claude",
+   "at": "2026-12-13T17:06:09+00:00"
+  },
+  {
+   "pattern": "506",
+   "kind": "new",
+   "what": "fraction/root options as pictures",
+   "fix": "alevel_tex region_tex + bank_options",
+   "found_by": "claude",
+   "at": "2026-12-13T17:06:09+00:00"
+  },
+  {
+   "pattern": "507",
+   "kind": "new",
+   "what": "bank fraction LaTeX italic/spacing/empty option text",
+   "fix": "editable._alev_html_to_tex, run.py option text",
+   "found_by": "claude",
+   "at": "2026-12-13T17:06:09+00:00"
   }
  ],
  "tokens": [],
@@ -249,6 +327,46 @@
   {
    "at": "2026-12-13T16:38:59+00:00",
    "task": "error A2 --pattern"
+  },
+  {
+   "at": "2026-12-13T17:05:57+00:00",
+   "task": "round 67 closed (7 wrong) -> fixes 501-507, all 9702 rebuilt twice, round 68 published (8 rechecks)"
+  },
+  {
+   "at": "2026-12-13T17:06:09+00:00",
+   "task": "gh A2 49132352198"
+  },
+  {
+   "at": "2026-12-13T17:06:09+00:00",
+   "task": "error A2 --pattern"
+  },
+  {
+   "at": "2026-12-13T17:06:09+00:00",
+   "task": "error A2 --pattern"
+  },
+  {
+   "at": "2026-12-13T17:06:09+00:00",
+   "task": "error A2 --pattern"
+  },
+  {
+   "at": "2026-12-13T17:06:09+00:00",
+   "task": "error A2 --pattern"
+  },
+  {
+   "at": "2026-12-13T17:06:09+00:00",
+   "task": "error A2 --pattern"
+  },
+  {
+   "at": "2026-12-13T17:06:09+00:00",
+   "task": "error A2 --pattern"
+  },
+  {
+   "at": "2026-12-13T17:06:09+00:00",
+   "task": "error A2 --pattern"
+  },
+  {
+   "at": "2026-12-13T17:06:09+00:00",
+   "task": "phase A2 review"
   }
  ]
 }

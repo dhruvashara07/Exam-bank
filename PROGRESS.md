@@ -8,11 +8,13 @@ Read this first in every session. Update it before ending a session.
   WAITING FOR DHRUV: check page T0b https://claude.ai/artifact/Pxih5gDxfcj5h4VB1hnWR3 (17 items: 5 rules, 2 unclear,
   10 random). Next: db_list collection T0b, apply answers, write docs/TOPIC_RULES.md, update TOPIC_LESSONS accuracy,
   then batch T1 (E3 by year, newest first) with the same method.
-- PIPELINE NEXT (pipeline track, docs/ALEVEL_PLAN.md): 2026-12-11 (chat 3) Task 1 done: 486 (MCQ option crops) + 491
-  (Guidance brackets) fixed, A0 58/58 + A1 95/95 approved. Batch A2 (2021-FM .. 2023-ON, 117 papers, 117/117 exact) built,
-  two passes, Claude check done; fixes 486c / 495-497 (known 498-500, 2023 ON 41 3(c)(ii) superscript ahead of r).
-  WAITING FOR DHRUV: round 67 (15 items) on https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8 (shared account).
-  NEXT: read feedback_r67 (db_list), fix wrong items as classes (9702-gated), approve A2 (117), docs; then A3 2018-2020.
+- PIPELINE NEXT (pipeline track, docs/ALEVEL_PLAN.md): 2026-12-13 (chat 3) round 67 closed (15 answers, 7 wrong). Fixed as
+  classes 501-507 (LaTeX fraction / root MCQ options, big brackets whole at full size, tick-table Guidance dropped, blank-led
+  cells / empty bottoms trimmed, '(table)' brackets, question line out of the option-row picture, scanned MS pictures cleaned,
+  bank fractions italic / spacing / option text). All 9702 rebuilt on GitHub, blast checked (MS 29 + MCQ 14 + bank 30).
+  A0 + A1 approvals kept (cuts unchanged). WAITING FOR DHRUV: round 68 (8 rechecks) on
+  https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8 (shared account).
+  NEXT: read feedback_r68 (db_list), fix any wrong, close 68, approve A2 (117 pending), docs; then A3 2018-2020.
 
 ## Chemistry 0620 (started 2026-11-25) - plan: docs/CHEM_PLAN.md, entry: docs/START_HERE.md, steps: docs/PLAYBOOK.md
 - 2026-11-25: analysis + CHEM_PLAN.md (Dhruv's decisions D1-D4: Unicode like physics + LaTeX only where needed; MS columns

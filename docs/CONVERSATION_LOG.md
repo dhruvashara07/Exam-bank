@@ -989,3 +989,10 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   option row (caught in pass 2's collateral list) and turned plain options into pictures - fixed before the round. A store
   verify run wrote repair pictures into the working tree twice (local-build noise, reverted). The 2-row enlargement (499) took
   ~25 min without finding the cause -> known.
+- 2026-12-13 (same chat): Dhruv "review is done": round 67 = 8 ok, 7 wrong (brackets, '(table)' bracket, small Guidance /
+  empty space, tick table, scanned picture, LaTeX options, question line inside a picture). Fixed as classes 501-507, two
+  GitHub rebuilds of all 9702, round 68 (7 rechecks + 1 collateral) published.
+- Slow / repeat: the blank-led-cell shift moved words without their underlines and sent 2026 MJ 33/37 1(d)(iii) to the cell
+  fallback - caught only by comparing row modes old/new (make that the first blast check). The first rebuild dispatch used
+  reasons 'pass3' (not a command) - only the reasons step failed; omit reasons for a plain rebuild. The bank blast found the
+  editable fraction gaps (507) that the store renders could not show - always KaTeX-check all bank formulas after a bank change.
