@@ -1,0 +1,380 @@
+{
+ "id": "9702_2016MJ_42_q11",
+ "number": 11,
+ "segments": [
+  {
+   "page": 22,
+   "bbox": [
+    30.0,
+    61.3,
+    570.0,
+    268.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 48.5,
+    "height_pt": 206.7
+   }
+  }
+ ],
+ "text": "A bridge rectifier contains four ideal diodes A, B, C and D, as shown in Fig. 11.1.\n%\n$\ninput\n9\n'\n&\n/\n\u0015\u0011\u0017\u0003N\n1\nThe output of the rectifier is connected to a load Lof resistance 2.4 kΩ.",
+ "marks": 7,
+ "figures": [
+  {
+   "caption": "Fig. 11.1",
+   "page": 22,
+   "bbox": [
+    158.0,
+    86.5,
+    438.0,
+    240.0
+   ],
+   "id": "9702_2016MJ_42_q11_fig11-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 11.2",
+   "page": 22,
+   "bbox": [
+    85.0,
+    341.5,
+    509.0,
+    615.5
+   ],
+   "id": "9702_2016MJ_42_q11b_fig11-2",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 22,
+     "bbox": [
+      30.0,
+      274.5,
+      570.0,
+      294.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 19.5
+     }
+    }
+   ],
+   "text": "On Fig. 11.1, mark with the letter P the positive terminal of the load.\n[1]",
+   "marks": 1,
+   "path": "11(a)",
+   "mark_scheme": [
+    {
+     "label": "11(a)",
+     "text": "",
+     "codes": [
+      "B1",
+      "[1]"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        36.0,
+        476.6,
+        559.0,
+        497.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "On Fig. 11.1, mark with the letter P the positive terminal of the load.",
+     "text": "On Fig. 11.1, mark with the letter P the positive terminal of the load."
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 22,
+     "bbox": [
+      30.0,
+      300.5,
+      570.0,
+      798.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "r.m.s. current  =   …… A  [2]",
+      "working_gap_pt": 144.6,
+      "height_pt": 497.5
+     }
+    }
+   ],
+   "text": "The variation with time t of the potential difference V across the input to the rectifier is shown\nin Fig. 11. 2.\n8\n6\nLQSXW\n9/V\n4\n2\n0\nW\n–2\n–4\n–6\n–8\nCalculate the root-mean-square (r.m.s.) current in the load L.\nr.m.s. current  =   ..................................................... A  [2]",
+   "marks": 2,
+   "path": "11(b)",
+   "mark_scheme": [
+    {
+     "label": "11(b)",
+     "text": "= 6.0 / √2 = 4.24 V\n3\n= 4.24 / (2.4 × 10 )\n–3\n= 1.8 × 10 A",
+     "codes": [
+      "C1",
+      "A1",
+      "[2]"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        36.0,
+        514.6,
+        559.0,
+        575.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The variation with time <i>t</i> of the potential difference<i> V</i> across the input to the rectifier is shown in Fig. 11. 2.",
+     "text": "The variation with time t of the potential difference V across the input to the rectifier is shown in Fig. 11. 2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2016MJ_42_q11b_fig11-2",
+     "caption": "Fig. 11.2"
+    },
+    {
+     "type": "text",
+     "html": "Calculate the root-mean-square (r.m.s.) current in the load L.",
+     "text": "Calculate the root-mean-square (r.m.s.) current in the load L."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "r.m.s. current =",
+     "unit": "A"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 23,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      80.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 19.2
+     }
+    }
+   ],
+   "text": "The potential difference across the load L is to be smoothed using a capacitor.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 23,
+       "bbox": [
+        30.0,
+        87.3,
+        570.0,
+        106.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 19.2
+       }
+      }
+     ],
+     "text": "On Fig. 11.1, draw the symbol for a capacitor, connected to produce smoothing.\n[1]",
+     "marks": 1,
+     "path": "11(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "11(c)(i)",
+       "text": "",
+       "codes": [
+        "B1",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          36.0,
+          592.8,
+          559.0,
+          613.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "On Fig. 11.1, draw the symbol for a capacitor, connected to produce smoothing.",
+       "text": "On Fig. 11.1, draw the symbol for a capacitor, connected to produce smoothing."
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 23,
+       "bbox": [
+        30.0,
+        108.3,
+        570.0,
+        200.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 92.2
+       }
+      }
+     ],
+     "text": "The minimum potential difference across the load L with the smoothing capacitor\nconnectedis 3.0 V.\nOn Fig. 11.2, sketch the variation with time t of the potential difference across the load L.\n[3]\n[Total: 7]",
+     "marks": 3,
+     "path": "11(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "11(c)(ii)",
+       "text": "correct curvature on line (gradient becoming more shallow)\nline drawn as for full-wave rectified",
+       "codes": [
+        "M1",
+        "A1",
+        "A1",
+        "[3]"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          36.0,
+          618.1,
+          559.0,
+          689.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The minimum potential difference across the load L with the smoothing capacitor connected is 3.0 V.",
+       "text": "The minimum potential difference across the load L with the smoothing capacitor connected is 3.0 V."
+      },
+      {
+       "type": "text",
+       "html": "On Fig. 11.2, sketch the variation with time <i>t</i> of the potential difference across the load L.",
+       "text": "On Fig. 11.2, sketch the variation with time t of the potential difference across the load L."
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "11(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The potential difference across the load L is to be smoothed using a capacitor.",
+     "text": "The potential difference across the load L is to be smoothed using a capacitor."
+    }
+   ]
+  }
+ ],
+ "total_marks": 7,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2016,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A bridge rectifier contains four ideal diodes A, B, C and D, as shown in Fig. 11.1.",
+   "text": "A bridge rectifier contains four ideal diodes A, B, C and D, as shown in Fig. 11.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2016MJ_42_q11_fig11-1",
+   "caption": "Fig. 11.1"
+  },
+  {
+   "type": "text",
+   "html": "The output of the rectifier is connected to a load L of resistance 2.4 kΩ.",
+   "text": "The output of the rectifier is connected to a load L of resistance 2.4 kΩ."
+  }
+ ]
+}

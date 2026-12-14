@@ -1,0 +1,317 @@
+{
+ "id": "9702_2016MJ_42_q13",
+ "number": 13,
+ "segments": [],
+ "text": "",
+ "marks": 8,
+ "figures": [
+  {
+   "caption": "Fig. 13.1",
+   "page": 26,
+   "bbox": [
+    165.0,
+    207.0,
+    430.0,
+    463.0
+   ],
+   "id": "9702_2016MJ_42_q13b_fig13-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 13.2",
+   "page": 27,
+   "bbox": [
+    29.5,
+    66.0,
+    566.5,
+    423.0
+   ],
+   "id": "9702_2016MJ_42_q13b_fig13-2",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 26,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      158.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 97.2
+     }
+    }
+   ],
+   "text": "Explain what is meant by gamma radiation (γ-radiation).\n...................................................................................................................................................\n...................................................................................................................................................\n.............................................................................................................................................. [2]",
+   "marks": 2,
+   "path": "13(a)",
+   "mark_scheme": [
+    {
+     "label": "13(a)",
+     "text": "",
+     "codes": [
+      "M1",
+      "A1",
+      "[2]"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        36.0,
+        312.2,
+        559.0,
+        358.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Explain what is meant by <i>gamma radiation</i> (γ<i>-radiation</i>).",
+     "text": "Explain what is meant by gamma radiation (γ-radiation)."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 26,
+     "bbox": [
+      30.0,
+      165.3,
+      570.0,
+      530.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 63.7,
+      "height_pt": 364.7
+     }
+    },
+    {
+     "page": 27,
+     "bbox": [
+      30.0,
+      65.0,
+      570.0,
+      683.5
+     ],
+     "continued": true,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "μ  =   …… mm−1  [4]",
+      "working_gap_pt": 141.7,
+      "height_pt": 618.5
+     }
+    }
+   ],
+   "text": "A source of gamma radiation is placed a fixed distance away from a detector and counter, as\nillustrated in Fig. 13.1.\nWR\u0003FRXQWHU\nGHWHFWRU\nOHDG\u0003VKHHW\n[\nVKLHOGLQJ\nVRXUFH\nA sheet of lead of thickness x is placed between the source and the detector.\nThe average count rate C, corrected for background, is recorded. This is repeated for different\nvalues of x.\nThe variation with thickness x of ln C is shown in Fig. 13.2.\n4.00\n3.75\nln(&/s–1)\n3.50\n3.25\n3.00\n2.75\n0\n2\n4\n6\n8\n10\n12\n14\n16\n[/mm\nThe absorption of gamma radiation in lead may be represented by the equation\nC  =  C0 e−μx\nwhere C0 is the count rate for x = 0 and μ is the linear attenuation (absorption) coefficient.\nUse Fig. 13.2 to determine the linear attenuation coefficient μ for this gamma radiation in lead.\nμ  =   .............................................. mm−1  [4]",
+   "marks": 4,
+   "path": "13(b)",
+   "mark_scheme": [
+    {
+     "label": "13(b)",
+     "text": "0\n–1\n–1\n–1\n(within ±0.004 mm , 1 mark; within ±0.002 mm , 2 marks)",
+     "codes": [
+      "B1",
+      "B1",
+      "A2",
+      "[4]"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        36.0,
+        375.4,
+        559.0,
+        474.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A source of gamma radiation is placed a fixed distance away from a detector and counter, as illustrated in Fig. 13.1.",
+     "text": "A source of gamma radiation is placed a fixed distance away from a detector and counter, as illustrated in Fig. 13.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2016MJ_42_q13b_fig13-1",
+     "caption": "Fig. 13.1"
+    },
+    {
+     "type": "text",
+     "html": "A sheet of lead of thickness <i>x</i> is placed between the source and the detector. The average count rate <i>C</i>, corrected for background, is recorded. This is repeated for different values of <i>x</i>. The variation with thickness <i>x</i> of ln <i>C</i> is shown in Fig. 13.2.",
+     "text": "A sheet of lead of thickness x is placed between the source and the detector. The average count rate C, corrected for background, is recorded. This is repeated for different values of x. The variation with thickness x of ln C is shown in Fig. 13.2."
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 63.7
+    },
+    {
+     "type": "figure",
+     "id": "9702_2016MJ_42_q13b_fig13-2",
+     "caption": "Fig. 13.2"
+    },
+    {
+     "type": "text",
+     "html": "The absorption of gamma radiation in lead may be represented by the equation",
+     "text": "The absorption of gamma radiation in lead may be represented by the equation"
+    },
+    {
+     "type": "text",
+     "html": "μ<i>x</i>",
+     "text": "μx"
+    },
+    {
+     "type": "text",
+     "html": "<i>C</i> = <i>C</i><sub>0</sub> e<sup>−</sup>",
+     "text": "C = C0 e−"
+    },
+    {
+     "type": "text",
+     "html": "where <i>C</i><sub>0</sub> is the count rate for <i>x</i> = 0 and μ is the linear attenuation (absorption) coefficient.",
+     "text": "where C0 is the count rate for x = 0 and μ is the linear attenuation (absorption) coefficient."
+    },
+    {
+     "type": "text",
+     "html": "Use Fig. 13.2 to determine the linear attenuation coefficient μ for this gamma radiation in lead.",
+     "text": "Use Fig. 13.2 to determine the linear attenuation coefficient μ for this gamma radiation in lead."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "μ =",
+     "unit": "mm−1"
+    },
+    {
+     "type": "marks",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 28,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      223.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 162.2
+     }
+    }
+   ],
+   "text": "The value of μ calculated in (b) is for gamma radiation in lead.\nSuggest and explain whether the value of μ for aluminium would be the same, greater or\nsmaller.\n...................................................................................................................................................\n...................................................................................................................................................\n.............................................................................................................................................. [2]\n[Total: 8]",
+   "marks": 2,
+   "path": "13(c)",
+   "mark_scheme": [
+    {
+     "label": "13(c)",
+     "text": "",
+     "codes": [
+      "M1",
+      "A1",
+      "[2]"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        36.0,
+        491.8,
+        559.0,
+        563.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The value of μ calculated in <b>(b)</b> is for gamma radiation in lead.",
+     "text": "The value of μ calculated in (b) is for gamma radiation in lead."
+    },
+    {
+     "type": "text",
+     "html": "Suggest and explain whether the value of μ for aluminium would be the same, greater or smaller.",
+     "text": "Suggest and explain whether the value of μ for aluminium would be the same, greater or smaller."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "total_marks": 8,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2016,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

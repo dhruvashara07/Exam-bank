@@ -1,0 +1,291 @@
+{
+ "id": "9702_2016MJ_41_q08",
+ "number": 8,
+ "segments": [
+  {
+   "page": 18,
+   "bbox": [
+    30.0,
+    61.3,
+    570.0,
+    333.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 62.8,
+    "height_pt": 271.7
+   }
+  }
+ ],
+ "text": "8\nThe circuit of an inverting amplifier incorporating an ideal operational amplifier (op-amp) is shown\nin Fig. 8.1.\nR1\n+V\nR2\nP\n–\n+\nVIN\nVOUT\n–V",
+ "marks": 9,
+ "figures": [
+  {
+   "caption": "Fig. 8.1",
+   "page": 18,
+   "bbox": [
+    149.5,
+    102.5,
+    447.5,
+    331.0
+   ],
+   "id": "9702_2016MJ_41_q08_fig8-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 8.2",
+   "page": 19,
+   "bbox": [
+    182.5,
+    87.5,
+    412.5,
+    243.5
+   ],
+   "id": "9702_2016MJ_41_q08c_fig8-2",
+   "part": "(c)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 18,
+     "bbox": [
+      30.0,
+      339.5,
+      570.0,
+      437.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 97.5
+     }
+    }
+   ],
+   "text": "Explain why point P is known as a virtual earth.\n...................................................................................................................................................\n...................................................................................................................................................\n.............................................................................................................................................. [3]",
+   "marks": 3,
+   "path": "8(a)",
+   "mark_scheme": [
+    {
+     "label": "8(a)",
+     "text": "+\n–\n–",
+     "codes": [
+      "B1",
+      "M1",
+      "A1",
+      "[3]"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        36.0,
+        251.4,
+        559.0,
+        322.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Explain why point P is known as a <i>virtual earth</i>.",
+     "text": "Explain why point P is known as a virtual earth."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 18,
+     "bbox": [
+      30.0,
+      443.5,
+      570.0,
+      643.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 144.6,
+      "height_pt": 200.0
+     }
+    }
+   ],
+   "text": "Derive an expression, in terms of the resistances R1 and R2, for the gain of the amplifier\ncircuit.\nExplain your working.\n[3]",
+   "marks": 3,
+   "path": "8(b)",
+   "mark_scheme": [
+    {
+     "label": "8(b)",
+     "text": "2\n1\n(– 0) = IR and (0) – V\n= IR\n2\nOUT\n1\n/ V\n= –R / R\nIN\n1\n2",
+     "codes": [
+      "B1",
+      "M1",
+      "A1",
+      "[3]"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        36.0,
+        340.0,
+        559.0,
+        438.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Derive an expression, in terms of the resistances <i>R</i><sub>1</sub> and <i>R</i><sub>2</sub>, for the gain of the amplifier circuit. Explain your working.",
+     "text": "Derive an expression, in terms of the resistances R1 and R2, for the gain of the amplifier circuit. Explain your working."
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 144.6
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 19,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      310.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 75.8,
+      "height_pt": 249.2
+     }
+    }
+   ],
+   "text": "A relay and the output terminals of the amplifier circuit are shown in Fig. 8.2.\nVOUT\nOn Fig. 8.2, show how the relay may be connected to the amplifier output so that the relay\noperates only when VOUT is positive.\n[3]\n[Total: 9]",
+   "marks": 3,
+   "path": "8(c)",
+   "mark_scheme": [
+    {
+     "label": "8(c)",
+     "text": "and earth\nOUT\nand coil or between coil and earth\nOUT",
+     "codes": [
+      "M1",
+      "M1",
+      "A1",
+      "[3]"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        36.0,
+        454.5,
+        559.0,
+        525.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A relay and the output terminals of the amplifier circuit are shown in Fig. 8.2.",
+     "text": "A relay and the output terminals of the amplifier circuit are shown in Fig. 8.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2016MJ_41_q08c_fig8-2",
+     "caption": "Fig. 8.2"
+    },
+    {
+     "type": "text",
+     "html": "On Fig. 8.2, show how the relay may be connected to the amplifier output so that the relay operates only when <i>V</i><sub>OUT</sub> is positive.",
+     "text": "On Fig. 8.2, show how the relay may be connected to the amplifier output so that the relay operates only when VOUT is positive."
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 75.8
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "total_marks": 9,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2016,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 1,
+ "paper_code": "9702/41",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "The circuit of an inverting amplifier incorporating an ideal operational amplifier (op-amp) is shown in Fig. 8.1.",
+   "text": "The circuit of an inverting amplifier incorporating an ideal operational amplifier (op-amp) is shown in Fig. 8.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2016MJ_41_q08_fig8-1",
+   "caption": "Fig. 8.1"
+  }
+ ]
+}

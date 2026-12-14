@@ -1,0 +1,412 @@
+{
+ "id": "9702_2016MJ_42_q08",
+ "number": 8,
+ "segments": [
+  {
+   "page": 16,
+   "bbox": [
+    30.0,
+    61.3,
+    570.0,
+    80.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 4.0,
+    "height_pt": 19.2
+   }
+  }
+ ],
+ "text": "8\nAn ideal operational amplifier (op-amp) has infinite voltage gain and infinite slew rate.",
+ "marks": 9,
+ "figures": [
+  {
+   "caption": "Fig. 8.1",
+   "page": 16,
+   "bbox": [
+    140.5,
+    323.0,
+    453.0,
+    542.5
+   ],
+   "id": "9702_2016MJ_42_q08b_fig8-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 8.2",
+   "page": 17,
+   "bbox": [
+    132.5,
+    102.5,
+    460.0,
+    263.0
+   ],
+   "id": "9702_2016MJ_42_q08c_fig8-2",
+   "part": "(c)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 8.3",
+   "page": 17,
+   "bbox": [
+    131.5,
+    312.5,
+    462.5,
+    530.5
+   ],
+   "id": "9702_2016MJ_42_q08c_fig8-3",
+   "part": "(c)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      87.3,
+      570.0,
+      106.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 19.2
+     }
+    }
+   ],
+   "text": "State what is meant by",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        30.0,
+        113.3,
+        570.0,
+        184.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 71.2
+       }
+      }
+     ],
+     "text": "the voltage gain,\n...........................................................................................................................................\n...................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "8(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "8(a)(i)",
+       "text": "gain = voltage output / voltage input",
+       "codes": [
+        "B1",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          366.9,
+          559.0,
+          387.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the <i>voltage gain</i>,",
+       "text": "the voltage gain,"
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        30.0,
+        191.3,
+        570.0,
+        288.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 97.2
+       }
+      }
+     ],
+     "text": "infinite slew rate.\n...........................................................................................................................................\n...........................................................................................................................................\n...................................................................................................................................... [2]",
+     "marks": 2,
+     "path": "8(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "8(a)(ii)",
+       "text": "OUT\noccur immediately when V\nchanges\nIN\nor\nchanges in V\nIN\nresult in immediate changes to V\nOUT",
+       "codes": [
+        "M1",
+        "A1",
+        "(M1)",
+        "(A1)",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          392.2,
+          559.0,
+          489.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "<i>infinite slew rate</i>.",
+       "text": "infinite slew rate."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "8(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "State what is meant by",
+     "text": "State what is meant by"
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      295.3,
+      570.0,
+      764.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "resistance  =   …… Ω  [2]",
+      "working_gap_pt": 144.6,
+      "height_pt": 469.2
+     }
+    }
+   ],
+   "text": "A non-inverting amplifier circuit incorporating an ideal op-amp is shown in Fig. 8.1.\n5\n\u000e\u001c\u00039\n–\n+\n²\u001c\u00039\n\u0014\u0011\u0018\u0003N1\n9287\n9,1\nThe supply to the op-amp is +9 V / −9 V.\nThe voltage gain of the amplifier circuit is 12.\nDetermine the resistance of resistor R.\nresistance  =   ..................................................... Ω  [2]",
+   "marks": 2,
+   "path": "8(b)",
+   "mark_scheme": [
+    {
+     "label": "8(b)",
+     "text": "3",
+     "codes": [
+      "C1",
+      "A1",
+      "[2]"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        36.0,
+        506.8,
+        559.0,
+        553.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A non-inverting amplifier circuit incorporating an ideal op-amp is shown in Fig. 8.1.",
+     "text": "A non-inverting amplifier circuit incorporating an ideal op-amp is shown in Fig. 8.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2016MJ_42_q08b_fig8-1",
+     "caption": "Fig. 8.1"
+    },
+    {
+     "type": "text",
+     "html": "The supply to the op-amp is +9 V / −9 V. The voltage gain of the amplifier circuit is 12.",
+     "text": "The supply to the op-amp is +9 V / −9 V. The voltage gain of the amplifier circuit is 12."
+    },
+    {
+     "type": "text",
+     "html": "Determine the resistance of resistor R.",
+     "text": "Determine the resistance of resistor R."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "resistance =",
+     "unit": "Ω"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 17,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      571.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 20.2,
+      "height_pt": 510.2
+     }
+    }
+   ],
+   "text": "For the circuit of Fig. 8.1, the variation with time t of the input potential VIN to the amplifier is\nshown in Fig. 8.2.\n1.0\n9IN/V\n0.5\n0\n\u0013\nW\u0014\nW\u0015\nW\n–0.5\n–1.0\nOn Fig. 8.3, show the variation with time t of the output potential VOUT for time t = 0 to time\nt = t2.\n15\n9OUT/V\n10\n5\n0\n\u0013\nW\u0014\nW\u0015\nW\n–5\n–10\n–15\n[4]\n[Total: 9]",
+   "marks": 4,
+   "path": "8(c)",
+   "mark_scheme": [
+    {
+     "label": "8(c)",
+     "text": "1\n1\n1\n2",
+     "codes": [
+      "B1",
+      "B1",
+      "B1",
+      "B1",
+      "[4]"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        36.0,
+        571.7,
+        559.0,
+        669.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "For the circuit of Fig. 8.1, the variation with time <i>t</i> of the input potential <i>V</i><sub>IN</sub> to the amplifier is shown in Fig. 8.2.",
+     "text": "For the circuit of Fig. 8.1, the variation with time t of the input potential VIN to the amplifier is shown in Fig. 8.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2016MJ_42_q08c_fig8-2",
+     "caption": "Fig. 8.2"
+    },
+    {
+     "type": "text",
+     "html": "On Fig. 8.3, show the variation with time <i>t</i> of the output potential <i>V</i><sub>OUT</sub> for time <i>t</i> = 0 to time <i>t</i> = <i>t</i><sub>2</sub>.",
+     "text": "On Fig. 8.3, show the variation with time t of the output potential VOUT for time t = 0 to time t = t2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2016MJ_42_q08c_fig8-3",
+     "caption": "Fig. 8.3"
+    },
+    {
+     "type": "marks",
+     "value": 4
+    }
+   ]
+  }
+ ],
+ "total_marks": 9,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2016,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "An ideal operational amplifier (op-amp) has infinite voltage gain and infinite slew rate.",
+   "text": "An ideal operational amplifier (op-amp) has infinite voltage gain and infinite slew rate."
+  }
+ ]
+}
