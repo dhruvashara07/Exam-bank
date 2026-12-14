@@ -58,19 +58,23 @@
  "options": [
   {
    "label": "A",
-   "text": ""
+   "text": "(mgs sin α)/Fv",
+   "tex": "\\frac{mgs\\ \\sin \\alpha}{Fv}"
   },
   {
    "label": "B",
-   "text": ""
+   "text": "mv/Fs",
+   "tex": "\\frac{mv}{Fs}"
   },
   {
    "label": "C",
-   "text": ""
+   "text": "(mv^2)/2Fs",
+   "tex": "\\frac{mv^{2}}{2Fs}"
   },
   {
    "label": "D",
-   "text": ""
+   "text": "(mg sin α)/F",
+   "tex": "\\frac{mg\\ \\sin \\alpha}{F}"
   }
  ],
  "has_diagram": true,
@@ -107,6 +111,36 @@
    "type": "figure",
    "id": "9702_2017ON_12_q17_figB",
    "caption": null
+  },
+  {
+   "type": "text",
+   "html": "\\(\\text{What is the ratio}\\ \\frac{\\text{gravitatio}\\ \\text{nal}\\ \\text{potential energy gained}\\ \\text{by car}}{\\text{work done by force}\\ \\ F}\\ ?\\)",
+   "text": "What is the ratio (gravitatio nal potential energy gained by car)/(work done by force F) ?"
+  },
+  {
+   "type": "options",
+   "options": [
+    {
+     "label": "A",
+     "html": "\\(\\frac{mgs\\ \\sin \\alpha}{Fv}\\)",
+     "text": "(mgs sin α)/Fv"
+    },
+    {
+     "label": "B",
+     "html": "\\(\\frac{mv}{Fs}\\)",
+     "text": "mv/Fs"
+    },
+    {
+     "label": "C",
+     "html": "\\(\\frac{mv^{2}}{2Fs}\\)",
+     "text": "(mv^2)/2Fs"
+    },
+    {
+     "label": "D",
+     "html": "\\(\\frac{mg\\ \\sin \\alpha}{F}\\)",
+     "text": "(mg sin α)/F"
+    }
+   ]
   }
  ]
 }
