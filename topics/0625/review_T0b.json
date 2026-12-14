@@ -1,37 +1,12 @@
 {
  "batch": "T0b",
  "title": "Topic tags - pilot check",
- "intro": "I tagged 384 parts twice, independently, and settled every difference against the syllabus. You only check 17 things: 5 rules, 2 unclear parts and 10 random parts (this tells us my accuracy). Each takes one tap.",
+ "intro": "Core / Extended now comes from the paper (your rule), so those questions are gone. You check 14 things: 4 topic rules, 1 unclear part and 10 random parts (this tells us my accuracy). Each takes one tap.",
  "info": [
-  "Already settled from the syllabus text (no need to check): latent heat, the micrometer screw gauge and ways to magnetise / demagnetise are not in the current syllabus. Parts on them are marked 'not in current syllabus'.",
-  "Compared with my first try, the new method changed the topic of 9 parts and Core / Extended of 35 parts."
+  "Already settled from the syllabus text: latent heat, the micrometer screw gauge and ways to magnetise / demagnetise are not in the current syllabus. Parts on them are marked 'not in current syllabus'.",
+  "Level = the paper's level (official table): 2016+ papers 1 and 3 Core, 2 and 4 Extended; 2002-2015 papers 1 and 2 Core, 3 Extended; papers 5 and 6 both."
  ],
  "items": [
-  {
-   "id": "R6",
-   "kind": "rule",
-   "title": "Practical papers (5 and 6): Core or Extended?",
-   "text": "Papers 5 and 6 are taken by Core and Extended students. So I tag their parts Core unless a part needs a Supplement fact that the question does not give. Example: 'resistance per cm = R / d' is given in the question, so it is Core.",
-   "q": "0625_2024MJ_51_q02",
-   "path": "2(b)(iii)",
-   "options": [
-    "Agree",
-    "No - use the level of the syllabus line"
-   ]
-  },
-  {
-   "id": "R7",
-   "kind": "rule",
-   "title": "Core is enough, or the syllabus line says Extended?",
-   "text": "If Core knowledge is enough to answer, I tag Core. But when a Supplement line names the exact task, I tag Extended even if Core maths could do it. Example: depth of fish from echo time - Supplement 3.4.12 names this calculation, so Extended.",
-   "q": "0625_2019MJ_21_q24",
-   "path": "24",
-   "options": [
-    "Agree",
-    "Always Core if Core maths works",
-    "Discuss"
-   ]
-  },
   {
    "id": "R5",
    "kind": "rule",
@@ -48,7 +23,7 @@
    "id": "R2",
    "kind": "rule",
    "title": "Diode used as a rectifier",
-   "text": "The current syllabus has diodes (circuit diagrams, current-voltage graph) but no longer says 'rectifier'. I tagged this as on-syllabus (diode lines, Extended).",
+   "text": "The current syllabus has diodes (circuit diagrams, current-voltage graph) but no longer says 'rectifier'. I tagged this as current syllabus (diode lines).",
    "q": "0625_2019MJ_21_q34",
    "path": "34",
    "options": [
@@ -67,18 +42,6 @@
     "Topic of the experiment (as I did)",
     "Always 1.1 measurement",
     "Skill code only, no topic"
-   ]
-  },
-  {
-   "id": "U1",
-   "kind": "unclear",
-   "title": "Transformer: current in the coils",
-   "text": "Answer: a.c. in both coils. Core students learn that transformers are used with a.c. The reason why is the Supplement line 'principle of operation' (4.5.6.6). I tagged it Extended.",
-   "q": "0625_2024MJ_21_q31",
-   "path": "31",
-   "options": [
-    "Extended (as I did)",
-    "Core"
    ]
   },
   {
@@ -102,7 +65,7 @@
    "options": [
     "Right",
     "Wrong topic",
-    "Wrong Core / Extended"
+    "Wrong: old vs current syllabus"
    ]
   },
   {
@@ -114,7 +77,7 @@
    "options": [
     "Right",
     "Wrong topic",
-    "Wrong Core / Extended"
+    "Wrong: old vs current syllabus"
    ]
   },
   {
@@ -126,7 +89,7 @@
    "options": [
     "Right",
     "Wrong topic",
-    "Wrong Core / Extended"
+    "Wrong: old vs current syllabus"
    ]
   },
   {
@@ -138,7 +101,7 @@
    "options": [
     "Right",
     "Wrong topic",
-    "Wrong Core / Extended"
+    "Wrong: old vs current syllabus"
    ]
   },
   {
@@ -150,7 +113,7 @@
    "options": [
     "Right",
     "Wrong topic",
-    "Wrong Core / Extended"
+    "Wrong: old vs current syllabus"
    ]
   },
   {
@@ -162,7 +125,7 @@
    "options": [
     "Right",
     "Wrong topic",
-    "Wrong Core / Extended"
+    "Wrong: old vs current syllabus"
    ]
   },
   {
@@ -174,7 +137,7 @@
    "options": [
     "Right",
     "Wrong topic",
-    "Wrong Core / Extended"
+    "Wrong: old vs current syllabus"
    ]
   },
   {
@@ -186,7 +149,7 @@
    "options": [
     "Right",
     "Wrong topic",
-    "Wrong Core / Extended"
+    "Wrong: old vs current syllabus"
    ]
   },
   {
@@ -198,7 +161,7 @@
    "options": [
     "Right",
     "Wrong topic",
-    "Wrong Core / Extended"
+    "Wrong: old vs current syllabus"
    ]
   },
   {
@@ -210,7 +173,7 @@
    "options": [
     "Right",
     "Wrong topic",
-    "Wrong Core / Extended"
+    "Wrong: old vs current syllabus"
    ]
   }
  ]

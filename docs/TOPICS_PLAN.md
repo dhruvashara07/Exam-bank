@@ -99,9 +99,12 @@ Per batch (lessons in `docs/TOPIC_LESSONS.md` - read before every batch; rules i
 1. Inputs: `raw_store.py fetch 0625/<session>/<paper>` (qp + ms), then `topics_extract.py` (text + bank MS),
    `topics_pics.py` (picture of every question from the PDF + ms PDF as text: the bank MS is EMPTY for ~60% of
    pre-2016 parts) and `out/topics/0625/objectives_list.txt` (every objective with its id; `topics_tags.py 0625 objlist`).
-2. Tag at **objective level**: per part the syllabus line(s) a candidate NEEDS, id = `<subtopic>.<printed number>`
-   (e.g. 4.2.4.4); old content = old code + its tier in the paper's own era syllabus (`E2-2.2.4.S`). Topic codes and
-   Core / Extended are derived (Extended if any listed line is Supplement). Format v2 in `topics_tags.py`.
+2. **Level comes from the paper, never from the part** (Dhruv 2026-12-14): `syllabus/0625/paper_levels.json`
+   (official booklets): 2016+ papers 1 / 3 Core, 2 / 4 Extended; 2002-2015 papers 1 / 2 Core, 3 Extended; papers 5 / 6
+   'both' (sat by all). `topics_tags.py` sets it on load. What is tagged per part: unit / topic / subtopic (main
+   first), current vs old (old code), practical skills on papers 5 / 6, keywords. Objective ids (`<subtopic>.<printed
+   number>`, e.g. 4.3.3.1) may still be used - they make the subtopic choice precise - but subtopic codes alone are fine.
+   Format v2 in `topics_tags.py`.
 3. **Two independent passes**: Claude (pass 1) and a blind subagent (pass 2, brief `topics/0625/passes/BRIEF_pass2.md`,
    one agent per era, it sees pictures of every MCQ / figure part). `topics_compare.py` lists DIFF / MINOR parts;
    Claude settles each against the syllabus wording + mark scheme and logs it in `topics/0625/passes/<batch>_resolutions.tsv`.
@@ -153,5 +156,9 @@ maths 0607 follow 0625 once the method is settled.
   settled (topics/0625/passes/). vs the first try: topic changed on 9 parts, Core / Extended on 35 (level was the weak
   point). Final tags: topics/0625/<session>_<paper>.json; v1 kept in topics/0625/archive_T0v1/. Coursebook (3rd ed.,
   Dhruv's scan) OCR'd: 287 glossary terms + index -> syllabus/0625/coursebook_vocab.json (terms only, for keywords).
-  Check page T0b: 5 rule questions, 2 unclear parts, 10 random parts. Next: read T0b answers, write TOPIC_RULES.md,
-  then T1.
+  Check page T0b: 5 rule questions, 2 unclear parts, 10 random parts.
+- 2026-12-14: Dhruv: Core / Extended is fixed by paper number per year - check the official paper list, not the
+  syllabus, per part. Verified from the booklets (2011, 2016-18, 2020-21, 2023-25, 2026-28) + 2005 P1 cover ->
+  syllabus/0625/paper_levels.json; practical 5 / 6 = both (Dhruv). Pilot levels reset from it (no re-tagging). Check
+  page T0b cut to 14 items (level questions R6, R7, U1 removed). Next: read T0b answers, write TOPIC_RULES.md, then T1
+  (include papers 1 and 3: the pilot had only one Core paper).

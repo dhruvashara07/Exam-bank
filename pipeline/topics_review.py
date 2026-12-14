@@ -87,9 +87,11 @@ def describe(code, rec):
         if o in objs:
             sub = o.rsplit('.', 1)[0]
             txt = ' '.join(objs[o][1].split()[1:])
-            lines.append({'code': sub, 'name': names.get(sub, ''), 'line': f"{'Core' if objs[o][0] == 'C' else 'Supplement'} {o.rsplit('.', 1)[1]}: {txt}"})
+            lines.append({'code': sub, 'name': names.get(sub, ''), 'line': f"Syllabus line {o.rsplit('.', 1)[1]}: {txt}"})
+        elif o in names:
+            lines.append({'code': o, 'name': names[o], 'line': 'Current syllabus'})
         else:
-            c = o.rsplit('.', 1)[0]
+            c = o.rsplit('.', 1)[0] if o not in rem else o
             lines.append({'code': c, 'name': rem.get(c, ''), 'line': 'Not in the current syllabus', 'off': True})
     return {'lines': lines, 'level': rec.get('level'), 'ps': [f"{p} {ps.get(p, '')}" for p in rec.get('ps', []) + rec.get('ctx', [])],
             'kw': rec.get('kw', []), 'note': rec.get('note', '')}

@@ -5,8 +5,9 @@ Read this first in every session. Update it before ending a session.
 ## Two tracks (from 2026-12-08) - each chat edits only its own NEXT line
 - TOPICS NEXT (topics track, docs/TOPICS_PLAN.md): pilot T0 redone with method v2 (TOPICS_PLAN 6: objective-level
   tags, question pictures, blind second pass, compare) - 384 parts final in topics/0625/<session>_<paper>.json.
-  WAITING FOR DHRUV: check page T0b https://claude.ai/artifact/Pxih5gDxfcj5h4VB1hnWR3 (17 items: 5 rules, 2 unclear,
-  10 random). Next: db_list collection T0b, apply answers, write docs/TOPIC_RULES.md, update TOPIC_LESSONS accuracy,
+  Level now from the paper (syllabus/0625/paper_levels.json, Dhruv 2026-12-14), pilot levels reset.
+  WAITING FOR DHRUV: check page T0b https://claude.ai/artifact/Pxih5gDxfcj5h4VB1hnWR3 (14 items: 4 topic rules,
+  1 unclear, 10 random). Next: db_list collection T0b, apply answers, write docs/TOPIC_RULES.md, update TOPIC_LESSONS accuracy,
   then batch T1 (E3 by year, newest first) with the same method.
 - PIPELINE NEXT (pipeline track, docs/ALEVEL_PLAN.md): 2026-12-13 (chat 3) round 67 closed (15 answers, 7 wrong). Fixed as
   classes 501-507 (LaTeX fraction / root MCQ options, big brackets whole at full size, tick-table Guidance dropped, blank-led

@@ -87,7 +87,7 @@ function tagHtml(t) {
   if (!t) return '';
   return `<div class="tag"><div class="lbl">My tag</div>` +
     t.lines.map((l, i) => `<div class="tl ${l.off ? 'off' : ''}"><b>${esc(l.code)} ${esc(l.name)}</b>${i ? ' (also)' : ''}<small>${esc(l.line)}</small></div>`).join('') +
-    `<span class="lv">${t.level === 'extended' ? 'Extended' : 'Core'}</span>` +
+    `<span class="lv">Paper level: ${t.level === 'both' ? 'Core and Extended' : t.level === 'extended' ? 'Extended' : 'Core'}</span>` +
     (t.ps.length ? `<div class="ps">Practical skills: ${esc(t.ps.join(' · '))}</div>` : '') +
     (t.kw.length ? `<div class="kw">Keywords: ${esc(t.kw.join(', '))}</div>` : '') + `</div>`;
 }

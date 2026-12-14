@@ -8,9 +8,10 @@
 Tag line format v2 (one answerable part per line; '#' comments):
     <path> ; <objective ids, main first> ; <ps codes + context PS.Cn> ; <keyword, keyword> ; <conf 0-1> [; note]
     e.g. 3(b)(ii) ; 4.3.3.2 4.2.4.1 ; ; potential divider, resistance ; .8
-Objective id = <subtopic>.<number as printed in the syllabus> (out/topics/<code>/objectives_list.txt); an old code
-takes its old tier: E2-2.2.4.S. Topic codes and level are derived: level = extended if any objective is Supplement.
-List only objectives a candidate NEEDS for the part. MCQ path = question number.
+Each token: an objective id (<subtopic>.<printed number>, out/topics/<code>/objectives_list.txt), a subtopic code
+(4.2.4) or an old code (E2-2.2.4, optional .C/.S). Topic codes are derived. LEVEL COMES FROM THE PAPER
+(syllabus/<code>/paper_levels.json: core / extended / both), never from the part (Dhruv 2026-12-14).
+List only what a candidate NEEDS for the part. MCQ path = question number.
 A part tagged by Dhruv (by: dhruv) is never overwritten.
 """
 import json
@@ -41,15 +42,30 @@ def objectives(code):
     return out
 
 
-def parse_obj(code, ob, objs, removed):
-    """objective id -> (topic code, tier) or None."""
+def parse_obj(code, ob, objs, removed, codes=None):
+    """objective id / subtopic code / old code (optional .C/.S) -> (topic code, tier or '') or None."""
     if ob in objs:
         return ob.rsplit('.', 1)[0], objs[ob][0]
+    if codes and ob in codes:
+        return ob, ''
+    if ob in removed:
+        return ob, ''
     if '.' in ob:
         c, t = ob.rsplit('.', 1)
         if c in removed and t in ('C', 'S'):
             return c, t
     return None
+
+
+def paper_level(code, sel):
+    """core / extended / both for a paper, from syllabus/<code>/paper_levels.json (by year and paper series)."""
+    t = json.load(open(os.path.join(ROOT, 'syllabus', code, 'paper_levels.json')))
+    sess, paper = sel.split('/')
+    year, series = int(sess[:4]), paper[0]
+    for r in t['ranges']:
+        if r['from'] <= year <= r['to'] and series in r['papers']:
+            return r['papers'][series]['level']
+    raise SystemExit(f'no level for {sel} in paper_levels.json')
 
 
 def tag_path(code, sel):
@@ -63,9 +79,11 @@ def qid_for(code, sel, path):
 
 
 def load(code, sel, src):
-    global OBJ, REM
+    global OBJ, REM, CODES, LEVEL
     OBJ = objectives(code)
     REM = {r['code'] for r in tax(code)[0]['removed']}
+    CODES = {n['code'] for n in tax(code)[0]['nodes'] if n['level'] != 'unit'}
+    LEVEL = paper_level(code, sel)
     out = tag_path(code, sel)
     old = json.load(open(out)) if os.path.exists(out) else {}
     new = {}
@@ -79,7 +97,7 @@ def load(code, sel, src):
         ps_l = ps.split()
         codes, tiers, bad = [], [], []
         for ob in obs.split():
-            r = parse_obj(code, ob, OBJ, REM)
+            r = parse_obj(code, ob, OBJ, REM, CODES)
             if not r:
                 bad.append(ob)
                 continue
@@ -88,7 +106,7 @@ def load(code, sel, src):
             tiers.append(r[1])
         rec = {'obj': obs.split(), 'codes': codes, 'ps': [p for p in ps_l if not p.startswith('PS.C')],
                'ctx': [p for p in ps_l if p.startswith('PS.C')],
-               'level': 'extended' if 'S' in tiers else 'core',
+               'level': LEVEL,
                'kw': [k.strip() for k in kw.split(',') if k.strip()],
                'by': 'claude', 'conf': float(conf or 0)}
         if bad:
@@ -124,7 +142,7 @@ def check(code, sel):
             for c in r.get('ps', []) + r.get('ctx', []):
                 if c not in ps:
                     errs.append(f"bad ps {c} {q['id']} {path}")
-            if r['level'] not in ('core', 'extended'):
+            if r['level'] != paper_level(code, sel):
                 errs.append(f"bad level {q['id']} {path}")
             for b in r.get('bad', []):
                 errs.append(f"bad objective {b} {q['id']} {path}")
