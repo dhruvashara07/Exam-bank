@@ -42,18 +42,22 @@ def objectives(code):
     return out
 
 
-def parse_obj(code, ob, objs, removed, codes=None):
-    """objective id / subtopic code / old code (optional .C/.S) -> (topic code, tier or '') or None."""
+def old_objectives(code):
+    """{old objective id (E1:... / E2:...): removed-group code} for content not (fully) in the current syllabus,
+    from taxonomy.json 'removed' (built from syllabus/<code>/change_register.json)."""
+    return {o: r['code'] for r in tax(code)[0]['removed'] for o in r.get('objectives', [])}
+
+
+def parse_obj(code, ob, objs, removed, codes=None, old=None):
+    """current objective id / current subtopic code / old objective id (E1:..., E2:...) -> (topic code, tier) or None.
+    Old content MUST be tagged with its own old objective id; only ids the change register lists as removed or
+    partly removed are accepted (docs/SYLLABUS_CHANGES_0625.md)."""
     if ob in objs:
         return ob.rsplit('.', 1)[0], objs[ob][0]
     if codes and ob in codes:
         return ob, ''
-    if ob in removed:
-        return ob, ''
-    if '.' in ob:
-        c, t = ob.rsplit('.', 1)
-        if c in removed and t in ('C', 'S'):
-            return c, t
+    if old and ob in old:
+        return old[ob], ''
     return None
 
 
@@ -79,7 +83,8 @@ def qid_for(code, sel, path):
 
 
 def load(code, sel, src):
-    global OBJ, REM, CODES, LEVEL
+    global OBJ, REM, CODES, LEVEL, OLD
+    OLD = old_objectives(code)
     OBJ = objectives(code)
     REM = {r['code'] for r in tax(code)[0]['removed']}
     CODES = {n['code'] for n in tax(code)[0]['nodes'] if n['level'] != 'unit'}
@@ -97,7 +102,7 @@ def load(code, sel, src):
         ps_l = ps.split()
         codes, tiers, bad = [], [], []
         for ob in obs.split():
-            r = parse_obj(code, ob, OBJ, REM, CODES)
+            r = parse_obj(code, ob, OBJ, REM, CODES, OLD)
             if not r:
                 bad.append(ob)
                 continue

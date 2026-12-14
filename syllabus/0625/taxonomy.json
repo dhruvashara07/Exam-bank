@@ -401,87 +401,352 @@
  ],
  "removed": [
   {
-   "code": "E2-4.4",
+   "code": "E1-4.3(c)",
+   "name": "Action and use of circuit components (capacitors and transistors)",
+   "section_title": "Action and use of circuit components",
+   "official_source": "2002-2015 syllabus 4.3(c) Action and use of circuit components",
+   "objectives": [
+    "E1:4.3(c).C3",
+    "E1:4.3(c).S2"
+   ],
+   "when": "removed 2016",
+   "valid_in": "E1",
+   "in_current": false
+  },
+  {
+   "code": "E1-4.3(d)",
    "name": "Digital electronics",
-   "official_source": "2016-2022 syllabus 4.4 (2002-2015: 4.3(d))",
+   "section_title": "Digital electronics",
+   "official_source": "2002-2015 syllabus 4.3(d) Digital electronics",
+   "objectives": [
+    "E1:4.3(d).S2"
+   ],
+   "when": "removed 2016",
+   "valid_in": "E1",
+   "in_current": false
+  },
+  {
+   "code": "E1-4.6(a)",
+   "name": "Cathode rays",
+   "section_title": "Cathode rays",
+   "official_source": "2002-2015 syllabus 4.6(a) Cathode rays",
+   "objectives": [
+    "E1:4.6(a).C1",
+    "E1:4.6(a).C2",
+    "E1:4.6(a).C3"
+   ],
+   "when": "removed 2016",
+   "valid_in": "E1",
+   "in_current": false
+  },
+  {
+   "code": "E1-4.6(b)",
+   "name": "Simple treatment of cathode-ray oscilloscope",
+   "section_title": "Simple treatment of cathode-ray oscilloscope",
+   "official_source": "2002-2015 syllabus 4.6(b) Simple treatment of cathode-ray oscilloscope",
+   "objectives": [
+    "E1:4.6(b).S1",
+    "E1:4.6(b).S2"
+   ],
+   "when": "removed 2016",
+   "valid_in": "E1",
+   "in_current": false
+  },
+  {
+   "code": "E2-1.1",
+   "name": "Micrometer screw gauge",
+   "section_title": "Length and time",
+   "official_source": "2016-2022 syllabus 1.1 Length and time (and the 2002-2015 equivalent)",
+   "objectives": [
+    "E1:1.1.S1",
+    "E2:1.1.S1"
+   ],
+   "when": "removed 2023",
    "valid_in": "E1 E2",
    "in_current": false
   },
   {
-   "code": "E2-2.2.2",
-   "name": "Measurement of temperature",
-   "official_source": "2016-2022 syllabus 2.2.2 (2002-2015: 2.2(b))",
+   "code": "E2-1.3",
+   "name": "Mass and weight",
+   "section_title": "Mass and weight",
+   "official_source": "2016-2022 syllabus 1.3 Mass and weight (and the 2002-2015 equivalent)",
+   "objectives": [
+    "E1:1.3.S1",
+    "E2:1.3.S1"
+   ],
+   "when": "removed 2023",
    "valid_in": "E1 E2",
    "in_current": false
   },
   {
-   "code": "E2-2.2.3",
-   "name": "Thermal capacity (heat capacity)",
-   "official_source": "2016-2022 syllabus 2.2.3, the thermal capacity part (specific heat capacity is current 2.2.2)",
+   "code": "E2-1.5.1",
+   "name": "Effects of forces",
+   "section_title": "Effects of forces",
+   "official_source": "2016-2022 syllabus 1.5.1 Effects of forces (and the 2002-2015 equivalent)",
+   "objectives": [
+    "E1:1.5(a).S2",
+    "E2:1.5.1.S1"
+   ],
+   "when": "partly removed 2023",
    "valid_in": "E1 E2",
    "in_current": false
   },
   {
-   "code": "E2-2.1.4",
-   "name": "Pressure changes (gas laws other than pV = constant)",
-   "official_source": "2016-2022 syllabus 2.1.4, the part not in current 2.1.3",
+   "code": "E2-1.5.5",
+   "name": "Scalars and vectors",
+   "section_title": "Scalars and vectors",
+   "official_source": "2016-2022 syllabus 1.5.5 Scalars and vectors (and the 2002-2015 equivalent)",
+   "objectives": [
+    "E1:1.5(e).S2",
+    "E1:1.5(e).S3",
+    "E2:1.5.5.S3"
+   ],
+   "when": "partly removed 2023",
+   "valid_in": "E1 E2",
+   "in_current": false
+  },
+  {
+   "code": "E2-1.7.1",
+   "name": "Energy",
+   "section_title": "Energy",
+   "official_source": "2016-2022 syllabus 1.7.1 Energy (and the 2002-2015 equivalent)",
+   "objectives": [
+    "E1:1.6(a).C2",
+    "E2:1.7.1.S3"
+   ],
+   "when": "removed 2023",
+   "valid_in": "E1 E2",
+   "in_current": false
+  },
+  {
+   "code": "E2-1.7.2",
+   "name": "Energy resources",
+   "section_title": "Energy resources",
+   "official_source": "2016-2022 syllabus 1.7.2 Energy resources (and the 2002-2015 equivalent)",
+   "objectives": [
+    "E1:1.6(b).C1",
+    "E1:1.6(b).C3",
+    "E2:1.7.2.C2"
+   ],
+   "when": "partly removed 2023",
    "valid_in": "E1 E2",
    "in_current": false
   },
   {
    "code": "E2-1.8",
    "name": "Pressure (barometers and manometers)",
-   "official_source": "2016-2022 syllabus 1.8, the barometer / manometer objectives",
+   "section_title": "Pressure",
+   "official_source": "2016-2022 syllabus 1.8 Pressure (and the 2002-2015 equivalent)",
+   "objectives": [
+    "E1:1.7.C2",
+    "E1:1.7.C4",
+    "E2:1.8.C3",
+    "E2:1.8.C5"
+   ],
+   "when": "removed 2023",
+   "valid_in": "E1 E2",
+   "in_current": false
+  },
+  {
+   "code": "E2-2.1.2",
+   "name": "Molecular model",
+   "section_title": "Molecular model",
+   "official_source": "2016-2022 syllabus 2.1.2 Molecular model",
+   "objectives": [
+    "E2:2.1.2.S2"
+   ],
+   "when": "partly removed 2023",
+   "valid_in": "E2",
+   "in_current": false
+  },
+  {
+   "code": "E2-2.2.2",
+   "name": "Measurement of temperature",
+   "section_title": "Measurement of temperature",
+   "official_source": "2016-2022 syllabus 2.2.2 Measurement of temperature (and the 2002-2015 equivalent)",
+   "objectives": [
+    "E1:2.2(b).C1",
+    "E1:2.2(b).C2",
+    "E1:2.2(b).C3",
+    "E1:2.2(b).S1",
+    "E1:2.2(b).S2",
+    "E2:2.2.2.C1",
+    "E2:2.2.2.C2",
+    "E2:2.2.2.C3",
+    "E2:2.2.2.S1",
+    "E2:2.2.2.S2",
+    "E2:2.2.2.S3"
+   ],
+   "when": "removed 2023",
+   "valid_in": "E1 E2",
+   "in_current": false
+  },
+  {
+   "code": "E2-2.2.3",
+   "name": "Thermal capacity (heat capacity)",
+   "section_title": "Thermal capacity",
+   "official_source": "2016-2022 syllabus 2.2.3 Thermal capacity (and the 2002-2015 equivalent)",
+   "objectives": [
+    "E1:2.2(c).C2",
+    "E2:2.2.3.C2",
+    "E2:2.2.3.S2"
+   ],
+   "when": "removed 2023",
+   "valid_in": "E1 E2",
+   "in_current": false
+  },
+  {
+   "code": "E2-2.2.4",
+   "name": "Latent heat (specific latent heat)",
+   "section_title": "Melting and boiling",
+   "official_source": "2016-2022 syllabus 2.2.4 Melting and boiling (and the 2002-2015 equivalent)",
+   "objectives": [
+    "E1:2.2(d).C2",
+    "E1:2.2(d).S2",
+    "E1:2.2(d).S3",
+    "E2:2.2.4.C2",
+    "E2:2.2.4.S2",
+    "E2:2.2.4.S3",
+    "E2:2.2.4.S4",
+    "E2:2.2.4.S5"
+   ],
+   "when": "removed 2023",
+   "valid_in": "E1 E2",
+   "in_current": false
+  },
+  {
+   "code": "E2-3.2.2",
+   "name": "Refraction of light",
+   "section_title": "Refraction of light",
+   "official_source": "2016-2022 syllabus 3.2.2 Refraction of light (and the 2002-2015 equivalent)",
+   "objectives": [
+    "E1:3.2(b).S3",
+    "E2:3.2.2.S4"
+   ],
+   "when": "partly removed 2023",
+   "valid_in": "E1 E2",
+   "in_current": false
+  },
+  {
+   "code": "E2-3.3",
+   "name": "Electromagnetic spectrum",
+   "section_title": "Electromagnetic spectrum",
+   "official_source": "2016-2022 syllabus 3.3 Electromagnetic spectrum (and the 2002-2015 equivalent)",
+   "objectives": [
+    "E1:3.2(e).C2",
+    "E2:3.3.C3"
+   ],
+   "when": "partly removed 2023",
+   "valid_in": "E1 E2",
+   "in_current": false
+  },
+  {
+   "code": "E2-3.4",
+   "name": "Sound",
+   "section_title": "Sound",
+   "official_source": "2016-2022 syllabus 3.4 Sound (and the 2002-2015 equivalent)",
+   "objectives": [
+    "E1:3.3.S2",
+    "E2:3.4.S2"
+   ],
+   "when": "partly removed 2023",
+   "valid_in": "E1 E2",
+   "in_current": false
+  },
+  {
+   "code": "E2-4.1",
+   "name": "Methods of magnetisation and demagnetisation",
+   "section_title": "Simple phenomena of magnetism",
+   "official_source": "2016-2022 syllabus 4.1 Simple phenomena of magnetism (and the 2002-2015 equivalent)",
+   "objectives": [
+    "E1:4.1.C3",
+    "E1:4.1.C4",
+    "E1:4.1.C7",
+    "E2:4.1.C4",
+    "E2:4.1.C8",
+    "E2:4.1.S2"
+   ],
+   "when": "removed 2023",
    "valid_in": "E1 E2",
    "in_current": false
   },
   {
    "code": "E2-4.2.1",
    "name": "Electric charge (charging by induction)",
-   "official_source": "2016-2022 syllabus 4.2.1, one objective",
+   "section_title": "Electric charge",
+   "official_source": "2016-2022 syllabus 4.2.1 Electric charge (and the 2002-2015 equivalent)",
+   "objectives": [
+    "E1:4.2(a).S3",
+    "E2:4.2.1.S5"
+   ],
+   "when": "removed 2023",
    "valid_in": "E1 E2",
    "in_current": false
   },
   {
-   "code": "E1-4.3(c)",
-   "name": "Action and use of circuit components (capacitors and transistors)",
-   "official_source": "2002-2015 syllabus 4.3(c), removed 2016",
-   "valid_in": "E1",
+   "code": "E2-4.3.1",
+   "name": "Circuit diagrams",
+   "section_title": "Circuit diagrams",
+   "official_source": "2016-2022 syllabus 4.3.1 Circuit diagrams (and the 2002-2015 equivalent)",
+   "objectives": [
+    "E1:4.3(a).C1",
+    "E1:4.3(a).S1",
+    "E2:4.3.1.C1"
+   ],
+   "when": "partly removed 2023",
+   "valid_in": "E1 E2",
    "in_current": false
   },
   {
-   "code": "E1-4.6",
-   "name": "Cathode-ray oscilloscopes",
-   "official_source": "2002-2015 syllabus 4.6, removed 2016",
-   "valid_in": "E1",
+   "code": "E2-4.3.3",
+   "name": "Action and use of circuit components",
+   "section_title": "Action and use of circuit components",
+   "official_source": "2016-2022 syllabus 4.3.3 Action and use of circuit components (and the 2002-2015 equivalent)",
+   "objectives": [
+    "E1:4.3(c).C2",
+    "E1:4.3(c).S1",
+    "E1:4.3(c).S3",
+    "E2:4.3.3.C2",
+    "E2:4.3.3.S1",
+    "E2:4.3.3.S2"
+   ],
+   "when": "removed 2023",
+   "valid_in": "E1 E2",
    "in_current": false
   },
   {
-   "code": "E2-2.2.4",
-   "name": "Latent heat (specific latent heat)",
-   "official_source": "2016-2022 syllabus 2.2.4 Melting and boiling, the latent heat Supplement objectives (latent heat of fusion / vaporisation, specific latent heat, E = ml); melting / boiling / evaporation stay in current 2.2.3",
+   "code": "E2-4.4",
+   "name": "Digital electronics",
+   "section_title": "Digital electronics",
+   "official_source": "2016-2022 syllabus 4.4 Digital electronics (and the 2002-2015 equivalent)",
+   "objectives": [
+    "E1:4.3(d).S3",
+    "E1:4.3(d).S4",
+    "E1:4.3(d).S5",
+    "E2:4.4.S2",
+    "E2:4.4.S3",
+    "E2:4.4.S4",
+    "E2:4.4.S5"
+   ],
+   "when": "removed 2023",
    "valid_in": "E1 E2",
-   "in_current": false,
-   "added": "2026-12-09 T0 (objective-level removal found while tagging)"
+   "in_current": false
   },
   {
-   "code": "E2-1.1",
-   "name": "Micrometer screw gauge",
-   "official_source": "2016-2022 syllabus 1.1 Length and time, Supplement objective (micrometer screw gauge for very small distances); rulers / measuring cylinders / timing stay in current 1.1",
+   "code": "E2-4.6.5",
+   "name": "Force on a current-carrying conductor",
+   "section_title": "Force on a current-carrying conductor",
+   "official_source": "2016-2022 syllabus 4.6.5 Force on a current-carrying conductor (and the 2002-2015 equivalent)",
+   "objectives": [
+    "E1:4.5(e).S1",
+    "E2:4.6.5.S2"
+   ],
+   "when": "partly removed 2023",
    "valid_in": "E1 E2",
-   "in_current": false,
-   "added": "2026-12-09 T0 (objective-level removal found while tagging)"
-  },
-  {
-   "code": "E2-4.1",
-   "name": "Methods of magnetisation and demagnetisation",
-   "official_source": "2016-2022 syllabus 4.1 Simple phenomena of magnetism, the objectives on methods of magnetisation (Core) and demagnetisation (Supplement); magnetic forces, induced magnetism and fields stay in current 4.1",
-   "valid_in": "E1 E2",
-   "in_current": false,
-   "added": "2026-12-09 T0 (objective-level removal found while tagging)"
+   "in_current": false
   }
  ],
- "removed_note": "Content not in the current syllabus keeps its OFFICIAL name and number from the old syllabus it came from (prefix E2- = 2016-2022 numbering, E1- = 2002-2015 numbering). Shown as e.g. 'Digital electronics - 2016-2022 syllabus 4.4'. Never deleted: the current-syllabus filter hides these parts, the 'all' view shows them.",
+ "removed_note": "Regenerated 2026-12-14 from syllabus/0625/change_register.json (objective-level comparison of the official booklets, docs/SYLLABUS_CHANGES_0625.md). A group = the old syllabus section whose objectives (listed) are not, or only partly, in the current syllabus. Tag a part with the old objective id (E1:... for 2002-2015 papers, E2:... for 2016-2022); the group code follows.",
  "practical_skills": {
   "source": "0625_y26-28_sy.pdf v2, 'Practical assessment' (pp 43-45): AO3 skill list (Candidates may be required to do the following) and experimental contexts. Official wording.",
   "eras_note": "2016-2022 and 2011 booklets list the same skills in other words (AO3 / 'C: Experimental skills and investigations'); every old practical part maps onto this list, as topics map onto the current units.",
@@ -734,5 +999,87 @@
    }
   ],
   "added": "2026-12-09 (T0)"
- }
+ },
+ "removed_previous_handmade": [
+  {
+   "code": "E2-4.4",
+   "name": "Digital electronics",
+   "official_source": "2016-2022 syllabus 4.4 (2002-2015: 4.3(d))",
+   "valid_in": "E1 E2",
+   "in_current": false
+  },
+  {
+   "code": "E2-2.2.2",
+   "name": "Measurement of temperature",
+   "official_source": "2016-2022 syllabus 2.2.2 (2002-2015: 2.2(b))",
+   "valid_in": "E1 E2",
+   "in_current": false
+  },
+  {
+   "code": "E2-2.2.3",
+   "name": "Thermal capacity (heat capacity)",
+   "official_source": "2016-2022 syllabus 2.2.3, the thermal capacity part (specific heat capacity is current 2.2.2)",
+   "valid_in": "E1 E2",
+   "in_current": false
+  },
+  {
+   "code": "E2-2.1.4",
+   "name": "Pressure changes (gas laws other than pV = constant)",
+   "official_source": "2016-2022 syllabus 2.1.4, the part not in current 2.1.3",
+   "valid_in": "E1 E2",
+   "in_current": false
+  },
+  {
+   "code": "E2-1.8",
+   "name": "Pressure (barometers and manometers)",
+   "official_source": "2016-2022 syllabus 1.8, the barometer / manometer objectives",
+   "valid_in": "E1 E2",
+   "in_current": false
+  },
+  {
+   "code": "E2-4.2.1",
+   "name": "Electric charge (charging by induction)",
+   "official_source": "2016-2022 syllabus 4.2.1, one objective",
+   "valid_in": "E1 E2",
+   "in_current": false
+  },
+  {
+   "code": "E1-4.3(c)",
+   "name": "Action and use of circuit components (capacitors and transistors)",
+   "official_source": "2002-2015 syllabus 4.3(c), removed 2016",
+   "valid_in": "E1",
+   "in_current": false
+  },
+  {
+   "code": "E1-4.6",
+   "name": "Cathode-ray oscilloscopes",
+   "official_source": "2002-2015 syllabus 4.6, removed 2016",
+   "valid_in": "E1",
+   "in_current": false
+  },
+  {
+   "code": "E2-2.2.4",
+   "name": "Latent heat (specific latent heat)",
+   "official_source": "2016-2022 syllabus 2.2.4 Melting and boiling, the latent heat Supplement objectives (latent heat of fusion / vaporisation, specific latent heat, E = ml); melting / boiling / evaporation stay in current 2.2.3",
+   "valid_in": "E1 E2",
+   "in_current": false,
+   "added": "2026-12-09 T0 (objective-level removal found while tagging)"
+  },
+  {
+   "code": "E2-1.1",
+   "name": "Micrometer screw gauge",
+   "official_source": "2016-2022 syllabus 1.1 Length and time, Supplement objective (micrometer screw gauge for very small distances); rulers / measuring cylinders / timing stay in current 1.1",
+   "valid_in": "E1 E2",
+   "in_current": false,
+   "added": "2026-12-09 T0 (objective-level removal found while tagging)"
+  },
+  {
+   "code": "E2-4.1",
+   "name": "Methods of magnetisation and demagnetisation",
+   "official_source": "2016-2022 syllabus 4.1 Simple phenomena of magnetism, the objectives on methods of magnetisation (Core) and demagnetisation (Supplement); magnetic forces, induced magnetism and fields stay in current 4.1",
+   "valid_in": "E1 E2",
+   "in_current": false,
+   "added": "2026-12-09 T0 (objective-level removal found while tagging)"
+  }
+ ]
 }

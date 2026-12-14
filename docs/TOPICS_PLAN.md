@@ -19,6 +19,15 @@ E3 2730 (11972 questions, 25668 answerable parts).
 Files: `syllabus/0625/sources.json` (where each PDF came from), `syllabus/0625/manifest.json` (stored copies),
 `pipeline/syllabus_fetch.py` (`... 0625` in the Action 'Syllabus'; `... 0625 --get` downloads them to out/syllabus/0625).
 
+## 1b. Old vs current = the change register (Dhruv 2026-12-14: "not something to guess")
+`docs/SYLLABUS_CHANGES_0625.md` + `syllabus/0625/change_register.json`: every objective of 2011 (E1), 2016-2022 (E2) and
+2023-2029 (E3, current) with the years it was in the syllabus and what was removed / added in 2016 and 2023
+(objective-level, two independent mappings per step, every difference settled; inputs in `syllabus/0625/changes/`).
+**Tagging rule:** current content -> current objective id; content that is not (or only partly) current -> its own
+old objective id from the paper's era list (`E1:...` for 2002-2015 papers, `E2:...` for 2016-2022). The loader
+accepts only old ids the register lists as removed / partly removed, and groups them (`taxonomy.json` 'removed',
+regenerated from the register: 24 groups). 2002-2010 and 2012-2015 booklets are not yet verified (asked Dhruv for them).
+
 ## 2. The official names (levels confirmed by Dhruv 2026-12-08)
 
 Cambridge's own levels in E3: **unit** 1-6, **topic** x.y, **subtopic** x.y.z (some topics have none), then numbered
@@ -157,6 +166,16 @@ maths 0607 follow 0625 once the method is settled.
   point). Final tags: topics/0625/<session>_<paper>.json; v1 kept in topics/0625/archive_T0v1/. Coursebook (3rd ed.,
   Dhruv's scan) OCR'd: 287 glossary terms + index -> syllabus/0625/coursebook_vocab.json (terms only, for keywords).
   Check page T0b: 5 rule questions, 2 unclear parts, 10 random parts.
+- 2026-12-14 (later): Dhruv: old vs current must come from the syllabus changes, organised, no guessing. Built the change
+  register (1b): booklets word-compared inside eras (2016-2022 one content, 2023-2029 one content); objectives parsed
+  (2011: 234, 2016-22: 289, current: 324); 4 blind mappings (2011->2016 and 2016->2023, both directions, two agents
+  each): agreed on 98% of old->new lines; 10 differences settled (changes/resolve.py). Result: 8 objectives removed in
+  2016, 25 removed + 13 partly removed in 2023. Findings vs the old hand-made list: 'gas laws' (Cambridge's 2023
+  note) removes NO objective of 2011 / 2016-22 (all gas objectives are in 2.1.3) -> code E2-2.1.4 dropped; extra
+  2023 removals Cambridge does not list: micrometer, latent heat, magnetising / demagnetising, charging by induction,
+  thermometer sensitivity, light-sensitive / temperature alarm circuits, diode as rectifier, inertia ('mass resists
+  change in motion'), energy dissipation. T0 tags re-pointed to register ids (20 parts); 2019 Q34 (rectifier) and
+  2012 P31 6(b) (thermometer sensitivity) are now off-syllabus. Check page cut to 11 items.
 - 2026-12-14: Dhruv: Core / Extended is fixed by paper number per year - check the official paper list, not the
   syllabus, per part. Verified from the booklets (2011, 2016-18, 2020-21, 2023-25, 2026-28) + 2005 P1 cover ->
   syllabus/0625/paper_levels.json; practical 5 / 6 = both (Dhruv). Pilot levels reset from it (no re-tagging). Check

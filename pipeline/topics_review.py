@@ -91,8 +91,8 @@ def describe(code, rec):
         elif o in names:
             lines.append({'code': o, 'name': names[o], 'line': 'Current syllabus'})
         else:
-            c = o.rsplit('.', 1)[0] if o not in rem else o
-            lines.append({'code': c, 'name': rem.get(c, ''), 'line': 'Not in the current syllabus', 'off': True})
+            g = tt.old_objectives(code).get(o, o)
+            lines.append({'code': o, 'name': rem.get(g, ''), 'line': f'Not in the current syllabus ({g})', 'off': True})
     return {'lines': lines, 'level': rec.get('level'), 'ps': [f"{p} {ps.get(p, '')}" for p in rec.get('ps', []) + rec.get('ctx', [])],
             'kw': rec.get('kw', []), 'note': rec.get('note', '')}
 

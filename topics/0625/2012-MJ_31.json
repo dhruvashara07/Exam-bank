@@ -298,7 +298,7 @@
   },
   "5(b)": {
    "obj": [
-    "E2-2.2.3.C"
+    "E1:2.2(c).C2"
    ],
    "codes": [
     "E2-2.2.3"
@@ -346,7 +346,8 @@
   },
   "5(c)(iii)": {
    "obj": [
-    "E2-2.2.4.S"
+    "E1:2.2(d).S2",
+    "E1:2.2(d).S3"
    ],
    "codes": [
     "E2-2.2.4"
@@ -409,21 +410,22 @@
   },
   "6(b)": {
    "obj": [
-    "2.2.1.1",
-    "2.2.1.2"
+    "E1:2.2(b).S1",
+    "2.2.1.1"
    ],
    "codes": [
+    "E2-2.2.2",
     "2.2.1"
    ],
    "level": "extended",
    "kw": [
     "thermal expansion",
-    "narrower tube",
+    "narrow tube",
     "sensitivity"
    ],
    "by": "claude",
-   "conf": 0.6,
-   "note": "like old thermometer-sensitivity objective (E2-2.2.2 S), but expansion reasoning is enough"
+   "conf": 0.85,
+   "note": "register: thermometer sensitivity removed 2023"
   }
  },
  "0625_2012MJ_31_q07": {
@@ -494,7 +496,7 @@
  "0625_2012MJ_31_q08": {
   "8(a)(i)": {
    "obj": [
-    "E2-4.2.1.S",
+    "E1:4.2(a).S3",
     "4.2.1.4"
    ],
    "codes": [
@@ -507,11 +509,11 @@
     "electrons"
    ],
    "by": "claude",
-   "conf": 0.85
+   "conf": 0.9
   },
   "8(a)(ii)": {
    "obj": [
-    "E2-4.2.1.S"
+    "E1:4.2(a).S3"
    ],
    "codes": [
     "E2-4.2.1"
@@ -522,11 +524,11 @@
     "charge distribution"
    ],
    "by": "claude",
-   "conf": 0.9
+   "conf": 0.95
   },
   "8(a)(iii)": {
    "obj": [
-    "E2-4.2.1.S"
+    "E1:4.2(a).S3"
    ],
    "codes": [
     "E2-4.2.1"
@@ -749,7 +751,7 @@
  "0625_2012MJ_31_q11": {
   "11(a)": {
    "obj": [
-    "E1-4.3(c).S"
+    "E1:4.3(c).S2"
    ],
    "codes": [
     "E1-4.3(c)"
@@ -763,29 +765,31 @@
   },
   "11(b)": {
    "obj": [
-    "E1-4.3(c).S",
+    "E1:4.3(c).S3",
+    "E1:4.3(c).S2",
     "4.3.3.2"
    ],
    "codes": [
+    "E2-4.3.3",
     "E1-4.3(c)",
     "4.3.3"
    ],
    "level": "extended",
    "kw": [
     "light-dependent resistor",
-    "potential divider",
-    "switching circuit"
+    "switching circuit",
+    "transistor"
    ],
    "by": "claude",
-   "conf": 0.85
+   "conf": 0.9
   },
   "11(c)": {
    "obj": [
-    "E1-4.3(c).S",
+    "E1:4.3(c).S3",
     "4.3.1.1"
    ],
    "codes": [
-    "E1-4.3(c)",
+    "E2-4.3.3",
     "4.3.1"
    ],
    "level": "extended",
@@ -794,7 +798,7 @@
     "temperature-operated alarm"
    ],
    "by": "claude",
-   "conf": 0.85
+   "conf": 0.9
   }
  }
 }

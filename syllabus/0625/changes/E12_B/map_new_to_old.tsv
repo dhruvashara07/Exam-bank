@@ -1,0 +1,289 @@
+E2:1.1.C1	OLD	E1:1.1.C1	
+E2:1.1.C2	PARTIAL-NEW	E1:1.1.C2	new: "both analogue and digital" devices
+E2:1.1.C3	PARTIAL-NEW	E1:1.1.S2 E1:1.1.S1	old: measuring a short time interval incl. pendulum period, small distance. New: obtaining an average value by measuring multiples (for distance and time); tier S->C
+E2:1.1.S1	PARTIAL-NEW	E1:1.1.S1	new: the named instrument "micrometer screw gauge" (old said only "a mechanical method")
+E2:1.2.C1	OLD	E1:1.2.C1	"average speed" label; equation same (raw fraction scattered in parse of both)
+E2:1.2.C2	OLD	E1:1.2.C2	
+E2:1.2.C3	OLD	E1:1.2.C3	
+E2:1.2.C4	OLD	E1:1.2.C4	
+E2:1.2.C5	PARTIAL-NEW	E1:1.2.C5	new: deceleration, and qualitative analysis of the gradient of a speed-time graph
+E2:1.2.C6	OLD	E1:1.2.C6	
+E2:1.2.S1	OLD	E1:1.2.S1	
+E2:1.2.S2	PARTIAL-NEW	E1:1.2.S2	calculating acceleration is old; new: defining acceleration as change of velocity / time taken
+E2:1.2.S3	NEW		speed from the gradient of a distance-time graph; implied only by E1:1.2.C2 ("interpret")
+E2:1.2.S4	NEW		acceleration from the gradient of a speed-time graph; implied only by E1:1.2.C2 and E1:1.2.S2
+E2:1.2.S5	OLD	E1:1.2.S2	
+E2:1.2.S6	OLD	E1:1.2.S3	
+E2:1.2.S7	NEW		deceleration as a negative acceleration
+E2:1.2.S8	OLD	E1:1.2.S4	
+E2:1.3.C1	OLD	E1:1.3.C1	
+E2:1.3.C2	OLD	E1:1.3.C2 E1:1.3.S2	"gravitational" force: in old S2 (weight as effect of a gravitational field)
+E2:1.3.C3	NEW		distinguish between mass and weight; implied only by E1:1.3.C1, E1:1.3.C2, E1:1.3.S2
+E2:1.3.C4	NEW		W = mg; implied only by E1:1.3.S2 ("use the concept of weight as the effect of a gravitational field")
+E2:1.3.C5	OLD	E1:1.3.C3	
+E2:1.3.S1	OLD	E1:1.3.S1	
+E2:1.3.S2	OLD	E1:1.3.S2	
+E2:1.4.C1	PARTIAL-NEW	E1:1.4.C1 E1:1.4.S1	density calculation is old ("make the necessary calculation"); new: recall of the equation rho = m/V (parse lost "m/" - raw 2022 confirms)
+E2:1.4.C2	OLD	E1:1.4.C1	
+E2:1.4.C3	OLD	E1:1.4.S1	tier S->C
+E2:1.4.C4	NEW		predict whether an object floats from density data
+E2:1.5.1.C1	OLD	E1:1.5(a).C1	
+E2:1.5.1.C2	OLD	E1:1.5(a).C2 E1:1.5(a).S1	interpret part tier S->C
+E2:1.5.1.C3	OLD	E1:1.5(a).C3	
+E2:1.5.1.C4	OLD	E1:1.5(a).C4	
+E2:1.5.1.C5	NEW		no resultant force: body stays at rest or moves at constant speed in a straight line
+E2:1.5.1.C6	NEW		friction as a force between surfaces that impedes motion and causes heating
+E2:1.5.1.C7	NEW		air resistance as a form of friction (old mentioned air resistance only for falling bodies, E1:1.2.S4)
+E2:1.5.1.S1	PARTIAL-NEW	E1:1.5(a).S2	new: the term "spring constant" for k
+E2:1.5.1.S2	OLD	E1:1.5(a).S3	
+E2:1.5.1.S3	OLD	E1:1.5(a).S4	F = ma written out
+E2:1.5.1.S4	OLD	E1:1.5(a).S5	"curved" -> "circular" (narrower)
+E2:1.5.2.C1	OLD	E1:1.5(b).C1	
+E2:1.5.2.C2	NEW		increasing force or distance from pivot increases the moment; implied only by E1:1.5(b).C1
+E2:1.5.2.C3	PARTIAL-NEW	E1:1.5(b).S2	applying opposing moments is old; new: calculating a moment as force × perpendicular distance from the pivot; tier S->C
+E2:1.5.2.C4	OLD	E1:1.5(b).C2 E1:1.5(b).S2	quantitative principle of moments for a beam was in old S2; tier S->C for that part
+E2:1.5.2.S1	OLD	E1:1.5(b).S2	"simple systems in equilibrium" -> "different situations"
+E2:1.5.3.C1	OLD	E1:1.5(c).C1	
+E2:1.5.3.S1	OLD	E1:1.5(b).S1	
+E2:1.5.4.C1	OLD	E1:1.5(d).C1	
+E2:1.5.4.C2	OLD	E1:1.5(d).C2	
+E2:1.5.5.S1	NEW		vectors have magnitude and direction; implied only by E1:1.5(e).S1
+E2:1.5.5.S2	OLD	E1:1.5(e).S1	
+E2:1.5.5.S3	OLD	E1:1.5(e).S3 E1:1.5(e).S2	
+E2:1.6.S1	NEW		concepts of momentum and impulse
+E2:1.6.S2	NEW		p = mv
+E2:1.6.S3	NEW		impulse Ft = mv - mu
+E2:1.6.S4	NEW		conservation of momentum in one dimension
+E2:1.7.1.C1	OLD	E1:1.6(a).C2 E1:1.6(a).C3	energy forms listed in old C2; "changes ... as a result of an event or process" = old conversions (C3)
+E2:1.7.1.C2	PARTIAL-NEW	E1:1.6(a).C1 E1:1.6(a).C3	energy transfer is old; new: the named transfer routes - forces (mechanical working), electrical currents (electrical working), heating, waves
+E2:1.7.1.C3	OLD	E1:1.6(a).C4	
+E2:1.7.1.S1	OLD	E1:1.6(a).S1	mgh -> mg∆h
+E2:1.7.1.S2	NEW		conservation of energy in examples with multiple stages
+E2:1.7.1.S3	NEW		energy dissipation (spreading out to surroundings)
+E2:1.7.2.C1	PARTIAL-NEW	E1:1.6(b).C2	new: wind
+E2:1.7.2.C2	OLD	E1:1.6(b).C3 E1:1.6(b).C1	renewability from old C1
+E2:1.7.2.C3	OLD	E1:1.6(b).C4	
+E2:1.7.2.S1	NEW		Sun is the source of all energy resources except geothermal, nuclear and tidal
+E2:1.7.2.S2	OLD	E1:1.6(b).S1	
+E2:1.7.2.S3	PARTIAL-NEW	E1:1.6(b).S2	energy efficiency equation old; new: power efficiency = useful power output / power input × 100%
+E2:1.7.3.C1	OLD	E1:1.6(c).S1 E1:1.6(c).S2	tier S->C
+E2:1.7.3.C2	PARTIAL-NEW	E1:1.6(c).C1	new: distance moved "in the direction of the force"
+E2:1.7.3.S1	OLD	E1:1.6(c).S2	
+E2:1.7.4.C1	OLD	E1:1.6(d).C1	
+E2:1.7.4.S1	OLD	E1:1.6(d).S1	
+E2:1.8.C1	OLD	E1:1.7.S1	tier S->C
+E2:1.8.C2	OLD	E1:1.7.C1	"(without calculation)" dropped
+E2:1.8.C3	OLD	E1:1.7.C2	
+E2:1.8.C4	OLD	E1:1.7.C3	
+E2:1.8.C5	OLD	E1:1.7.C4	trailing "2 Thermal physics" is a parse leftover
+E2:1.8.S1	OLD	E1:1.7.S2	
+E2:2.1.1.C1	OLD	E1:2.1(a).C1	
+E2:2.1.2.C1	OLD	E1:2.1(b).C1 E1:2.1(b).S1	arrangement, separation and motion: structure (old C1) with distances and motion (old S1); that part tier S->C
+E2:2.1.2.C2	OLD	E1:2.1(b).C2	
+E2:2.1.2.C3	OLD	E1:2.1(b).C3	
+E2:2.1.2.C4	OLD	E1:2.1(b).C5	
+E2:2.1.2.C5	OLD	E1:2.1(b).C6	
+E2:2.1.2.S1	OLD	E1:2.1(b).S1	
+E2:2.1.2.S2	NEW		gas pressure from change of momentum of particles striking the walls
+E2:2.1.2.S3	OLD	E1:2.1(b).S2	
+E2:2.1.3.C1	OLD	E1:2.1(c).C1	
+E2:2.1.3.C2	OLD	E1:2.1(c).C2	
+E2:2.1.3.S1	OLD	E1:2.1(c).S1	
+E2:2.1.3.S2	PARTIAL-NEW	E1:2.1(c).C2	cooling by evaporation is old; new: explaining the cooling of a body in contact with an evaporating liquid
+E2:2.1.4.C1	PARTIAL-NEW	E1:2.1(b).C4 E1:2.1(d).C1	both effects old; new: describing them in terms of molecules
+E2:2.1.4.S1	OLD	E1:2.1(d).S1	"for a fixed mass of gas" qualifier added
+E2:2.2.1.C1	OLD	E1:2.2(a).C1 E1:2.2(a).C3	
+E2:2.2.1.C2	OLD	E1:2.2(a).C2	
+E2:2.2.1.S1	PARTIAL-NEW	E1:2.2(a).S1	relative order of magnitude old; new: explaining it in terms of motion and arrangement of molecules
+E2:2.2.2.C1	OLD	E1:2.2(b).C1	
+E2:2.2.2.C2	OLD	E1:2.2(b).C2	
+E2:2.2.2.C3	PARTIAL-NEW	E1:2.2(b).C3	new: "explain" the structure and action (old: describe)
+E2:2.2.2.S1	OLD	E1:2.2(b).S1	
+E2:2.2.2.S2	OLD	E1:2.2(b).S2	
+E2:2.2.2.S3	PARTIAL-NEW	E1:2.2(b).C3 E1:2.2(b).S1	structure and sensitivity/range/linearity separately old; new: relating the structure of a liquid-in-glass thermometer to them
+E2:2.2.3.C1	OLD	E1:2.2(c).C1	
+E2:2.2.3.C2	OLD	E1:2.2(c).C2	
+E2:2.2.3.S1	NEW		molecular account of an increase in internal energy
+E2:2.2.3.S2	NEW		thermal capacity = mc
+E2:2.2.3.S3	NEW		define specific heat capacity; implied only by E1:2.2(c).S1 (measure it)
+E2:2.2.3.S4	OLD	E1:2.2(c).S1	
+E2:2.2.3.S5	NEW		change in energy = mc∆T
+E2:2.2.4.C1	OLD	E1:2.2(d).C1	
+E2:2.2.4.C2	OLD	E1:2.2(d).C2	
+E2:2.2.4.C3	PARTIAL-NEW	E1:2.2(d).C3	new: "in terms of molecules"
+E2:2.2.4.S1	OLD	E1:2.2(d).S1	
+E2:2.2.4.S2	OLD	E1:2.2(d).S2	
+E2:2.2.4.S3	NEW		define specific latent heat; implied only by E1:2.2(d).S3 (measure it)
+E2:2.2.4.S4	OLD	E1:2.2(d).S3	
+E2:2.2.4.S5	NEW		energy = ml
+E2:2.3.1.C1	OLD	E1:2.3(a).C1	
+E2:2.3.1.S1	PARTIAL-NEW	E1:2.3(a).S1	new: lattice vibration and transfer by electrons
+E2:2.3.2.C1	OLD	E1:2.3(b).C1	convection in fluids already in old
+E2:2.3.2.C2	OLD	E1:2.3(b).C1	
+E2:2.3.3.C1	OLD	E1:2.3(c).C1	
+E2:2.3.3.C2	NEW		radiation does not require a medium
+E2:2.3.3.C3	PARTIAL-NEW	E1:2.3(c).S1	good/bad emitters and absorbers old; new: effect of surface colour (black/white) and texture (dull/shiny), and reflection; tier S->C
+E2:2.3.3.S1	OLD	E1:2.3(c).S1	
+E2:2.3.3.S2	NEW		emission depends on surface temperature and surface area
+E2:2.3.4.C1	OLD	E1:2.3(d).C1	
+E2:3.1.C1	NEW		waves transfer energy without transferring matter
+E2:3.1.C2	OLD	E1:3.1.C1	
+E2:3.1.C3	OLD	E1:3.1.C2	
+E2:3.1.C4	OLD	E1:3.1.C3	
+E2:3.1.C5	OLD	E1:3.1.C4	
+E2:3.1.C6	OLD	E1:3.1.C5 E1:3.1.S2	
+E2:3.1.C7	OLD	E1:3.1.C5	
+E2:3.1.S1	OLD	E1:3.1.S1	
+E2:3.1.S2	PARTIAL-NEW	E1:3.1.C5	gap size (wide and narrow gaps) old; new: effect of wavelength on diffraction through a gap
+E2:3.1.S3	NEW		effect of wavelength on diffraction at an edge
+E2:3.2.1.C1	OLD	E1:3.2(a).C1	
+E2:3.2.1.C2	OLD	E1:3.2(a).C2	
+E2:3.2.1.S1	PARTIAL-NEW	E1:3.2(a).C1	image characteristics old; new: the term "virtual" stated explicitly
+E2:3.2.1.S2	OLD	E1:3.2(a).S1	
+E2:3.2.2.C1	OLD	E1:3.2(b).C1	
+E2:3.2.2.C2	OLD	E1:3.2(b).C2	
+E2:3.2.2.C3	OLD	E1:3.2(b).C3	
+E2:3.2.2.C4	OLD	E1:3.2(b).C4	
+E2:3.2.2.S1	OLD	E1:3.2(b).S1	trailing "sin i" belongs to S2 (parse)
+E2:3.2.2.S2	OLD	E1:3.2(b).S2	sin i / sin r = n (fraction scattered in parse)
+E2:3.2.2.S3	NEW		n = 1 / sin c
+E2:3.2.2.S4	PARTIAL-NEW	E1:3.2(b).S3	new: "explain" the action of optical fibres
+E2:3.2.3.C1	OLD	E1:3.2(c).C1	
+E2:3.2.3.C2	OLD	E1:3.2(c).C2	
+E2:3.2.3.C3	OLD	E1:3.2(c).C3	
+E2:3.2.3.C4	NEW		nature of an image: enlarged/same size/diminished, upright/inverted
+E2:3.2.3.S1	PARTIAL-NEW	E1:3.2(c).S1	new: "use" ray diagrams (old: draw)
+E2:3.2.3.S2	OLD	E1:3.2(c).S2	
+E2:3.2.3.S3	NEW		terms real image and virtual image; implied only by E1:3.2(c).C3 and E1:3.2(c).S1
+E2:3.2.4.C1	PARTIAL-NEW	E1:3.2(d).C1	new: the seven colours of the spectrum in correct order
+E2:3.2.4.S1	OLD	E1:3.2(e).S2	monochromatic = single frequency
+E2:3.3.C1	PARTIAL-NEW	E1:3.2(e).C1	new: "in order of wavelength"
+E2:3.3.C2	OLD	E1:3.2(e).C1	
+E2:3.3.C3	PARTIAL-NEW	E1:3.2(e).C2	listed uses old; new: typical properties and uses of radiations in all regions of the spectrum
+E2:3.3.C4	OLD	E1:3.2(e).C3	
+E2:3.3.S1	PARTIAL-NEW	E1:3.2(e).S1	approximate speed old; new: stated value 3.0 × 10^8 m/s and approximately the same in air
+E2:3.4.C1	OLD	E1:3.3.C1	
+E2:3.4.C2	OLD	E1:3.3.C2	
+E2:3.4.C3	OLD	E1:3.3.C3	range now stated as 20 Hz to 20 000 Hz for a healthy human ear
+E2:3.4.C4	NEW		ultrasound
+E2:3.4.C5	OLD	E1:3.3.C4	
+E2:3.4.C6	OLD	E1:3.3.C5	
+E2:3.4.C7	OLD	E1:3.3.C6	
+E2:3.4.C8	OLD	E1:3.3.C7	trailing "4 Electricity and magnetism" is a parse leftover
+E2:3.4.S1	OLD	E1:3.3.S1	
+E2:3.4.S2	OLD	E1:3.3.S2	
+E2:4.1.C1	OLD	E1:4.1.C1	forces between magnets / magnetic materials are properties of magnets
+E2:4.1.C2	OLD	E1:4.1.C2	
+E2:4.1.C3	PARTIAL-NEW	E1:4.1.C3	new: terms "magnetic / non-magnetic" (old: ferrous / non-ferrous)
+E2:4.1.C4	PARTIAL-NEW	E1:4.1.C4	new: named methods - stroking with a magnet, d.c. in a coil, hammering in a magnetic field
+E2:4.1.C5	OLD	E1:4.1.C5	
+E2:4.1.C6	PARTIAL-NEW	E1:4.1.C5	new: "including the direction" of field lines
+E2:4.1.C7	OLD	E1:4.1.C6	iron -> soft iron
+E2:4.1.C8	OLD	E1:4.1.C7	
+E2:4.1.S1	NEW		magnetic forces due to interactions between magnetic fields
+E2:4.1.S2	PARTIAL-NEW	E1:4.1.C4	demagnetisation old; new: named methods - hammering, heating, a.c. in a coil; tier C->S
+E2:4.2.1.C1	OLD	E1:4.2(a).C2	
+E2:4.2.1.C2	OLD	E1:4.2(a).C3	
+E2:4.2.1.C3	OLD	E1:4.2(a).C1	
+E2:4.2.1.C4	NEW		charging involves addition or removal of electrons
+E2:4.2.1.C5	OLD	E1:4.2(a).C5	
+E2:4.2.1.S1	OLD	E1:4.2(a).S1	
+E2:4.2.1.S2	OLD	E1:4.2(a).S2	direction of field = force on a positive charge (old: "state the direction of lines of force")
+E2:4.2.1.S3	OLD	E1:4.2(a).C4	tier C->S
+E2:4.2.1.S4	PARTIAL-NEW	E1:4.2(a).S2	point charge and parallel plates old; new: field around a charged conducting sphere (and "not including end effects")
+E2:4.2.1.S5	OLD	E1:4.2(a).S3	
+E2:4.2.1.S6	OLD	E1:4.2(a).S4	
+E2:4.2.2.C1	OLD	E1:4.2(b).C1	
+E2:4.2.2.C2	PARTIAL-NEW	E1:4.2(b).C2	new: ammeters "both analogue and digital"
+E2:4.2.2.C3	NEW		current in metals is a flow of electrons; implied only by E1:4.2(a).S4 and E1:4.2(b).S2
+E2:4.2.2.S1	OLD	E1:4.2(b).S1	
+E2:4.2.2.S2	OLD	E1:4.2(b).S2	
+E2:4.2.3.C1	OLD	E1:4.2(c).C1	
+E2:4.2.3.S1	OLD	E1:4.2(c).S1	
+E2:4.2.4.C1	OLD	E1:4.2(d).C1	
+E2:4.2.4.C2	PARTIAL-NEW	E1:4.2(d).C2	new: voltmeters "both analogue and digital"
+E2:4.2.4.S1	NEW		1 V = 1 J/C
+E2:4.2.5.C1	OLD	E1:4.2(e).C1	
+E2:4.2.5.C2	OLD	E1:4.2(e).C2	
+E2:4.2.5.C3	OLD	E1:4.2(e).C3	
+E2:4.2.5.C4	OLD	E1:4.2(e).C4	
+E2:4.2.5.S1	NEW		current-voltage characteristics of an ohmic resistor and a filament lamp
+E2:4.2.5.S2	OLD	E1:4.2(e).S1	
+E2:4.2.6.C1	NEW		circuits transfer energy from the source to components and then to the surroundings
+E2:4.2.6.S1	OLD	E1:4.2(f).S1	
+E2:4.3.1.C1	PARTIAL-NEW	E1:4.3(a).C1	new components: heaters, thermistors, light-dependent resistors, galvanometers
+E2:4.3.1.S1	OLD	E1:4.3(a).S1	
+E2:4.3.2.C1	OLD	E1:4.3(b).C1	
+E2:4.3.2.C2	OLD	E1:4.3(b).C2	
+E2:4.3.2.C3	OLD	E1:4.3(b).C3	
+E2:4.3.2.C4	OLD	E1:4.3(b).C4	
+E2:4.3.2.C5	OLD	E1:4.3(b).C5	
+E2:4.3.2.S1	NEW		combined e.m.f. of several sources in series
+E2:4.3.2.S2	OLD	E1:4.3(b).S1	
+E2:4.3.2.S3	OLD	E1:4.3(b).S2	
+E2:4.3.2.S4	OLD	E1:4.3(b).S3	
+E2:4.3.3.C1	OLD	E1:4.3(c).C1	
+E2:4.3.3.C2	OLD	E1:4.3(c).C2	
+E2:4.3.3.C3	OLD	E1:4.3(c).C4	
+E2:4.3.3.S1	OLD	E1:4.3(c).S1	
+E2:4.3.3.S2	OLD	E1:4.3(c).S3	
+E2:4.4.S1	PARTIAL-NEW	E1:4.3(d).S1	new: defined in terms of continuous variation and high/low states
+E2:4.4.S2	OLD	E1:4.3(d).S3	
+E2:4.4.S3	OLD	E1:4.3(d).S5	
+E2:4.4.S4	OLD	E1:4.3(d).S4	
+E2:4.4.S5	NEW		truth tables for individual gates and combinations; implied only by E1:4.3(d).S3 (describe the action of gates)
+E2:4.5.C1	OLD	E1:4.4.C1	
+E2:4.5.C2	OLD	E1:4.4.C2	
+E2:4.5.C3	PARTIAL-NEW	E1:4.4.C2	use of fuses and circuit breakers old; new: choosing appropriate fuse ratings and circuit-breaker settings
+E2:4.5.C4	NEW		benefits of earthing metal cases
+E2:4.6.1.C1	PARTIAL-NEW	E1:4.5(a).C1	changing magnetic field inducing e.m.f. old; new: a conductor moving across a magnetic field
+E2:4.6.1.C2	OLD	E1:4.5(a).C1	
+E2:4.6.1.C3	OLD	E1:4.5(a).S1	tier S->C
+E2:4.6.1.S1	OLD	E1:4.5(a).S2	
+E2:4.6.1.S2	NEW		relative directions of force, field and induced current
+E2:4.6.2.C1	NEW		distinguish between d.c. and a.c.
+E2:4.6.2.S1	PARTIAL-NEW	E1:4.5(b).C1	new: "explain" the generator; tier C->S
+E2:4.6.2.S2	OLD	E1:4.5(b).C2	tier C->S
+E2:4.6.2.S3	NEW		coil position vs peaks and zeros of the output voltage
+E2:4.6.3.C1	OLD	E1:4.5(c).C1	iron core -> soft-iron core
+E2:4.6.3.C2	OLD	E1:4.5(c).C2	
+E2:4.6.3.C3	NEW		terms step-up and step-down
+E2:4.6.3.C4	OLD	E1:4.5(c).C3	
+E2:4.6.3.C5	OLD	E1:4.5(c).C4	
+E2:4.6.3.S1	OLD	E1:4.5(c).S1	
+E2:4.6.3.S2	OLD	E1:4.5(c).S2	
+E2:4.6.3.S3	OLD	E1:4.5(c).S3	energy losses -> power losses
+E2:4.6.4.C1	PARTIAL-NEW	E1:4.5(d).C1	new: "including direction" of the field
+E2:4.6.4.C2	OLD	E1:4.5(d).C2	
+E2:4.6.4.S1	OLD	E1:4.5(d).S1	
+E2:4.6.4.S2	NEW		field-line direction = force on the N pole of a magnet
+E2:4.6.4.S3	OLD	E1:4.5(d).S2	
+E2:4.6.5.C1	OLD	E1:4.5(e).C1	
+E2:4.6.5.S1	OLD	E1:4.5(e).S2	
+E2:4.6.5.S2	OLD	E1:4.5(e).S1	
+E2:4.6.6.C1	PARTIAL-NEW	E1:4.5(f).C1 E1:4.5(f).S1	turns and current old (current tier S->C); new: increasing the strength of the magnetic field. Trailing "5 Atomic physics" is a parse leftover
+E2:4.6.6.S1	PARTIAL-NEW	E1:4.5(f).C2	new: action of a split-ring commutator; tier C->S
+E2:5.1.1.C1	PARTIAL-NEW	E1:5.2(a).C1	new: the charges - "positive" nucleus, "negative" electrons
+E2:5.1.1.S1	OLD	E1:5.2(a).S1	
+E2:5.1.2.C1	OLD	E1:5.2(b).C1	
+E2:5.1.2.C2	NEW		charges of protons and neutrons
+E2:5.1.2.C3	OLD	E1:5.2(b).C2	
+E2:5.1.2.C4	OLD	E1:5.2(b).C3	
+E2:5.1.2.C5	OLD	E1:5.2(b).C3	
+E2:5.1.2.C6	PARTIAL-NEW	E1:5.2(c).S1	new: "explain" the term isotope; tier S->C
+E2:5.1.2.S1	PARTIAL-NEW	E1:1.6(b).C2 E1:1.6(b).S1	fission and fusion named in old only as energy sources; new: stating their meaning
+E2:5.1.2.S2	PARTIAL-NEW	E1:5.1(c).C1	equations for nuclear changes old; new: balancing equations in nuclide notation
+E2:5.2.1.C1	PARTIAL-NEW	E1:5.1(a).C1	new: "understanding" of background radiation (old: awareness of its existence)
+E2:5.2.1.C2	OLD	E1:5.1(a).C2	
+E2:5.2.2.C1	OLD	E1:5.1(b).C1	
+E2:5.2.2.C2	OLD	E1:5.1(b).C2	
+E2:5.2.2.S1	OLD	E1:5.1(b).S1	
+E2:5.2.2.S2	OLD	E1:5.1(b).S2	
+E2:5.2.2.S3	OLD	E1:5.2(c).S2	old: applications of isotopes
+E2:5.2.3.C1	OLD	E1:5.1(c).C1	
+E2:5.2.3.C2	NEW		in alpha- or beta-decay the nucleus becomes a different element
+E2:5.2.3.S1	OLD	E1:5.1(c).C1	tier C->S
+E2:5.2.4.C1	OLD	E1:5.1(d).C1	
+E2:5.2.4.S1	NEW		half-life from data or decay curves without background subtracted
+E2:5.2.5.C1	NEW		effects of ionising radiations on living things
+E2:5.2.5.C2	OLD	E1:5.1(e).C1	

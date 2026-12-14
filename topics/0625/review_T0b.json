@@ -1,36 +1,12 @@
 {
  "batch": "T0b",
  "title": "Topic tags - pilot check",
- "intro": "Core / Extended now comes from the paper (your rule), so those questions are gone. You check 14 things: 4 topic rules, 1 unclear part and 10 random parts (this tells us my accuracy). Each takes one tap.",
+ "intro": "Old vs current is now decided by the syllabus change register (built from every official booklet, objective by objective), not by me. You check 11 things: 1 topic rule and 10 random parts (this tells us my accuracy). Each takes one tap.",
  "info": [
-  "Already settled from the syllabus text: latent heat, the micrometer screw gauge and ways to magnetise / demagnetise are not in the current syllabus. Parts on them are marked 'not in current syllabus'.",
+  "Old vs current: docs/SYLLABUS_CHANGES_0625.md lists every objective removed in 2016 and in 2023 (e.g. latent heat, micrometer, thermometers, magnetising, charging by induction, logic gates, diode as rectifier).",
   "Level = the paper's level (official table): 2016+ papers 1 and 3 Core, 2 and 4 Extended; 2002-2015 papers 1 and 2 Core, 3 Extended; papers 5 and 6 both."
  ],
  "items": [
-  {
-   "id": "R5",
-   "kind": "rule",
-   "title": "Ideas the current syllabus only implies",
-   "text": "Two ideas are not written in the current syllabus: 'conduction needs a medium' (this question) and 'resistance rises with temperature' (2019 MCQ Q29). I tagged them with the nearest current line, so they show as on-syllabus with low confidence.",
-   "q": "0625_2019MJ_21_q17",
-   "path": "17",
-   "options": [
-    "On syllabus - nearest line (as I did)",
-    "Off syllabus - mark as old content"
-   ]
-  },
-  {
-   "id": "R2",
-   "kind": "rule",
-   "title": "Diode used as a rectifier",
-   "text": "The current syllabus has diodes (circuit diagrams, current-voltage graph) but no longer says 'rectifier'. I tagged this as current syllabus (diode lines).",
-   "q": "0625_2019MJ_21_q34",
-   "path": "34",
-   "options": [
-    "On syllabus (as I did)",
-    "Off syllabus - old rectifier objective"
-   ]
-  },
   {
    "id": "R3",
    "kind": "rule",
@@ -42,18 +18,6 @@
     "Topic of the experiment (as I did)",
     "Always 1.1 measurement",
     "Skill code only, no topic"
-   ]
-  },
-  {
-   "id": "U2",
-   "kind": "unclear",
-   "title": "Flask with a narrow tube",
-   "text": "'Suggest a change to make the water level move more': this is the old thermometer-sensitivity idea (not in the current syllabus), but thermal expansion (2.2.1) is enough to answer. I tagged it current 2.2.1, Core.",
-   "q": "0625_2012MJ_31_q06",
-   "path": "6(b)",
-   "options": [
-    "Current 2.2.1 (as I did)",
-    "Old content (thermometers)"
    ]
   },
   {
