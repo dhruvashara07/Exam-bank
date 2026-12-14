@@ -1,0 +1,355 @@
+{
+ "id": "9702_2018ON_41_q03",
+ "number": 3,
+ "segments": [
+  {
+   "page": 8,
+   "bbox": [
+    30.0,
+    56.1,
+    570.0,
+    438.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 64.3,
+    "height_pt": 381.9
+   }
+  }
+ ],
+ "text": "3\nA U-tube contains liquid, as shown in Fig. 3.1.\nx\nliquid\nx\nliquid\nL\nThe total length of the column of liquid in the tube is L.\nThe column of liquid is displaced so that the change in height of the liquid in each arm of the\nU-tube is x, as shown in Fig. 3.2.\nThe liquid in the U-tube then oscillates with simple harmonic motion such that the acceleration a of\nthe column is given by the expression\n2\ne\ng\nox\na = –L\nwhere g is the acceleration of free fall.",
+ "marks": 7,
+ "figures": [
+  {
+   "caption": "Fig. 3.1",
+   "page": 8,
+   "bbox": [
+    97.5,
+    86.5,
+    266.0,
+    280.0
+   ],
+   "id": "9702_2018ON_41_q03_fig3-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 3.2",
+   "page": 8,
+   "bbox": [
+    320.5,
+    86.5,
+    498.5,
+    280.0
+   ],
+   "id": "9702_2018ON_41_q03_fig3-2",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 3.3",
+   "page": 9,
+   "bbox": [
+    68.5,
+    87.5,
+    529.0,
+    358.0
+   ],
+   "id": "9702_2018ON_41_q03b_fig3-3",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      439.6,
+      570.0,
+      620.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "T =  …… s [3]",
+      "working_gap_pt": 138.2,
+      "height_pt": 180.4
+     }
+    }
+   ],
+   "text": "Calculate the period T of oscillation of the liquid column for a column length L of 19.0 cm.\nT =  ....................................................... s [3]",
+   "marks": 3,
+   "path": "3(a)",
+   "mark_scheme": [
+    {
+     "label": "3(a)",
+     "text": "ω = 2g / L\n2\nT = 2π / ω\n2\nω = (2 × 9.81) / 0.19\nω = 10.2 (rad s )\n–1\nT = 2π / 10.2\n= 0.62 s",
+     "codes": [
+      "C1",
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        227.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Calculate the period <i>T</i> of oscillation of the liquid column for a column length <i>L</i> of 19.0 cm.",
+     "text": "Calculate the period T of oscillation of the liquid column for a column length L of 19.0 cm."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "T =",
+     "unit": "s"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 9,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      412.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 39.0,
+      "height_pt": 355.9
+     }
+    }
+   ],
+   "text": "The variation with time t of the displacement x is shown in Fig. 3.3.\n+2.0\nx/cm\n+1.0\n0\n0\nT\n2T\n3T\nt\n–1.0\n–2.0\nThe period of oscillation of the liquid column of mass 18.0 g is T.\nThe oscillations are damped.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        30.0,
+        413.5,
+        570.0,
+        490.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 76.5
+       }
+      }
+     ],
+     "text": "Suggest one cause of the damping.\n...........................................................................................................................................\n.......................................................................................................................................[1]",
+     "marks": 1,
+     "path": "3(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "3(b)(i)",
+       "text": "e.g. viscosity of liquid/friction within the liquid/viscous drag/friction between walls of tube and liquid",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          58.0,
+          229.8,
+          784.0,
+          252.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Suggest one cause of the damping.",
+       "text": "Suggest one cause of the damping."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        30.0,
+        491.5,
+        570.0,
+        739.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "energy loss =  …… J [3]",
+        "working_gap_pt": 166.7,
+        "height_pt": 247.5
+       }
+      }
+     ],
+     "text": "Calculate the loss in total energy of the oscillations during the first 2.5 periods of the\noscillations.\nenergy loss =  ....................................................... J [3]\n[Total: 7]",
+     "marks": 3,
+     "path": "3(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "3(b)(ii)",
+       "text": "2\nand v = ωx\n(maximum) KE = ½mv\n0\n0\n0\nor\nenergy = ½mωx\n2 2\n0\nchange = ½ × 18 × 10\n–3\n× 103 × [(2.0 × 10 ) – (0.95 ×10 ) ]\n–2 2\n–2 2\n–4\n= 2.9 × 10 J",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          58.0,
+          254.3,
+          784.0,
+          354.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the loss in total energy of the oscillations during the first 2.5 periods of the oscillations.",
+       "text": "Calculate the loss in total energy of the oscillations during the first 2.5 periods of the oscillations."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "energy loss =",
+       "unit": "J"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "3(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The variation with time <i>t</i> of the displacement <i>x</i> is shown in Fig. 3.3.",
+     "text": "The variation with time t of the displacement x is shown in Fig. 3.3."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2018ON_41_q03b_fig3-3",
+     "caption": "Fig. 3.3"
+    },
+    {
+     "type": "text",
+     "html": "The period of oscillation of the liquid column of mass 18.0 g is <i>T</i>. The oscillations are damped.",
+     "text": "The period of oscillation of the liquid column of mass 18.0 g is T. The oscillations are damped."
+    }
+   ]
+  }
+ ],
+ "total_marks": 7,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2018,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 1,
+ "paper_code": "9702/41",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A U-tube contains liquid, as shown in Fig. 3.1.",
+   "text": "A U-tube contains liquid, as shown in Fig. 3.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2018ON_41_q03_fig3-1",
+   "caption": "Fig. 3.1"
+  },
+  {
+   "type": "figure",
+   "id": "9702_2018ON_41_q03_fig3-2",
+   "caption": "Fig. 3.2"
+  },
+  {
+   "type": "text",
+   "html": "<b> Fig. 3.1 Fig. 3.2</b> The total length of the column of liquid in the tube is <i>L</i>. The column of liquid is displaced so that the change in height of the liquid in each arm of the U-tube is <i>x</i>, as shown in Fig. 3.2. The liquid in the U-tube then oscillates with simple harmonic motion such that the acceleration <i>a</i> of the column is given by the expression",
+   "text": "Fig. 3.1 Fig. 3.2 The total length of the column of liquid in the tube is L. The column of liquid is displaced so that the change in height of the liquid in each arm of the U-tube is x, as shown in Fig. 3.2. The liquid in the U-tube then oscillates with simple harmonic motion such that the acceleration a of the column is given by the expression"
+  },
+  {
+   "type": "text",
+   "html": "<i>a</i> = –e\\(\\frac{2g}{L}\\)o <i>x</i>",
+   "text": "a = –e2g/Lo x"
+  },
+  {
+   "type": "text",
+   "html": "where <i>g</i> is the acceleration of free fall.",
+   "text": "where g is the acceleration of free fall."
+  }
+ ]
+}

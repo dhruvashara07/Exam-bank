@@ -1,0 +1,408 @@
+{
+ "id": "9702_2018ON_22_q06",
+ "number": 6,
+ "segments": [],
+ "text": "",
+ "marks": 9,
+ "figures": [
+  {
+   "caption": "Fig. 6.1",
+   "page": 12,
+   "bbox": [
+    192.5,
+    183.0,
+    400.5,
+    340.0
+   ],
+   "id": "9702_2018ON_22_q06b_fig6-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 12,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      132.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 8.4,
+      "height_pt": 76.4
+     }
+    }
+   ],
+   "text": "6\n(a) Define the volt.\n...................................................................................................................................................\n...............................................................................................................................................[1]",
+   "marks": 1,
+   "path": "6(a)",
+   "mark_scheme": [
+    {
+     "label": "6(a)",
+     "text": "joule / coulomb",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        49.191001892089844,
+        76.5,
+        792.6510009765625,
+        98.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> Define the <i>volt</i>.",
+     "text": "Define the volt."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 12,
+     "bbox": [
+      30.0,
+      134.1,
+      570.0,
+      381.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 38.0,
+      "height_pt": 246.9
+     }
+    }
+   ],
+   "text": "A battery of electromotive force (e.m.f.) 7.0 V and negligible internal resistance is connected\nin series with three components, as shown in Fig. 6.1.\n7.0V\nZ\n1.4V\nX\nY\n5.2Ω\n6.0\nΩ\nResistor X has a resistance of 5.2 Ω. The resistance of the filament wire of lamp Y is 6.0 Ω.\nThe potential difference across resistor Z is 1.4 V.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        30.0,
+        383.0,
+        570.0,
+        511.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "current =  …… A [2]",
+        "working_gap_pt": 86.4,
+        "height_pt": 128.0
+       }
+      }
+     ],
+     "text": "Calculate the current in the circuit.\ncurrent =  ....................................................... A [2]",
+     "marks": 2,
+     "path": "6(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(i)",
+       "text": "7.0 = (I × 5.2) + (I × 6.0) + 1.4\nI = 0.50 A",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          49.191001892089844,
+          100.9,
+          792.6510009765625,
+          149.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the current in the circuit.",
+       "text": "Calculate the current in the circuit."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "current =",
+       "unit": "A"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        30.0,
+        513.0,
+        570.0,
+        615.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "resistance =  …… Ω [1]",
+        "working_gap_pt": 60.4,
+        "height_pt": 102.0
+       }
+      }
+     ],
+     "text": "Determine the resistance of resistor Z.\nresistance =  ...................................................... Ω [1]",
+     "marks": 1,
+     "path": "6(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(ii)",
+       "text": "R = 1.4 / 0.50\n= 2.8 Ω",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          49.191001892089844,
+          151.4,
+          792.6510009765625,
+          199.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the resistance of resistor Z.",
+       "text": "Determine the resistance of resistor Z."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "resistance =",
+       "unit": "Ω"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        30.0,
+        617.0,
+        570.0,
+        784.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "efficiency =  …… % [3]",
+        "working_gap_pt": 125.4,
+        "height_pt": 167.0
+       }
+      }
+     ],
+     "text": "Calculate the percentage efficiency with which the battery supplies power to the lamp.\nefficiency =  ...................................................... % [3]",
+     "marks": 3,
+     "path": "6(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(iii)",
+       "text": "2\n2\nP = EI or P = VI or P = I R or P = V / R\nefficiency = [(0.50 × 6.0) / (7.0 × 0.50)] (×100)\n2\nor\nefficiency = [(0.50 × 3.0) / (7.0 × 0.50)] (×100)\nor\nefficiency = [(3.0 / 6.0) / (7.0 × 0.50)] (×100)\n2\nefficiency = 43%",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          49.191001892089844,
+          201.9,
+          792.6510009765625,
+          327.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the percentage efficiency with which the battery supplies power to the lamp.",
+       "text": "Calculate the percentage efficiency with which the battery supplies power to the lamp."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "efficiency =",
+       "unit": "%"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        30.0,
+        56.1,
+        570.0,
+        288.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "α =  …… m [2]",
+        "working_gap_pt": 89.5,
+        "height_pt": 232.4
+       }
+      }
+     ],
+     "text": "The filament wire of the lamp is made of metal of resistivity 3.7 × 10–7Ω m at its operating\ntemperature in the circuit.\nDetermine, for the filament wire, the value of α where\nα = cross-sectional area\n.\nlength\nα =  ...................................................... m [2]\n[Total: 9]",
+     "marks": 2,
+     "path": "6(b)(iv)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(iv)",
+       "text": "R = ρl / A\nα = ρ / R\n= 3.7 × 10 / 6.0\n–7\n–8\n= 6.2 × 10 m",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          49.191001892089844,
+          329.1,
+          792.6510009765625,
+          430.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The filament wire of the lamp is made of metal of resistivity 3.7 × 10<sup>–7</sup> Ω m at its operating temperature in the circuit. Determine, for the filament wire, the value of α where",
+       "text": "The filament wire of the lamp is made of metal of resistivity 3.7 × 10–7 Ω m at its operating temperature in the circuit. Determine, for the filament wire, the value of α where"
+      },
+      {
+       "type": "text",
+       "html": "α = \\(\\frac{\\text{cross-sectional area}}{\\text{length}}\\) .",
+       "text": "α = (cross-sectional area)/length ."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "α =",
+       "unit": "m"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "6(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A battery of electromotive force (e.m.f.) 7.0 V and negligible internal resistance is connected in series with three components, as shown in Fig. 6.1.",
+     "text": "A battery of electromotive force (e.m.f.) 7.0 V and negligible internal resistance is connected in series with three components, as shown in Fig. 6.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2018ON_22_q06b_fig6-1",
+     "caption": "Fig. 6.1"
+    },
+    {
+     "type": "text",
+     "html": "Resistor X has a resistance of 5.2 Ω. The resistance of the filament wire of lamp Y is 6.0 Ω. The potential difference across resistor Z is 1.4 V.",
+     "text": "Resistor X has a resistance of 5.2 Ω. The resistance of the filament wire of lamp Y is 6.0 Ω. The potential difference across resistor Z is 1.4 V."
+    }
+   ]
+  }
+ ],
+ "total_marks": 9,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2018,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 2,
+ "variant": 2,
+ "paper_code": "9702/22",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

@@ -1,0 +1,283 @@
+{
+ "id": "9702_2018ON_42_q07",
+ "number": 7,
+ "segments": [
+  {
+   "page": 18,
+   "bbox": [
+    30.0,
+    56.1,
+    570.0,
+    657.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 70.5,
+    "height_pt": 601.4
+   }
+  }
+ ],
+ "text": "7\nA circuit incorporating an ideal operational amplifier (op-amp) is shown in Fig. 7.1.\n+5.0V\n+5.0V\nRT\n1.8kΩ\n–\n+\n–5.0V\nVOUT\nR\n2.4kΩ\nThe variation with temperature θ of the resistance RT of the thermistor is shown in Fig. 7.2.\n3.4\n3.3\nRT/k\nΩ\n3.2\n3.1\n3.0\n2\n3\n4\n5\n6\n7\n/°C\nθ",
+ "marks": 8,
+ "figures": [
+  {
+   "caption": "Fig. 7.1",
+   "page": 18,
+   "bbox": [
+    112.0,
+    88.0,
+    487.5,
+    314.0
+   ],
+   "id": "9702_2018ON_42_q07_fig7-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 7.2",
+   "page": 18,
+   "bbox": [
+    123.5,
+    353.5,
+    476.0,
+    655.5
+   ],
+   "id": "9702_2018ON_42_q07_fig7-2",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 19,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      261.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "R =  …… kΩ [2]",
+      "working_gap_pt": 136.9,
+      "height_pt": 204.9
+     }
+    }
+   ],
+   "text": "The output potential VOUT of the op-amp circuit changes sign when the temperature of the\nthermistor is 4.0 °C.\nCalculate the resistance R.\nR =  .................................................... kΩ [2]",
+   "marks": 2,
+   "path": "7(a)",
+   "mark_scheme": [
+    {
+     "label": "7(a)",
+     "text": "R / R = 2.4 / 1.8\nT\nor\nat 4.0 °C, R = 3.2 kΩ\nT\nhence R / 3.2 = 2.4 / 1.8\nR = 4.3 kΩ",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        51.111000061035156,
+        309.6,
+        790.72998046875,
+        408.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The output potential <i>V</i><sub>OUT</sub> of the op-amp circuit changes sign when the temperature of the thermistor is 4.0 °C. Calculate the resistance <i>R</i>.",
+     "text": "The output potential VOUT of the op-amp circuit changes sign when the temperature of the thermistor is 4.0 °C. Calculate the resistance R."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "R =",
+     "unit": "kΩ"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 19,
+     "bbox": [
+      30.0,
+      262.9,
+      570.0,
+      404.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 8.4,
+      "height_pt": 141.1
+     }
+    }
+   ],
+   "text": "State and explain whether the output potential VOUT is +5.0 V or −5.0 V for a thermistor\ntemperature of 2.5 °C.\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...............................................................................................................................................[3]",
+   "marks": 3,
+   "path": "7(b)",
+   "mark_scheme": [
+    {
+     "label": "7(b)",
+     "text": "R = 3.37 kΩ\nT\nor\nR is greater (than 3.2 kΩ)\nT\n+\n–\nV > V\nhence output is +5.0 V",
+     "codes": [
+      "B1",
+      "M1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        51.111000061035156,
+        410.8,
+        790.72998046875,
+        509.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "State and explain whether the output potential <i>V</i><sub>OUT</sub> is +5.0 V or −5.0 V for a thermistor temperature of 2.5 °C.",
+     "text": "State and explain whether the output potential VOUT is +5.0 V or −5.0 V for a thermistor temperature of 2.5 °C."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 4
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 19,
+     "bbox": [
+      30.0,
+      418.9,
+      570.0,
+      534.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 8.4,
+      "height_pt": 115.1
+     }
+    }
+   ],
+   "text": "The output of the op-amp is to be displayed using two light-emitting diodes (LEDs) labelled G\nand B.\nWhen the temperature of the thermistor is below 4.0 °C, only the LED labelled G emits light.\nThe LED labelled B emits light only when the temperature of the thermistor is above 4.0 °C.\nOn Fig. 7.1, draw and label the symbols for the two LEDs.\n[3]\n[Total: 8]",
+   "marks": 3,
+   "path": "7(c)",
+   "mark_scheme": [
+    {
+     "label": "7(c)",
+     "text": "correct LED symbol\ntwo diodes shown connected, in parallel and with opposite polarities, between V\nand earth\nOUT\ndiodes labelled to show correct polarities consistent with (b)\n(G pointing from V\nto earth and B pointing from earth to V\nif (b) correct)\nOUT\nOUT",
+     "codes": [
+      "B1",
+      "M1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        51.111000061035156,
+        76.5,
+        790.72998046875,
+        160.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The output of the op-amp is to be displayed using two light-emitting diodes (LEDs) labelled G and B. When the temperature of the thermistor is below 4.0 °C, only the LED labelled G emits light. The LED labelled B emits light only when the temperature of the thermistor is above 4.0 °C. On Fig. 7.1, draw and label the symbols for the two LEDs.",
+     "text": "The output of the op-amp is to be displayed using two light-emitting diodes (LEDs) labelled G and B. When the temperature of the thermistor is below 4.0 °C, only the LED labelled G emits light. The LED labelled B emits light only when the temperature of the thermistor is above 4.0 °C. On Fig. 7.1, draw and label the symbols for the two LEDs."
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "total_marks": 8,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2018,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A circuit incorporating an ideal operational amplifier (op-amp) is shown in Fig. 7.1.",
+   "text": "A circuit incorporating an ideal operational amplifier (op-amp) is shown in Fig. 7.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2018ON_42_q07_fig7-1",
+   "caption": "Fig. 7.1"
+  },
+  {
+   "type": "text",
+   "html": "The variation with temperature θ of the resistance <i>R</i><sub>T</sub> of the thermistor is shown in Fig. 7.2.",
+   "text": "The variation with temperature θ of the resistance RT of the thermistor is shown in Fig. 7.2."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2018ON_42_q07_fig7-2",
+   "caption": "Fig. 7.2"
+  }
+ ]
+}

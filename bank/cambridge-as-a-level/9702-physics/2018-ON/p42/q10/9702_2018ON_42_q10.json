@@ -1,0 +1,284 @@
+{
+ "id": "9702_2018ON_42_q10",
+ "number": 10,
+ "segments": [],
+ "text": "",
+ "marks": 9,
+ "figures": [
+  {
+   "caption": "Fig. 10.1",
+   "page": 25,
+   "bbox": [
+    77.0,
+    103.0,
+    513.5,
+    315.0
+   ],
+   "id": "9702_2018ON_42_q10c_fig10-1",
+   "part": "(c)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 10.2",
+   "page": 25,
+   "bbox": [
+    214.0,
+    397.0,
+    381.5,
+    489.0
+   ],
+   "id": "9702_2018ON_42_q10c_fig10-2",
+   "part": "(c)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 24,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      287.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "V =  …… [2]",
+      "working_gap_pt": 136.9,
+      "height_pt": 230.9
+     }
+    }
+   ],
+   "text": "The root-mean-square (r.m.s.) value of the voltage of a sinusoidal alternating supply is 9.9 V.\nThe frequency of the supply is 50 Hz.\nDerive an expression for the variation with time t (in second) of the potential difference V\n(in volt) of the supply.\nV =  .......................................................... [2]",
+   "marks": 2,
+   "path": "10(a)",
+   "mark_scheme": [
+    {
+     "label": "10(a)",
+     "text": "V = √2 × V\n= √2 × 9.9 (= 14 V)\n0\nr.m.s.\nand\nω = 2πf = 2π × 50 (= 314 rad s )\n–1\nV = 14 sin 314t",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        51.111000061035156,
+        75.9,
+        790.72998046875,
+        149.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The root-mean-square (r.m.s.) value of the voltage of a sinusoidal alternating supply is 9.9 V.",
+     "text": "The root-mean-square (r.m.s.) value of the voltage of a sinusoidal alternating supply is 9.9 V."
+    },
+    {
+     "type": "text",
+     "html": "The frequency of the supply is 50 Hz. Derive an expression for the variation with time <i>t</i> (in second) of the potential difference <i>V</i> (in volt) of the supply.",
+     "text": "The frequency of the supply is 50 Hz. Derive an expression for the variation with time t (in second) of the potential difference V (in volt) of the supply."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "V ="
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 24,
+     "bbox": [
+      30.0,
+      301.9,
+      570.0,
+      521.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 7,
+      "answer_line": null,
+      "working_gap_pt": 8.4,
+      "height_pt": 219.1
+     }
+    }
+   ],
+   "text": "Explain the function of the non-uniform magnetic field superposed on the large constant\nmagnetic field in diagnosis using magnetic resonance imaging (NMRI).\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...............................................................................................................................................[3]",
+   "marks": 3,
+   "path": "10(b)",
+   "mark_scheme": [
+    {
+     "label": "10(b)",
+     "text": "enables (resonating) nuclei to be located\nresonant frequency depends on magnetic field strength\nAny one from:\n•\nnon-uniform field is (accurately) calibrated\n•\n(non-uniform) field may be varied to enable detection in different positions\n•\nunique (magnetic) field strength/frequency at each point",
+     "codes": [
+      "B1",
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        51.111000061035156,
+        151.8,
+        790.72998046875,
+        263.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Explain the function of the non-uniform magnetic field superposed on the large constant magnetic field in diagnosis using magnetic resonance imaging (NMRI).",
+     "text": "Explain the function of the non-uniform magnetic field superposed on the large constant magnetic field in diagnosis using magnetic resonance imaging (NMRI)."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 7
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 25,
+     "bbox": [
+      30.0,
+      56.3,
+      570.0,
+      796.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "ratio =  …… dB [4]",
+      "working_gap_pt": 191.3,
+      "height_pt": 739.7
+     }
+    }
+   ],
+   "text": "A parallel beam of X-rays of intensity I0 is incident normally on some soft tissue and bone, as\nillustrated in Fig. 10.1.\n0.40cm\nincident\ntransmitted\nbone\nintensity I0\nintensity I\nsoft tissue\n1.8cm\nThe bone is 0.40 cm thick and the total thickness of the bone and the soft tissue is 1.8 cm.\nThe intensity of the transmitted beam is I.\nData for the linear attenuation (absorption) coefficient μ of bone and of soft tissue are given in\nFig. 10.2.\nμ / cm–1\nbone\n2.9\nsoft tissue\n0.92\nCalculate, in dB, the ratio\ntransmitted intensity I\n.\nincident intensity I0\nratio =  .................................................... dB [4]\n[Total: 9]",
+   "marks": 4,
+   "path": "10(c)",
+   "mark_scheme": [
+    {
+     "label": "10(c)",
+     "text": "I = I exp(–µx)\n0\nI = I [exp(–µx)\n× exp(–µx)\n]\n0\nbone\nsoft tissue\nI = I [exp(–2.9 × 0.40) × exp(–0.92 × 1.4)]\n0\nI / I = 0.0865\n0\nratio / dB = 10 lg 0.0865\n= –11 dB",
+     "codes": [
+      "C1",
+      "C1",
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        51.111000061035156,
+        265.3,
+        790.72998046875,
+        414.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A parallel beam of X-rays of intensity <i>I</i><sub>0</sub> is incident normally on some soft tissue and bone, as illustrated in Fig. 10.1.",
+     "text": "A parallel beam of X-rays of intensity I0 is incident normally on some soft tissue and bone, as illustrated in Fig. 10.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2018ON_42_q10c_fig10-1",
+     "caption": "Fig. 10.1"
+    },
+    {
+     "type": "text",
+     "html": "The bone is 0.40 cm thick and the total thickness of the bone and the soft tissue is 1.8 cm. The intensity of the transmitted beam is <i>I</i>. Data for the linear attenuation (absorption) coefficient μ of bone and of soft tissue are given in Fig. 10.2.",
+     "text": "The bone is 0.40 cm thick and the total thickness of the bone and the soft tissue is 1.8 cm. The intensity of the transmitted beam is I. Data for the linear attenuation (absorption) coefficient μ of bone and of soft tissue are given in Fig. 10.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2018ON_42_q10c_fig10-2",
+     "caption": "Fig. 10.2"
+    },
+    {
+     "type": "text",
+     "html": "Calculate, in dB, the ratio",
+     "text": "Calculate, in dB, the ratio"
+    },
+    {
+     "type": "text",
+     "html": "\\(\\frac{\\text{transmitted intensity}\\ I}{\\text{incident intensity}\\ I}\\) .",
+     "text": "(transmitted intensity I)/(incident intensity I) ."
+    },
+    {
+     "type": "text",
+     "html": "<sub>0</sub>",
+     "text": "0"
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "ratio =",
+     "unit": "dB"
+    },
+    {
+     "type": "marks",
+     "value": 4
+    }
+   ]
+  }
+ ],
+ "total_marks": 9,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2018,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

@@ -1,0 +1,165 @@
+{
+ "id": "9702_2018ON_53_q01",
+ "number": 1,
+ "segments": [
+  {
+   "page": 2,
+   "bbox": [
+    30.0,
+    56.1,
+    570.0,
+    350.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 8.4,
+    "height_pt": 293.9
+   }
+  },
+  {
+   "page": 3,
+   "bbox": [
+    30.0,
+    61.0,
+    570.0,
+    780.0
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "lines",
+    "dotted_lines": 14,
+    "answer_line": null,
+    "working_gap_pt": 346.4,
+    "height_pt": 719.0
+   }
+  },
+  {
+   "page": 4,
+   "bbox": [
+    30.0,
+    80.5,
+    570.0,
+    769.5
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "lines",
+    "dotted_lines": 27,
+    "answer_line": null,
+    "working_gap_pt": 8.4,
+    "height_pt": 689.0
+   }
+  }
+ ],
+ "text": "1\nA student is investigating how the boiling point of a salt solution varies with pressure.\nIt is suggested that the relationship between the Celsius temperature θ at which the water of the\nsolution starts to boil and the air pressure P is\nθ = kσP q\nwhere σ is the density of the solution and k and q are constants.\nDesign a laboratory experiment to test the relationship between θ and P.\nExplain how your results could be used to determine values for k and q.\nYou should draw a diagram, on page 3, showing the arrangement of your equipment. In your\naccount you should pay particular attention to\n•\nthe procedure to be followed,\n•\nthe measurements to be taken,\n•\nthe control of variables,\n•\nthe analysis of the data,\n•\nany safety precautions to be taken.\nDiagram\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n............................................................................................................................................................[15]",
+ "marks": 15,
+ "figures": [],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "type": "structured",
+ "mark_scheme": [
+  {
+   "label": "1",
+   "text": "Defining the problem\nP is the independent variable and θ is the dependent variable, or vary P and measure θ.\n(Allow θ is the independent variable and P is the dependent variable.)\nkeep density of salt solution constant or keep σ constant\nMethods of data collection\nlabelled diagram of workable experiment including:\n•\nsealed container e.g. bell jar, sealed conical flask\n•\ntube connected to pump (for changing pressure) or other workable method\n•\nsalt solution, labelled\nworkable method to heat salt solution within the sealed container, e.g. hot plate/(electrical) heater\ndescription of pressure gauge or manometer to measure P\nuse of a thermometer to measure θ or labelled thermometer (in salt solution) in diagram\nMethod of analysis\nplot a graph of lg θ against lg P (or ln θ against ln P)\nq = gradient\ny-intercept\n/ σ\nk = 10\ny-intercept\n(for ln θ against ln P: k = e\n/ σ)\nAdditional detail including safety considerations\nD1\nsafety precaution relating to pressure, e.g. safety screen\nD2\nuse of (protective) gloves to handle hot salt solution/beaker/flask\ndensity of salt solution or ρ given by m / V\nD3\nD4\nmeasuring cylinder to measure volume and difference in top pan balance/scales readings to measure mass of salt\nsolution\nD5\nslowly/gradually increase/decrease the temperature/pressure\nmeasure P and θ when salt solution starts to boil\nD6\nlgθ=qlgP +lgkσ\nD7\nD8\nrelationship valid if a straight line\nD9\nidentification of when (salt solution) starts to boil, e.g. wait until (vapour) bubbles are on the surface or surface moves\nor temperature remains constant (for heating methods)\nD10 recheck that density of salt solution is constant/add water to keep density constant/take multiple solutions from a\nlarge volume",
+   "codes": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      58.0,
+      76.5,
+      784.0,
+      439.0
+     ]
+    },
+    {
+     "page": 5,
+     "bbox": [
+      58.0,
+      71.3,
+      784.0,
+      385.8
+     ]
+    }
+   ]
+  }
+ ],
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2018,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 5,
+ "variant": 3,
+ "paper_code": "9702/53",
+ "paper_type": "planning_analysis_evaluation",
+ "total_marks": 15,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student is investigating how the boiling point of a salt solution varies with pressure. It is suggested that the relationship between the Celsius temperature θ at which the water of the solution starts to boil and the air pressure <i>P </i>is",
+   "text": "A student is investigating how the boiling point of a salt solution varies with pressure. It is suggested that the relationship between the Celsius temperature θ at which the water of the solution starts to boil and the air pressure P is"
+  },
+  {
+   "type": "text",
+   "html": "θ = <i>k</i>σ<i>P </i><i><sup>q</sup></i>",
+   "text": "θ = kσP q"
+  },
+  {
+   "type": "text",
+   "html": "where σ is the density of the solution and <i>k </i>and <i>q </i>are constants. Design a laboratory experiment to test the relationship between θ and <i>P</i>. Explain how your results could be used to determine values for <i>k</i> and <i>q</i>. You should draw a diagram, on page 3, showing the arrangement of your equipment. In your account you should pay particular attention to",
+   "text": "where σ is the density of the solution and k and q are constants. Design a laboratory experiment to test the relationship between θ and P. Explain how your results could be used to determine values for k and q. You should draw a diagram, on page 3, showing the arrangement of your equipment. In your account you should pay particular attention to"
+  },
+  {
+   "type": "list",
+   "items": [
+    "the procedure to be followed,",
+    "the measurements to be taken,",
+    "the control of variables,",
+    "the analysis of the data,",
+    "any safety precautions to be taken."
+   ]
+  },
+  {
+   "type": "text",
+   "html": "<b>Diagram</b>",
+   "text": "Diagram"
+  },
+  {
+   "type": "answer",
+   "kind": "lines",
+   "lines": 14
+  },
+  {
+   "type": "answer",
+   "kind": "lines",
+   "lines": 27
+  },
+  {
+   "type": "marks",
+   "value": 15
+  }
+ ]
+}

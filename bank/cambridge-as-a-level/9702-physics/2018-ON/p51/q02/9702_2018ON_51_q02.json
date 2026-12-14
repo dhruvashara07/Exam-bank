@@ -1,0 +1,674 @@
+{
+ "id": "9702_2018ON_51_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    56.1,
+    570.0,
+    465.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 37.9,
+    "height_pt": 409.4
+   }
+  }
+ ],
+ "text": "2\nA student is investigating the electric potential near a charged metal sphere. The sphere is\nsuspended from the ceiling as shown in Fig. 2.1.\nceiling\ninsulated\nthread\ncharged\nsphere\nL\nposition of flame probe\nA flame probe is used to measure the potential V at a distance L from the surface of the sphere.\nThe experiment is repeated for different distances from the sphere.\nIt is suggested that V and L are related by the equation\nQ\nV =\n4πε0(L + a)\nwhere Q is the charge on the sphere, a is the radius of the sphere and ε0 is the permittivity of free\nspace.",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 5,
+   "bbox": [
+    92.0,
+    102.5,
+    503.0,
+    333.5
+   ],
+   "id": "9702_2018ON_51_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 2.2",
+   "page": 6,
+   "bbox": [
+    130.0,
+    86.5,
+    465.5,
+    322.0
+   ],
+   "id": "9702_2018ON_51_q02b_fig2-2",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2018ON_51_q02ciii_grid1",
+   "caption": null,
+   "page": 7,
+   "bbox": [
+    80.6,
+    65.3,
+    515.3,
+    735.8
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      467.3,
+      570.0,
+      725.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "gradient =  ……",
+      "working_gap_pt": 151.4,
+      "height_pt": 258.2
+     }
+    }
+   ],
+   "text": "A graph is plotted of 1\nV on the y-axis against L on the x-axis.\nDetermine expressions for the gradient and the y-intercept.\ngradient =  ...............................................................\ny-intercept =  ...............................................................\n[1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "gradient = 4πε / Q\n0\ny-intercept = 4πεa / Q\n0",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        126.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A graph is plotted of \\(\\frac{1}{V}\\) on the <i>y</i>-axis against<i> L</i> on the<i> x</i>-axis. Determine expressions for the gradient and the <i>y</i>-intercept.",
+     "text": "A graph is plotted of 1/V on the y-axis against L on the x-axis. Determine expressions for the gradient and the y-intercept."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "gradient ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "y-intercept ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      377.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 14.9,
+      "height_pt": 321.4
+     }
+    }
+   ],
+   "text": "Values of L and V are given in Fig. 2.2.\n1\nV / 10–3 V–1\nL / m\nV / kV\n0.018\n1.25 ± 0.05\n0.036\n1.05 ± 0.05\n0.053\n0.90 ± 0.03\n0.068\n0.80 ± 0.03\n0.089\n0.70 ± 0.02\n0.113\n0.60 ± 0.02\nCalculate and record values of 1\nV /10–3V–1 in Fig. 2.2.\nInclude the absolute uncertainties in 1\nV.\n[2]",
+   "marks": 2,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "0.800 or 0.8000\n0.952 or 0.9524\n1.1 or 1.11\n1.3 or 1.25\n1.4 or 1.43\n1.7 or 1.67\n1\nabsolute uncertainties in\nV\n: ±0.03 to ±0.05 or ±0.06",
+     "codes": [
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        58.0,
+        127.8,
+        784.0,
+        325.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Values of <i>L</i> and <i>V</i> are given in Fig. 2.2.",
+     "text": "Values of L and V are given in Fig. 2.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2018ON_51_q02b_fig2-2",
+     "caption": "Fig. 2.2"
+    },
+    {
+     "type": "text",
+     "html": "Calculate and record values of \\(\\frac{1}{V}\\) /10<sup>–3</sup> V<sup>–1</sup> in Fig. 2.2. Include the absolute uncertainties in \\(\\frac{1}{V}\\).",
+     "text": "Calculate and record values of 1/V /10–3 V–1 in Fig. 2.2. Include the absolute uncertainties in 1/V."
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        377.5,
+        570.0,
+        429.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": -2.2,
+        "height_pt": 52.0
+       }
+      }
+     ],
+     "text": "Plot a graph of 1\nV /10–3V–1 against L / m.\nInclude error bars for 1\nV.\n[2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "Six points plotted correctly.\nMust be within half a small square. Diameter of points must be less than half a small square.\n1\nError bars in\nplotted correctly.\nV\nAll error bars to be plotted. Total length of bar must be accurate to less than half a small square and symmetrical.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          58.0,
+          327.9,
+          784.0,
+          416.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of \\(\\frac{1}{V}\\) /10<sup>–3</sup> V<sup>–1</sup> against <i>L</i> / m.",
+       "text": "Plot a graph of 1/V /10–3 V–1 against L / m."
+      },
+      {
+       "type": "text",
+       "html": "Include error bars for \\(\\frac{1}{V}\\).",
+       "text": "Include error bars for 1/V."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        429.5,
+        570.0,
+        467.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 37.5
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both\nlines should be clearly labelled.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "Line of best fit drawn.\nPoints must be balanced. Line should pass to the right of (0.019, 0.800) and line should pass between (0.104, 1.6) and\n(0.108, 1.6).\nWorst acceptable line drawn (steepest or shallowest possible line that passes through all the error bars).\nAll error bars must be plotted.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          58.0,
+          418.7,
+          784.0,
+          503.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled.",
+       "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        468.5,
+        570.0,
+        714.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient =  …… [2]",
+        "working_gap_pt": 190.4,
+        "height_pt": 245.5
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        67.5,
+        570.0,
+        733.5
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 39.1,
+        "height_pt": 666.0
+       }
+      }
+     ],
+     "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your\nanswer.\ngradient =  .......................................................... [2]\n1.8\n1.7\n1\n/10–3V–1\nV\n1.6\n1.5\n1.4\n1.3\n1.2\n1.1\n1.0\n0.9\n0.8\n0.7\n0.01\n0.03\n0.05\n0.07\n0.09\n0.11\n0.13\nL/m",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iii)",
+       "text": "Gradient determined with clear substitution of points from line of best fit into ∆y / ∆x.\nDistance between points must be at least half the length of the drawn line.\nuncertainty = gradient of line of best fit – gradient of worst acceptable line\nor\nuncertainty = ½ (steepest worst line gradient – shallowest worst line gradient)",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          76.5,
+          784.0,
+          161.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "figure",
+       "id": "9702_2018ON_51_q02ciii_grid1",
+       "caption": null
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        56.1,
+        570.0,
+        249.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "y-intercept =  …… [2]",
+        "working_gap_pt": 138.2,
+        "height_pt": 193.4
+       }
+      }
+     ],
+     "text": "Determine the y-intercept of the line of best fit. Include the absolute uncertainty in your\nanswer.\ny-intercept =  .......................................................... [2]",
+     "marks": 2,
+     "path": "2(c)(iv)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iv)",
+       "text": "y-intercept determined by substitution into y = mx + c.\ny-intercept of worst acceptable line determined by substitution into y = mx + c.\nuncertainty = y-intercept of line of best fit – y-intercept of worst acceptable line\nor\nuncertainty = ½ (steepest worst line y-intercept – shallowest worst line y-intercept)\nDo not allow if false origin used.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          164.1,
+          784.0,
+          286.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the <i>y</i>-intercept of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the y-intercept of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "y-intercept ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "2(c)"
+  },
+  {
+   "label": "d",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        251.1,
+        570.0,
+        535.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 2,
+        "answer_line": "a =  …… m",
+        "working_gap_pt": 161.7,
+        "height_pt": 284.4
+       }
+      }
+     ],
+     "text": "Using your answers to (a), (c)(iii) and (c)(iv), determine the values of a and Q. Include\nan appropriate unit for Q.\nData: ε0 = 8.85 × 10–12 F m–1.\na =  ........................................................... m\nQ =  ...............................................................\n[3]",
+     "marks": 3,
+     "path": "2(d)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(d)(i)",
+       "text": "Q calculated using gradient.\nCorrect substitution of numbers required.\n−10\n−10\n1.11 ×10\n1.11 ×10\nQ =\n=\ngradient\n(c)(iii)\na calculated using y-intercept.\nCorrect substitution of numbers required.\nQ×y-intercept\ny-intercept\na=\nor a =\n−10\n1.11× 10\ngradient\nQ and a determined using correct method with:\n•\nUnit of Q with correct power of ten – C, F V\n•\nCorrect power of ten for a\n•\nQ and a given to 2 or 3 significant figures.",
+       "codes": [
+        "1",
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          76.5,
+          784.0,
+          305.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Using your answers to <b>(a)</b>, <b>(c)(iii)</b> and <b>(c)(iv)</b>, determine the values of <i>a</i> and <i>Q</i>. Include",
+       "text": "Using your answers to (a), (c)(iii) and (c)(iv), determine the values of a and Q. Include"
+      },
+      {
+       "type": "text",
+       "html": "an appropriate unit for <i>Q</i>. Data: ε<sub>0</sub> = 8.85 × 10<sup>–12</sup> F m<sup>–1</sup>.",
+       "text": "an appropriate unit for Q. Data: ε0 = 8.85 × 10–12 F m–1."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "a =",
+       "unit": "m"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "Q ="
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        537.1,
+        570.0,
+        744.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "percentage uncertainty in a =  …… % [1]",
+        "working_gap_pt": 139.4,
+        "height_pt": 207.4
+       }
+      }
+     ],
+     "text": "Determine the percentage uncertainty in a.\npercentage uncertainty in a =  ...................................................... % [1]\n[Total: 15]",
+     "marks": 1,
+     "path": "2(d)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(d)(ii)",
+       "text": "Percentage uncertainty in a determined.\nCorrect substitution of numbers required.\n%uncertainty in Q + %uncertainty in y-intercept\nor\n%uncertainty in gradient + %uncertainty in y-intercept\nMaximum/minimum methods:\nmax y-intercept×maxQ\nmaxa=\n−10\n1.11× 10\nmax y-intercept\nmaxa =\nmingradient\nmin y-intercept×minQ\nmina=\n−10\n1.11 ×10\nmin y-intercept\nmina =\nmax gradient",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          76.5,
+          784.0,
+          360.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the percentage uncertainty in <i>a</i>.",
+       "text": "Determine the percentage uncertainty in a."
+      },
+      {
+       "type": "text",
+       "html": "percentage uncertainty in<i> a </i>= …… %",
+       "text": "percentage uncertainty in a = …… %"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "2(d)"
+  }
+ ],
+ "total_marks": 15,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2018,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 5,
+ "variant": 1,
+ "paper_code": "9702/51",
+ "paper_type": "planning_analysis_evaluation",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student is investigating the electric potential near a charged metal sphere. The sphere is suspended from the ceiling as shown in Fig. 2.1<i>. </i>",
+   "text": "A student is investigating the electric potential near a charged metal sphere. The sphere is suspended from the ceiling as shown in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2018ON_51_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "A flame probe is used to measure the potential <i>V</i> at a distance <i>L</i> from the surface of the sphere. The experiment is repeated for different distances from the sphere. It is suggested that<i> V </i>and <i>L</i> are related by the equation",
+   "text": "A flame probe is used to measure the potential V at a distance L from the surface of the sphere. The experiment is repeated for different distances from the sphere. It is suggested that V and L are related by the equation"
+  },
+  {
+   "type": "text",
+   "html": "<i>V</i> = \\(\\frac{Q}{4πε (L + a)}\\)",
+   "text": "V = Q/(4πε (L + a))"
+  },
+  {
+   "type": "text",
+   "html": "<sub>0</sub>",
+   "text": "0"
+  },
+  {
+   "type": "text",
+   "html": "where <i>Q </i>is the charge on the sphere, <i>a</i> is the radius of the sphere and ε<sub>0</sub> is the permittivity of free space.",
+   "text": "where Q is the charge on the sphere, a is the radius of the sphere and ε0 is the permittivity of free space."
+  }
+ ]
+}

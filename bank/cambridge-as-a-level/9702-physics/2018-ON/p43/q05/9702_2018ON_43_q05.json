@@ -1,0 +1,364 @@
+{
+ "id": "9702_2018ON_43_q05",
+ "number": 5,
+ "segments": [],
+ "text": "",
+ "marks": 8,
+ "figures": [
+  {
+   "caption": "Fig. 5.1",
+   "page": 12,
+   "bbox": [
+    74.0,
+    242.5,
+    521.0,
+    334.5
+   ],
+   "id": "9702_2018ON_43_q05b_fig5-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 5.2",
+   "page": 12,
+   "bbox": [
+    52.0,
+    420.5,
+    543.5,
+    709.5
+   ],
+   "id": "9702_2018ON_43_q05b_fig5-2",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 12,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      210.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 8.4,
+      "height_pt": 154.4
+     }
+    }
+   ],
+   "text": "5\n(a) State two advantages of the transmission of data in digital form, compared with the\ntransmission in analogue form.\n1. . ..............................................................................................................................................\n...................................................................................................................................................\n2.  ...............................................................................................................................................\n...................................................................................................................................................\n[2]",
+   "marks": 2,
+   "path": "5(a)",
+   "mark_scheme": [
+    {
+     "label": "5(a)",
+     "text": "Any two reasonable suggestions e.g.:\n•\nnoise can be eliminated/(signal/data) can be regenerated\n•\nbits can be added to correct for errors\n•\ndata compression/multiplexing (is possible)\n•\nsignal can be encrypted/better security",
+     "codes": [
+      "B2"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        58.0,
+        75.9,
+        784.0,
+        151.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> State two advantages of the transmission of data in digital form, compared with the",
+     "text": "State two advantages of the transmission of data in digital form, compared with the"
+    },
+    {
+     "type": "text",
+     "html": "transmission in analogue form.",
+     "text": "transmission in analogue form."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "1. ."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "2."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 12,
+     "bbox": [
+      30.0,
+      212.2,
+      570.0,
+      724.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 16.4,
+      "height_pt": 512.3
+     }
+    }
+   ],
+   "text": "The digital numbers shown in Fig. 5.1are transmitted at a sampling rate of 500 Hz.\n0111\n1011\n1001\n0100\n1110\n0101\n0010\nend of\nstart of\ntransmission\ntransmission\nThe digital numbers are received, after transmission, by a digital-to-analogue converter\n(DAC).\nOn Fig. 5.2, complete the graph to show the variation with time t of the signal level from the\nDAC.\n16\n14\n12\nsignal\n10\nlevel\n8\n6\n4\n2\n0\n0\nt/ms\n[4]",
+   "marks": 4,
+   "path": "5(b)",
+   "mark_scheme": [
+    {
+     "label": "5(b)",
+     "text": "sketch: series of seven steps\neach step width 2 ms\ncorrect levels in correct order (2, 5, 14, 4, 9, 11, 7)\n(1 mark for 6 levels correct, 2 marks for 7 levels correct)",
+     "codes": [
+      "B1",
+      "B1",
+      "A2"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        58.0,
+        153.9,
+        784.0,
+        250.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The digital numbers shown in Fig. 5.1 are transmitted at a sampling rate of 500 Hz.",
+     "text": "The digital numbers shown in Fig. 5.1 are transmitted at a sampling rate of 500 Hz."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2018ON_43_q05b_fig5-1",
+     "caption": "Fig. 5.1"
+    },
+    {
+     "type": "text",
+     "html": "The digital numbers are received, after transmission, by a digital-to-analogue converter (DAC). On Fig. 5.2, complete the graph to show the variation with time <i>t</i> of the signal level from the DAC.",
+     "text": "The digital numbers are received, after transmission, by a digital-to-analogue converter (DAC). On Fig. 5.2, complete the graph to show the variation with time t of the signal level from the DAC."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2018ON_43_q05b_fig5-2",
+     "caption": "Fig. 5.2"
+    },
+    {
+     "type": "marks",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 13,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      80.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 24.4
+     }
+    }
+   ],
+   "text": "State the effect on the transmitted analogue signal when",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        30.0,
+        82.1,
+        570.0,
+        158.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 76.4
+       }
+      }
+     ],
+     "text": "the sampling rate of the analogue-to-digital converter (ADC) and of the DAC is increased,\n...........................................................................................................................................\n.......................................................................................................................................[1]",
+     "marks": 1,
+     "path": "5(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "5(c)(i)",
+       "text": "step width reduced\nor\nhigher frequencies can be reproduced",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          252.6,
+          784.0,
+          300.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the sampling rate of the analogue-to-digital converter (ADC) and of the DAC is increased,",
+       "text": "the sampling rate of the analogue-to-digital converter (ADC) and of the DAC is increased,"
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        30.0,
+        160.1,
+        570.0,
+        262.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 102.4
+       }
+      }
+     ],
+     "text": "the number of bits in each sample is increased.\n...........................................................................................................................................\n.......................................................................................................................................[1]\n[Total: 8]",
+     "marks": 1,
+     "path": "5(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "5(c)(ii)",
+       "text": "step height reduced\nor\nsmaller changes in signal (intensity) can be reproduced",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          302.4,
+          784.0,
+          349.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the number of bits in each sample is increased.",
+       "text": "the number of bits in each sample is increased."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "5(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "State the effect on the transmitted analogue signal when",
+     "text": "State the effect on the transmitted analogue signal when"
+    }
+   ]
+  }
+ ],
+ "total_marks": 8,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2018,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 3,
+ "paper_code": "9702/43",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

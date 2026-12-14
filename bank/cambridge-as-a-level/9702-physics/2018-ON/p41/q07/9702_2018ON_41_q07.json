@@ -1,0 +1,439 @@
+{
+ "id": "9702_2018ON_41_q07",
+ "number": 7,
+ "segments": [],
+ "text": "",
+ "marks": 8,
+ "figures": [
+  {
+   "caption": "Fig. 7.1",
+   "page": 16,
+   "bbox": [
+    124.0,
+    426.0,
+    473.0,
+    627.5
+   ],
+   "id": "9702_2018ON_41_q07b_fig7-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      106.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 8.4,
+      "height_pt": 50.4
+     }
+    }
+   ],
+   "text": "7\n(a) An ideal operational amplifier (op-amp) has infinite bandwidth and infinite slew rate.\nState what is meant by",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        30.0,
+        108.1,
+        570.0,
+        210.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 102.4
+       }
+      }
+     ],
+     "text": "infinite bandwidth,\n...........................................................................................................................................\n...........................................................................................................................................\n.......................................................................................................................................[2]",
+     "marks": 2,
+     "path": "7(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "7(a)(i)",
+       "text": "gain is constant\nfor all frequencies",
+       "codes": [
+        "M1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          318.5,
+          784.0,
+          365.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "<i>infinite bandwidth</i>,",
+       "text": "infinite bandwidth,"
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        30.0,
+        212.2,
+        570.0,
+        314.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 102.3
+       }
+      }
+     ],
+     "text": "infinite slew rate.\n...........................................................................................................................................\n...........................................................................................................................................\n.......................................................................................................................................[2]",
+     "marks": 2,
+     "path": "7(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "7(a)(ii)",
+       "text": "no time delay between input (voltage) and output (voltage)\nclear reference to change(s) in input and/or output (voltages)",
+       "codes": [
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          367.4,
+          784.0,
+          414.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "<i>infinite slew rate</i>.",
+       "text": "infinite slew rate."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "7(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> An ideal operational amplifier (op-amp) has infinite bandwidth and infinite slew rate.",
+     "text": "An ideal operational amplifier (op-amp) has infinite bandwidth and infinite slew rate."
+    },
+    {
+     "type": "text",
+     "html": "State what is meant by",
+     "text": "State what is meant by"
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      316.2,
+      570.0,
+      668.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 73.2,
+      "height_pt": 352.3
+     }
+    }
+   ],
+   "text": "An incomplete circuit for a non-inverting amplifier incorporating an ideal operational amplifier\nis shown in Fig. 7.1.\n+5.0V\n–\n+\nR1\n–5.0V\nVIN\nVOUT\nR2\nOn Fig. 7.1, draw lines to show the connections between the components to complete the\ncircuit.\n[2]",
+   "marks": 2,
+   "path": "7(b)",
+   "mark_scheme": [
+    {
+     "label": "7(b)",
+     "text": "+\ndiagram: V\nconnected to V only\nIN\n–\nmidpoint between resistors R and R connected to V only\n1\n2",
+     "codes": [
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        416.3,
+        784.0,
+        463.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "An incomplete circuit for a non-inverting amplifier incorporating an ideal operational amplifier is shown in Fig. 7.1.",
+     "text": "An incomplete circuit for a non-inverting amplifier incorporating an ideal operational amplifier is shown in Fig. 7.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2018ON_41_q07b_fig7-1",
+     "caption": "Fig. 7.1"
+    },
+    {
+     "type": "text",
+     "html": "On Fig. 7.1, draw lines to show the connections between the components to complete the circuit.",
+     "text": "On Fig. 7.1, draw lines to show the connections between the components to complete the circuit."
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 73.2
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 17,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      108.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 8.2,
+      "height_pt": 51.9
+     }
+    }
+   ],
+   "text": "The completed amplifier of Fig. 7.1 has a voltage gain of 10.\nState the output voltage VOUT for an input voltage VIN of",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        108.1,
+        570.0,
+        173.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "VOUT =  …… V [1]",
+        "working_gap_pt": 21.2,
+        "height_pt": 64.9
+       }
+      }
+     ],
+     "text": "–0.36 V,\nVOUT =  ....................................................... V [1]",
+     "marks": 1,
+     "path": "7(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "7(c)(i)",
+       "text": "–3.6 V",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          465.2,
+          784.0,
+          487.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "–0.36 V,",
+       "text": "–0.36 V,"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "VOUT =",
+       "unit": "V"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        173.1,
+        570.0,
+        262.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "VOUT =  …… V [1]",
+        "working_gap_pt": 21.2,
+        "height_pt": 89.4
+       }
+      }
+     ],
+     "text": "0.56 V.\nVOUT =  ....................................................... V [1]\n[Total: 8]",
+     "marks": 1,
+     "path": "7(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "7(c)(ii)",
+       "text": "(+)5.0 V",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          489.6,
+          784.0,
+          512.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "0.56 V.",
+       "text": "0.56 V."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "VOUT =",
+       "unit": "V"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "7(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The completed amplifier of Fig. 7.1 has a voltage gain of 10. State the output voltage <i>V</i><sub>OUT</sub> for an input voltage <i>V</i><sub>IN</sub> of",
+     "text": "The completed amplifier of Fig. 7.1 has a voltage gain of 10. State the output voltage VOUT for an input voltage VIN of"
+    }
+   ]
+  }
+ ],
+ "total_marks": 8,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2018,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 1,
+ "paper_code": "9702/41",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}
