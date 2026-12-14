@@ -11,11 +11,11 @@ messages short.
 # Pipeline track: AS & A Level Physics 9702 (its own chat)
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: you are
 the PIPELINE track; read docs/ALEVEL_PLAN.md first (sections 3b-7), PROGRESS 'PIPELINE NEXT'. Section 5 (usage budget) applies.
-Task: batch A3 = 9702 2018-FM .. 2020-ON (ALEVEL_PLAN 5; 2019-MJ is already done in A0) with the full cycle (two passes,
-Claude check, review round, fix, approve). Watch for the A2 classes in older papers: fraction / root options as LaTeX
-(506), big brackets (503), tick tables (504), empty bands (509), scanned MS pictures (505 clean / 508 redraw on the
-question figure - list every scanned answer picture in the round so I can say which to redraw). Known 498-500. Everything
-9702-gated; 0625 / 0607 / 0620 must not move (golden 0). Ask me with options only for real decisions. Keep messages short.
+Task: round 69 (batch A3, 9702 2018-FM .. 2020-ON) is on the shared-account review page: read my answers (db_list,
+collection feedback_r69), fix wrong items as classes (9702-gated, golden 0), rebuild if needed, approve A3 (100 papers),
+docs, push. Then start batch A4 = 2015-FM .. 2017-ON (ALEVEL_PLAN 5; portrait text MS 2015-2016 - pattern 472/475 area)
+with the full cycle. In every MCQ batch read every picture option with alevel_tex (512). Known 498-500, 513-515. Ask me
+with options only for real decisions. Keep messages short.
 
 # Prompt for the next chat
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: git pull,

@@ -22,12 +22,17 @@
   "claude": [
    {
     "start": "2026-12-14T08:53:10+00:00",
-    "end": null
+    "end": "2026-12-14T09:17:39+00:00"
    }
   ],
   "claude1": [],
   "claude2": [],
-  "review": [],
+  "review": [
+   {
+    "start": "2026-12-14T09:17:39+00:00",
+    "end": null
+   }
+  ],
   "fix": []
  },
  "github_runs": [
@@ -39,9 +44,23 @@
    "start": "2026-12-14T08:43:07Z",
    "end": "2026-12-14T08:43:11Z",
    "minutes": 0.1
+  },
+  {
+   "id": 49250335565,
+   "name": "Question bank",
+   "branch": "main",
+   "conclusion": "success",
+   "start": "2026-12-14T09:04:26Z",
+   "end": "2026-12-14T09:12:11Z",
+   "minutes": 7.8
   }
  ],
- "counts": {},
+ "counts": {
+  "papers": 100,
+  "questions": 1156,
+  "flags": 163,
+  "round_items": 11
+ },
  "errors": [
   {
    "pattern": "510",
@@ -66,6 +85,14 @@
    "fix": "",
    "found_by": "claude",
    "at": "2026-12-14T09:03:49+00:00"
+  },
+  {
+   "pattern": "506",
+   "kind": "repeat",
+   "what": "fraction/root options left as pictures (Unicode minus in Symbol span, double-drawn root, PUA bracket pieces, options-only crop)",
+   "fix": "512",
+   "found_by": "claude",
+   "at": "2026-12-14T09:04:04+00:00"
   }
  ],
  "tokens": [],
@@ -109,6 +136,30 @@
   {
    "at": "2026-12-14T09:03:49+00:00",
    "task": "reasons resolved (open 0); push + pass 2"
+  },
+  {
+   "at": "2026-12-14T09:04:04+00:00",
+   "task": "error A3 --pattern"
+  },
+  {
+   "at": "2026-12-14T09:14:20+00:00",
+   "task": "gh A3 49250335565"
+  },
+  {
+   "at": "2026-12-14T09:17:39+00:00",
+   "task": "phase A3 claude"
+  },
+  {
+   "at": "2026-12-14T09:17:39+00:00",
+   "task": "phase A3 review"
+  },
+  {
+   "at": "2026-12-14T09:17:39+00:00",
+   "task": "count A3 papers=100"
+  },
+  {
+   "at": "2026-12-14T09:17:52+00:00",
+   "task": "round 69 published; docs; push"
   }
  ]
 }

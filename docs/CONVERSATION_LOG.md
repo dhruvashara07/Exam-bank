@@ -1000,3 +1000,14 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   drawn on the vector Fig. 4.2 (alevel_draw + alevel_ms_draws.json, arrow direction checked by physics, 508); 2026 MJ 44
   1(c) empty band -> cell layouts trim their bottom (509, 7 more rows shorter, all match print). A2 117/117 approved.
   Dhruv asked for the next batch's prompt (NEXT_CHAT, A3).
+
+## 2026-12-14 - 9702 pipeline chat 4 (batch A3, shared account)
+- Dhruv: A3 = 2018-FM .. 2020-ON full cycle; watch the A2 classes (506 LaTeX options, 503 brackets, 504 tick tables, 509 empty
+  bands, 505/508 scanned MS pictures - list every scanned answer picture so he can choose redraws). Known 498-500.
+- Done: pass 1 (163 reasons, 10 min on GitHub), all reasons resolved as classes: fixes 510 / 511 / 512, 151 passed with
+  reasons, 4 known (513 / 514). Pass 2 clean (verified 8, 0 new; 5 collateral = the other 512 targets, checked). 100/100
+  exact totals, golden 0. Round 69 (6 fixes + 5 calibration). No scanned answer pictures in any A3 mark scheme.
+- Slow / repeat: 506 came back (512: four separate reasons the LaTeX reader gave up on - Unicode minus in a Symbol span,
+  double-drawn root, PUA bracket pieces, options-only crop). The 513 row (bracket pictures + 1/2) took ~15 min without a fix
+  -> known (same family as 500). Pass 1's checks do not flag picture options: the 512 search was by reading every picture
+  option with alevel_tex - do that search in every MCQ batch.

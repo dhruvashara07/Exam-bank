@@ -7,6 +7,7 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 | A0 | 2005-ON 2009-ON 2019-MJ 2026-MJ | 58 | 10.8 | 21.0 | 22.6 | 0.0 | 51.0 | 84.4 | 19 | 8 | 0 | n/a |
 | A1 | 2024-FM 2024-MJ 2024-ON 2025-FM 2025-MJ 2025-ON 2026-FM | 95 | 45.8 | 4.0 | 8.7 | 0.0 | 0.0 | 54.5 | 26 | 12 | 0 | n/a |
 | A2 | 2021-FM 2021-MJ 2021-ON 2022-FM 2022-MJ 2022-ON 2023-FM 2023-MJ 2023-ON | 117 | 17.5 | 49.4 | 40.3 | 0.0 | 0.0 | 57.8 | 15 | 18 | 2 | n/a |
+| A3 | 2018-FM 2018-MJ 2018-ON 2019-FM 2019-ON 2020-FM 2020-MJ 2020-ON | 100 | 9.6 | 7.9 | 24.5 | 0.0 | 0.0 | 34.1 | 11 | 3 | 1 | n/a |
 | C0 | 2005-MJ 2015-MJ 2024-MJ 2026-MJ | 56 | 9.0 | 0.2 | 79.2 | 0.0 | 58.0 | 146.2 | 16 | 26 | 1 | n/a |
 | C1 | 2024-FM 2024-ON 2025-FM 2025-MJ 2025-ON 2026-FM | 70 | 15.5 | 0.2 | 88.1 | 0.0 | 0.4 | 104.0 | 10 | 8 | 2 | n/a |
 | C2a | 2022-ON 2023-FM 2023-MJ 2023-ON | 58 | 14.1 | 0.1 | 52.0 | 0.0 | 0.4 | 66.5 | 10 | 8 | 2 | n/a |
@@ -80,6 +81,12 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 - [new] pattern 507: bank fraction LaTeX italic/spacing/empty option text → editable._alev_html_to_tex, run.py option text (found by claude)
 - [new] pattern 508: scanned MS answer picture → alevel_draw on question figure (found by claude)
 - [repeat] pattern 509: empty band under cell-layout row → _trim_bottom in _cell_layout (found by claude)
+
+### A3
+- [new] pattern 510:  →  (found by claude)
+- [new] pattern 511:  →  (found by claude)
+- [new] pattern 512:  →  (found by claude)
+- [repeat] pattern 506: fraction/root options left as pictures (Unicode minus in Symbol span, double-drawn root, PUA bracket pieces, options-only crop) → 512 (found by claude)
 
 ### C0
 - [new] pattern 280: ms_align read chem labels at y 14.0 only → top Q-column word (tool) (found by claude)
@@ -452,6 +459,7 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 
 - A2: pattern 503 came back: big brackets torn / shrunk Guidance / blank cell space
 - A2: pattern 509 came back: empty band under cell-layout row
+- A3: pattern 506 came back: fraction/root options left as pictures (Unicode minus in Symbol span, double-drawn root, PUA bracket pieces, options-only crop)
 - C0: pattern 96 came back: straight lines have empty boxes: structure bonds ignored by intersects (my own new chem code)
 - C1: pattern 315 came back: end atom H beside a displayed formula became question text away from its bond (2025 ON 23 q37, 2025 FM 12 q10) - 285 too narrow
 - C1: pattern 319 came back: _wrap_overrun: row grew by a full line though the cell had room (2015 MJ 21 6(a)(iv)); and V path commands not moved -> stop-clock boxes black (2025 MJ 63 2(a)), missed by my own check

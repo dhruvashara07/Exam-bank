@@ -33,11 +33,11 @@ def _tokens(page, rect):
     d = page.get_text('rawdict', clip=rect)
     for b in d['blocks']:
         for l in b.get('lines', []):
+            word = []
             for s in l['spans']:
                 sym = 'symbol' in s['font'].lower()
                 ital = bool(s['flags'] & 2) or 'italic' in s['font'].lower() or 'oblique' in s['font'].lower()
                 bold = bool(s['flags'] & 16) or 'bold' in s['font'].lower()
-                word = []
                 for c in s['chars']:
                     ch = c['c']
                     x0, y0, x1, y1 = c['bbox']
@@ -76,8 +76,8 @@ def _tokens(page, rect):
                                      tok['ital'] != word[-1]['ital'] or abs(tok['size'] - word[-1]['size']) > 0.5):
                             out.append(word); word = []
                         word.append(tok)
-                if word:
-                    out.append(word)
+            if word:                         # (A3) a word printed as two spans ('gravitatio' + 'nal', 0.5 pt apart) stays one
+                out.append(word); word = []
     toks = []
     for w in out:
         t = ''.join(c['t'] for c in w) if w[0]['kind'] == 'c' else w[0]['t']

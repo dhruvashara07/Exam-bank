@@ -2066,3 +2066,7 @@ No scanned answer pictures in any A3 mark scheme (only cover logos and the 2020 
      pictures; the words after the inline 1/2 close up under it ('1/lg2k'). Not a re-wrap (band fits); cell layout. 2 rows.
 514. KNOWN (A3): 2020 FM 52 q1 D1-D10 printed right-aligned INSIDE the Answer cell (x 714-720; 2018 / 2019 FM 52 print them
      in the Marks column and are fine): the codes are re-flowed into the answer text, Marks cells of the D rows empty. 1 question.
+515. KNOWN (A3, cosmetic): 2018 ON 11 q15 question line 'gain in gravitatio nal potential energy' - the PDF prints the word as
+     two spans 0.5 pt apart; the editable fraction (507) puts a space between them. 1 question. (alevel_tex now joins a word
+     across spans of one line - no bank change in the blast.)
+Round 69 (A3 round, 11 items: 6 fixes 510-512, 5 calibration) published 2026-12-14 on the shared-account review page.

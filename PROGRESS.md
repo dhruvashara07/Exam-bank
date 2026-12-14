@@ -9,10 +9,13 @@ Read this first in every session. Update it before ending a session.
   WAITING FOR DHRUV: check page T0b https://claude.ai/artifact/Pxih5gDxfcj5h4VB1hnWR3 (14 items: 4 topic rules,
   1 unclear, 10 random). Next: db_list collection T0b, apply answers, write docs/TOPIC_RULES.md, update TOPIC_LESSONS accuracy,
   then batch T1 (E3 by year, newest first) with the same method.
-- PIPELINE NEXT (pipeline track, docs/ALEVEL_PLAN.md): 2026-12-14 (chat 3) A2 DONE: rounds 67 + 68 closed (fixes 501-509:
-  LaTeX fraction / root options, big brackets, tick tables, empty bands, '(table)' brackets, scanned MS answer drawn on the
-  question figure - alevel_draw), A2 117/117 approved; 9702 pending 0 (A0 + A1 + A2 = 270 papers).
-  NEXT: batch A3 = 9702 2018-FM .. 2020-ON (2019-MJ already done in A0), prompt in docs/NEXT_CHAT.md.
+- PIPELINE NEXT (pipeline track, docs/ALEVEL_PLAN.md): 2026-12-14 (chat 4) A3 BUILT: 9702 2018-FM .. 2020-ON, 100 papers,
+  1156 questions, all totals exact. Pass 1 (run 49246800542) 163 reasons -> fixes 510 (part letter printed left of its
+  column), 511 (table crop took the '(b) ...' sentence), 512 (fraction / root options as LaTeX, 506 too narrow); pass 2
+  (run 49250335565) clean, 0 new. Known 513 (2019 ON 51/53 2(a) bracket + 1/2 row), 514 (2020 FM 52 q1 D-codes inside the
+  answer cell), 515 (one split word). No scanned MS answer pictures in A3. Round 69 open (11 items).
+  NEXT: read round 69 (db_list feedback_r69), fix wrong items as classes (9702-gated), approve A3, docs, push; then A4
+  (2015-2017) prompt in NEXT_CHAT.
 
 ## Chemistry 0620 (started 2026-11-25) - plan: docs/CHEM_PLAN.md, entry: docs/START_HERE.md, steps: docs/PLAYBOOK.md
 - 2026-11-25: analysis + CHEM_PLAN.md (Dhruv's decisions D1-D4: Unicode like physics + LaTeX only where needed; MS columns
