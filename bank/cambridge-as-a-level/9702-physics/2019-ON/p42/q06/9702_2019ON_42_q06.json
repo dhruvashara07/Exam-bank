@@ -1,0 +1,224 @@
+{
+ "id": "9702_2019ON_42_q06",
+ "number": 6,
+ "segments": [
+  {
+   "page": 16,
+   "bbox": [
+    30.0,
+    53.3,
+    570.0,
+    352.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 74.6,
+    "height_pt": 299.2
+   }
+  }
+ ],
+ "text": "6\nThe variation with time of the displacement of an amplitude-modulated (AM) wave is shown in\nFig. 6.1.\nsignal\ndisplacement\n0\n0\n10\n20\n30\n40\n50\n60\n70\n80\n90\n100\ntime/μs\nThe sinusoidal information signal has frequency 10 kHz.",
+ "marks": 4,
+ "figures": [
+  {
+   "caption": "Fig. 6.1",
+   "page": 16,
+   "bbox": [
+    31.0,
+    93.5,
+    535.5,
+    326.0
+   ],
+   "id": "9702_2019ON_42_q06_fig6-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 6.2",
+   "page": 16,
+   "bbox": [
+    103.5,
+    500.0,
+    463.5,
+    696.0
+   ],
+   "id": "9702_2019ON_42_q06b_fig6-2",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      353.8,
+      570.0,
+      471.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "frequency =  …… Hz [1]",
+      "working_gap_pt": 76.6,
+      "height_pt": 117.2
+     }
+    }
+   ],
+   "text": "Determine the frequency of the carrier wave.\nfrequency =  .................................................... Hz [1]",
+   "marks": 1,
+   "path": "6(a)",
+   "mark_scheme": [
+    {
+     "label": "6(a)",
+     "text": "period = 5.0 µs, so\nfrequency = 2.0 × 10 Hz\n5",
+     "codes": [
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        53.691001892089844,
+        75.9,
+        784.0,
+        125.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Determine the frequency of the carrier wave.",
+     "text": "Determine the frequency of the carrier wave."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "frequency =",
+     "unit": "Hz"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      472.0,
+      570.0,
+      734.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 81.6,
+      "height_pt": 262.5
+     }
+    }
+   ],
+   "text": "On the axes of Fig. 6.2, sketch the frequency spectrum of the modulated wave.\nsignal\nintensity\n0\nfrequency/kHz\n[3]\n[Total: 4]",
+   "marks": 3,
+   "path": "6(b)",
+   "mark_scheme": [
+    {
+     "label": "6(b)",
+     "text": "sketch: three equally spaced vertical lines sitting on f-axis\ntwo outer vertical lines of equal length and central line longer\nthree vertical lines (and no others) shown at frequencies 190 kHz, 200 kHz and 210 kHz",
+     "codes": [
+      "B1",
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        53.691001892089844,
+        127.4,
+        784.0,
+        198.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "On the axes of Fig. 6.2, sketch the frequency spectrum of the modulated wave.",
+     "text": "On the axes of Fig. 6.2, sketch the frequency spectrum of the modulated wave."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2019ON_42_q06b_fig6-2",
+     "caption": "Fig. 6.2"
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 81.6
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "total_marks": 4,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2019,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "The variation with time of the displacement of an amplitude-modulated (AM) wave is shown in Fig. 6.1.",
+   "text": "The variation with time of the displacement of an amplitude-modulated (AM) wave is shown in Fig. 6.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2019ON_42_q06_fig6-1",
+   "caption": "Fig. 6.1"
+  },
+  {
+   "type": "text",
+   "html": "The sinusoidal information signal has frequency 10 kHz.",
+   "text": "The sinusoidal information signal has frequency 10 kHz."
+  }
+ ]
+}

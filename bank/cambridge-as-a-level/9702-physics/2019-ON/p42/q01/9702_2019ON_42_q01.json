@@ -1,0 +1,241 @@
+{
+ "id": "9702_2019ON_42_q01",
+ "number": 1,
+ "segments": [],
+ "text": "",
+ "marks": 8,
+ "figures": [],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      78.0,
+      570.0,
+      175.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 8.0,
+      "height_pt": 97.5
+     }
+    }
+   ],
+   "text": "1\n(a) State Newton’s law of gravitation.\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [2]",
+   "marks": 2,
+   "path": "1(a)",
+   "mark_scheme": [
+    {
+     "label": "1(a)",
+     "text": "force proportional to product of masses and inversely proportional to square of separation\nidea of (gravitational) force between point masses",
+     "codes": [
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        53.691001892089844,
+        76.5,
+        784.0,
+        123.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> State Newton’s law of gravitation.",
+     "text": "State Newton’s law of gravitation."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      177.1,
+      570.0,
+      524.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 158.7,
+      "height_pt": 347.4
+     }
+    }
+   ],
+   "text": "The astronomer Johannes Kepler showed that the period T of rotation of a planet about the\nSun is related to its mean distance R from the centre of the Sun by the expression\nR 3\nT 2 = k\nwhere k is a constant.\nUse Newton’s law to show that, for planets in circular orbits about the Sun of mass M, the\nconstant k is given by\nk =GM\n4π2\nwhere G is the gravitational constant. Explain your working.\n[4]",
+   "marks": 4,
+   "path": "1(b)",
+   "mark_scheme": [
+    {
+     "label": "1(b)",
+     "text": "gravitational force provides/is the centripetal force\nGM / R = Rω or GM / R = v / R\n2\n2\n2\n2\nω = 2π / T or v = 2πR / T\nalgebra leading to R /T = GM / 4π\n3 2\n2",
+     "codes": [
+      "B1",
+      "M1",
+      "M1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        53.691001892089844,
+        125.4,
+        784.0,
+        223.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The astronomer Johannes Kepler showed that the period <i>T</i> of rotation of a planet about the Sun is related to its mean distance <i>R</i> from the centre of the Sun by the expression",
+     "text": "The astronomer Johannes Kepler showed that the period T of rotation of a planet about the Sun is related to its mean distance R from the centre of the Sun by the expression"
+    },
+    {
+     "type": "text",
+     "html": "\\(\\frac{R ^{3}}{T ^{2}}\\) = <i>k</i>",
+     "text": "(R ^3)/(T ^2) = k"
+    },
+    {
+     "type": "text",
+     "html": "where <i>k</i> is a constant. Use Newton’s law to show that, for planets in circular orbits about the Sun of mass <i>M</i>, the constant <i>k</i> is given by",
+     "text": "where k is a constant. Use Newton’s law to show that, for planets in circular orbits about the Sun of mass M, the constant k is given by"
+    },
+    {
+     "type": "text",
+     "html": "<i>k </i>= \\(\\frac{GM}{4π ^{2}}\\)",
+     "text": "k = GM/(4π ^2)"
+    },
+    {
+     "type": "text",
+     "html": "where <i>G</i> is the gravitational constant. Explain your working.",
+     "text": "where G is the gravitational constant. Explain your working."
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 158.7
+    },
+    {
+     "type": "marks",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      525.9,
+      570.0,
+      758.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "mass =  …… kg [2]",
+      "working_gap_pt": 130.6,
+      "height_pt": 232.6
+     }
+    }
+   ],
+   "text": "A satellite is in a circular orbit about Mars.\nThe radius of the orbit of the satellite is 4.38 × 106 m. The orbital period is 2.44 hours.\nUse the expressions in (b) to calculate a value for the mass of Mars.\nmass =  .................................................... kg [2]\n[Total: 8]",
+   "marks": 2,
+   "path": "1(c)",
+   "mark_scheme": [
+    {
+     "label": "1(c)",
+     "text": "(6.67 × 10\n× M) / 4π = (4.38 × 10 ) / (2.44 × 3600)\n–11\n2\n6 3\n2\nM = 6.45 × 10\n23\nkg",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        53.691001892089844,
+        225.6,
+        784.0,
+        274.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A satellite is in a circular orbit about Mars. The radius of the orbit of the satellite is 4.38 × 10<sup>6</sup> m. The orbital period is 2.44 hours. Use the expressions in <b>(b)</b> to calculate a value for the mass of Mars.",
+     "text": "A satellite is in a circular orbit about Mars. The radius of the orbit of the satellite is 4.38 × 106 m. The orbital period is 2.44 hours. Use the expressions in (b) to calculate a value for the mass of Mars."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "mass =",
+     "unit": "kg"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "total_marks": 8,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2019,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

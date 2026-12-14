@@ -1,0 +1,384 @@
+{
+ "id": "9702_2019ON_21_q06",
+ "number": 6,
+ "segments": [],
+ "text": "",
+ "marks": 11,
+ "figures": [
+  {
+   "caption": "Fig. 6.1",
+   "page": 14,
+   "bbox": [
+    206.0,
+    183.0,
+    383.5,
+    425.0
+   ],
+   "id": "9702_2019ON_21_q06b_fig6-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 6.2",
+   "page": 15,
+   "bbox": [
+    190.5,
+    92.0,
+    417.0,
+    233.5
+   ],
+   "id": "9702_2019ON_21_q06c_fig6-2",
+   "part": "(c)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      132.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 8.4,
+      "height_pt": 76.4
+     }
+    }
+   ],
+   "text": "6\n(a) Define electric potential difference (p.d.).\n...................................................................................................................................................\n............................................................................................................................................. [1]",
+   "marks": 1,
+   "path": "6(a)",
+   "mark_scheme": [
+    {
+     "label": "6(a)",
+     "text": "work done / charge\nor\nenergy (transferred from electrical to other forms) / charge",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        124.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> Define <i>electric potential difference </i>(<i>p</i>.<i>d</i>.).",
+     "text": "Define electric potential difference (p.d.)."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      134.1,
+      570.0,
+      570.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 16.1,
+      "height_pt": 435.9
+     }
+    }
+   ],
+   "text": "The variation with potential difference V of the current I in a semiconductor diode is shown in\nFig.6.1.\n30\n25\nI/mA\n20\n15\n10\n5\n0\n0\n0.5\n1.0\nV/V\nUse Fig. 6.1 to describe qualitatively the variation of the resistance of the diode as V increases\nfrom 0 to 1.0 V.\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [2]",
+   "marks": 2,
+   "path": "6(b)",
+   "mark_scheme": [
+    {
+     "label": "6(b)",
+     "text": "for V < 0.25 V resistance is infinite/very high (as current is zero)\nfor V > 0.25 V resistance decreases (as V increases)",
+     "codes": [
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        58.0,
+        126.2,
+        784.0,
+        174.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The variation with potential difference <i>V</i> of the current <i>I</i> in a semiconductor diode is shown in Fig. 6.1.",
+     "text": "The variation with potential difference V of the current I in a semiconductor diode is shown in Fig. 6.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2019ON_21_q06b_fig6-1",
+     "caption": "Fig. 6.1"
+    },
+    {
+     "type": "text",
+     "html": "Use Fig. 6.1 to describe qualitatively the variation of the resistance of the diode as <i>V </i>increases from 0 to 1.0 V.",
+     "text": "Use Fig. 6.1 to describe qualitatively the variation of the resistance of the diode as V increases from 0 to 1.0 V."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 4
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 15,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      285.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 34.4,
+      "height_pt": 229.4
+     }
+    }
+   ],
+   "text": "The diode in (b) is part of the circuit shown in Fig.6.2.\n2.0V\n15mA\n60Ω\nX\nY\nThe cell of electromotive force (e.m.f.) 2.0 V and negligible internal resistance is connected in\nseries with the diode and resistors X and Y. The resistance of Y is 60 Ω. The current in the cell\nis 15 mA.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        289.2,
+        570.0,
+        417.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "resistance =  …… Ω [3]",
+        "working_gap_pt": 86.4,
+        "height_pt": 128.3
+       }
+      }
+     ],
+     "text": "Use Fig.6.1 to determine the resistance of the diode.\nresistance =  ..................................................... Ω [3]",
+     "marks": 3,
+     "path": "6(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "6(c)(i)",
+       "text": "R = V / I\n= 0.75 / (15 × 10 )\n–3\n= 50 Ω",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          176.7,
+          784.0,
+          250.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Use Fig. 6.1 to determine the resistance of the diode.",
+       "text": "Use Fig. 6.1 to determine the resistance of the diode."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "resistance =",
+       "unit": "Ω"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        419.2,
+        570.0,
+        796.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 2,
+        "answer_line": "resistance =  …… Ω [3]",
+        "working_gap_pt": 125.4,
+        "height_pt": 376.8
+       }
+      }
+     ],
+     "text": "Calculate:\n1.\nthe resistance of X\nresistance =  ..................................................... Ω [3]\n2.\nthe ratio\npower dissipated in resistor Y\ntotal power produced by the cell.\nratio =  ......................................................... [2]\n[Total: 11]",
+     "marks": 5,
+     "path": "6(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "6(c)(ii)",
+       "text": "1. V = 15 × 10\n× 60 (= 0.90 V)\n–3\nY\nVX = 2.0 – 0.90 – 0.75 (= 0.35 V)\nR = 0.35 / (15 × 10 )\n–3\nX\n= 23 Ω\nor\ntotal R = 60 + 50 + RX\n60 + 50 + R = 2.0 / (15 × 10 )\n–3\nX\nR = 23 Ω\nX\n2\n2. P = VI or P = EI or P = I R or P = V / R\n2\n(\n)\n(\n)\n2\n−3\n2\n15×10\n×60\n−3\n0.90 / 60\n0.90 ×15 ×10\nratio =\nor\nor\n−3\n−3\n−3\n2.0×15×10\n2.0 ×15 ×10\n2.0×15×10\n= 0.45",
+       "codes": [
+        "C1",
+        "C1",
+        "A1",
+        "(C1)",
+        "(C1)",
+        "(A1)",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          76.5,
+          784.0,
+          376.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate: <b> 1. </b> the resistance of X",
+       "text": "Calculate: 1. the resistance of X"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "resistance =",
+       "unit": "Ω"
+      },
+      {
+       "type": "text",
+       "html": "<b> 2. </b> the ratio",
+       "text": "2. the ratio"
+      },
+      {
+       "type": "text",
+       "html": "\\(\\frac{\\text{power dissipated in resistor Y}}{\\text{total power produced by the cell}}\\).",
+       "text": "(power dissipated in resistor Y)/(total power produced by the cell)."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "ratio ="
+      },
+      {
+       "type": "marks",
+       "value": 5
+      }
+     ]
+    }
+   ],
+   "path": "6(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The diode in <b>(b)</b> is part of the circuit shown in Fig. 6.2.",
+     "text": "The diode in (b) is part of the circuit shown in Fig. 6.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2019ON_21_q06c_fig6-2",
+     "caption": "Fig. 6.2"
+    },
+    {
+     "type": "text",
+     "html": "The cell of electromotive force (e.m.f.) 2.0 V and negligible internal resistance is connected in series with the diode and resistors X and Y. The resistance of Y is 60 Ω. The current in the cell is 15 mA.",
+     "text": "The cell of electromotive force (e.m.f.) 2.0 V and negligible internal resistance is connected in series with the diode and resistors X and Y. The resistance of Y is 60 Ω. The current in the cell is 15 mA."
+    }
+   ]
+  }
+ ],
+ "total_marks": 11,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2019,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 2,
+ "variant": 1,
+ "paper_code": "9702/21",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

@@ -1,0 +1,203 @@
+{
+ "id": "9702_2019ON_51_q01",
+ "number": 1,
+ "segments": [
+  {
+   "page": 2,
+   "bbox": [
+    30.0,
+    56.1,
+    570.0,
+    654.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 44.7,
+    "height_pt": 598.4
+   }
+  },
+  {
+   "page": 3,
+   "bbox": [
+    30.0,
+    61.0,
+    570.0,
+    780.0
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "lines",
+    "dotted_lines": 14,
+    "answer_line": null,
+    "working_gap_pt": 346.4,
+    "height_pt": 719.0
+   }
+  },
+  {
+   "page": 4,
+   "bbox": [
+    30.0,
+    80.5,
+    570.0,
+    769.5
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "lines",
+    "dotted_lines": 27,
+    "answer_line": null,
+    "working_gap_pt": 8.4,
+    "height_pt": 689.0
+   }
+  }
+ ],
+ "text": "1\nWhen a light plastic ball is placed in a vertical column of moving air, the ball becomes stationary at\na height h, as shown in Fig. 1.1.\nball\nh\nmoving air\nair blower\nA student is using an air blower to create the vertical column of moving air. The student connects\nthe motor of the air blower to a d.c. power supply.\nIt is suggested that the relationship between the radius r of the ball and h is\n3\n4\nrgh\nr\n= PK\n3\nwhere g is the acceleration of free fall, P is the power of the motor and K is a constant.\nDesign a laboratory experiment to test the relationship between r and h.\nExplain how your results could be used to determine a value for K.\nYou should draw a diagram, on page 3, showing the arrangement of your equipment. In your\naccount you should pay particular attention to:\n•\nthe procedure to be followed\n•\nthe measurements to be taken\n•\nthe control of variables\n•\nthe analysis of the data\n•\nany safety precautions to be taken.\nDiagram\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n.......................................................................................................................................................... [15]",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 1.1",
+   "page": 2,
+   "bbox": [
+    173.0,
+    98.0,
+    422.5,
+    328.5
+   ],
+   "id": "9702_2019ON_51_q01_fig1-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "type": "structured",
+ "mark_scheme": [
+  {
+   "label": "1",
+   "text": "Defining the problem\nr is the independent variable and h is the dependent variable or vary r and measure/determine h\nkeep P constant\nMethods of data collection\nlabelled diagram of workable experiment including:\n•\nlabelled air blower\n•\nlabelled ball vertically (by eye) above the blower\n•\nvertical (by eye) rule at least from top of blower to ball\ncircuit diagram to determine P, e.g. voltmeter and ammeter connected to motor and power supply or wattmeter connected to motor\nand power supply\nuse of micrometer/calipers/rule to measure diameter of ball\nmeasure the distance between the top/middle/bottom of the ball and the top of the blower\nMethod of Analysis\nplot a graph of h against 1 / r\n3\n(or lg h against lg r)\nrelationship valid if a straight line through (0,0)\n(for lg h against lg r straight line with gradient = –3)\n4πg ×gradient\nK =\n3P\ny−intercept\n4πg ×10\n(for lg h against lg r, K =\n)\n3P",
+   "codes": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      26.605676651000977,
+      58.8,
+      540.2470092773438,
+      344.6
+     ]
+    }
+   ]
+  },
+  {
+   "label": "1",
+   "text": "Additional detail including safety considerations\nD1\nuse large box/tray to collect ball (to prevent ball rolling on floor/bouncing)\nor\nreasoned method to avoid draughts, e.g. switch off fans, close windows, use a screen\nD2\nmethod to determine P from correct circuit, e.g. P = I × V or use wattmeter to measure P\nD3\nstand on bench with clamped rule vertically to measure vertical distance\nD4\nmethod to ensure clamped rule to measure h is vertical, e.g.\ncorrectly positioned set square indicated at right angles between the rule and the horizontal surface\nor\nplumb line shown in appropriate position\nD5\nr = d / 2 when diameter measured\nD6\nrepeat diameter measurement in different directions and find average\nD7\nrepeat experiment for each value of r and determine average h\nD8\nmethod to determine h, e.g.\nh = reading top of ball – r – top of blower\nor\nh = reading bottom of ball + r – top of blower\nor\nh = (distance from top of ball to top of blower + distance from bottom of ball to top of blower) / 2\nD9\nwait for the ball to become stationary (vertically)\nD10 video (camera) shown level with elevated ball and description of playback frame-by-frame or slow motion",
+   "codes": [
+    "6"
+   ],
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      26.605676651000977,
+      58.8,
+      540.2470092773438,
+      327.4
+     ]
+    }
+   ]
+  }
+ ],
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2019,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 5,
+ "variant": 1,
+ "paper_code": "9702/51",
+ "paper_type": "planning_analysis_evaluation",
+ "total_marks": 15,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "When a light plastic ball is placed in a vertical column of moving air, the ball becomes stationary at a height <i>h</i>, as shown in Fig. 1.1.",
+   "text": "When a light plastic ball is placed in a vertical column of moving air, the ball becomes stationary at a height h, as shown in Fig. 1.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2019ON_51_q01_fig1-1",
+   "caption": "Fig. 1.1"
+  },
+  {
+   "type": "text",
+   "html": "A student is using an air blower to create the vertical column of moving air. The student connects the motor of the air blower to a d.c. power supply. It is suggested that the relationship between the radius <i>r</i> of the ball and <i>h</i> is",
+   "text": "A student is using an air blower to create the vertical column of moving air. The student connects the motor of the air blower to a d.c. power supply. It is suggested that the relationship between the radius r of the ball and h is"
+  },
+  {
+   "type": "text",
+   "html": "<sup>3</sup> \\(\\frac{4\\text{r}r gh}{3}\\) = <i>PK</i>",
+   "text": "3 (4rr gh)/3 = PK"
+  },
+  {
+   "type": "text",
+   "html": "where <i>g</i> is the acceleration of free fall, <i>P</i> is the power of the motor and <i>K</i> is a constant. Design a laboratory experiment to test the relationship between <i>r</i> and <i>h</i>. Explain how your results could be used to determine a value for <i>K</i>. You should draw a diagram, on page 3, showing the arrangement of your equipment. In your account you should pay particular attention to:",
+   "text": "where g is the acceleration of free fall, P is the power of the motor and K is a constant. Design a laboratory experiment to test the relationship between r and h. Explain how your results could be used to determine a value for K. You should draw a diagram, on page 3, showing the arrangement of your equipment. In your account you should pay particular attention to:"
+  },
+  {
+   "type": "list",
+   "items": [
+    "the procedure to be followed",
+    "the measurements to be taken",
+    "the control of variables",
+    "the analysis of the data",
+    "any safety precautions to be taken."
+   ]
+  },
+  {
+   "type": "answer",
+   "kind": "space",
+   "height_pt": 44.7
+  },
+  {
+   "type": "text",
+   "html": "<b>Diagram</b>",
+   "text": "Diagram"
+  },
+  {
+   "type": "answer",
+   "kind": "lines",
+   "lines": 14
+  },
+  {
+   "type": "answer",
+   "kind": "lines",
+   "lines": 27
+  },
+  {
+   "type": "marks",
+   "value": 15
+  }
+ ]
+}

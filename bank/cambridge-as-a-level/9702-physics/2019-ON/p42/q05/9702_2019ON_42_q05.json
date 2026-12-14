@@ -1,0 +1,508 @@
+{
+ "id": "9702_2019ON_42_q05",
+ "number": 5,
+ "segments": [],
+ "text": "",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 5.1 (not to scale)",
+   "page": 14,
+   "bbox": [
+    102.0,
+    100.0,
+    463.5,
+    287.5
+   ],
+   "id": "9702_2019ON_42_q05b_fig5-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 5.2",
+   "page": 14,
+   "bbox": [
+    95.5,
+    341.0,
+    471.5,
+    472.0
+   ],
+   "id": "9702_2019ON_42_q05b_fig5-2",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        30.0,
+        53.3,
+        570.0,
+        150.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 8.0,
+        "height_pt": 97.2
+       }
+      }
+     ],
+     "text": "5\n(a) (i) State what is meant by the specific acoustic impedance of a medium.\n...........................................................................................................................................\n...........................................................................................................................................\n..................................................................................................................................... [2]",
+     "marks": 2,
+     "path": "5(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "5(a)(i)",
+       "text": "product of density and speed\nspeed of sound in the medium",
+       "codes": [
+        "M1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          53.691001892089844,
+          76.5,
+          784.0,
+          123.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "<b>) </b> State what is meant by the <i>specific acoustic impedance</i> of a medium.",
+       "text": "State what is meant by the specific acoustic impedance of a medium."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        30.0,
+        152.3,
+        570.0,
+        361.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "ZB =  …… kg m–2 s–1 [1]",
+        "working_gap_pt": 127.4,
+        "height_pt": 209.2
+       }
+      }
+     ],
+     "text": "The density of a sample of bone is 1.8 g cm–3 and the speed of ultrasound in the bone is\n4.1 × 103 m s–1.\nCalculate the specific acoustic impedance ZB of the sample of bone.\nZB =  ......................................... kg m–2 s–1 [1]",
+     "marks": 1,
+     "path": "5(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "5(a)(ii)",
+       "text": "Z = 1.8 × 10 × 4.1 × 10\n3\n3\nB\n= 7.4 × 10 kg m s\n6\n2 –1",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          53.691001892089844,
+          125.4,
+          784.0,
+          174.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The density of a sample of bone is 1.8 g cm<sup>–3</sup> and the speed of ultrasound in the bone is 4.1 × 10<sup>3</sup> m s<sup>–1</sup>. Calculate the specific acoustic impedance <i>Z</i><sub>B</sub> of the sample of bone.",
+       "text": "The density of a sample of bone is 1.8 g cm–3 and the speed of ultrasound in the bone is 4.1 × 103 m s–1. Calculate the specific acoustic impedance ZB of the sample of bone."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "ZB =",
+       "unit": "kg m–2 s–1"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "5(a)"
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      53.3,
+      570.0,
+      744.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "fraction transmitted =  …… [1]",
+      "working_gap_pt": 130.6,
+      "height_pt": 691.2
+     }
+    }
+   ],
+   "text": "A parallel beam of ultrasound passes normally through a layer of fat and of muscle, as\nillustrated in Fig. 5.1.\nfat\nmuscle\nbeam\ntransmitted beam\nof ultrasound\nof ultrasound\n0.45cm\n2.1cm\nThe fat has thickness 0.45 cm and the muscle has thickness 2.1 cm.\nData for fat and for muscle are given in Fig. 5.2.\nspecific acoustic impedance\nlinear attenuation (absorption)\nZ / 106 kg m–2 s–1\ncoefficient μ / cm–1\nfat\n1.3\n0.24\nmuscle\n1.7\n0.23\nThe intensity reflection coefficient α at a boundary between two media of specific acoustic\nimpedances Z1 and Z2 is given by the expression\nZ\nZ\n2\n(\n)\n-\n2\n1\nα=\n.\nZ\nZ\n2\n(\n)\n+\n2\n1\nCalculate the fraction of the intensity of the ultrasound that is transmitted through the\nboundary between the fat and the muscle.\nfraction transmitted =  ......................................................... [1]",
+   "marks": 1,
+   "path": "5(b)",
+   "mark_scheme": [
+    {
+     "label": "5(b)",
+     "text": "α = (1.7 – 1.3) / (1.7 + 1.3) = 0.018\n2\n2\nfraction = 0.98",
+     "codes": [
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        53.691001892089844,
+        176.7,
+        784.0,
+        225.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A parallel beam of ultrasound passes normally through a layer of fat and of muscle, as illustrated in Fig. 5.1.",
+     "text": "A parallel beam of ultrasound passes normally through a layer of fat and of muscle, as illustrated in Fig. 5.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2019ON_42_q05b_fig5-1",
+     "caption": "Fig. 5.1 (not to scale)"
+    },
+    {
+     "type": "text",
+     "html": "The fat has thickness 0.45 cm and the muscle has thickness 2.1 cm. Data for fat and for muscle are given in Fig. 5.2.",
+     "text": "The fat has thickness 0.45 cm and the muscle has thickness 2.1 cm. Data for fat and for muscle are given in Fig. 5.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2019ON_42_q05b_fig5-2",
+     "caption": "Fig. 5.2"
+    },
+    {
+     "type": "text",
+     "html": "The intensity reflection coefficient α at a boundary between two media of specific acoustic impedances <i>Z</i><sub>1</sub> and <i>Z</i><sub>2</sub> is given by the expression",
+     "text": "The intensity reflection coefficient α at a boundary between two media of specific acoustic impedances Z1 and Z2 is given by the expression"
+    },
+    {
+     "type": "text",
+     "html": "<sup>2</sup>",
+     "text": "2"
+    },
+    {
+     "type": "text",
+     "html": "α= \\(\\frac{(Z^{2} - Z_{1})}{(Z + Z ) ^{2}}\\) <i>.</i>",
+     "text": "α= ((Z^2 - Z_1))/((Z + Z ) ^2) ."
+    },
+    {
+     "type": "text",
+     "html": "<sub>2</sub><sub>1</sub>",
+     "text": "21"
+    },
+    {
+     "type": "text",
+     "html": "Calculate the fraction of the intensity of the ultrasound that is <b>transmitted</b> through the boundary between the fat and the muscle.",
+     "text": "Calculate the fraction of the intensity of the ultrasound that is transmitted through the boundary between the fat and the muscle."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "fraction transmitted ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        53.3,
+        570.0,
+        150.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 8.0,
+        "height_pt": 97.2
+       }
+      }
+     ],
+     "text": "State what is meant by attenuation of an ultrasound wave.\n...........................................................................................................................................\n...........................................................................................................................................\n..................................................................................................................................... [2]",
+     "marks": 2,
+     "path": "5(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "5(c)(i)",
+       "text": "reduction in power/intensity (of wave)\nas the wave passes through the medium",
+       "codes": [
+        "M1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          53.691001892089844,
+          227.3,
+          784.0,
+          274.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State what is meant by <i>attenuation</i> of an ultrasound wave.",
+       "text": "State what is meant by attenuation of an ultrasound wave."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        152.3,
+        570.0,
+        552.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 2,
+        "answer_line": "ratio =  ……",
+        "working_gap_pt": 103.6,
+        "height_pt": 400.2
+       }
+      }
+     ],
+     "text": "Data for linear attenuation coefficients are given in Fig. 5.2.\nDetermine the ratio\nintensity of ultrasound transmitted through the medium\nintensity of ultrasound entering the medium\nfor:\n1.\nthe layer of fat of thickness 0.45 cm\nratio =  ...............................................................\n2.\nthe layer of muscle of thickness 2.1 cm.\nratio =  ...............................................................\n[3]",
+     "marks": 3,
+     "path": "5(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "5(c)(ii)",
+       "text": "–µx\n1.\nratio = e\n= 0.90\n2.\nratio = 0.62",
+       "codes": [
+        "C1",
+        "A1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          53.691001892089844,
+          276.2,
+          784.0,
+          348.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Data for linear attenuation coefficients are given in Fig. 5.2. Determine the ratio",
+       "text": "Data for linear attenuation coefficients are given in Fig. 5.2. Determine the ratio"
+      },
+      {
+       "type": "text",
+       "html": "\\(\\frac{\\text{intensity of ultrasound transmitted through the medium}}{\\text{intensity of ultrasound entering the medium}}\\)",
+       "text": "(intensity of ultrasound transmitted through the medium)/(intensity of ultrasound entering the medium)"
+      },
+      {
+       "type": "text",
+       "html": "for: <b>1.</b> the layer of fat of thickness 0.45 cm",
+       "text": "for: 1. the layer of fat of thickness 0.45 cm"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "ratio ="
+      },
+      {
+       "type": "text",
+       "html": "<b>2.</b> the layer of muscle of thickness 2.1 cm.",
+       "text": "2. the layer of muscle of thickness 2.1 cm."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "ratio ="
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "5(c)"
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 15,
+     "bbox": [
+      30.0,
+      554.0,
+      570.0,
+      734.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "fraction transmitted =  …… [1]",
+      "working_gap_pt": 103.6,
+      "height_pt": 180.5
+     }
+    }
+   ],
+   "text": "Use your answers in (b) and (c)(ii) to determine the fraction of the intensity entering the layer\nof fat that is transmitted through the layer of muscle.\nfraction transmitted =  ......................................................... [1]\n[Total: 10]",
+   "marks": 1,
+   "path": "5(d)",
+   "mark_scheme": [
+    {
+     "label": "5(d)",
+     "text": "fraction = 0.898 × 0.617 × 0.98\n= 0.54",
+     "codes": [
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        53.691001892089844,
+        350.4,
+        784.0,
+        398.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Use your answers in <b>(b)</b> and <b>(c)(ii)</b> to determine the fraction of the intensity entering the layer of fat that is transmitted through the layer of muscle.",
+     "text": "Use your answers in (b) and (c)(ii) to determine the fraction of the intensity entering the layer of fat that is transmitted through the layer of muscle."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "fraction transmitted ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2019,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

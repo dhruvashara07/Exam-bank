@@ -1,0 +1,388 @@
+{
+ "id": "9702_2019ON_41_q10",
+ "number": 10,
+ "segments": [
+  {
+   "page": 22,
+   "bbox": [
+    30.0,
+    56.1,
+    570.0,
+    365.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 71.1,
+    "height_pt": 308.9
+   }
+  }
+ ],
+ "text": "A bridge rectifier using four ideal diodes is shown in Fig. 10.1.\nA\nB\nR\nThe sinusoidal alternating electromotive force (e.m.f.) applied between points A and B has a root-\nmean-square (r.m.s.) value of 7.0 V.",
+ "marks": 5,
+ "figures": [
+  {
+   "caption": "Fig. 10.1",
+   "page": 22,
+   "bbox": [
+    183.5,
+    126.0,
+    412.0,
+    324.0
+   ],
+   "id": "9702_2019ON_41_q10_fig10-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 10.2",
+   "page": 23,
+   "bbox": [
+    103.5,
+    124.5,
+    497.5,
+    303.0
+   ],
+   "id": "9702_2019ON_41_q10b_fig10-2",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 22,
+       "bbox": [
+        30.0,
+        366.7,
+        570.0,
+        404.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 37.3
+       }
+      }
+     ],
+     "text": "On Fig. 10.1, circle the diodes that conduct when point B is positive with respect to\npoint A.\n[1]",
+     "marks": 1,
+     "path": "10(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "10(a)(i)",
+       "text": "lower right and upper left diodes circled",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          76.5,
+          784.0,
+          98.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "On Fig. 10.1, circle the diodes that conduct when point B is positive with respect to",
+       "text": "On Fig. 10.1, circle the diodes that conduct when point B is positive with respect to"
+      },
+      {
+       "type": "text",
+       "html": "point A.",
+       "text": "point A."
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 22,
+       "bbox": [
+        30.0,
+        405.7,
+        570.0,
+        550.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "VMAX =  …… V [1]",
+        "working_gap_pt": 99.0,
+        "height_pt": 144.8
+       }
+      }
+     ],
+     "text": "Calculate the maximum potential difference VMAXacross resistor R.\nVMAX =  ...................................................... V [1]",
+     "marks": 1,
+     "path": "10(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "10(a)(ii)",
+       "text": "maximum = 7.0√2\nmaximum = 9.9 V",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          100.9,
+          784.0,
+          148.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the maximum potential difference <i>V</i><sub>MAX</sub> across resistor R.",
+       "text": "Calculate the maximum potential difference VMAX across resistor R."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "VMAX =",
+       "unit": "V"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "10(a)"
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 23,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      305.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 50.8,
+      "height_pt": 248.9
+     }
+    }
+   ],
+   "text": "A capacitor is connected into the circuit to produce smoothing of the potential difference\nacross resistor R.\nThe variation with time t of the potential difference V across resistor R is shown in Fig. 10.2.\nV\nmagnitude of\nripple\n0\nt",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 23,
+       "bbox": [
+        30.0,
+        306.8,
+        570.0,
+        344.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 37.2
+       }
+      }
+     ],
+     "text": "On Fig. 10.1, draw the symbol for a capacitor, connected so as to produce smoothing.\n[1]",
+     "marks": 1,
+     "path": "10(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "10(b)(i)",
+       "text": "correct symbol for capacitor, shown connected in parallel with R",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          150.6,
+          784.0,
+          173.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "On Fig. 10.1, draw the symbol for a capacitor, connected so as to produce smoothing.",
+       "text": "On Fig. 10.1, draw the symbol for a capacitor, connected so as to produce smoothing."
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 23,
+       "bbox": [
+        30.0,
+        345.8,
+        570.0,
+        513.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 167.2
+       }
+      }
+     ],
+     "text": "State the effect, if any, on the magnitude of the ripple on V   when, separately:\n1.\na capacitor of larger capacitance is used\n...........................................................................................................................................\n2.\nthe resistor R has a smaller resistance.\n...........................................................................................................................................\n[2]\n[Total: 5]",
+     "marks": 2,
+     "path": "10(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "10(b)(ii)",
+       "text": "1.\n(ripple) decreases\n2.\n(ripple) increases",
+       "codes": [
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          175.1,
+          784.0,
+          221.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State the effect, if any, on the magnitude of the ripple on <i>V </i> when, separately: <b> 1.</b> a capacitor of larger capacitance is used",
+       "text": "State the effect, if any, on the magnitude of the ripple on V when, separately: 1. a capacitor of larger capacitance is used"
+      },
+      {
+       "type": "text",
+       "html": "<b> 2.</b> the resistor R has a smaller resistance.",
+       "text": "2. the resistor R has a smaller resistance."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "10(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A capacitor is connected into the circuit to produce smoothing of the potential difference across resistor R. The variation with time <i>t</i> of the potential difference <i>V</i> across resistor R is shown in Fig. 10.2.",
+     "text": "A capacitor is connected into the circuit to produce smoothing of the potential difference across resistor R. The variation with time t of the potential difference V across resistor R is shown in Fig. 10.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2019ON_41_q10b_fig10-2",
+     "caption": "Fig. 10.2"
+    }
+   ]
+  }
+ ],
+ "total_marks": 5,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2019,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 1,
+ "paper_code": "9702/41",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A bridge rectifier using four ideal diodes is shown in Fig. 10.1.",
+   "text": "A bridge rectifier using four ideal diodes is shown in Fig. 10.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2019ON_41_q10_fig10-1",
+   "caption": "Fig. 10.1"
+  },
+  {
+   "type": "text",
+   "html": "The sinusoidal alternating electromotive force (e.m.f.) applied between points A and B has a root- mean-square (r.m.s.) value of 7.0 V.",
+   "text": "The sinusoidal alternating electromotive force (e.m.f.) applied between points A and B has a root- mean-square (r.m.s.) value of 7.0 V."
+  }
+ ]
+}

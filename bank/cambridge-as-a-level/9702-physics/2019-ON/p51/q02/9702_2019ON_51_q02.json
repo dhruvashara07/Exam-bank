@@ -1,0 +1,655 @@
+{
+ "id": "9702_2019ON_51_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    56.1,
+    570.0,
+    492.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 113.5,
+    "height_pt": 435.9
+   }
+  }
+ ],
+ "text": "2\nA student is investigating the oscillations of a mass attached to two springs connected in series,\nas shown in Fig. 2.1.\nsprings\nmass\nA stopwatch is used to measure the time t for 10 oscillations. The measurement of t is repeated\nand the average period T is determined.\nThe experiment is repeated for different masses.\nIt is suggested that T and mass M are related by the equation\nq\n2\nM\nr\nT =\nk\nwhere k is the spring constant of the two springs in series and q is a constant.",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 5,
+   "bbox": [
+    195.5,
+    98.0,
+    399.5,
+    341.0
+   ],
+   "id": "9702_2019ON_51_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 2.2",
+   "page": 6,
+   "bbox": [
+    47.5,
+    82.5,
+    547.5,
+    310.5
+   ],
+   "id": "9702_2019ON_51_q02b_fig2-2",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2019ON_51_q02ciii_grid1",
+   "caption": null,
+   "page": 7,
+   "bbox": [
+    85.8,
+    59.7,
+    509.4,
+    735.1
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      493.6,
+      570.0,
+      726.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "gradient =  ……",
+      "working_gap_pt": 125.4,
+      "height_pt": 232.4
+     }
+    }
+   ],
+   "text": "A graph is plotted of lg T on the y-axis against lg M on the x-axis.\nDetermine expressions for the gradient and the y-intercept.\ngradient =  ...............................................................\ny-intercept =  ...............................................................\n[1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "gradient = q\nand\n 2π \n1\ny-intercept = lg\n=lg 2π − lgk\n\n\n2\n\nk\n",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        26.605676651000977,
+        58.8,
+        540.2470092773438,
+        114.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A graph is plotted of lg <i>T</i> on the <i>y</i>-axis against lg <i>M</i> on the <i>x</i>-axis. Determine expressions for the gradient and the <i>y</i>-intercept.",
+     "text": "A graph is plotted of lg T on the y-axis against lg M on the x-axis. Determine expressions for the gradient and the y-intercept."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "gradient ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "y-intercept ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      351.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 18.9,
+      "height_pt": 295.4
+     }
+    }
+   ],
+   "text": "Values of M, lg (M / g) and measurements of t are given in Fig. 2.2.\nM / g\nt / s\nt / s\nT / s\nlg (M / g)\nlg (T / s)\n155\n15.2\n16.0\n2.190\n205\n18.3\n17.5\n2.312\n250\n19.3\n20.1\n2.398\n305\n21.0\n21.8\n2.484\n355\n23.5\n22.7\n2.550\n410\n24.1\n24.9\n2.613\nCalculate and record values of T / s and lg (T / s) in Fig. 2.2.\nInclude the absolute uncertainties in T / s and lg (T / s).\n[4]",
+   "marks": 4,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "T / s\nlg (T / s)\n1.56\n0.193 or 0.1931\n1.79\n0.253 or 0.2529\n1.97\n0.294 or 0.2945\n2.14\n0.330 or 0.3304\n2.31\n0.364 or 0.3636\n2.45\n0.389 or 0.3892\nValues of T as above.\nValues of lg T as above.\nUncertainties in T all ±0.04.\nUncertainties in lg (T / s) consistent with uncertainties in T e.g. from ±0.011 to ±0.007.",
+     "codes": [
+      "1",
+      "1",
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        26.605676651000977,
+        114.5,
+        540.2470092773438,
+        314.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Values of <i>M</i>, lg (<i>M</i> / g) and measurements of <i>t</i> are given in Fig. 2.2.",
+     "text": "Values of M, lg (M / g) and measurements of t are given in Fig. 2.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2019ON_51_q02b_fig2-2",
+     "caption": "Fig. 2.2"
+    },
+    {
+     "type": "text",
+     "html": "Calculate and record values of <i>T</i> / s and lg (<i>T</i> / s) in Fig. 2.2. Include the absolute uncertainties in <i>T</i> / s and lg (<i>T</i> / s).",
+     "text": "Calculate and record values of T / s and lg (T / s) in Fig. 2.2. Include the absolute uncertainties in T / s and lg (T / s)."
+    },
+    {
+     "type": "marks",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        353.2,
+        570.0,
+        390.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 37.3
+       }
+      }
+     ],
+     "text": "Plot a graph of lg (T / s) against lg (M / g).\nInclude error bars for lg (T / s).\n[2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "Six points plotted correctly.\nMust be accurate to the nearest half a small square. Diameter of points must be less than half a small square.\nError bars in lg T plotted correctly.\nAll error bars must be plotted. Length of bar must be accurate to less than half a small square and symmetrical.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          26.605676651000977,
+          58.8,
+          540.2470092773438,
+          108.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of lg (<i>T</i> / s) against lg (<i>M</i> / g).",
+       "text": "Plot a graph of lg (T / s) against lg (M / g)."
+      },
+      {
+       "type": "text",
+       "html": "Include error bars for lg (<i>T</i> / s).",
+       "text": "Include error bars for lg (T / s)."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        392.2,
+        570.0,
+        429.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 37.3
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both\nlines should be clearly labelled.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "Line of best fit drawn.\nLower end of line should pass between (2.22, 0.22) and (2.25, 0.22) and upper end of line should pass between (2.49, 0.34) and\n(2.51, 0.34).\nDo not accept line from first to last plot.\nWorst acceptable line drawn (steepest or shallowest possible line that passes through all the error bars).\nAll error bars must be plotted.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          26.605676651000977,
+          108.7,
+          540.2470092773438,
+          175.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled.",
+       "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        431.2,
+        570.0,
+        663.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient =  …… [2]",
+        "working_gap_pt": 177.4,
+        "height_pt": 232.3
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        62.0,
+        570.0,
+        735.5
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 39.1,
+        "height_pt": 673.5
+       }
+      }
+     ],
+     "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your\nanswer.\ngradient =  ......................................................... [2]\n0.40\n0.38\n0.36\nlg(T/s)\n0.34\n0.32\n0.30\n0.28\n0.26\n0.24\n0.22\n0.20\n0.18\n2.1\n2.2\n2.3\n2.4\n2.5\n2.6\n2.7\nlg(M/g)",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iii)",
+       "text": "Gradient determined with clear substitution of data points from the line of best fit into ∆y / ∆x.\nDistance between data points must be greater than half the length of the drawn line.\nuncertainty = gradient of line of best fit – gradient of worst acceptable line\nor\nuncertainty = ½ (steepest worst line gradient – shallowest worst line gradient)",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          26.605676651000977,
+          175.7,
+          540.2470092773438,
+          234.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "figure",
+       "id": "9702_2019ON_51_q02ciii_grid1",
+       "caption": null
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        56.1,
+        570.0,
+        236.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "y-intercept =  …… [1]",
+        "working_gap_pt": 138.2,
+        "height_pt": 180.4
+       }
+      }
+     ],
+     "text": "Determine the y-intercept of the line of best fit. Do not include the absolute uncertainty.\ny-intercept =  ......................................................... [1]",
+     "marks": 1,
+     "path": "2(c)(iv)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iv)",
+       "text": "y-intercept determined by substitution of correct point from the line of best fit into y = mx + c.",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          26.605676651000977,
+          234.7,
+          540.2470092773438,
+          251.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the <i>y</i>-intercept of the line of best fit. Do <b>not</b> include the absolute uncertainty.",
+       "text": "Determine the y-intercept of the line of best fit. Do not include the absolute uncertainty."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "y-intercept ="
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "2(c)"
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      238.1,
+      570.0,
+      470.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "k =  ……",
+      "working_gap_pt": 138.2,
+      "height_pt": 232.4
+     }
+    }
+   ],
+   "text": "Using your answers to (a), (c)(iii) and (c)(iv), determine the values of k and q. You need not\nbe concerned with units. Do not include the absolute uncertainties.\nk =  ...............................................................\nq =  ...............................................................\n[2]",
+   "marks": 2,
+   "path": "2(d)",
+   "mark_scheme": [
+    {
+     "label": "2(d)",
+     "text": "k determined from y-intercept.\n\n2\n\n2\n\n2π\n\n 2π \nk=\n =\n y−intercept \n (c)(iv) \n\n\n10\n\n10\n\n\n\nq = answer to (c)(iii) and given to 2 or 3 significant figures.",
+     "codes": [
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        26.605676651000977,
+        251.2,
+        540.2470092773438,
+        320.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Using your answers to <b>(a)</b>, <b>(c)(iii) </b>and <b>(c)(iv)</b>, determine the values of <i>k</i> and <i>q</i>. You need not be concerned with units. Do <b>not</b> include the absolute uncertainties.",
+     "text": "Using your answers to (a), (c)(iii) and (c)(iv), determine the values of k and q. You need not be concerned with units. Do not include the absolute uncertainties."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "k ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "q ="
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "e",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      472.2,
+      570.0,
+      691.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "M =  ……g [1]",
+      "working_gap_pt": 151.2,
+      "height_pt": 219.3
+     }
+    }
+   ],
+   "text": "Using your answers to (d), determine the mass M needed to give a period of 1.0 s.\nM =  .......................................................g [1]\n[Total: 15]",
+   "marks": 1,
+   "path": "2(e)",
+   "mark_scheme": [
+    {
+     "label": "2(e)",
+     "text": "M determined from (d) or (c)(iii) and (c)(iv) with correct substitution shown.\nT k\nk\nk\nM =\nq\n=\nq\n=\n2q\n2π\n2π\n4π\n2\nor\n 2π \n(lg1)−lg\n\n\n k \nlgM =\nq\ny-intercept\n(c)(iv)\nlgM = −\n= −\ngradient\n(c)(iii)\n (c)(iv)\n−\n\nM =10\n (c)(i i)",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        26.605676651000977,
+        58.8,
+        540.2470092773438,
+        216.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Using your answers to <b>(d)</b>, determine the mass <i>M</i> needed to give a period of 1.0 s.",
+     "text": "Using your answers to (d), determine the mass M needed to give a period of 1.0 s."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "M =",
+     "unit": "g"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  }
+ ],
+ "total_marks": 15,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2019,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 5,
+ "variant": 1,
+ "paper_code": "9702/51",
+ "paper_type": "planning_analysis_evaluation",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student is investigating the oscillations of a mass attached to two springs connected in series, as shown in Fig. 2.1.",
+   "text": "A student is investigating the oscillations of a mass attached to two springs connected in series, as shown in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2019ON_51_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "A stopwatch is used to measure the time <i>t </i>for 10 oscillations. The measurement of <i>t</i> is repeated and the average period <i>T</i> is determined. The experiment is repeated for different masses. It is suggested that <i>T</i> and mass <i>M</i> are related by the equation",
+   "text": "A stopwatch is used to measure the time t for 10 oscillations. The measurement of t is repeated and the average period T is determined. The experiment is repeated for different masses. It is suggested that T and mass M are related by the equation"
+  },
+  {
+   "type": "text",
+   "html": "<i>T</i> = \\(\\frac{2\\text{r}M^{q}}{k}\\)",
+   "text": "T = (2rM^q)/k"
+  },
+  {
+   "type": "text",
+   "html": "where <i>k</i> is the spring constant of the two springs in series and <i>q</i> is a constant.",
+   "text": "where k is the spring constant of the two springs in series and q is a constant."
+  }
+ ]
+}
