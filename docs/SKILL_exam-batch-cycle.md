@@ -247,3 +247,6 @@ MATHS_PLAN.md if the plan changed; docs/NEXT_CHAT.md prompt; `pipeline/push.sh`;
   alevel_tex change by running old vs new `bank_options` over every 9702 MCQ bank record.
 - (A3) Scanned MS answer pictures: list them from the MS PDFs' raster images (`page.get_images`), ignoring cover logos and
   the annotation legend; report the list (or 'none') in the round intro.
+- (r69) 9702 Marks-column brackets '(C1) (A1)' (alternative method) STAY as printed (Dhruv). Margin mark boxes / total circle
+  without an examiner rule are cut by clean.strip_examiner_boxes (516); redaction of line art needs TOUCHED + one strip
+  built with min/max (a line's empty box never joins a Rect union).
