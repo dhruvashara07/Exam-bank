@@ -1,0 +1,290 @@
+{
+ "id": "9702_2017MJ_43_q10",
+ "number": 10,
+ "segments": [],
+ "text": "",
+ "marks": 5,
+ "figures": [
+  {
+   "caption": "Fig. 10.1",
+   "page": 19,
+   "bbox": [
+    93.0,
+    334.0,
+    415.5,
+    452.0
+   ],
+   "id": "9702_2017MJ_43_q10b_fig10-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 19,
+     "bbox": [
+      30.0,
+      54.5,
+      570.0,
+      79.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 24.5
+     }
+    }
+   ],
+   "text": "State",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 19,
+       "bbox": [
+        30.0,
+        80.5,
+        570.0,
+        183.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 102.5
+       }
+      }
+     ],
+     "text": "what is meant by the hardness of an X-ray beam,\n...........................................................................................................................................\n...........................................................................................................................................\n.......................................................................................................................................[2]",
+     "marks": 2,
+     "path": "10(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "10(a)(i)",
+       "text": "penetration of beam\ngreater hardness means greater penetration/shorter wavelength/higher frequency/higher photon energy",
+       "codes": [
+        "M1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          42.05099868774414,
+          260.7,
+          799.8510131835938,
+          307.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "what is meant by the <i>hardness</i> of an X-ray beam,",
+       "text": "what is meant by the hardness of an X-ray beam,"
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 19,
+       "bbox": [
+        30.0,
+        184.5,
+        570.0,
+        261.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 76.5
+       }
+      }
+     ],
+     "text": "how the hardness of an X-ray beam from an X-ray tube is increased.\n...........................................................................................................................................\n.......................................................................................................................................[1]",
+     "marks": 1,
+     "path": "10(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "10(a)(ii)",
+       "text": "greater accelerating potential difference\nor\ngreater p.d. between anode and cathode",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          42.05099868774414,
+          309.6,
+          799.8510131835938,
+          357.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "how the hardness of an X-ray beam from an X-ray tube is increased.",
+       "text": "how the hardness of an X-ray beam from an X-ray tube is increased."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "10(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "State",
+     "text": "State"
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 19,
+     "bbox": [
+      30.0,
+      262.5,
+      570.0,
+      716.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "ratio =  …… [2]",
+      "working_gap_pt": 153.7,
+      "height_pt": 454.0
+     }
+    }
+   ],
+   "text": "The same parallel beam of X-ray radiation is incident, separately, on samples of bone and of\nmuscle.\nData for the thickness x of the samples of bone and of muscle, together with the linear\nattenuation (absorption) coefficients μ of the radiation in bone and in muscle, are given in Fig.\n10.1.\nμ / cm–1\nx / cm\nbone\n1.5\n2.9\nmuscle\n4.0\n0.95\nDetermine the ratio\nintensity transmitted through bone\n.\nintensity transmitted through muscle\nratio =  .......................................................... [2]\n[Total: 5]",
+   "marks": 2,
+   "path": "10(b)",
+   "mark_scheme": [
+    {
+     "label": "10(b)",
+     "text": "I = I exp(–µx)\n0\nratio = (exp {–1.5 × 2.9}) / (exp {–4.0 × 0.95}) (= exp {–0.55})\n= 0.58",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        42.05099868774414,
+        359.4,
+        799.8510131835938,
+        433.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The same parallel beam of X-ray radiation is incident, separately, on samples of bone and of muscle. Data for the thickness <i>x</i> of the samples of bone and of muscle, together with the linear attenuation (absorption) coefficients μ of the radiation in bone and in muscle, are given in Fig.",
+     "text": "The same parallel beam of X-ray radiation is incident, separately, on samples of bone and of muscle. Data for the thickness x of the samples of bone and of muscle, together with the linear attenuation (absorption) coefficients μ of the radiation in bone and in muscle, are given in Fig."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2017MJ_43_q10b_fig10-1",
+     "caption": "Fig. 10.1"
+    },
+    {
+     "type": "text",
+     "html": "Determine the ratio",
+     "text": "Determine the ratio"
+    },
+    {
+     "type": "text",
+     "html": "intensity transmitted through bone",
+     "text": "intensity transmitted through bone"
+    },
+    {
+     "type": "text",
+     "html": ".",
+     "text": "."
+    },
+    {
+     "type": "text",
+     "html": "intensity transmitted through muscle",
+     "text": "intensity transmitted through muscle"
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "ratio ="
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "total_marks": 5,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2017,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 3,
+ "paper_code": "9702/43",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

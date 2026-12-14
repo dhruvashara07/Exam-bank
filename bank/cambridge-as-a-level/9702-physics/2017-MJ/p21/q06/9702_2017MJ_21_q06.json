@@ -1,0 +1,662 @@
+{
+ "id": "9702_2017MJ_21_q06",
+ "number": 6,
+ "segments": [],
+ "text": "",
+ "marks": 12,
+ "figures": [
+  {
+   "caption": "Fig. 6.1",
+   "page": 14,
+   "bbox": [
+    204.0,
+    178.0,
+    391.5,
+    347.0
+   ],
+   "id": "9702_2017MJ_21_q06b_fig6-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      132.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 8.4,
+      "height_pt": 76.4
+     }
+    }
+   ],
+   "text": "6\n(a)  Define the ohm.\n...................................................................................................................................................\n...............................................................................................................................................[1]",
+   "marks": 1,
+   "path": "6(a)",
+   "mark_scheme": [
+    {
+     "label": "6(a)",
+     "text": "volt / ampere",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        42.111000061035156,
+        76.5,
+        799.791015625,
+        98.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> Define the <i>ohm</i>.",
+     "text": "Define the ohm."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      134.1,
+      570.0,
+      412.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 27.3,
+      "height_pt": 277.9
+     }
+    }
+   ],
+   "text": "A cell X of electromotive force (e.m.f.) 1.5 V and negligible internal resistance is connected in\nseries to three resistors A, B and C, as shown in Fig. 6.1.\nX\n1.5V\nA\n6.0Ω\nC\n4.0Ω\nB\n3.0Ω\nResistors A and B have resistances 6.0 Ω and 3.0 Ω respectively and are connected in parallel.\nResistor C has resistance 4.0 Ω and is connected in series with the parallel combination.\nCalculate",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        30.0,
+        415.8,
+        570.0,
+        609.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "current =  ……A [3]",
+        "working_gap_pt": 151.4,
+        "height_pt": 193.2
+       }
+      }
+     ],
+     "text": "the current in the circuit,\ncurrent =  ........................................................A [3]",
+     "marks": 3,
+     "path": "6(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(i)",
+       "text": "–1\n+ 4.0 (= 6.0 Ω)\nR = [1 / 3.0 + 1 / 6.0]\nT\nΙ = 1.5 / 6.0\n= 0.25 A",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          42.111000061035156,
+          100.9,
+          799.791015625,
+          173.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the current in the circuit,",
+       "text": "the current in the circuit,"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "current =",
+       "unit": "A"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        30.0,
+        610.8,
+        570.0,
+        713.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "current =  ……A [1]",
+        "working_gap_pt": 60.0,
+        "height_pt": 102.2
+       }
+      }
+     ],
+     "text": "the current in resistor B,\ncurrent =  ........................................................A [1]",
+     "marks": 1,
+     "path": "6(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(ii)",
+       "text": "V = 0.5 V\nB\nI = 0.5 / 3.0\n= 0.17 (0.167) A",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          42.111000061035156,
+          175.9,
+          799.791015625,
+          249.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the current in resistor B,",
+       "text": "the current in resistor B,"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "current =",
+       "unit": "A"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        56.1,
+        570.0,
+        236.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "ratio =  ……[2]",
+        "working_gap_pt": 103.8,
+        "height_pt": 180.4
+       }
+      }
+     ],
+     "text": "the ratio\npower dissipated in resistor B\npower dissipated in resistor C .\nratio =  ...........................................................[2]",
+     "marks": 2,
+     "path": "6(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(iii)",
+       "text": "P = I R or VI or V / R\n2\n2\n2\n2\nratio = (0.167 × 3.0) / (0.25 × 4.0)\n= 0.33",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          42.111000061035156,
+          251.7,
+          799.791015625,
+          325.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the ratio",
+       "text": "the ratio"
+      },
+      {
+       "type": "text",
+       "html": "\\(\\frac{\\text{power dissipated in resistor B}}{\\text{power dissipated in resistor C}}\\) .",
+       "text": "(power dissipated in resistor B)/(power dissipated in resistor C) ."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "ratio ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "6(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A cell X of electromotive force (e.m.f.) 1.5 V and negligible internal resistance is connected in series to three resistors A, B and C, as shown in Fig. 6.1.",
+     "text": "A cell X of electromotive force (e.m.f.) 1.5 V and negligible internal resistance is connected in series to three resistors A, B and C, as shown in Fig. 6.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2017MJ_21_q06b_fig6-1",
+     "caption": "Fig. 6.1"
+    },
+    {
+     "type": "text",
+     "html": "Resistors A and B have resistances 6.0 Ω and 3.0 Ω respectively and are connected in parallel. Resistor C has resistance 4.0 Ω and is connected in series with the parallel combination. Calculate",
+     "text": "Resistors A and B have resistances 6.0 Ω and 3.0 Ω respectively and are connected in parallel. Resistor C has resistance 4.0 Ω and is connected in series with the parallel combination. Calculate"
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 15,
+     "bbox": [
+      30.0,
+      238.1,
+      570.0,
+      262.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 24.4
+     }
+    }
+   ],
+   "text": "The resistors A, B and C in (b) are wires of the same material and have the same length.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        264.1,
+        570.0,
+        314.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 50.4
+       }
+      }
+     ],
+     "text": "Explain how the resistors may be made with different resistance values.\n.......................................................................................................................................[1]",
+     "marks": 1,
+     "path": "6(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "6(c)(i)",
+       "text": "vary/change/different radius/diameter/cross-sectional area (of wire)",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          42.111000061035156,
+          327.5,
+          799.791015625,
+          349.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Explain how the resistors may be made with different resistance values.",
+       "text": "Explain how the resistors may be made with different resistance values."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        316.2,
+        570.0,
+        552.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "ratio =  ……[2]",
+        "working_gap_pt": 159.8,
+        "height_pt": 236.3
+       }
+      }
+     ],
+     "text": "Calculate the ratio\naverage drift speed of the charge carriers in resistor B\naverage drift speed of the charge carriers in resistor C .\nratio =  ...........................................................[2]",
+     "marks": 2,
+     "path": "6(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "6(c)(ii)",
+       "text": "v = I / Ane\n(I / A )\nI\nA\nB\nB\nB\nratio =\n×\nC\nor\n(I / A )\nI\nA\nC\nC\nC\nB\nI\nR\n0.167\n3.0\n(R ∝ 1 / A so) ratio =\nB\n×\nB\n×\n=\nI\nR\n0.25\n4.0\nC\nC\n= 0.50",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          42.111000061035156,
+          351.9,
+          799.791015625,
+          491.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the ratio",
+       "text": "Calculate the ratio"
+      },
+      {
+       "type": "text",
+       "html": "\\(\\frac{\\text{average drift speed of the charge carriers in resistor B}}{\\text{average drift speed of the charge carriers in resistor C}}\\) .",
+       "text": "(average drift speed of the charge carriers in resistor B)/(average drift speed of the charge carriers in resistor C) ."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "ratio ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "6(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The resistors A, B and C in <b>(b) </b>are wires of the same material and have the same length.",
+     "text": "The resistors A, B and C in (b) are wires of the same material and have the same length."
+    }
+   ]
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 15,
+     "bbox": [
+      30.0,
+      554.1,
+      570.0,
+      617.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 8.4,
+      "height_pt": 63.4
+     }
+    }
+   ],
+   "text": "A cell of e.m.f. 1.5 V and negligible internal resistance is connected in parallel with cell X in\nFig. 6.1 with their positive terminals together.\nState the change, if any, to the current in",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        619.2,
+        570.0,
+        669.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 50.3
+       }
+      }
+     ],
+     "text": "cell X,\n.......................................................................................................................................[1]",
+     "marks": 1,
+     "path": "6(d)(i)",
+     "mark_scheme": [
+      {
+       "label": "6(d)(i)",
+       "text": "0.25 A to 0.13 (0.125) A or halved",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          42.111000061035156,
+          493.8,
+          799.791015625,
+          516.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "cell X,",
+       "text": "cell X,"
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        671.2,
+        570.0,
+        747.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 76.3
+       }
+      }
+     ],
+     "text": "resistor C.\n.......................................................................................................................................[1]\n[Total: 12]",
+     "marks": 1,
+     "path": "6(d)(ii)",
+     "mark_scheme": [
+      {
+       "label": "6(d)(ii)",
+       "text": "no change",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          42.111000061035156,
+          518.3,
+          799.791015625,
+          540.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "resistor C.",
+       "text": "resistor C."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "6(d)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A cell of e.m.f. 1.5 V and negligible internal resistance is connected in parallel with cell X in Fig. 6.1 with their positive terminals together. State the change, if any, to the current in",
+     "text": "A cell of e.m.f. 1.5 V and negligible internal resistance is connected in parallel with cell X in Fig. 6.1 with their positive terminals together. State the change, if any, to the current in"
+    }
+   ]
+  }
+ ],
+ "total_marks": 12,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2017,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 1,
+ "paper_code": "9702/21",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

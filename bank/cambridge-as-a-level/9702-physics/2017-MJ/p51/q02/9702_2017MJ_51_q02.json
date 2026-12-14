@@ -1,0 +1,677 @@
+{
+ "id": "9702_2017MJ_51_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    56.1,
+    570.0,
+    580.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 128.0,
+    "height_pt": 523.9
+   }
+  }
+ ],
+ "text": "2\nA student is investigating how the time for an electrical pulse to travel in a coaxial cable varies with\nthe length of the cable. The pulse is reflected at one end of the cable. An oscilloscope is used to\ndisplay the initial pulse and the reflected pulse.\nThe trace on the oscilloscope is shown in Fig. 2.1.\nd\nThe time t for the pulse to travel to the end of the cable and back is determined by measuring the\ndistance d between the pulses on the screen, and then using the time-base and the relationship\nt = d × time-base.\nThe initial length of the cable is L. A total length Z is removed from the cable and the experiment is\nrepeated.\nIt is suggested that t and Z are related by the equation\nv = 2 (L  –  Z  )\nt\nwhere v is the speed of the pulse.",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 5,
+   "bbox": [
+    184.5,
+    138.5,
+    412.0,
+    396.0
+   ],
+   "id": "9702_2017MJ_51_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 2.2",
+   "page": 6,
+   "bbox": [
+    135.5,
+    95.5,
+    459.5,
+    319.0
+   ],
+   "id": "9702_2017MJ_51_q02b_fig2-2",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2017MJ_51_q02ciii_grid1",
+   "caption": null,
+   "page": 7,
+   "bbox": [
+    92.8,
+    65.3,
+    503.1,
+    740.0
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      581.9,
+      570.0,
+      775.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "gradient =  ……",
+      "working_gap_pt": 86.4,
+      "height_pt": 193.1
+     }
+    }
+   ],
+   "text": "A graph is plotted of t on the y-axis against Z on the x-axis.\nDetermine expressions for the gradient and the y-intercept.\ngradient =  ...............................................................\ny-intercept =  ...............................................................\n[1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "2\ngradient = −\nv\n2L\ny-intercept =\nv",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        42.05099868774414,
+        76.5,
+        799.8510131835938,
+        144.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A graph is plotted of <i>t</i> on the <i>y</i>-axis against <i>Z</i> on the <i>x</i>-axis. Determine expressions for the gradient and the <i>y</i>-intercept.",
+     "text": "A graph is plotted of t on the y-axis against Z on the x-axis. Determine expressions for the gradient and the y-intercept."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "gradient ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "y-intercept ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      360.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 18.2,
+      "height_pt": 303.9
+     }
+    }
+   ],
+   "text": "Values of Z and d are given in Fig. 2.2.\nThe time-base is 0.1 µs cm–1.\nZ  / m\nd  / cm\nt  / µs\n0.0\n8.0 ± 0.1\n4.0\n7.7 ± 0.1\n8.0\n7.3 ± 0.1\n12.0\n7.0 ± 0.1\n16.0\n6.6 ± 0.1\n20.0\n6.2 ± 0.1\nCalculate and record values of t  / µs in Fig. 2.2.\nInclude the absolute uncertainties in t.\n[2]",
+   "marks": 2,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "0.80 ± 0.01\n0.77 ± 0.01\n0.73 ± 0.01\n0.70 ± 0.01\n0.66 ± 0.01\n0.62 ± 0.01\nFirst mark for all values of t correct.\nSecond mark for uncertainties correct.",
+     "codes": [
+      "2"
+     ],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        42.05099868774414,
+        146.7,
+        799.8510131835938,
+        333.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Values of <i>Z</i> and <i>d</i> are given in Fig. 2.2. The time-base is 0.1 µs cm<sup>–1</sup>.",
+     "text": "Values of Z and d are given in Fig. 2.2. The time-base is 0.1 µs cm–1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2017MJ_51_q02b_fig2-2",
+     "caption": "Fig. 2.2"
+    },
+    {
+     "type": "text",
+     "html": "Calculate and record values of <i>t </i> / µs in Fig. 2.2. Include the absolute uncertainties in <i>t</i>.",
+     "text": "Calculate and record values of t / µs in Fig. 2.2. Include the absolute uncertainties in t."
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        361.9,
+        570.0,
+        399.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 37.1
+       }
+      }
+     ],
+     "text": "Plot a graph of t  / µs against Z / m.\nInclude error bars for t.\n[2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "Six points plotted correctly.\nMust be accurate to less than half a small square. No “blobs”. Diameter of points must be less than half a small square.\nError bars in t plotted correctly.\nAll error bars to be plotted. Length of bar must be accurate to less than half a small square and symmetrical.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          42.05099868774414,
+          335.9,
+          799.8510131835938,
+          407.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of <i>t</i> / µs against <i>Z</i> / m.",
+       "text": "Plot a graph of t / µs against Z / m."
+      },
+      {
+       "type": "text",
+       "html": "Include error bars for <i>t</i>.",
+       "text": "Include error bars for t."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        400.9,
+        570.0,
+        438.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 37.1
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both\nlines should be clearly labelled.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "Line of best fit drawn.\nIf points are plotted correctly then upper end of line should pass between (4.8, 0.76) and (5.6, 0.76) and lower end of line\nshould pass between (17.6, 0.64) and (18.8, 0.64). Line should not be from first to last plot.\nWorst acceptable line drawn (steepest or shallowest possible line).\nAll error bars must be plotted.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          42.05099868774414,
+          76.5,
+          799.8510131835938,
+          173.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled.",
+       "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        440.0,
+        570.0,
+        711.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient =  …… [2]",
+        "working_gap_pt": 216.4,
+        "height_pt": 271.0
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        67.5,
+        570.0,
+        737.5
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 39.1,
+        "height_pt": 670.0
+       }
+      }
+     ],
+     "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your\nanswer.\ngradient =  .......................................................... [2]\n0.82\n0.80\n0.78\nt/μs\n0.76\n0.74\n0.72\n0.70\n0.68\n0.66\n0.64\n0.62\n0.60\n0\n4\n8\n12\n16\n20\n24\nZ/m",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iii)",
+       "text": "Gradient determined with a triangle that is at least half the length of the drawn line.\nGradient must be negative.\nuncertainty = gradient of line of best fit – gradient of worst acceptable line\nor\nuncertainty = ½ (steepest worst line gradient – shallowest worst line gradient)",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          42.05099868774414,
+          176.0,
+          799.8510131835938,
+          260.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "figure",
+       "id": "9702_2017MJ_51_q02ciii_grid1",
+       "caption": null
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        56.1,
+        570.0,
+        262.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "y-intercept =  …… [2]",
+        "working_gap_pt": 151.2,
+        "height_pt": 206.4
+       }
+      }
+     ],
+     "text": "Determine the y-intercept of the line of best fit. Include the absolute uncertainty in your\nanswer.\ny-intercept =  .......................................................... [2]",
+     "marks": 2,
+     "path": "2(c)(iv)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iv)",
+       "text": "y-intercept read-off y-axis to less than half small square or determined by substitution into y = mx + c.\nuncertainty = y-intercept of line of best fit – y-intercept of worst acceptable line\nor\nuncertainty = ½ (steepest worst line y-intercept – shallowest worst line y-intercept)",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          42.05099868774414,
+          262.8,
+          799.8510131835938,
+          334.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the <i>y</i>-intercept of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the y-intercept of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "y-intercept ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "2(c)"
+  },
+  {
+   "label": "d",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        264.1,
+        570.0,
+        522.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 2,
+        "answer_line": "L =  ……",
+        "working_gap_pt": 164.2,
+        "height_pt": 258.4
+       }
+      }
+     ],
+     "text": "Using your answers to (a), (c)(iii) and (c)(iv), determine the values of L and v. Include\nappropriate units.\nL =  ...............................................................\nv =  ...............................................................\n[2]",
+     "marks": 2,
+     "path": "2(d)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(d)(i)",
+       "text": "v determined from gradient and units for v and L correct with correct power of ten.\n2\n2\nv = −\n= −\ngradient\n2(c)(iii)\nL determined from y-intercept and v and L given to 2 or 3 significant figures.\nCorrect substitution of numbers must be seen.\nv\nv\ny-intercept\n(c)(iv)\nL =\n×y-intercept =\n×(c)(iv) = −\n= −\n2\n2\ngradient\n(c)(iii)",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          42.05099868774414,
+          337.0,
+          799.8510131835938,
+          469.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Using your answers to <b>(a)</b>, <b>(c)(iii)</b> and <b>(c)(iv)</b>, determine the values of <i>L</i> and <i>v</i>. Include",
+       "text": "Using your answers to (a), (c)(iii) and (c)(iv), determine the values of L and v. Include"
+      },
+      {
+       "type": "text",
+       "html": "appropriate units.",
+       "text": "appropriate units."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "L ="
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "v ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        524.1,
+        570.0,
+        755.8
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 2,
+        "answer_line": "percentage uncertainty in L =  …… %",
+        "working_gap_pt": 125.2,
+        "height_pt": 231.6
+       }
+      }
+     ],
+     "text": "Determine the percentage uncertainties in L and v.\npercentage uncertainty in L =  ........................................................... %\npercentage uncertainty in v =  ........................................................... %\n[2]\n[Total: 15]",
+     "marks": 2,
+     "path": "2(d)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(d)(ii)",
+       "text": "% uncertainty in v = % uncertainty in gradient\n% uncertainty in L = % uncertainty in y-intercept + % uncertainty in gradient\nor\n% uncertainty in L = % uncertainty in y-intercept + % uncertainty in v\nCorrect substitution of numbers must be seen.\nMaximum/minimum methods:\nmaxy-intercept\nMax L =maxy-intercept×maxv or\nmingradient\nmin y-intercept\nMin L =min y-intercept×minv or\nmax gradient",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          42.05099868774414,
+          76.5,
+          799.8510131835938,
+          259.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the percentage uncertainties in <i>L</i> and <i>v</i>.",
+       "text": "Determine the percentage uncertainties in L and v."
+      },
+      {
+       "type": "text",
+       "html": "percentage uncertainty in <i>L</i> = …… % percentage uncertainty in <i>v</i> = …… %",
+       "text": "percentage uncertainty in L = …… % percentage uncertainty in v = …… %"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "2(d)"
+  }
+ ],
+ "total_marks": 15,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2017,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 5,
+ "variant": 1,
+ "paper_code": "9702/51",
+ "paper_type": "planning_analysis_evaluation",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student is investigating how the time for an electrical pulse to travel in a coaxial cable varies with the length of the cable. The pulse is reflected at one end of the cable. An oscilloscope is used to display the initial pulse and the reflected pulse. The trace on the oscilloscope is shown in Fig. 2.1.",
+   "text": "A student is investigating how the time for an electrical pulse to travel in a coaxial cable varies with the length of the cable. The pulse is reflected at one end of the cable. An oscilloscope is used to display the initial pulse and the reflected pulse. The trace on the oscilloscope is shown in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2017MJ_51_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "The time <i>t</i> for the pulse to travel to the end of the cable and back is determined by measuring the distance <i>d</i> between the pulses on the screen, and then using the time-base and the relationship",
+   "text": "The time t for the pulse to travel to the end of the cable and back is determined by measuring the distance d between the pulses on the screen, and then using the time-base and the relationship"
+  },
+  {
+   "type": "text",
+   "html": "<i>t</i> = <i>d</i> × time-base.",
+   "text": "t = d × time-base."
+  },
+  {
+   "type": "text",
+   "html": "The initial length of the cable is <i>L</i>. A total length <i>Z</i> is removed from the cable and the experiment is repeated. It is suggested that <i>t </i>and <i>Z</i> are related by the equation",
+   "text": "The initial length of the cable is L. A total length Z is removed from the cable and the experiment is repeated. It is suggested that t and Z are related by the equation"
+  },
+  {
+   "type": "text",
+   "html": "<i>v</i> = \\(\\frac{2 (L – Z )}{t}\\)",
+   "text": "v = (2 (L – Z ))/t"
+  },
+  {
+   "type": "text",
+   "html": "where <i>v</i> is the speed of the pulse.",
+   "text": "where v is the speed of the pulse."
+  }
+ ]
+}

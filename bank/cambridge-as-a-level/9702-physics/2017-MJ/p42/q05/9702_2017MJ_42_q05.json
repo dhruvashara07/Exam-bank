@@ -1,0 +1,285 @@
+{
+ "id": "9702_2017MJ_42_q05",
+ "number": 5,
+ "segments": [],
+ "text": "",
+ "marks": 6,
+ "figures": [
+  {
+   "caption": "Fig. 5.1",
+   "page": 13,
+   "bbox": [
+    72.0,
+    256.5,
+    523.0,
+    341.5
+   ],
+   "id": "9702_2017MJ_42_q05b_fig5-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 13,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      197.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 8.4,
+      "height_pt": 141.4
+     }
+    }
+   ],
+   "text": "5\n(a) State two advantages of the transmission of data in digital form rather than in analogue form.\n1.  ...............................................................................................................................................\n...................................................................................................................................................\n2.  ...............................................................................................................................................\n...................................................................................................................................................\n[2]",
+   "marks": 2,
+   "path": "5(a)",
+   "mark_scheme": [
+    {
+     "label": "5(a)",
+     "text": "any two reasonable suggestions e.g.\n•\nsignal can be regenerated/noise removed (not “no noise”)\n•\ncircuits more reliable\n•\ncircuits cheaper to produce\n•\nmultiplexing (is possible)\n•\nerror correction/checking\n•\neasier encryption/better security",
+     "codes": [
+      "B2"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        42.05099868774414,
+        76.5,
+        799.8510131835938,
+        179.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> State two advantages of the transmission of data in digital form rather than in analogue form.",
+     "text": "State two advantages of the transmission of data in digital form rather than in analogue form."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "1."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "2."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 13,
+     "bbox": [
+      30.0,
+      199.2,
+      570.0,
+      343.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 17.9,
+      "height_pt": 144.3
+     }
+    }
+   ],
+   "text": "An analogue signal SI is converted into a digital signal D using an analogue-to-digital\nconverter (ADC). After transmission of the digital signal, it is converted back to an analogue\nsignal ST using a digital-to-analogue converter (DAC), as illustrated in Fig. 5.1.\ndigital signal\nanalogue signal\nanalogue signal\nADC\nDAC\nSI\nD\nST",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        30.0,
+        345.4,
+        570.0,
+        460.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 115.1
+       }
+      }
+     ],
+     "text": "Outline the process by which the ADC converts the analogue signal SI into the digital\nsignal D.\n...........................................................................................................................................\n...........................................................................................................................................\n.......................................................................................................................................[2]",
+     "marks": 2,
+     "path": "5(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(i)",
+       "text": "samples the analogue signal\nat regular intervals and converts it (to a digital number)",
+       "codes": [
+        "M1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          42.05099868774414,
+          181.2,
+          799.8510131835938,
+          228.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Outline the process by which the ADC converts the analogue signal S<sub>I</sub> into the digital signal D.",
+       "text": "Outline the process by which the ADC converts the analogue signal SI into the digital signal D."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        30.0,
+        462.4,
+        570.0,
+        720.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 4,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 258.1
+       }
+      }
+     ],
+     "text": "The ADC and the DAC operate with the same sampling rate and the same number of\nbits in each digital number.\nState the effect on the transmitted analogue signal ST when, for the ADC and the DAC,\n1.\nthe sampling rate is increased,\n....................................................................................................................................\n....................................................................................................................................\n2.\nthe number of bits in each digital number is increased.\n....................................................................................................................................\n....................................................................................................................................\n[2]\n[Total: 6]",
+     "marks": 2,
+     "path": "5(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(ii)",
+       "text": "1. smaller step depth\n2. smaller step height",
+       "codes": [
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          42.05099868774414,
+          230.1,
+          799.8510131835938,
+          276.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The ADC and the DAC operate with the same sampling rate and the same number of bits in each digital number. State the effect on the transmitted analogue signal S<sub>T</sub> when, for the ADC and the DAC, <b> 1.</b> the sampling rate is increased,",
+       "text": "The ADC and the DAC operate with the same sampling rate and the same number of bits in each digital number. State the effect on the transmitted analogue signal ST when, for the ADC and the DAC, 1. the sampling rate is increased,"
+      },
+      {
+       "type": "text",
+       "html": "<b>2.</b> the number of bits in each digital number is increased.",
+       "text": "2. the number of bits in each digital number is increased."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 4
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "5(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "An analogue signal S<sub>I</sub> is converted into a digital signal D using an analogue-to-digital converter (ADC). After transmission of the digital signal, it is converted back to an analogue signal S<sub>T</sub> using a digital-to-analogue converter (DAC), as illustrated in Fig. 5.1.",
+     "text": "An analogue signal SI is converted into a digital signal D using an analogue-to-digital converter (ADC). After transmission of the digital signal, it is converted back to an analogue signal ST using a digital-to-analogue converter (DAC), as illustrated in Fig. 5.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2017MJ_42_q05b_fig5-1",
+     "caption": "Fig. 5.1"
+    }
+   ]
+  }
+ ],
+ "total_marks": 6,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2017,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

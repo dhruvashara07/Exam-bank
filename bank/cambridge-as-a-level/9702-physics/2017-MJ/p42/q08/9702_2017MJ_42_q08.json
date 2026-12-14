@@ -1,0 +1,424 @@
+{
+ "id": "9702_2017MJ_42_q08",
+ "number": 8,
+ "segments": [
+  {
+   "page": 17,
+   "bbox": [
+    30.0,
+    56.1,
+    570.0,
+    318.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 26.7,
+    "height_pt": 261.9
+   }
+  }
+ ],
+ "text": "8\nA student designs a circuit incorporating an operational amplifier (op-amp) as shown in Fig. 8.1.\n+6V\ncomponent C\nR\nX\n+5V\n–\n+\n–5V\nY\nR\nB\nG\nRV\n0V",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 8.1",
+   "page": 17,
+   "bbox": [
+    87.5,
+    89.0,
+    508.0,
+    316.0
+   ],
+   "id": "9702_2017MJ_42_q08_fig8-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        320.0,
+        570.0,
+        344.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 24.0
+       }
+      }
+     ],
+     "text": "On Fig. 8.1, draw a circle around the output device.\n[1]",
+     "marks": 1,
+     "path": "8(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "8(a)(i)",
+       "text": "circle around both diodes",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          42.05099868774414,
+          76.5,
+          799.8510131835938,
+          99.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "On Fig. 8.1, draw a circle around the output device.",
+       "text": "On Fig. 8.1, draw a circle around the output device."
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        346.0,
+        570.0,
+        448.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 102.0
+       }
+      }
+     ],
+     "text": "State the purpose of this circuit.\n...........................................................................................................................................\n...........................................................................................................................................\n.......................................................................................................................................[2]",
+     "marks": 2,
+     "path": "8(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "8(a)(ii)",
+       "text": "indicates (whether) temperature\n(is) above or below a set value",
+       "codes": [
+        "M1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          42.05099868774414,
+          100.9,
+          799.8510131835938,
+          147.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State the purpose of this circuit.",
+       "text": "State the purpose of this circuit."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "8(a)"
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 17,
+     "bbox": [
+      30.0,
+      450.0,
+      570.0,
+      500.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 50.0
+     }
+    }
+   ],
+   "text": "The resistors X and Y each have resistance R.\nWhen conducting, the LED labelled B emits blue light and the LED labelled G emits green\nlight.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        502.0,
+        570.0,
+        669.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 5,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 167.0
+       }
+      }
+     ],
+     "text": "State whether blue light or green light is emitted when the resistance of component C is\ngreater than the resistance RV of the variable resistor. Explain your answer.\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n.......................................................................................................................................[3]",
+     "marks": 3,
+     "path": "8(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "8(b)(i)",
+       "text": "–\n+\n+\n(when resistance of C > R ,) V > V or V < 3 V\nV\nor\np.d. across R < p.d. across R/Y/3 V\nV\nor\np.d. across C > p.d. across R/ X/3 V\nop-amp output is negative\n(only) green",
+       "codes": [
+        "M1",
+        "M1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          42.05099868774414,
+          149.8,
+          799.8510131835938,
+          271.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State whether blue light or green light is emitted when the resistance of component C is greater than the resistance <i>R</i><sub>V</sub> of the variable resistor. Explain your answer.",
+       "text": "State whether blue light or green light is emitted when the resistance of component C is greater than the resistance RV of the variable resistor. Explain your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 5
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 18,
+       "bbox": [
+        30.0,
+        56.1,
+        570.0,
+        210.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 5,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 154.4
+       }
+      }
+     ],
+     "text": "State and explain what is observed as the resistance of component C is reduced.\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n.......................................................................................................................................[3]",
+     "marks": 3,
+     "path": "8(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "8(b)(ii)",
+       "text": "resistance of C becomes less than R\nV\nor\n–\n+\nV < V\ngreen (LED) goes out\nblue (LED) comes on",
+       "codes": [
+        "B1",
+        "A1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          42.05099868774414,
+          273.8,
+          799.8510131835938,
+          370.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State and explain what is observed as the resistance of component C is reduced.",
+       "text": "State and explain what is observed as the resistance of component C is reduced."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 5
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "8(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The resistors X and Y each have resistance <i>R</i>. When conducting, the LED labelled B emits blue light and the LED labelled G emits green light.",
+     "text": "The resistors X and Y each have resistance R. When conducting, the LED labelled B emits blue light and the LED labelled G emits green light."
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 18,
+     "bbox": [
+      30.0,
+      212.2,
+      570.0,
+      314.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 8.4,
+      "height_pt": 102.3
+     }
+    }
+   ],
+   "text": "Suggest the function of the variable resistor.\n...................................................................................................................................................\n...............................................................................................................................................[1]\n[Total: 10]",
+   "marks": 1,
+   "path": "8(c)",
+   "mark_scheme": [
+    {
+     "label": "8(c)",
+     "text": "changes/determines temperature at which LEDs switch",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        42.05099868774414,
+        372.4,
+        799.8510131835938,
+        395.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Suggest the function of the variable resistor.",
+     "text": "Suggest the function of the variable resistor."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2017,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student designs a circuit incorporating an operational amplifier (op-amp) as shown in Fig. 8.1.",
+   "text": "A student designs a circuit incorporating an operational amplifier (op-amp) as shown in Fig. 8.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2017MJ_42_q08_fig8-1",
+   "caption": "Fig. 8.1"
+  }
+ ]
+}

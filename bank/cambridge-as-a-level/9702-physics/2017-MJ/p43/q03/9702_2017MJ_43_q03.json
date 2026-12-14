@@ -1,0 +1,445 @@
+{
+ "id": "9702_2017MJ_43_q03",
+ "number": 3,
+ "segments": [
+  {
+   "page": 8,
+   "bbox": [
+    30.0,
+    54.5,
+    570.0,
+    173.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 18.7,
+    "height_pt": 118.5
+   }
+  }
+ ],
+ "text": "3\nThe digital transmission of speech may be illustrated using the block diagram of Fig. 3.1.\nserial-to-\nparallel\nADC\nX\nY\noptic fibre\nconverter",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 3.1",
+   "page": 8,
+   "bbox": [
+    45.0,
+    86.0,
+    550.0,
+    171.0
+   ],
+   "id": "9702_2017MJ_43_q03_fig3-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        174.8,
+        570.0,
+        251.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 76.2
+       }
+      }
+     ],
+     "text": "State what is meant by a digital signal.\n...........................................................................................................................................\n.......................................................................................................................................[1]",
+     "marks": 1,
+     "path": "3(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "3(a)(i)",
+       "text": "signal consists of (a series of) 1s and 0s or offs and ons or highs and lows",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          42.05099868774414,
+          76.5,
+          799.8510131835938,
+          98.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State what is meant by a <i>digital signal</i>.",
+       "text": "State what is meant by a digital signal."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        252.8,
+        570.0,
+        342.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 89.2
+       }
+      }
+     ],
+     "text": "State the names of the components labelled X and Y on Fig. 3.1.\nX:   ......................................................................................................................................\nY:   ......................................................................................................................................\n[2]",
+     "marks": 2,
+     "path": "3(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "3(a)(ii)",
+       "text": "component X: parallel-to-serial converter\ncomponent Y: DAC/digital-to-analogue converter",
+       "codes": [
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          42.05099868774414,
+          100.9,
+          799.8510131835938,
+          147.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State the names of the components labelled X and Y on Fig. 3.1.",
+       "text": "State the names of the components labelled X and Y on Fig. 3.1."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "X:"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "Y:"
+      },
+      {
+       "type": "answer",
+       "kind": "lines"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        343.8,
+        570.0,
+        446.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 102.2
+       }
+      }
+     ],
+     "text": "Describe the function of the ADC.\n...........................................................................................................................................\n...........................................................................................................................................\n.......................................................................................................................................[2]",
+     "marks": 2,
+     "path": "3(a)(iii)",
+     "mark_scheme": [
+      {
+       "label": "3(a)(iii)",
+       "text": "sample the (analogue) signal\nat regular intervals and converts the analogue number to a digital number",
+       "codes": [
+        "M1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          42.05099868774414,
+          149.8,
+          799.8510131835938,
+          196.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Describe the function of the ADC.",
+       "text": "Describe the function of the ADC."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "3(a)"
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      447.8,
+      570.0,
+      535.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 8.4,
+      "height_pt": 87.2
+     }
+    }
+   ],
+   "text": "The optic fibre has length 84 km and the attenuation per unit length in the fibre is 0.19 dB km–1.\nThe input power to the optic fibre is 9.7 mW. At the output from the optic fibre, the signal-to-\nnoise ratio is 28 dB.\nCalculate",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        538.8,
+        570.0,
+        758.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "ratio =  …… dB [2]",
+        "working_gap_pt": 141.2,
+        "height_pt": 219.2
+       }
+      }
+     ],
+     "text": "in dB, the ratio\ninput power to optic fibre\nnoise power at output of optic fibre,\nratio =  .................................................... dB [2]",
+     "marks": 2,
+     "path": "3(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "3(b)(i)",
+       "text": "attenuation in fibre = 84 × 0.19 (= 16 dB)\nratio = 16 + 28\n= 44 dB",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          42.05099868774414,
+          198.7,
+          799.8510131835938,
+          271.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "in dB, the ratio",
+       "text": "in dB, the ratio"
+      },
+      {
+       "type": "text",
+       "html": "\\(\\frac{\\text{input power to optic fibre}}{\\text{noise power at output of optic fibre}}\\),",
+       "text": "(input power to optic fibre)/(noise power at output of optic fibre),"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "ratio =",
+       "unit": "dB"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        30.0,
+        54.5,
+        570.0,
+        261.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "noise power =  …… W [3]",
+        "working_gap_pt": 138.4,
+        "height_pt": 206.5
+       }
+      }
+     ],
+     "text": "the noise power at the output of the optic fibre.\nnoise power =  ..................................................... W [3]\n[Total: 10]",
+     "marks": 3,
+     "path": "3(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "3(b)(ii)",
+       "text": "ratio / dB = 10 lg (P / P )\n2\n1\n44 = 10 lg ({9.7 × 10 } / P)\n–3\nor\n–44 = 10 lg (P / {9.7 × 10 })\n–3\npower = 3.9 × 10\n–7\nW",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          42.05099868774414,
+          273.7,
+          799.8510131835938,
+          372.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the noise power at the output of the optic fibre.",
+       "text": "the noise power at the output of the optic fibre."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "noise power =",
+       "unit": "W"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "3(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The optic fibre has length 84 km and the attenuation per unit length in the fibre is 0.19 dB km<sup>–1</sup>. The input power to the optic fibre is 9.7 mW. At the output from the optic fibre, the signal-to- noise ratio is 28 dB. Calculate",
+     "text": "The optic fibre has length 84 km and the attenuation per unit length in the fibre is 0.19 dB km–1. The input power to the optic fibre is 9.7 mW. At the output from the optic fibre, the signal-to- noise ratio is 28 dB. Calculate"
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2017,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 3,
+ "paper_code": "9702/43",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "The digital transmission of speech may be illustrated using the block diagram of Fig. 3.1.",
+   "text": "The digital transmission of speech may be illustrated using the block diagram of Fig. 3.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2017MJ_43_q03_fig3-1",
+   "caption": "Fig. 3.1"
+  }
+ ]
+}
