@@ -1,0 +1,693 @@
+{
+ "id": "9702_2018MJ_51_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    56.1,
+    570.0,
+    413.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 61.6,
+    "height_pt": 357.4
+   }
+  }
+ ],
+ "text": "2\nA student is investigating monochromatic light passing through a diffraction grating. A series of\nmaxima are produced on a screen, as shown in Fig. 2.1.\nsecond order\ncentral\nsecond order\nmaximum\nmaximum\nmaximum\ns\nThe student measures the distance s between the central maximum and the second order\nmaximum on the screen.\nThe experiment is repeated for different wavelengths of light.\nIt is suggested that s and the wavelength λ are related by the equation\ns 2\ns 2 + D 2 = 4N 2λ2\nwhere D is the distance between the diffraction grating and the screen and N is the number of\nlines per unit length of the diffraction grating.",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 5,
+   "bbox": [
+    104.0,
+    105.0,
+    491.5,
+    248.5
+   ],
+   "id": "9702_2018MJ_51_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 2.2",
+   "page": 6,
+   "bbox": [
+    67.5,
+    84.0,
+    527.5,
+    325.0
+   ],
+   "id": "9702_2018MJ_51_q02b_fig2-2",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2018MJ_51_q02ciii_grid1",
+   "caption": null,
+   "page": 7,
+   "bbox": [
+    60.3,
+    65.3,
+    535.6,
+    745.7
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      415.1,
+      570.0,
+      699.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "gradient =  ……",
+      "working_gap_pt": 177.4,
+      "height_pt": 284.4
+     }
+    }
+   ],
+   "text": "A graph is plotted of 1\ns 2 on the y-axis against 1\nλ2 on the x-axis.\nDetermine expressions for the gradient and y-intercept.\ngradient =  ...............................................................\ny-intercept =  ...............................................................\n[1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "1\n1\nand y-intercept = −\ngradient =\n2 2\n2\n4N D\nD",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        51.770999908447266,
+        76.5,
+        790.010009765625,
+        115.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A graph is plotted of \\(\\frac{1}{s ^{2}}\\) on the <i>y</i>-axis against 1 on the <i>x</i>-axis.",
+     "text": "A graph is plotted of 1/(s ^2) on the y-axis against 1 on the x-axis."
+    },
+    {
+     "type": "text",
+     "html": "λ<sup>2</sup>",
+     "text": "λ2"
+    },
+    {
+     "type": "text",
+     "html": "Determine expressions for the gradient and <i>y</i>-intercept.",
+     "text": "Determine expressions for the gradient and y-intercept."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "gradient ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "y-intercept ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      385.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 18.9,
+      "height_pt": 329.4
+     }
+    }
+   ],
+   "text": "Values of λ and s are given in Fig. 2.2.\n1\n1\nλ2 / 1012 m−2\nλ / 10−7 m\ns / m\ns 2 / m−2\n4.3\n0.62 ± 0.02\n4.8\n0.72 ± 0.02\n5.3\n0.82 ± 0.02\n5.8\n0.92 ± 0.02\n6.2\n1.02 ± 0.02\n6.6\n1.10 ± 0.02\nCalculate and record values of 1\nλ2 / 1012 m−2 and 1\ns 2 / m−2 in Fig. 2.2.\nInclude the absolute uncertainties in 1\ns 2 .\n[2]",
+   "marks": 2,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "5.4 or 5.41\n2.6 or 2.60\n4.3 or 4.34\n1.9 or 1.93\n3.6 or 3.56\n1.5 or 1.49\n3.0 or 2.97\n1.2 or 1.18\n2.6 or 2.60\n0.961 or 0.9612\n2.3 or 2.30\n0.826 or 0.8264\nUncertainties in 1 / s from ± 0.16 or ± 0.17 or ± 0.18 or ± 0.2 to ± 0.02 or ± 0.03.\n2",
+     "codes": [
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        51.770999908447266,
+        118.2,
+        790.010009765625,
+        272.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Values of λ and <i>s</i> are given in Fig. 2.2.",
+     "text": "Values of λ and s are given in Fig. 2.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2018MJ_51_q02b_fig2-2",
+     "caption": "Fig. 2.2"
+    },
+    {
+     "type": "text",
+     "html": "Calculate and record values of \\(\\frac{1}{λ^{2}}\\) / 10<sup>12 </sup>m<sup>−2</sup> and 1 / m<sup>−2</sup> in Fig. 2.2.",
+     "text": "Calculate and record values of 1/(λ^2) / 1012 m−2 and 1 / m−2 in Fig. 2.2."
+    },
+    {
+     "type": "text",
+     "html": "<i>s </i><sup>2</sup>",
+     "text": "s 2"
+    },
+    {
+     "type": "text",
+     "html": "Include the absolute uncertainties in \\(\\frac{1}{s ^{2}}\\) .",
+     "text": "Include the absolute uncertainties in 1/(s ^2) ."
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        387.9,
+        570.0,
+        439.9
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": -0.1,
+        "height_pt": 52.0
+       }
+      }
+     ],
+     "text": "Plot a graph of 1\ns 2 / m−2 against 1\nλ2 / 1012 m−2.\nInclude error bars for 1\ns 2 .\n[2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "Six points plotted correctly.\nMust be within half a small square. Diameter of points must be less than half a small square.\n2\nError bars in 1 / s plotted correctly.\nAll error bars to be plotted. Length of bar must be accurate to less than half a small square and symmetrical.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          51.770999908447266,
+          274.7,
+          790.010009765625,
+          346.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of \\(\\frac{1}{s ^{2}}\\) / m<sup>−2</sup> against 1 / 10<sup>12 </sup>m<sup>−2</sup>.",
+       "text": "Plot a graph of 1/(s ^2) / m−2 against 1 / 1012 m−2."
+      },
+      {
+       "type": "text",
+       "html": "λ<sup>2</sup>",
+       "text": "λ2"
+      },
+      {
+       "type": "text",
+       "html": "Include error bars for \\(\\frac{1}{s ^{2}}\\) .",
+       "text": "Include error bars for 1/(s ^2) ."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        439.9,
+        570.0,
+        477.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 37.1
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both\nlines should be clearly labelled.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "Line of best fit drawn.\nLine does not pass through bottom point and line must pass between (4.70, 2.2) and (4.85, 2.2).\nWorst acceptable line drawn (steepest or shallowest possible line).\nAll error bars must be plotted.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          51.770999908447266,
+          348.9,
+          790.010009765625,
+          420.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled.",
+       "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        478.9,
+        570.0,
+        763.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient =  …… [2]",
+        "working_gap_pt": 229.4,
+        "height_pt": 284.1
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        67.5,
+        570.0,
+        746.0
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 39.1,
+        "height_pt": 678.5
+       }
+      }
+     ],
+     "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your\nanswer.\ngradient =  .......................................................... [2]\n2.8\n2.6\n1\ns2/m–2\n2.4\n2.2\n2.0\n1.8\n1.6\n1.4\n1.2\n1.0\n0.8\n0.6\n2.0\n2.5\n3.0\n3.5\n4.0\n4.5\n5.0\n5.5\n1\n/1012m–2\n2\nλ",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iii)",
+       "text": "Gradient determined with clear substitution of points from the line of best fit into ∆y / ∆x.\nDistance between points must be at least half the length of the drawn line.\nGradient of worst acceptable line determined.\nuncertainty = gradient of line of best fit – gradient of worst acceptable line\nor\nuncertainty = ½ (steepest worst line gradient – shallowest worst line gradient)",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          51.770999908447266,
+          423.0,
+          790.010009765625,
+          533.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "figure",
+       "id": "9702_2018MJ_51_q02ciii_grid1",
+       "caption": null
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        56.1,
+        570.0,
+        275.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "y-intercept =  …… [2]",
+        "working_gap_pt": 164.2,
+        "height_pt": 219.4
+       }
+      }
+     ],
+     "text": "Determine the y-intercept of the line of best fit. Include the absolute uncertainty in your\nanswer.\ny-intercept =  .......................................................... [2]",
+     "marks": 2,
+     "path": "2(c)(iv)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iv)",
+       "text": "y-intercept determined by substitution into y = mx + c.\ny-intercept determined using gradient from worst acceptable line.\nuncertainty = y-intercept of line of best fit – y-intercept of worst acceptable line\nor\nuncertainty = ½ (steepest worst line y-intercept – shallowest worst line y-intercept)",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          51.770999908447266,
+          76.5,
+          790.010009765625,
+          173.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the <i>y</i>-intercept of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the y-intercept of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "y-intercept ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "2(c)"
+  },
+  {
+   "label": "d",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        277.1,
+        570.0,
+        561.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 2,
+        "answer_line": "D =  ……",
+        "working_gap_pt": 190.2,
+        "height_pt": 284.4
+       }
+      }
+     ],
+     "text": "Using your answers to (a), (c)(iii) and (c)(iv), determine the values of D and N.\nInclude appropriate units.\nD =  ...............................................................\nN =  ...............................................................\n[3]",
+     "marks": 3,
+     "path": "2(d)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(d)(i)",
+       "text": "D determined using y-intercept and N determined using gradient.\nD and N given to 2 or 3 significant figures.\nD determined using y-intercept.\n1\nD =\n−y-intercept\nN determined using gradient with correct power of ten and units.\nCorrect substitution of numbers must be seen.\n−y-intercept\n1\nN =\nor\n4×gradient×D\n2\n4×gradient",
+       "codes": [
+        "1",
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          51.770999908447266,
+          176.0,
+          790.010009765625,
+          349.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Using your answers to <b>(a)</b>, <b>(c)(iii)</b> and <b>(c)(iv)</b>, determine the values of <i>D</i> and <i>N</i>.",
+       "text": "Using your answers to (a), (c)(iii) and (c)(iv), determine the values of D and N."
+      },
+      {
+       "type": "text",
+       "html": "Include appropriate units.",
+       "text": "Include appropriate units."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "D ="
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "N ="
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        563.1,
+        570.0,
+        755.8
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "percentage uncertainty in N =  …… % [1]",
+        "working_gap_pt": 125.2,
+        "height_pt": 192.6
+       }
+      }
+     ],
+     "text": "Determine the percentage uncertainty in N.\npercentage uncertainty in N =  ...................................................... % [1]\n[Total: 15]",
+     "marks": 1,
+     "path": "2(d)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(d)(ii)",
+       "text": "Percentage uncertainty in N determined.\nCorrect substitution of numbers must be seen.\n% uncertainty in N = ½ (% uncertainty in gradient + 2 × % uncertainty in D)\nor\n% uncertainty in N = ½ (% uncertainty in gradient + % uncertainty in y-intercept)",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          51.770999908447266,
+          355.5,
+          790.010009765625,
+          441.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the percentage uncertainty in <i>N</i>.",
+       "text": "Determine the percentage uncertainty in N."
+      },
+      {
+       "type": "text",
+       "html": "percentage uncertainty in <i>N</i> = …… %",
+       "text": "percentage uncertainty in N = …… %"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "2(d)"
+  }
+ ],
+ "total_marks": 15,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2018,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 5,
+ "variant": 1,
+ "paper_code": "9702/51",
+ "paper_type": "planning_analysis_evaluation",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student is investigating monochromatic light passing through a diffraction grating. A series of maxima are produced on a screen, as shown in Fig. 2.1.",
+   "text": "A student is investigating monochromatic light passing through a diffraction grating. A series of maxima are produced on a screen, as shown in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2018MJ_51_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "The student measures the distance <i>s</i> between the central maximum and the second order maximum on the screen. The experiment is repeated for different wavelengths of light. It is suggested that <i>s</i> and the wavelength λ are related by the equation",
+   "text": "The student measures the distance s between the central maximum and the second order maximum on the screen. The experiment is repeated for different wavelengths of light. It is suggested that s and the wavelength λ are related by the equation"
+  },
+  {
+   "type": "text",
+   "html": "\\(\\frac{s ^{2}}{s ^{2} + D ^{2}}\\) = 4<i>N </i><sup>2</sup>λ<sup>2</sup>",
+   "text": "(s ^2)/(s ^2 + D ^2) = 4N 2λ2"
+  },
+  {
+   "type": "text",
+   "html": "where <i>D</i> is the distance between the diffraction grating and the screen and <i>N</i> is the number of lines per unit length of the diffraction grating.",
+   "text": "where D is the distance between the diffraction grating and the screen and N is the number of lines per unit length of the diffraction grating."
+  }
+ ]
+}

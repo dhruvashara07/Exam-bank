@@ -1,0 +1,358 @@
+{
+ "id": "9702_2018MJ_23_q04",
+ "number": 4,
+ "segments": [],
+ "text": "",
+ "marks": 8,
+ "figures": [
+  {
+   "caption": "Fig. 4.1",
+   "page": 10,
+   "bbox": [
+    127.0,
+    164.5,
+    469.0,
+    263.0
+   ],
+   "id": "9702_2018MJ_23_q04b_fig4-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 4.2",
+   "page": 10,
+   "bbox": [
+    132.0,
+    297.0,
+    464.0,
+    544.5
+   ],
+   "id": "9702_2018MJ_23_q04b_fig4-2",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 10,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      132.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 8.4,
+      "height_pt": 76.4
+     }
+    }
+   ],
+   "text": "4\n(a) Define the Young modulus of a material.\n...................................................................................................................................................\n...............................................................................................................................................[1]",
+   "marks": 1,
+   "path": "4(a)",
+   "mark_scheme": [
+    {
+     "label": "4(a)",
+     "text": "(Young modulus =) stress / strain",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        58.0,
+        189.1,
+        784.0,
+        211.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> Define the <i>Young modulus</i> of a material.",
+     "text": "Define the Young modulus of a material."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 10,
+     "bbox": [
+      30.0,
+      134.1,
+      570.0,
+      572.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 13.4,
+      "height_pt": 438.4
+     }
+    }
+   ],
+   "text": "A metal rod is compressed, as shown in Fig. 4.1.\nrod\nF\nF\nL\nThe variation with compressive force F of the length L of the rod is shown in Fig. 4.2.\n151\n150\nL/mm\n149\n148\n147\n146\n145\n0\n10\n20\n30\n40\n50\n60\n70\n80\n90\nF/kN\nUse Fig. 4.2 to",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        30.0,
+        574.1,
+        570.0,
+        728.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "k =  …… N m–1 [2]",
+        "working_gap_pt": 111.6,
+        "height_pt": 154.4
+       }
+      }
+     ],
+     "text": "determine the spring constant k of the rod,\nk =  ................................................ N m–1 [2]",
+     "marks": 2,
+     "path": "4(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "4(b)(i)",
+       "text": "k = F / ∆L or 1 / gradient\n3\n–3\n= 90 × 10 / (2 × 10 ) (or other point on line)\n7\n–1\n= 4.5 × 10 N m",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          213.5,
+          784.0,
+          288.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "determine the spring constant <i>k</i> of the rod,",
+       "text": "determine the spring constant k of the rod,"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "k =",
+       "unit": "N m–1"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        30.0,
+        56.1,
+        570.0,
+        249.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "strain energy =  …… J [3]",
+        "working_gap_pt": 151.4,
+        "height_pt": 193.4
+       }
+      }
+     ],
+     "text": "determine the strain energy stored in the rod for F = 90 kN.\nstrain energy =  ....................................................... J [3]",
+     "marks": 3,
+     "path": "4(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "4(b)(ii)",
+       "text": "E = ½F∆L or E = ½k(∆L)\n2\n= ½ × 90 × 10 × 2 × 10\n3\n–3\nor ½ × 4.5 × 10 × (2 × 10 )\n7\n–3 2\n= 90 J",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          290.2,
+          784.0,
+          363.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "determine the strain energy stored in the rod for <i>F</i> = 90 kN.",
+       "text": "determine the strain energy stored in the rod for F = 90 kN."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "strain energy =",
+       "unit": "J"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "4(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A metal rod is compressed, as shown in Fig. 4.1.",
+     "text": "A metal rod is compressed, as shown in Fig. 4.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2018MJ_23_q04b_fig4-1",
+     "caption": "Fig. 4.1"
+    },
+    {
+     "type": "text",
+     "html": "The variation with compressive force <i>F</i> of the length <i>L</i> of the rod is shown in Fig. 4.2.",
+     "text": "The variation with compressive force F of the length L of the rod is shown in Fig. 4.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2018MJ_23_q04b_fig4-2",
+     "caption": "Fig. 4.2"
+    },
+    {
+     "type": "text",
+     "html": "Use Fig. 4.2 to",
+     "text": "Use Fig. 4.2 to"
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 11,
+     "bbox": [
+      30.0,
+      251.1,
+      570.0,
+      379.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 8.4,
+      "height_pt": 128.4
+     }
+    }
+   ],
+   "text": "The rod in (b) has cross-sectional area A and is made of metal of Young modulus E. It is now\nreplaced by a new rod of the same original length. The new rod has cross-sectional area A / 3\nand is made of metal of Young modulus 2E. The compression of the new rod obeys Hooke’s\nlaw.\nOn Fig. 4.2, sketch the variation with F of the length L for the new rod from F = 0 to F = 90 kN.\n[2]\n[Total: 8]",
+   "marks": 2,
+   "path": "4(c)",
+   "mark_scheme": [
+    {
+     "label": "4(c)",
+     "text": "straight line starting from (0, 150) and below original line\nline ends at (90, 147)",
+     "codes": [
+      "M1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        58.0,
+        365.2,
+        784.0,
+        412.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The rod in <b>(b)</b> has cross-sectional area <i>A</i> and is made of metal of Young modulus <i>E</i>. It is now replaced by a new rod of the same original length. The new rod has cross-sectional area <i>A</i> / 3 and is made of metal of Young modulus 2<i>E</i>. The compression of the new rod obeys Hooke’s law. On Fig. 4.2, sketch the variation with <i>F</i> of the length<i> L</i> for the new rod from <i>F</i> = 0 to <i>F</i> = 90 kN.",
+     "text": "The rod in (b) has cross-sectional area A and is made of metal of Young modulus E. It is now replaced by a new rod of the same original length. The new rod has cross-sectional area A / 3 and is made of metal of Young modulus 2E. The compression of the new rod obeys Hooke’s law. On Fig. 4.2, sketch the variation with F of the length L for the new rod from F = 0 to F = 90 kN."
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "total_marks": 8,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2018,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 3,
+ "paper_code": "9702/23",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

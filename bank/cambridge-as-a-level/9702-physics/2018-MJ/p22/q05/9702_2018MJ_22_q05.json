@@ -1,0 +1,523 @@
+{
+ "id": "9702_2018MJ_22_q05",
+ "number": 5,
+ "segments": [
+  {
+   "page": 10,
+   "bbox": [
+    30.0,
+    56.1,
+    570.0,
+    425.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 30.7,
+    "height_pt": 369.4
+   }
+  }
+ ],
+ "text": "5\nA solid cylinder is lifted out of oil by a wire attached to a motor. Fig. 5.1 shows two different\npositions X and Y of the cylinder during the lifting process.\nbeam\nmotor\nwire\ncylinder at\nposition Y\nvelocity\nsurface of oil\n0.020ms–1\ncylinder at\nposition X\noil\nThe motor is fixed to an overhead beam.\nThe cylinder has cross-sectional area 0.018 m2, length 1.2 m and weight 560 N.\nThe density of the oil is 940 kg m–3.\nThroughout the lifting process, the cylinder moves vertically upwards with a constant velocity of\n0.020 m s–1. The viscous force of the oil acting on the cylinder is negligible.",
+ "marks": 11,
+ "figures": [
+  {
+   "caption": "Fig. 5.1",
+   "page": 10,
+   "bbox": [
+    69.5,
+    99.5,
+    523.5,
+    332.5
+   ],
+   "id": "9702_2018MJ_22_q05_fig5-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 10,
+     "bbox": [
+      30.0,
+      427.5,
+      570.0,
+      555.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "density =  …… kg m–3 [2]",
+      "working_gap_pt": 85.6,
+      "height_pt": 128.0
+     }
+    }
+   ],
+   "text": "Calculate the density of the cylinder.\ndensity =  ............................................... kg m–3 [2]",
+   "marks": 2,
+   "path": "5(a)",
+   "mark_scheme": [
+    {
+     "label": "5(a)",
+     "text": "ρ = m / V\n= (560 / 9.81) / (1.2 × 0.018)\n–3\n= 2600 kg m",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        49.191001892089844,
+        76.5,
+        792.6510009765625,
+        150.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Calculate the density of the cylinder.",
+     "text": "Calculate the density of the cylinder."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "density =",
+     "unit": "kg m–3"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 10,
+     "bbox": [
+      30.0,
+      557.5,
+      570.0,
+      698.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 99.4,
+      "height_pt": 141.0
+     }
+    }
+   ],
+   "text": "For the cylinder at position X, show that the upthrust due to the oil is 200 N.\n[2]",
+   "marks": 2,
+   "path": "5(b)",
+   "mark_scheme": [
+    {
+     "label": "5(b)",
+     "text": "(∆)p = 940 × 9.81 × 1.2\n(upthrust =) 940 × 9.81 × 1.2 × 0.018 = 200 N",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        49.191001892089844,
+        152.3,
+        792.6510009765625,
+        200.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "For the cylinder at position X, show that the upthrust due to the oil is 200 N.",
+     "text": "For the cylinder at position X, show that the upthrust due to the oil is 200 N."
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 99.4
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 11,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      80.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 24.4
+     }
+    }
+   ],
+   "text": "Calculate, for the moving cylinder at position X,",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        30.0,
+        82.1,
+        570.0,
+        184.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "tension =  …… N [1]",
+        "working_gap_pt": 60.4,
+        "height_pt": 102.4
+       }
+      }
+     ],
+     "text": "the tension in the wire,\ntension =  ....................................................... N [1]",
+     "marks": 1,
+     "path": "5(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "5(c)(i)",
+       "text": "tension = 560 – 200\n= 360 N",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          49.191001892089844,
+          202.8,
+          792.6510009765625,
+          250.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the tension in the wire,",
+       "text": "the tension in the wire,"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "tension =",
+       "unit": "N"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        30.0,
+        186.1,
+        570.0,
+        314.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "power =  …… W [2]",
+        "working_gap_pt": 86.4,
+        "height_pt": 128.4
+       }
+      }
+     ],
+     "text": "the power output of the motor.\npower =  ...................................................... W [2]",
+     "marks": 2,
+     "path": "5(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "5(c)(ii)",
+       "text": "P = Fv\n= 360 × 0.020\n= 7.2 W",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          49.191001892089844,
+          252.6,
+          792.6510009765625,
+          325.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the power output of the motor.",
+       "text": "the power output of the motor."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "power =",
+       "unit": "W"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "5(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Calculate, for the moving cylinder at position X,",
+     "text": "Calculate, for the moving cylinder at position X,"
+    }
+   ]
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 11,
+     "bbox": [
+      30.0,
+      316.1,
+      570.0,
+      340.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 24.4
+     }
+    }
+   ],
+   "text": "The cylinder is raised with constant velocity from position X to position Y.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        30.0,
+        342.2,
+        570.0,
+        509.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 5,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 167.3
+       }
+      }
+     ],
+     "text": "State and explain the variation, if any, of the power output of the motor as the cylinder is\nraised. Numerical values are not required.\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n.......................................................................................................................................[3]",
+     "marks": 3,
+     "path": "5(d)(i)",
+     "mark_scheme": [
+      {
+       "label": "5(d)(i)",
+       "text": "upthrust decreases\ntension (in wire) increases\npower (output of motor) increases",
+       "codes": [
+        "B1",
+        "M1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          49.191001892089844,
+          327.6,
+          792.6510009765625,
+          398.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State and explain the variation, if any, of the power output of the motor as the cylinder is raised. Numerical values are not required.",
+       "text": "State and explain the variation, if any, of the power output of the motor as the cylinder is raised. Numerical values are not required."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 5
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        30.0,
+        511.2,
+        570.0,
+        626.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 115.3
+       }
+      }
+     ],
+     "text": "The rate of energy output of the motor is less than the rate of increase of gravitational\npotential energy of the cylinder. Without calculation, explain this difference.\n...........................................................................................................................................\n.......................................................................................................................................[1]\n[Total: 11]",
+     "marks": 1,
+     "path": "5(d)(ii)",
+     "mark_scheme": [
+      {
+       "label": "5(d)(ii)",
+       "text": "there is work done (on the cylinder) by the upthrust\nor\nGPE of oil decreases (as it fills the space left by cylinder and so total energy is conserved)",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          49.191001892089844,
+          401.0,
+          792.6510009765625,
+          448.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The rate of energy output of the motor is less than the rate of increase of gravitational potential energy of the cylinder. Without calculation, explain this difference.",
+       "text": "The rate of energy output of the motor is less than the rate of increase of gravitational potential energy of the cylinder. Without calculation, explain this difference."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "5(d)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The cylinder is raised with constant velocity from position X to position Y.",
+     "text": "The cylinder is raised with constant velocity from position X to position Y."
+    }
+   ]
+  }
+ ],
+ "total_marks": 11,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2018,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 2,
+ "paper_code": "9702/22",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A solid cylinder is lifted out of oil by a wire attached to a motor. Fig. 5.1 shows two different positions X and Y of the cylinder during the lifting process.",
+   "text": "A solid cylinder is lifted out of oil by a wire attached to a motor. Fig. 5.1 shows two different positions X and Y of the cylinder during the lifting process."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2018MJ_22_q05_fig5-1",
+   "caption": "Fig. 5.1"
+  },
+  {
+   "type": "text",
+   "html": "The motor is fixed to an overhead beam. The cylinder has cross-sectional area 0.018 m<sup>2</sup>, length 1.2 m and weight 560 N. The density of the oil is 940 kg m<sup>–3</sup>. Throughout the lifting process, the cylinder moves vertically upwards with a constant velocity of 0.020 m s<sup>–1</sup>. The viscous force of the oil acting on the cylinder is negligible.",
+   "text": "The motor is fixed to an overhead beam. The cylinder has cross-sectional area 0.018 m2, length 1.2 m and weight 560 N. The density of the oil is 940 kg m–3. Throughout the lifting process, the cylinder moves vertically upwards with a constant velocity of 0.020 m s–1. The viscous force of the oil acting on the cylinder is negligible."
+  }
+ ]
+}

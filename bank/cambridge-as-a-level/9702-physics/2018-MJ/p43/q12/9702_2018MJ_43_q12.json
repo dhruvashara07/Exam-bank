@@ -1,0 +1,391 @@
+{
+ "id": "9702_2018MJ_43_q12",
+ "number": 12,
+ "segments": [
+  {
+   "page": 20,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    409.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 34.1,
+    "height_pt": 352.0
+   }
+  }
+ ],
+ "text": "An X-ray beam is used to produce an image of a model of a thumb.\nA parallel beam of X-ray radiation of intensity I0 is incident on the model, as illustrated in Fig. 12.1.\nsoft tissue\nbone\nemergent beam\nincident beam\n1.3cm\nintensity I0\n2.8cm\nData for the attenuation (absorption) coefficient μ in bone and in soft tissue are shown in Fig. 12.2.\nμ/ cm–1\nbone\n3.0\nsoft tissue\n0.90",
+ "marks": 7,
+ "figures": [
+  {
+   "caption": "Fig. 12.1",
+   "page": 20,
+   "bbox": [
+    80.5,
+    102.5,
+    512.0,
+    274.0
+   ],
+   "id": "9702_2018MJ_43_q12_fig12-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 12.2",
+   "page": 20,
+   "bbox": [
+    209.5,
+    304.0,
+    386.0,
+    407.0
+   ],
+   "id": "9702_2018MJ_43_q12_fig12-2",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 20,
+     "bbox": [
+      30.0,
+      412.1,
+      570.0,
+      448.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 35.9
+     }
+    }
+   ],
+   "text": "Calculate, in terms of the incident intensity I0 of the X-ray beam, the intensity of the beam\nafter passing through",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 20,
+       "bbox": [
+        30.0,
+        449.9,
+        570.0,
+        630.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "intensity =  …… I0 [2]",
+        "working_gap_pt": 137.9,
+        "height_pt": 180.6
+       }
+      }
+     ],
+     "text": "a thickness of 2.8 cm of soft tissue,\nintensity =  ...................................................... I0 [2]",
+     "marks": 2,
+     "path": "12(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "12(a)(i)",
+       "text": "–µx\nI = I e\n0\n= I exp (–0.90 × 2.8)\n0\n= 0.080 I\n0",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          76.5,
+          784.0,
+          151.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "a thickness of 2.8 cm of soft tissue,",
+       "text": "a thickness of 2.8 cm of soft tissue,"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "intensity =",
+       "unit": "I0"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 21,
+       "bbox": [
+        30.0,
+        56.1,
+        570.0,
+        236.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "intensity =  …… I0 [2]",
+        "working_gap_pt": 137.9,
+        "height_pt": 180.4
+       }
+      }
+     ],
+     "text": "the bone and soft tissue, as shown in Fig. 12.1.\nintensity =  ...................................................... I0 [2]",
+     "marks": 2,
+     "path": "12(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "12(a)(ii)",
+       "text": "I = I exp [(–0.90 × 1.5) × (–3.0 × 1.3)]\n0\n= I (0.259 × 0.20)\n0\n= 0.0052 I\n0",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          153.0,
+          784.0,
+          228.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the bone and soft tissue, as shown in Fig. 12.1.",
+       "text": "the bone and soft tissue, as shown in Fig. 12.1."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "intensity =",
+       "unit": "I0"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "12(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Calculate, in terms of the incident intensity <i>I</i><sub>0</sub> of the X-ray beam, the intensity of the beam after passing through",
+     "text": "Calculate, in terms of the incident intensity I0 of the X-ray beam, the intensity of the beam after passing through"
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 21,
+       "bbox": [
+        30.0,
+        236.9,
+        570.0,
+        339.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 102.1
+       }
+      }
+     ],
+     "text": "State what is meant by the contrast of an X-ray image.\n...........................................................................................................................................\n...........................................................................................................................................\n.......................................................................................................................................[2]",
+     "marks": 2,
+     "path": "12(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "12(b)(i)",
+       "text": "difference in degrees of blackening\nbetween structures",
+       "codes": [
+        "M1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          229.7,
+          784.0,
+          276.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State what is meant by the <i>contrast</i> of an X-ray image.",
+       "text": "State what is meant by the contrast of an X-ray image."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 21,
+       "bbox": [
+        30.0,
+        340.9,
+        570.0,
+        482.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 141.1
+       }
+      }
+     ],
+     "text": "By reference to your answers in (a), suggest whether the X-ray image of the model has\ngood contrast.\n...........................................................................................................................................\n...........................................................................................................................................\n.......................................................................................................................................[1]\n[Total: 7]",
+     "marks": 1,
+     "path": "12(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "12(b)(ii)",
+       "text": "large difference in intensities so good contrast",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          278.6,
+          784.0,
+          300.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "By reference to your answers in <b>(a)</b>, suggest whether the X-ray image of the model has good contrast.",
+       "text": "By reference to your answers in (a), suggest whether the X-ray image of the model has good contrast."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "12(b)"
+  }
+ ],
+ "total_marks": 7,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2018,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 3,
+ "paper_code": "9702/43",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "An X-ray beam is used to produce an image of a model of a thumb. A parallel beam of X-ray radiation of intensity <i>I</i><sub>0</sub> is incident on the model, as illustrated in Fig. 12.1.",
+   "text": "An X-ray beam is used to produce an image of a model of a thumb. A parallel beam of X-ray radiation of intensity I0 is incident on the model, as illustrated in Fig. 12.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2018MJ_43_q12_fig12-1",
+   "caption": "Fig. 12.1"
+  },
+  {
+   "type": "text",
+   "html": "Data for the attenuation (absorption) coefficient μ in bone and in soft tissue are shown in Fig. 12.2.",
+   "text": "Data for the attenuation (absorption) coefficient μ in bone and in soft tissue are shown in Fig. 12.2."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2018MJ_43_q12_fig12-2",
+   "caption": "Fig. 12.2"
+  }
+ ]
+}

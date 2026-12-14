@@ -1,0 +1,425 @@
+{
+ "id": "9702_2018MJ_21_q06",
+ "number": 6,
+ "segments": [],
+ "text": "",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 6.1",
+   "page": 16,
+   "bbox": [
+    198.5,
+    153.5,
+    399.0,
+    322.5
+   ],
+   "id": "9702_2018MJ_21_q06b_fig6-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 6.2",
+   "page": 16,
+   "bbox": [
+    152.5,
+    373.0,
+    440.5,
+    669.5
+   ],
+   "id": "9702_2018MJ_21_q06b_fig6-2",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      106.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 1,
+      "answer_line": null,
+      "working_gap_pt": 8.4,
+      "height_pt": 50.4
+     }
+    }
+   ],
+   "text": "6\n(a) Define the volt.\n...............................................................................................................................................[1]",
+   "marks": 1,
+   "path": "6(a)",
+   "mark_scheme": [
+    {
+     "label": "6(a)",
+     "text": "joule / coulomb",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        49.191001892089844,
+        265.2,
+        792.6510009765625,
+        287.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> Define the <i>volt</i>.",
+     "text": "Define the volt."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 1
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      108.1,
+      570.0,
+      671.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 39.0,
+      "height_pt": 563.4
+     }
+    }
+   ],
+   "text": "A battery of electromotive force (e.m.f.) 4.5 V and negligible internal resistance is connected\nto two filament lamps P and Q and a resistor R, as shown in Fig. 6.1.\n4.5V\nP\nR\nQ\nThe current in lamp P is 0.15 A.\nThe I–V characteristics of the filament lamps are shown in Fig. 6.2.\n0.20\nP\nI/A\n0.15\nQ\n0.10\n0.05\n0\n0\n1.0\n2.0\n3.0\n4.0\nV/V",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        30.0,
+        673.3,
+        570.0,
+        788.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "current =  …… A [2]",
+        "working_gap_pt": 73.4,
+        "height_pt": 115.2
+       }
+      }
+     ],
+     "text": "Use Fig. 6.2 to determine the current in the battery. Explain your working.\ncurrent =  ....................................................... A [2]",
+     "marks": 2,
+     "path": "6(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(i)",
+       "text": "lamps have same p.d./lamps have p.d. of 2.7 V\ncurrent = 0.15 + 0.090\n= 0.24 A",
+       "codes": [
+        "B1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          49.191001892089844,
+          289.7,
+          792.6510009765625,
+          361.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Use Fig. 6.2 to determine the current in the battery. Explain your working.",
+       "text": "Use Fig. 6.2 to determine the current in the battery. Explain your working."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "current =",
+       "unit": "A"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        56.1,
+        570.0,
+        223.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "resistance =  …… Ω [2]",
+        "working_gap_pt": 125.4,
+        "height_pt": 167.4
+       }
+      }
+     ],
+     "text": "Calculate the resistance of resistor R.\nresistance =  ...................................................... Ω [2]",
+     "marks": 2,
+     "path": "6(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(ii)",
+       "text": "R = (4.5 – 2.7) / 0.24\nor\nR = 18 (Ω) and R = 30 (Ω)\nP\nQ\nI / R = 1 / 18 + 1 / 30 and so R = 11.25\nT\nT\n4.5 = 0.24 × (R + 11.25)\nR = 7.5 Ω",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          49.191001892089844,
+          363.9,
+          792.6510009765625,
+          489.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the resistance of resistor R.",
+       "text": "Calculate the resistance of resistor R."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "resistance =",
+       "unit": "Ω"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        225.1,
+        570.0,
+        496.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "ratio =  …… [3]",
+        "working_gap_pt": 142.9,
+        "height_pt": 271.4
+       }
+      }
+     ],
+     "text": "The filament wires of the two lamps are made from material with the same resistivity at\ntheir operating temperature in the circuit. The diameter of the wire of lamp P is twice the\ndiameter of the wire of lamp Q.\nDetermine the ratio\nlength of filament wire of lamp P\nlength of filament wire of lamp Q.\nratio =  .......................................................... [3]",
+     "marks": 3,
+     "path": "6(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(iii)",
+       "text": "R = ρl / A\nR / R = [(2.7 / 0.15) / (2.7 / 0.09)] (= 0.60)\nP\nQ\nratio = 0.60 × 2\n2\n= 2.4",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          49.191001892089844,
+          76.5,
+          792.6510009765625,
+          174.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The filament wires of the two lamps are made from material with the same resistivity at their operating temperature in the circuit. The diameter of the wire of lamp P is twice the diameter of the wire of lamp Q. Determine the ratio",
+       "text": "The filament wires of the two lamps are made from material with the same resistivity at their operating temperature in the circuit. The diameter of the wire of lamp P is twice the diameter of the wire of lamp Q. Determine the ratio"
+      },
+      {
+       "type": "text",
+       "html": "\\(\\frac{\\text{length of filament wire of lamp P}}{\\text{length of filament wire of lamp Q}}\\).",
+       "text": "(length of filament wire of lamp P)/(length of filament wire of lamp Q)."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "ratio ="
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        498.1,
+        570.0,
+        678.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 4,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 180.4
+       }
+      }
+     ],
+     "text": "The filament wire of lamp Q breaks and stops conducting.\nState and explain, qualitatively, the effect on the resistance of lamp P.\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n.......................................................................................................................................[2]\n[Total: 10]",
+     "marks": 2,
+     "path": "6(b)(iv)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(iv)",
+       "text": "less p.d. across resistor/greater p.d. across P\ngreater current through P and so resistance (of P) increases",
+       "codes": [
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          49.191001892089844,
+          176.9,
+          792.6510009765625,
+          223.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The filament wire of lamp Q breaks and stops conducting. State and explain, qualitatively, the effect on the resistance of lamp P.",
+       "text": "The filament wire of lamp Q breaks and stops conducting. State and explain, qualitatively, the effect on the resistance of lamp P."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 4
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "6(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A battery of electromotive force (e.m.f.) 4.5 V and negligible internal resistance is connected to two filament lamps P and Q and a resistor R, as shown in Fig. 6.1.",
+     "text": "A battery of electromotive force (e.m.f.) 4.5 V and negligible internal resistance is connected to two filament lamps P and Q and a resistor R, as shown in Fig. 6.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2018MJ_21_q06b_fig6-1",
+     "caption": "Fig. 6.1"
+    },
+    {
+     "type": "text",
+     "html": "The current in lamp P is 0.15 A. The <i>I</i>–<i>V </i>characteristics of the filament lamps are shown in Fig. 6.2.",
+     "text": "The current in lamp P is 0.15 A. The I–V characteristics of the filament lamps are shown in Fig. 6.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2018MJ_21_q06b_fig6-2",
+     "caption": "Fig. 6.2"
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2018,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 1,
+ "paper_code": "9702/21",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

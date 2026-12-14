@@ -1,0 +1,453 @@
+{
+ "id": "9702_2018MJ_42_q07",
+ "number": 7,
+ "segments": [],
+ "text": "",
+ "marks": 8,
+ "figures": [
+  {
+   "caption": "Fig. 7.1",
+   "page": 16,
+   "bbox": [
+    130.5,
+    390.0,
+    468.0,
+    602.5
+   ],
+   "id": "9702_2018MJ_42_q07b_fig7-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      104.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 8.4,
+      "height_pt": 48.4
+     }
+    }
+   ],
+   "text": "7\n(a) Negative feedback is often used in amplifiers.\nState",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        30.0,
+        108.1,
+        570.0,
+        210.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 102.4
+       }
+      }
+     ],
+     "text": "what is meant by negative feedback,\n...........................................................................................................................................\n...........................................................................................................................................\n.......................................................................................................................................[2]",
+     "marks": 2,
+     "path": "7(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "7(a)(i)",
+       "text": "(fraction of) output is combined with the input\noutput (fraction) subtracted/deducted from input",
+       "codes": [
+        "M1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          51.111000061035156,
+          76.5,
+          790.72998046875,
+          123.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "what is meant by <i>negative feedback</i>,",
+       "text": "what is meant by negative feedback,"
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        30.0,
+        212.2,
+        570.0,
+        353.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 4,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 141.3
+       }
+      }
+     ],
+     "text": "two effects of negative feedback on the gain of an amplifier.\n1.  .......................................................................................................................................\n...........................................................................................................................................\n2.  .......................................................................................................................................\n...........................................................................................................................................\n[2]",
+     "marks": 2,
+     "path": "7(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "7(a)(ii)",
+       "text": "Any two valid points e.g.\n•\ngreater bandwidth/gain constant over a larger range of frequencies\n•\nsmaller gain",
+       "codes": [
+        "B2"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          51.111000061035156,
+          125.4,
+          790.72998046875,
+          174.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "two effects of negative feedback on the gain of an amplifier.",
+       "text": "two effects of negative feedback on the gain of an amplifier."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "1."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "2."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "7(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> Negative feedback is often used in amplifiers.",
+     "text": "Negative feedback is often used in amplifiers."
+    },
+    {
+     "type": "text",
+     "html": "State",
+     "text": "State"
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      355.2,
+      570.0,
+      604.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 55.9,
+      "height_pt": 249.3
+     }
+    }
+   ],
+   "text": "An ideal operational amplifier (op-amp) is incorporated into the circuit shown in Fig. 7.1.\n6400Ω\n+9.0V\n–\n+\n–9.0V\nVIN\nVOUT\n800Ω",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        30.0,
+        606.4,
+        570.0,
+        785.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "G =  ……[1]",
+        "working_gap_pt": 136.9,
+        "height_pt": 179.1
+       }
+      }
+     ],
+     "text": "Calculate the gain G of the amplifier circuit.\nG =  ...........................................................[1]",
+     "marks": 1,
+     "path": "7(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(i)",
+       "text": "gain = 1 + (6400 / 800)\n= 9.0",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          51.111000061035156,
+          176.6,
+          790.72998046875,
+          224.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the gain <i>G</i> of the amplifier circuit.",
+       "text": "Calculate the gain G of the amplifier circuit."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "G ="
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        56.1,
+        570.0,
+        341.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 2,
+        "answer_line": "VOUT =  …… V",
+        "working_gap_pt": 80.2,
+        "height_pt": 285.4
+       }
+      }
+     ],
+     "text": "Determine the output potential difference VOUT for an input potential difference VIN  of\n1.\n+0.60 V,\nVOUT =  ............................................................ V\n2.\n–2.1 V.\nVOUT =  ............................................................ V\n[2]",
+     "marks": 2,
+     "path": "7(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(ii)",
+       "text": "1. (+)5.4 V\n2. –9.0 V",
+       "codes": [
+        "A1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          51.111000061035156,
+          226.4,
+          790.72998046875,
+          273.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the output potential difference <i>V</i><sub>OUT</sub> for an input potential difference <i>V</i><sub>IN </sub> of <b> 1.</b> +0.60 V,",
+       "text": "Determine the output potential difference VOUT for an input potential difference VIN of 1. +0.60 V,"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "VOUT =",
+       "unit": "V"
+      },
+      {
+       "type": "text",
+       "html": "<b> 2.</b> –2.1 V.",
+       "text": "2. –2.1 V."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "VOUT =",
+       "unit": "V"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        343.2,
+        570.0,
+        484.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 141.3
+       }
+      }
+     ],
+     "text": "The gain of the amplifier shown in Fig. 7.1 is constant.\nState one change that may be made to the circuit of Fig. 7.1 so that the amplifier circuit\nmonitors temperature with the gain decreasing as the temperature rises.\n...........................................................................................................................................\n.......................................................................................................................................[1]\n[Total: 8]",
+     "marks": 1,
+     "path": "7(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(iii)",
+       "text": "replace the 6400 Ω resistor with a thermistor",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          51.111000061035156,
+          275.2,
+          790.72998046875,
+          298.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The gain of the amplifier shown in Fig. 7.1 is constant. State one change that may be made to the circuit of Fig. 7.1 so that the amplifier circuit monitors temperature with the gain decreasing as the temperature rises.",
+       "text": "The gain of the amplifier shown in Fig. 7.1 is constant. State one change that may be made to the circuit of Fig. 7.1 so that the amplifier circuit monitors temperature with the gain decreasing as the temperature rises."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "7(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "An ideal operational amplifier (op-amp) is incorporated into the circuit shown in Fig. 7.1.",
+     "text": "An ideal operational amplifier (op-amp) is incorporated into the circuit shown in Fig. 7.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2018MJ_42_q07b_fig7-1",
+     "caption": "Fig. 7.1"
+    }
+   ]
+  }
+ ],
+ "total_marks": 8,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2018,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}
