@@ -1,0 +1,609 @@
+{
+ "id": "9702_2020MJ_22_q02",
+ "number": 2,
+ "segments": [],
+ "text": "",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 6,
+   "bbox": [
+    191.5,
+    88.0,
+    392.5,
+    246.0
+   ],
+   "id": "9702_2020MJ_22_q02a_fig2-1",
+   "part": "(a)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 2.2 (not to scale)",
+   "page": 6,
+   "bbox": [
+    147.5,
+    498.5,
+    455.0,
+    645.5
+   ],
+   "id": "9702_2020MJ_22_q02b_fig2-2",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      248.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 28.1,
+      "height_pt": 191.0
+     }
+    }
+   ],
+   "text": "2\n(a) Fig. 2.1 shows the velocity–time graph for an object moving in a straight line.\nv\nvelocity\nu\n0\n0\nt\ntime",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        250.9,
+        570.0,
+        386.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "area =  …… [1]",
+        "working_gap_pt": 96.6,
+        "height_pt": 135.1
+       }
+      }
+     ],
+     "text": "Determine an expression, in terms of u, v and t, for the area under the graph.\narea =  .......................................................... [1]",
+     "marks": 1,
+     "path": "2(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(a)(i)",
+       "text": "area = ut + ½(v – u)t\nor\narea = vt – ½(v – u)t\nor\narea = ½(u + v)t",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          86.8,
+          784.0,
+          159.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine an expression, in terms of <i>u</i>, <i>v</i> and <i>t</i>, for the area under the graph.",
+       "text": "Determine an expression, in terms of u, v and t, for the area under the graph."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "area ="
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        389.1,
+        570.0,
+        438.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 10.4,
+        "height_pt": 48.9
+       }
+      }
+     ],
+     "text": "State the name of the quantity represented by the area under the graph.\n..................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "2(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(a)(ii)",
+       "text": "displacement",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          161.9,
+          784.0,
+          184.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State the name of the quantity represented by the area under the graph.",
+       "text": "State the name of the quantity represented by the area under the graph."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "2(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> Fig. 2.1 shows the velocity–time graph for an object moving in a straight line.",
+     "text": "Fig. 2.1 shows the velocity–time graph for an object moving in a straight line."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2020MJ_22_q02a_fig2-1",
+     "caption": "Fig. 2.1"
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      441.1,
+      570.0,
+      673.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 14.6,
+      "height_pt": 232.4
+     }
+    }
+   ],
+   "text": "A ball is kicked with a velocity of 15 m s–1 at an angle of 60° to horizontal ground. The ball\nthen strikes a vertical wall at the instant when the path of the ball becomes horizontal, as\nshown in Fig. 2.2.\npath of\nball\nvertical\nvelocity\nwall\n15ms–1\nball\n60°\nhorizontal\nground\nAssume that air resistance is negligible.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        57.0,
+        570.0,
+        235.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "time =  …… s [3]",
+        "working_gap_pt": 139.2,
+        "height_pt": 178.0
+       }
+      }
+     ],
+     "text": "By considering the vertical motion of the ball, calculate the time it takes to reach the wall.\ntime =  ...................................................... s [3]",
+     "marks": 3,
+     "path": "2(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(b)(i)",
+       "text": "u = 15 sin 60° (= 13 m s )\n–1\nt = 15 sin 60° / 9.81\n= 1.3 s",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          186.3,
+          784.0,
+          257.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "By considering the vertical motion of the ball, calculate the time it takes to reach the wall.",
+       "text": "By considering the vertical motion of the ball, calculate the time it takes to reach the wall."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "time =",
+       "unit": "s"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        237.8,
+        570.0,
+        326.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 11.0,
+        "height_pt": 88.2
+       }
+      }
+     ],
+     "text": "Explain why the horizontal component of the velocity of the ball remains constant as it\nmoves to the wall.\n...........................................................................................................................................\n..................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "2(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(b)(ii)",
+       "text": "the force in the horizontal direction is zero",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          259.7,
+          784.0,
+          281.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Explain why the horizontal component of the velocity of the ball remains constant as it moves to the wall.",
+       "text": "Explain why the horizontal component of the velocity of the ball remains constant as it moves to the wall."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        328.8,
+        570.0,
+        435.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 68.3,
+        "height_pt": 106.7
+       }
+      }
+     ],
+     "text": "Show that the ball strikes the wall with a horizontal velocity of 7.5 m s–1.\n[1]",
+     "marks": 1,
+     "path": "2(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(b)(iii)",
+       "text": "(velocity =) 15 cos 60° = 7.5 (m s )\n–1\nor\n(velocity =) 15 sin 30° = 7.5 (m s )\n–1",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          284.1,
+          784.0,
+          331.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Show that the ball strikes the wall with a horizontal velocity of 7.5 m s<sup>–1</sup>.",
+       "text": "Show that the ball strikes the wall with a horizontal velocity of 7.5 m s–1."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 68.3
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "2(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A ball is kicked with a velocity of 15 m s<sup>–1</sup> at an angle of 60° to horizontal ground. The ball then strikes a vertical wall at the instant when the path of the ball becomes horizontal, as shown in Fig. 2.2.",
+     "text": "A ball is kicked with a velocity of 15 m s–1 at an angle of 60° to horizontal ground. The ball then strikes a vertical wall at the instant when the path of the ball becomes horizontal, as shown in Fig. 2.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2020MJ_22_q02b_fig2-2",
+     "caption": "Fig. 2.2 (not to scale)"
+    },
+    {
+     "type": "text",
+     "html": "Assume that air resistance is negligible.",
+     "text": "Assume that air resistance is negligible."
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 7,
+     "bbox": [
+      30.0,
+      438.6,
+      570.0,
+      474.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 35.9
+     }
+    }
+   ],
+   "text": "The mass of the ball in (b) is 0.40 kg. It is in contact with the wall for a time of 0.12 s and\nrebounds horizontally with a speed of 4.3 m s–1.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        477.6,
+        570.0,
+        626.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "change in momentum =  …… kg m s–1 [2]",
+        "working_gap_pt": 96.2,
+        "height_pt": 148.4
+       }
+      }
+     ],
+     "text": "Use the information from (b)(iii) to calculate the change in momentum of the ball due to\nthe collision.\nchange in momentum =  ........................................... kg m s–1 [2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "p = mv or 0.40 × 7.5 or 0.40 × 4.3\nΔp = 0.40 (7.5 + 4.3)\n= 4.7 kg m s\n–1",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          333.8,
+          784.0,
+          407.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Use the information from <b>(b)(iii)</b> to calculate the change in momentum of the ball due to the collision.",
+       "text": "Use the information from (b)(iii) to calculate the change in momentum of the ball due to the collision."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "change in momentum =",
+       "unit": "kg m s–1"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        628.8,
+        570.0,
+        762.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "average force =  …… N [1]",
+        "working_gap_pt": 68.3,
+        "height_pt": 133.2
+       }
+      }
+     ],
+     "text": "Calculate the magnitude of the average force exerted on the ball by the wall.\naverage force =  ..................................................... N [1]\n[Total: 10]",
+     "marks": 1,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "force = 4.7 / 0.12 or 0.40 × [(7.5 + 4.3) / 0.12]\n= 39 N",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          409.7,
+          784.0,
+          458.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the magnitude of the average force exerted on the ball by the wall.",
+       "text": "Calculate the magnitude of the average force exerted on the ball by the wall."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "average force =",
+       "unit": "N"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "2(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The mass of the ball in <b>(b)</b> is 0.40 kg. It is in contact with the wall for a time of 0.12 s and rebounds horizontally with a speed of 4.3 m s<sup>–1</sup>.",
+     "text": "The mass of the ball in (b) is 0.40 kg. It is in contact with the wall for a time of 0.12 s and rebounds horizontally with a speed of 4.3 m s–1."
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2020,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 2,
+ "paper_code": "9702/22",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

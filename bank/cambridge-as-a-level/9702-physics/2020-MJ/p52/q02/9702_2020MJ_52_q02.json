@@ -1,0 +1,739 @@
+{
+ "id": "9702_2020MJ_52_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    506.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 35.1,
+    "height_pt": 449.5
+   }
+  }
+ ],
+ "text": "2\nA student investigates how the viscous force in a liquid varies with temperature.\nThe student releases a ball from the surface of the liquid in a container. The ball falls as shown in\nFig. 2.1.\nball\ncontainer\nliquid\nP\nQ\nThe student determines the speed of the ball between P and Q and measures the thermodynamic\ntemperature T of the liquid.\nViscosity is a term used to describe the viscous forces acting in a liquid. Viscosity has the unit\npascal second (Pa s). The viscosity η of the liquid is calculated from the speed of the ball.\nThe experiment is repeated for the same liquid at different temperatures.\nIt is suggested that η and T are related by the equation\nc\nE\nm\nη\nkT\nHe\n=\nwhere E and H are constants and k is the Boltzmann constant.",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 5,
+   "bbox": [
+    206.0,
+    123.5,
+    417.0,
+    325.0
+   ],
+   "id": "9702_2020MJ_52_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Table 2.1",
+   "page": 6,
+   "bbox": [
+    83.0,
+    87.5,
+    512.5,
+    351.5
+   ],
+   "id": "9702_2020MJ_52_q02b_table2-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2020MJ_52_q02ciii_grid1",
+   "caption": null,
+   "page": 7,
+   "bbox": [
+    43.5,
+    61.0,
+    551.7,
+    740.8
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      511.2,
+      570.0,
+      760.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "gradient =  ……",
+      "working_gap_pt": 145.7,
+      "height_pt": 249.3
+     }
+    }
+   ],
+   "text": "A graph is plotted of ln η on the y-axis against 1\nT on the x-axis.\nDetermine expressions for the gradient and y-intercept.\ngradient =  ...............................................................\ny-intercept =  ...............................................................\n[1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "E\ngradient =\nk\ny-intercept = lnH",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        140.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A graph is plotted of ln η on the <i>y</i>-axis against \\(\\frac{1}{T}\\) on the <i>x</i>-axis. Determine expressions for the gradient and <i>y</i>-intercept.",
+     "text": "A graph is plotted of ln η on the y-axis against 1/T on the x-axis. Determine expressions for the gradient and y-intercept."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "gradient ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "y-intercept ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      395.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 23.8,
+      "height_pt": 338.0
+     }
+    }
+   ],
+   "text": "Values of T and η are given in Table 2.1.\n1\nη / 10–4 Pa s\nln (η / 10–4 Pa s)\nT / K\nT/ 10–3 K–1\n292\n12.3 ± 0.2\n3.42\n303\n9.8 ± 0.2\n3.30\n311\n8.4 ± 0.2\n3.22\n323\n6.8 ± 0.2\n3.10\n335\n5.6 ± 0.2\n2.99\n346\n4.8 ± 0.2\n2.89\nCalculate and record values of ln (η / 10–4 Pa s) in Table 2.1.\nInclude the absolute uncertainties in ln (η / 10–4 Pa s).\n[2]",
+   "marks": 2,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "ln (η / 10\n–4\nPa s)\n2.510 or 2.5096\n2.28 or 2.282\n2.13 or 2.128\n1.92 or 1.917\n1.72 or 1.723\n1.57or 1.569\nAbsolute uncertainties in ln η from ± 0.02 (or ± 0.016) to about ± 0.04",
+     "codes": [
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        58.0,
+        142.9,
+        784.0,
+        349.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Values of <i>T</i> and η are given in Table 2.1.",
+     "text": "Values of T and η are given in Table 2.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2020MJ_52_q02b_table2-1",
+     "caption": "Table 2.1"
+    },
+    {
+     "type": "text",
+     "html": "Calculate and record values of ln (η / 10<sup>–4</sup> Pa s) in Table 2.1. Include the absolute uncertainties in ln (η / 10<sup>–4</sup> Pa s).",
+     "text": "Calculate and record values of ln (η / 10–4 Pa s) in Table 2.1. Include the absolute uncertainties in ln (η / 10–4 Pa s)."
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        397.4,
+        570.0,
+        434.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": -2.6,
+        "height_pt": 36.6
+       }
+      }
+     ],
+     "text": "Plot a graph of ln (η / 10–4 Pa s) against 1\nT / 10–3 K–1.\nInclude error bars for ln η.\n[2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "Six points plotted correctly.\nMust be accurate to nearest half a small square. Diameter of points must be less than half a small square.\nError bars in ln η plotted correctly.\nAll error bars to be plotted. Length of bar must be accurate to less than half a small square and symmetrical.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          351.6,
+          784.0,
+          424.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of ln (η / 10<sup>–4</sup> Pa s) against \\(\\frac{1}{T}\\) / 10<sup>–3</sup> K<sup>–1</sup>.",
+       "text": "Plot a graph of ln (η / 10–4 Pa s) against 1/T / 10–3 K–1."
+      },
+      {
+       "type": "text",
+       "html": "Include error bars for ln η.",
+       "text": "Include error bars for ln η."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        436.9,
+        570.0,
+        473.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 36.1
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both\nlines should be clearly labelled.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "Line of best fit drawn.\nPoints must be balanced. Do not accept top point to bottom point.\nLine must pass between (2.93, 1.65) and (2.96, 1.65) and between (3.38, 2.45) and (3.41, 2.45).\nWorst acceptable line drawn (steepest or shallowest possible line that passes through all the error bars).\nAll error bars must be plotted.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          426.6,
+          784.0,
+          511.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled.",
+       "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        476.0,
+        570.0,
+        707.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient =  …… [2]",
+        "working_gap_pt": 180.0,
+        "height_pt": 231.0
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        62.0,
+        570.0,
+        740.0
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 42.1,
+        "height_pt": 678.0
+       }
+      }
+     ],
+     "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your\nanswer.\ngradient =  ......................................................... [2]\n2.6\n2.5\n2.4\nIn (  /10–4Pas)\nη\n2.3\n2.2\n2.1\n2.0\n1.9\n1.8\n1.7\n1.6\n1.5\n2.8\n2.9\n3.0\n3.1\n3.2\n3.3\n3.4\n3.5\n1\n/10–3K–1\nT",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iii)",
+       "text": "Gradient determined with clear substitution of data points into Δy / Δx.\nDistance between data points must be at least half the length of the drawn line.\nuncertainty = (gradient of line of best fit – gradient of worst acceptable line)\nor\nuncertainty = ½ (steepest worst line gradient – shallowest worst line gradient)",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          76.5,
+          784.0,
+          162.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "figure",
+       "id": "9702_2020MJ_52_q02ciii_grid1",
+       "caption": null
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 42.1
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        57.0,
+        570.0,
+        210.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "y-intercept =  …… [1]",
+        "working_gap_pt": 102.0,
+        "height_pt": 153.0
+       }
+      }
+     ],
+     "text": "Determine the y-intercept of the line of best fit. Do not include the absolute uncertainty in\nyour answer.\ny-intercept =  ......................................................... [1]",
+     "marks": 1,
+     "path": "2(c)(iv)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iv)",
+       "text": "y-intercept determined from substitution into y = mx + c.",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          164.2,
+          784.0,
+          186.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the <i>y</i>-intercept of the line of best fit. Do <b>not</b> include the absolute uncertainty in your answer.",
+       "text": "Determine the y-intercept of the line of best fit. Do not include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "y-intercept ="
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "2(c)"
+  },
+  {
+   "label": "d",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        213.0,
+        570.0,
+        449.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 2,
+        "answer_line": "E =  ……",
+        "working_gap_pt": 119.1,
+        "height_pt": 236.0
+       }
+      }
+     ],
+     "text": "Using your answers to (a), (c)(iii) and (c)(iv), determine values of E and H. Include\nappropriate units.\nData: k = 1.38 × 10–23 J K–1\nE =  ...............................................................\nH =  ...............................................................\n[3]",
+     "marks": 3,
+     "path": "2(d)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(d)(i)",
+       "text": "E determined using gradient and given to two or three significant figures.\nCorrect substitution of numbers required.\nE = 1.38 × 10\n–23\n× gradient = 1.38 × 10\n–23\n× (c)(iii)\nH determined using y-intercept.\nH = e\ny-intercept\n= e\n(c)(iv)\n(× 10 )\n–4\nE determined using gradient\nand\nH determined using y-intercept\nand\ndimensionally correct units for E (J) and H (Pa s).",
+       "codes": [
+        "1",
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          188.7,
+          784.0,
+          375.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Using your answers to <b>(a)</b>, <b>(c)(iii)</b> and <b>(c)(iv)</b>, determine values of <i>E</i> and <i>H</i>. Include",
+       "text": "Using your answers to (a), (c)(iii) and (c)(iv), determine values of E and H. Include"
+      },
+      {
+       "type": "text",
+       "html": "appropriate units. Data: <i>k</i> = 1.38 × 10<sup>–23</sup> J K<sup>–1</sup>",
+       "text": "appropriate units. Data: k = 1.38 × 10–23 J K–1"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "E ="
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "H ="
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        451.7,
+        570.0,
+        567.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "absolute uncertainty in E =  …… [1]",
+        "working_gap_pt": 76.6,
+        "height_pt": 115.3
+       }
+      }
+     ],
+     "text": "Determine the absolute uncertainty in E.\nabsolute uncertainty in E =  ......................................................... [1]",
+     "marks": 1,
+     "path": "2(d)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(d)(ii)",
+       "text": "Absolute uncertainty in E.\n−23\nΔE =1.38×10\n×absolute uncertainty in gradient\nor\nΔgradient\nΔE =\n×E\ngradient",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          377.5,
+          784.0,
+          497.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the absolute uncertainty in <i>E</i>.",
+       "text": "Determine the absolute uncertainty in E."
+      },
+      {
+       "type": "text",
+       "html": "absolute uncertainty in <i>E</i> = ……",
+       "text": "absolute uncertainty in E = ……"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "2(d)"
+  },
+  {
+   "label": "e",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      569.9,
+      570.0,
+      755.8
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "η =  ……Pa s [1]",
+      "working_gap_pt": 127.4,
+      "height_pt": 185.9
+     }
+    }
+   ],
+   "text": "Determine the value of η for a temperature of 273 K.\nη =  ...................................................Pa s [1]\n[Total: 15]",
+   "marks": 1,
+   "path": "2(e)",
+   "mark_scheme": [
+    {
+     "label": "2(e)",
+     "text": "η determined from (d)(i) or (c)(iii) and (c)(iv) with correct substitution shown and correct power of ten.\n(d)(i)\nE\n(c)(iv)\n−4\n−23\nη=H×e\n=e\n×10\n×e\nk×273\n1.38× 10 ×273\nor\ngradient\ny−intercept\n−4\nη=e\n×10\n×e\n273\nor\n(c)(iii)\n(c)(iv)\n−4\nη=e\n×10\n×e\n273\nor\nE\n(d)(i)\nlnη=\n+lnH =\n+(c)(iv)\nkT\n−23\n1.38×10\n×273\nor\ngradient\n(c)(iii)\nlnη =\n+ y-intercept =\n+(c)(iv)\n273\n273",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        352.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Determine the value of η for a temperature of 273 K.",
+     "text": "Determine the value of η for a temperature of 273 K."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "η =",
+     "unit": "Pa s"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  }
+ ],
+ "total_marks": 15,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2020,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 5,
+ "variant": 2,
+ "paper_code": "9702/52",
+ "paper_type": "planning_analysis_evaluation",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student investigates how the viscous force in a liquid varies with temperature. The student releases a ball from the surface of the liquid in a container. The ball falls as shown in Fig. 2.1.",
+   "text": "A student investigates how the viscous force in a liquid varies with temperature. The student releases a ball from the surface of the liquid in a container. The ball falls as shown in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2020MJ_52_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "The student determines the speed of the ball between P and Q and measures the thermodynamic temperature <i>T</i> of the liquid. Viscosity is a term used to describe the viscous forces acting in a liquid. Viscosity has the unit pascal second (Pa s). The viscosity η of the liquid is calculated from the speed of the ball. The experiment is repeated for the same liquid at different temperatures. It is suggested that η and <i>T</i> are related by the equation",
+   "text": "The student determines the speed of the ball between P and Q and measures the thermodynamic temperature T of the liquid. Viscosity is a term used to describe the viscous forces acting in a liquid. Viscosity has the unit pascal second (Pa s). The viscosity η of the liquid is calculated from the speed of the ball. The experiment is repeated for the same liquid at different temperatures. It is suggested that η and T are related by the equation"
+  },
+  {
+   "type": "text",
+   "html": "\\(\\frac{E}{kT}\\)m",
+   "text": "E/kTm"
+  },
+  {
+   "type": "text",
+   "html": "η= <i>H</i> e<sup>c</sup>",
+   "text": "η= H ec"
+  },
+  {
+   "type": "text",
+   "html": "where <i>E</i> and <i>H</i> are constants and <i>k</i> is the Boltzmann constant.",
+   "text": "where E and H are constants and k is the Boltzmann constant."
+  }
+ ]
+}

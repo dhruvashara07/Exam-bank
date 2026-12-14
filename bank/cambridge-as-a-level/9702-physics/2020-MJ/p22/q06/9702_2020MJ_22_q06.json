@@ -1,0 +1,427 @@
+{
+ "id": "9702_2020MJ_22_q06",
+ "number": 6,
+ "segments": [],
+ "text": "",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 6.1",
+   "page": 14,
+   "bbox": [
+    209.0,
+    100.0,
+    385.0,
+    242.0
+   ],
+   "id": "9702_2020MJ_22_q06a_fig6-1",
+   "part": "(a)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 6.2",
+   "page": 15,
+   "bbox": [
+    157.5,
+    329.5,
+    421.0,
+    540.5
+   ],
+   "id": "9702_2020MJ_22_q06bii_fig6-2",
+   "part": "(b)(ii)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      283.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 99.2,
+      "height_pt": 226.0
+     }
+    }
+   ],
+   "text": "6\n(a) A battery of electromotive force (e.m.f.) 7.8 V and internal resistance r is connected to a\nfilament lamp, as shown in Fig. 6.1.\n7.8V\nr\nA total charge of 750 C moves through the battery in a time interval of 1500 s. During this time\nthe filament lamp dissipates 5.7 kJ of energy. The e.m.f. of the battery remains constant.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        30.0,
+        286.1,
+        570.0,
+        374.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 11.0,
+        "height_pt": 87.9
+       }
+      }
+     ],
+     "text": "Explain, in terms of energy and without a calculation, why the potential difference across\nthe lamp must be less than the e.m.f. of the battery.\n...........................................................................................................................................\n..................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "6(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "6(a)(i)",
+       "text": "energy is dissipated in the internal resistance/r",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          87.3,
+          784.0,
+          109.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Explain, in terms of energy and without a calculation, why the potential difference across the lamp must be less than the e.m.f. of the battery.",
+       "text": "Explain, in terms of energy and without a calculation, why the potential difference across the lamp must be less than the e.m.f. of the battery."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        30.0,
+        377.1,
+        570.0,
+        795.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 3,
+        "answer_line": "current =  …… A [2]",
+        "working_gap_pt": 105.1,
+        "height_pt": 417.9
+       }
+      }
+     ],
+     "text": "Calculate:\n1.\nthe current in the circuit\ncurrent =  ...................................................... A [2]\n2.\nthe potential difference across the lamp\npotential difference =  ...................................................... V [2]\n3.\nthe internal resistance of the battery.\ninternal resistance =  ...................................................... Ω [2]",
+     "marks": 6,
+     "path": "6(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "6(a)(ii)",
+       "text": "I = Q / t\n1.\n= 750 / 1500\n= 0.50 A\nV = W /Q or V = W / It\n2.\n= 5700 / 750 or 5700 / (0.50 × 1500)\n= 7.6 V\nor\nV = P / I and P = W / t\nV = 3.8 / 0.50\n= 7.6 V\n3.\nr\n= (7.8 – 7.6) / 0.50\n= 0.40 Ω",
+       "codes": [
+        "C1",
+        "A1",
+        "C1",
+        "A1",
+        "(C1)",
+        "(A1)",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          111.8,
+          784.0,
+          409.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate: <b> 1.</b> the current in the circuit",
+       "text": "Calculate: 1. the current in the circuit"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "current =",
+       "unit": "A"
+      },
+      {
+       "type": "text",
+       "html": "<b> 2.</b> the potential difference across the lamp",
+       "text": "2. the potential difference across the lamp"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "potential difference =",
+       "unit": "V"
+      },
+      {
+       "type": "text",
+       "html": "<b> 3.</b> the internal resistance of the battery.",
+       "text": "3. the internal resistance of the battery."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "internal resistance =",
+       "unit": "Ω"
+      },
+      {
+       "type": "marks",
+       "value": 6
+      }
+     ]
+    }
+   ],
+   "path": "6(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> A battery of electromotive force (e.m.f.) 7.8 V and internal resistance <i>r</i> is connected to a",
+     "text": "A battery of electromotive force (e.m.f.) 7.8 V and internal resistance r is connected to a"
+    },
+    {
+     "type": "text",
+     "html": "filament lamp, as shown in Fig. 6.1.",
+     "text": "filament lamp, as shown in Fig. 6.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2020MJ_22_q06a_fig6-1",
+     "caption": "Fig. 6.1"
+    },
+    {
+     "type": "text",
+     "html": "A total charge of 750 C moves through the battery in a time interval of 1500 s. During this time the filament lamp dissipates 5.7 kJ of energy. The e.m.f. of the battery remains constant.",
+     "text": "A total charge of 750 C moves through the battery in a time interval of 1500 s. During this time the filament lamp dissipates 5.7 kJ of energy. The e.m.f. of the battery remains constant."
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 15,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      80.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 23.0
+     }
+    }
+   ],
+   "text": "A student is provided with three resistors of resistances 90 Ω, 45 Ω and 20 Ω.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        83.0,
+        570.0,
+        256.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 108.7,
+        "height_pt": 173.0
+       }
+      }
+     ],
+     "text": "Sketch a circuit diagram showing how two of these three resistors may be connected\ntogether to give a combined resistance of 30 Ω between the terminals shown. Label the\nvalues of the resistances on your diagram.\n[1]",
+     "marks": 1,
+     "path": "6(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(i)",
+       "text": "90 Ω and 45 Ω resistors shown connected in parallel",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          411.6,
+          784.0,
+          434.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Sketch a circuit diagram showing how <b>two</b> of these three resistors may be connected together to give a combined resistance of 30 Ω between the terminals shown. Label the values of the resistances on your diagram.",
+       "text": "Sketch a circuit diagram showing how two of these three resistors may be connected together to give a combined resistance of 30 Ω between the terminals shown. Label the values of the resistances on your diagram."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 108.7
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        258.7,
+        570.0,
+        607.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 104.8,
+        "height_pt": 348.8
+       }
+      }
+     ],
+     "text": "A potential divider circuit is produced by connecting the three resistors to a battery of\ne.m.f. 9.0 V and negligible internal resistance. The potential divider circuit provides an\noutput potential difference VOUT of 3.6 V. The circuit diagram is shown in Fig. 6.2.\n9.0V\nOn Fig. 6.2, label the resistances of all three resistors and the potential difference VOUT.\n[2]\n[Total: 10]",
+     "marks": 2,
+     "path": "6(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(ii)",
+       "text": "the resistors connected in parallel labelled as 90 Ω and 45 Ω with the other resistor labelled as 20 Ω\nV\nor 3.6 V labelled across the 20 Ω resistor\nOUT",
+       "codes": [
+        "M1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          436.8,
+          784.0,
+          485.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "A potential divider circuit is produced by connecting the three resistors to a battery of e.m.f. 9.0 V and negligible internal resistance. The potential divider circuit provides an output potential difference <i>V</i><sub>OUT</sub> of 3.6 V. The circuit diagram is shown in Fig. 6.2.",
+       "text": "A potential divider circuit is produced by connecting the three resistors to a battery of e.m.f. 9.0 V and negligible internal resistance. The potential divider circuit provides an output potential difference VOUT of 3.6 V. The circuit diagram is shown in Fig. 6.2."
+      },
+      {
+       "type": "figure",
+       "id": "9702_2020MJ_22_q06bii_fig6-2",
+       "caption": "Fig. 6.2"
+      },
+      {
+       "type": "text",
+       "html": "On Fig. 6.2, label the resistances of all three resistors and the potential difference <i>V</i><sub>OUT</sub>.",
+       "text": "On Fig. 6.2, label the resistances of all three resistors and the potential difference VOUT."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 104.8
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "6(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A student is provided with three resistors of resistances 90 Ω, 45 Ω and 20 Ω.",
+     "text": "A student is provided with three resistors of resistances 90 Ω, 45 Ω and 20 Ω."
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2020,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 2,
+ "paper_code": "9702/22",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

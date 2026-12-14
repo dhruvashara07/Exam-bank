@@ -1,0 +1,225 @@
+{
+ "id": "9702_2020MJ_42_q02",
+ "number": 2,
+ "segments": [],
+ "text": "",
+ "marks": 8,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 6,
+   "bbox": [
+    230.5,
+    474.5,
+    364.5,
+    566.0
+   ],
+   "id": "9702_2020MJ_42_q02b_fig2-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      444.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 6,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 387.0
+     }
+    }
+   ],
+   "text": "2\n(a) A square box of volume V contains N molecules of an ideal gas. Each molecule has mass m.\nUsing the kinetic theory of ideal gases, it can be shown that, if all the molecules are moving\nwith speed v at right angles to one face of the box, the pressure p exerted on the face of the\nbox is given by the expression\npV = Nmv 2.\n(equation 1)\nThis expression leads to the formula\np = 1\n3ρ 〈c 2〉\n(equation 2)\nfor the pressure p of an ideal gas, where ρ is the density of the gas and 〈c 2〉 is the mean‑square\nspeed of the molecules.\nExplain how each of the following terms in equation 2 is derived from equation 1:\nρ :  ..............................................................................................................................................\n...................................................................................................................................................\n1\n:  ..............................................................................................................................................\n3\n...................................................................................................................................................\n〈c 2〉:  ...........................................................................................................................................\n...................................................................................................................................................\n[4]",
+   "marks": 4,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "ρ: Nm / V\n⅓: molecules move in three dimensions (not one)\nso ⅓ in any (one) direction\n<c >: molecules have different speeds so take average\n2\nof (speed)\n2",
+     "codes": [
+      "B1",
+      "B1",
+      "M1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        58.0,
+        87.3,
+        784.0,
+        196.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> A square box of volume <i>V</i> contains <i>N</i> molecules of an ideal gas. Each molecule has mass <i>m</i>.",
+     "text": "A square box of volume V contains N molecules of an ideal gas. Each molecule has mass m."
+    },
+    {
+     "type": "text",
+     "html": "Using the kinetic theory of ideal gases, it can be shown that, if all the molecules are moving with speed <i>v</i> at right angles to one face of the box, the pressure <i>p</i> exerted on the face of the box is given by the expression",
+     "text": "Using the kinetic theory of ideal gases, it can be shown that, if all the molecules are moving with speed v at right angles to one face of the box, the pressure p exerted on the face of the box is given by the expression"
+    },
+    {
+     "type": "text",
+     "html": "<i>pV</i> = <i>Nmv </i><sup>2</sup>. (equation 1)",
+     "text": "pV = Nmv 2. (equation 1)"
+    },
+    {
+     "type": "text",
+     "html": "This expression leads to the formula",
+     "text": "This expression leads to the formula"
+    },
+    {
+     "type": "text",
+     "html": "<i>p</i> = \\(\\frac{1}{3}\\)ρ 〈<i>c </i><sup>2</sup>〉 (equation 2)",
+     "text": "p = 1/3ρ 〈c 2〉 (equation 2)"
+    },
+    {
+     "type": "text",
+     "html": "for the pressure <i>p</i> of an ideal gas, where ρ is the density of the gas and 〈<i>c </i><sup>2</sup>〉 is the mean‑square speed of the molecules. Explain how each of the following terms in equation 2 is derived from equation 1:",
+     "text": "for the pressure p of an ideal gas, where ρ is the density of the gas and 〈c 2〉 is the mean‑square speed of the molecules. Explain how each of the following terms in equation 2 is derived from equation 1:"
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "ρ :"
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "1/3 :"
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "〈c 2〉:"
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      447.0,
+      570.0,
+      798.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "mass =  …… g [4]",
+      "working_gap_pt": 139.7,
+      "height_pt": 351.4
+     }
+    }
+   ],
+   "text": "An ideal gas has volume, pressure and temperature as shown in Fig. 2.1.\nvolume 6.0 × 10–3 m3\npressure 3.0 × 105 Pa\ntemperature 17 °C\nThe mass of the gas is 20.7 g.\nCalculate the mass of one molecule of the gas.\nmass =  ...................................................... g [4]\n[Total: 8]",
+   "marks": 4,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "pV = NkT\nN = (3.0 × 10 × 6.0 × 10 ) / (1.38 × 10\n5\n–3\n–23\n× 290)\n= 4.5 × 10\n23\nmass = 20.7 / (4.5 × 10 )\n23\n= 4.6 × 10\ng\n–23",
+     "codes": [
+      "C1",
+      "C1",
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        58.0,
+        198.6,
+        784.0,
+        322.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "An ideal gas has volume, pressure and temperature as shown in Fig. 2.1.",
+     "text": "An ideal gas has volume, pressure and temperature as shown in Fig. 2.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2020MJ_42_q02b_fig2-1",
+     "caption": "Fig. 2.1"
+    },
+    {
+     "type": "text",
+     "html": "The mass of the gas is 20.7 g. Calculate the mass of one molecule of the gas.",
+     "text": "The mass of the gas is 20.7 g. Calculate the mass of one molecule of the gas."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "mass =",
+     "unit": "g"
+    },
+    {
+     "type": "marks",
+     "value": 4
+    }
+   ]
+  }
+ ],
+ "total_marks": 8,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2020,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

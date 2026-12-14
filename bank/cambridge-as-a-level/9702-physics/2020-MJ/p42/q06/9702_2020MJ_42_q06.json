@@ -1,0 +1,272 @@
+{
+ "id": "9702_2020MJ_42_q06",
+ "number": 6,
+ "segments": [],
+ "text": "",
+ "marks": 7,
+ "figures": [],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 11,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      284.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 6,
+      "answer_line": null,
+      "working_gap_pt": 10.5,
+      "height_pt": 227.0
+     }
+    }
+   ],
+   "text": "6\n(a) Telephone signals may be transmitted either by means of an optic fibre or by means of a wire\npair.\nState three advantages of the use of an optic fibre rather than a wire pair.\n1.  ...............................................................................................................................................\n...................................................................................................................................................\n2.  ...............................................................................................................................................\n...................................................................................................................................................\n3.  ...............................................................................................................................................\n...................................................................................................................................................\n[3]",
+   "marks": 3,
+   "path": "6(a)",
+   "mark_scheme": [
+    {
+     "label": "6(a)",
+     "text": "•\ngreater bandwidth\n•\nless noise\n•\nless attenuation or fewer repeaters\n•\nless crosslinking or greater security\nAny three points, 1 mark each",
+     "codes": [
+      "B3"
+     ],
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        58.0,
+        295.5,
+        784.0,
+        384.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> Telephone signals may be transmitted either by means of an optic fibre or by means of a wire",
+     "text": "Telephone signals may be transmitted either by means of an optic fibre or by means of a wire"
+    },
+    {
+     "type": "text",
+     "html": "pair. State <b>three</b> advantages of the use of an optic fibre rather than a wire pair.",
+     "text": "pair. State three advantages of the use of an optic fibre rather than a wire pair."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "1."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "2."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "3."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 11,
+     "bbox": [
+      30.0,
+      286.8,
+      570.0,
+      397.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 10.5,
+      "height_pt": 110.7
+     }
+    }
+   ],
+   "text": "It is proposed to transmit a signal over a distance of 4.5 × 103 km by means of an optic fibre.\nThe input signal has a power of 9.8 mW.\nThe minimum signal that can be detected at the output has a power of 6.3 × 10–17 W. For this\nsignal power, the signal‑to‑noise ratio is 21 dB.\nCalculate:",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        30.0,
+        401.8,
+        570.0,
+        579.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "power =  …… W [2]",
+        "working_gap_pt": 138.9,
+        "height_pt": 177.7
+       }
+      }
+     ],
+     "text": "the power of the background noise\npower =  ..................................................... W [2]",
+     "marks": 2,
+     "path": "6(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(i)",
+       "text": "ratio / dB = 10 lg(P1 / P2)\n21 = 10 lg [(6.3 × 10\n) / P]\n–17\nP = 5.0 × 10\n–19\nW",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          58.0,
+          386.2,
+          784.0,
+          459.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the power of the background noise",
+       "text": "the power of the background noise"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "power =",
+       "unit": "W"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        30.0,
+        581.7,
+        570.0,
+        796.2
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "attenuation per unit length =  …… dB km–1 [2]",
+        "working_gap_pt": 138.5,
+        "height_pt": 214.4
+       }
+      }
+     ],
+     "text": "the maximum attenuation per unit length of the optic fibre that allows for uninterrupted\ntransmission of the signal.\nattenuation per unit length =  ........................................... dB km–1 [2]\n[Total: 7]",
+     "marks": 2,
+     "path": "6(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(ii)",
+       "text": "attenuation per unit length = (1 / 4.5 × 10 ) × 10 lg [(9.8 × 10 ) / (6.3 × 10\n3\n–3\n–17\n)]\n= 0.032 dB km\n–1",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          58.0,
+          462.0,
+          784.0,
+          509.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the maximum attenuation per unit length of the optic fibre that allows for uninterrupted transmission of the signal.",
+       "text": "the maximum attenuation per unit length of the optic fibre that allows for uninterrupted transmission of the signal."
+      },
+      {
+       "type": "text",
+       "html": "attenuation per unit length = …… dB km<sup>–1</sup>",
+       "text": "attenuation per unit length = …… dB km–1"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "6(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "It is proposed to transmit a signal over a distance of 4.5 × 10<sup>3</sup> km by means of an optic fibre. The input signal has a power of 9.8 mW. The minimum signal that can be detected at the output has a power of 6.3 × 10<sup>–17</sup> W. For this signal power, the signal‑to‑noise ratio is 21 dB. Calculate:",
+     "text": "It is proposed to transmit a signal over a distance of 4.5 × 103 km by means of an optic fibre. The input signal has a power of 9.8 mW. The minimum signal that can be detected at the output has a power of 6.3 × 10–17 W. For this signal power, the signal‑to‑noise ratio is 21 dB. Calculate:"
+    }
+   ]
+  }
+ ],
+ "total_marks": 7,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2020,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

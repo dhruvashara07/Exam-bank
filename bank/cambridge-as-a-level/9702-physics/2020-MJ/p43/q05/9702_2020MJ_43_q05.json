@@ -1,0 +1,375 @@
+{
+ "id": "9702_2020MJ_43_q05",
+ "number": 5,
+ "segments": [],
+ "text": "",
+ "marks": 7,
+ "figures": [
+  {
+   "caption": "Fig. 5.1",
+   "page": 11,
+   "bbox": [
+    156.0,
+    243.0,
+    445.0,
+    406.5
+   ],
+   "id": "9702_2020MJ_43_q05b_fig5-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 5.2",
+   "page": 12,
+   "bbox": [
+    42.5,
+    100.0,
+    551.5,
+    267.5
+   ],
+   "id": "9702_2020MJ_43_q05c_fig5-2",
+   "part": "(c)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 11,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      210.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 153.0
+     }
+    }
+   ],
+   "text": "5\n(a) State one similarity and one difference between the fields of force produced by an isolated\npoint charge and by an isolated point mass.\nsimilarity:  ...................................................................................................................................\n...................................................................................................................................................\ndifference:  .................................................................................................................................\n...................................................................................................................................................\n[2]",
+   "marks": 2,
+   "path": "5(a)",
+   "mark_scheme": [
+    {
+     "label": "5(a)",
+     "text": "similarity: both are radial\nor\nboth have inverse square (variations)\ndifference: direction is always/only towards the mass\nor\ndirection can be towards or away from charge",
+     "codes": [
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        58.0,
+        86.8,
+        784.0,
+        184.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> State <b>one</b> similarity and <b>one</b> difference between the fields of force produced by an isolated",
+     "text": "State one similarity and one difference between the fields of force produced by an isolated"
+    },
+    {
+     "type": "text",
+     "html": "point charge and by an isolated point mass.",
+     "text": "point charge and by an isolated point mass."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "similarity:"
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "difference:"
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 11,
+     "bbox": [
+      30.0,
+      213.0,
+      570.0,
+      628.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "E =  …… [2]",
+      "working_gap_pt": 139.7,
+      "height_pt": 415.5
+     }
+    }
+   ],
+   "text": "An isolated solid metal sphere A of radius R has charge +Q, as illustrated in Fig. 5.1.\nR\nP\n2R\nsphere A\ncharge +Q\nA point P is distance 2R from the surface of the sphere.\nDetermine an expression that includes the terms R and Q for the electric field strength E at\npoint P.\nE =  ......................................................... [2]",
+   "marks": 2,
+   "path": "5(b)",
+   "mark_scheme": [
+    {
+     "label": "5(b)",
+     "text": "field strength = Q / 4πεx\n2\n0\nE = Q / 36πεR\n2\n0",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        58.0,
+        186.3,
+        784.0,
+        234.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "An isolated solid metal sphere A of radius <i>R</i> has charge +<i>Q</i>, as illustrated in Fig. 5.1.",
+     "text": "An isolated solid metal sphere A of radius R has charge +Q, as illustrated in Fig. 5.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2020MJ_43_q05b_fig5-1",
+     "caption": "Fig. 5.1"
+    },
+    {
+     "type": "text",
+     "html": "A point P is distance 2<i>R</i> from the surface of the sphere. Determine an expression that includes the terms <i>R</i> and <i>Q</i> for the electric field strength <i>E</i> at point P.",
+     "text": "A point P is distance 2R from the surface of the sphere. Determine an expression that includes the terms R and Q for the electric field strength E at point P."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "E ="
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 12,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      347.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 49.7,
+      "height_pt": 290.5
+     }
+    }
+   ],
+   "text": "A second identical solid metal sphere B is now placed near sphere A. The centres of the\nspheres are separated by a distance 6R, as shown in Fig. 5.2.\nR\nR\nP\nsphere A\nsphere B\ncharge +Q\ncharge –Q\n6R\nPoint P lies midway between spheres A and B.\nSphere B has charge –Q.\nExplain why:",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        30.0,
+        350.3,
+        570.0,
+        438.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 11.0,
+        "height_pt": 88.2
+       }
+      }
+     ],
+     "text": "the magnitude of the electric field strength at P is given by the sum of the magnitudes of\nthe field strengths due to each sphere\n...........................................................................................................................................\n..................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "5(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "5(c)(i)",
+       "text": "fields (due to each sphere) are in same direction",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          236.9,
+          784.0,
+          259.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the magnitude of the electric field strength at P is given by the sum of the magnitudes of the field strengths due to each sphere",
+       "text": "the magnitude of the electric field strength at P is given by the sum of the magnitudes of the field strengths due to each sphere"
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        30.0,
+        441.4,
+        570.0,
+        581.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 11.0,
+        "height_pt": 140.1
+       }
+      }
+     ],
+     "text": "the electric field strength at point P due to the charged metal spheres is not, in practice,\nequal to 2E, where E is the electric field strength determined in (b).\n...........................................................................................................................................\n...........................................................................................................................................\n..................................................................................................................................... [2]\n[Total: 7]",
+     "marks": 2,
+     "path": "5(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "5(c)(ii)",
+       "text": "charges on spheres attract/affect each other\nor\ncharge distribution on each sphere distorted by the other sphere\nor\ncharges on the surface of the spheres move\nspheres are not point charges (at their centres)",
+       "codes": [
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          261.3,
+          784.0,
+          358.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the electric field strength at point P due to the charged metal spheres is not, in practice, equal to 2<i>E</i>, where <i>E</i> is the electric field strength determined in <b>(b)</b>.",
+       "text": "the electric field strength at point P due to the charged metal spheres is not, in practice, equal to 2E, where E is the electric field strength determined in (b)."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "5(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A second identical solid metal sphere B is now placed near sphere A. The centres of the spheres are separated by a distance 6<i>R</i>, as shown in Fig. 5.2.",
+     "text": "A second identical solid metal sphere B is now placed near sphere A. The centres of the spheres are separated by a distance 6R, as shown in Fig. 5.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2020MJ_43_q05c_fig5-2",
+     "caption": "Fig. 5.2"
+    },
+    {
+     "type": "text",
+     "html": "Point P lies midway between spheres A and B. Sphere B has charge –<i>Q</i>. Explain why:",
+     "text": "Point P lies midway between spheres A and B. Sphere B has charge –Q. Explain why:"
+    }
+   ]
+  }
+ ],
+ "total_marks": 7,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2020,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 3,
+ "paper_code": "9702/43",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

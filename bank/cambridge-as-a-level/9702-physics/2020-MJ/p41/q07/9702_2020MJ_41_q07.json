@@ -1,0 +1,458 @@
+{
+ "id": "9702_2020MJ_41_q07",
+ "number": 7,
+ "segments": [
+  {
+   "page": 14,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    93.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 4.0,
+    "height_pt": 36.0
+   }
+  }
+ ],
+ "text": "7\nThe output of a microphone is processed using a non-inverting amplifier. The amplifier incorporates\nan operational amplifier (op-amp).",
+ "marks": 8,
+ "figures": [
+  {
+   "caption": "Fig. 7.1",
+   "page": 14,
+   "bbox": [
+    134.5,
+    233.0,
+    457.5,
+    468.0
+   ],
+   "id": "9702_2020MJ_41_q07b_fig7-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      96.0,
+      570.0,
+      197.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 101.0
+     }
+    }
+   ],
+   "text": "State, by reference to the input and output signals, the function of a non-inverting amplifier.\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [2]",
+   "marks": 2,
+   "path": "7(a)",
+   "mark_scheme": [
+    {
+     "label": "7(a)",
+     "text": "output signal proportional to input signal\noutput signal has same sign/polarity as input signal",
+     "codes": [
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        58.0,
+        86.8,
+        784.0,
+        133.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "State, by reference to the input and output signals, the function of a non-inverting amplifier.",
+     "text": "State, by reference to the input and output signals, the function of a non-inverting amplifier."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      200.0,
+      570.0,
+      519.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 77.0,
+      "height_pt": 319.5
+     }
+    }
+   ],
+   "text": "The circuit for the microphone and amplifier is shown in Fig. 7.1.\n15kΩ\n+5V\n–\nP\n+\n–5V\nVOUT\n2.0kΩ\nR\nThe output potential difference VOUT is 2.6 V when the potential at point P is 84 mV.\nDetermine:",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        30.0,
+        524.8,
+        570.0,
+        674.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gain =  …… [1]",
+        "working_gap_pt": 110.8,
+        "height_pt": 149.7
+       }
+      }
+     ],
+     "text": "the gain of the amplifier circuit\ngain =  ......................................................... [1]",
+     "marks": 1,
+     "path": "7(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(i)",
+       "text": "gain = VOUT / VIN\n= 2.6 / 0.084\n= 31",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 14,
+         "bbox": [
+          58.0,
+          135.7,
+          784.0,
+          208.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the gain of the amplifier circuit",
+       "text": "the gain of the amplifier circuit"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gain ="
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        57.0,
+        570.0,
+        235.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "resistance =  …… Ω [2]",
+        "working_gap_pt": 139.2,
+        "height_pt": 178.0
+       }
+      }
+     ],
+     "text": "the resistance of resistor R.\nresistance =  ..................................................... Ω [2]",
+     "marks": 2,
+     "path": "7(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(ii)",
+       "text": "31 = 1 + (15 × 10 ) / R\n3\nR = 500 Ω",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 14,
+         "bbox": [
+          58.0,
+          210.8,
+          784.0,
+          259.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the resistance of resistor R.",
+       "text": "the resistance of resistor R."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "resistance =",
+       "unit": "Ω"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "7(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The circuit for the microphone and amplifier is shown in Fig. 7.1.",
+     "text": "The circuit for the microphone and amplifier is shown in Fig. 7.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2020MJ_41_q07b_fig7-1",
+     "caption": "Fig. 7.1"
+    },
+    {
+     "type": "text",
+     "html": "The output potential difference <i>V</i><sub>OUT</sub> is 2.6 V when the potential at point P is 84 mV. Determine:",
+     "text": "The output potential difference VOUT is 2.6 V when the potential at point P is 84 mV. Determine:"
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 15,
+     "bbox": [
+      30.0,
+      237.8,
+      570.0,
+      261.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 23.2
+     }
+    }
+   ],
+   "text": "For the circuit of Fig. 7.1:",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        263.8,
+        570.0,
+        326.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 11.0,
+        "height_pt": 62.2
+       }
+      }
+     ],
+     "text": "suggest a suitable device to connect to the output such that the shape of the waveform\nof the sound received by the microphone may be examined\n..................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "7(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "7(c)(i)",
+       "text": "e.g. cathode-ray oscilloscope/CRO",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 14,
+         "bbox": [
+          58.0,
+          261.3,
+          784.0,
+          283.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "suggest a suitable device to connect to the output such that the shape of the waveform of the sound received by the microphone may be examined",
+       "text": "suggest a suitable device to connect to the output such that the shape of the waveform of the sound received by the microphone may be examined"
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        328.8,
+        570.0,
+        469.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 11.0,
+        "height_pt": 140.2
+       }
+      }
+     ],
+     "text": "state and explain the effect on the output potential difference VOUT of increasing the\nresistance of resistor R.\n...........................................................................................................................................\n...........................................................................................................................................\n..................................................................................................................................... [2]\n[Total: 8]",
+     "marks": 2,
+     "path": "7(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "7(c)(ii)",
+       "text": "gain is reduced\n(so) VOUT is smaller",
+       "codes": [
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 14,
+         "bbox": [
+          58.0,
+          285.8,
+          784.0,
+          332.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "state and explain the effect on the output potential difference <i>V</i><sub>OUT</sub> of increasing the resistance of resistor R.",
+       "text": "state and explain the effect on the output potential difference VOUT of increasing the resistance of resistor R."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "7(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "For the circuit of Fig. 7.1:",
+     "text": "For the circuit of Fig. 7.1:"
+    }
+   ]
+  }
+ ],
+ "total_marks": 8,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2020,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 1,
+ "paper_code": "9702/41",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "The output of a microphone is processed using a non-inverting amplifier. The amplifier incorporates an operational amplifier (op-amp).",
+   "text": "The output of a microphone is processed using a non-inverting amplifier. The amplifier incorporates an operational amplifier (op-amp)."
+  }
+ ]
+}
