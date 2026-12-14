@@ -1,0 +1,355 @@
+{
+ "id": "9702_2020FM_42_q01",
+ "number": 1,
+ "segments": [],
+ "text": "",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 1.1 (not to scale)",
+   "page": 4,
+   "bbox": [
+    110.5,
+    214.5,
+    485.0,
+    373.0
+   ],
+   "id": "9702_2020FM_42_q01b_fig1-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      83.0,
+      570.0,
+      184.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 101.0
+     }
+    }
+   ],
+   "text": "1\n(a) Define gravitational potential at a point.\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [2]",
+   "marks": 2,
+   "path": "1(a)",
+   "mark_scheme": [
+    {
+     "label": "1(a)",
+     "text": "work done per unit mass\nwork done moving mass from infinity (to the point)",
+     "codes": [
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        49.191001892089844,
+        76.5,
+        792.7100219726562,
+        123.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> Define <i>gravitational potential</i> at a point.",
+     "text": "Define gravitational potential at a point."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      187.0,
+      570.0,
+      414.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 36.2,
+      "height_pt": 227.0
+     }
+    }
+   ],
+   "text": "TESS is a satellite of mass 360 kg in a circular orbit about the Earth as shown in Fig. 1.1.\nEarth\nsatellite TESS\nradius of orbit\nradius of Earth\n6.4×106m\nThe radius of the Earth is 6.4 × 106 m and the mass of the Earth, considered to be a point\nmass at its centre, is 6.0 × 1024 kg.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        30.0,
+        416.8,
+        570.0,
+        752.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 270.4,
+        "height_pt": 335.2
+       }
+      }
+     ],
+     "text": "It takes TESS 13.7 days to orbit the Earth.\nShow that the radius of orbit of TESS is 2.4 × 108 m.\n[3]",
+     "marks": 3,
+     "path": "1(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(i)",
+       "text": "gravitational force provides centripetal force\nmv / r = GMm / r and v = 2πr / T OR mrω = GMm / r and ω = 2π / T\n2\n2\n2\n2\nOR r = GMT / 4π\n3\n2\n2\nr = 6.67 × 10\n× 6.0 × 10\n× (13.7 × 24 × 3600) / 4 π\n3\n-11\n24\n2\n2\nso r = 2.4 × 10 m\n8",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          49.191001892089844,
+          125.4,
+          792.7100219726562,
+          225.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "It takes TESS 13.7 days to orbit the Earth. Show that the radius of orbit of TESS is 2.4 × 10<sup>8</sup> m.",
+       "text": "It takes TESS 13.7 days to orbit the Earth. Show that the radius of orbit of TESS is 2.4 × 108 m."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 270.4
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        57.0,
+        570.0,
+        262.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "change in gravitational potential energy =  …… J [3]",
+        "working_gap_pt": 154.0,
+        "height_pt": 205.0
+       }
+      }
+     ],
+     "text": "Calculate the change in gravitational potential energy between TESS in orbit and TESS\non a launch pad on the surface of the Earth.\nchange in gravitational potential energy =  ...................................................... J [3]",
+     "marks": 3,
+     "path": "1(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(ii)",
+       "text": "(EP = –) GMm / r\nwork done = GMm / r1 – GMm / r2\n= 6.67 × 10\n–11\n× 360 × 6.0 × 10\n24\n(1/6.4 × 10 – 1 / 2.4 × 10 )\n6\n8\n10\n= 2.2 × 10 J",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          49.191001892089844,
+          227.4,
+          792.7100219726562,
+          312.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the change in gravitational potential energy between TESS in orbit and TESS on a launch pad on the surface of the Earth.",
+       "text": "Calculate the change in gravitational potential energy between TESS in orbit and TESS on a launch pad on the surface of the Earth."
+      },
+      {
+       "type": "text",
+       "html": "change in gravitational potential energy = …… J",
+       "text": "change in gravitational potential energy = …… J"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        265.0,
+        570.0,
+        509.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "ratio =  …… [2]",
+        "working_gap_pt": 142.0,
+        "height_pt": 244.0
+       }
+      }
+     ],
+     "text": "Use the information in (b)(i) to calculate the ratio:\ngravitational field strength on surface of Earth\n.\ngravitational field strength at location of TESS in orbit\nratio =  ......................................................... [2]\n[Total: 10]",
+     "marks": 2,
+     "path": "1(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(iii)",
+       "text": "g = GM / r\n2\nratio = rTESS / rearth\n2\n2\n= (2.4 × 10 / 6.4 × 10 )\n8\n6 2\n= 1400",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          49.191001892089844,
+          315.0,
+          792.7100219726562,
+          413.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Use the information in <b>(b)(i)</b> to calculate the ratio:",
+       "text": "Use the information in (b)(i) to calculate the ratio:"
+      },
+      {
+       "type": "text",
+       "html": "gravitational field strength on surface of Earth",
+       "text": "gravitational field strength on surface of Earth"
+      },
+      {
+       "type": "text",
+       "html": ".",
+       "text": "."
+      },
+      {
+       "type": "text",
+       "html": "gravitational field strength at location of TESS in orbit",
+       "text": "gravitational field strength at location of TESS in orbit"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "ratio ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "1(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "TESS is a satellite of mass 360 kg in a circular orbit about the Earth as shown in Fig. 1.1.",
+     "text": "TESS is a satellite of mass 360 kg in a circular orbit about the Earth as shown in Fig. 1.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2020FM_42_q01b_fig1-1",
+     "caption": "Fig. 1.1 (not to scale)"
+    },
+    {
+     "type": "text",
+     "html": "The radius of the Earth is 6.4 × 10<sup>6</sup> m and the mass of the Earth, considered to be a point mass at its centre, is 6.0 × 10<sup>24</sup> kg.",
+     "text": "The radius of the Earth is 6.4 × 106 m and the mass of the Earth, considered to be a point mass at its centre, is 6.0 × 1024 kg."
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2020,
+ "session": "FM",
+ "season": "February-March",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

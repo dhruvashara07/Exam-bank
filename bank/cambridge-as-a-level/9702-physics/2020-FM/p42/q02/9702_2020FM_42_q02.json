@@ -1,0 +1,321 @@
+{
+ "id": "9702_2020FM_42_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 6,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    119.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 11.0,
+    "height_pt": 62.0
+   }
+  }
+ ],
+ "text": "A large container of volume 85 m3 is filled with 110 kg of an ideal gas. The pressure of the gas is\n2\n1.0 × 105 Pa at temperature T.\nThe mass of 1.0 mol of the gas is 32 g.",
+ "marks": 10,
+ "figures": [],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      122.0,
+      570.0,
+      314.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 153.4,
+      "height_pt": 192.0
+     }
+    }
+   ],
+   "text": "Show that the temperature T of the gas is approximately 300 K.\n[3]",
+   "marks": 3,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "n = 110 / 0.032 or 110000 / 32 or 3440\npV = nRT\nT = (1.0 × 10 × 85) / (8.31 × (110 / 0.032)) = 300 K\n5",
+     "codes": [
+      "C1",
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        49.191001892089844,
+        76.5,
+        792.7100219726562,
+        148.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Show that the temperature <i>T</i> of the gas is approximately 300 K.",
+     "text": "Show that the temperature T of the gas is approximately 300 K."
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 153.4
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      317.0,
+      570.0,
+      522.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "energy =  …… J [2]",
+      "working_gap_pt": 128.0,
+      "height_pt": 205.0
+     }
+    }
+   ],
+   "text": "The temperature of the gas is increased to 350 K at constant volume. The specific heat\ncapacity of the gas for this change is 0.66 J kg−1 K−1.\nCalculate the energy supplied to the gas by heating.\nenergy =  ...................................................... J [2]",
+   "marks": 2,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "E = mcΔθ\n= 110 × 0.66 × 50\n= 3600 J",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        49.191001892089844,
+        150.8,
+        792.7100219726562,
+        224.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The temperature of the gas is increased to 350 K at constant volume. The specific heat capacity of the gas for this change is 0.66 J kg<sup>−1</sup> K<sup>−1</sup>. Calculate the energy supplied to the gas by heating.",
+     "text": "The temperature of the gas is increased to 350 K at constant volume. The specific heat capacity of the gas for this change is 0.66 J kg−1 K−1. Calculate the energy supplied to the gas by heating."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "energy =",
+     "unit": "J"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      525.0,
+      570.0,
+      730.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 7,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 205.0
+     }
+    }
+   ],
+   "text": "Explain how movement of the gas molecules causes pressure in the container.\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [3]",
+   "marks": 3,
+   "path": "2(c)",
+   "mark_scheme": [
+    {
+     "label": "2(c)",
+     "text": "Any 3 from:\n•\nmolecule collides with wall\n•\nmomentum of molecule changes during collision (with wall)\n•\nforce on molecule so force on wall\n•\nmany forces act over surface area of container exerting a pressure",
+     "codes": [
+      "B3"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        49.191001892089844,
+        226.6,
+        792.7100219726562,
+        302.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Explain how movement of the gas molecules causes pressure in the container.",
+     "text": "Explain how movement of the gas molecules causes pressure in the container."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 7
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 7,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      437.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "ratio =  …… [2]",
+      "working_gap_pt": 252.0,
+      "height_pt": 380.0
+     }
+    }
+   ],
+   "text": "The temperature of a gas depends on the root-mean-square (r.m.s.) speed of its molecules.\nCalculate the ratio:\nr.m.s. speed of gas molecules at 350 K\n.\nr.m.s. speed of gas molecules at 300 K\nratio =  ......................................................... [2]\n[Total: 10]",
+   "marks": 2,
+   "path": "2(d)",
+   "mark_scheme": [
+    {
+     "label": "2(d)",
+     "text": "KE ∝ T\nv ∝ √T\nratio = √(350 / 300)\n= 1.1",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        49.191001892089844,
+        304.6,
+        792.7100219726562,
+        403.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The temperature of a gas depends on the root-mean-square (r.m.s.) speed of its molecules. Calculate the ratio:",
+     "text": "The temperature of a gas depends on the root-mean-square (r.m.s.) speed of its molecules. Calculate the ratio:"
+    },
+    {
+     "type": "text",
+     "html": "r.m.s. speed of gas molecules at 350 K",
+     "text": "r.m.s. speed of gas molecules at 350 K"
+    },
+    {
+     "type": "text",
+     "html": ".",
+     "text": "."
+    },
+    {
+     "type": "text",
+     "html": "r.m.s. speed of gas molecules at 300 K",
+     "text": "r.m.s. speed of gas molecules at 300 K"
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "ratio ="
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2020,
+ "session": "FM",
+ "season": "February-March",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A large container of volume 85 m<sup>3</sup> is filled with 110 kg of an ideal gas. The pressure of the gas is 1.0 × 10<sup>5</sup> Pa at temperature <i>T</i>. The mass of 1.0 mol of the gas is 32 g.",
+   "text": "A large container of volume 85 m3 is filled with 110 kg of an ideal gas. The pressure of the gas is 1.0 × 105 Pa at temperature T. The mass of 1.0 mol of the gas is 32 g."
+  }
+ ]
+}
