@@ -35,19 +35,6 @@
    "caption": null,
    "part": "",
    "alt": ""
-  },
-  {
-   "page": 10,
-   "bbox": [
-    67.9,
-    278.1,
-    437.0,
-    356.8
-   ],
-   "id": "9702_2018ON_11_q15_figB",
-   "caption": null,
-   "part": "",
-   "alt": ""
   }
  ],
  "review": {
@@ -58,19 +45,23 @@
  "options": [
   {
    "label": "A",
-   "text": ""
+   "text": "mg/pA",
+   "tex": "\\frac{mg}{pA}"
   },
   {
    "label": "B",
-   "text": ""
+   "text": "mg/(mg+ pA)",
+   "tex": "\\frac{mg}{mg+ pA}"
   },
   {
    "label": "C",
-   "text": ""
+   "text": "pA/mg",
+   "tex": "\\frac{pA}{mg}"
   },
   {
    "label": "D",
-   "text": ""
+   "text": "(mg- pA)/mg",
+   "tex": "\\frac{mg- pA}{mg}"
   }
  ],
  "has_diagram": true,
@@ -114,9 +105,34 @@
    "text": "The gas is heated and expands so that the mass is raised through a height h. Atmospheric pressure is p."
   },
   {
-   "type": "figure",
-   "id": "9702_2018ON_11_q15_figB",
-   "caption": null
+   "type": "text",
+   "html": "\\(\\text{What is the ratio}\\ \\frac{\\text{gain}\\ \\text{in gravitatio}\\ \\text{nal}\\ \\text{potential energy of the mass}}{\\text{work done by the gas}}\\ ?\\)",
+   "text": "What is the ratio (gain in gravitatio nal potential energy of the mass)/(work done by the gas) ?"
+  },
+  {
+   "type": "options",
+   "options": [
+    {
+     "label": "A",
+     "html": "\\(\\frac{mg}{pA}\\)",
+     "text": "mg/pA"
+    },
+    {
+     "label": "B",
+     "html": "\\(\\frac{mg}{mg+ pA}\\)",
+     "text": "mg/(mg+ pA)"
+    },
+    {
+     "label": "C",
+     "html": "\\(\\frac{pA}{mg}\\)",
+     "text": "pA/mg"
+    },
+    {
+     "label": "D",
+     "html": "\\(\\frac{mg- pA}{mg}\\)",
+     "text": "(mg- pA)/mg"
+    }
+   ]
   }
  ]
 }
