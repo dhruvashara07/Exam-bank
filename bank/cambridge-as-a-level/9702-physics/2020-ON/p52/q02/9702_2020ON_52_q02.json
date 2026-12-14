@@ -1,0 +1,750 @@
+{
+ "id": "9702_2020ON_52_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    498.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 132.1,
+    "height_pt": 441.0
+   }
+  }
+ ],
+ "text": "2\nA student investigates the behaviour of a liquid inside a narrow tube, as shown in Fig. 2.1.\nd\nh\nliquid\nWhen the tube is placed in the liquid, the liquid rises in the tube. The student measures the internal\ndiameter d of the tube and the maximum height h that the liquid rises in the tube.\nThe experiment is repeated for tubes of different diameter.\nIt is suggested that h and d are related by the equation\nh = 4σ\ndρg\nwhere ρ is the density of the liquid, g is the acceleration of free fall and σ is a constant.",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 2.1  (not to scale)",
+   "page": 5,
+   "bbox": [
+    209.5,
+    90.0,
+    385.5,
+    353.0
+   ],
+   "id": "9702_2020ON_52_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Table 2.1",
+   "page": 6,
+   "bbox": [
+    92.5,
+    87.5,
+    493.0,
+    390.8
+   ],
+   "id": "9702_2020ON_52_q02b_table2-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2020ON_52_q02ciii_grid1",
+   "caption": null,
+   "page": 7,
+   "bbox": [
+    65.4,
+    64.8,
+    530.9,
+    749.8
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      501.0,
+      570.0,
+      667.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "gradient =  …… [1]",
+      "working_gap_pt": 102.0,
+      "height_pt": 166.0
+     }
+    }
+   ],
+   "text": "A graph is plotted of h on the y-axis against 1\nd on the x-axis.\nDetermine an expression for the gradient.\ngradient =  ......................................................... [1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "4σ\ngradient =\nρg",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        114.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A graph is plotted of <i>h</i> on the <i>y</i>-axis against \\(\\frac{1}{d}\\) on the <i>x</i>-axis. Determine an expression for the gradient.",
+     "text": "A graph is plotted of h on the y-axis against 1/d on the x-axis. Determine an expression for the gradient."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "gradient ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      390.8
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 25.4,
+      "height_pt": 333.8
+     }
+    }
+   ],
+   "text": "Values of d and h are given in Table 2.1.\n1\nh/mm\nd / mm\nd/mm–1\n1.1 ± 0.1\n18.3\n1.3 ± 0.1\n15.1\n1.5 ± 0.1\n13.1\n1.7 ± 0.1\n11.6\n2.0 ± 0.1\n9.9\n2.3 ± 0.1\n8.6\nCalculate and record values of 1\nd  /mm–1 in Table 2.1.\nInclude the absolute uncertainties in 1\nd .\n[2]",
+   "marks": 2,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "(1 / d) / mm\n–1\n0.91 or 0.909\n0.77 or 0.769\n0.67 or 0.667\n0.59 or 0.588\n0.50 or 0.500\n0.43 or 0.435\n1\nAbsolute uncertainties in\nfrom ± (0.08 or 0.09) to ± (0.01 or 0.02).\nd",
+     "codes": [
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        119.1,
+        784.0,
+        340.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Values of <i>d</i> and <i>h</i> are given in Table 2.1.",
+     "text": "Values of d and h are given in Table 2.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2020ON_52_q02b_table2-1",
+     "caption": "Table 2.1"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        390.8,
+        570.0,
+        442.8
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": -1.4,
+        "height_pt": 52.0
+       }
+      }
+     ],
+     "text": "Plot a graph of h / mm against 1\nd  /mm–1.\nInclude error bars for 1\nd .\n[2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "Six points plotted correctly.\nMust be accurate to nearest half a small square. Diameter of points must be less than half a small square.\n1\nError bars in\nplotted correctly.\nd\nAll error bars must be plotted. Total length of bar must be accurate to less than half a small square and symmetrical.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          342.9,
+          784.0,
+          430.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of <i>h</i> / mm against \\(\\frac{1}{d}\\) / mm<sup>–1</sup>.",
+       "text": "Plot a graph of h / mm against 1/d / mm–1."
+      },
+      {
+       "type": "text",
+       "html": "Include error bars for \\(\\frac{1}{d}\\) .",
+       "text": "Include error bars for 1/d ."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        442.8,
+        570.0,
+        479.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 36.2
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both\nlines should be clearly labelled.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "Line of best fit drawn.\nPoints must be balanced. Do not accept line from top to bottom point.\nLine must pass between (0.52, 10.5) and (0.55, 10.5) and between (0.84, 17.0) and (0.87, 17.0).\nWorst acceptable line drawn (steepest or shallowest possible line that passes through all the error bars).\nAll error bars must be plotted.",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          432.9,
+          784.0,
+          517.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled.",
+       "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        481.8,
+        570.0,
+        700.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient =  …… [2]",
+        "working_gap_pt": 167.0,
+        "height_pt": 218.2
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        66.0,
+        570.0,
+        749.0
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 42.1,
+        "height_pt": 683.0
+       }
+      }
+     ],
+     "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your\nanswer.\ngradient =  ......................................................... [2]\n19\n18\n17\nh/mm\n16\n15\n14\n13\n12\n11\n10\n9\n8\n0.5\n0.6\n0.7\n0.8\n0.9\n1.0\n1.1\n0.4\n1\n/mm–1\nd",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iii)",
+       "text": "Gradient determined with clear substitution of data points into Δy / Δx.\nDistance between data points must be at least half the length of the drawn line.\nGradient of worst acceptable line determined.\nuncertainty = (gradient of line of best fit – gradient of worst acceptable line)\nor\nuncertainty = ½ (steepest worst line gradient – shallowest worst line gradient)",
+       "codes": [
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          76.5,
+          784.0,
+          187.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "figure",
+       "id": "9702_2020ON_52_q02ciii_grid1",
+       "caption": null
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 42.1
+      }
+     ]
+    }
+   ],
+   "path": "2(c)"
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      197.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 5.4,
+      "height_pt": 140.0
+     }
+    }
+   ],
+   "text": "The student determines the density of the liquid by weighing the empty beaker, adding a\nmeasured volume of the liquid and then reweighing the beaker.\nThe student then uses the relationship\ndensity = mass\nvolume .\nThe student’s results are:\nmass of empty beaker = (422 ± 1) g\nmass of beaker and liquid = (606 ± 1) g\nvolume of liquid = (146 ± 2) cm3.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        200.0,
+        570.0,
+        293.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "ρ =  …… kg m–3 [1]",
+        "working_gap_pt": 53.1,
+        "height_pt": 93.0
+       }
+      }
+     ],
+     "text": "Determine the density ρ of the liquid.\nρ =  .............................................. kg m–3 [1]",
+     "marks": 1,
+     "path": "2(d)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(d)(i)",
+       "text": "\n0.606 −0.422\n0.184\n\n=1260kg m\n–3\nρ =\n=\n\n−6 \n−6\n\n146×10\n146×10\n\nand given to three or four significant figures.",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          189.5,
+          784.0,
+          256.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the density ρ of the liquid.",
+       "text": "Determine the density ρ of the liquid."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "ρ =",
+       "unit": "kg m–3"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        295.7,
+        570.0,
+        417.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "percentage uncertainty =  ……% [1]",
+        "working_gap_pt": 82.5,
+        "height_pt": 121.3
+       }
+      }
+     ],
+     "text": "Determine the percentage uncertainty in ρ.\npercentage uncertainty =  ......................................................% [1]",
+     "marks": 1,
+     "path": "2(d)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(d)(ii)",
+       "text": "% uncertainty in ρ = % uncertainty in m + % uncertainty in V\n  2\n\n2 \n×100=1.087+1.37 =2.5%\n \n=\n+\n\n\n \n184\n146\n\n\nor\nusing max ρ = 186 / 144 = 1292 and/or min ρ = 182 / 146 = 1230",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          58.0,
+          258.9,
+          784.0,
+          367.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the percentage uncertainty in ρ.",
+       "text": "Determine the percentage uncertainty in ρ."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "percentage uncertainty =",
+       "unit": "%"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "2(d)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The student determines the density of the liquid by weighing the empty beaker, adding a measured volume of the liquid and then reweighing the beaker. The student then uses the relationship",
+     "text": "The student determines the density of the liquid by weighing the empty beaker, adding a measured volume of the liquid and then reweighing the beaker. The student then uses the relationship"
+    },
+    {
+     "type": "text",
+     "html": "density = \\(\\frac{\\text{mass}}{\\text{volume}}\\) .",
+     "text": "density = mass/volume ."
+    },
+    {
+     "type": "text",
+     "html": "The student’s results are: mass of empty beaker = (422 ± 1) g mass of beaker and liquid = (606 ± 1) g volume of liquid = (146 ± 2) cm<sup>3</sup>.",
+     "text": "The student’s results are: mass of empty beaker = (422 ± 1) g mass of beaker and liquid = (606 ± 1) g volume of liquid = (146 ± 2) cm3."
+    }
+   ]
+  },
+  {
+   "label": "e",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      419.8,
+      570.0,
+      631.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "σ =  …… [3]",
+      "working_gap_pt": 139.7,
+      "height_pt": 211.7
+     }
+    }
+   ],
+   "text": "Using your answers to (a), (c)(iii) and (d), determine the value of σ. Include an appropriate\nunit and the absolute uncertainty in your answer.\nData: g = 9.81 m s–2\nσ =  ......................................................... [3]",
+   "marks": 3,
+   "path": "2(e)",
+   "mark_scheme": [
+    {
+     "label": "2(e)",
+     "text": "σ determined using gradient with correct substitution shown.\nρg×gradient\n(d)(i)×9.81×(c)(iii)\n=\nσ=\n4\n4\nσ determined using gradient and correct SI unit given (N m\n–1\nor kg s ).\n–2\nAbsolute uncertainty in σ determined with correct substitution shown.\n(d)(ii)\nΔgradient\nuncertainty =\n×σ\n\n+\n\n100\ngradient\n\n\nor\n 2\nΔgradient\n2\n×σ\nuncertainty =\n\n+\n+\n\n184\n146\ngradient\n\n\nor\nusing maxσ=\nmax (d)(i)×9.81 ×max(c)(iii)\n4\nor\nusing minσ=\nmin (d)(i)×9.81 ×min (c)(iii)\n4",
+     "codes": [
+      "1",
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        353.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Using your answers to <b>(a)</b>, <b>(c)(iii)</b> and <b>(d)</b>, determine the value of σ. Include an appropriate unit and the absolute uncertainty in your answer. Data: <i>g</i> = 9.81 m s<sup>–2</sup>",
+     "text": "Using your answers to (a), (c)(iii) and (d), determine the value of σ. Include an appropriate unit and the absolute uncertainty in your answer. Data: g = 9.81 m s–2"
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "σ ="
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "f",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      634.5,
+      570.0,
+      755.8
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "d =  …… [1]",
+      "working_gap_pt": 54.7,
+      "height_pt": 121.3
+     }
+    }
+   ],
+   "text": "The experiment is repeated with a different tube. The height h is measured to be 22.0 mm.\nDetermine the diameter d of this tube.\nd =  ......................................................... [1]\n[Total: 15]",
+   "marks": 1,
+   "path": "2(f)",
+   "mark_scheme": [
+    {
+     "label": "2(f)",
+     "text": "d determined to a minimum of two significant figures.\ngradient\nd =\nh\nor\n4×(e)(i)\nd =\nh×(d)(i)×9.81",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        355.8,
+        784.0,
+        453.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The experiment is repeated with a different tube. The height <i>h</i> is measured to be 22.0 mm. Determine the diameter <i>d</i> of this tube.",
+     "text": "The experiment is repeated with a different tube. The height h is measured to be 22.0 mm. Determine the diameter d of this tube."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "d ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  }
+ ],
+ "total_marks": 15,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2020,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 5,
+ "variant": 2,
+ "paper_code": "9702/52",
+ "paper_type": "planning_analysis_evaluation",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student investigates the behaviour of a liquid inside a narrow tube, as shown in Fig. 2.1.",
+   "text": "A student investigates the behaviour of a liquid inside a narrow tube, as shown in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2020ON_52_q02_fig2-1",
+   "caption": "Fig. 2.1  (not to scale)"
+  },
+  {
+   "type": "text",
+   "html": "When the tube is placed in the liquid, the liquid rises in the tube. The student measures the internal diameter <i>d</i> of the tube and the maximum height <i>h</i> that the liquid rises in the tube. The experiment is repeated for tubes of different diameter. It is suggested that <i>h</i> and <i>d</i> are related by the equation",
+   "text": "When the tube is placed in the liquid, the liquid rises in the tube. The student measures the internal diameter d of the tube and the maximum height h that the liquid rises in the tube. The experiment is repeated for tubes of different diameter. It is suggested that h and d are related by the equation"
+  },
+  {
+   "type": "text",
+   "html": "<i>h</i> = \\(\\frac{4σ}{dρg}\\)",
+   "text": "h = 4σ/dρg"
+  },
+  {
+   "type": "text",
+   "html": "where ρ is the density of the liquid, <i>g</i> is the acceleration of free fall and σ is a constant.",
+   "text": "where ρ is the density of the liquid, g is the acceleration of free fall and σ is a constant."
+  }
+ ]
+}

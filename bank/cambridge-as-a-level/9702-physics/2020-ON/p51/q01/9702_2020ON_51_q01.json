@@ -1,0 +1,193 @@
+{
+ "id": "9702_2020ON_51_q01",
+ "number": 1,
+ "segments": [
+  {
+   "page": 2,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    619.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 71.2,
+    "height_pt": 562.0
+   }
+  },
+  {
+   "page": 3,
+   "bbox": [
+    30.0,
+    60.5,
+    570.0,
+    779.5
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "lines",
+    "dotted_lines": 14,
+    "answer_line": null,
+    "working_gap_pt": 348.4,
+    "height_pt": 719.0
+   }
+  },
+  {
+   "page": 4,
+   "bbox": [
+    30.0,
+    80.5,
+    570.0,
+    769.0
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "lines",
+    "dotted_lines": 27,
+    "answer_line": null,
+    "working_gap_pt": 11.0,
+    "height_pt": 688.5
+   }
+  }
+ ],
+ "text": "1\nA student investigates a spring of width w made from a metal wire, as shown in Fig. 1.1.\nw\nmetal wire\nThe student constructs several springs, each made from a metal wire of different cross-sectional\narea A. The student investigates how the extension x of each spring varies with A when a load of\nmass m is applied.\nIt is suggested that the relationship between x and A is\nx = mgw3N An\nγρ\nwhere g is the acceleration of free fall, ρ is the density of the metal, N is the number of turns of\nwire in the spring and γ and n are constants.\nDesign a laboratory experiment to test the relationship between x and A.\nExplain how your results could be used to determine values for γ and n.\nYou should draw a diagram, on page 3, showing the arrangement of your equipment. In your\naccount you should pay particular attention to:\n●\nthe procedure to be followed\n●\nthe measurements to be taken\n●\nthe control of variables\n●\nthe analysis of the data\n●\nany safety precautions to be taken.\nDiagram\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n.......................................................................................................................................................... [15]",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 1.1",
+   "page": 2,
+   "bbox": [
+    259.0,
+    94.5,
+    426.5,
+    272.5
+   ],
+   "id": "9702_2020ON_51_q01_fig1-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "type": "structured",
+ "mark_scheme": [
+  {
+   "label": "1",
+   "text": "Defining the problem\nA is the independent variable and x is the dependent variable or vary A and measure x\nkeep m constant\nMethods of data collection\nlabelled diagram of workable experiment including:\n•\nspring fixed at one end (to a support)\n•\nload attached to the other end\n•\nlabelled load/mass\nclamped labelled ruler perpendicular by eye and ruler positioned close to the spring\nmethod to determine x:\nrecord initial position, record final position and subtraction\nor\nrecord length of stretched spring, original length of spring and subtraction\nuse of a micrometer/calipers to determine diameter d of wire\nMethod of Analysis\nplots a graph of lg x against lgA or equivalent\nn = gradient and relationship valid if a straight line\n3\nmgw N\nγ=\ny-intercept\nρ×10",
+   "codes": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      58.0,
+      76.5,
+      784.0,
+      467.2
+     ]
+    }
+   ]
+  },
+  {
+   "label": "1",
+   "text": "Additional detail including safety considerations\nD1\nuse safety goggles/safety screen to prevent injury to eyes from (moving) spring/load\nor\nuse cushion/sand box in case load falls\nD2\nkeep constant all of:\n• w\n• N\n• ρ (or use same material for wire)\nD3\nmeasure mass of load/m with a balance\nor\nuse newton meter to measure weight of load\nD4\nuse ruler/calipers to measure the width of the spring/w\nD5\nuse the equation ρ = mass of metal / volume to calculate ρ\nD6\nmethod to measure w, e.g. w measured to the outside and subtract d\nor\nmethod to measure ρ, e.g. mass (balance) and volume (measuring cylinder)\nD7\nrepeat measurement of x (for the same A) and average\nD8\nrepeat measurements of either d or w made in different places/directions and average\nuse of A = πd / 4 to determine A of wire\nD9\n2\nD10\nuse of set square to check that clamped ruler is vertical to bench\nor\nuse of set square/pin as a fiducial mark to read positions (on the ruler)",
+   "codes": [
+    "6"
+   ],
+   "segments": [
+    {
+     "page": 7,
+     "bbox": [
+      58.0,
+      76.5,
+      784.0,
+      487.2
+     ]
+    }
+   ]
+  }
+ ],
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2020,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 5,
+ "variant": 1,
+ "paper_code": "9702/51",
+ "paper_type": "planning_analysis_evaluation",
+ "total_marks": 15,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student investigates a spring of width <i>w</i> made from a metal wire, as shown in Fig. 1.1.",
+   "text": "A student investigates a spring of width w made from a metal wire, as shown in Fig. 1.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2020ON_51_q01_fig1-1",
+   "caption": "Fig. 1.1"
+  },
+  {
+   "type": "text",
+   "html": "The student constructs several springs, each made from a metal wire of different cross-sectional area <i>A</i>. The student investigates how the extension <i>x</i> of each spring varies with <i>A </i>when a load of mass <i>m </i>is applied. It is suggested that the relationship between <i>x</i> and <i>A</i> is",
+   "text": "The student constructs several springs, each made from a metal wire of different cross-sectional area A. The student investigates how the extension x of each spring varies with A when a load of mass m is applied. It is suggested that the relationship between x and A is"
+  },
+  {
+   "type": "text",
+   "html": "<i>x</i> = \\(\\frac{mgw^{3}N A^{n}}{γρ}\\)",
+   "text": "x = (mgw^3N A^n)/γρ"
+  },
+  {
+   "type": "text",
+   "html": "where <i>g</i> is the acceleration of free fall, ρ is the density of the metal, <i>N</i> is the number of turns of wire in the spring and γ and <i>n</i> are constants. Design a laboratory experiment to test the relationship between <i>x</i> and <i>A</i>. Explain how your results could be used to determine values for γ and <i>n</i>. You should draw a diagram, on page 3, showing the arrangement of your equipment. In your account you should pay particular attention to: ● the procedure to be followed ● the measurements to be taken ● the control of variables ● the analysis of the data ● any safety precautions to be taken.",
+   "text": "where g is the acceleration of free fall, ρ is the density of the metal, N is the number of turns of wire in the spring and γ and n are constants. Design a laboratory experiment to test the relationship between x and A. Explain how your results could be used to determine values for γ and n. You should draw a diagram, on page 3, showing the arrangement of your equipment. In your account you should pay particular attention to: ● the procedure to be followed ● the measurements to be taken ● the control of variables ● the analysis of the data ● any safety precautions to be taken."
+  },
+  {
+   "type": "answer",
+   "kind": "space",
+   "height_pt": 71.2
+  },
+  {
+   "type": "text",
+   "html": "<b>Diagram</b>",
+   "text": "Diagram"
+  },
+  {
+   "type": "answer",
+   "kind": "lines",
+   "lines": 14
+  },
+  {
+   "type": "answer",
+   "kind": "lines",
+   "lines": 27
+  },
+  {
+   "type": "marks",
+   "value": 15
+  }
+ ]
+}

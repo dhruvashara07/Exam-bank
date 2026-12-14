@@ -1,0 +1,296 @@
+{
+ "id": "9702_2020ON_43_q07",
+ "number": 7,
+ "segments": [
+  {
+   "page": 15,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    408.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 72.0,
+    "height_pt": 351.0
+   }
+  }
+ ],
+ "text": "7\nAn ideal operational amplifier (op-amp) is to be used in a comparator circuit.\nPart of the comparator circuit is shown in Fig. 7.1.\n+5.0V\n–\n+\n–5.0V\nVOUT\nThree resistors, each of resistance 1000 Ω, and a negative temperature coefficient thermistor are\navailable to complete the circuit.\nThe circuit is to be designed so that, at low temperatures, the output VOUT is –5.0 V and at higher\ntemperatures, the output VOUT is to be +5.0 V.",
+ "marks": 6,
+ "figures": [
+  {
+   "caption": "Fig. 7.1",
+   "page": 15,
+   "bbox": [
+    122.0,
+    112.0,
+    472.0,
+    326.5
+   ],
+   "id": "9702_2020ON_43_q07_fig7-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 15,
+     "bbox": [
+      30.0,
+      409.4,
+      570.0,
+      432.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 23.1
+     }
+    }
+   ],
+   "text": "On Fig. 7.1, draw the input circuit to the inverting and non-inverting inputs of the op-amp. [4]",
+   "marks": 4,
+   "path": "7(a)",
+   "mark_scheme": [
+    {
+     "label": "7(a)",
+     "text": "two resistors connected in series between earth and positive of battery and no extra connections\none resistor and thermistor connected in series between earth and positive of battery and no extra connections\nmidpoints of the two potential dividers connected, one each, to the op-amp input terminals\nthermistor in correct place in potential divider circuit\n(either the upper part of the potential divider leading to V or the lower part of the potential divider leading to V )\n+\n–",
+     "codes": [
+      "B1",
+      "B1",
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        58.0,
+        355.3,
+        784.0,
+        463.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "On Fig. 7.1, draw the input circuit to the inverting and non-inverting inputs of the op-amp.",
+     "text": "On Fig. 7.1, draw the input circuit to the inverting and non-inverting inputs of the op-amp."
+    },
+    {
+     "type": "marks",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 15,
+     "bbox": [
+      30.0,
+      435.5,
+      570.0,
+      458.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 23.0
+     }
+    }
+   ],
+   "text": "State a suitable value for the thermistor resistance when the thermistor is at:",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        461.5,
+        570.0,
+        510.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 8.0,
+        "height_pt": 49.0
+       }
+      }
+     ],
+     "text": "low temperature where VOUT is –5.0 V\n..................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "7(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(i)",
+       "text": "value greater than 1000 Ω",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          465.8,
+          784.0,
+          488.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "low temperature where <i>V</i><sub>OUT</sub> is –5.0 V",
+       "text": "low temperature where VOUT is –5.0 V"
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        513.5,
+        570.0,
+        588.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 11.0,
+        "height_pt": 75.0
+       }
+      }
+     ],
+     "text": "a higher temperature where VOUT is +5.0 V.\n..................................................................................................................................... [1]\n[Total: 6]",
+     "marks": 1,
+     "path": "7(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(ii)",
+       "text": "non-zero value less than 1000 Ω",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 13,
+         "bbox": [
+          58.0,
+          491.0,
+          784.0,
+          514.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "a higher temperature where <i>V</i><sub>OUT</sub> is +5.0 V.",
+       "text": "a higher temperature where VOUT is +5.0 V."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "7(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "State a suitable value for the thermistor resistance when the thermistor is at:",
+     "text": "State a suitable value for the thermistor resistance when the thermistor is at:"
+    }
+   ]
+  }
+ ],
+ "total_marks": 6,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2020,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 3,
+ "paper_code": "9702/43",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "An ideal operational amplifier (op-amp) is to be used in a comparator circuit. Part of the comparator circuit is shown in Fig. 7.1.",
+   "text": "An ideal operational amplifier (op-amp) is to be used in a comparator circuit. Part of the comparator circuit is shown in Fig. 7.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2020ON_43_q07_fig7-1",
+   "caption": "Fig. 7.1"
+  },
+  {
+   "type": "text",
+   "html": "Three resistors, each of resistance 1000 Ω, and a negative temperature coefficient thermistor are available to complete the circuit. The circuit is to be designed so that, at low temperatures, the output <i>V</i><sub>OUT</sub> is –5.0 V and at higher temperatures, the output <i>V</i><sub>OUT</sub> is to be +5.0 V.",
+   "text": "Three resistors, each of resistance 1000 Ω, and a negative temperature coefficient thermistor are available to complete the circuit. The circuit is to be designed so that, at low temperatures, the output VOUT is –5.0 V and at higher temperatures, the output VOUT is to be +5.0 V."
+  }
+ ]
+}

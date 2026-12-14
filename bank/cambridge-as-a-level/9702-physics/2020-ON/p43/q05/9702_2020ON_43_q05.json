@@ -1,0 +1,382 @@
+{
+ "id": "9702_2020ON_43_q05",
+ "number": 5,
+ "segments": [],
+ "text": "",
+ "marks": 9,
+ "figures": [
+  {
+   "caption": "Fig. 5.1",
+   "page": 12,
+   "bbox": [
+    144.5,
+    205.5,
+    450.0,
+    324.0
+   ],
+   "id": "9702_2020ON_43_q05b_fig5-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 5.2",
+   "page": 12,
+   "bbox": [
+    93.5,
+    412.5,
+    505.0,
+    785.0
+   ],
+   "id": "9702_2020ON_43_q05b_fig5-2",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 12,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      158.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 101.0
+     }
+    }
+   ],
+   "text": "5\n(a) Define electric potential at a point.\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [2]",
+   "marks": 2,
+   "path": "5(a)",
+   "mark_scheme": [
+    {
+     "label": "5(a)",
+     "text": "work done per unit charge\n(work done on charge) moving positive charge from infinity",
+     "codes": [
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        123.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> Define <i>electric potential</i> at a point.",
+     "text": "Define electric potential at a point."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 12,
+     "bbox": [
+      30.0,
+      161.0,
+      570.0,
+      787.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 42.1,
+      "height_pt": 626.0
+     }
+    },
+    {
+     "page": 13,
+     "bbox": [
+      30.0,
+      60.5,
+      570.0,
+      80.0
+     ],
+     "continued": true,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 0.7,
+      "height_pt": 19.5
+     }
+    }
+   ],
+   "text": "Two point charges A and B are separated by a distance of 12.0 cm in a vacuum, as illustrated\nin Fig. 5.1.\nx\ncharge A\nP\ncharge B\n12.0cm\nThe charge of A is +2.0 × 10–9 C.\nA point P lies on the line joining charges A and B. Its distance from charge A is x.\nThe variation with distance x of the electric potential V at point P is shown in Fig. 5.2.\n20\nV/102V\n10\n0\n0\n2\n4\n6\n8\n10\n12\nx/cm\n–10\n–20\n–30\n–40\nUse Fig. 5.2 to determine:",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        30.0,
+        83.0,
+        570.0,
+        261.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "charge =  …… C [3]",
+        "working_gap_pt": 139.2,
+        "height_pt": 178.0
+       }
+      }
+     ],
+     "text": "the charge of B\ncharge =  ..................................................... C [3]",
+     "marks": 3,
+     "path": "5(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(i)",
+       "text": "(2.0 × 10 ) / 4πε (4.0 × 10 ) + Q / 4πε (8.0 × 10 ) = 0\n–9\n–2\n–2\n0\n0\nQ = 4.0 × 10\nC\n–9\nQ given with negative sign",
+       "codes": [
+        "C1",
+        "A1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          125.4,
+          784.0,
+          198.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the charge of B",
+       "text": "the charge of B"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "charge =",
+       "unit": "C"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        30.0,
+        263.8,
+        570.0,
+        426.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "change =  …… V [1]",
+        "working_gap_pt": 111.4,
+        "height_pt": 162.7
+       }
+      }
+     ],
+     "text": "the change in electric potential when point P moves from the position where x = 9.0 cm to\nthe position where x = 3.0 cm.\nchange =  ...................................................... V [1]",
+     "marks": 1,
+     "path": "5(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(ii)",
+       "text": "change = 1200 V",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          58.0,
+          200.4,
+          784.0,
+          222.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the change in electric potential when point P moves from the position where <i>x</i> = 9.0 cm to the position where <i>x</i> = 3.0 cm.",
+       "text": "the change in electric potential when point P moves from the position where x = 9.0 cm to the position where x = 3.0 cm."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "change =",
+       "unit": "V"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "5(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Two point charges A and B are separated by a distance of 12.0 cm in a vacuum, as illustrated in Fig. 5.1.",
+     "text": "Two point charges A and B are separated by a distance of 12.0 cm in a vacuum, as illustrated in Fig. 5.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2020ON_43_q05b_fig5-1",
+     "caption": "Fig. 5.1"
+    },
+    {
+     "type": "text",
+     "html": "The charge of A is +2.0 × 10<sup>–9</sup> C. A point P lies on the line joining charges A and B. Its distance from charge A is <i>x</i>. The variation with distance <i>x</i> of the electric potential <i>V</i> at point P is shown in Fig. 5.2.",
+     "text": "The charge of A is +2.0 × 10–9 C. A point P lies on the line joining charges A and B. Its distance from charge A is x. The variation with distance x of the electric potential V at point P is shown in Fig. 5.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2020ON_43_q05b_fig5-2",
+     "caption": "Fig. 5.2"
+    },
+    {
+     "type": "text",
+     "html": "Use Fig. 5.2 to determine:",
+     "text": "Use Fig. 5.2 to determine:"
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 13,
+     "bbox": [
+      30.0,
+      429.2,
+      570.0,
+      711.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "v =  …… m s–1 [3]",
+      "working_gap_pt": 138.7,
+      "height_pt": 281.8
+     }
+    }
+   ],
+   "text": "An α-particle moves along the line joining point charges A and B in Fig. 5.1.\nThe α-particle moves from the position where x = 9.0 cm and just reaches the position where\nx = 3.0 cm.\nUse your answer in (b)(ii) to calculate the speed v of the α-particle at the position where\nx = 9.0 cm.\nv =  ................................................ m s–1 [3]\n[Total: 9]",
+   "marks": 3,
+   "path": "5(c)",
+   "mark_scheme": [
+    {
+     "label": "5(c)",
+     "text": "½mv = qV\n2\n½ × 4 × 1.66 × 10\n–27\n× v = 2 × 1.60 × 10\n2\n–19\n× 1200\nv = 3.4 × 10 m s\n5\n–1",
+     "codes": [
+      "C1",
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        58.0,
+        224.9,
+        784.0,
+        297.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "An α-particle moves along the line joining point charges A and B in Fig. 5.1. The α-particle moves from the position where <i>x</i> = 9.0 cm and just reaches the position where <i>x</i> = 3.0 cm. Use your answer in <b>(b)(ii)</b> to calculate the speed <i>v</i> of the α-particle at the position where <i>x</i> = 9.0 cm.",
+     "text": "An α-particle moves along the line joining point charges A and B in Fig. 5.1. The α-particle moves from the position where x = 9.0 cm and just reaches the position where x = 3.0 cm. Use your answer in (b)(ii) to calculate the speed v of the α-particle at the position where x = 9.0 cm."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "v =",
+     "unit": "m s–1"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "total_marks": 9,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2020,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 3,
+ "paper_code": "9702/43",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

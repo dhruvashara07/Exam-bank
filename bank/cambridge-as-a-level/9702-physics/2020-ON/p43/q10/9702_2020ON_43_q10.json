@@ -1,0 +1,220 @@
+{
+ "id": "9702_2020ON_43_q10",
+ "number": 10,
+ "segments": [],
+ "text": "",
+ "marks": 8,
+ "figures": [
+  {
+   "caption": "Fig. 10.1",
+   "page": 21,
+   "bbox": [
+    196.0,
+    104.5,
+    403.0,
+    299.5
+   ],
+   "id": "9702_2020ON_43_q10b_fig10-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 10.2",
+   "page": 21,
+   "bbox": [
+    254.5,
+    386.5,
+    341.0,
+    504.0
+   ],
+   "id": "9702_2020ON_43_q10b_fig10-2",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 20,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      340.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 10,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 283.0
+     }
+    }
+   ],
+   "text": "Outline briefly the principles of computed tomography (CT scanning).\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [5]",
+   "marks": 5,
+   "path": "10(a)",
+   "mark_scheme": [
+    {
+     "label": "10(a)",
+     "text": "X-rays are used\nsection (of object) is scanned\nscans/images taken at many angles/directions\nor\nimages of each section are 2-dimensional\n(images of (many)) sections are combined\n(to give) 3-dimensional image of (whole) structure",
+     "codes": [
+      "B1",
+      "B1",
+      "B1",
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        221.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Outline briefly the principles of computed tomography (CT scanning).",
+     "text": "Outline briefly the principles of computed tomography (CT scanning)."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 10
+    },
+    {
+     "type": "marks",
+     "value": 5
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 21,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      714.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 4,
+      "answer_line": "K =  ……",
+      "working_gap_pt": 37.8,
+      "height_pt": 657.0
+     }
+    }
+   ],
+   "text": "One section of a model designed to illustrate CT scanning is divided into four voxels.\nThe pixel numbers K, L, M and N of the voxels are shown in Fig. 10.1.\nD3\nD2\nD4\nK\nL\nD1\nN\nM\nThe section is viewed, in turn, from four different directions D1, D2, D3 and D4, as shown in\nFig. 10.1.\nThe detector readings for each direction are noted and these are summed to give the values\nshown in Fig. 10.2.\n42\n45\n51\n30\nThe background reading is 24.\nDetermine the pixel numbers K, L, M and N shown in Fig. 10.1.\nK =  ...............................................................\nL =  ...............................................................\nM =  ...............................................................\nN =  ...............................................................\n[3]\n[Total: 8]",
+   "marks": 3,
+   "path": "10(b)",
+   "mark_scheme": [
+    {
+     "label": "10(b)",
+     "text": "K = 6\nL = 7\nM = 2\nN = 9\n3 marks: all four correct\n2 marks: three correct and one incorrect or all correct with two numbers transposed\n1 mark: two correct and two incorrect",
+     "codes": [
+      "B3"
+     ],
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        58.0,
+        224.1,
+        784.0,
+        334.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "One section of a model designed to illustrate CT scanning is divided into four voxels. The pixel numbers K, L, M and N of the voxels are shown in Fig. 10.1.",
+     "text": "One section of a model designed to illustrate CT scanning is divided into four voxels. The pixel numbers K, L, M and N of the voxels are shown in Fig. 10.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2020ON_43_q10b_fig10-1",
+     "caption": "Fig. 10.1"
+    },
+    {
+     "type": "text",
+     "html": "The section is viewed, in turn, from four different directions D<sub>1</sub>, D<sub>2</sub>, D<sub>3</sub> and D<sub>4</sub>, as shown in Fig. 10.1. The detector readings for each direction are noted and these are summed to give the values shown in Fig. 10.2.",
+     "text": "The section is viewed, in turn, from four different directions D1, D2, D3 and D4, as shown in Fig. 10.1. The detector readings for each direction are noted and these are summed to give the values shown in Fig. 10.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2020ON_43_q10b_fig10-2",
+     "caption": "Fig. 10.2"
+    },
+    {
+     "type": "text",
+     "html": "The background reading is 24. Determine the pixel numbers K, L, M and N shown in Fig. 10.1.",
+     "text": "The background reading is 24. Determine the pixel numbers K, L, M and N shown in Fig. 10.1."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "K ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "L ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "M ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "N ="
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "total_marks": 8,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2020,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 3,
+ "paper_code": "9702/43",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

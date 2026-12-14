@@ -1,0 +1,457 @@
+{
+ "id": "9702_2020ON_22_q06",
+ "number": 6,
+ "segments": [],
+ "text": "",
+ "marks": 9,
+ "figures": [
+  {
+   "caption": "Fig. 6.1",
+   "page": 16,
+   "bbox": [
+    188.0,
+    86.5,
+    407.0,
+    259.0
+   ],
+   "id": "9702_2020ON_22_q06a_fig6-1",
+   "part": "(a)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 6.2",
+   "page": 16,
+   "bbox": [
+    199.0,
+    538.5,
+    396.0,
+    766.0
+   ],
+   "id": "9702_2020ON_22_q06b_fig6-2",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      57.3,
+      570.0,
+      495.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 119.1,
+      "height_pt": 437.7
+     }
+    }
+   ],
+   "text": "A network of three resistors of resistances R1, R2 and R3 is shown in Fig. 6.1.\n6\nV\nR1\nI1\nI\nR2\nI2\nR3\nI3\nThe individual currents in the resistors are I1, I2 and I3. The total current in the combination\nof resistors is I and the potential difference across the combination is V.\nShow that the combined resistance R of the network is given by\nR  =  1\n1\n+  1\n+  1\n.\nR1\nR2\nR3\n[2]",
+   "marks": 2,
+   "path": "6(a)",
+   "mark_scheme": [
+    {
+     "label": "6(a)",
+     "text": "I = I + I + I\n1\n2\n3\n(V / R) = (V / R ) + (V / R ) + (V / R ) or (I / V) = (I / V) + (I / V) + (I / V)\n1\n2\n3\n1\n2\n3\nand\n1 / R = 1 / R1 + 1 / R2 + 1 / R3",
+     "codes": [
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        175.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> A network of three resistors of resistances <i>R</i><sub>1</sub>, <i>R</i><sub>2</sub> and <i>R</i><sub>3</sub> is shown in Fig. 6.1.",
+     "text": "A network of three resistors of resistances R1, R2 and R3 is shown in Fig. 6.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2020ON_22_q06a_fig6-1",
+     "caption": "Fig. 6.1"
+    },
+    {
+     "type": "text",
+     "html": "The individual currents in the resistors are <i>I</i><sub>1</sub>, <i>I</i><sub>2</sub> and <i>I</i><sub>3</sub>. The total current in the combination of resistors is <i>I</i> and the potential difference across the combination is<i> V</i>. Show that the combined resistance <i>R</i> of the network is given by",
+     "text": "The individual currents in the resistors are I1, I2 and I3. The total current in the combination of resistors is I and the potential difference across the combination is V. Show that the combined resistance R of the network is given by"
+    },
+    {
+     "type": "text",
+     "html": "\\(\\frac{1}{R}\\) = 1 + \\(\\frac{1}{R}\\) + \\(\\frac{1}{R}\\). <i>R</i><sub>1</sub>",
+     "text": "1/R = 1 + 1/R + 1/R. R1"
+    },
+    {
+     "type": "text",
+     "html": "<sub>2</sub>",
+     "text": "2"
+    },
+    {
+     "type": "text",
+     "html": "<sub>3</sub>",
+     "text": "3"
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 119.1
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      497.9,
+      570.0,
+      768.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 54.3,
+      "height_pt": 270.1
+     }
+    },
+    {
+     "page": 17,
+     "bbox": [
+      30.0,
+      60.5,
+      570.0,
+      117.0
+     ],
+     "continued": true,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 56.5
+     }
+    }
+   ],
+   "text": "A battery of electromotive force (e.m.f.) 8.0 V and internal resistance r is connected to three\nresistors X, Y and Z, as shown in Fig. 6.2.\n8.0V\nr\nX\nZ\n0.49A\nY\n0.45A\n16Ω\nResistor Y has a resistance of 16 Ω. The current in resistor X is 0.49 A and the current in\nresistor Y is 0.45 A.\nCalculate:",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        122.0,
+        570.0,
+        223.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "current =  …… A [1]",
+        "working_gap_pt": 62.4,
+        "height_pt": 101.0
+       }
+      }
+     ],
+     "text": "the current in the battery\ncurrent =  ...................................................... A [1]",
+     "marks": 1,
+     "path": "6(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(i)",
+       "text": "current = 0.49 + 0.45\n= 0.94 A",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          58.0,
+          177.5,
+          784.0,
+          225.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the current in the battery",
+       "text": "the current in the battery"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "current =",
+       "unit": "A"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        226.0,
+        570.0,
+        366.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "r =  …… Ω [2]",
+        "working_gap_pt": 99.2,
+        "height_pt": 140.0
+       }
+      }
+     ],
+     "text": "the internal resistance r of the battery.\nr =  ..................................................... Ω [2]",
+     "marks": 2,
+     "path": "6(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(ii)",
+       "text": "8.0 = (0.94 × r) + (0.45 × 16)\nr = 0.85 Ω",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          58.0,
+          227.3,
+          784.0,
+          275.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the internal resistance <i>r</i> of the battery.",
+       "text": "the internal resistance r of the battery."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "r =",
+       "unit": "Ω"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "6(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A battery of electromotive force (e.m.f.) 8.0 V and internal resistance <i>r</i> is connected to three resistors X, Y and Z, as shown in Fig. 6.2.",
+     "text": "A battery of electromotive force (e.m.f.) 8.0 V and internal resistance r is connected to three resistors X, Y and Z, as shown in Fig. 6.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2020ON_22_q06b_fig6-2",
+     "caption": "Fig. 6.2"
+    },
+    {
+     "type": "text",
+     "html": "Resistor Y has a resistance of 16 Ω. The current in resistor X is 0.49 A and the current in resistor Y is 0.45 A. Calculate:",
+     "text": "Resistor Y has a resistance of 16 Ω. The current in resistor X is 0.49 A and the current in resistor Y is 0.45 A. Calculate:"
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 17,
+     "bbox": [
+      30.0,
+      369.0,
+      570.0,
+      576.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "v =  …… m s−1 [2]",
+      "working_gap_pt": 127.5,
+      "height_pt": 207.5
+     }
+    }
+   ],
+   "text": "Resistors X and Y in Fig. 6.2 are made from wires of the same material and cross-sectional\narea. The average drift speed of the free electrons in X is 2.1 × 10−4 m s−1.\nCalculate the average drift speed v of the free electrons in Y.\nv =  ................................................ m s−1 [2]",
+   "marks": 2,
+   "path": "6(c)",
+   "mark_scheme": [
+    {
+     "label": "6(c)",
+     "text": "I = Anvq\nv = (0.45 / 0.49) × 2.1 × 10\n–4\n= 1.9 × 10 m s\n–4\n–1",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        58.0,
+        277.8,
+        784.0,
+        352.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Resistors X and Y in Fig. 6.2 are made from wires of the same material and cross-sectional area. The average drift speed of the free electrons in X is 2.1 × 10<sup>−4</sup> m s<sup>−1</sup>. Calculate the average drift speed <i>v</i> of the free electrons in Y.",
+     "text": "Resistors X and Y in Fig. 6.2 are made from wires of the same material and cross-sectional area. The average drift speed of the free electrons in X is 2.1 × 10−4 m s−1. Calculate the average drift speed v of the free electrons in Y."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "v =",
+     "unit": "m s−1"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 17,
+     "bbox": [
+      30.0,
+      579.4,
+      570.0,
+      732.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 153.1
+     }
+    }
+   ],
+   "text": "Resistor Z in Fig. 6.2 is replaced by a new resistor of smaller resistance.\nState and explain the effect, if any, on the terminal potential difference of the battery.\n...................................................................................................................................................\n...................................................................................................................................................\n............................................................................................................................................. [2]\n[Total: 9]",
+   "marks": 2,
+   "path": "6(d)",
+   "mark_scheme": [
+    {
+     "label": "6(d)",
+     "text": "total/combined resistance decreases\n(current in battery increases so terminal) potential difference decreases",
+     "codes": [
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        58.0,
+        354.5,
+        784.0,
+        401.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Resistor Z in Fig. 6.2 is replaced by a new resistor of smaller resistance. State and explain the effect, if any, on the terminal potential difference of the battery.",
+     "text": "Resistor Z in Fig. 6.2 is replaced by a new resistor of smaller resistance. State and explain the effect, if any, on the terminal potential difference of the battery."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "total_marks": 9,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2020,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 2,
+ "variant": 2,
+ "paper_code": "9702/22",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

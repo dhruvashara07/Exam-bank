@@ -1,0 +1,412 @@
+{
+ "id": "9702_2020ON_42_q04",
+ "number": 4,
+ "segments": [],
+ "text": "",
+ "marks": 9,
+ "figures": [
+  {
+   "caption": "Fig. 4.1",
+   "page": 10,
+   "bbox": [
+    49.0,
+    256.5,
+    546.5,
+    357.5
+   ],
+   "id": "9702_2020ON_42_q04b_fig4-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 4.2",
+   "page": 10,
+   "bbox": [
+    117.5,
+    393.5,
+    479.5,
+    667.0
+   ],
+   "id": "9702_2020ON_42_q04b_fig4-2",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Table 4.1",
+   "page": 11,
+   "bbox": [
+    45.0,
+    61.5,
+    550.5,
+    220.5
+   ],
+   "id": "9702_2020ON_42_q04b_table4-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 4.3",
+   "page": 11,
+   "bbox": [
+    117.0,
+    396.0,
+    479.0,
+    661.5
+   ],
+   "id": "9702_2020ON_42_q04c_fig4-3",
+   "part": "(c)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 10,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      197.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 11.0,
+      "height_pt": 140.0
+     }
+    }
+   ],
+   "text": "4\n(a) State two advantages of the transmission of data in digital, rather than analogue, form.\n1.  ...............................................................................................................................................\n...................................................................................................................................................\n2.  ...............................................................................................................................................\n...................................................................................................................................................\n[2]",
+   "marks": 2,
+   "path": "4(a)",
+   "mark_scheme": [
+    {
+     "label": "4(a)",
+     "text": "any two points from:\n•\nsignal can be regenerated/noise can be removed\n•\nsignal can be encrypted\n•\nsignal can be checked for errors\n•\nmultiplexing is possible\n•\ncircuits are more reliable/cheaper\n•\ndata can be transmitted at a greater rate",
+     "codes": [
+      "B2"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        179.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> State <b>two</b> advantages of the transmission of data in digital, rather than analogue, form.",
+     "text": "State two advantages of the transmission of data in digital, rather than analogue, form."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "1."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "2."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 10,
+     "bbox": [
+      30.0,
+      200.0,
+      570.0,
+      773.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 22.6,
+      "height_pt": 573.0
+     }
+    },
+    {
+     "page": 11,
+     "bbox": [
+      30.0,
+      60.5,
+      570.0,
+      222.5
+     ],
+     "continued": true,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 6,
+      "answer_line": null,
+      "working_gap_pt": 26.1,
+      "height_pt": 162.0
+     }
+    }
+   ],
+   "text": "An analogue signal is to be transmitted in digital form.\nThe transmission system may be represented in block form as in Fig. 4.1.\ndigital-to-\nanalogue-to-\nanalogue\nanalogue\nanalogue\ndigital converter\nsignal\nconverter\nsignal\nADC\nDAC\nThe variation with time t of part of the input analogue signal is shown in Fig. 4.2.\n7\n6\ninput\n5\nanalogue\nsignal\n4\n/mV\n3\n2\n1\n0\n0\n0.1\n0.2\n0.3\n0.4\n0.5\nt/ms\nThe analogue signal is sampled at time intervals of 0.10 ms. The first sample is taken at time\nt = 0.\nSome values of the sampled analogue signal and the corresponding digital signals are shown\nin Table 4.1.\nEach digitised number contains four bits.\ntime t / ms\n0\n0.10\n0.20\n0.30\n0.40\n0.50\nanalogue signal\n0\n5.7\n6.2\n/ mV\n.................\n.................\n.................\ndigital signal\n0000\n0101\n0110\n.................\n.................\n.................",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        30.0,
+        227.9,
+        570.0,
+        261.9
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 34.0
+       }
+      }
+     ],
+     "text": "In Table 4.1, underline the least significant bit (LSB) in the digital signal for the time of\n0.20 ms.\n[1]",
+     "marks": 1,
+     "path": "4(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "4(b)(i)",
+       "text": "right-hand zero underlined (0110)",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          181.4,
+          784.0,
+          203.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "In Table 4.1, underline the least significant bit (LSB) in the digital signal for the time of 0.20 ms.",
+       "text": "In Table 4.1, underline the least significant bit (LSB) in the digital signal for the time of 0.20 ms."
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        30.0,
+        261.9,
+        570.0,
+        285.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 23.1
+       }
+      }
+     ],
+     "text": "Complete Table 4.1.\n[3]",
+     "marks": 3,
+     "path": "4(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "4(b)(ii)",
+       "text": "analogue signals given as: 3.0, 4.8, 1.0\n0011 at 0.30 ms and 0001 at 0.50 ms\n0100 at 0.40 ms",
+       "codes": [
+        "B1",
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          205.8,
+          784.0,
+          276.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Complete Table 4.1.",
+       "text": "Complete Table 4.1."
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "4(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "An analogue signal is to be transmitted in digital form. The transmission system may be represented in block form as in Fig. 4.1.",
+     "text": "An analogue signal is to be transmitted in digital form. The transmission system may be represented in block form as in Fig. 4.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2020ON_42_q04b_fig4-1",
+     "caption": "Fig. 4.1"
+    },
+    {
+     "type": "text",
+     "html": "The variation with time <i>t</i> of part of the input analogue signal is shown in Fig. 4.2.",
+     "text": "The variation with time t of part of the input analogue signal is shown in Fig. 4.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2020ON_42_q04b_fig4-2",
+     "caption": "Fig. 4.2"
+    },
+    {
+     "type": "text",
+     "html": "The analogue signal is sampled at time intervals of 0.10 ms. The first sample is taken at time <i>t</i> = 0. Some values of the sampled analogue signal and the corresponding digital signals are shown in Table 4.1. Each digitised number contains four bits.",
+     "text": "The analogue signal is sampled at time intervals of 0.10 ms. The first sample is taken at time t = 0. Some values of the sampled analogue signal and the corresponding digital signals are shown in Table 4.1. Each digitised number contains four bits."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2020ON_42_q04b_table4-1",
+     "caption": "Table 4.1"
+    },
+    {
+     "type": "answer",
+     "kind": "lines"
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 11,
+     "bbox": [
+      30.0,
+      287.9,
+      570.0,
+      702.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 14.5,
+      "height_pt": 414.6
+     }
+    }
+   ],
+   "text": "A single bit from the output of the digital-to-analogue converter corresponds to an output\nanalogue signal of 1.0 mV.\nAssume that the conversion and transmission do not introduce a time delay.\nOn the axes of Fig. 4.3, show the variation with time t of the output from the digital-to-analogue\nconverter.\n7\n6\noutput\n5\nanalogue\nsignal\n4\n/mV\n3\n2\n1\n0\n0\n0.1\n0.2\n0.3\n0.4\n0.5\nt/ms\n[3]\n[Total: 9]",
+   "marks": 3,
+   "path": "4(c)",
+   "mark_scheme": [
+    {
+     "label": "4(c)",
+     "text": "series of steps, all of width 0.1 ms\nsteps levels, in order, at output voltage 0, 5, 6, 3 and 4 mV\n2 marks: all levels correct\n1 mark: one level incorrect and all others correct or one level omitted and last step shown at 1 mV",
+     "codes": [
+      "B1",
+      "B2"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        58.0,
+        279.2,
+        784.0,
+        363.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A single bit from the output of the digital-to-analogue converter corresponds to an output analogue signal of 1.0 mV. Assume that the conversion and transmission do not introduce a time delay. On the axes of Fig. 4.3, show the variation with time <i>t</i> of the output from the digital-to-analogue converter.",
+     "text": "A single bit from the output of the digital-to-analogue converter corresponds to an output analogue signal of 1.0 mV. Assume that the conversion and transmission do not introduce a time delay. On the axes of Fig. 4.3, show the variation with time t of the output from the digital-to-analogue converter."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2020ON_42_q04c_fig4-3",
+     "caption": "Fig. 4.3"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "total_marks": 9,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2020,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

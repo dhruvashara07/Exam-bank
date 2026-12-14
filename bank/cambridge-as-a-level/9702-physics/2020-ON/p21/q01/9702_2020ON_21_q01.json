@@ -1,0 +1,437 @@
+{
+ "id": "9702_2020ON_21_q01",
+ "number": 1,
+ "segments": [],
+ "text": "",
+ "marks": 9,
+ "figures": [
+  {
+   "caption": "Fig. 1.1",
+   "page": 4,
+   "bbox": [
+    111.5,
+    343.5,
+    488.5,
+    431.0
+   ],
+   "id": "9702_2020ON_21_q01b_fig1-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 1.2 (not to scale)",
+   "page": 5,
+   "bbox": [
+    127.5,
+    86.5,
+    463.5,
+    269.5
+   ],
+   "id": "9702_2020ON_21_q01c_fig1-2",
+   "part": "(c)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        30.0,
+        83.0,
+        570.0,
+        158.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 11.0,
+        "height_pt": 75.0
+       }
+      }
+     ],
+     "text": "1\n(a) (i) Define the moment of a force about a point.\n...........................................................................................................................................\n..................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "1(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "1(a)(i)",
+       "text": "force × perpendicular distance (of line of action of force to the point)",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          101.9,
+          784.0,
+          124.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "<b>) </b> Define the <i>moment</i> of a force about a point.",
+       "text": "Define the moment of a force about a point."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        30.0,
+        161.0,
+        570.0,
+        305.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 105.1,
+        "height_pt": 144.0
+       }
+      }
+     ],
+     "text": "Determine the SI base units of the moment of a force.\nbase units  ......................................................... [1]",
+     "marks": 1,
+     "path": "1(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "1(a)(ii)",
+       "text": "units: kg m s\n–2\nm\n2 –2\n= kg m s",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          127.1,
+          784.0,
+          162.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the SI base units of the moment of a force.",
+       "text": "Determine the SI base units of the moment of a force."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "base units"
+      },
+      {
+       "type": "answer",
+       "kind": "lines"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "1(a)"
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      307.8,
+      570.0,
+      654.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "A =  …… mm2 [3]",
+      "working_gap_pt": 152.9,
+      "height_pt": 346.2
+     }
+    }
+   ],
+   "text": "A uniform rigid rod of length 2.4 m is shown in Fig. 1.1.\n2.4m\ncross-sectional\narea A\nThe rod has a weight of 5.2 N and is made of wood of density 790 kg m–3.\nCalculate the cross-sectional area A, in mm2, of the rod.\nA =  ................................................ mm2 [3]",
+   "marks": 3,
+   "path": "1(b)",
+   "mark_scheme": [
+    {
+     "label": "1(b)",
+     "text": "W = ρVg or W = ρALg\nA = 5.2 / (790 × 2.4 × 9.81)\n(= 2.8 × 10\n(m ))\n–4\n2\n= 2.8 × 10 mm\n2\n2",
+     "codes": [
+      "C1",
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        58.0,
+        164.3,
+        784.0,
+        263.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A uniform rigid rod of length 2.4 m is shown in Fig. 1.1.",
+     "text": "A uniform rigid rod of length 2.4 m is shown in Fig. 1.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2020ON_21_q01b_fig1-1",
+     "caption": "Fig. 1.1"
+    },
+    {
+     "type": "text",
+     "html": "The rod has a weight of 5.2 N and is made of wood of density 790 kg m<sup>–3</sup>. Calculate the cross-sectional area <i>A</i>, in mm<sup>2</sup>, of the rod.",
+     "text": "The rod has a weight of 5.2 N and is made of wood of density 790 kg m–3. Calculate the cross-sectional area A, in mm2, of the rod."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "A =",
+     "unit": "mm2"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      57.0,
+      570.0,
+      375.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 17.5,
+      "height_pt": 318.5
+     }
+    }
+   ],
+   "text": "A fishing rod AB, made from the rod in (b), is shown in Fig. 1.2.\n0.60m\nB\n0.60m\nC\nT\nstring\n1.20m\nD\n56°\n4.6N\nstick\nweight 5.2N\nA\nground\nwater\nEnd A of the rod rests on the ground and a string is attached to the other end B. A support\nstick exerts a force perpendicular to the rod at point C. The weight of the rod acts at point D.\nThe tension T in the string is in a direction perpendicular to the rod. The rod is in equilibrium\nand inclined at an angle of 56° to the vertical.\nThe forces and the distances along the rod of points A, B, C and D are shown in Fig. 1.2.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        378.5,
+        570.0,
+        477.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 59.8,
+        "height_pt": 98.5
+       }
+      }
+     ],
+     "text": "Show that the component of the weight that is perpendicular to the rod is 4.3 N.\n[1]",
+     "marks": 1,
+     "path": "1(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "1(c)(i)",
+       "text": "(component =) 5.2 sin 56° = 4.3 (N)\nor\n5.2 cos 34° = 4.3 (N)",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          266.2,
+          784.0,
+          313.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Show that the component of the weight that is perpendicular to the rod is 4.3 N.",
+       "text": "Show that the component of the weight that is perpendicular to the rod is 4.3 N."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 59.8
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        479.9,
+        570.0,
+        712.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "T =  …… N [3]",
+        "working_gap_pt": 167.5,
+        "height_pt": 232.1
+       }
+      }
+     ],
+     "text": "By taking moments about end A of the rod, calculate the tension T.\nT =  ..................................................... N [3]\n[Total: 9]",
+     "marks": 3,
+     "path": "1(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "1(c)(ii)",
+       "text": "(T × 2.4) or (4.3 × 1.2) or (4.6 × 1.8)\n(T × 2.4) + (4.3 × 1.2) = (4.6 × 1.8)\nT = 1.3 N",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          315.9,
+          784.0,
+          388.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "By taking moments about end A of the rod, calculate the tension <i>T</i>.",
+       "text": "By taking moments about end A of the rod, calculate the tension T."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "T =",
+       "unit": "N"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "1(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A fishing rod AB, made from the rod in <b>(b)</b>, is shown in Fig. 1.2.",
+     "text": "A fishing rod AB, made from the rod in (b), is shown in Fig. 1.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2020ON_21_q01c_fig1-2",
+     "caption": "Fig. 1.2 (not to scale)"
+    },
+    {
+     "type": "text",
+     "html": "End A of the rod rests on the ground and a string is attached to the other end B. A support stick exerts a force perpendicular to the rod at point C. The weight of the rod acts at point D. The tension <i>T</i> in the string is in a direction perpendicular to the rod. The rod is in equilibrium and inclined at an angle of 56° to the vertical. The forces and the distances along the rod of points A, B, C and D are shown in Fig. 1.2.",
+     "text": "End A of the rod rests on the ground and a string is attached to the other end B. A support stick exerts a force perpendicular to the rod at point C. The weight of the rod acts at point D. The tension T in the string is in a direction perpendicular to the rod. The rod is in equilibrium and inclined at an angle of 56° to the vertical. The forces and the distances along the rod of points A, B, C and D are shown in Fig. 1.2."
+    }
+   ]
+  }
+ ],
+ "total_marks": 9,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2020,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 2,
+ "variant": 1,
+ "paper_code": "9702/21",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

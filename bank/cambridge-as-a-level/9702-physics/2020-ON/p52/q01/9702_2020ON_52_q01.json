@@ -1,0 +1,188 @@
+{
+ "id": "9702_2020ON_52_q01",
+ "number": 1,
+ "segments": [
+  {
+   "page": 2,
+   "bbox": [
+    30.0,
+    57.0,
+    570.0,
+    583.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 34.3,
+    "height_pt": 526.0
+   }
+  },
+  {
+   "page": 3,
+   "bbox": [
+    30.0,
+    60.5,
+    570.0,
+    779.5
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "lines",
+    "dotted_lines": 15,
+    "answer_line": null,
+    "working_gap_pt": 322.4,
+    "height_pt": 719.0
+   }
+  },
+  {
+   "page": 4,
+   "bbox": [
+    30.0,
+    80.5,
+    570.0,
+    795.0
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "lines",
+    "dotted_lines": 28,
+    "answer_line": null,
+    "working_gap_pt": 11.0,
+    "height_pt": 714.5
+   }
+  }
+ ],
+ "text": "1\nA student investigates the motion of a trolley on a wooden surface, as shown in Fig. 1.1.\nmass m\ntrolley\nwooden surface\nA mass m is placed on the trolley.\nA mass P is attached to the trolley by string which passes over a pulley. When this mass falls, it\npulls the trolley along the surface.\nThe trolley is initially at rest. The student investigates how the speed v of the trolley at a distance d\nfrom the initial position of the trolley varies with m.\nIt is suggested that the relationship between v and m is\n2d\nv2 = m + R\nPg – Q\nwhere g is the acceleration of free fall and Q and R are constants.\nDesign a laboratory experiment to test the relationship between m and v.\nExplain how your results could be used to determine values for Q and R.\nYou should draw a diagram, on page 3, showing the arrangement of your equipment. In your\naccount you should pay particular attention to:\n●\nthe procedure to be followed\n●\nthe measurements to be taken\n●\nthe control of variables\n●\nthe analysis of the data\n●\nany safety precautions to be taken.\nDiagram\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n............................................................................................................................................................[15]",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 1.1",
+   "page": 2,
+   "bbox": [
+    170.5,
+    91.5,
+    421.0,
+    209.0
+   ],
+   "id": "9702_2020ON_52_q01_fig1-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "type": "structured",
+ "mark_scheme": [
+  {
+   "label": "1",
+   "text": "Defining the problem\nm is the independent variable and v is the dependent variable or vary m and measure v\nkeep P constant\nMethods of data collection\nlabelled diagram of workable experiment including:\n•\nP attached to string\n•\nstring passing over a supported pulley\n•\nstring horizontally attached to trolley\n•\nlabels for pulley and P\nmethod to determine v e.g.\n•\nlight gate attached to a timer to measure v\n•\nmotion sensor connected to data logger\n•\nticker tape timer\n•\nmeasure d, and t with timer/stopwatch/light gate and timer (to calculate v)\nuse a (top pan) balance to measure m\nmeasure d with a ruler\nMethod of Analysis\nplot a graph of 1 / v against m or m against 1 / v\n2\n2\n1\ngradient\nQ =Pg −\nor Q = Pg –\n(consistent with graph)\n2d×gradient\n2d\ny-intercept\nR =2d×(Pg −Q)×y-intercept (=\n) or R = –y-intercept (consistent with graph)\ngradient",
+   "codes": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      58.0,
+      89.2,
+      784.0,
+      523.7
+     ]
+    }
+   ]
+  },
+  {
+   "label": "1",
+   "text": "Additional detail including safety considerations\nD1\nsafety precaution related to falling mass P or preventing trolley falling e.g. cushion/sandbox for P, barrier for\ntrolley\nD2\nkeep d constant\nD3\nuse a large distance for d\nD4\nmethod to keep d constant, e.g. mark starting and end positions\nD5\nv = distance / time for appropriate small distance on ticker tape/card/distance between light gates (not d)\nor\nuse of v = 2d / t if d and total time measured\nD6\nmethod to ensure wooden surface is horizontal, e.g. spirit level\nD7\nfor same m repeat experiment to find average v or t\n2d (Pg −Q)\n1\nm\nR\nD8\n+\nor m =\n−R (consistent with graph)\n=\n2\n2d×(Pg −Q)\n2d ×(Pg −Q)\n2\nv\nv\nD9\nrelationship valid if a straight line (not passing through the origin)\nD10\nmethod of attaching mass m to trolley e.g. tape, adhesive putty",
+   "codes": [
+    "6"
+   ],
+   "segments": [
+    {
+     "page": 7,
+     "bbox": [
+      58.0,
+      76.5,
+      784.0,
+      403.8
+     ]
+    }
+   ]
+  }
+ ],
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2020,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 5,
+ "variant": 2,
+ "paper_code": "9702/52",
+ "paper_type": "planning_analysis_evaluation",
+ "total_marks": 15,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student investigates the motion of a trolley on a wooden surface, as shown in Fig. 1.1.",
+   "text": "A student investigates the motion of a trolley on a wooden surface, as shown in Fig. 1.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2020ON_52_q01_fig1-1",
+   "caption": "Fig. 1.1"
+  },
+  {
+   "type": "text",
+   "html": "A mass <i>m</i> is placed on the trolley. A mass <i>P</i> is attached to the trolley by string which passes over a pulley. When this mass falls, it pulls the trolley along the surface. The trolley is initially at rest. The student investigates how the speed <i>v</i> of the trolley at a distance <i>d</i> from the initial position of the trolley varies with <i>m</i>. It is suggested that the relationship between <i>v</i> and <i>m</i> is",
+   "text": "A mass m is placed on the trolley. A mass P is attached to the trolley by string which passes over a pulley. When this mass falls, it pulls the trolley along the surface. The trolley is initially at rest. The student investigates how the speed v of the trolley at a distance d from the initial position of the trolley varies with m. It is suggested that the relationship between v and m is"
+  },
+  {
+   "type": "text",
+   "html": "\\(\\frac{2d}{v^{2}}\\) = \\(\\frac{m + R}{Pg –Q}\\)",
+   "text": "2d/(v^2) = (m + R)/(Pg –Q)"
+  },
+  {
+   "type": "text",
+   "html": "where <i>g</i> is the acceleration of free fall and <i>Q</i> and <i>R</i> are constants. Design a laboratory experiment to test the relationship between <i>m</i> and <i>v</i>. Explain how your results could be used to determine values for <i>Q</i> and <i>R</i>. You should draw a diagram, on page 3, showing the arrangement of your equipment. In your account you should pay particular attention to: ● the procedure to be followed ● the measurements to be taken ● the control of variables ● the analysis of the data ● any safety precautions to be taken.",
+   "text": "where g is the acceleration of free fall and Q and R are constants. Design a laboratory experiment to test the relationship between m and v. Explain how your results could be used to determine values for Q and R. You should draw a diagram, on page 3, showing the arrangement of your equipment. In your account you should pay particular attention to: ● the procedure to be followed ● the measurements to be taken ● the control of variables ● the analysis of the data ● any safety precautions to be taken."
+  },
+  {
+   "type": "text",
+   "html": "<b>Diagram</b>",
+   "text": "Diagram"
+  },
+  {
+   "type": "answer",
+   "kind": "lines",
+   "lines": 15
+  },
+  {
+   "type": "answer",
+   "kind": "lines",
+   "lines": 28
+  },
+  {
+   "type": "marks",
+   "value": 15
+  }
+ ]
+}
