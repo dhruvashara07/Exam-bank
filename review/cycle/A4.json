@@ -1,0 +1,37 @@
+{
+ "batch": "A4",
+ "subject": "9702",
+ "sessions": [
+  "2015-MJ",
+  "2015-ON",
+  "2016-FM",
+  "2016-MJ",
+  "2016-ON",
+  "2017-FM",
+  "2017-MJ",
+  "2017-ON"
+ ],
+ "created": "2026-12-14T10:17:11+00:00",
+ "phases": {
+  "build": [],
+  "claude": [],
+  "claude1": [],
+  "claude2": [],
+  "review": [],
+  "fix": []
+ },
+ "github_runs": [],
+ "counts": {},
+ "errors": [],
+ "tokens": [],
+ "events": [
+  {
+   "at": "2026-12-14T10:17:11+00:00",
+   "task": "start A4 --subject"
+  },
+  {
+   "at": "2026-12-14T10:17:11+00:00",
+   "task": "start: 2015-FM has no 9702 papers (none on store); 8 sessions, 113 papers"
+  }
+ ]
+}
