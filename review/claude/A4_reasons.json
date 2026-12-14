@@ -135,7 +135,8 @@
 "status": "passed",
 "note": "MCQ options A-D drawn inside the figure / table (as A1-A3)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_11_q40",
@@ -147,7 +148,8 @@
 "status": "passed",
 "note": "missing words are labels / numbers inside figures (as A1-A3)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_12_q40",
@@ -159,7 +161,8 @@
 "status": "passed",
 "note": "missing words are labels / numbers inside figures (as A1-A3)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_13_q05",
@@ -171,7 +174,8 @@
 "status": "passed",
 "note": "missing words are labels / numbers inside figures (as A1-A3)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_13_q39",
@@ -183,7 +187,8 @@
 "status": "passed",
 "note": "missing words are labels / numbers inside figures (as A1-A3)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_13_q40",
@@ -195,7 +200,8 @@
 "status": "passed",
 "note": "missing words are labels / numbers inside figures (as A1-A3)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_21_q03",
@@ -207,7 +213,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_22_q07",
@@ -219,7 +226,8 @@
 "status": "passed",
 "note": "missing words are labels / numbers inside figures (as A1-A3)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_22_q07",
@@ -231,7 +239,8 @@
 "status": "passed",
 "note": "all sheets read (2017 landscape tables, structured portrait 2015-16): rows, fractions, tables, D-lists as printed",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_31_q01",
@@ -243,7 +252,8 @@
 "status": "passed",
 "note": "missing words are labels / numbers inside figures (as A1-A3)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_31_q01",
@@ -255,7 +265,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_31_q02",
@@ -264,10 +275,11 @@
 "part": "2(f)(ii)",
 "blocking": false,
 "rid": "db07a36aba",
-"status": "fixed",
+"status": "verified",
 "note": "'(g) | (i) Limitations | (ii) Improvements': the table head was read as roman / letter labels (2(i), 2(g)(i)); now one row 2(g) marked as a whole (as A0 2009) and '(h) (i)' on one row = 2(h)(i) (2016 FM 33)",
 "pattern": 518,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2015MJ_31_q02",
@@ -276,10 +288,23 @@
 "part": "2(f)(ii)",
 "blocking": false,
 "rid": "35adb7fc14",
-"status": "fixed",
+"status": "verified",
 "note": "'(g) | (i) Limitations | (ii) Improvements': the table head was read as roman / letter labels (2(i), 2(g)(i)); now one row 2(g) marked as a whole (as A0 2009) and '(h) (i)' on one row = 2(h)(i) (2016 FM 33)",
 "pattern": 518,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
+},
+{
+"qid": "9702_2015MJ_31_q02",
+"check": "ms_align",
+"detail": "2(f)(parent)",
+"part": "2(f)",
+"blocking": false,
+"rid": "d6e8eff183",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2015MJ_31_q02",
@@ -291,7 +316,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_31_q02",
@@ -300,10 +326,23 @@
 "part": "2(f)(i)",
 "blocking": false,
 "rid": "56f280b270",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
+},
+{
+"qid": "9702_2015MJ_31_q02",
+"check": "ms_table",
+"detail": "2(f): table / graph drawn as lines",
+"part": "2(f)",
+"blocking": false,
+"rid": "b657ddaaa9",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2015MJ_32_q01",
@@ -315,7 +354,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_32_q02",
@@ -324,10 +364,23 @@
 "part": "2(g)(ii)",
 "blocking": false,
 "rid": "7a673f6716",
-"status": "fixed",
+"status": "verified",
 "note": "'(g) | (i) Limitations | (ii) Improvements': the table head was read as roman / letter labels (2(i), 2(g)(i)); now one row 2(g) marked as a whole (as A0 2009) and '(h) (i)' on one row = 2(h)(i) (2016 FM 33)",
 "pattern": 518,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
+},
+{
+"qid": "9702_2015MJ_32_q02",
+"check": "ms_align",
+"detail": "2(g)(parent)",
+"part": "2(g)",
+"blocking": false,
+"rid": "b4424bd267",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2015MJ_32_q02",
@@ -339,7 +392,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_32_q02",
@@ -348,10 +402,23 @@
 "part": "2(g)(i)",
 "blocking": false,
 "rid": "6aab810203",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
+},
+{
+"qid": "9702_2015MJ_32_q02",
+"check": "ms_table",
+"detail": "2(g): table / graph drawn as lines",
+"part": "2(g)",
+"blocking": false,
+"rid": "f9bfb55c3e",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2015MJ_33_q01",
@@ -363,7 +430,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_33_q02",
@@ -372,10 +440,11 @@
 "part": "2(g)(ii)",
 "blocking": false,
 "rid": "980d3e31fc",
-"status": "fixed",
+"status": "verified",
 "note": "'(g) | (i) Limitations | (ii) Improvements': the table head was read as roman / letter labels (2(i), 2(g)(i)); now one row 2(g) marked as a whole (as A0 2009) and '(h) (i)' on one row = 2(h)(i) (2016 FM 33)",
 "pattern": 518,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2015MJ_33_q02",
@@ -384,10 +453,23 @@
 "part": "2(g)(ii)",
 "blocking": false,
 "rid": "17f9589a23",
-"status": "fixed",
+"status": "verified",
 "note": "'(g) | (i) Limitations | (ii) Improvements': the table head was read as roman / letter labels (2(i), 2(g)(i)); now one row 2(g) marked as a whole (as A0 2009) and '(h) (i)' on one row = 2(h)(i) (2016 FM 33)",
 "pattern": 518,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
+},
+{
+"qid": "9702_2015MJ_33_q02",
+"check": "ms_align",
+"detail": "2(g)(parent)",
+"part": "2(g)",
+"blocking": false,
+"rid": "dc7f334c1e",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2015MJ_33_q02",
@@ -399,7 +481,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_33_q02",
@@ -408,10 +491,23 @@
 "part": "2(g)(i)",
 "blocking": false,
 "rid": "6a84d2acf7",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
+},
+{
+"qid": "9702_2015MJ_33_q02",
+"check": "ms_table",
+"detail": "2(g): table / graph drawn as lines",
+"part": "2(g)",
+"blocking": false,
+"rid": "5d0422bd09",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2015MJ_34_q01",
@@ -423,7 +519,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_34_q02",
@@ -432,10 +529,11 @@
 "part": "2(f)(ii)",
 "blocking": false,
 "rid": "c3bcc641e2",
-"status": "fixed",
+"status": "verified",
 "note": "'(g) | (i) Limitations | (ii) Improvements': the table head was read as roman / letter labels (2(i), 2(g)(i)); now one row 2(g) marked as a whole (as A0 2009) and '(h) (i)' on one row = 2(h)(i) (2016 FM 33)",
 "pattern": 518,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2015MJ_34_q02",
@@ -444,10 +542,23 @@
 "part": "2(f)(ii)",
 "blocking": false,
 "rid": "f5e9edb5ff",
-"status": "fixed",
+"status": "verified",
 "note": "'(g) | (i) Limitations | (ii) Improvements': the table head was read as roman / letter labels (2(i), 2(g)(i)); now one row 2(g) marked as a whole (as A0 2009) and '(h) (i)' on one row = 2(h)(i) (2016 FM 33)",
 "pattern": 518,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
+},
+{
+"qid": "9702_2015MJ_34_q02",
+"check": "ms_align",
+"detail": "2(f)(parent)",
+"part": "2(f)",
+"blocking": false,
+"rid": "72224d83f6",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2015MJ_34_q02",
@@ -459,7 +570,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_34_q02",
@@ -468,10 +580,23 @@
 "part": "2(f)(i)",
 "blocking": false,
 "rid": "6ba0d49144",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
+},
+{
+"qid": "9702_2015MJ_34_q02",
+"check": "ms_table",
+"detail": "2(f): table / graph drawn as lines",
+"part": "2(f)",
+"blocking": false,
+"rid": "79160ecb41",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2015MJ_35_q01",
@@ -483,7 +608,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_35_q02",
@@ -492,10 +618,23 @@
 "part": "2(i)",
 "blocking": false,
 "rid": "759f35b60d",
-"status": "fixed",
+"status": "verified",
 "note": "'(g) | (i) Limitations | (ii) Improvements': the table head was read as roman / letter labels (2(i), 2(g)(i)); now one row 2(g) marked as a whole (as A0 2009) and '(h) (i)' on one row = 2(h)(i) (2016 FM 33)",
 "pattern": 518,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
+},
+{
+"qid": "9702_2015MJ_35_q02",
+"check": "ms_align",
+"detail": "2(h)(parent)",
+"part": "2(h)",
+"blocking": false,
+"rid": "c619062f50",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2015MJ_35_q02",
@@ -504,10 +643,11 @@
 "part": "2(i)",
 "blocking": false,
 "rid": "85c329e41b",
-"status": "fixed",
+"status": "verified",
 "note": "'(g) | (i) Limitations | (ii) Improvements': the table head was read as roman / letter labels (2(i), 2(g)(i)); now one row 2(g) marked as a whole (as A0 2009) and '(h) (i)' on one row = 2(h)(i) (2016 FM 33)",
 "pattern": 518,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2015MJ_35_q02",
@@ -519,7 +659,20 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
+},
+{
+"qid": "9702_2015MJ_35_q02",
+"check": "ms_table",
+"detail": "2(h): table / graph drawn as lines",
+"part": "2(h)",
+"blocking": false,
+"rid": "5f0ee01f0f",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2015MJ_35_q02",
@@ -528,10 +681,11 @@
 "part": "2(i)",
 "blocking": false,
 "rid": "2cd1d49cbc",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2015MJ_51_q01",
@@ -543,7 +697,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_51_q02",
@@ -555,7 +710,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_51_q02",
@@ -567,7 +723,8 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/C1.. in the table's own Mark column (2015-16), '(must be consistent with B1 mark)', 'C1 mark' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_51_q02",
@@ -579,7 +736,8 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/C1.. in the table's own Mark column (2015-16), '(must be consistent with B1 mark)', 'C1 mark' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_51_q02",
@@ -591,7 +749,8 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/C1.. in the table's own Mark column (2015-16), '(must be consistent with B1 mark)', 'C1 mark' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_51_q02",
@@ -603,7 +762,8 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/C1.. in the table's own Mark column (2015-16), '(must be consistent with B1 mark)', 'C1 mark' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_51_q02",
@@ -615,7 +775,8 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/C1.. in the table's own Mark column (2015-16), '(must be consistent with B1 mark)', 'C1 mark' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_51_q02",
@@ -624,10 +785,11 @@
 "part": "2(b)",
 "blocking": false,
 "rid": "6af44ad3c3",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_51_q02",
@@ -636,10 +798,11 @@
 "part": "2(c)(i)",
 "blocking": false,
 "rid": "fb23139568",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_51_q02",
@@ -648,10 +811,11 @@
 "part": "2(c)(ii)",
 "blocking": false,
 "rid": "aff5a1da4a",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_51_q02",
@@ -660,10 +824,11 @@
 "part": "2(c)(iii)",
 "blocking": false,
 "rid": "a74954fd1b",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_51_q02",
@@ -672,10 +837,11 @@
 "part": "2(d)(i)",
 "blocking": false,
 "rid": "c1b0601f53",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_51_q02",
@@ -684,10 +850,11 @@
 "part": "",
 "blocking": false,
 "rid": "3896b255a7",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_52_q02",
@@ -699,7 +866,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_52_q02",
@@ -711,7 +879,8 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/C1.. in the table's own Mark column (2015-16), '(must be consistent with B1 mark)', 'C1 mark' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_52_q02",
@@ -723,7 +892,8 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/C1.. in the table's own Mark column (2015-16), '(must be consistent with B1 mark)', 'C1 mark' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_52_q02",
@@ -735,7 +905,8 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/C1.. in the table's own Mark column (2015-16), '(must be consistent with B1 mark)', 'C1 mark' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_52_q02",
@@ -747,7 +918,8 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/C1.. in the table's own Mark column (2015-16), '(must be consistent with B1 mark)', 'C1 mark' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_52_q02",
@@ -759,7 +931,8 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/C1.. in the table's own Mark column (2015-16), '(must be consistent with B1 mark)', 'C1 mark' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_52_q02",
@@ -768,10 +941,11 @@
 "part": "2(b)",
 "blocking": false,
 "rid": "3fe2fdf51e",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_52_q02",
@@ -780,10 +954,11 @@
 "part": "2(c)(i)",
 "blocking": false,
 "rid": "8b7a4e7840",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_52_q02",
@@ -792,10 +967,11 @@
 "part": "2(c)(ii)",
 "blocking": false,
 "rid": "bc0e3af5b3",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_52_q02",
@@ -804,10 +980,11 @@
 "part": "2(c)(iii)",
 "blocking": false,
 "rid": "c44b0d9657",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_52_q02",
@@ -816,10 +993,11 @@
 "part": "2(d)(i)",
 "blocking": false,
 "rid": "724873c82c",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_52_q02",
@@ -828,10 +1006,11 @@
 "part": "2(e)",
 "blocking": false,
 "rid": "1fb61aa204",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015MJ_52_q02",
@@ -840,10 +1019,11 @@
 "part": "",
 "blocking": false,
 "rid": "9bc5288dfc",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_11_q30",
@@ -855,7 +1035,8 @@
 "status": "passed",
 "note": "crop edges checked on the page: stored figures / grids whole, the cut line is outside the stored picture",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_12_q02",
@@ -867,7 +1048,8 @@
 "status": "passed",
 "note": "missing words are labels / numbers inside figures (as A1-A3)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_21_q01",
@@ -879,7 +1061,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_21_q07",
@@ -891,7 +1074,8 @@
 "status": "passed",
 "note": "all sheets read (2017 landscape tables, structured portrait 2015-16): rows, fractions, tables, D-lists as printed",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_23_q03",
@@ -903,7 +1087,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_23_q05",
@@ -915,7 +1100,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_31_q02",
@@ -924,10 +1110,11 @@
 "part": "2(f)(ii)",
 "blocking": false,
 "rid": "de984031b7",
-"status": "fixed",
+"status": "verified",
 "note": "'(g) | (i) Limitations | (ii) Improvements': the table head was read as roman / letter labels (2(i), 2(g)(i)); now one row 2(g) marked as a whole (as A0 2009) and '(h) (i)' on one row = 2(h)(i) (2016 FM 33)",
 "pattern": 518,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2015ON_31_q02",
@@ -936,10 +1123,23 @@
 "part": "2(f)(ii)",
 "blocking": false,
 "rid": "d263457f09",
-"status": "fixed",
+"status": "verified",
 "note": "'(g) | (i) Limitations | (ii) Improvements': the table head was read as roman / letter labels (2(i), 2(g)(i)); now one row 2(g) marked as a whole (as A0 2009) and '(h) (i)' on one row = 2(h)(i) (2016 FM 33)",
 "pattern": 518,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
+},
+{
+"qid": "9702_2015ON_31_q02",
+"check": "ms_align",
+"detail": "2(f)(parent)",
+"part": "2(f)",
+"blocking": false,
+"rid": "498c152f34",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2015ON_31_q02",
@@ -951,7 +1151,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_31_q02",
@@ -960,10 +1161,23 @@
 "part": "2(f)(i)",
 "blocking": false,
 "rid": "57b47be5dc",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
+},
+{
+"qid": "9702_2015ON_31_q02",
+"check": "ms_table",
+"detail": "2(f): table / graph drawn as lines",
+"part": "2(f)",
+"blocking": false,
+"rid": "4f31cd218d",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2015ON_33_q02",
@@ -972,10 +1186,11 @@
 "part": "2(f)(ii)",
 "blocking": false,
 "rid": "fa5f6741e4",
-"status": "fixed",
+"status": "verified",
 "note": "'(g) | (i) Limitations | (ii) Improvements': the table head was read as roman / letter labels (2(i), 2(g)(i)); now one row 2(g) marked as a whole (as A0 2009) and '(h) (i)' on one row = 2(h)(i) (2016 FM 33)",
 "pattern": 518,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2015ON_33_q02",
@@ -984,10 +1199,23 @@
 "part": "2(f)(ii)",
 "blocking": false,
 "rid": "0d40576d1b",
-"status": "fixed",
+"status": "verified",
 "note": "'(g) | (i) Limitations | (ii) Improvements': the table head was read as roman / letter labels (2(i), 2(g)(i)); now one row 2(g) marked as a whole (as A0 2009) and '(h) (i)' on one row = 2(h)(i) (2016 FM 33)",
 "pattern": 518,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
+},
+{
+"qid": "9702_2015ON_33_q02",
+"check": "ms_align",
+"detail": "2(f)(parent)",
+"part": "2(f)",
+"blocking": false,
+"rid": "63d2f00ffa",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2015ON_33_q02",
@@ -999,7 +1227,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_33_q02",
@@ -1008,10 +1237,23 @@
 "part": "2(f)(i)",
 "blocking": false,
 "rid": "52a4659fe0",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
+},
+{
+"qid": "9702_2015ON_33_q02",
+"check": "ms_table",
+"detail": "2(f): table / graph drawn as lines",
+"part": "2(f)",
+"blocking": false,
+"rid": "00d859bde7",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2015ON_34_q02",
@@ -1020,10 +1262,11 @@
 "part": "2(g)(ii)",
 "blocking": false,
 "rid": "46b0811cee",
-"status": "fixed",
+"status": "verified",
 "note": "'(g) | (i) Limitations | (ii) Improvements': the table head was read as roman / letter labels (2(i), 2(g)(i)); now one row 2(g) marked as a whole (as A0 2009) and '(h) (i)' on one row = 2(h)(i) (2016 FM 33)",
 "pattern": 518,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2015ON_34_q02",
@@ -1032,10 +1275,23 @@
 "part": "2(g)(ii)",
 "blocking": false,
 "rid": "4897d28bc2",
-"status": "fixed",
+"status": "verified",
 "note": "'(g) | (i) Limitations | (ii) Improvements': the table head was read as roman / letter labels (2(i), 2(g)(i)); now one row 2(g) marked as a whole (as A0 2009) and '(h) (i)' on one row = 2(h)(i) (2016 FM 33)",
 "pattern": 518,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
+},
+{
+"qid": "9702_2015ON_34_q02",
+"check": "ms_align",
+"detail": "2(g)(parent)",
+"part": "2(g)",
+"blocking": false,
+"rid": "7a6129e780",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2015ON_34_q02",
@@ -1047,7 +1303,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_34_q02",
@@ -1056,10 +1313,23 @@
 "part": "2(g)(i)",
 "blocking": false,
 "rid": "506f878eec",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
+},
+{
+"qid": "9702_2015ON_34_q02",
+"check": "ms_table",
+"detail": "2(g): table / graph drawn as lines",
+"part": "2(g)",
+"blocking": false,
+"rid": "c435c52049",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2015ON_35_q02",
@@ -1068,10 +1338,23 @@
 "part": "2(i)",
 "blocking": false,
 "rid": "c5ebc5a093",
-"status": "fixed",
+"status": "verified",
 "note": "'(g) | (i) Limitations | (ii) Improvements': the table head was read as roman / letter labels (2(i), 2(g)(i)); now one row 2(g) marked as a whole (as A0 2009) and '(h) (i)' on one row = 2(h)(i) (2016 FM 33)",
 "pattern": 518,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
+},
+{
+"qid": "9702_2015ON_35_q02",
+"check": "ms_align",
+"detail": "2(h)(parent)",
+"part": "2(h)",
+"blocking": false,
+"rid": "1214265260",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2015ON_35_q02",
@@ -1080,10 +1363,11 @@
 "part": "2(i)",
 "blocking": false,
 "rid": "e710dc58e3",
-"status": "fixed",
+"status": "verified",
 "note": "'(g) | (i) Limitations | (ii) Improvements': the table head was read as roman / letter labels (2(i), 2(g)(i)); now one row 2(g) marked as a whole (as A0 2009) and '(h) (i)' on one row = 2(h)(i) (2016 FM 33)",
 "pattern": 518,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2015ON_35_q02",
@@ -1095,7 +1379,20 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
+},
+{
+"qid": "9702_2015ON_35_q02",
+"check": "ms_table",
+"detail": "2(h): table / graph drawn as lines",
+"part": "2(h)",
+"blocking": false,
+"rid": "7c3fd11ece",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2015ON_35_q02",
@@ -1104,10 +1401,11 @@
 "part": "2(i)",
 "blocking": false,
 "rid": "3f369f6bd2",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2015ON_36_q01",
@@ -1119,7 +1417,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_36_q02",
@@ -1128,10 +1427,23 @@
 "part": "2(b)",
 "blocking": false,
 "rid": "0370616008",
-"status": "fixed",
+"status": "verified",
 "note": "'(g) | (i) Limitations | (ii) Improvements': the table head was read as roman / letter labels (2(i), 2(g)(i)); now one row 2(g) marked as a whole (as A0 2009) and '(h) (i)' on one row = 2(h)(i) (2016 FM 33)",
 "pattern": 518,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
+},
+{
+"qid": "9702_2015ON_36_q02",
+"check": "ms_align",
+"detail": "2(b)(parent) 2(f)(parent)",
+"part": "2(b)",
+"blocking": false,
+"rid": "f80af149e6",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2015ON_36_q02",
@@ -1143,7 +1455,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_36_q02",
@@ -1152,10 +1465,23 @@
 "part": "2(f)(i)",
 "blocking": false,
 "rid": "8bdb693cff",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
+},
+{
+"qid": "9702_2015ON_36_q02",
+"check": "ms_table",
+"detail": "2(f): table / graph drawn as lines",
+"part": "2(f)",
+"blocking": false,
+"rid": "7983d15655",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2015ON_41_q12",
@@ -1167,7 +1493,8 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/C1.. in the table's own Mark column (2015-16), '(must be consistent with B1 mark)', 'C1 mark' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_43_q02",
@@ -1179,7 +1506,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_51_q02",
@@ -1191,7 +1519,8 @@
 "status": "passed",
 "note": "crop edges checked on the page: stored figures / grids whole, the cut line is outside the stored picture",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_51_q02",
@@ -1203,7 +1532,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_51_q02",
@@ -1215,7 +1545,8 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/C1.. in the table's own Mark column (2015-16), '(must be consistent with B1 mark)', 'C1 mark' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_51_q02",
@@ -1227,7 +1558,8 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/C1.. in the table's own Mark column (2015-16), '(must be consistent with B1 mark)', 'C1 mark' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_51_q02",
@@ -1239,7 +1571,8 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/C1.. in the table's own Mark column (2015-16), '(must be consistent with B1 mark)', 'C1 mark' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_51_q02",
@@ -1251,7 +1584,8 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/C1.. in the table's own Mark column (2015-16), '(must be consistent with B1 mark)', 'C1 mark' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_51_q02",
@@ -1263,7 +1597,8 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/C1.. in the table's own Mark column (2015-16), '(must be consistent with B1 mark)', 'C1 mark' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_51_q02",
@@ -1272,10 +1607,11 @@
 "part": "2(b)",
 "blocking": false,
 "rid": "96185c5c0b",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_51_q02",
@@ -1284,10 +1620,11 @@
 "part": "2(c)(i)",
 "blocking": false,
 "rid": "e0a8e55f04",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_51_q02",
@@ -1296,10 +1633,11 @@
 "part": "2(c)(ii)",
 "blocking": false,
 "rid": "de3cc6bd28",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_51_q02",
@@ -1308,10 +1646,11 @@
 "part": "2(c)(iii)",
 "blocking": false,
 "rid": "cfa8040a5c",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_51_q02",
@@ -1320,10 +1659,11 @@
 "part": "2(d)(i)",
 "blocking": false,
 "rid": "6f148db56a",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_51_q02",
@@ -1332,10 +1672,11 @@
 "part": "",
 "blocking": false,
 "rid": "7ede07fe41",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_51_q02",
@@ -1344,10 +1685,11 @@
 "part": "",
 "blocking": false,
 "rid": "d0179f315a",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_52_q02",
@@ -1359,7 +1701,8 @@
 "status": "passed",
 "note": "crop edges checked on the page: stored figures / grids whole, the cut line is outside the stored picture",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_53_q02",
@@ -1371,7 +1714,8 @@
 "status": "passed",
 "note": "crop edges checked on the page: stored figures / grids whole, the cut line is outside the stored picture",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_53_q02",
@@ -1383,7 +1727,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_53_q02",
@@ -1395,7 +1740,8 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/C1.. in the table's own Mark column (2015-16), '(must be consistent with B1 mark)', 'C1 mark' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_53_q02",
@@ -1407,7 +1753,8 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/C1.. in the table's own Mark column (2015-16), '(must be consistent with B1 mark)', 'C1 mark' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_53_q02",
@@ -1419,7 +1766,8 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/C1.. in the table's own Mark column (2015-16), '(must be consistent with B1 mark)', 'C1 mark' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_53_q02",
@@ -1431,7 +1779,8 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/C1.. in the table's own Mark column (2015-16), '(must be consistent with B1 mark)', 'C1 mark' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_53_q02",
@@ -1443,7 +1792,8 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/C1.. in the table's own Mark column (2015-16), '(must be consistent with B1 mark)', 'C1 mark' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_53_q02",
@@ -1452,10 +1802,11 @@
 "part": "2(b)",
 "blocking": false,
 "rid": "14a2544f92",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_53_q02",
@@ -1464,10 +1815,11 @@
 "part": "2(c)(i)",
 "blocking": false,
 "rid": "8c5b714d59",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_53_q02",
@@ -1476,10 +1828,11 @@
 "part": "2(c)(ii)",
 "blocking": false,
 "rid": "eecba43ad0",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_53_q02",
@@ -1488,10 +1841,11 @@
 "part": "2(c)(iii)",
 "blocking": false,
 "rid": "03caf1b9f1",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_53_q02",
@@ -1500,10 +1854,11 @@
 "part": "2(d)(i)",
 "blocking": false,
 "rid": "af8dbd99bc",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2015ON_53_q02",
@@ -1512,10 +1867,11 @@
 "part": "",
 "blocking": false,
 "rid": "36631e8e6c",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016FM_12_q27",
@@ -1527,7 +1883,8 @@
 "status": "passed",
 "note": "MCQ options A-D drawn inside the figure / table (as A1-A3)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016FM_12_q39",
@@ -1539,7 +1896,8 @@
 "status": "passed",
 "note": "missing words are labels / numbers inside figures (as A1-A3)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016FM_12_q40",
@@ -1551,7 +1909,8 @@
 "status": "passed",
 "note": "missing words are labels / numbers inside figures (as A1-A3)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016FM_33_q02",
@@ -1560,10 +1919,11 @@
 "part": "2(i)",
 "blocking": false,
 "rid": "d6f0171166",
-"status": "fixed",
+"status": "verified",
 "note": "'(g) | (i) Limitations | (ii) Improvements': the table head was read as roman / letter labels (2(i), 2(g)(i)); now one row 2(g) marked as a whole (as A0 2009) and '(h) (i)' on one row = 2(h)(i) (2016 FM 33)",
 "pattern": 518,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2016FM_33_q02",
@@ -1575,7 +1935,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016FM_52_q01",
@@ -1587,7 +1948,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016FM_52_q02",
@@ -1599,7 +1961,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016MJ_11_q03",
@@ -1611,7 +1974,8 @@
 "status": "passed",
 "note": "'NOT TO SCALE' is a label of the figure, also in the picture (as A1)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016MJ_11_q06",
@@ -1623,7 +1987,8 @@
 "status": "passed",
 "note": "missing words are labels / numbers inside figures (as A1-A3)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016MJ_11_q11",
@@ -1635,7 +2000,8 @@
 "status": "passed",
 "note": "crop edges checked on the page: stored figures / grids whole, the cut line is outside the stored picture",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016MJ_12_q38",
@@ -1647,7 +2013,8 @@
 "status": "passed",
 "note": "missing words are labels / numbers inside figures (as A1-A3)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016MJ_13_q27",
@@ -1659,7 +2026,8 @@
 "status": "passed",
 "note": "missing words are labels / numbers inside figures (as A1-A3)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016MJ_13_q39",
@@ -1671,7 +2039,8 @@
 "status": "passed",
 "note": "missing words are labels / numbers inside figures (as A1-A3)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016MJ_22_q07",
@@ -1683,7 +2052,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016MJ_23_q05",
@@ -1695,7 +2065,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016MJ_23_q08",
@@ -1707,7 +2078,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016MJ_31_q01",
@@ -1719,7 +2091,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016MJ_31_q02",
@@ -1728,10 +2101,11 @@
 "part": "2(g)(ii)",
 "blocking": false,
 "rid": "de93277b42",
-"status": "fixed",
+"status": "verified",
 "note": "'(g) | (i) Limitations | (ii) Improvements': the table head was read as roman / letter labels (2(i), 2(g)(i)); now one row 2(g) marked as a whole (as A0 2009) and '(h) (i)' on one row = 2(h)(i) (2016 FM 33)",
 "pattern": 518,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2016MJ_31_q02",
@@ -1740,10 +2114,23 @@
 "part": "2(g)(ii)",
 "blocking": false,
 "rid": "d68a69d01d",
-"status": "fixed",
+"status": "verified",
 "note": "'(g) | (i) Limitations | (ii) Improvements': the table head was read as roman / letter labels (2(i), 2(g)(i)); now one row 2(g) marked as a whole (as A0 2009) and '(h) (i)' on one row = 2(h)(i) (2016 FM 33)",
 "pattern": 518,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
+},
+{
+"qid": "9702_2016MJ_31_q02",
+"check": "ms_align",
+"detail": "2(g)(parent)",
+"part": "2(g)",
+"blocking": false,
+"rid": "d969dbab6d",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2016MJ_31_q02",
@@ -1755,7 +2142,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016MJ_31_q02",
@@ -1764,10 +2152,23 @@
 "part": "2(g)(i)",
 "blocking": false,
 "rid": "692ef3a211",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
+},
+{
+"qid": "9702_2016MJ_31_q02",
+"check": "ms_table",
+"detail": "2(g): table / graph drawn as lines",
+"part": "2(g)",
+"blocking": false,
+"rid": "3c1add0e08",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2016MJ_32_q01",
@@ -1779,7 +2180,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016MJ_32_q02",
@@ -1788,10 +2190,11 @@
 "part": "2(g)(ii)",
 "blocking": false,
 "rid": "d83aac2d28",
-"status": "fixed",
+"status": "verified",
 "note": "'(g) | (i) Limitations | (ii) Improvements': the table head was read as roman / letter labels (2(i), 2(g)(i)); now one row 2(g) marked as a whole (as A0 2009) and '(h) (i)' on one row = 2(h)(i) (2016 FM 33)",
 "pattern": 518,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2016MJ_32_q02",
@@ -1800,10 +2203,11 @@
 "part": "2(g)(i)",
 "blocking": false,
 "rid": "7596c5d957",
-"status": "fixed",
+"status": "not fixed",
 "note": "'(g) | (i) Limitations | (ii) Improvements': the table head was read as roman / letter labels (2(i), 2(g)(i)); now one row 2(g) marked as a whole (as A0 2009) and '(h) (i)' on one row = 2(h)(i) (2016 FM 33)",
 "pattern": 518,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016MJ_32_q02",
@@ -1815,7 +2219,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016MJ_32_q02",
@@ -1824,10 +2229,11 @@
 "part": "",
 "blocking": false,
 "rid": "43d5cc7e67",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016MJ_33_q01",
@@ -1839,7 +2245,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016MJ_33_q02",
@@ -1848,10 +2255,11 @@
 "part": "2(g)(ii)",
 "blocking": false,
 "rid": "edf1d81246",
-"status": "fixed",
+"status": "verified",
 "note": "'(g) | (i) Limitations | (ii) Improvements': the table head was read as roman / letter labels (2(i), 2(g)(i)); now one row 2(g) marked as a whole (as A0 2009) and '(h) (i)' on one row = 2(h)(i) (2016 FM 33)",
 "pattern": 518,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2016MJ_33_q02",
@@ -1860,10 +2268,23 @@
 "part": "2(g)(ii)",
 "blocking": false,
 "rid": "f8f248b48b",
-"status": "fixed",
+"status": "verified",
 "note": "'(g) | (i) Limitations | (ii) Improvements': the table head was read as roman / letter labels (2(i), 2(g)(i)); now one row 2(g) marked as a whole (as A0 2009) and '(h) (i)' on one row = 2(h)(i) (2016 FM 33)",
 "pattern": 518,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
+},
+{
+"qid": "9702_2016MJ_33_q02",
+"check": "ms_align",
+"detail": "2(g)(parent)",
+"part": "2(g)",
+"blocking": false,
+"rid": "4f39f7bb7d",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2016MJ_33_q02",
@@ -1875,7 +2296,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016MJ_33_q02",
@@ -1884,10 +2306,23 @@
 "part": "2(g)(i)",
 "blocking": false,
 "rid": "2d426b83a9",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
+},
+{
+"qid": "9702_2016MJ_33_q02",
+"check": "ms_table",
+"detail": "2(g): table / graph drawn as lines",
+"part": "2(g)",
+"blocking": false,
+"rid": "49857e028d",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2016MJ_34_q01",
@@ -1899,7 +2334,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016MJ_34_q02",
@@ -1908,10 +2344,23 @@
 "part": "2(h)(ii)",
 "blocking": false,
 "rid": "fc8acc617d",
-"status": "fixed",
+"status": "verified",
 "note": "'(g) | (i) Limitations | (ii) Improvements': the table head was read as roman / letter labels (2(i), 2(g)(i)); now one row 2(g) marked as a whole (as A0 2009) and '(h) (i)' on one row = 2(h)(i) (2016 FM 33)",
 "pattern": 518,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
+},
+{
+"qid": "9702_2016MJ_34_q02",
+"check": "ms_align",
+"detail": "2(h)(parent)",
+"part": "2(h)",
+"blocking": false,
+"rid": "c33cf4b7f7",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2016MJ_34_q02",
@@ -1920,10 +2369,11 @@
 "part": "2(i)",
 "blocking": false,
 "rid": "5e5a27bdf2",
-"status": "fixed",
+"status": "verified",
 "note": "'(g) | (i) Limitations | (ii) Improvements': the table head was read as roman / letter labels (2(i), 2(g)(i)); now one row 2(g) marked as a whole (as A0 2009) and '(h) (i)' on one row = 2(h)(i) (2016 FM 33)",
 "pattern": 518,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2016MJ_34_q02",
@@ -1935,7 +2385,20 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
+},
+{
+"qid": "9702_2016MJ_34_q02",
+"check": "ms_table",
+"detail": "2(h): table / graph drawn as lines",
+"part": "2(h)",
+"blocking": false,
+"rid": "07e762a24d",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2016MJ_34_q02",
@@ -1944,10 +2407,11 @@
 "part": "2(i)",
 "blocking": false,
 "rid": "21ab69b368",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2016MJ_35_q01",
@@ -1959,7 +2423,8 @@
 "status": "passed",
 "note": "printed labels: numbered sub-items '1.' / '2.' under a roman (2017), practical letter part (i) with romans 2(i)(ii), a part the MS marks as a whole (2(b), 1(f)) or has no row for (2017 MJ 32 2(a)(iii), no marks) = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016MJ_35_q01",
@@ -1971,7 +2436,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016MJ_35_q02",
@@ -1980,10 +2446,11 @@
 "part": "2(f)(ii)",
 "blocking": false,
 "rid": "30e4901044",
-"status": "fixed",
+"status": "verified",
 "note": "'(g) | (i) Limitations | (ii) Improvements': the table head was read as roman / letter labels (2(i), 2(g)(i)); now one row 2(g) marked as a whole (as A0 2009) and '(h) (i)' on one row = 2(h)(i) (2016 FM 33)",
 "pattern": 518,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2016MJ_35_q02",
@@ -1992,10 +2459,23 @@
 "part": "2(f)(ii)",
 "blocking": false,
 "rid": "4e0cdeca28",
-"status": "fixed",
+"status": "verified",
 "note": "'(g) | (i) Limitations | (ii) Improvements': the table head was read as roman / letter labels (2(i), 2(g)(i)); now one row 2(g) marked as a whole (as A0 2009) and '(h) (i)' on one row = 2(h)(i) (2016 FM 33)",
 "pattern": 518,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
+},
+{
+"qid": "9702_2016MJ_35_q02",
+"check": "ms_align",
+"detail": "2(f)(parent)",
+"part": "2(f)",
+"blocking": false,
+"rid": "6ef87774a4",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2016MJ_35_q02",
@@ -2007,7 +2487,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016MJ_35_q02",
@@ -2016,10 +2497,23 @@
 "part": "2(f)(i)",
 "blocking": false,
 "rid": "122682ef29",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
+},
+{
+"qid": "9702_2016MJ_35_q02",
+"check": "ms_table",
+"detail": "2(f): table / graph drawn as lines",
+"part": "2(f)",
+"blocking": false,
+"rid": "8b8958b1e0",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2016MJ_41_q05",
@@ -2031,7 +2525,8 @@
 "status": "passed",
 "note": "all sheets read (2017 landscape tables, structured portrait 2015-16): rows, fractions, tables, D-lists as printed",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016MJ_51_q01",
@@ -2043,7 +2538,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2016MJ_51_q02",
@@ -2055,7 +2551,164 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
+},
+{
+"qid": "9702_2016MJ_51_q02",
+"check": "ms_sweep",
+"detail": "code in answer A1",
+"part": "",
+"blocking": false,
+"rid": "fb44e1fde5",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
+},
+{
+"qid": "9702_2016MJ_51_q02",
+"check": "ms_sweep",
+"detail": "code in answer C1",
+"part": "",
+"blocking": false,
+"rid": "0c2d384225",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
+},
+{
+"qid": "9702_2016MJ_51_q02",
+"check": "ms_sweep",
+"detail": "code in answer C2",
+"part": "",
+"blocking": false,
+"rid": "012f197696",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
+},
+{
+"qid": "9702_2016MJ_51_q02",
+"check": "ms_sweep",
+"detail": "code in answer C3",
+"part": "",
+"blocking": false,
+"rid": "e3b2f104da",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
+},
+{
+"qid": "9702_2016MJ_51_q02",
+"check": "ms_sweep",
+"detail": "code in answer C4",
+"part": "",
+"blocking": false,
+"rid": "6b6fa175a7",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
+},
+{
+"qid": "9702_2016MJ_51_q02",
+"check": "ms_table",
+"detail": "2(b): table / graph drawn as lines",
+"part": "2(b)",
+"blocking": false,
+"rid": "89940bb3ec",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
+},
+{
+"qid": "9702_2016MJ_51_q02",
+"check": "ms_table",
+"detail": "2(c)(i): table / graph drawn as lines",
+"part": "2(c)(i)",
+"blocking": false,
+"rid": "1e82eebbab",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
+},
+{
+"qid": "9702_2016MJ_51_q02",
+"check": "ms_table",
+"detail": "2(c)(ii): table / graph drawn as lines",
+"part": "2(c)(ii)",
+"blocking": false,
+"rid": "759e59e752",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
+},
+{
+"qid": "9702_2016MJ_51_q02",
+"check": "ms_table",
+"detail": "2(c)(iii): table / graph drawn as lines",
+"part": "2(c)(iii)",
+"blocking": false,
+"rid": "1ce0d09aac",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
+},
+{
+"qid": "9702_2016MJ_51_q02",
+"check": "ms_table",
+"detail": "2(d)(i): table / graph drawn as lines",
+"part": "2(d)(i)",
+"blocking": false,
+"rid": "75d5912fb5",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
+},
+{
+"qid": "9702_2016MJ_51_q02",
+"check": "ms_table",
+"detail": "2(e): table / graph drawn as lines",
+"part": "2(e)",
+"blocking": false,
+"rid": "b7cb88292c",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
+},
+{
+"qid": "9702_2016MJ_51_q02",
+"check": "ms_table",
+"detail": "2: table / graph drawn as lines",
+"part": "",
+"blocking": false,
+"rid": "c9d1489839",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
+},
+{
+"qid": "9702_2016MJ_51_q02",
+"check": "ms_table",
+"detail": "row 9: table / graph drawn as lines",
+"part": "",
+"blocking": false,
+"rid": "c6b46c06da",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2016MJ_52_q01",
@@ -2067,7 +2720,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2016MJ_52_q02",
@@ -2079,7 +2733,164 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
+},
+{
+"qid": "9702_2016MJ_52_q02",
+"check": "ms_sweep",
+"detail": "code in answer A1",
+"part": "",
+"blocking": false,
+"rid": "3025860c2e",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
+},
+{
+"qid": "9702_2016MJ_52_q02",
+"check": "ms_sweep",
+"detail": "code in answer C1",
+"part": "",
+"blocking": false,
+"rid": "744caaaa8d",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
+},
+{
+"qid": "9702_2016MJ_52_q02",
+"check": "ms_sweep",
+"detail": "code in answer C2",
+"part": "",
+"blocking": false,
+"rid": "414fabe989",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
+},
+{
+"qid": "9702_2016MJ_52_q02",
+"check": "ms_sweep",
+"detail": "code in answer C3",
+"part": "",
+"blocking": false,
+"rid": "519a556c80",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
+},
+{
+"qid": "9702_2016MJ_52_q02",
+"check": "ms_sweep",
+"detail": "code in answer C4",
+"part": "",
+"blocking": false,
+"rid": "94c2d2cd28",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
+},
+{
+"qid": "9702_2016MJ_52_q02",
+"check": "ms_table",
+"detail": "2(b): table / graph drawn as lines",
+"part": "2(b)",
+"blocking": false,
+"rid": "0fe878f4ca",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
+},
+{
+"qid": "9702_2016MJ_52_q02",
+"check": "ms_table",
+"detail": "2(c)(i): table / graph drawn as lines",
+"part": "2(c)(i)",
+"blocking": false,
+"rid": "0c025b917c",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
+},
+{
+"qid": "9702_2016MJ_52_q02",
+"check": "ms_table",
+"detail": "2(c)(ii): table / graph drawn as lines",
+"part": "2(c)(ii)",
+"blocking": false,
+"rid": "d41c1a43bc",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
+},
+{
+"qid": "9702_2016MJ_52_q02",
+"check": "ms_table",
+"detail": "2(c)(iii): table / graph drawn as lines",
+"part": "2(c)(iii)",
+"blocking": false,
+"rid": "7b3f4b8812",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
+},
+{
+"qid": "9702_2016MJ_52_q02",
+"check": "ms_table",
+"detail": "2(d)(i): table / graph drawn as lines",
+"part": "2(d)(i)",
+"blocking": false,
+"rid": "394c1fd5ee",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
+},
+{
+"qid": "9702_2016MJ_52_q02",
+"check": "ms_table",
+"detail": "2(e): table / graph drawn as lines",
+"part": "2(e)",
+"blocking": false,
+"rid": "e3b2b16bfd",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
+},
+{
+"qid": "9702_2016MJ_52_q02",
+"check": "ms_table",
+"detail": "2: table / graph drawn as lines",
+"part": "",
+"blocking": false,
+"rid": "58b7110ba4",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
+},
+{
+"qid": "9702_2016MJ_52_q02",
+"check": "ms_table",
+"detail": "row 8: table / graph drawn as lines",
+"part": "",
+"blocking": false,
+"rid": "9828c5224d",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2016ON_11_q30",
@@ -2091,7 +2902,8 @@
 "status": "passed",
 "note": "MCQ options A-D drawn inside the figure / table (as A1-A3)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_13_q30",
@@ -2103,7 +2915,8 @@
 "status": "passed",
 "note": "MCQ options A-D drawn inside the figure / table (as A1-A3)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_21_q03",
@@ -2115,7 +2928,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_21_q06",
@@ -2127,7 +2941,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_22_q05",
@@ -2139,7 +2954,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_22_q06",
@@ -2151,7 +2967,8 @@
 "status": "known",
 "note": "as ms_sweep: copied as printed",
 "pattern": 519,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_22_q06",
@@ -2163,7 +2980,8 @@
 "status": "known",
 "note": "one unit wider than the page: the question is copied as printed ('same' layout, B1 [1] in the picture): text and marks right",
 "pattern": 519,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_22_q06",
@@ -2175,7 +2993,8 @@
 "status": "known",
 "note": "one unit wider than the page: the question is copied as printed ('same' layout, B1 [1] in the picture): text and marks right",
 "pattern": 519,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_22_q06",
@@ -2187,7 +3006,8 @@
 "status": "known",
 "note": "one unit wider than the page: the question is copied as printed ('same' layout, B1 [1] in the picture): text and marks right",
 "pattern": 519,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_22_q06",
@@ -2199,7 +3019,8 @@
 "status": "known",
 "note": "one unit wider than the page: the question is copied as printed ('same' layout, B1 [1] in the picture): text and marks right",
 "pattern": 519,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_22_q06",
@@ -2211,7 +3032,8 @@
 "status": "known",
 "note": "one unit wider than the page: the question is copied as printed ('same' layout, B1 [1] in the picture): text and marks right",
 "pattern": 519,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_22_q06",
@@ -2223,7 +3045,8 @@
 "status": "known",
 "note": "one unit wider than the page: the question is copied as printed ('same' layout, B1 [1] in the picture): text and marks right",
 "pattern": 519,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_22_q06",
@@ -2235,7 +3058,8 @@
 "status": "known",
 "note": "one unit wider than the page: the question is copied as printed ('same' layout, B1 [1] in the picture): text and marks right",
 "pattern": 519,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_22_q06",
@@ -2247,7 +3071,8 @@
 "status": "known",
 "note": "one unit wider than the page: the question is copied as printed ('same' layout, B1 [1] in the picture): text and marks right",
 "pattern": 519,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_22_q06",
@@ -2259,7 +3084,8 @@
 "status": "known",
 "note": "one unit wider than the page: the question is copied as printed ('same' layout, B1 [1] in the picture): text and marks right",
 "pattern": 519,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_22_q06",
@@ -2271,7 +3097,8 @@
 "status": "known",
 "note": "one unit wider than the page: the question is copied as printed ('same' layout, B1 [1] in the picture): text and marks right",
 "pattern": 519,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_22_q06",
@@ -2283,7 +3110,8 @@
 "status": "known",
 "note": "one unit wider than the page: the question is copied as printed ('same' layout, B1 [1] in the picture): text and marks right",
 "pattern": 519,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_23_q03",
@@ -2295,7 +3123,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_23_q06",
@@ -2307,7 +3136,20 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
+},
+{
+"qid": "9702_2016ON_31_q02",
+"check": "ms_align",
+"detail": "2(h)(parent)",
+"part": "2(h)",
+"blocking": false,
+"rid": "3bc0ca2fad",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2016ON_31_q02",
@@ -2316,10 +3158,11 @@
 "part": "2(i)",
 "blocking": false,
 "rid": "4685c8d381",
-"status": "fixed",
+"status": "verified",
 "note": "'(g) | (i) Limitations | (ii) Improvements': the table head was read as roman / letter labels (2(i), 2(g)(i)); now one row 2(g) marked as a whole (as A0 2009) and '(h) (i)' on one row = 2(h)(i) (2016 FM 33)",
 "pattern": 518,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2016ON_31_q02",
@@ -2331,7 +3174,20 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
+},
+{
+"qid": "9702_2016ON_31_q02",
+"check": "ms_table",
+"detail": "2(h): table / graph drawn as lines",
+"part": "2(h)",
+"blocking": false,
+"rid": "6f9907d8e5",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2016ON_31_q02",
@@ -2340,10 +3196,23 @@
 "part": "2(i)",
 "blocking": false,
 "rid": "17452d40d3",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
+},
+{
+"qid": "9702_2016ON_33_q02",
+"check": "ms_align",
+"detail": "2(h)(parent)",
+"part": "2(h)",
+"blocking": false,
+"rid": "33692f8729",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2016ON_33_q02",
@@ -2352,10 +3221,11 @@
 "part": "2(i)",
 "blocking": false,
 "rid": "11714d3174",
-"status": "fixed",
+"status": "verified",
 "note": "'(g) | (i) Limitations | (ii) Improvements': the table head was read as roman / letter labels (2(i), 2(g)(i)); now one row 2(g) marked as a whole (as A0 2009) and '(h) (i)' on one row = 2(h)(i) (2016 FM 33)",
 "pattern": 518,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2016ON_33_q02",
@@ -2367,7 +3237,20 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
+},
+{
+"qid": "9702_2016ON_33_q02",
+"check": "ms_table",
+"detail": "2(h): table / graph drawn as lines",
+"part": "2(h)",
+"blocking": false,
+"rid": "c7f779fc0c",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2016ON_33_q02",
@@ -2376,10 +3259,23 @@
 "part": "2(i)",
 "blocking": false,
 "rid": "b066b27acc",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
+},
+{
+"qid": "9702_2016ON_34_q02",
+"check": "ms_align",
+"detail": "2(h)(parent)",
+"part": "2(h)",
+"blocking": false,
+"rid": "63a0dfa261",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2016ON_34_q02",
@@ -2388,10 +3284,11 @@
 "part": "2(i)",
 "blocking": false,
 "rid": "70a2cbe4f9",
-"status": "fixed",
+"status": "verified",
 "note": "'(g) | (i) Limitations | (ii) Improvements': the table head was read as roman / letter labels (2(i), 2(g)(i)); now one row 2(g) marked as a whole (as A0 2009) and '(h) (i)' on one row = 2(h)(i) (2016 FM 33)",
 "pattern": 518,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2016ON_34_q02",
@@ -2403,7 +3300,20 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
+},
+{
+"qid": "9702_2016ON_34_q02",
+"check": "ms_table",
+"detail": "2(h): table / graph drawn as lines",
+"part": "2(h)",
+"blocking": false,
+"rid": "079f1b380e",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2016ON_34_q02",
@@ -2412,10 +3322,11 @@
 "part": "2(i)",
 "blocking": false,
 "rid": "52d5a21bf7",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2016ON_35_q02",
@@ -2424,10 +3335,23 @@
 "part": "2(g)(ii)",
 "blocking": false,
 "rid": "253220fc89",
-"status": "fixed",
+"status": "verified",
 "note": "'(g) | (i) Limitations | (ii) Improvements': the table head was read as roman / letter labels (2(i), 2(g)(i)); now one row 2(g) marked as a whole (as A0 2009) and '(h) (i)' on one row = 2(h)(i) (2016 FM 33)",
 "pattern": 518,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
+},
+{
+"qid": "9702_2016ON_35_q02",
+"check": "ms_align",
+"detail": "2(g)(parent)",
+"part": "2(g)",
+"blocking": false,
+"rid": "f14d7b2d68",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2016ON_35_q02",
@@ -2439,7 +3363,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_35_q02",
@@ -2448,10 +3373,23 @@
 "part": "2(g)(i)",
 "blocking": false,
 "rid": "b3abb99dda",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
+},
+{
+"qid": "9702_2016ON_35_q02",
+"check": "ms_table",
+"detail": "2(g): table / graph drawn as lines",
+"part": "2(g)",
+"blocking": false,
+"rid": "a486f2c754",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2016ON_36_q02",
@@ -2460,10 +3398,11 @@
 "part": "2(g)(ii)",
 "blocking": false,
 "rid": "08557d665a",
-"status": "fixed",
+"status": "verified",
 "note": "'(g) | (i) Limitations | (ii) Improvements': the table head was read as roman / letter labels (2(i), 2(g)(i)); now one row 2(g) marked as a whole (as A0 2009) and '(h) (i)' on one row = 2(h)(i) (2016 FM 33)",
 "pattern": 518,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2016ON_36_q02",
@@ -2472,10 +3411,23 @@
 "part": "2(g)(ii)",
 "blocking": false,
 "rid": "6049f7e14b",
-"status": "fixed",
+"status": "verified",
 "note": "'(g) | (i) Limitations | (ii) Improvements': the table head was read as roman / letter labels (2(i), 2(g)(i)); now one row 2(g) marked as a whole (as A0 2009) and '(h) (i)' on one row = 2(h)(i) (2016 FM 33)",
 "pattern": 518,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
+},
+{
+"qid": "9702_2016ON_36_q02",
+"check": "ms_align",
+"detail": "2(g)(parent)",
+"part": "2(g)",
+"blocking": false,
+"rid": "29e2d36a0c",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2016ON_36_q02",
@@ -2487,7 +3439,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_36_q02",
@@ -2496,10 +3449,23 @@
 "part": "2(g)(i)",
 "blocking": false,
 "rid": "8e89587bfa",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
+},
+{
+"qid": "9702_2016ON_36_q02",
+"check": "ms_table",
+"detail": "2(g): table / graph drawn as lines",
+"part": "2(g)",
+"blocking": false,
+"rid": "35e49bf9a8",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2016ON_42_q07",
@@ -2511,7 +3477,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_42_q14",
@@ -2523,7 +3490,8 @@
 "status": "passed",
 "note": "missing words are labels / numbers inside figures (as A1-A3)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_51_q01",
@@ -2532,10 +3500,11 @@
 "part": "",
 "blocking": false,
 "rid": "1a7235db9b",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_51_q01",
@@ -2544,10 +3513,11 @@
 "part": "",
 "blocking": false,
 "rid": "749a0f171a",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_51_q02",
@@ -2559,7 +3529,8 @@
 "status": "passed",
 "note": "crop edges checked on the page: stored figures / grids whole, the cut line is outside the stored picture",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_51_q02",
@@ -2568,10 +3539,11 @@
 "part": "2(b)",
 "blocking": false,
 "rid": "81cc09d974",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_51_q02",
@@ -2580,10 +3552,11 @@
 "part": "2(c)(i)",
 "blocking": false,
 "rid": "066737d156",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_51_q02",
@@ -2592,10 +3565,11 @@
 "part": "2(c)(ii)",
 "blocking": false,
 "rid": "70a43a5a4d",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_51_q02",
@@ -2604,10 +3578,11 @@
 "part": "2(c)(iii)",
 "blocking": false,
 "rid": "31c0df29ef",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_51_q02",
@@ -2616,10 +3591,11 @@
 "part": "2(d)(i)",
 "blocking": false,
 "rid": "d23b81494f",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_51_q02",
@@ -2628,10 +3604,11 @@
 "part": "",
 "blocking": false,
 "rid": "1c3010c1eb",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2016ON_52_q01",
@@ -2640,10 +3617,11 @@
 "part": "",
 "blocking": false,
 "rid": "6a6c42a4e3",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_52_q01",
@@ -2652,10 +3630,11 @@
 "part": "",
 "blocking": false,
 "rid": "7b45520f82",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_52_q02",
@@ -2667,7 +3646,8 @@
 "status": "passed",
 "note": "crop edges checked on the page: stored figures / grids whole, the cut line is outside the stored picture",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_52_q02",
@@ -2679,7 +3659,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_52_q02",
@@ -2688,10 +3669,11 @@
 "part": "2(b)",
 "blocking": false,
 "rid": "ec3e2b8106",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_52_q02",
@@ -2700,10 +3682,11 @@
 "part": "2(c)(i)",
 "blocking": false,
 "rid": "cc112a1567",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_52_q02",
@@ -2712,10 +3695,11 @@
 "part": "2(c)(ii)",
 "blocking": false,
 "rid": "12590bb90f",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_52_q02",
@@ -2724,10 +3708,11 @@
 "part": "2(c)(iv)",
 "blocking": false,
 "rid": "3b883546d3",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_52_q02",
@@ -2736,10 +3721,11 @@
 "part": "2(d)",
 "blocking": false,
 "rid": "2662aab607",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_53_q01",
@@ -2748,10 +3734,11 @@
 "part": "",
 "blocking": false,
 "rid": "213cd40fba",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_53_q01",
@@ -2760,10 +3747,11 @@
 "part": "",
 "blocking": false,
 "rid": "dff5f6edb2",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_53_q02",
@@ -2772,10 +3760,11 @@
 "part": "2(b)",
 "blocking": false,
 "rid": "6a67351424",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_53_q02",
@@ -2784,10 +3773,11 @@
 "part": "2(c)(i)",
 "blocking": false,
 "rid": "80eeb43156",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_53_q02",
@@ -2796,10 +3786,11 @@
 "part": "2(c)(ii)",
 "blocking": false,
 "rid": "2bbb0107d4",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_53_q02",
@@ -2808,10 +3799,11 @@
 "part": "2(c)(iii)",
 "blocking": false,
 "rid": "612b9a34a7",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_53_q02",
@@ -2820,10 +3812,11 @@
 "part": "2(d)(i)",
 "blocking": false,
 "rid": "707800c28d",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2016ON_53_q02",
@@ -2832,10 +3825,11 @@
 "part": "",
 "blocking": false,
 "rid": "45cf4baf9a",
-"status": "fixed",
+"status": "verified",
 "note": "2015-16 ruled portrait tables (limitations / improvements, planning Mark | Expected Answer | Guidance) were re-wrapped word by word: now rigid, scaled to our column, pieces over a page break lined up; planning lists re-flowed with hanging indents (522); 2016 MJ 5x q2 rows restored (521)",
 "pattern": 517,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2017FM_22_q02",
@@ -2847,7 +3841,8 @@
 "status": "passed",
 "note": "printed labels: numbered sub-items '1.' / '2.' under a roman (2017), practical letter part (i) with romans 2(i)(ii), a part the MS marks as a whole (2(b), 1(f)) or has no row for (2017 MJ 32 2(a)(iii), no marks) = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017FM_22_q02",
@@ -2859,7 +3854,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017FM_22_q05",
@@ -2871,7 +3867,8 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/C1.. in the table's own Mark column (2015-16), '(must be consistent with B1 mark)', 'C1 mark' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017FM_22_q06",
@@ -2883,7 +3880,8 @@
 "status": "passed",
 "note": "printed labels: numbered sub-items '1.' / '2.' under a roman (2017), practical letter part (i) with romans 2(i)(ii), a part the MS marks as a whole (2(b), 1(f)) or has no row for (2017 MJ 32 2(a)(iii), no marks) = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017FM_22_q06",
@@ -2895,7 +3893,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017FM_42_q05",
@@ -2907,7 +3906,8 @@
 "status": "passed",
 "note": "crop edges checked on the page: stored figures / grids whole, the cut line is outside the stored picture",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017FM_42_q05",
@@ -2919,7 +3919,8 @@
 "status": "passed",
 "note": "all sheets read (2017 landscape tables, structured portrait 2015-16): rows, fractions, tables, D-lists as printed",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017FM_42_q12",
@@ -2931,7 +3932,8 @@
 "status": "passed",
 "note": "missing words are labels / numbers inside figures (as A1-A3)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017FM_42_q12",
@@ -2943,7 +3945,8 @@
 "status": "passed",
 "note": "printed labels: numbered sub-items '1.' / '2.' under a roman (2017), practical letter part (i) with romans 2(i)(ii), a part the MS marks as a whole (2(b), 1(f)) or has no row for (2017 MJ 32 2(a)(iii), no marks) = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017FM_52_q02",
@@ -2955,7 +3958,8 @@
 "status": "passed",
 "note": "all sheets read (2017 landscape tables, structured portrait 2015-16): rows, fractions, tables, D-lists as printed",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017MJ_11_q05",
@@ -2967,7 +3971,8 @@
 "status": "passed",
 "note": "MCQ options A-D drawn inside the figure / table (as A1-A3)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017MJ_11_q20",
@@ -2979,7 +3984,8 @@
 "status": "passed",
 "note": "missing words are labels / numbers inside figures (as A1-A3)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017MJ_12_q18",
@@ -2991,7 +3997,8 @@
 "status": "passed",
 "note": "missing words are labels / numbers inside figures (as A1-A3)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017MJ_13_q15",
@@ -3003,7 +4010,8 @@
 "status": "passed",
 "note": "missing words are labels / numbers inside figures (as A1-A3)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017MJ_13_q29",
@@ -3015,7 +4023,8 @@
 "status": "passed",
 "note": "MCQ options A-D drawn inside the figure / table (as A1-A3)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017MJ_13_q37",
@@ -3027,7 +4036,8 @@
 "status": "passed",
 "note": "missing words are labels / numbers inside figures (as A1-A3)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017MJ_13_q39",
@@ -3039,7 +4049,8 @@
 "status": "passed",
 "note": "missing words are labels / numbers inside figures (as A1-A3)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017MJ_21_q01",
@@ -3051,7 +4062,8 @@
 "status": "passed",
 "note": "printed labels: numbered sub-items '1.' / '2.' under a roman (2017), practical letter part (i) with romans 2(i)(ii), a part the MS marks as a whole (2(b), 1(f)) or has no row for (2017 MJ 32 2(a)(iii), no marks) = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017MJ_21_q02",
@@ -3063,7 +4075,8 @@
 "status": "passed",
 "note": "printed labels: numbered sub-items '1.' / '2.' under a roman (2017), practical letter part (i) with romans 2(i)(ii), a part the MS marks as a whole (2(b), 1(f)) or has no row for (2017 MJ 32 2(a)(iii), no marks) = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017MJ_21_q07",
@@ -3075,7 +4088,8 @@
 "status": "passed",
 "note": "all sheets read (2017 landscape tables, structured portrait 2015-16): rows, fractions, tables, D-lists as printed",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017MJ_22_q03",
@@ -3087,7 +4101,8 @@
 "status": "passed",
 "note": "crop edges checked on the page: stored figures / grids whole, the cut line is outside the stored picture",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017MJ_22_q04",
@@ -3099,7 +4114,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017MJ_22_q07",
@@ -3111,7 +4127,8 @@
 "status": "passed",
 "note": "printed labels: numbered sub-items '1.' / '2.' under a roman (2017), practical letter part (i) with romans 2(i)(ii), a part the MS marks as a whole (2(b), 1(f)) or has no row for (2017 MJ 32 2(a)(iii), no marks) = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017MJ_23_q07",
@@ -3123,7 +4140,8 @@
 "status": "passed",
 "note": "missing words are labels / numbers inside figures (as A1-A3)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017MJ_23_q07",
@@ -3135,7 +4153,8 @@
 "status": "passed",
 "note": "all sheets read (2017 landscape tables, structured portrait 2015-16): rows, fractions, tables, D-lists as printed",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017MJ_31_q02",
@@ -3147,7 +4166,8 @@
 "status": "passed",
 "note": "printed labels: numbered sub-items '1.' / '2.' under a roman (2017), practical letter part (i) with romans 2(i)(ii), a part the MS marks as a whole (2(b), 1(f)) or has no row for (2017 MJ 32 2(a)(iii), no marks) = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017MJ_32_q02",
@@ -3159,7 +4179,8 @@
 "status": "passed",
 "note": "2(a)(iii) is an instruction step with no marks: the MS has no row for it (= print)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017MJ_32_q02",
@@ -3171,7 +4192,8 @@
 "status": "passed",
 "note": "printed labels: numbered sub-items '1.' / '2.' under a roman (2017), practical letter part (i) with romans 2(i)(ii), a part the MS marks as a whole (2(b), 1(f)) or has no row for (2017 MJ 32 2(a)(iii), no marks) = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017MJ_41_q04",
@@ -3183,7 +4205,8 @@
 "status": "passed",
 "note": "all sheets read (2017 landscape tables, structured portrait 2015-16): rows, fractions, tables, D-lists as printed",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017MJ_41_q06",
@@ -3195,7 +4218,8 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/C1.. in the table's own Mark column (2015-16), '(must be consistent with B1 mark)', 'C1 mark' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017MJ_41_q06",
@@ -3207,7 +4231,8 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/C1.. in the table's own Mark column (2015-16), '(must be consistent with B1 mark)', 'C1 mark' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017MJ_41_q08",
@@ -3219,7 +4244,8 @@
 "status": "passed",
 "note": "all sheets read (2017 landscape tables, structured portrait 2015-16): rows, fractions, tables, D-lists as printed",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017MJ_41_q10",
@@ -3231,7 +4257,8 @@
 "status": "passed",
 "note": "crop edges checked on the page: stored figures / grids whole, the cut line is outside the stored picture",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017MJ_41_q12",
@@ -3243,7 +4270,8 @@
 "status": "passed",
 "note": "missing words are labels / numbers inside figures (as A1-A3)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017MJ_42_q04",
@@ -3255,7 +4283,8 @@
 "status": "passed",
 "note": "all sheets read (2017 landscape tables, structured portrait 2015-16): rows, fractions, tables, D-lists as printed",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017MJ_42_q10",
@@ -3267,7 +4296,8 @@
 "status": "passed",
 "note": "printed labels: numbered sub-items '1.' / '2.' under a roman (2017), practical letter part (i) with romans 2(i)(ii), a part the MS marks as a whole (2(b), 1(f)) or has no row for (2017 MJ 32 2(a)(iii), no marks) = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017MJ_42_q12",
@@ -3279,7 +4309,8 @@
 "status": "passed",
 "note": "missing words are labels / numbers inside figures (as A1-A3)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017MJ_43_q10",
@@ -3291,7 +4322,8 @@
 "status": "passed",
 "note": "crop edges checked on the page: stored figures / grids whole, the cut line is outside the stored picture",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017MJ_43_q12",
@@ -3303,7 +4335,8 @@
 "status": "passed",
 "note": "missing words are labels / numbers inside figures (as A1-A3)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017MJ_51_q02",
@@ -3315,7 +4348,8 @@
 "status": "passed",
 "note": "all sheets read (2017 landscape tables, structured portrait 2015-16): rows, fractions, tables, D-lists as printed",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017MJ_52_q01",
@@ -3327,7 +4361,8 @@
 "status": "passed",
 "note": "all sheets read (2017 landscape tables, structured portrait 2015-16): rows, fractions, tables, D-lists as printed",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017MJ_52_q01",
@@ -3339,7 +4374,8 @@
 "status": "passed",
 "note": "all sheets read (2017 landscape tables, structured portrait 2015-16): rows, fractions, tables, D-lists as printed",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017MJ_52_q02",
@@ -3351,7 +4387,8 @@
 "status": "passed",
 "note": "all sheets read (2017 landscape tables, structured portrait 2015-16): rows, fractions, tables, D-lists as printed",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017ON_11_q16",
@@ -3363,7 +4400,8 @@
 "status": "passed",
 "note": "missing words are labels / numbers inside figures (as A1-A3)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017ON_11_q25",
@@ -3375,7 +4413,8 @@
 "status": "passed",
 "note": "'NOT TO SCALE' is a label of the figure, also in the picture (as A1)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017ON_12_q17",
@@ -3387,7 +4426,8 @@
 "status": "passed",
 "note": "crop edges checked on the page: stored figures / grids whole, the cut line is outside the stored picture",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017ON_12_q17",
@@ -3399,7 +4439,8 @@
 "status": "known",
 "note": "2017 ON 12 q17: the drawing found as two overlapping figures (the question line with a stacked fraction not taken as prose); options now LaTeX (520), the double drawing known",
 "pattern": 520,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017ON_12_q17",
@@ -3411,7 +4452,8 @@
 "status": "known",
 "note": "2017 ON 12 q17: the drawing found as two overlapping figures (the question line with a stacked fraction not taken as prose); options now LaTeX (520), the double drawing known",
 "pattern": 520,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2017ON_12_q17",
@@ -3423,7 +4465,8 @@
 "status": "known",
 "note": "2017 ON 12 q17: the drawing found as two overlapping figures (the question line with a stacked fraction not taken as prose); options now LaTeX (520), the double drawing known",
 "pattern": 520,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2017ON_12_q17",
@@ -3435,7 +4478,8 @@
 "status": "known",
 "note": "2017 ON 12 q17: the drawing found as two overlapping figures (the question line with a stacked fraction not taken as prose); options now LaTeX (520), the double drawing known",
 "pattern": 520,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2017ON_12_q17",
@@ -3447,7 +4491,8 @@
 "status": "known",
 "note": "2017 ON 12 q17: the drawing found as two overlapping figures (the question line with a stacked fraction not taken as prose); options now LaTeX (520), the double drawing known",
 "pattern": 520,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2017ON_13_q02",
@@ -3459,7 +4504,8 @@
 "status": "passed",
 "note": "missing words are labels / numbers inside figures (as A1-A3)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017ON_13_q31",
@@ -3471,7 +4517,8 @@
 "status": "passed",
 "note": "MCQ options A-D drawn inside the figure / table (as A1-A3)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017ON_31_q02",
@@ -3483,7 +4530,8 @@
 "status": "passed",
 "note": "printed labels: numbered sub-items '1.' / '2.' under a roman (2017), practical letter part (i) with romans 2(i)(ii), a part the MS marks as a whole (2(b), 1(f)) or has no row for (2017 MJ 32 2(a)(iii), no marks) = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017ON_33_q02",
@@ -3495,7 +4543,8 @@
 "status": "passed",
 "note": "missing words are labels / numbers inside figures (as A1-A3)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017ON_33_q02",
@@ -3507,7 +4556,8 @@
 "status": "passed",
 "note": "printed labels: numbered sub-items '1.' / '2.' under a roman (2017), practical letter part (i) with romans 2(i)(ii), a part the MS marks as a whole (2(b), 1(f)) or has no row for (2017 MJ 32 2(a)(iii), no marks) = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017ON_34_q02",
@@ -3519,7 +4569,8 @@
 "status": "passed",
 "note": "printed labels: numbered sub-items '1.' / '2.' under a roman (2017), practical letter part (i) with romans 2(i)(ii), a part the MS marks as a whole (2(b), 1(f)) or has no row for (2017 MJ 32 2(a)(iii), no marks) = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017ON_36_q02",
@@ -3531,7 +4582,8 @@
 "status": "passed",
 "note": "printed labels: numbered sub-items '1.' / '2.' under a roman (2017), practical letter part (i) with romans 2(i)(ii), a part the MS marks as a whole (2(b), 1(f)) or has no row for (2017 MJ 32 2(a)(iii), no marks) = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017ON_41_q03",
@@ -3543,7 +4595,8 @@
 "status": "passed",
 "note": "all sheets read (2017 landscape tables, structured portrait 2015-16): rows, fractions, tables, D-lists as printed",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017ON_41_q09",
@@ -3555,7 +4608,8 @@
 "status": "passed",
 "note": "hint only: codes / OR rows / 'max' groups, the limitations table marked (i)+(ii) together (4 max each, as A0), planning codes in the printed Mark column; sheets read, marks = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017ON_41_q09",
@@ -3567,7 +4621,8 @@
 "status": "passed",
 "note": "all sheets read (2017 landscape tables, structured portrait 2015-16): rows, fractions, tables, D-lists as printed",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017ON_41_q10",
@@ -3579,7 +4634,8 @@
 "status": "passed",
 "note": "all sheets read (2017 landscape tables, structured portrait 2015-16): rows, fractions, tables, D-lists as printed",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017ON_42_q02",
@@ -3591,7 +4647,8 @@
 "status": "passed",
 "note": "all sheets read (2017 landscape tables, structured portrait 2015-16): rows, fractions, tables, D-lists as printed",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017ON_42_q04",
@@ -3603,7 +4660,8 @@
 "status": "passed",
 "note": "all sheets read (2017 landscape tables, structured portrait 2015-16): rows, fractions, tables, D-lists as printed",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017ON_42_q05",
@@ -3615,7 +4673,8 @@
 "status": "passed",
 "note": "all sheets read (2017 landscape tables, structured portrait 2015-16): rows, fractions, tables, D-lists as printed",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017ON_42_q05",
@@ -3627,7 +4686,8 @@
 "status": "passed",
 "note": "all sheets read (2017 landscape tables, structured portrait 2015-16): rows, fractions, tables, D-lists as printed",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017ON_42_q06",
@@ -3639,7 +4699,8 @@
 "status": "passed",
 "note": "all sheets read (2017 landscape tables, structured portrait 2015-16): rows, fractions, tables, D-lists as printed",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017ON_42_q08",
@@ -3651,7 +4712,8 @@
 "status": "passed",
 "note": "all sheets read (2017 landscape tables, structured portrait 2015-16): rows, fractions, tables, D-lists as printed",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017ON_51_q01",
@@ -3663,7 +4725,8 @@
 "status": "passed",
 "note": "all sheets read (2017 landscape tables, structured portrait 2015-16): rows, fractions, tables, D-lists as printed",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017ON_51_q02",
@@ -3675,7 +4738,8 @@
 "status": "passed",
 "note": "all sheets read (2017 landscape tables, structured portrait 2015-16): rows, fractions, tables, D-lists as printed",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017ON_52_q01",
@@ -3687,7 +4751,8 @@
 "status": "passed",
 "note": "all sheets read (2017 landscape tables, structured portrait 2015-16): rows, fractions, tables, D-lists as printed",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017ON_52_q01",
@@ -3699,7 +4764,8 @@
 "status": "passed",
 "note": "all sheets read (2017 landscape tables, structured portrait 2015-16): rows, fractions, tables, D-lists as printed",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2017ON_52_q02",
@@ -3711,7 +4777,8 @@
 "status": "passed",
 "note": "all sheets read (2017 landscape tables, structured portrait 2015-16): rows, fractions, tables, D-lists as printed",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 }
 ]
 }
