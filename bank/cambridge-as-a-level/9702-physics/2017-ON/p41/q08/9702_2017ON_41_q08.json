@@ -1,0 +1,373 @@
+{
+ "id": "9702_2017ON_41_q08",
+ "number": 8,
+ "segments": [
+  {
+   "page": 16,
+   "bbox": [
+    30.0,
+    56.1,
+    570.0,
+    445.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 56.3,
+    "height_pt": 389.4
+   }
+  }
+ ],
+ "text": "8\nA thin slice of conducting material is placed normal to a uniform magnetic field of flux density B, as\nshown in Fig. 8.1.\nmagnetic field\nflux density B\nF\nE\nS\nR\nD\nC\nP\nQ\ncurrent I\nThe magnetic field is normal to face CDEF and to face PQRS.\nA current I passes through the slice and is normal to the faces CDQP and FERS.\nA potential difference, the Hall voltage VH, is developed across the slice.",
+ "marks": 8,
+ "figures": [
+  {
+   "caption": "Fig. 8.1",
+   "page": 16,
+   "bbox": [
+    154.5,
+    101.0,
+    439.0,
+    364.0
+   ],
+   "id": "9702_2017ON_41_q08_fig8-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      446.0,
+      570.0,
+      496.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 1,
+      "answer_line": null,
+      "working_gap_pt": 5.8,
+      "height_pt": 50.0
+     }
+    }
+   ],
+   "text": "State the faces between which the Hall voltage VH is developed.\n................................................................... and ................................................................... [1]",
+   "marks": 1,
+   "path": "8(a)",
+   "mark_scheme": [
+    {
+     "label": "8(a)",
+     "text": "DERQ and CFSP",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        49.191001892089844,
+        76.5,
+        792.6510009765625,
+        98.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "State the faces between which the Hall voltage <i>V</i><sub>H</sub> is developed.",
+     "text": "State the faces between which the Hall voltage VH is developed."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 1
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      498.0,
+      570.0,
+      535.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 37.0
+     }
+    }
+   ],
+   "text": "The current I is produced by charge carriers, each of charge +q moving at speed v in the\ndirection of the current. The number density of the charge carriers is n.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        30.0,
+        537.0,
+        570.0,
+        729.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 137.1,
+        "height_pt": 192.0
+       }
+      }
+     ],
+     "text": "Derive an expression relating the Hall voltage VH to v, B and d, where d is one of the\ndimensions of the slice.\n[3]",
+     "marks": 3,
+     "path": "8(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "8(b)(i)",
+       "text": "force (on charge) due to magnetic field = force due to electric field\nor\nBqv = Eq\nor\nv = E / B\nE = V / d\nH\nV = Bvd\nH",
+       "codes": [
+        "B1",
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          49.191001892089844,
+          100.9,
+          792.6510009765625,
+          223.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Derive an expression relating the Hall voltage <i>V</i><sub>H</sub> to <i>v</i>, <i>B</i> and <i>d</i>, where <i>d</i> is one of the dimensions of the slice.",
+       "text": "Derive an expression relating the Hall voltage VH to v, B and d, where d is one of the dimensions of the slice."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 137.1
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        56.3,
+        570.0,
+        315.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 137.1,
+        "height_pt": 258.7
+       }
+      }
+     ],
+     "text": "Use your answer in (b)(i) and an expression for the current I in the slice to derive the\nexpression\nVH  =  BI\nntq.\nExplain your working.\n[2]",
+     "marks": 2,
+     "path": "8(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "8(b)(ii)",
+       "text": "use of I = nAqv and A = dt\nalgebra clear leading to V = BI / ntq\nH",
+       "codes": [
+        "M1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          49.191001892089844,
+          224.9,
+          792.6510009765625,
+          273.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Use your answer in <b>(b)(i) </b>and an expression for the current <i>I</i> in the slice to derive the expression",
+       "text": "Use your answer in (b)(i) and an expression for the current I in the slice to derive the expression"
+      },
+      {
+       "type": "text",
+       "html": "<i>V</i><sub>H</sub> = \\(\\frac{BI}{ntq}\\).",
+       "text": "VH = BI/ntq."
+      },
+      {
+       "type": "text",
+       "html": "Explain your working.",
+       "text": "Explain your working."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 137.1
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "8(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The current <i>I</i> is produced by charge carriers, each of charge +<i>q</i> moving at speed <i>v</i> in the direction of the current. The number density of the charge carriers is <i>n</i>.",
+     "text": "The current I is produced by charge carriers, each of charge +q moving at speed v in the direction of the current. The number density of the charge carriers is n."
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 17,
+     "bbox": [
+      30.0,
+      316.8,
+      570.0,
+      445.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 8.4,
+      "height_pt": 128.2
+     }
+    }
+   ],
+   "text": "Suggest why the Hall voltage is difficult to detect in a thin slice of copper.\n...................................................................................................................................................\n...................................................................................................................................................\n.............................................................................................................................................  [2]\n[Total: 8]",
+   "marks": 2,
+   "path": "8(c)",
+   "mark_scheme": [
+    {
+     "label": "8(c)",
+     "text": "(in metal,) n is very large\n(therefore) V is small\nH",
+     "codes": [
+      "M1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        49.191001892089844,
+        275.2,
+        792.6510009765625,
+        322.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Suggest why the Hall voltage is difficult to detect in a thin slice of copper.",
+     "text": "Suggest why the Hall voltage is difficult to detect in a thin slice of copper."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "total_marks": 8,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2017,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 1,
+ "paper_code": "9702/41",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A thin slice of conducting material is placed normal to a uniform magnetic field of flux density <i>B</i>, as shown in Fig. 8.1.",
+   "text": "A thin slice of conducting material is placed normal to a uniform magnetic field of flux density B, as shown in Fig. 8.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2017ON_41_q08_fig8-1",
+   "caption": "Fig. 8.1"
+  },
+  {
+   "type": "text",
+   "html": "The magnetic field is normal to face CDEF and to face PQRS. A current <i>I</i> passes through the slice and is normal to the faces CDQP and FERS. A potential difference, the Hall voltage <i>V</i><sub>H</sub>, is developed across the slice.",
+   "text": "The magnetic field is normal to face CDEF and to face PQRS. A current I passes through the slice and is normal to the faces CDQP and FERS. A potential difference, the Hall voltage VH, is developed across the slice."
+  }
+ ]
+}

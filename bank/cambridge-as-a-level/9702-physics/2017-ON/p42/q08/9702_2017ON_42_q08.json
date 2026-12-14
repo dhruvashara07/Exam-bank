@@ -1,0 +1,279 @@
+{
+ "id": "9702_2017ON_42_q08",
+ "number": 8,
+ "segments": [
+  {
+   "page": 18,
+   "bbox": [
+    30.0,
+    56.1,
+    570.0,
+    447.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 61.2,
+    "height_pt": 391.4
+   }
+  }
+ ],
+ "text": "8\nA thin slice of conducting material is placed normal to a uniform magnetic field, as shown in\nFig. 8.1.\nmagnetic\nfield\nF\nE\nS\nR\nD\nC\nP\nQ\ncurrent I\nThe magnetic field is normal to face CDEF and to face PQRS.\nThe current I in the slice is normal to the faces CDQP and FERS.\nA potential difference, the Hall voltage VH, is developed across the slice.",
+ "marks": 7,
+ "figures": [
+  {
+   "caption": "Fig. 8.1",
+   "page": 18,
+   "bbox": [
+    168.0,
+    102.0,
+    426.0,
+    366.0
+   ],
+   "id": "9702_2017ON_42_q08_fig8-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 18,
+       "bbox": [
+        30.0,
+        447.7,
+        570.0,
+        498.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 5.8,
+        "height_pt": 50.3
+       }
+      }
+     ],
+     "text": "State the faces between which the Hall voltage VH is developed.\n................................................................ and  .............................................................. [1]",
+     "marks": 1,
+     "path": "8(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "8(a)(i)",
+       "text": "DERQ and CFSP",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          76.5,
+          784.0,
+          98.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State the faces between which the Hall voltage <i>V</i><sub>H</sub> is developed.",
+       "text": "State the faces between which the Hall voltage VH is developed."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 18,
+       "bbox": [
+        30.0,
+        499.7,
+        570.0,
+        719.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 7,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 219.3
+       }
+      }
+     ],
+     "text": "Explain why a constant voltage VH is developed between the faces you have named\nin (i).\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n.......................................................................................................................................[4]",
+     "marks": 4,
+     "path": "8(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "8(a)(ii)",
+       "text": "charge carriers moving normal to (magnetic) field\ncharge carriers experience a force normal to I (and B)\ncharge build-up sets up electric field across the slice\nor\nbuild-up of charges results in a p.d. across the slice\ncharge stops building up/V becomes constant when F = F\nH\nB\nE",
+       "codes": [
+        "B1",
+        "B1",
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          58.0,
+          100.9,
+          784.0,
+          223.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Explain why a constant voltage <i>V</i><sub>H</sub> is developed between the faces you have named in <b>(i)</b>.",
+       "text": "Explain why a constant voltage VH is developed between the faces you have named in (i)."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 7
+      },
+      {
+       "type": "marks",
+       "value": 4
+      }
+     ]
+    }
+   ],
+   "path": "8(a)"
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 19,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      262.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 8.4,
+      "height_pt": 206.4
+     }
+    }
+   ],
+   "text": "Two slices have similar dimensions. One slice is made of a metal and the other slice is made\nof a semiconductor material.\nFor the same values of magnetic flux density and current, state which slice, if either, will give\nrise to the larger Hall voltage. Explain your reasoning.\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...............................................................................................................................................[2]\n[Total: 7]",
+   "marks": 2,
+   "path": "8(b)",
+   "mark_scheme": [
+    {
+     "label": "8(b)",
+     "text": "V inversely proportional to n/number density of charge carriers\nH\nnumber density of charge carriers (n) lower in semiconductors so V larger for semiconductor slice\nH\nor\nV proportional to v/drift velocity\nH\n(for same current) drift velocity (v) higher in semiconductors so V larger for semiconductor slice\nH",
+     "codes": [
+      "B1",
+      "B1",
+      "(B1)",
+      "(B1)"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        58.0,
+        224.7,
+        784.0,
+        345.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Two slices have similar dimensions. One slice is made of a metal and the other slice is made of a semiconductor material. For the same values of magnetic flux density and current, state which slice, if either, will give rise to the larger Hall voltage. Explain your reasoning.",
+     "text": "Two slices have similar dimensions. One slice is made of a metal and the other slice is made of a semiconductor material. For the same values of magnetic flux density and current, state which slice, if either, will give rise to the larger Hall voltage. Explain your reasoning."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 4
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "total_marks": 7,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2017,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A thin slice of conducting material is placed normal to a uniform magnetic field, as shown in Fig. 8.1.",
+   "text": "A thin slice of conducting material is placed normal to a uniform magnetic field, as shown in Fig. 8.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2017ON_42_q08_fig8-1",
+   "caption": "Fig. 8.1"
+  },
+  {
+   "type": "text",
+   "html": "The magnetic field is normal to face CDEF and to face PQRS. The current <i>I</i> in the slice is normal to the faces CDQP and FERS. A potential difference, the Hall voltage <i>V</i><sub>H</sub>, is developed across the slice.",
+   "text": "The magnetic field is normal to face CDEF and to face PQRS. The current I in the slice is normal to the faces CDQP and FERS. A potential difference, the Hall voltage VH, is developed across the slice."
+  }
+ ]
+}

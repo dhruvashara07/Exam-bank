@@ -1,0 +1,264 @@
+{
+ "id": "9702_2017ON_21_q05",
+ "number": 5,
+ "segments": [
+  {
+   "page": 11,
+   "bbox": [
+    30.0,
+    56.1,
+    570.0,
+    397.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 15.9,
+    "height_pt": 340.9
+   }
+  }
+ ],
+ "text": "5\nThree cells of electromotive forces (e.m.f.) E1, E2 and E3 are connected into a circuit, as shown in\nFig. 5.1.\nX\nY\nI3\nR4\nI1\nE3\nR1\nE2\nR3\nR2\nE1\nI2\nW\nZ\nThe circuit contains resistors of resistances R1, R2, R3 and R4.\nThe currents in the different parts of the circuit are I1, I2 and I3.\nThe cells have negligible internal resistance.\nUse Kirchhoff’s laws to state an equation relating",
+ "marks": 3,
+ "figures": [
+  {
+   "caption": "Fig.5.1",
+   "page": 11,
+   "bbox": [
+    183.0,
+    105.0,
+    408.0,
+    317.0
+   ],
+   "id": "9702_2017ON_21_q05_fig5-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 11,
+     "bbox": [
+      30.0,
+      398.8,
+      570.0,
+      449.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 1,
+      "answer_line": null,
+      "working_gap_pt": 5.8,
+      "height_pt": 50.2
+     }
+    }
+   ],
+   "text": "I1, I2 and I3,\n...............................................................................................................................................[1]",
+   "marks": 1,
+   "path": "5(a)",
+   "mark_scheme": [
+    {
+     "label": "5(a)",
+     "text": "I + I = I [any subject]\n1\n2\n3",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        49.191001892089844,
+        295.2,
+        792.6510009765625,
+        318.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<i>I</i><sub>1</sub>, <i>I</i><sub>2</sub> and <i>I</i><sub>3</sub>,",
+     "text": "I1, I2 and I3,"
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 1
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 11,
+     "bbox": [
+      30.0,
+      450.8,
+      570.0,
+      527.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 8.4,
+      "height_pt": 76.2
+     }
+    }
+   ],
+   "text": "E1, E3, R1, R3, R4, I1 and I3 in loop WXYZW,\n...................................................................................................................................................\n...............................................................................................................................................[1]",
+   "marks": 1,
+   "path": "5(b)",
+   "mark_scheme": [
+    {
+     "label": "5(b)",
+     "text": "E + E = I R + I R + I R [any subject]\n1\n3\n1 1\n3 3\n3 4",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        49.191001892089844,
+        320.4,
+        792.6510009765625,
+        344.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<i>E</i><sub>1</sub>, <i>E</i><sub>3</sub>, <i>R</i><sub>1</sub>, <i>R</i><sub>3</sub>, <i>R</i><sub>4</sub>, <i>I</i><sub>1</sub> and <i>I</i><sub>3</sub> in loop WXYZW,",
+     "text": "E1, E3, R1, R3, R4, I1 and I3 in loop WXYZW,"
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 11,
+     "bbox": [
+      30.0,
+      528.8,
+      570.0,
+      631.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 8.4,
+      "height_pt": 102.2
+     }
+    }
+   ],
+   "text": "E1, E2, R1, R2, I1 and I2 in loop YZWY.\n...................................................................................................................................................\n...............................................................................................................................................[1]\n[Total: 3]",
+   "marks": 1,
+   "path": "5(c)",
+   "mark_scheme": [
+    {
+     "label": "5(c)",
+     "text": "E – E = I R – I R [any subject]\n1\n2\n1 1\n2 2",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        49.191001892089844,
+        345.6,
+        792.6510009765625,
+        369.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<i>E</i><sub>1</sub>, <i>E</i><sub>2</sub>, <i>R</i><sub>1</sub>, <i>R</i><sub>2</sub>, <i>I</i><sub>1</sub> and <i>I</i><sub>2</sub> in loop YZWY.",
+     "text": "E1, E2, R1, R2, I1 and I2 in loop YZWY."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  }
+ ],
+ "total_marks": 3,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2017,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 2,
+ "variant": 1,
+ "paper_code": "9702/21",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "Three cells of electromotive forces (e.m.f.) <i>E</i><sub>1</sub>, <i>E</i><sub>2</sub> and <i>E</i><sub>3</sub> are connected into a circuit, as shown in Fig. 5.1.",
+   "text": "Three cells of electromotive forces (e.m.f.) E1, E2 and E3 are connected into a circuit, as shown in Fig. 5.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2017ON_21_q05_fig5-1",
+   "caption": "Fig.5.1"
+  },
+  {
+   "type": "text",
+   "html": "The circuit contains resistors of resistances <i>R</i><sub>1</sub>, <i>R</i><sub>2</sub>, <i>R</i><sub>3</sub> and <i>R</i><sub>4</sub>. The currents in the different parts of the circuit are <i>I</i><sub>1</sub>, <i>I</i><sub>2</sub> and <i>I</i><sub>3</sub>. The cells have negligible internal resistance. Use Kirchhoff’s laws to state an equation relating",
+   "text": "The circuit contains resistors of resistances R1, R2, R3 and R4. The currents in the different parts of the circuit are I1, I2 and I3. The cells have negligible internal resistance. Use Kirchhoff’s laws to state an equation relating"
+  }
+ ]
+}

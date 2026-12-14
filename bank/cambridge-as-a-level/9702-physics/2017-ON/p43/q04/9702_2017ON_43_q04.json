@@ -1,0 +1,284 @@
+{
+ "id": "9702_2017ON_43_q04",
+ "number": 4,
+ "segments": [
+  {
+   "page": 9,
+   "bbox": [
+    30.0,
+    56.1,
+    570.0,
+    233.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 19.2,
+    "height_pt": 177.4
+   }
+  }
+ ],
+ "text": "4\nA coaxial cable is frequently used to connect an aerial to a television receiver. Such a cable is\nillustrated in Fig. 4.1.\nplastic\ninsulator\ncovering\ncopper\ncore\ncopper\nbraid",
+ "marks": 8,
+ "figures": [
+  {
+   "caption": "Fig. 4.1",
+   "page": 9,
+   "bbox": [
+    143.0,
+    101.0,
+    452.5,
+    231.5
+   ],
+   "id": "9702_2017ON_43_q04_fig4-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 9,
+     "bbox": [
+      30.0,
+      234.3,
+      570.0,
+      371.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 7.4,
+      "height_pt": 136.7
+     }
+    }
+   ],
+   "text": "Suggest two functions of the copper braid.\n1.  ..............................................................................................................................................\n...................................................................................................................................................\n2.  ..............................................................................................................................................\n...................................................................................................................................................\n[2]",
+   "marks": 2,
+   "path": "4(a)",
+   "mark_scheme": [
+    {
+     "label": "4(a)",
+     "text": "•\nacts as ‘return’ (conductor) for signal\n•\nshielding from noise/crosstalk/interference\nTwo sensible suggestions, 1 mark each.",
+     "codes": [
+      "B2"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        49.191001892089844,
+        76.5,
+        792.6510009765625,
+        125.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Suggest two functions of the copper braid.",
+     "text": "Suggest two functions of the copper braid."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "1."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "2."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 9,
+     "bbox": [
+      30.0,
+      371.8,
+      570.0,
+      508.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 7.4,
+      "height_pt": 136.7
+     }
+    }
+   ],
+   "text": "Suggest two reasons why a wire pair is not usually used to connect the aerial to the receiver.\n1.  ..............................................................................................................................................\n...................................................................................................................................................\n2.  ..............................................................................................................................................\n...................................................................................................................................................\n[2]",
+   "marks": 2,
+   "path": "4(b)",
+   "mark_scheme": [
+    {
+     "label": "4(b)",
+     "text": "•\nsmall bandwidth\n•\n(there is) noise/interference/crosstalk\n•\nlarge attenuation/energy loss\n•\nreflections due to poor impedance matching\nTwo sensible suggestions, 1 mark each.",
+     "codes": [
+      "B2"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        49.191001892089844,
+        127.7,
+        792.6510009765625,
+        203.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Suggest two reasons why a wire pair is not usually used to connect the aerial to the receiver.",
+     "text": "Suggest two reasons why a wire pair is not usually used to connect the aerial to the receiver."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "1."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "2."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 9,
+     "bbox": [
+      30.0,
+      509.3,
+      570.0,
+      796.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "fractional loss =  ……  [4]",
+      "working_gap_pt": 193.8,
+      "height_pt": 286.8
+     }
+    }
+   ],
+   "text": "The coaxial cable connecting an aerial to a receiver has length 14 m.\nThe cable has an attenuation per unit length of 190 dB km−1.\nCalculate the fractional loss in signal power during transmission of the signal along the cable.\nfractional loss =  .........................................................  [4]\n[Total: 8]",
+   "marks": 4,
+   "path": "4(c)",
+   "mark_scheme": [
+    {
+     "label": "4(c)",
+     "text": "attenuation = 190 × 14 × 10\n–3\n(= 2.66 dB)\nratio / dB = (–)10 lg(P / P )\n2\n1\n2.66 = –10 lg (P\n/ P )\nOUT\nIN\nP\n/ P\n= 0.54\nOUT\nIN\nfractional loss = 1 – (P\n/ P ) = 1 – 0.54\nOUT\nIN\n= 0.46\nor\n2.66 = 10 lg (P / P\n)\nIN\nOUT\nP / P\n= 1.85\nIN\nOUT\nfractional loss = (P\n– P\n) / P\n= (1.85 – 1) / 1.85\nIN\nOUT\nIN\n= 0.46",
+     "codes": [
+      "C1",
+      "C1",
+      "C1",
+      "A1",
+      "(C1)",
+      "(A1)"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        49.191001892089844,
+        205.7,
+        792.6510009765625,
+        476.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The coaxial cable connecting an aerial to a receiver has length 14 m. The cable has an attenuation per unit length of 190 dB km<sup>−1</sup>. Calculate the fractional <b>loss</b> in signal power during transmission of the signal along the cable.",
+     "text": "The coaxial cable connecting an aerial to a receiver has length 14 m. The cable has an attenuation per unit length of 190 dB km−1. Calculate the fractional loss in signal power during transmission of the signal along the cable."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "fractional loss ="
+    },
+    {
+     "type": "marks",
+     "value": 4
+    }
+   ]
+  }
+ ],
+ "total_marks": 8,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2017,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 3,
+ "paper_code": "9702/43",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A coaxial cable is frequently used to connect an aerial to a television receiver. Such a cable is illustrated in Fig. 4.1.",
+   "text": "A coaxial cable is frequently used to connect an aerial to a television receiver. Such a cable is illustrated in Fig. 4.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2017ON_43_q04_fig4-1",
+   "caption": "Fig. 4.1"
+  }
+ ]
+}

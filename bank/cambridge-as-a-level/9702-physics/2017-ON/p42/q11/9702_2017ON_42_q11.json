@@ -1,0 +1,573 @@
+{
+ "id": "9702_2017ON_42_q11",
+ "number": 11,
+ "segments": [
+  {
+   "page": 23,
+   "bbox": [
+    30.0,
+    56.1,
+    570.0,
+    369.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 83.4,
+    "height_pt": 312.9
+   }
+  }
+ ],
+ "text": "The circuit for a full-wave rectifier using four ideal diodes is shown in Fig. 11.1.\nX\nA\ninput\nY\nR\nB\nA resistor R is connected across the output AB of the rectifier.",
+ "marks": 11,
+ "figures": [
+  {
+   "caption": "Fig. 11.1",
+   "page": 23,
+   "bbox": [
+    107.5,
+    86.0,
+    486.5,
+    341.0
+   ],
+   "id": "9702_2017ON_42_q11_fig11-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 11.2",
+   "page": 24,
+   "bbox": [
+    59.0,
+    196.0,
+    544.5,
+    426.5
+   ],
+   "id": "9702_2017ON_42_q11b_fig11-2",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 23,
+     "bbox": [
+      30.0,
+      370.5,
+      570.0,
+      395.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 24.5
+     }
+    }
+   ],
+   "text": "On Fig. 11.1,",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 23,
+       "bbox": [
+        30.0,
+        396.5,
+        570.0,
+        434.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 37.5
+       }
+      }
+     ],
+     "text": "draw a circle around any diodes that conduct when the terminal X of the input is positive\nwith respect to terminal Y,\n[1]",
+     "marks": 1,
+     "path": "11(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "11(a)(i)",
+       "text": "circles drawn only around the top left and bottom right diodes",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          75.9,
+          784.0,
+          98.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "draw a circle around any diodes that conduct when the terminal X of the input is positive with respect to terminal Y,",
+       "text": "draw a circle around any diodes that conduct when the terminal X of the input is positive with respect to terminal Y,"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 23,
+       "bbox": [
+        30.0,
+        435.5,
+        570.0,
+        460.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 24.5
+       }
+      }
+     ],
+     "text": "label the positive (+) and the negative (–) terminals of the output AB.\n[1]",
+     "marks": 1,
+     "path": "11(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "11(a)(ii)",
+       "text": "B shown as (+)ve and A shown as (–)ve",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          100.4,
+          784.0,
+          122.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "label the positive (+) and the negative (–) terminals of the output AB.",
+       "text": "label the positive (+) and the negative (–) terminals of the output AB."
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "11(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "On Fig. 11.1,",
+     "text": "On Fig. 11.1,"
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 24,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      454.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 39.1,
+      "height_pt": 398.4
+     }
+    }
+   ],
+   "text": "The variation with time t of the potential difference V across the input XY is given by the\nexpression\nV  =  5.6 sin 380t\nwhere V is measured in volts and t is measured in seconds.\nThe variation with time t of the rectified potential difference across the resistor R is shown in\nFig. 11.2.\n6\nrectified\npotential\ndifference\n/V\n4\n2\n0\nt1\nt2\nt\nUse the expression for the input potential difference V, or otherwise, to determine",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 24,
+       "bbox": [
+        30.0,
+        456.4,
+        570.0,
+        637.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "Vr.m.s. =  …… V [1]",
+        "working_gap_pt": 134.4,
+        "height_pt": 180.6
+       }
+      }
+     ],
+     "text": "the root-mean-square (r.m.s.) potential difference Vr.m.s. of the input,\nVr.m.s. =  ...................................................... V [1]",
+     "marks": 1,
+     "path": "11(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "11(b)(i)",
+       "text": "(= 5.6 / √2) = 4.0 V\nV\nr.m.s.",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          124.8,
+          784.0,
+          148.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the root-mean-square (r.m.s.) potential difference <i>V</i><sub>r.m.s.</sub> of the input,",
+       "text": "the root-mean-square (r.m.s.) potential difference Vr.m.s. of the input,"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "Vr.m.s. =",
+       "unit": "V"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 25,
+       "bbox": [
+        30.0,
+        56.1,
+        570.0,
+        248.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "number =  …… [2]",
+        "working_gap_pt": 137.1,
+        "height_pt": 191.9
+       }
+      }
+     ],
+     "text": "the number of times per second that the rectified potential difference at the output\nreaches a peak value.\nnumber =  .......................................................... [2]",
+     "marks": 2,
+     "path": "11(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "11(b)(ii)",
+       "text": "380 = 2πf or f = 60.5 Hz\nnumber (= 2f ) = 120",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          150.2,
+          784.0,
+          197.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the number of times per second that the rectified potential difference at the output reaches a peak value.",
+       "text": "the number of times per second that the rectified potential difference at the output reaches a peak value."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "number ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "11(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The variation with time <i>t</i> of the potential difference <i>V</i> across the input XY is given by the expression",
+     "text": "The variation with time t of the potential difference V across the input XY is given by the expression"
+    },
+    {
+     "type": "text",
+     "html": "<i>V</i> = 5.6 sin 380<i>t</i>",
+     "text": "V = 5.6 sin 380t"
+    },
+    {
+     "type": "text",
+     "html": "where <i>V</i> is measured in volts and <i>t</i> is measured in seconds. The variation with time <i>t</i> of the rectified potential difference across the resistor R is shown in Fig. 11.2.",
+     "text": "where V is measured in volts and t is measured in seconds. The variation with time t of the rectified potential difference across the resistor R is shown in Fig. 11.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2017ON_42_q11b_fig11-2",
+     "caption": "Fig. 11.2"
+    },
+    {
+     "type": "text",
+     "html": "Use the expression for the input potential difference <i>V</i>, or otherwise, to determine",
+     "text": "Use the expression for the input potential difference V, or otherwise, to determine"
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 25,
+     "bbox": [
+      30.0,
+      249.9,
+      570.0,
+      287.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 37.1
+     }
+    }
+   ],
+   "text": "A capacitor is now connected between the terminals AB of the output.\nThe capacitor reduces the variation (the ripple) in the output to 1.6 V.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 25,
+       "bbox": [
+        30.0,
+        288.9,
+        570.0,
+        327.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 38.6
+       }
+      }
+     ],
+     "text": "On Fig. 11.2, sketch the variation with time t of the smoothed output voltage for time\nt = t1 to time t = t2.\n[4]",
+     "marks": 4,
+     "path": "11(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "11(c)(i)",
+       "text": "peak values (all) unchanged\n(all) minima shown at 4.0 V\nthree lines from near peak showing concave curves after leaving dotted line\nnot ‘kinked’ and not cutting the peak\nreaching candidate’s minimum at the point where the decay meets the next dotted line\nthree lines drawn along the dotted lines showing rise in voltage from minima back to peak values",
+       "codes": [
+        "B1",
+        "B1",
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          199.8,
+          784.0,
+          320.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "On Fig. 11.2, sketch the variation with time <i>t</i> of the smoothed output voltage for time <i>t</i> = <i>t</i><sub>1</sub> to time <i>t</i> = <i>t</i><sub>2</sub>.",
+       "text": "On Fig. 11.2, sketch the variation with time t of the smoothed output voltage for time t = t1 to time t = t2."
+      },
+      {
+       "type": "marks",
+       "value": 4
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 25,
+       "bbox": [
+        30.0,
+        327.9,
+        570.0,
+        469.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 141.1
+       }
+      }
+     ],
+     "text": "Suggest and explain the effect, if any, on the mean power dissipation in resistor R when\nthe capacitor is connected between terminals AB.\n...........................................................................................................................................\n...........................................................................................................................................\n.......................................................................................................................................[2]\n[Total: 11]",
+     "marks": 2,
+     "path": "11(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "11(c)(ii)",
+       "text": "mean p.d. is higher\nor\nr.m.s. p.d. is higher\nor\ncapacitor supplies energy to resistor\nso (mean) power increases",
+       "codes": [
+        "M1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          58.0,
+          323.0,
+          784.0,
+          420.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Suggest and explain the effect, if any, on the mean power dissipation in resistor R when the capacitor is connected between terminals AB.",
+       "text": "Suggest and explain the effect, if any, on the mean power dissipation in resistor R when the capacitor is connected between terminals AB."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "11(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A capacitor is now connected between the terminals AB of the output. The capacitor reduces the variation (the ripple) in the output to 1.6 V.",
+     "text": "A capacitor is now connected between the terminals AB of the output. The capacitor reduces the variation (the ripple) in the output to 1.6 V."
+    }
+   ]
+  }
+ ],
+ "total_marks": 11,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2017,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "The circuit for a full-wave rectifier using four ideal diodes is shown in Fig. 11.1.",
+   "text": "The circuit for a full-wave rectifier using four ideal diodes is shown in Fig. 11.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2017ON_42_q11_fig11-1",
+   "caption": "Fig. 11.1"
+  },
+  {
+   "type": "text",
+   "html": "A resistor R is connected across the output AB of the rectifier.",
+   "text": "A resistor R is connected across the output AB of the rectifier."
+  }
+ ]
+}

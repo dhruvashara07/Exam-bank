@@ -1,0 +1,222 @@
+{
+ "id": "9702_2017ON_43_q09",
+ "number": 9,
+ "segments": [],
+ "text": "",
+ "marks": 7,
+ "figures": [
+  {
+   "caption": "Fig. 9.1",
+   "page": 19,
+   "bbox": [
+    164.0,
+    100.5,
+    431.0,
+    324.0
+   ],
+   "id": "9702_2017ON_43_q09b_fig9-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 9.2",
+   "page": 19,
+   "bbox": [
+    244.5,
+    398.0,
+    350.5,
+    521.0
+   ],
+   "id": "9702_2017ON_43_q09b_fig9-2",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 18,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      366.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 10,
+      "answer_line": null,
+      "working_gap_pt": 8.4,
+      "height_pt": 310.4
+     }
+    }
+   ],
+   "text": "9\n(a) In computed tomography (CT scanning), it is necessary to take a series of many X-ray\nimages.\nOutline briefly the principles of CT scanning.\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n.............................................................................................................................................  [4]",
+   "marks": 4,
+   "path": "9(a)",
+   "mark_scheme": [
+    {
+     "label": "9(a)",
+     "text": "image of one slice/section\nimages (of one slice) taken from different angles\nto give 2D image (of one slice)\n(repeated for) many slices\nto build up 3D image (of whole body/structure)\nMax. 4 marks total",
+     "codes": [
+      "(B1)",
+      "(M1)",
+      "(A1)",
+      "(M1)",
+      "(A1)",
+      "4"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        49.191001892089844,
+        76.5,
+        792.6510009765625,
+        221.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> In computed tomography (CT scanning), it is necessary to take a series of many X-ray",
+     "text": "In computed tomography (CT scanning), it is necessary to take a series of many X-ray"
+    },
+    {
+     "type": "text",
+     "html": "images. Outline briefly the principles of CT scanning.",
+     "text": "images. Outline briefly the principles of CT scanning."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 10
+    },
+    {
+     "type": "marks",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 19,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      692.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 49.8,
+      "height_pt": 635.9
+     }
+    }
+   ],
+   "text": "A student creates a model for CT scanning.\nA section is divided into four voxels, with pixel numbers A, B, C and D, as shown in Fig. 9.1.\nA\nB\nV1\nD\nC\nV2\nV4\nV3\nThe section is viewed from four different directions V1, V2, V3 and V4, as shown in Fig. 9.1.\nThe detector readings for each direction are noted and then summed. The result is shown in\nFig. 9.2.\n47\n59\n44\n32\nThe background count is 26.\nDetermine the pixel numbers A, B, C and D as shown in Fig. 9.1.\nA ...............................    B ...............................\nD ...............................    C ...............................\n[3]\n[Total: 7]",
+   "marks": 3,
+   "path": "9(b)",
+   "mark_scheme": [
+    {
+     "label": "9(b)",
+     "text": "evidence of subtraction of background (–26)\nevidence of division by three\n7\n11\n6\n2",
+     "codes": [
+      "C1",
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        49.191001892089844,
+        223.2,
+        792.6510009765625,
+        317.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A student creates a model for CT scanning. A section is divided into four voxels, with pixel numbers A, B, C and D, as shown in Fig. 9.1.",
+     "text": "A student creates a model for CT scanning. A section is divided into four voxels, with pixel numbers A, B, C and D, as shown in Fig. 9.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2017ON_43_q09b_fig9-1",
+     "caption": "Fig. 9.1"
+    },
+    {
+     "type": "text",
+     "html": "The section is viewed from four different directions V<sub>1</sub>, V<sub>2</sub>, V<sub>3</sub> and V<sub>4</sub>, as shown in Fig. 9.1. The detector readings for each direction are noted and then summed. The result is shown in Fig. 9.2.",
+     "text": "The section is viewed from four different directions V1, V2, V3 and V4, as shown in Fig. 9.1. The detector readings for each direction are noted and then summed. The result is shown in Fig. 9.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2017ON_43_q09b_fig9-2",
+     "caption": "Fig. 9.2"
+    },
+    {
+     "type": "text",
+     "html": "The background count is 26. Determine the pixel numbers A, B, C and D as shown in Fig. 9.1.",
+     "text": "The background count is 26. Determine the pixel numbers A, B, C and D as shown in Fig. 9.1."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "A"
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "D"
+    },
+    {
+     "type": "answer",
+     "kind": "lines"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "total_marks": 7,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2017,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 3,
+ "paper_code": "9702/43",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

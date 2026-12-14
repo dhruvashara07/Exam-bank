@@ -1,0 +1,326 @@
+{
+ "id": "9702_2017ON_43_q07",
+ "number": 7,
+ "segments": [
+  {
+   "page": 14,
+   "bbox": [
+    30.0,
+    56.1,
+    570.0,
+    294.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 53.9,
+    "height_pt": 238.4
+   }
+  }
+ ],
+ "text": "7\nThe circuit of an amplifier incorporating an ideal operational amplifier (op-amp) is shown in Fig. 7.1.\nR2\n+9.0V\nR1\nP\n–\n+\nVIN\nVOUT\n–9.0V",
+ "marks": 11,
+ "figures": [
+  {
+   "caption": "Fig. 7.1",
+   "page": 14,
+   "bbox": [
+    137.0,
+    88.5,
+    458.0,
+    292.5
+   ],
+   "id": "9702_2017ON_43_q07_fig7-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 7.2",
+   "page": 15,
+   "bbox": [
+    151.5,
+    134.5,
+    444.0,
+    577.0
+   ],
+   "id": "9702_2017ON_43_q07b_fig7-2",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      296.2,
+      570.0,
+      320.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 24.3
+     }
+    }
+   ],
+   "text": "By reference to the properties of an ideal op-amp,",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        30.0,
+        322.2,
+        570.0,
+        476.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 5,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 154.3
+       }
+      }
+     ],
+     "text": "explain why point P is referred to as a virtual earth,\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n.....................................................................................................................................  [4]",
+     "marks": 4,
+     "path": "7(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "7(a)(i)",
+       "text": "gain of amplifier is very large\n+\nV is at earth (potential)\nfor amplifier not to saturate\n–\n+\n–\n+\ndifference between V and V must be very small or V must be equal to V\nor\nif V ≠ V then feedback voltage\n–\n+\n–\n+\nacts to reduce gap until V = V when stable",
+       "codes": [
+        "B1",
+        "B1",
+        "M1",
+        "A1",
+        "(M1)",
+        "(A1)"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          49.191001892089844,
+          76.5,
+          792.6510009765625,
+          246.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "explain why point P is referred to as a <i>virtual earth</i>,",
+       "text": "explain why point P is referred to as a virtual earth,"
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 5
+      },
+      {
+       "type": "marks",
+       "value": 4
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        30.0,
+        478.3,
+        570.0,
+        698.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 165.5,
+        "height_pt": 220.2
+       }
+      }
+     ],
+     "text": "derive an expression, in terms of the resistances R1 and R2, for the gain of the amplifier\ncircuit.\n[4]",
+     "marks": 4,
+     "path": "7(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "7(a)(ii)",
+       "text": "input impedance is infinite\n(so) current in R = current in R\n1\n2\n(V\n– 0) / R = (0 – V\n) / R\nIN\n1\nOUT\n2\n(gain =) V\n/ V\n= – R / R\nOUT\nIN\n2\n1",
+       "codes": [
+        "B1",
+        "B1",
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          49.191001892089844,
+          248.4,
+          792.6510009765625,
+          344.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "derive an expression, in terms of the resistances <i>R</i><sub>1</sub> and <i>R</i><sub>2</sub>, for the gain of the amplifier circuit.",
+       "text": "derive an expression, in terms of the resistances R1 and R2, for the gain of the amplifier circuit."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 165.5
+      },
+      {
+       "type": "marks",
+       "value": 4
+      }
+     ]
+    }
+   ],
+   "path": "7(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "By reference to the properties of an ideal op-amp,",
+     "text": "By reference to the properties of an ideal op-amp,"
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 15,
+     "bbox": [
+      30.0,
+      64.2,
+      570.0,
+      631.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 11.2,
+      "height_pt": 566.8
+     }
+    }
+   ],
+   "text": "In the circuit of Fig. 7.1, the ratio R2\nis 4.5.\nR1\nThe variation with time t of the input potential VIN is shown in Fig. 7.2.\n14\n12\n10\n8\n6\npotential/V\n4\n2\nVIN\nVIN\n0\nt\n–2\n–4\n–6\n–8\n–10\n–12\n–14\nOn Fig. 7.2, show the variation with time t of the output potential VOUT.\n[3]\n[Total: 11]",
+   "marks": 3,
+   "path": "7(b)",
+   "mark_scheme": [
+    {
+     "label": "7(b)",
+     "text": "graph: correct inverted shape (straight diagonal line from (0,0) to a negative potential, then a horizontal line, then a straight\ndiagonal line back to the t-axis at the point where V = 0)\nIN\nhorizontal line at correct potential of (–)9.0 V\nboth ends of horizontal line occur at correct times (coinciding with when V\n= 2.0 V)\nIN",
+     "codes": [
+      "B1",
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        49.191001892089844,
+        346.2,
+        792.6510009765625,
+        430.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "In the circuit of Fig. 7.1, the ratio \\(\\frac{R_{2}}{R_{1}}\\) is 4.5.",
+     "text": "In the circuit of Fig. 7.1, the ratio R_2/R_1 is 4.5."
+    },
+    {
+     "type": "text",
+     "html": "The variation with time <i>t</i> of the input potential <i>V</i><sub>IN</sub> is shown in Fig. 7.2.",
+     "text": "The variation with time t of the input potential VIN is shown in Fig. 7.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2017ON_43_q07b_fig7-2",
+     "caption": "Fig. 7.2"
+    },
+    {
+     "type": "text",
+     "html": "On Fig. 7.2, show the variation with time <i>t</i> of the output potential <i>V</i><sub>OUT</sub>.",
+     "text": "On Fig. 7.2, show the variation with time t of the output potential VOUT."
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "total_marks": 11,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2017,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 3,
+ "paper_code": "9702/43",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "The circuit of an amplifier incorporating an ideal operational amplifier (op-amp) is shown in Fig. 7.1.",
+   "text": "The circuit of an amplifier incorporating an ideal operational amplifier (op-amp) is shown in Fig. 7.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2017ON_43_q07_fig7-1",
+   "caption": "Fig. 7.1"
+  }
+ ]
+}

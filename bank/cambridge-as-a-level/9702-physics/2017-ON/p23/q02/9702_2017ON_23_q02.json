@@ -1,0 +1,498 @@
+{
+ "id": "9702_2017ON_23_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 6,
+   "bbox": [
+    30.0,
+    56.1,
+    570.0,
+    308.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 36.1,
+    "height_pt": 252.4
+   }
+  }
+ ],
+ "text": "2\nA liquid of density ρ fills a container to a depth h, as shown in Fig.2.1.\ncontainer\nliquid\nh\nbase area A\nThe base of the container has area A.",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig.2.1",
+   "page": 6,
+   "bbox": [
+    178.0,
+    87.5,
+    417.5,
+    282.5
+   ],
+   "id": "9702_2017ON_23_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig.2.2",
+   "page": 7,
+   "bbox": [
+    140.5,
+    274.0,
+    455.0,
+    516.5
+   ],
+   "id": "9702_2017ON_23_q02c_fig2-2",
+   "part": "(c)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      312.1,
+      570.0,
+      583.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 164.4,
+      "height_pt": 271.4
+     }
+    }
+   ],
+   "text": "Derive, from the definitions of pressure and density, the equation\np = ρgh\nwhere p is the pressure exerted by the liquid on the base of the container and g is the\nacceleration of free fall.\n[3]",
+   "marks": 3,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "ρ = m / V or ρ = m / Ah\np = F / A or p = W / A\np = [ρAhg] / A or p = [ρVg] / [V / h] (so) p = ρgh",
+     "codes": [
+      "B1",
+      "B1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 2,
+       "bbox": [
+        58.0,
+        405.3,
+        784.0,
+        478.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Derive, from the definitions of pressure and density, the equation",
+     "text": "Derive, from the definitions of pressure and density, the equation"
+    },
+    {
+     "type": "text",
+     "html": "<i>p</i> = ρ<i>gh</i>",
+     "text": "p = ρgh"
+    },
+    {
+     "type": "text",
+     "html": "where <i>p </i>is the pressure exerted by the liquid on the base of the container and <i>g</i> is the acceleration of free fall.",
+     "text": "where p is the pressure exerted by the liquid on the base of the container and g is the acceleration of free fall."
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 164.4
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      585.1,
+      570.0,
+      609.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 24.4
+     }
+    }
+   ],
+   "text": "A small solid sphere falls with constant velocity through the liquid.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        611.1,
+        570.0,
+        778.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 167.4
+       }
+      }
+     ],
+     "text": "State\n1.\nthe names of the three forces acting on the sphere,\n....................................................................................................................................\n....................................................................................................................................\n2.\na word equation that relates the magnitudes of these forces.\n....................................................................................................................................\n[2]",
+     "marks": 2,
+     "path": "2(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(b)(i)",
+       "text": "1.\nweight/gravitational (force)\nupthrust (force)/buoyancy (force)\ndrag/viscous/frictional (force)/fluid resistance/resistance\n2.\nweight = upthrust + viscous (force)",
+       "codes": [
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          58.0,
+          76.5,
+          784.0,
+          148.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State <b> 1. </b> the names of the three forces acting on the sphere,",
+       "text": "State 1. the names of the three forces acting on the sphere,"
+      },
+      {
+       "type": "text",
+       "html": "<b> 2. </b> a word equation that relates the magnitudes of these forces.",
+       "text": "2. a word equation that relates the magnitudes of these forces."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        56.1,
+        570.0,
+        184.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 4,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 128.4
+       }
+      }
+     ],
+     "text": "State and explain the changes in energy that occur as the sphere falls.\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n.......................................................................................................................................[2]",
+     "marks": 2,
+     "path": "2(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(b)(ii)",
+       "text": "•\ndecrease in (gravitational) potential energy (of sphere) due to decrease in height (since E = mgh)\np\n•\nincrease in thermal energy due to work done against viscous force/drag\n•\nloss/change of (total) E equal to gain/change in thermal energy\np\nAny 2 points.",
+       "codes": [
+        "B2"
+       ],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          58.0,
+          150.6,
+          784.0,
+          213.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State and explain the changes in energy that occur as the sphere falls.",
+       "text": "State and explain the changes in energy that occur as the sphere falls."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 4
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "2(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A small solid sphere falls with constant velocity through the liquid.",
+     "text": "A small solid sphere falls with constant velocity through the liquid."
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 7,
+     "bbox": [
+      30.0,
+      186.2,
+      570.0,
+      544.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 39.7,
+      "height_pt": 358.3
+     }
+    }
+   ],
+   "text": "The liquid in the container is liquid L. Liquid M is now added to the container. The two liquids\ndo not mix. The total depth of the liquids is 0.17m.\nFig.2.2 shows how the pressure p inside the liquids varies with height x above the base of the\ncontainer.\n9.25\np/104Pa\nliquid L\n9.20\n9.15\nliquid M\n9.10\n0\n0.05\n0.10\n0.15\n0.20\nx/m\nUse Fig. 2.2 to",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        546.3,
+        570.0,
+        596.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "atmospheric pressure =  …… Pa [1]",
+        "working_gap_pt": 8.4,
+        "height_pt": 50.2
+       }
+      }
+     ],
+     "text": "state the value of atmospheric pressure,\natmospheric pressure =  .................................................... Pa [1]",
+     "marks": 1,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "atmospheric pressure = 9.1(0) × 10 Pa\n4",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          58.0,
+          215.3,
+          784.0,
+          238.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "state the value of atmospheric pressure,",
+       "text": "state the value of atmospheric pressure,"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "atmospheric pressure =",
+       "unit": "Pa"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        598.3,
+        570.0,
+        770.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "density =  …… kg m–3 [2]",
+        "working_gap_pt": 103.3,
+        "height_pt": 172.2
+       }
+      }
+     ],
+     "text": "determine the density of liquid M.\ndensity =  ............................................... kg m–3 [2]\n[Total: 10]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "(∆)p = ρg(∆)h\n(9.15 – 9.10) × 10 = ρ × 9.81 × (0.17 – 0.10)\n4\n–3\nρ = 730 (728) kg m",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          58.0,
+          240.5,
+          784.0,
+          315.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "determine the density of liquid M.",
+       "text": "determine the density of liquid M."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "density =",
+       "unit": "kg m–3"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "2(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The liquid in the container is liquid L. Liquid M is now added to the container. The two liquids do not mix. The total depth of the liquids is 0.17 m. Fig. 2.2 shows how the pressure <i>p</i> inside the liquids varies with height <i>x</i> above the base of the container.",
+     "text": "The liquid in the container is liquid L. Liquid M is now added to the container. The two liquids do not mix. The total depth of the liquids is 0.17 m. Fig. 2.2 shows how the pressure p inside the liquids varies with height x above the base of the container."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2017ON_23_q02c_fig2-2",
+     "caption": "Fig.2.2"
+    },
+    {
+     "type": "text",
+     "html": "Use Fig. 2.2 to",
+     "text": "Use Fig. 2.2 to"
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2017,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 2,
+ "variant": 3,
+ "paper_code": "9702/23",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A liquid of density ρ fills a container to a depth <i>h</i>, as shown in Fig. 2.1.",
+   "text": "A liquid of density ρ fills a container to a depth h, as shown in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2017ON_23_q02_fig2-1",
+   "caption": "Fig.2.1"
+  },
+  {
+   "type": "text",
+   "html": "The base of the container has area <i>A</i>.",
+   "text": "The base of the container has area A."
+  }
+ ]
+}

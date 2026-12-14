@@ -1,0 +1,423 @@
+{
+ "id": "9702_2017ON_21_q07",
+ "number": 7,
+ "segments": [],
+ "text": "",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig.7.1",
+   "page": 14,
+   "bbox": [
+    174.5,
+    153.0,
+    421.0,
+    289.5
+   ],
+   "id": "9702_2017ON_21_q07b_fig7-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 7.2",
+   "page": 14,
+   "bbox": [
+    112.0,
+    336.5,
+    483.0,
+    465.5
+   ],
+   "id": "9702_2017ON_21_q07b_fig7-2",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      106.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 1,
+      "answer_line": null,
+      "working_gap_pt": 8.4,
+      "height_pt": 50.4
+     }
+    }
+   ],
+   "text": "7\n(a) Define the ohm.\n...............................................................................................................................................[1]",
+   "marks": 1,
+   "path": "7(a)",
+   "mark_scheme": [
+    {
+     "label": "7(a)",
+     "text": "(the ohm is) volt / ampere",
+     "codes": [
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        49.191001892089844,
+        75.9,
+        792.6510009765625,
+        98.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> Define the <i>ohm</i>.",
+     "text": "Define the ohm."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 1
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      108.1,
+      570.0,
+      467.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 85.6,
+      "height_pt": 359.4
+     }
+    }
+   ],
+   "text": "Wires are used to connect a battery of negligible internal resistance to a lamp, as shown in\nFig. 7.1.\nwire\nwire\nThe lamp is at its normal operating temperature. Some data for the filament wire of the lamp\nand for the connecting wires of the circuit are shown in Fig. 7.2.\nfilament wire\nconnecting wires\ndiameter\nd\n14 d\ntotal length\nL\n7.0 L\nresistivity of metal\n0.028 ρ\nρ\n(at normal operating temperature)",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        30.0,
+        469.2,
+        570.0,
+        675.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 119.2,
+        "height_pt": 206.3
+       }
+      }
+     ],
+     "text": "Show that\nresistance of filament wire\ntotal resistance of connecting wires = 1000.\n[2]",
+     "marks": 2,
+     "path": "7(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(i)",
+       "text": "R = ρ L / A\nratio = [ρ L / (πd / 4)] / [0.028ρ × 7.0L / {π(14d) / 4}] = 1000\n2\n2\nor\n2\nratio = 14 / (0.028 × 7) = 1000",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          49.191001892089844,
+          100.4,
+          792.6510009765625,
+          175.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Show that",
+       "text": "Show that"
+      },
+      {
+       "type": "text",
+       "html": "\\(\\frac{\\text{resistance of filament wire}}{\\text{total resistance of connecting wires}}\\) = 1000.",
+       "text": "(resistance of filament wire)/(total resistance of connecting wires) = 1000."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 119.2
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        56.1,
+        570.0,
+        171.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 115.4
+       }
+      }
+     ],
+     "text": "Use the information in (i) to explain qualitatively why the power dissipated in the filament\nwire of the lamp is greater than the total power dissipated in the connecting wires.\n...........................................................................................................................................\n...........................................................................................................................................\n.......................................................................................................................................[1]",
+     "marks": 1,
+     "path": "7(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(ii)",
+       "text": "same current (in connecting and filament wires) and the lamp/filament (wire) has greater resistance",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          49.191001892089844,
+          177.1,
+          792.6510009765625,
+          199.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Use the information in <b>(i) </b>to explain qualitatively why the power dissipated in the filament wire of the lamp is greater than the total power dissipated in the connecting wires.",
+       "text": "Use the information in (i) to explain qualitatively why the power dissipated in the filament wire of the lamp is greater than the total power dissipated in the connecting wires."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        173.1,
+        570.0,
+        410.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "total resistance of connecting wires =  …… Ω [3]",
+        "working_gap_pt": 182.1,
+        "height_pt": 236.9
+       }
+      }
+     ],
+     "text": "The lamp is rated as 12 V, 6.0 W. Use the information in (i) to determine the total\nresistance of the connecting wires.\ntotal resistance of connecting wires =  ...................................................... Ω [3]",
+     "marks": 3,
+     "path": "7(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(iii)",
+       "text": "P = V / R or P = VI or P = I R\n2\n2\n2\n2\n(for filament wire) R = 12 / 6.0 or R = 6.0 / 0.50 or R = 12 / 0.50\n(for filament wire) R = 24 Ω\n(for connecting wire) R = 24 / 1000\n= 2.4 × 10 Ω\n–2",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          49.191001892089844,
+          201.5,
+          792.6510009765625,
+          325.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The lamp is rated as 12 V, 6.0 W. Use the information in <b>(i) </b> to determine the total resistance of the connecting wires.",
+       "text": "The lamp is rated as 12 V, 6.0 W. Use the information in (i) to determine the total resistance of the connecting wires."
+      },
+      {
+       "type": "text",
+       "html": "total resistance of connecting wires = …… Ω",
+       "text": "total resistance of connecting wires = …… Ω"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        411.8,
+        570.0,
+        644.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 5,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 232.2
+       }
+      }
+     ],
+     "text": "The diameter of the connecting wires is decreased. The total length of the connecting\nwires and the resistivity of the metal of the connecting wires remain the same.\nState and explain the change, if any, that occurs to the resistance of the filament wire of\nthe lamp.\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n.......................................................................................................................................[3]\n[Total: 10]",
+     "marks": 3,
+     "path": "7(b)(iv)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(iv)",
+       "text": "resistance of connecting wire increases\ncurrent in circuit/lamp/filament (wire) decreases\nor\npotential difference across lamp/filament (wire) decreases\n(so) resistance of lamp/filament (wire) decreases",
+       "codes": [
+        "B1",
+        "M1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          49.191001892089844,
+          327.9,
+          792.6510009765625,
+          424.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The diameter of the connecting wires is decreased. The total length of the connecting wires and the resistivity of the metal of the connecting wires remain the same. State and explain the change, if any, that occurs to the resistance of the filament wire of the lamp.",
+       "text": "The diameter of the connecting wires is decreased. The total length of the connecting wires and the resistivity of the metal of the connecting wires remain the same. State and explain the change, if any, that occurs to the resistance of the filament wire of the lamp."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 5
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "7(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Wires are used to connect a battery of negligible internal resistance to a lamp, as shown in Fig. 7.1.",
+     "text": "Wires are used to connect a battery of negligible internal resistance to a lamp, as shown in Fig. 7.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2017ON_21_q07b_fig7-1",
+     "caption": "Fig.7.1"
+    },
+    {
+     "type": "text",
+     "html": "The lamp is at its normal operating temperature. Some data for the filament wire of the lamp and for the connecting wires of the circuit are shown in Fig. 7.2.",
+     "text": "The lamp is at its normal operating temperature. Some data for the filament wire of the lamp and for the connecting wires of the circuit are shown in Fig. 7.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2017ON_21_q07b_fig7-2",
+     "caption": "Fig. 7.2"
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2017,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 2,
+ "variant": 1,
+ "paper_code": "9702/21",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

@@ -1,0 +1,416 @@
+{
+ "id": "9702_2017ON_42_q07",
+ "number": 7,
+ "segments": [],
+ "text": "",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 7.1",
+   "page": 16,
+   "bbox": [
+    131.5,
+    404.0,
+    463.0,
+    612.0
+   ],
+   "id": "9702_2017ON_42_q07b_fig7-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      104.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 8.4,
+      "height_pt": 48.4
+     }
+    }
+   ],
+   "text": "7\n(a) Feedback is used frequently in amplifier circuits.\nState",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        30.0,
+        108.1,
+        570.0,
+        210.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 102.4
+       }
+      }
+     ],
+     "text": "what is meant by feedback,\n...........................................................................................................................................\n...........................................................................................................................................\n.......................................................................................................................................[2]",
+     "marks": 2,
+     "path": "7(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "7(a)(i)",
+       "text": "(part of) the output is combined with the input\nreference to potential/voltage/signal",
+       "codes": [
+        "M1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          76.5,
+          784.0,
+          123.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "what is meant by <i>feedback</i>,",
+       "text": "what is meant by feedback,"
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        30.0,
+        212.2,
+        570.0,
+        353.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 4,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 141.3
+       }
+      }
+     ],
+     "text": "two benefits of negative feedback in an amplifier circuit.\n1.  .......................................................................................................................................\n...........................................................................................................................................\n2.  .......................................................................................................................................\n...........................................................................................................................................\n[2]",
+     "marks": 2,
+     "path": "7(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "7(a)(ii)",
+       "text": "•\nincreased (operating) stability\n•\nincreased bandwidth/range of frequencies over which gain is constant\n•\nless distortion (of output)\nAny 2 points.",
+       "codes": [
+        "B2"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          125.4,
+          784.0,
+          187.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "two benefits of negative feedback in an amplifier circuit.",
+       "text": "two benefits of negative feedback in an amplifier circuit."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "1."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "2."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "7(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> Feedback is used frequently in amplifier circuits.",
+     "text": "Feedback is used frequently in amplifier circuits."
+    },
+    {
+     "type": "text",
+     "html": "State",
+     "text": "State"
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      355.2,
+      570.0,
+      614.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 54.4,
+      "height_pt": 258.8
+     }
+    },
+    {
+     "page": 17,
+     "bbox": [
+      30.0,
+      61.0,
+      570.0,
+      82.0
+     ],
+     "continued": true,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": -0.6,
+      "height_pt": 21.0
+     }
+    }
+   ],
+   "text": "An amplifier circuit incorporating an ideal operational amplifier (op-amp) is used to amplify the\noutput of a microphone. The circuit is shown in Fig. 7.1.\n+5.0V\nP\n+\n–\n92.5k\nΩ\n–5.0V\nVOUT\nR\nWhen the potential at point P is 48 mV, the output potential difference VOUT is 3.6 V.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        82.1,
+        570.0,
+        411.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 2,
+        "answer_line": "gain =  …… [2]",
+        "working_gap_pt": 137.1,
+        "height_pt": 328.9
+       }
+      }
+     ],
+     "text": "Determine\n1.\nthe gain of the amplifier circuit,\ngain =  .......................................................... [2]\n2.\nthe resistance of resistor R.\nresistance =  ...................................................... Ω [2]",
+     "marks": 4,
+     "path": "7(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(i)",
+       "text": "–3\ngain = 3.6 / (48 × 10 )\n1.\n= 75\n2.\ngain = 1 + R / R\nF\n3\n75 = 1 + (92.5 × 10 ) / R\nR = 1300 Ω",
+       "codes": [
+        "C1",
+        "A1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          190.0,
+          784.0,
+          313.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine <b>1. </b> the gain of the amplifier circuit,",
+       "text": "Determine 1. the gain of the amplifier circuit,"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gain ="
+      },
+      {
+       "type": "text",
+       "html": "<b>2. </b> the resistance of resistor R.",
+       "text": "2. the resistance of resistor R."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "resistance =",
+       "unit": "Ω"
+      },
+      {
+       "type": "marks",
+       "value": 4
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        412.9,
+        570.0,
+        554.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 141.1
+       }
+      }
+     ],
+     "text": "State and explain the effect on the amplifier output when the potential at P exceeds\n68 mV.\n...........................................................................................................................................\n...........................................................................................................................................\n.......................................................................................................................................[2]\n[Total: 10]",
+     "marks": 2,
+     "path": "7(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(ii)",
+       "text": "for 68 mV, gain × V\n= 5.1 (V)\nIN\nor\noutput voltage would be greater than the supply voltage\namplifier would saturate (at 5.0 V)\nor\noutput voltage = 5.0 (V)",
+       "codes": [
+        "M1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          315.5,
+          784.0,
+          413.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State and explain the effect on the amplifier output when the potential at P exceeds mV.",
+       "text": "State and explain the effect on the amplifier output when the potential at P exceeds mV."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "7(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "An amplifier circuit incorporating an ideal operational amplifier (op-amp) is used to amplify the output of a microphone. The circuit is shown in Fig. 7.1.",
+     "text": "An amplifier circuit incorporating an ideal operational amplifier (op-amp) is used to amplify the output of a microphone. The circuit is shown in Fig. 7.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2017ON_42_q07b_fig7-1",
+     "caption": "Fig. 7.1"
+    },
+    {
+     "type": "text",
+     "html": "When the potential at point P is 48 mV, the output potential difference <i>V</i><sub>OUT</sub> is 3.6 V.",
+     "text": "When the potential at point P is 48 mV, the output potential difference VOUT is 3.6 V."
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2017,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}
