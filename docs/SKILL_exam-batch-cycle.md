@@ -242,3 +242,8 @@ MATHS_PLAN.md if the plan changed; docs/NEXT_CHAT.md prompt; `pipeline/push.sh`;
   outer rule (the bottom rule often lies under the printed row), the table touching the cell borders.
 
 - (A2, 2026-12-11) `store.py verify` WRITES repair pictures into store/ and review/store: run it on a clean tree, then `git checkout -- store review/store` before committing local builds. Pass-2 COLLATERAL lists that remove a figure (figA gone) are lost drawings until proven otherwise.
+- (A3, 512) Pass 1 does not flag MCQ options left as pictures. In every 9702 MCQ batch read every picture option (store
+  options with 'figure') with `alevel_tex.region_tex`; any row it reads fully should be LaTeX (bank_options). Blast an
+  alevel_tex change by running old vs new `bank_options` over every 9702 MCQ bank record.
+- (A3) Scanned MS answer pictures: list them from the MS PDFs' raster images (`page.get_images`), ignoring cover logos and
+  the annotation legend; report the list (or 'none') in the round intro.
