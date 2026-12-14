@@ -8,6 +8,7 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 | A1 | 2024-FM 2024-MJ 2024-ON 2025-FM 2025-MJ 2025-ON 2026-FM | 95 | 45.8 | 4.0 | 8.7 | 0.0 | 0.0 | 54.5 | 26 | 12 | 0 | n/a |
 | A2 | 2021-FM 2021-MJ 2021-ON 2022-FM 2022-MJ 2022-ON 2023-FM 2023-MJ 2023-ON | 117 | 17.5 | 49.4 | 40.3 | 0.0 | 0.0 | 57.8 | 15 | 18 | 2 | n/a |
 | A3 | 2018-FM 2018-MJ 2018-ON 2019-FM 2019-ON 2020-FM 2020-MJ 2020-ON | 100 | 9.6 | 10.9 | 24.5 | 0.0 | 10.1 | 44.2 | 11 | 4 | 1 | n/a |
+| A4 | 2015-MJ 2015-ON 2016-FM 2016-MJ 2016-ON 2017-FM 2017-MJ 2017-ON | 112 | 10.7 | 2.8 | 50.4 | 0.0 | 0.0 | 61.1 | 15 | 8 | 1 | n/a |
 | C0 | 2005-MJ 2015-MJ 2024-MJ 2026-MJ | 56 | 9.0 | 0.2 | 79.2 | 0.0 | 58.0 | 146.2 | 16 | 26 | 1 | n/a |
 | C1 | 2024-FM 2024-ON 2025-FM 2025-MJ 2025-ON 2026-FM | 70 | 15.5 | 0.2 | 88.1 | 0.0 | 0.4 | 104.0 | 10 | 8 | 2 | n/a |
 | C2a | 2022-ON 2023-FM 2023-MJ 2023-ON | 58 | 14.1 | 0.1 | 52.0 | 0.0 | 0.4 | 66.5 | 10 | 8 | 2 | n/a |
@@ -88,6 +89,17 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 - [new] pattern 512:  →  (found by claude)
 - [repeat] pattern 506: fraction/root options left as pictures (Unicode minus in Symbol span, double-drawn root, PUA bracket pieces, options-only crop) → 512 (found by claude)
 - [new] pattern 516:  →  (found by dhruv)
+
+### A4
+- [new] pattern 517: ruled portrait tables re-wrapped word by word → rigid ruled-table path, 9702 2010-2016 (found by claude)
+- [new] pattern 518: see ERROR_PATTERNS 518 → 518 (found by claude)
+- [new] pattern 520: see ERROR_PATTERNS 520 → 520 (found by claude)
+- [new] pattern 521: see ERROR_PATTERNS 521 → 521 (found by claude)
+- [new] pattern 522: see ERROR_PATTERNS 522 → 522 (found by claude)
+- [new] pattern 523: see ERROR_PATTERNS 523 → 523 (found by claude)
+- [repeat] pattern 512: picture options: Unicode Greek in a Symbol span → 520 (found by claude)
+- [new] pattern 525: orphan numerators at a row start → pre-2013 join for 9702 2010-2016 (found by claude)
+- [new] pattern 526: planning MS q2 rows under detail numbers → heading-only question numbers (found by claude)
 
 ### C0
 - [new] pattern 280: ms_align read chem labels at y 14.0 only → top Q-column word (tool) (found by claude)
@@ -461,6 +473,7 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 - A2: pattern 503 came back: big brackets torn / shrunk Guidance / blank cell space
 - A2: pattern 509 came back: empty band under cell-layout row
 - A3: pattern 506 came back: fraction/root options left as pictures (Unicode minus in Symbol span, double-drawn root, PUA bracket pieces, options-only crop)
+- A4: pattern 512 came back: picture options: Unicode Greek in a Symbol span
 - C0: pattern 96 came back: straight lines have empty boxes: structure bonds ignored by intersects (my own new chem code)
 - C1: pattern 315 came back: end atom H beside a displayed formula became question text away from its bond (2025 ON 23 q37, 2025 FM 12 q10) - 285 too narrow
 - C1: pattern 319 came back: _wrap_overrun: row grew by a full line though the cell had room (2015 MJ 21 6(a)(iv)); and V path commands not moved -> stop-clock boxes black (2025 MJ 63 2(a)), missed by my own check

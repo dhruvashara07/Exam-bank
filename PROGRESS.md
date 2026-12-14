@@ -11,10 +11,12 @@ Read this first in every session. Update it before ending a session.
   WAITING FOR DHRUV: check page T0b https://claude.ai/artifact/Pxih5gDxfcj5h4VB1hnWR3 (11 items: 1 topic rule,
   10 random). Next: db_list collection T0b, apply answers, write docs/TOPIC_RULES.md, update TOPIC_LESSONS accuracy,
   then batch T1 (E3 by year, newest first) with the same method.
-- PIPELINE NEXT (pipeline track, docs/ALEVEL_PLAN.md): 2026-12-14 (chat 4) A3 DONE: 9702 2018-FM .. 2020-ON, 100 papers,
-  all totals exact. Fixes 510-512 + 516 (round 69: 2018 FM 33 margin mark boxes); (C1)/(A1) brackets KEPT (Dhruv). Known
-  513-515. A3 100/100 approved; 9702 pending 0 (A0-A3 = 370 papers).
-  NEXT: batch A4 = 9702 2015-FM .. 2017-ON, prompt in docs/NEXT_CHAT.md.
+- PIPELINE NEXT (pipeline track, docs/ALEVEL_PLAN.md): 2026-12-14 (chat 5) A4 = 9702 2015-MJ .. 2017-ON, 112 papers (no 9702
+  2015 FM), all totals exact. Pass 1 299 reasons -> fixes 517 (2015-16 ruled portrait tables: practical limitations /
+  planning tables rigid), 518 ('(i) Limitations' head), 520 (Greek in Symbol options), 521 (2016 MJ 5x q2 restored), 522
+  (planning list reflow), 523 (wide fraction lines), 525, 526 (2016 FM 52 q2 restored); known 519, 520b, 523b, 524 (4 approved
+  MCQs readable as LaTeX). Pass 2 clean. WAITING FOR DHRUV: round 70 (15 items, one question: planning 2015-16 Marks column).
+  NEXT: read feedback_r70, fix wrong items as classes, approve A4 (approve.py), docs, then batch A5 (2010-2014, split).
 
 ## Chemistry 0620 (started 2026-11-25) - plan: docs/CHEM_PLAN.md, entry: docs/START_HERE.md, steps: docs/PLAYBOOK.md
 - 2026-11-25: analysis + CHEM_PLAN.md (Dhruv's decisions D1-D4: Unicode like physics + LaTeX only where needed; MS columns

@@ -1016,3 +1016,18 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   2020 MJ 21 5(c)(i) was a question ('is it just line or image?'): the two terminals are part of the question's vector page
   picture (lines), not a separate figure. GitHub rebuild of 2018-FM (run 49257305202): only 2018 FM 33 q1/q2 changed, both
   clean. A3 100/100 approved.
+
+## 2026-12-14 - 9702 pipeline chat 5 (batch A4, shared account)
+- Dhruv: A4 = 2015-FM .. 2017-ON full cycle; watch the A2/A3 classes (LaTeX options, brackets, tick tables, empty bands, margin
+  boxes, scanned MS pictures); (C1)/(A1) stay. There is no 9702 2015 FM: A4 = 8 sessions, 112 papers.
+- Done: pass 1 (299 reasons, 10 min). The 2015-16 portrait mark schemes were the big new class: every practical limitations /
+  improvements table and every planning analysis table was jumbled (re-wrapped word by word) -> 517 (rigid ruled tables,
+  9702 2010-2016 only), with 518 / 521 / 522 / 523 / 526 found while reading the sheets (2016 MJ 5x and 2016 FM 52 question 2
+  had LOST their mark schemes into question 1 - checks.py totals cannot see that, only the sheets). MCQ picture options read
+  with alevel_tex: one new case (520, Greek in a Symbol span). No scanned answer pictures in A4. Pass 2 clean (verified 104,
+  collateral = the 2015-16 rows the reflow touches, sampled). Freeze: golden 0, old vs new local build of 0625 / 0620 / 0607 = 0
+  diffs. Round 70 published (9 fixes, 5 calibration, 1 question: planning Marks column).
+- Slow / repeat: the layout fix took several tries (units have their own left edge: pieces of one table over a page break; a
+  marks-only last column; underlines taken as fraction bars) - each found by looking at sheets before pushing. A broad
+  `reasons.py set` after pass 2 overwrote 90 'verified' statuses (restored by hand) - set pass-2 classes with --match on the
+  NEW details only. Next time: in an old-layout batch, sheet EVERY question 2 of practical / planning papers first.
