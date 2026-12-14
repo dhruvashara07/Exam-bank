@@ -1,0 +1,304 @@
+{
+ "id": "9702_2017FM_42_q07",
+ "number": 7,
+ "segments": [],
+ "text": "",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 7.1",
+   "page": 14,
+   "bbox": [
+    180.0,
+    334.0,
+    378.0,
+    516.0
+   ],
+   "id": "9702_2017FM_42_q07b_fig7-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 7.2",
+   "page": 14,
+   "bbox": [
+    104.0,
+    563.0,
+    490.0,
+    768.0
+   ],
+   "id": "9702_2017FM_42_q07b_fig7-2",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      288.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 112.4,
+      "height_pt": 232.4
+     }
+    }
+   ],
+   "text": "7\n(a) Describe, with a labelled diagram, the structure of a metal-wire strain gauge.\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...............................................................................................................................................[3]",
+   "marks": 3,
+   "path": "7(a)",
+   "mark_scheme": [
+    {
+     "label": "7(a)",
+     "text": "correct grid shape (of wire)\nfine wire / foil strip\nplastic / insulating envelope containing the wire",
+     "codes": [
+      "B1",
+      "B1",
+      "B1"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        58.0,
+        338.3,
+        784.0,
+        409.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> Describe, with a labelled diagram, the structure of a metal-wire strain gauge.",
+     "text": "Describe, with a labelled diagram, the structure of a metal-wire strain gauge."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 4
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      290.1,
+      570.0,
+      770.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 17.6,
+      "height_pt": 479.9
+     }
+    }
+   ],
+   "text": "In a strain gauge, the increase in resistance ΔR depends on the increase in length ΔL.\nThe variation of ΔR with ΔL is shown in Fig. 7.1.\n8\nΔR/Ω\n6\n4\n2\n0\n0\n2\n4\n6\n8\n10\nΔL/10–5m\nThe strain gauge is connected into a circuit incorporating an ideal operational amplifier\n(op-amp), as shown in Fig. 7.2.\n+6.00V\nstrain\n+5V\ngauge\n+2.00V\n–\n+\nA\n–5V\n153.0Ω\nX\nY\n0V",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        56.1,
+        570.0,
+        236.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 99.2,
+        "height_pt": 180.4
+       }
+      }
+     ],
+     "text": "The strain gauge is initially unstrained with resistance 300.0 Ω.\nUse data from Fig. 7.1 to calculate the increase in length ΔL of the strain gauge that gives\nrise to a potential of +2.00 V at point A in Fig. 7.2.\nΔL = ……………………………….m [3]",
+     "marks": 3,
+     "path": "7(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(i)",
+       "text": "2.00 / 6.00 = 153.0 / (R + 153.0)\nor\n4.00 / 6.00 = R / (R + 153.0) (so R = 306.0)\n∆R = 306.0 – 300.0 = 6.0 (Ω)\nso ∆L = 8(.0) × 10 m\n–5",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          58.0,
+          411.6,
+          784.0,
+          509.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The strain gauge is initially unstrained with resistance 300.0 Ω. Use data from Fig. 7.1 to calculate the increase in length Δ<i>L</i> of the strain gauge that gives rise to a potential of +2.00 V at point A in Fig. 7.2.",
+       "text": "The strain gauge is initially unstrained with resistance 300.0 Ω. Use data from Fig. 7.1 to calculate the increase in length ΔL of the strain gauge that gives rise to a potential of +2.00 V at point A in Fig. 7.2."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "ΔL =",
+       "unit": ".m"
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 99.2
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        238.1,
+        570.0,
+        444.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 5,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 206.4
+       }
+      }
+     ],
+     "text": "The strain gauge undergoes a further increase in length beyond the value in (b)(i).\nState and explain which one of the light-emitting diodes, X or Y, will be emitting light.\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n.......................................................................................................................................[4]\n[Total: 10]",
+     "marks": 4,
+     "path": "7(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(ii)",
+       "text": "R or ∆R increases\n+\nV < V or V < 2.00 or V / V decreases\n+\n–\nA\nA\noutput is negative / –5 V\ndiode X emits light / is ‘on’",
+       "codes": [
+        "B1",
+        "M1",
+        "A1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          76.5,
+          784.0,
+          172.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The strain gauge undergoes a further increase in length beyond the value in <b>(b)(i)</b>. State and explain which one of the light-emitting diodes, X or Y, will be emitting light.",
+       "text": "The strain gauge undergoes a further increase in length beyond the value in (b)(i). State and explain which one of the light-emitting diodes, X or Y, will be emitting light."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 5
+      },
+      {
+       "type": "marks",
+       "value": 4
+      }
+     ]
+    }
+   ],
+   "path": "7(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "In a strain gauge, the increase in resistance Δ<i>R</i> depends on the increase in length Δ<i>L</i>. The variation of Δ<i>R </i>with Δ<i>L</i> is shown in Fig. 7.1.",
+     "text": "In a strain gauge, the increase in resistance ΔR depends on the increase in length ΔL. The variation of ΔR with ΔL is shown in Fig. 7.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2017FM_42_q07b_fig7-1",
+     "caption": "Fig. 7.1"
+    },
+    {
+     "type": "text",
+     "html": "The strain gauge is connected into a circuit incorporating an ideal operational amplifier (op-amp), as shown in Fig. 7.2.",
+     "text": "The strain gauge is connected into a circuit incorporating an ideal operational amplifier (op-amp), as shown in Fig. 7.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2017FM_42_q07b_fig7-2",
+     "caption": "Fig. 7.2"
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2017,
+ "session": "FM",
+ "season": "February-March",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

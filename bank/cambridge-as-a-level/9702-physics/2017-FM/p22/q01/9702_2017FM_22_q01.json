@@ -1,0 +1,356 @@
+{
+ "id": "9702_2017FM_22_q01",
+ "number": 1,
+ "segments": [],
+ "text": "",
+ "marks": 7,
+ "figures": [
+  {
+   "caption": "Fig. 1.1",
+   "page": 4,
+   "bbox": [
+    174.0,
+    137.5,
+    421.5,
+    319.5
+   ],
+   "id": "9702_2017FM_22_q01a_fig1-1",
+   "part": "(a)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 1.2",
+   "page": 4,
+   "bbox": [
+    159.0,
+    357.0,
+    455.5,
+    535.0
+   ],
+   "id": "9702_2017FM_22_q01b_fig1-2",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      95.1,
+      570.0,
+      321.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 15.2,
+      "height_pt": 226.4
+     }
+    }
+   ],
+   "text": "1\n(a) Complete Fig. 1.1 by putting a tick (3) in the appropriate column to indicate whether the listed\nquantities are scalars or vectors.\nquantity\nscalar\nvector\nacceleration\nforce\nkinetic energy\nmomentum\npower\nwork\n[2]",
+   "marks": 2,
+   "path": "1(a)",
+   "mark_scheme": [
+    {
+     "label": "1(a)",
+     "text": "scalars: kinetic energy, power, work\nvectors: acceleration, force, momentum",
+     "codes": [
+      "A1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 2,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        123.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> Complete Fig. 1.1 by putting a tick (3) in the appropriate column to indicate whether the listed",
+     "text": "Complete Fig. 1.1 by putting a tick (3) in the appropriate column to indicate whether the listed"
+    },
+    {
+     "type": "text",
+     "html": "quantities are scalars or vectors.",
+     "text": "quantities are scalars or vectors."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2017FM_22_q01a_fig1-1",
+     "caption": "Fig. 1.1"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      323.3,
+      570.0,
+      615.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 26.4,
+      "height_pt": 291.7
+     }
+    }
+   ],
+   "text": "A floating sphere is attached by a cable to the bottom of a river, as shown in Fig. 1.2.\nsolid sphere\nwater surface\ndirection of\nflow of water\ncable\nriver bed\n75°\nThe sphere is in equilibrium, with the cable at an angle of 75° to the horizontal. Assume that\nthe force on the sphere due to the water flow is in the horizontal direction.\nThe radius of the sphere is 23 cm. The sphere is solid and is made from a material of density\n82 kg m–3.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        30.0,
+        616.8,
+        570.0,
+        771.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 112.4,
+        "height_pt": 154.2
+       }
+      }
+     ],
+     "text": "Show that the weight of the sphere is 41 N.\n[2]",
+     "marks": 2,
+     "path": "1(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(i)",
+       "text": "mass = volume × density or m = V × ρ\n–2 3\n= 4/3 π (23 × 10 ) × 82\nweight = 4/3 π (23 × 10 ) × 82 × 9.8 = 41 N\n–2 3",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 2,
+         "bbox": [
+          58.0,
+          125.4,
+          784.0,
+          187.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Show that the weight of the sphere is 41 N.",
+       "text": "Show that the weight of the sphere is 41 N."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 112.4
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        56.1,
+        570.0,
+        249.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "upthrust =  …… N [2]",
+        "working_gap_pt": 125.4,
+        "height_pt": 193.4
+       }
+      }
+     ],
+     "text": "The tension in the cable is 290 N.\nDetermine the upthrust acting on the sphere.\nupthrust =  ....................................................... N [2]",
+     "marks": 2,
+     "path": "1(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(ii)",
+       "text": "vertical component of tension = 290 sin75° or 290 cos15° (= 280)\nupthrust = 290 sin75° + 41\n= 320 (321) N",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 2,
+         "bbox": [
+          58.0,
+          189.4,
+          784.0,
+          250.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The tension in the cable is 290 N. Determine the upthrust acting on the sphere.",
+       "text": "The tension in the cable is 290 N. Determine the upthrust acting on the sphere."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "upthrust =",
+       "unit": "N"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        251.1,
+        570.0,
+        379.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 128.4
+       }
+      }
+     ],
+     "text": "Explain the origin of the upthrust acting on the sphere.\n...........................................................................................................................................\n...........................................................................................................................................\n.......................................................................................................................................[1]\n[Total: 7]",
+     "marks": 1,
+     "path": "1(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(iii)",
+       "text": "the water pressure is greater than the air pressure\nor\nthe pressure on lower surface (of sphere) is greater than the pressure on upper surface (of sphere)",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 2,
+         "bbox": [
+          58.0,
+          252.6,
+          784.0,
+          300.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Explain the origin of the upthrust acting on the sphere.",
+       "text": "Explain the origin of the upthrust acting on the sphere."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "1(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A floating sphere is attached by a cable to the bottom of a river, as shown in Fig. 1.2.",
+     "text": "A floating sphere is attached by a cable to the bottom of a river, as shown in Fig. 1.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2017FM_22_q01b_fig1-2",
+     "caption": "Fig. 1.2"
+    },
+    {
+     "type": "text",
+     "html": "The sphere is in equilibrium, with the cable at an angle of 75° to the horizontal. Assume that the force on the sphere due to the water flow is in the horizontal direction. The radius of the sphere is 23 cm. The sphere is solid and is made from a material of density kg m<sup>–3</sup>.",
+     "text": "The sphere is in equilibrium, with the cable at an angle of 75° to the horizontal. Assume that the force on the sphere due to the water flow is in the horizontal direction. The radius of the sphere is 23 cm. The sphere is solid and is made from a material of density kg m–3."
+    }
+   ]
+  }
+ ],
+ "total_marks": 7,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2017,
+ "session": "FM",
+ "season": "February-March",
+ "paper": 2,
+ "variant": 2,
+ "paper_code": "9702/22",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

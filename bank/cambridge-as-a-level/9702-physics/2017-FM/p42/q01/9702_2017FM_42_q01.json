@@ -1,0 +1,287 @@
+{
+ "id": "9702_2017FM_42_q01",
+ "number": 1,
+ "segments": [],
+ "text": "",
+ "marks": 6,
+ "figures": [
+  {
+   "caption": "Fig. 1.1",
+   "page": 4,
+   "bbox": [
+    110.5,
+    243.5,
+    481.5,
+    382.0
+   ],
+   "id": "9702_2017FM_42_q01b_fig1-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      95.1,
+      570.0,
+      197.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 8.4,
+      "height_pt": 102.4
+     }
+    }
+   ],
+   "text": "1\n(a) Define gravitational potential at a point.\n...................................................................................................................................................\n...................................................................................................................................................\n...............................................................................................................................................[2]",
+   "marks": 2,
+   "path": "1(a)",
+   "mark_scheme": [
+    {
+     "label": "1(a)",
+     "text": "work done per unit mass\nbringing (small test) mass from infinity (to the point)",
+     "codes": [
+      "M1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 2,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        123.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> Define <i>gravitational potential</i> at a point.",
+     "text": "Define gravitational potential at a point."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      199.1,
+      570.0,
+      434.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 39.4,
+      "height_pt": 234.9
+     }
+    }
+   ],
+   "text": "A rocket is launched from the surface of a planet and moves along a radial path, as shown in\nFig. 1.1.\nrocket\nA\nB\npath\nR\nR\n4R\nplanet\nmass M\nThe planet may be considered to be an isolated sphere of radius R with all of its mass M\nconcentrated at its centre. Point A is a distance R from the surface of the planet. Point B is a\ndistance 4R from the surface.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        30.0,
+        437.8,
+        570.0,
+        670.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 125.4,
+        "height_pt": 232.2
+       }
+      }
+     ],
+     "text": "Show that the difference in gravitational potential Δφ between points A and B is given by\nthe expression\n3\nGM\nΔφ\n=\n10\nR\nwhere G is the gravitational constant.\n[1]",
+     "marks": 1,
+     "path": "1(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(i)",
+       "text": "∆φ = (GM / 2R) – (GM / 5R) = 3GM /10R",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 2,
+         "bbox": [
+          58.0,
+          125.4,
+          784.0,
+          148.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Show that the difference in gravitational potential Δφ between points A and B is given by the expression",
+       "text": "Show that the difference in gravitational potential Δφ between points A and B is given by the expression"
+      },
+      {
+       "type": "text",
+       "html": "Δφ= \\(\\frac{3GM}{10R}\\)",
+       "text": "Δφ= 3GM/10R"
+      },
+      {
+       "type": "text",
+       "html": "where <i>G</i> is the gravitational constant.",
+       "text": "where G is the gravitational constant."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 125.4
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        56.1,
+        570.0,
+        483.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "distance =  ……m [3]",
+        "working_gap_pt": 281.4,
+        "height_pt": 427.4
+       }
+      }
+     ],
+     "text": "The rocket motor is switched off at point A. During the journey from A to B, the rocket has\na constant mass of 4.7 × 104 kg and its kinetic energy changes from 1.70 TJ to 0.88 TJ.\nFor the planet, the product GM is 4.0 × 1014 N m2 kg–1. It may be assumed that resistive\nforces to the motion of the rocket are negligible.\nUse the expression in (b)(i) to determine the distance from A to B.\ndistance =  .......................................................m [3]\n[Total: 6]",
+     "marks": 3,
+     "path": "1(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(ii)",
+       "text": "change in GPE = (3 × 4.0 × 10\n14\n/ 10 R) × 4.7 × 10\n4\n14\n4\n12\n(3 × 4.0 × 10\n/ 10 R) × 4.7 × 10 = (1.70 – 0.88) × 10\nR = 6.88 ×10\n6\ndistance = 3 × 6.88 ×10\n6\n= 2.1 × 10 m\n7",
+       "codes": [
+        "C1",
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 2,
+         "bbox": [
+          58.0,
+          150.6,
+          784.0,
+          251.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The rocket motor is switched off at point A. During the journey from A to B, the rocket has a constant mass of 4.7 × 10<sup>4</sup> kg and its kinetic energy changes from 1.70 TJ to 0.88 TJ. For the planet, the product <i>GM</i> is 4.0 × 10<sup>14</sup> N m<sup>2</sup> kg<sup>–1</sup>. It may be assumed that resistive forces to the motion of the rocket are negligible. Use the expression in <b>(b)(i)</b> to determine the distance from A to B.",
+       "text": "The rocket motor is switched off at point A. During the journey from A to B, the rocket has a constant mass of 4.7 × 104 kg and its kinetic energy changes from 1.70 TJ to 0.88 TJ. For the planet, the product GM is 4.0 × 1014 N m2 kg–1. It may be assumed that resistive forces to the motion of the rocket are negligible. Use the expression in (b)(i) to determine the distance from A to B."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "distance =",
+       "unit": "m"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "1(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A rocket is launched from the surface of a planet and moves along a radial path, as shown in Fig. 1.1.",
+     "text": "A rocket is launched from the surface of a planet and moves along a radial path, as shown in Fig. 1.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2017FM_42_q01b_fig1-1",
+     "caption": "Fig. 1.1"
+    },
+    {
+     "type": "text",
+     "html": "The planet may be considered to be an isolated sphere of radius <i>R</i> with all of its mass <i>M</i> concentrated at its centre. Point A is a distance <i>R</i> from the surface of the planet. Point B is a distance 4<i>R</i> from the surface.",
+     "text": "The planet may be considered to be an isolated sphere of radius R with all of its mass M concentrated at its centre. Point A is a distance R from the surface of the planet. Point B is a distance 4R from the surface."
+    }
+   ]
+  }
+ ],
+ "total_marks": 6,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2017,
+ "session": "FM",
+ "season": "February-March",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

@@ -1,0 +1,510 @@
+{
+ "id": "9702_2017FM_22_q06",
+ "number": 6,
+ "segments": [],
+ "text": "",
+ "marks": 11,
+ "figures": [
+  {
+   "caption": "Fig. 6.1",
+   "page": 16,
+   "bbox": [
+    207.5,
+    86.0,
+    388.0,
+    226.5
+   ],
+   "id": "9702_2017FM_22_q06a_fig6-1",
+   "part": "(a)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 6.2",
+   "page": 16,
+   "bbox": [
+    212.0,
+    482.0,
+    383.0,
+    629.0
+   ],
+   "id": "9702_2017FM_22_q06b_fig6-2",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      436.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 90.1,
+      "height_pt": 380.4
+     }
+    }
+   ],
+   "text": "6\n(a) Three resistors of resistances R1, R2 and R3 are connected as shown in Fig. 6.1.\nV\nR1\nI\nR2\nR3\nThe total current in the combination of resistors is I and the potential difference across the\ncombination is V.\nShow that the total resistance R of the combination is given by the equation\nR = 1\n1\n+ 1\n+ 1\n.\nR1\nR2\nR3\n[2]",
+   "marks": 2,
+   "path": "6(a)",
+   "mark_scheme": [
+    {
+     "label": "6(a)",
+     "text": "I = I + I + I\n1\n2\n3\n(V / R) = (V / R ) + (V / R ) + (V / R ) or (I / V) = (I / V) + (I / V) + (I / V)\n1\n2\n3\n1\n2\n3\nand (so) 1 / R = 1 / R + 1 / R + 1 / R\n1\n2\n3",
+     "codes": [
+      "B1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        58.0,
+        76.5,
+        784.0,
+        138.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> Three resistors of resistances <i>R</i><sub>1</sub>, <i>R</i><sub>2</sub> and <i>R</i><sub>3</sub> are connected as shown in Fig. 6.1.",
+     "text": "Three resistors of resistances R1, R2 and R3 are connected as shown in Fig. 6.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2017FM_22_q06a_fig6-1",
+     "caption": "Fig. 6.1"
+    },
+    {
+     "type": "text",
+     "html": "The total current in the combination of resistors is <i>I</i> and the potential difference across the combination is <i>V</i>. Show that the total resistance <i>R</i> of the combination is given by the equation",
+     "text": "The total current in the combination of resistors is I and the potential difference across the combination is V. Show that the total resistance R of the combination is given by the equation"
+    },
+    {
+     "type": "text",
+     "html": "\\(\\frac{1}{R}\\) = 1 + \\(\\frac{1}{R_{2}}\\) + \\(\\frac{1}{R_{3}}\\). <i>R</i><sub>1</sub>",
+     "text": "1/R = 1 + 1/R_2 + 1/R_3. R1"
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 90.1
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      438.3,
+      570.0,
+      631.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 29.6,
+      "height_pt": 192.7
+     }
+    }
+   ],
+   "text": "A battery of electromotive force (e.m.f.) 6.0 V and internal resistance r is connected to a\nresistor of resistance 12 Ω and a variable resistor X, as shown in Fig. 6.2.\n6.0V\nr\n12Ω\nX",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        30.0,
+        632.5,
+        570.0,
+        774.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 4,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 141.5
+       }
+      }
+     ],
+     "text": "By considering energy, explain why the potential difference across the battery’s terminals\nis less than the e.m.f. of the battery.\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n.......................................................................................................................................[2]",
+     "marks": 2,
+     "path": "6(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(i)",
+       "text": "e.m.f. is total energy available per unit charge\nenergy is dissipated in the internal resistance / resistor / r",
+       "codes": [
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          139.5,
+          784.0,
+          186.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "By considering energy, explain why the potential difference across the battery’s terminals is less than the e.m.f. of the battery.",
+       "text": "By considering energy, explain why the potential difference across the battery’s terminals is less than the e.m.f. of the battery."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 4
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        56.1,
+        570.0,
+        301.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 2,
+        "answer_line": "energy =  ……J [2]",
+        "working_gap_pt": 60.4,
+        "height_pt": 245.4
+       }
+      }
+     ],
+     "text": "A charge of 2.5 kC passes through the battery.\nCalculate\n1. the total energy transformed by the battery,\nenergy =  ........................................................J [2]\n2. the number of electrons that pass through the battery.\nnumber =  ...........................................................[1]",
+     "marks": 3,
+     "path": "6(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(ii)",
+       "text": "Energy = EQ\n3\n= 6.0 × 2.5 × 10\n= 1.5 × 10 J\n4\nnumber = 2.5 × 10 / 1.6 × 10\n3\n–19\n= 1.6 × 10\n22\n(1.56 × 10 )\n22",
+       "codes": [
+        "C1",
+        "A1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          188.4,
+          784.0,
+          249.5
+         ]
+        },
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          251.6,
+          784.0,
+          288.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "A charge of 2.5 kC passes through the battery. Calculate <b>1.</b> the total energy transformed by the battery,",
+       "text": "A charge of 2.5 kC passes through the battery. Calculate 1. the total energy transformed by the battery,"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "energy =",
+       "unit": "J"
+      },
+      {
+       "type": "text",
+       "html": "<b>2.</b> the number of electrons that pass through the battery.",
+       "text": "2. the number of electrons that pass through the battery."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "number ="
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        303.1,
+        570.0,
+        457.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "resistance of X =  ……Ω [1]",
+        "working_gap_pt": 86.4,
+        "height_pt": 154.4
+       }
+      }
+     ],
+     "text": "The combined resistance of the two resistors connected in parallel is 4.8 Ω.\nCalculate the resistance of X.\nresistance of X =  .......................................................Ω [1]",
+     "marks": 1,
+     "path": "6(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(iii)",
+       "text": "1 / 4.8 = 1 / 12 + 1 / R\nX\nR = 8.0 Ω\nX",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          290.3,
+          784.0,
+          326.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The combined resistance of the two resistors connected in parallel is 4.8 Ω. Calculate the resistance of X.",
+       "text": "The combined resistance of the two resistors connected in parallel is 4.8 Ω. Calculate the resistance of X."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "resistance of X =",
+       "unit": "Ω"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        459.2,
+        570.0,
+        618.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "ratio =  ……[2]",
+        "working_gap_pt": 79.2,
+        "height_pt": 159.3
+       }
+      }
+     ],
+     "text": "Use your answer in (b)(iii) to determine the ratio\npower dissipated in X\npower dissipated in 12 Ω resistor .\nratio =  ...........................................................[2]",
+     "marks": 2,
+     "path": "6(b)(iv)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(iv)",
+       "text": "2\nP = V / R\nor\nP = VI and V = IR\n2\n2\nratio = (V / 8) / (V / 12) = 12 / 8\n= 1.5",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          328.2,
+          784.0,
+          413.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Use your answer in <b>(b)(iii)</b> to determine the ratio",
+       "text": "Use your answer in (b)(iii) to determine the ratio"
+      },
+      {
+       "type": "text",
+       "html": "\\(\\frac{\\text{power dissipated in X}}{\\text{power dissipated in}\\ 12 Ω\\ \\text{resistor}}\\) .",
+       "text": "(power dissipated in X)/(power dissipated in 12 Ω resistor) ."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "ratio ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "v",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        620.4,
+        570.0,
+        761.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 141.1
+       }
+      }
+     ],
+     "text": "The resistance of X is now decreased. Explain why the power produced by the battery is\nincreased.\n...........................................................................................................................................\n...........................................................................................................................................\n.......................................................................................................................................[1]\n[Total: 11]",
+     "marks": 1,
+     "path": "6(b)(v)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(v)",
+       "text": "(total) current, or I, increases and P = EI or P = 6I or P ∝ I\nor\n2\ntotal (circuit) resistance decreases and P = E / R or P = 36 / R or P ∝ 1 / R",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          58.0,
+          415.8,
+          784.0,
+          465.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The resistance of X is now decreased. Explain why the power produced by the battery is increased.",
+       "text": "The resistance of X is now decreased. Explain why the power produced by the battery is increased."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "6(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A battery of electromotive force (e.m.f.) 6.0 V and internal resistance <i>r</i> is connected to a resistor of resistance 12 Ω and a variable resistor X, as shown in Fig. 6.2.",
+     "text": "A battery of electromotive force (e.m.f.) 6.0 V and internal resistance r is connected to a resistor of resistance 12 Ω and a variable resistor X, as shown in Fig. 6.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2017FM_22_q06b_fig6-2",
+     "caption": "Fig. 6.2"
+    }
+   ]
+  }
+ ],
+ "total_marks": 11,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2017,
+ "session": "FM",
+ "season": "February-March",
+ "paper": 2,
+ "variant": 2,
+ "paper_code": "9702/22",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}
