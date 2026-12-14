@@ -2109,3 +2109,10 @@ ms_sweep 35, checks.text 28, flags 22 ...). No scanned answer pictures in any A4
      still placed off (drawn pieces), and a '+' at the line end goes to Marks. 1 row.
 524. KNOWN (found in the A4 blast, approved papers): picture options alevel_tex reads fully but the bank keeps as pictures (band
      not found): 2023 ON 11 q14, 2024 FM 12 q20, 2025 MJ 12 q20, 2026 FM 12 q34. For a later fix (re-approve then).
+525. (A4 pass 2, 2016 MJ 41 2(b)(ii) '3/2 kT = 1/2 m<c2>') the numerators of fractions at a row start went into the row above
+     (the pre-2013 orphan-numerator join, round 26) - now 9702 2010-2016 too (5 questions; a lone '1' can still stay above:
+     2016 MJ 41 2(b)(i), cosmetic).
+526. (A4, 2016 FM 52) planning MS: the question headings '1 Planning' / '2 Analysis, ...' sit left of the number column found
+     from the labels, and the 'Additional detail' items 1-8 sat IN it: q2's rows went to questions 3-9 (q2 showed nothing).
+     9702 planning 2010-2016: a number is a question only on its heading line; '(c)(i)' printed as one word = (c)(i).
+     KNOWN: '[Total: 15 marks]' leaves 'marks]' at the end of q1 / q2 there (cosmetic).

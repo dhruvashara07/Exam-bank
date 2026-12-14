@@ -39,6 +39,15 @@
    "start": "2026-12-14T10:17:28Z",
    "end": "2026-12-14T10:17:33Z",
    "minutes": 0.1
+  },
+  {
+   "id": 49270640869,
+   "name": "Question bank",
+   "branch": "main",
+   "conclusion": null,
+   "start": "2026-12-14T10:59:09Z",
+   "end": "2026-12-14T10:59:14Z",
+   "minutes": 0.1
   }
  ],
  "counts": {},
@@ -98,6 +107,22 @@
    "fix": "520",
    "found_by": "claude",
    "at": "2026-12-14T10:58:48+00:00"
+  },
+  {
+   "pattern": "525",
+   "kind": "new",
+   "what": "orphan numerators at a row start",
+   "fix": "pre-2013 join for 9702 2010-2016",
+   "found_by": "claude",
+   "at": "2026-12-14T11:12:10+00:00"
+  },
+  {
+   "pattern": "526",
+   "kind": "new",
+   "what": "planning MS q2 rows under detail numbers",
+   "fix": "heading-only question numbers",
+   "found_by": "claude",
+   "at": "2026-12-14T11:15:09+00:00"
   }
  ],
  "tokens": [],
@@ -160,6 +185,22 @@
   },
   {
    "at": "2026-12-14T10:58:48+00:00",
+   "task": "error A4 --pattern"
+  },
+  {
+   "at": "2026-12-14T10:59:30+00:00",
+   "task": "gh A4 49270640869"
+  },
+  {
+   "at": "2026-12-14T10:59:30+00:00",
+   "task": "pass 2 dispatched (49270640869)"
+  },
+  {
+   "at": "2026-12-14T11:12:10+00:00",
+   "task": "error A4 --pattern"
+  },
+  {
+   "at": "2026-12-14T11:15:09+00:00",
    "task": "error A4 --pattern"
   }
  ]

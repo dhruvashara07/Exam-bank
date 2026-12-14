@@ -817,6 +817,7 @@ def structured_rows_columns(doc):
     MATHS, mr, qoff = _maths(doc), None, 0
     CHEM_ = subjects.is_chem(subjects.path_syl(doc.name) or "")   # chemistry-only label rules (427)
     ALEV_ = subjects.is_alevel(subjects.path_syl(doc.name) or "")
+    plan16_ = ALEV_ and bool(re.search(r'/(201[0-6])-[A-Z]{2}/ms_5\d', doc.name or ''))   # 9702 planning MS 2010-2016 (526)
     old09_ = int((re.search(r'/((?:19|20)\d\d)-', doc.name or '') or [0, '9999'])[1]) < 2009
     old05_ = int((re.search(r'/((?:19|20)\d\d)-', doc.name or '') or [0, '9999'])[1]) < 2005
     doc_mr = None
@@ -858,7 +859,7 @@ def structured_rows_columns(doc):
                 continue      # (9702 A4, 518) '(g) | (i) Limitations | (ii) Improvements': the table's head, not a label (row 2(g))
             m = re.fullmatch(r'(\d{1,2})\(([a-p])\)[–-]\(([a-p])\)', w)         # '4(a)–(g)'
             m2 = re.fullmatch(r'\(([a-p])\)[–-]?\(([a-p])\)', w)                # '(h)(l)' = (h) to (l)
-            m3 = re.fullmatch(r'\(([a-p])\)\(((?:i|ii|iii|iv|v|vi|vii|viii))\)', w) if CHEM_ and pre09_l and old09_ else None
+            m3 = re.fullmatch(r'\(([a-p])\)\(((?:i|ii|iii|iv|v|vi|vii|viii))\)', w) if (CHEM_ and pre09_l and old09_) or plan16_ else None
             if CHEM_ and pre09_l and old09_ and w == 'Question' and x0 <= OLD_L[1]:
                 # chemistry 2005 ON 03 (C7, 457): 'Question 1' heading lines, labels '(a)(i)' as one word
                 nq = [v for v in words if abs(v[1] - y0) < 3 and x1 < v[0] < x1 + 60 and re.fullmatch(r'\d{1,2}', v[4])]
@@ -866,11 +867,17 @@ def structured_rows_columns(doc):
                     lab = [v[1] for v in words if 0 < v[1] - y0 < 45 and OLD_L[0] <= v[0] <= OLD_L[1] and v[4].startswith('(')]
                     toks.append((min(lab) if lab else y0, 'q', int(nq[0][4])))
                 continue
-            if m3 and OLD_L[0] <= x0 <= OLD_L[1]:
+            if m3 and OLD_L[0] - (4 if plan16_ else 0) <= x0 <= OLD_L[1]:
                 toks.append((y0, 'l', m3.group(1)))
                 toks.append((y0 + 0.01, 'r', m3.group(2)))
                 continue
+            if plan16_ and x0 < 70 and re.fullmatch(r'[12]', w) and any(abs(v[1] - y0) < 3 and v[4] in ('Planning', 'Analysis,')
+                                                                          for v in words):
+                toks.append((y0, 'q', int(w)))                   # (526) '1 Planning (15 marks)' / '2 Analysis, ...' left of the
+                continue                                         # number column found from the labels (2016 FM 52)
             if OLD_Q[0] <= x0 <= OLD_Q[1] and re.fullmatch(r'\d{1,2}\.?', w):
+                if ALEV_ and plan16_ and not any(abs(v[1] - y0) < 3 and v[4] in ('marks)', 'Planning', 'Analysis,') for v in words):
+                    continue  # (9702 A4, 526) planning 2010-2016: the numbered 'Additional detail' items 1-8 are no questions
                 toks.append((y0, 'q', int(w.rstrip('.'))))   # 2011 MJ 52/61 print '1.' for the question number
             elif OLD_Q[0] <= x0 <= OLD_L[1] and m:
                 toks.append((y0, 'q', int(m.group(1))))

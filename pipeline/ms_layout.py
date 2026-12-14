@@ -1635,7 +1635,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
             elif labs or not segs:
                 segs.append({'y0': y, 'labs': labs, 'lines': []})
             segs[-1]['lines'].append(lw)
-        if pre09:
+        if pre09 or alev16_:                          # (9702 2010-2016 too, A4 525: '3/2 kT = 1/2 m<c2>' at a row start)
             # Dhruv, round 26: '1/u' printed as a fraction - the numerators ('1  1') and a superscript ('3' of cm3) are
             # a text line of their own just above the line they belong to; when a new row starts at that line, they
             # went to the row above. They join the line below them.
