@@ -250,3 +250,8 @@ MATHS_PLAN.md if the plan changed; docs/NEXT_CHAT.md prompt; `pipeline/push.sh`;
 - (r69) 9702 Marks-column brackets '(C1) (A1)' (alternative method) STAY as printed (Dhruv). Margin mark boxes / total circle
   without an examiner rule are cut by clean.strip_examiner_boxes (516); redaction of line art needs TOUCHED + one strip
   built with min/max (a line's empty box never joins a Rect union).
+- (A4) Old portrait mark schemes (2010-2016): sheet EVERY practical / planning question 2 (and planning q1) in pass 1 - ruled
+  tables inside the answer and 'Question N' headings broke silently (517, 521, 526: a q2 mark scheme can vanish into q1 with
+  totals still exact). Layout rules for those years are gated `alev16_` / `plan16_`; blast ms.py with old vs new
+  structured_rows over every local 9702 MS. After pass 2, set the NEW classes with --match on their own details: a broad
+  `reasons.py set` overwrites 'verified'.
