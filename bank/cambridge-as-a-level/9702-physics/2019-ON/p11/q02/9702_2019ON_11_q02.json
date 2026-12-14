@@ -22,21 +22,7 @@
  ],
  "text": "2\nThe speed of a wave in deep water depends on its wavelength L and the acceleration of free\nfall g.\nWhat is a possible equation for the speed v of the wave?\nπ\n\n\n\n\ngL\ngL\ng\n2\ng\nπ\nA\nv =\n\n\nB\nv =\nC\nv =\n2\n\n\nD\nv =\nπ\n4π\n\n2\n\n\nL\n\nL\n2",
  "marks": 1,
- "figures": [
-  {
-   "page": 4,
-   "bbox": [
-    109.0,
-    250.0,
-    433.5,
-    287.8
-   ],
-   "id": "9702_2019ON_11_q02_figA",
-   "caption": null,
-   "part": "",
-   "alt": ""
-  }
- ],
+ "figures": [],
  "review": {
   "reasons": [],
   "status": "auto"
@@ -45,19 +31,23 @@
  "options": [
   {
    "label": "A",
-   "text": "v =  "
+   "text": "v=√((gL/(2π)))",
+   "tex": "v=\\sqrt{\\left(\\frac{gL}{2\\pi}\\right)}"
   },
   {
    "label": "B",
-   "text": "v ="
+   "text": "v=gL/(4π^2)",
+   "tex": "v=\\frac{gL}{4\\pi^{2}}"
   },
   {
    "label": "C",
-   "text": "v = 2 π  "
+   "text": "v=2π √((g/L))",
+   "tex": "v=2\\pi \\sqrt{\\left(\\frac{g}{L}\\right)}"
   },
   {
    "label": "D",
-   "text": "v ="
+   "text": "v=(2π g)/L",
+   "tex": "v=\\frac{2\\pi g}{L}"
   }
  ],
  "has_diagram": true,
@@ -91,16 +81,27 @@
    "text": "What is a possible equation for the speed v of the wave?"
   },
   {
-   "type": "figure",
-   "id": "9702_2019ON_11_q02_figA",
-   "caption": null
-  },
-  {
    "type": "options",
    "options": [
     {
      "label": "A",
-     "html": "<i>v</i> ="
+     "html": "\\(v=\\sqrt{\\left(\\frac{gL}{2\\pi}\\right)}\\)",
+     "text": "v=√((gL/(2π)))"
+    },
+    {
+     "label": "B",
+     "html": "\\(v=\\frac{gL}{4\\pi^{2}}\\)",
+     "text": "v=gL/(4π^2)"
+    },
+    {
+     "label": "C",
+     "html": "\\(v=2\\pi \\sqrt{\\left(\\frac{g}{L}\\right)}\\)",
+     "text": "v=2π √((g/L))"
+    },
+    {
+     "label": "D",
+     "html": "\\(v=\\frac{2\\pi g}{L}\\)",
+     "text": "v=(2π g)/L"
     }
    ]
   }
