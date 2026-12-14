@@ -1011,3 +1011,8 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   double-drawn root, PUA bracket pieces, options-only crop). The 513 row (bracket pictures + 1/2) took ~15 min without a fix
   -> known (same family as 500). Pass 1's checks do not flag picture options: the 512 search was by reading every picture
   option with alevel_tex - do that search in every MCQ batch.
+- 2026-12-14 (same chat): round 69 = 7 ok, 4 'wrong': 2018 FM 33 empty box + circle at the right -> fix 516 (margin mark
+  boxes, only that paper in all 9702); (C1)/(A1) brackets in 2019 ON 22 / 2020 ON 23 -> asked: Dhruv KEEPS the brackets;
+  2020 MJ 21 5(c)(i) was a question ('is it just line or image?'): the two terminals are part of the question's vector page
+  picture (lines), not a separate figure. GitHub rebuild of 2018-FM (run 49257305202): only 2018 FM 33 q1/q2 changed, both
+  clean. A3 100/100 approved.

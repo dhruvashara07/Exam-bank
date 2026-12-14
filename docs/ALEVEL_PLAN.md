@@ -7,8 +7,9 @@ practical-test MS reader for all 2002-2006 papers 3 / 5); A1 built (95/95 exact,
 A1 approved 88/95, round 66 open. 2026-12-11: round 66 (4 wrong -> 492-494: every grid centred, small sign pictures
 re-wrap, tick table closed); A0 58/58 and A1 91/95 approved (4 MCQ papers held for 486). 2026-12-11 (chat 3): 486 / 491 fixed, A1 95/95; A2 built
 (117/117 exact), round 67 open. 2026-12-13/14: rounds 67 (7 wrong) + 68 (2 wrong) -> fixes 501-509, A2 117/117 approved.
-2026-12-14 (chat 4): A3 built (100/100 exact, fixes 510-512, known 513-515), round 69 open.
-NEXT: round 69 answers, approve A3, then A4 2015-2017.
+2026-12-14 (chat 4): A3 built (100/100 exact, fixes 510-512, known 513-515); round 69 (4 'wrong': 1 fix 516, brackets kept,
+1 question) -> A3 100/100 approved.
+NEXT: A4 2015-FM .. 2017-ON.
 
 ## 1. What was uploaded (count from the branch, 2026-12-08)
 - 725 qp, 710 ms, 101 ci + 112 ir (practical instructions: never processed), 52 er, 50 gt, 1 in.
