@@ -1,0 +1,297 @@
+{
+ "id": "9702_2018FM_42_q12",
+ "number": 12,
+ "segments": [],
+ "text": "",
+ "marks": 6,
+ "figures": [
+  {
+   "caption": "Fig. 12.1 (not to scale)",
+   "page": 25,
+   "bbox": [
+    167.0,
+    230.0,
+    425.5,
+    391.5
+   ],
+   "id": "9702_2018FM_42_q12b_fig12-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 25,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      184.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 8.4,
+      "height_pt": 128.4
+     }
+    }
+   ],
+   "text": "Suggest two causes of lack of sharpness of an X-ray image.\n1.  ...............................................................................................................................................\n...................................................................................................................................................\n2.  ...............................................................................................................................................\n...............................................................................................................................................[2]",
+   "marks": 2,
+   "path": "12(a)",
+   "mark_scheme": [
+    {
+     "label": "12(a)",
+     "text": "Any 2 from:\nscattering of X-ray beam / no lead grid\nlack of collimation of beam / aperture large\nanode area large\nbeam p.d. low / photon energy low / X-ray soft",
+     "codes": [
+      "B2"
+     ],
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        49.191001892089844,
+        379.4,
+        792.6510009765625,
+        490.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Suggest <b>two</b> causes of lack of sharpness of an X-ray image.",
+     "text": "Suggest two causes of lack of sharpness of an X-ray image."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "1."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "2."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 25,
+     "bbox": [
+      30.0,
+      186.2,
+      570.0,
+      534.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 33.9,
+      "height_pt": 348.3
+     }
+    }
+   ],
+   "text": "The thickness of a sheet of metal is examined using a parallel X-ray beam, as illustrated in\nFig. 12.1.\n3.2mm\nparallel\nX-ray beam\nmetal\nx\nsheet\nPart of the beam passes normally through the metal of thickness 3.2 mm. Another part of the\nbeam passes normally through the metal of thickness x mm.\nThe linear attenuation (absorption) coefficient for the X-ray beam in the metal is 1.5 cm–1.\nThe ratio\nintensity of X-ray beam transmitted through 3.2 mm of metal\nintensity of X-ray beam transmitted through x mm of metal\nis found to be 0.81.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 25,
+       "bbox": [
+        30.0,
+        538.5,
+        570.0,
+        705.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "x =  …… mm [2]",
+        "working_gap_pt": 125.2,
+        "height_pt": 167.0
+       }
+      }
+     ],
+     "text": "Calculate the thickness x.\nx =  ................................................... mm [2]",
+     "marks": 2,
+     "path": "12(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "12(b)(i)",
+       "text": "–1.5 0.32\n×\n–1.5 x\n× )\n0.81 = (e\n) / (e\nx = 1.8 mm",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 11,
+         "bbox": [
+          49.191001892089844,
+          492.4,
+          792.6510009765625,
+          540.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the thickness <i>x</i>.",
+       "text": "Calculate the thickness x."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "x =",
+       "unit": "mm"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 26,
+       "bbox": [
+        30.0,
+        56.1,
+        570.0,
+        262.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "ratio =  …… dB [2]",
+        "working_gap_pt": 125.4,
+        "height_pt": 206.4
+       }
+      }
+     ],
+     "text": "The ratio of the intensities is also the ratio of the powers of the X-ray beams.\nCalculate this ratio in decibels.\nratio =  ..................................................... dB [2]\n[Total: 6]",
+     "marks": 2,
+     "path": "12(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "12(b)(ii)",
+       "text": "ratio/dB = 10 lg(0.81)\n= (–) 0.92 dB",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          49.191001892089844,
+          76.5,
+          792.6510009765625,
+          123.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The ratio of the intensities is also the ratio of the powers of the X-ray beams. Calculate this ratio in decibels.",
+       "text": "The ratio of the intensities is also the ratio of the powers of the X-ray beams. Calculate this ratio in decibels."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "ratio =",
+       "unit": "dB"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "12(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The thickness of a sheet of metal is examined using a parallel X-ray beam, as illustrated in Fig. 12.1.",
+     "text": "The thickness of a sheet of metal is examined using a parallel X-ray beam, as illustrated in Fig. 12.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2018FM_42_q12b_fig12-1",
+     "caption": "Fig. 12.1 (not to scale)"
+    },
+    {
+     "type": "text",
+     "html": "Part of the beam passes normally through the metal of thickness 3.2 mm. Another part of the beam passes normally through the metal of thickness <i>x</i> mm. The linear attenuation (absorption) coefficient for the X-ray beam in the metal is 1.5 cm<sup>–1</sup>. The ratio",
+     "text": "Part of the beam passes normally through the metal of thickness 3.2 mm. Another part of the beam passes normally through the metal of thickness x mm. The linear attenuation (absorption) coefficient for the X-ray beam in the metal is 1.5 cm–1. The ratio"
+    },
+    {
+     "type": "text",
+     "html": "\\(\\frac{\\text{intensity of X-ray beam transmitted through}\\ 3.2\\ \\text{mm of metal}}{\\text{intensity of X-ray beam transmitted through}\\ x\\ \\text{mm of metal}}\\)",
+     "text": "(intensity of X-ray beam transmitted through 3.2 mm of metal)/(intensity of X-ray beam transmitted through x mm of metal)"
+    },
+    {
+     "type": "text",
+     "html": "is found to be 0.81.",
+     "text": "is found to be 0.81."
+    }
+   ]
+  }
+ ],
+ "total_marks": 6,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2018,
+ "session": "FM",
+ "season": "February-March",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

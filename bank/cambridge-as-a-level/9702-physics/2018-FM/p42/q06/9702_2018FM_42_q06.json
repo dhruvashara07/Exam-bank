@@ -1,0 +1,335 @@
+{
+ "id": "9702_2018FM_42_q06",
+ "number": 6,
+ "segments": [
+  {
+   "page": 14,
+   "bbox": [
+    30.0,
+    56.1,
+    570.0,
+    180.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 30.8,
+    "height_pt": 124.4
+   }
+  }
+ ],
+ "text": "6\nThe digital transmission of speech may be represented using the block diagram of Fig. 6.1.\nADC\nDAC\nP",
+ "marks": 6,
+ "figures": [
+  {
+   "caption": "Fig. 6.1",
+   "page": 14,
+   "bbox": [
+    56.0,
+    87.5,
+    537.5,
+    178.5
+   ],
+   "id": "9702_2018FM_42_q06_fig6-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 6.2",
+   "page": 14,
+   "bbox": [
+    93.0,
+    212.5,
+    503.0,
+    507.5
+   ],
+   "id": "9702_2018FM_42_q06a_fig6-2",
+   "part": "(a)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 6.3",
+   "page": 15,
+   "bbox": [
+    92.5,
+    170.0,
+    503.5,
+    464.5
+   ],
+   "id": "9702_2018FM_42_q06b_fig6-3",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      182.2,
+      570.0,
+      574.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 11.4,
+      "height_pt": 392.3
+     }
+    }
+   ],
+   "text": "Part of the signal at point P on Fig. 6.1 is shown in Fig. 6.2.\n16\nsignal\n14\n/mV\n12\n10\n8\n6\n4\n2\n0\n0\n0.25\n0.50\n0.75\n1.00\n1.25\n1.50\ntime/ms\nThe analogue-to-digital converter (ADC) samples the signal at time intervals of 0.25 ms. Each\nsample is converted into a four-bit number with the smallest bit representing 1.0 mV.\nUse Fig. 6.2 to determine the four-bit number produced by the ADC at time",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        30.0,
+        576.5,
+        570.0,
+        624.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 48.0
+       }
+      }
+     ],
+     "text": "0.25 ms,\nnumber  ...............................................................",
+     "marks": 0,
+     "path": "6(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "6(a)(i)",
+       "text": "0101",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          49.191001892089844,
+          76.5,
+          792.6510009765625,
+          98.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "0.25 ms,",
+       "text": "0.25 ms,"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "number"
+      },
+      {
+       "type": "answer",
+       "kind": "lines"
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        30.0,
+        628.5,
+        570.0,
+        691.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 63.0
+       }
+      }
+     ],
+     "text": "1.25 ms.\nnumber  ...............................................................\n[2]",
+     "marks": 2,
+     "path": "6(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "6(a)(ii)",
+       "text": "1000",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          49.191001892089844,
+          100.9,
+          792.6510009765625,
+          123.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "1.25 ms.",
+       "text": "1.25 ms."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "number"
+      },
+      {
+       "type": "answer",
+       "kind": "lines"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "6(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Part of the signal at point P on Fig. 6.1 is shown in Fig. 6.2.",
+     "text": "Part of the signal at point P on Fig. 6.1 is shown in Fig. 6.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2018FM_42_q06a_fig6-2",
+     "caption": "Fig. 6.2"
+    },
+    {
+     "type": "text",
+     "html": "The analogue-to-digital converter (ADC) samples the signal at time intervals of 0.25 ms. Each sample is converted into a four-bit number with the smallest bit representing 1.0 mV. Use Fig. 6.2 to determine the four-bit number produced by the ADC at time",
+     "text": "The analogue-to-digital converter (ADC) samples the signal at time intervals of 0.25 ms. Each sample is converted into a four-bit number with the smallest bit representing 1.0 mV. Use Fig. 6.2 to determine the four-bit number produced by the ADC at time"
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 15,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      506.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 12.5,
+      "height_pt": 449.9
+     }
+    }
+   ],
+   "text": "The digital number is transmitted and then converted to an analogue form by the digital-to-\nanalogue converter (DAC).\nUse data from Fig. 6.2 to draw, on the axes of Fig. 6.3, the output level of the DAC for time\nt = 0 to time t = 1.50 ms.\nAssume that there is no time delay of the transmission of the signal between point P and the\noutput of the DAC.\n16\noutput\n14\nlevel\n/mV\n12\n10\n8\n6\n4\n2\n0\n0\n0.25\n0.50\n0.75\n1.00\n1.25\n1.50\ntime/ms\n[4]\n[Total: 6]",
+   "marks": 4,
+   "path": "6(b)",
+   "mark_scheme": [
+    {
+     "label": "6(b)",
+     "text": "sketch: series of steps\nchanges every 0.25 ms\ncorrect heights 0, 5, 10, 12, 15, 8 at correct times\nTwo marks for all levels correct\nOne mark if one mistake",
+     "codes": [
+      "B1",
+      "B1",
+      "B2"
+     ],
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        49.191001892089844,
+        125.4,
+        792.6510009765625,
+        234.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The digital number is transmitted and then converted to an analogue form by the digital-to- analogue converter (DAC). Use data from Fig. 6.2 to draw, on the axes of Fig. 6.3, the output level of the DAC for time <i>t</i> = 0 to time <i>t</i> = 1.50 ms. Assume that there is no time delay of the transmission of the signal between point P and the output of the DAC.",
+     "text": "The digital number is transmitted and then converted to an analogue form by the digital-to- analogue converter (DAC). Use data from Fig. 6.2 to draw, on the axes of Fig. 6.3, the output level of the DAC for time t = 0 to time t = 1.50 ms. Assume that there is no time delay of the transmission of the signal between point P and the output of the DAC."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2018FM_42_q06b_fig6-3",
+     "caption": "Fig. 6.3"
+    },
+    {
+     "type": "marks",
+     "value": 4
+    }
+   ]
+  }
+ ],
+ "total_marks": 6,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2018,
+ "session": "FM",
+ "season": "February-March",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "The digital transmission of speech may be represented using the block diagram of Fig. 6.1.",
+   "text": "The digital transmission of speech may be represented using the block diagram of Fig. 6.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2018FM_42_q06_fig6-1",
+   "caption": "Fig. 6.1"
+  }
+ ]
+}

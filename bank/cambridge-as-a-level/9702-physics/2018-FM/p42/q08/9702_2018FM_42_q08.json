@@ -1,0 +1,440 @@
+{
+ "id": "9702_2018FM_42_q08",
+ "number": 8,
+ "segments": [],
+ "text": "",
+ "marks": 7,
+ "figures": [
+  {
+   "caption": "Fig. 8.1",
+   "page": 18,
+   "bbox": [
+    93.5,
+    308.0,
+    503.5,
+    543.5
+   ],
+   "id": "9702_2018FM_42_q08b_fig8-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 8.2",
+   "page": 19,
+   "bbox": [
+    100.5,
+    139.0,
+    444.0,
+    408.5
+   ],
+   "id": "9702_2018FM_42_q08bii_fig8-2",
+   "part": "(b)(ii)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 18,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      119.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 8.4,
+      "height_pt": 63.4
+     }
+    }
+   ],
+   "text": "8\n(a) Two properties of an ideal operational amplifier (op-amp) are infinite bandwidth and infinite\nslew rate.\nExplain what is meant by",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 18,
+       "bbox": [
+        30.0,
+        121.1,
+        570.0,
+        197.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 76.4
+       }
+      }
+     ],
+     "text": "infinite bandwidth,\n...........................................................................................................................................\n.......................................................................................................................................[1]",
+     "marks": 1,
+     "path": "8(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "8(a)(i)",
+       "text": "all frequencies have the same gain",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          49.191001892089844,
+          343.8,
+          792.6510009765625,
+          366.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "infinite bandwidth,",
+       "text": "infinite bandwidth,"
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 18,
+       "bbox": [
+        30.0,
+        199.2,
+        570.0,
+        275.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 76.3
+       }
+      }
+     ],
+     "text": "infinite slew rate.\n...........................................................................................................................................\n.......................................................................................................................................[1]",
+     "marks": 1,
+     "path": "8(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "8(a)(ii)",
+       "text": "output changes at the same time as input changes",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          49.191001892089844,
+          368.3,
+          792.6510009765625,
+          390.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "infinite slew rate.",
+       "text": "infinite slew rate."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "8(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> Two properties of an ideal operational amplifier (op-amp) are infinite bandwidth and infinite",
+     "text": "Two properties of an ideal operational amplifier (op-amp) are infinite bandwidth and infinite"
+    },
+    {
+     "type": "text",
+     "html": "slew rate. Explain what is meant by",
+     "text": "slew rate. Explain what is meant by"
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 18,
+     "bbox": [
+      30.0,
+      277.2,
+      570.0,
+      545.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 63.0,
+      "height_pt": 268.3
+     }
+    }
+   ],
+   "text": "An ideal op-amp is incorporated into the circuit of Fig. 8.1.\n+4V\nT\n1.8kΩ\n+9V\n–\n+\n800Ω\n1.2kΩ\n–9V\nVOUT",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 18,
+       "bbox": [
+        30.0,
+        547.5,
+        570.0,
+        728.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "RT =  …… Ω [1]",
+        "working_gap_pt": 124.1,
+        "height_pt": 181.0
+       }
+      }
+     ],
+     "text": "Determine the resistance RT of the thermistor T at which the output potential difference\nVOUT is zero.\nRT =  ....................................................... Ω [1]",
+     "marks": 1,
+     "path": "8(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "8(b)(i)",
+       "text": "R / 800 = 1.8 / 1.2\nT\nR = 1200 Ω\nT",
+       "codes": [
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          49.191001892089844,
+          392.7,
+          792.6510009765625,
+          441.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the resistance <i>R</i><sub>T</sub> of the thermistor T at which the output potential difference <i>V</i><sub>OUT</sub> is zero.",
+       "text": "Determine the resistance RT of the thermistor T at which the output potential difference VOUT is zero."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "RT =",
+       "unit": "Ω"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 19,
+       "bbox": [
+        30.0,
+        56.1,
+        570.0,
+        423.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 11.4,
+        "height_pt": 367.4
+       }
+      }
+     ],
+     "text": "The temperature of the thermistor is gradually increased so that its resistance decreases\nfrom 1.5RT to 0.5RT.\nOn Fig. 8.2, draw a line to show the variation of the output potential difference VOUT with\nthe thermistor resistance.\n12\nVOUT/V\n9\n6\n3\n0\n0.5RT\nRT\n1.5RT\nthermistor resistance\n−3\n−6\n−9\n−12\n[2]",
+     "marks": 2,
+     "path": "8(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "8(b)(ii)",
+       "text": "stepped from –9 V to +9 V or v.v.\nV\nnegative < R and V\npositive > R\nout\nT\nout\nT",
+       "codes": [
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          49.191001892089844,
+          443.3,
+          792.6510009765625,
+          490.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The temperature of the thermistor is gradually increased so that its resistance decreases from 1.5<i>R</i><sub>T</sub> to 0.5<i>R</i><sub>T</sub>. On Fig. 8.2, draw a line to show the variation of the output potential difference <i>V</i><sub>OUT</sub> with the thermistor resistance.",
+       "text": "The temperature of the thermistor is gradually increased so that its resistance decreases from 1.5RT to 0.5RT. On Fig. 8.2, draw a line to show the variation of the output potential difference VOUT with the thermistor resistance."
+      },
+      {
+       "type": "figure",
+       "id": "9702_2018FM_42_q08bii_fig8-2",
+       "caption": "Fig. 8.2"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 19,
+       "bbox": [
+        30.0,
+        425.3,
+        570.0,
+        507.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 82.2
+       }
+      }
+     ],
+     "text": "On Fig. 8.1, draw the symbol for a light-emitting diode (LED), connected at the output of\nthe circuit, such that it emits light when the resistance of the thermistor is less than RT.\n[2]\n[Total: 7]",
+     "marks": 2,
+     "path": "8(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "8(b)(iii)",
+       "text": "correct LED symbol with connection between V\nand earth\nOUT\ndiode pointing upwards",
+       "codes": [
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 9,
+         "bbox": [
+          49.191001892089844,
+          492.2,
+          792.6510009765625,
+          539.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "On Fig. 8.1, draw the symbol for a light-emitting diode (LED), connected at the output of the circuit, such that it emits light when the resistance of the thermistor is less than <i>R</i><sub>T</sub>.",
+       "text": "On Fig. 8.1, draw the symbol for a light-emitting diode (LED), connected at the output of the circuit, such that it emits light when the resistance of the thermistor is less than RT."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "8(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "An ideal op-amp is incorporated into the circuit of Fig. 8.1.",
+     "text": "An ideal op-amp is incorporated into the circuit of Fig. 8.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2018FM_42_q08b_fig8-1",
+     "caption": "Fig. 8.1"
+    }
+   ]
+  }
+ ],
+ "total_marks": 7,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2018,
+ "session": "FM",
+ "season": "February-March",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

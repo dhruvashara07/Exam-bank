@@ -1,0 +1,371 @@
+{
+ "id": "9702_2018FM_22_q05",
+ "number": 5,
+ "segments": [],
+ "text": "",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 5.1",
+   "page": 12,
+   "bbox": [
+    162.0,
+    176.0,
+    435.0,
+    374.0
+   ],
+   "id": "9702_2018FM_22_q05b_fig5-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 12,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      132.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 8.4,
+      "height_pt": 76.4
+     }
+    }
+   ],
+   "text": "5\n(a) State Kirchhoff’s second law.\n...................................................................................................................................................\n...............................................................................................................................................[2]",
+   "marks": 2,
+   "path": "5(a)",
+   "mark_scheme": [
+    {
+     "label": "5(a)",
+     "text": "sum of e.m.f.(s) = sum of p.d.(s)\naround a loop / around a closed circuit",
+     "codes": [
+      "M1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        49.13100051879883,
+        218.2,
+        792.6510009765625,
+        265.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> State Kirchhoff’s second law.",
+     "text": "State Kirchhoff’s second law."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 12,
+     "bbox": [
+      30.0,
+      134.1,
+      570.0,
+      400.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 32.1,
+      "height_pt": 265.9
+     }
+    }
+   ],
+   "text": "Two batteries, each of electromotive force (e.m.f.) 6.0 V and negligible internal resistance, are\nconnected in series with three resistors, as shown in Fig. 5.1.\nR\n4.0Ω\nX\n6.0V\nV\n6.0V\nY\n1.5Ω\nI\nResistor X has resistance 4.0 Ω and resistor Y has resistance 1.5 Ω.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        30.0,
+        403.6,
+        570.0,
+        740.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 2,
+        "answer_line": "I =  …… A [1]",
+        "working_gap_pt": 112.2,
+        "height_pt": 336.4
+       }
+      }
+     ],
+     "text": "The resistance R of the variable resistor is changed until the voltmeter in the circuit reads\nzero.\nCalculate\n1.\nthe current I in the circuit,\nI =  ....................................................... A [1]\n2.\nthe resistance R.\nR =  ...................................................... Ω [2]",
+     "marks": 3,
+     "path": "5(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(i)",
+       "text": "6.0 – 4.0I = 0\n1\nI = 1.5 A\n6.0 + 6.0 = I (4.0 + R + 1.5)\n2\n12 = 1.5 (4.0 + R + 1.5)\nR = 2.5 Ω\n6.0 = I (R + 1.5)\nor\n6.0 = 1.5 (R + 1.5)\nR = 2.5 Ω\ncombines 6 = 4I and 6 = I(R + 1.5) to give\nor\n4 = R + 1.5\nR = 2.5 Ω",
+       "codes": [
+        "A1",
+        "C1",
+        "A1",
+        "(C1)",
+        "(A1)",
+        "(C1)",
+        "(A1)"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          49.13100051879883,
+          267.1,
+          792.6510009765625,
+          493.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The resistance <i>R</i> of the variable resistor is changed until the voltmeter in the circuit reads zero. Calculate <b> 1.</b> the current <i>I</i> in the circuit,",
+       "text": "The resistance R of the variable resistor is changed until the voltmeter in the circuit reads zero. Calculate 1. the current I in the circuit,"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "I =",
+       "unit": "A"
+      },
+      {
+       "type": "text",
+       "html": "<b> 2.</b> the resistance <i>R</i>.",
+       "text": "2. the resistance R."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "R =",
+       "unit": "Ω"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        30.0,
+        56.1,
+        570.0,
+        314.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "ratio =  …… [2]",
+        "working_gap_pt": 138.4,
+        "height_pt": 258.4
+       }
+      }
+     ],
+     "text": "Resistors X and Y are wires made from the same material. The diameter of the wire of X\nis twice the diameter of the wire of Y.\nDetermine the ratio\naverage drift speed of free electrons in X\n.\naverage drift speed of free electrons in Y\nratio =  .......................................................... [2]",
+     "marks": 2,
+     "path": "5(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(ii)",
+       "text": "I = Anvq\n2\n2\nratio = 1 / 2\n= 0.25",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          49.13100051879883,
+          76.5,
+          792.6510009765625,
+          136.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Resistors X and Y are wires made from the same material. The diameter of the wire of X is twice the diameter of the wire of Y. Determine the ratio",
+       "text": "Resistors X and Y are wires made from the same material. The diameter of the wire of X is twice the diameter of the wire of Y. Determine the ratio"
+      },
+      {
+       "type": "text",
+       "html": "average drift speed of free electrons in X",
+       "text": "average drift speed of free electrons in X"
+      },
+      {
+       "type": "text",
+       "html": ".",
+       "text": "."
+      },
+      {
+       "type": "text",
+       "html": "average drift speed of free electrons in Y",
+       "text": "average drift speed of free electrons in Y"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "ratio ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 13,
+       "bbox": [
+        30.0,
+        316.1,
+        570.0,
+        509.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 4,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 193.4
+       }
+      }
+     ],
+     "text": "The resistance R of the variable resistor is now increased.\nState and explain the effect of the increase in R on the power transformed by each of the\nbatteries.\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n.......................................................................................................................................[3]\n[Total: 10]",
+     "marks": 3,
+     "path": "5(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(iii)",
+       "text": "total (circuit) resistance increases\ncurrent / I decreases or P ∝ I or P ∝ 1 / (total resistance)\npower (transformed) decreases",
+       "codes": [
+        "B1",
+        "M1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 8,
+         "bbox": [
+          49.13100051879883,
+          138.8,
+          792.6510009765625,
+          210.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The resistance <i>R</i> of the variable resistor is now increased. State and explain the effect of the increase in <i>R</i> on the power transformed by each of the batteries.",
+       "text": "The resistance R of the variable resistor is now increased. State and explain the effect of the increase in R on the power transformed by each of the batteries."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 4
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "5(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Two batteries, each of electromotive force (e.m.f.) 6.0 V and negligible internal resistance, are connected in series with three resistors, as shown in Fig. 5.1.",
+     "text": "Two batteries, each of electromotive force (e.m.f.) 6.0 V and negligible internal resistance, are connected in series with three resistors, as shown in Fig. 5.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2018FM_22_q05b_fig5-1",
+     "caption": "Fig. 5.1"
+    },
+    {
+     "type": "text",
+     "html": "Resistor X has resistance 4.0 Ω and resistor Y has resistance 1.5 Ω.",
+     "text": "Resistor X has resistance 4.0 Ω and resistor Y has resistance 1.5 Ω."
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2018,
+ "session": "FM",
+ "season": "February-March",
+ "paper": 2,
+ "variant": 2,
+ "paper_code": "9702/22",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

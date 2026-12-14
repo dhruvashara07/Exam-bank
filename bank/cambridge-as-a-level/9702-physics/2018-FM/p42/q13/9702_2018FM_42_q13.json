@@ -1,0 +1,241 @@
+{
+ "id": "9702_2018FM_42_q13",
+ "number": 13,
+ "segments": [],
+ "text": "",
+ "marks": 8,
+ "figures": [],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 27,
+       "bbox": [
+        30.0,
+        56.1,
+        570.0,
+        158.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 102.4
+       }
+      }
+     ],
+     "text": "Define radioactive decay constant.\n...........................................................................................................................................\n...........................................................................................................................................\n.......................................................................................................................................[2]",
+     "marks": 2,
+     "path": "13(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "13(a)(i)",
+       "text": "probability of decay (of a nucleus)\nper unit time",
+       "codes": [
+        "M1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          49.191001892089844,
+          166.8,
+          792.6510009765625,
+          213.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Define radioactive <i>decay constant</i>.",
+       "text": "Define radioactive decay constant."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 27,
+       "bbox": [
+        30.0,
+        160.1,
+        570.0,
+        366.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 125.4,
+        "height_pt": 206.4
+       }
+      }
+     ],
+     "text": "Show that the decay constant λ is related to the half-life t\nof a radioactive isotope by the\nexpression\nλt\n= ln2\n[2]",
+     "marks": 2,
+     "path": "13(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "13(a)(ii)",
+       "text": "–λt\nA = A e\n0\n–λt1/2\nafter one half-life, ½A = A e\n0\n0\n½ = exp(–λt ) and hence taking logs, ln2 = λt\n½\n½",
+       "codes": [
+        "M1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 12,
+         "bbox": [
+          49.191001892089844,
+          215.7,
+          792.6510009765625,
+          290.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Show that the decay constant λ is related to the half-life <i>t</i><sup>1</sup><sub>2</sub> of a radioactive isotope by the expression",
+       "text": "Show that the decay constant λ is related to the half-life t12 of a radioactive isotope by the expression"
+      },
+      {
+       "type": "text",
+       "html": "λ<i>t</i><sup>1</sup><sub>2</sub><i> = </i>ln2",
+       "text": "λt12 = ln2"
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 125.4
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "13(a)"
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 27,
+     "bbox": [
+      30.0,
+      368.1,
+      570.0,
+      730.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "volume =  …… cm3 [4]",
+      "working_gap_pt": 189.6,
+      "height_pt": 362.4
+     }
+    }
+   ],
+   "text": "A small volume of solution containing the radioactive isotope sodium-24 (2\n4\n1Na) has an initial\n1\nactivity of 3.8 × 104 Bq. Sodium-24, of half-life 15 hours, decays to form a stable daughter\nisotope.\nAll of the solution is poured into a container of water. After 36 hours, a sample of water of\nvolume 5.0 cm3, taken from the container, is found to have an activity of 1.2 Bq.\nAssuming that the solution of the radioactive isotope is distributed uniformly throughout the\ncontainer of water, calculate the volume of water in the container.\nvolume =  ................................................... cm3 [4]\n[Total: 8]",
+   "marks": 4,
+   "path": "13(b)",
+   "mark_scheme": [
+    {
+     "label": "13(b)",
+     "text": "= 3.8 × 10 exp(–ln2 × 36 / 15)\n4\nactivity\n= 7200 Bq\nor activity = 3.8 × 10 / 2\n4\n2.4\n= 7200 Bq\n= (7200 / 1.2) × 5.0\nvolume\n= 3.0 × 10 cm\n4\n3\n3\n= 1.2 × 2\n2.4\nOR activity of 5.0 cm\n= 6.3336 Bq\n= (3.8 × 10 / 6.3336) × 5.0\n4\nvolume\n= 3.0 × 10 cm\n4\n3",
+     "codes": [
+      "C1",
+      "C1",
+      "(C1)",
+      "(C1)",
+      "C1",
+      "A1",
+      "(C1)",
+      "(C1)",
+      "(C1)",
+      "(A1)"
+     ],
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        49.191001892089844,
+        292.4,
+        792.6510009765625,
+        540.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A small volume of solution containing the radioactive isotope sodium-24 (<sup>2</sup><sub>1</sub><sup>4</sup><sub>1</sub>Na) has an initial activity of 3.8 × 10<sup>4</sup> Bq. Sodium-24, of half-life 15 hours, decays to form a stable daughter isotope. All of the solution is poured into a container of water. After 36 hours, a sample of water of volume 5.0 cm<sup>3</sup>, taken from the container, is found to have an activity of 1.2 Bq. Assuming that the solution of the radioactive isotope is distributed uniformly throughout the container of water, calculate the volume of water in the container.",
+     "text": "A small volume of solution containing the radioactive isotope sodium-24 (2141Na) has an initial activity of 3.8 × 104 Bq. Sodium-24, of half-life 15 hours, decays to form a stable daughter isotope. All of the solution is poured into a container of water. After 36 hours, a sample of water of volume 5.0 cm3, taken from the container, is found to have an activity of 1.2 Bq. Assuming that the solution of the radioactive isotope is distributed uniformly throughout the container of water, calculate the volume of water in the container."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "volume =",
+     "unit": "cm3"
+    },
+    {
+     "type": "marks",
+     "value": 4
+    }
+   ]
+  }
+ ],
+ "total_marks": 8,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2018,
+ "session": "FM",
+ "season": "February-March",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

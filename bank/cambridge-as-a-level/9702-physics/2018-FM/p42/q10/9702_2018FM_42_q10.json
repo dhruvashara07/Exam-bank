@@ -1,0 +1,353 @@
+{
+ "id": "9702_2018FM_42_q10",
+ "number": 10,
+ "segments": [],
+ "text": "",
+ "marks": 8,
+ "figures": [
+  {
+   "caption": "Fig. 10.1",
+   "page": 22,
+   "bbox": [
+    189.5,
+    321.5,
+    405.5,
+    540.0
+   ],
+   "id": "9702_2018FM_42_q10b_fig10-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 22,
+       "bbox": [
+        30.0,
+        56.1,
+        570.0,
+        158.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 102.4
+       }
+      }
+     ],
+     "text": "Define magnetic flux.\n...........................................................................................................................................\n...........................................................................................................................................\n.......................................................................................................................................[2]",
+     "marks": 2,
+     "path": "10(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "10(a)(i)",
+       "text": "either\nproduct of flux density and area\ndirection of flux normal to area\nflux density × area × sinθ\nor\nwhere θ is angle between direction of flux and area",
+       "codes": [
+        "M1",
+        "A1",
+        "(M1)",
+        "(A1)"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          49.191001892089844,
+          289.1,
+          792.6510009765625,
+          386.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Define <i>magnetic flux</i>.",
+       "text": "Define magnetic flux."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 22,
+       "bbox": [
+        30.0,
+        160.1,
+        570.0,
+        288.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 4,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 128.4
+       }
+      }
+     ],
+     "text": "State Faraday’s law of electromagnetic induction.\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n.......................................................................................................................................[2]",
+     "marks": 2,
+     "path": "10(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "10(a)(ii)",
+       "text": "(induced) e.m.f. proportional to rate\nof change of (magnetic) flux linkage",
+       "codes": [
+        "M1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 10,
+         "bbox": [
+          49.191001892089844,
+          388.5,
+          792.6510009765625,
+          435.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State Faraday’s law of electromagnetic induction.",
+       "text": "State Faraday’s law of electromagnetic induction."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 4
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "10(a)"
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 22,
+     "bbox": [
+      30.0,
+      290.2,
+      570.0,
+      646.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 98.6,
+      "height_pt": 355.8
+     }
+    },
+    {
+     "page": 23,
+     "bbox": [
+      30.0,
+      61.0,
+      570.0,
+      236.5
+     ],
+     "continued": true,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "e.m.f. =  …… V [2]",
+      "working_gap_pt": 125.4,
+      "height_pt": 175.5
+     }
+    }
+   ],
+   "text": "A solenoid has a coil C of wire wound tightly about its centre, as shown in Fig. 10.1.\ncoil C\nsolenoid\n+\n–\nd.c. supply\nThe coil C has 96 turns.\nThe uniform magnetic flux Φ(in weber) in the solenoid is given by the expression\nΦ= 6.8 × 10–6 × I\nwhere I is the current (in amperes) in the solenoid.\nCalculate the average electromotive force (e.m.f.) induced in coil C when a current of 3.5 A is\nreversed in the solenoid in a time of 2.4 ms.\ne.m.f. =  ....................................................... V [2]",
+   "marks": 2,
+   "path": "10(b)",
+   "mark_scheme": [
+    {
+     "label": "10(b)",
+     "text": "= ∆( φN) / ∆t\ne.m.f.\n= (6.8 × 10\n–6\n× 2 × 3.5 × 96) / (2.4 × 10 )\n–3\n= 1.9 V",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        49.191001892089844,
+        437.4,
+        792.6510009765625,
+        511.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A solenoid has a coil C of wire wound tightly about its centre, as shown in Fig. 10.1.",
+     "text": "A solenoid has a coil C of wire wound tightly about its centre, as shown in Fig. 10.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2018FM_42_q10b_fig10-1",
+     "caption": "Fig. 10.1"
+    },
+    {
+     "type": "text",
+     "html": "The coil C has 96 turns. The uniform magnetic flux Φ(in weber) in the solenoid is given by the expression",
+     "text": "The coil C has 96 turns. The uniform magnetic flux Φ(in weber) in the solenoid is given by the expression"
+    },
+    {
+     "type": "text",
+     "html": "Φ= 6.8 × 10<sup>–6</sup> × <i>I</i>",
+     "text": "Φ= 6.8 × 10–6 × I"
+    },
+    {
+     "type": "text",
+     "html": "where <i>I</i> is the current (in amperes) in the solenoid.",
+     "text": "where I is the current (in amperes) in the solenoid."
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 98.6
+    },
+    {
+     "type": "text",
+     "html": "Calculate the average electromotive force (e.m.f.) induced in coil C when a current of 3.5 A is reversed in the solenoid in a time of 2.4 ms.",
+     "text": "Calculate the average electromotive force (e.m.f.) induced in coil C when a current of 3.5 A is reversed in the solenoid in a time of 2.4 ms."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "e.m.f. =",
+     "unit": "V"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 23,
+     "bbox": [
+      30.0,
+      238.1,
+      570.0,
+      392.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 8.4,
+      "height_pt": 154.4
+     }
+    }
+   ],
+   "text": "The d.c. supply in Fig. 10.1 is now replaced with a sinusoidal alternating supply.\nDescribe qualitatively the e.m.f. that is now induced in coil C.\n...................................................................................................................................................\n...................................................................................................................................................\n...............................................................................................................................................[2]\n[Total: 8]",
+   "marks": 2,
+   "path": "10(c)",
+   "mark_scheme": [
+    {
+     "label": "10(c)",
+     "text": "alternating\nwith same frequency as supply",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        49.191001892089844,
+        76.5,
+        792.6510009765625,
+        123.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The d.c. supply in Fig. 10.1 is now replaced with a sinusoidal alternating supply. Describe qualitatively the e.m.f. that is now induced in coil C.",
+     "text": "The d.c. supply in Fig. 10.1 is now replaced with a sinusoidal alternating supply. Describe qualitatively the e.m.f. that is now induced in coil C."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "total_marks": 8,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2018,
+ "session": "FM",
+ "season": "February-March",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}
