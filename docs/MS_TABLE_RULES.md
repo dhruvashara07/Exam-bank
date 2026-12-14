@@ -353,3 +353,7 @@ row (317).
   a '[1]' glued to its word is split off as the mark.
 - Straight rules are never braces; a page-header edge above a row is dropped; arrows in the symbol font (419).
 - Cambridge label slips (letters one behind the paper, a part inside another, an unlabelled table row) go into ms_map.json.
+- (9702 A4, 517 / 522 / 523) 2010-2016 portrait mark schemes: a printed ruled table inside the answer stays a table (rigid, scaled
+  into our Answer column, pieces over a page break lined up; a last column of marks only -> our Marks column); unruled lists are
+  re-flowed (hanging indent after 'M' / '7', marks beside the line end, underlines follow their words); an overwide formula line
+  with stacked fractions is scaled, never wrapped.

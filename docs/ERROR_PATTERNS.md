@@ -2076,3 +2076,36 @@ Round 69 (Dhruv, 2026-12-14, A3: 7 ok, 4 'wrong'): (C1)/(A1) brackets in the Mar
      533-561 with no examiner rule: kept in the question pictures. clean.strip_examiner_boxes (9702 qp): one strip over the
      page's boxes, line art TOUCHED (each page's boxes are one path; a line's empty box never joins a Rect union). Blast over
      every 9702 qp: only 2018 FM 33 changes, nothing left of x 525 removed.
+
+## AS & A Level Physics 9702 - batch A4 (2015-MJ .. 2017-ON, 112 papers; there is no 9702 2015 FM, 2026-12-14)
+GitHub pass 1 (run 49263342929, 10 min): 112/112 built, totals exact, 299 reasons (ms_table 97, ms_marksum 62, ms_align 36,
+ms_sweep 35, checks.text 28, flags 22 ...). No scanned answer pictures in any A4 mark scheme (only 2017 ON cover logos).
+517. (A4) 2015-16 portrait mark schemes print RULED tables inside the answer (practical limitations / improvements A-F, planning
+     'Mark | Expected Answer | Additional Guidance'): the old-row path re-wrapped them word by word into our narrower column -
+     cells out of their rows, header words split, thin column rules taken as braces, '+' of 'y = mx + c' sent to Marks.
+     9702 2010-2016 (ms_layout._old_rows, alev_rt_ / alev16_): a segment with 3+ vertical rules takes the chemistry ruled-table
+     path (rigid, scaled to fit, left border on our Q | Answer rule, right edge at Marks); every piece of a table split over
+     pages is placed by the question's fullest piece (units start at their own left edge); a straight thin rule is a column
+     line, never a brace; a cell with a column rule to its right is never a mark (unless a lone number); a table whose last
+     column holds only marks (planning 1, 'text | 1') keeps our Answer | Marks rows. 27 practical + 10 planning questions.
+518. (A4) '(g) | (i) Limitations | (ii) Improvements' head: '(i)' was read as a label (2(g)(i), or letter 2(i) after (h)): rows
+     under a part the paper does not have. ms.py + ms_layout lead_labels (9702): '(i)' followed by 'Limitations' is text -> the
+     table is ONE row 2(g) (marked (i)+(ii) together, as A0 2009). '(h) (i)' on one row = 2(h)(i) in the layout too (2016 FM 33,
+     2010-2016 only: 2009 ON 33 keeps its MS_RELABEL).
+519. KNOWN (A4): 2016 ON 22 q6 - one unit wider than the page: the whole question copied as printed ('same' layout, 'B1 [1]'
+     inside the picture). Text and marks right. 1 question.
+520. (A4, 2017 ON 12 q17) options 'mg sin α / F': a Symbol span already holding the Unicode Greek letter -> Unsure -> picture.
+     alevel_tex.GREEK (read only in Symbol spans). Blast over all 292 9702 picture-option questions: only q17 changes.
+     KNOWN: q17's drawing was found as two overlapping figures (the question line with a stacked fraction not taken as prose):
+     the drawing shows twice. 1 question.
+521. (A4) 2016 MJ 51-53: 'Question 1 / Question 2' headings + a 'Mark | Expected Answer' table inside the answer made
+     is_column_format pick the TABLE reader: 9 'questions', q2 kept one line. 9702 2010-2016: the table reader only when
+     'Question' and 'Answer' sit on one header line; the column reader reads 'Question N' (x <= letter column) as question N.
+522. (A4) planning Q1 lists (2015-16, unruled 'P / M / A / D' items) wider than our column wrapped word by word with marks and
+     underlines left behind: 9702 2010-2016 rows use the chemistry reflow (C5 r60: carry, underline redraw, marks beside the line
+     end) with a hanging indent after the code letter / item number.
+523. (A4) a formula line with stacked fractions wider than our column (2015 MJ 52 2(e) 'Δf = (ΔI/I + ...)f') is scaled (>= 60 %),
+     not wrapped (the bars were lost); only when the fraction's own line overflows. KNOWN (class 500/513): its big brackets are
+     still placed off (drawn pieces), and a '+' at the line end goes to Marks. 1 row.
+524. KNOWN (found in the A4 blast, approved papers): picture options alevel_tex reads fully but the bank keeps as pictures (band
+     not found): 2023 ON 11 q14, 2024 FM 12 q20, 2025 MJ 12 q20, 2026 FM 12 q34. For a later fix (re-approve then).

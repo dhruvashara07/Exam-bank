@@ -13,16 +13,93 @@
  ],
  "created": "2026-12-14T10:17:11+00:00",
  "phases": {
-  "build": [],
-  "claude": [],
+  "build": [
+   {
+    "start": "2026-12-14T10:17:27+00:00",
+    "end": "2026-12-14T10:28:07+00:00"
+   }
+  ],
+  "claude": [
+   {
+    "start": "2026-12-14T10:28:25+00:00",
+    "end": null
+   }
+  ],
   "claude1": [],
   "claude2": [],
   "review": [],
   "fix": []
  },
- "github_runs": [],
+ "github_runs": [
+  {
+   "id": 49263342929,
+   "name": "Question bank",
+   "branch": "main",
+   "conclusion": null,
+   "start": "2026-12-14T10:17:28Z",
+   "end": "2026-12-14T10:17:33Z",
+   "minutes": 0.1
+  }
+ ],
  "counts": {},
- "errors": [],
+ "errors": [
+  {
+   "pattern": "517",
+   "kind": "new",
+   "what": "ruled portrait tables re-wrapped word by word",
+   "fix": "rigid ruled-table path, 9702 2010-2016",
+   "found_by": "claude",
+   "at": "2026-12-14T10:58:47+00:00"
+  },
+  {
+   "pattern": "518",
+   "kind": "new",
+   "what": "see ERROR_PATTERNS 518",
+   "fix": "518",
+   "found_by": "claude",
+   "at": "2026-12-14T10:58:47+00:00"
+  },
+  {
+   "pattern": "520",
+   "kind": "new",
+   "what": "see ERROR_PATTERNS 520",
+   "fix": "520",
+   "found_by": "claude",
+   "at": "2026-12-14T10:58:47+00:00"
+  },
+  {
+   "pattern": "521",
+   "kind": "new",
+   "what": "see ERROR_PATTERNS 521",
+   "fix": "521",
+   "found_by": "claude",
+   "at": "2026-12-14T10:58:48+00:00"
+  },
+  {
+   "pattern": "522",
+   "kind": "new",
+   "what": "see ERROR_PATTERNS 522",
+   "fix": "522",
+   "found_by": "claude",
+   "at": "2026-12-14T10:58:48+00:00"
+  },
+  {
+   "pattern": "523",
+   "kind": "new",
+   "what": "see ERROR_PATTERNS 523",
+   "fix": "523",
+   "found_by": "claude",
+   "at": "2026-12-14T10:58:48+00:00"
+  },
+  {
+   "pattern": "512",
+   "kind": "repeat",
+   "what": "picture options: Unicode Greek in a Symbol span",
+   "fix": "520",
+   "found_by": "claude",
+   "at": "2026-12-14T10:58:48+00:00"
+  }
+ ],
  "tokens": [],
  "events": [
   {
@@ -32,6 +109,58 @@
   {
    "at": "2026-12-14T10:17:11+00:00",
    "task": "start: 2015-FM has no 9702 papers (none on store); 8 sessions, 113 papers"
+  },
+  {
+   "at": "2026-12-14T10:17:27+00:00",
+   "task": "phase A4 build"
+  },
+  {
+   "at": "2026-12-14T10:17:47+00:00",
+   "task": "gh A4 49263342929"
+  },
+  {
+   "at": "2026-12-14T10:28:07+00:00",
+   "task": "phase A4 build"
+  },
+  {
+   "at": "2026-12-14T10:28:25+00:00",
+   "task": "phase A4 claude"
+  },
+  {
+   "at": "2026-12-14T10:43:49+00:00",
+   "task": "pass-1 classes: 517 ruled portrait tables (practical/planning 2015-16), 518 '(i) Limitations' head, 520 Greek in Symbol span; local rebuild"
+  },
+  {
+   "at": "2026-12-14T10:55:23+00:00",
+   "task": "reasons resolved (open 0): fixes 517/518/520/521/522/523; freeze checks next"
+  },
+  {
+   "at": "2026-12-14T10:58:47+00:00",
+   "task": "error A4 --pattern"
+  },
+  {
+   "at": "2026-12-14T10:58:47+00:00",
+   "task": "error A4 --pattern"
+  },
+  {
+   "at": "2026-12-14T10:58:47+00:00",
+   "task": "error A4 --pattern"
+  },
+  {
+   "at": "2026-12-14T10:58:48+00:00",
+   "task": "error A4 --pattern"
+  },
+  {
+   "at": "2026-12-14T10:58:48+00:00",
+   "task": "error A4 --pattern"
+  },
+  {
+   "at": "2026-12-14T10:58:48+00:00",
+   "task": "error A4 --pattern"
+  },
+  {
+   "at": "2026-12-14T10:58:48+00:00",
+   "task": "error A4 --pattern"
   }
  ]
 }

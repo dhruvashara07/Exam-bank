@@ -756,7 +756,11 @@ def is_column_format(doc):
             continue                           # SCHEME' (2009 ON 42: the whole MS read as a table, 1 row - ALEVEL A0)
         t = page.get_text()
         if 'Question' in t and re.search(r'\b[Aa]nswers?\b', t) and 'Mark' in t:    # 'Answer', 'Expected answer'
-            return False
+            if a_ and 2010 <= int((re.search(r'/((?:19|20)\d\d)-', doc.name or '') or [0, '9999'])[1]) <= 2016 and not any(
+                    w[4] == 'Question' and any(abs(v[1] - w[1]) < 4 and re.fullmatch(r'[Aa]nswers?', v[4]) for v in ws_)
+                    for ws_ in [page.get_text('words')] for w in ws_):
+                continue      # (9702 A4, 521) 2016 MJ 5x: 'Question 2 Analysis ...' heading + a 'Mark | Expected Answer'
+            return False      # table inside the answer: still the column layout (the table path read 9 'questions')
     return True
 
 
@@ -845,6 +849,13 @@ def structured_rows_columns(doc):
         for x0, y0, x1, y1, w, *_ in words:
             if not (top <= y0 <= bottom):
                 continue
+            if ALEV_ and w == 'Question' and x0 <= OLD_L[1]:     # (9702 A4, 521) 2016 MJ 5x: 'Question 2 Analysis, ...' heads
+                nq = [v for v in words if abs(v[1] - y0) < 3 and x1 < v[0] < x1 + 15 and re.fullmatch(r'\d{1,2}', v[4])]
+                if nq:                                           # the question (no number in the number column)
+                    toks.append((y0, 'q', int(nq[0][4])))
+                    continue
+            if ALEV_ and w == '(i)' and any(abs(v[1] - y0) < 3 and 0 < v[0] - x1 < 12 and v[4] == 'Limitations' for v in words):
+                continue      # (9702 A4, 518) '(g) | (i) Limitations | (ii) Improvements': the table's head, not a label (row 2(g))
             m = re.fullmatch(r'(\d{1,2})\(([a-p])\)[–-]\(([a-p])\)', w)         # '4(a)–(g)'
             m2 = re.fullmatch(r'\(([a-p])\)[–-]?\(([a-p])\)', w)                # '(h)(l)' = (h) to (l)
             m3 = re.fullmatch(r'\(([a-p])\)\(((?:i|ii|iii|iv|v|vi|vii|viii))\)', w) if CHEM_ and pre09_l and old09_ else None

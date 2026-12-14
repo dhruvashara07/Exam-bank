@@ -1119,6 +1119,21 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
     One row per question part; label 'n(a)(i)' in the Q column, answer at the normal size in the Answer column
     (re-wrapped when too wide), marks right-aligned in the Marks column; the printed '[Total: n]' goes (ours is drawn)."""
     A = M - L - 10
+    alev_off_, alev_ref_ = {}, None               # (9702 517) a ruled table split over pages / rows: every piece is placed by the
+    if MP.ALEVEL and 2010 <= int(q['id'].split('_')[1][:4]) <= 2016:   # question's fullest piece (units start at their own left
+        rs_ = {}                                  # edge: a piece printed without the label column sits 42 pt 'left')
+        for u_ in units:
+            bs_ = [b_ for l in u_['lines'] if (b_ := MP._bbox(l['d'])) and b_[2] - b_[0] < 1.6 and b_[3] - b_[1] > 8]
+            if len({round(b_[0]) for b_ in bs_}) >= 3:
+                rs_[id(u_)] = (sorted({round(b_[0], 1) for b_ in bs_}), max(b_[2] for b_ in bs_))
+        if rs_:
+            ref_ = max(rs_.values(), key=lambda v_: len(v_[0]))
+            alev_ref_ = (ref_[0][0], ref_[1])
+            for k_, (S_, _) in rs_.items():
+                best_ = max(((sum(1 for s_ in S_ if any(abs(s_ + d_ - r_) < 1.6 for r_ in ref_[0])), d_)
+                             for d_ in {round(r_ - s_, 1) for r_ in ref_[0] for s_ in S_}), default=(0, 0))
+                if best_[0] >= max(2, len(S_) - 1):
+                    alev_off_[k_] = best_[1]
     if MP.CHEM and int(q['id'].split('_')[1][:4]) < 2005:   # (C8) '(iii)from the more reactive' printed as one word (2004 ON 03 4(b))
         def _unglue(u):
             out_ = []
@@ -1283,9 +1298,12 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                 any(o is not t and o.get('s', 11) < 9 and -1 <= o['x'] - (t['x'] + t['w']) <= 2 and abs(o['y'] - t['y']) < 6
                     for o in u['text'])):
             return False                          # chemistry: '... 6, 7' / '9th' / 'rate of reaction (1)' at a line end: words (434)
-        if MP.CHEM and any((lambda b_: b_ is not None and b_[2] - b_[0] < 1.6 and b_[3] - b_[1] > 8 and b_[0] > t['x'] + t['w']
+        if (MP.CHEM or (MP.ALEVEL and 2010 <= int(q['id'].split('_')[1][:4]) <= 2016 and not (
+                re.fullmatch(r'\d{1,2}', t['t']) and not any(o is not t and abs(o['y'] - t['y']) < 2.5 and (
+                    0 <= t['x'] - (o['x'] + o['w']) <= 8 or 0 <= o['x'] - (t['x'] + t['w']) <= 8) for o in u['text'])))) and any((lambda b_: b_ is not None and b_[2] - b_[0] < 1.6 and b_[3] - b_[1] > 8 and b_[0] > t['x'] + t['w']
                             and b_[1] - 2 <= t['y'] <= b_[3] + 2)(MP._bbox(l['d'])) for l in u['lines']):
             return False                          # chemistry: inside a ruled table (a column rule to its right): a cell, never a mark (r60)
+            #                                         (9702 2010-2016 too: '+' of 'y = mx + c' in the planning table, A4 517)
         if MP.CHEM and re.fullmatch(r'\d{1,2}', t['t']) and int(q['id'].split('_')[1][:4]) < 2005 and sum(
                 1 for o in u['text'] if o is not t and abs(o['y'] - t['y']) < 2.5 and o['x'] < t['x'] and re.fullmatch(r'\d+(?:\.\d+)?', o['t'])) >= 4:
             return False                          # (C8) the last values of a row of numbers ('Time/Min 0 0.5 1 ... 4 4.5 5', 2004 MJ 06 q4)
@@ -1523,6 +1541,9 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                 indent_ = max(indent, max(t['x'] + t['w'] for t in lw if cand(t)) + 1)                      # (C7 457) the unit's own label on its first line, even when a line below
             #                                           starts further left ('Experiments 4 and 5' under '(iii)', 2006 ON 05 q1)
             for t in lw:
+                if MP.ALEVEL and t['t'] == '(i)' and any(o['t'] == 'Limitations' and abs(o['y'] - t['y']) < 2.5
+                                                         and 0 < o['x'] - (t['x'] + t['w']) < 12 for o in lw):
+                    break                             # (9702 A4, 518) '(i) Limitations' heads the practical table: text, not a label
                 if MP.CHEM and re.fullmatch(r'\d{1,2}', t['t']) and any(o is not t and o.get('s', 11) < 9 and re.fullmatch(r'st|nd|rd|th', o['t'])
                                                                     and -1 <= o['x'] - (t['x'] + t['w']) <= 2 for o in lw):
                     break                             # chemistry: '3rd box down ticked' - an ordinal, not the label 3 (C6)
@@ -1539,12 +1560,13 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
         # split the unit at lines that start with a part label
         segs = []
         pieces_ = []
+        alev16_ = MP.ALEVEL and 2010 <= int(q['id'].split('_')[1][:4]) <= 2016   # (517) 9702 portrait: straight rules are table lines
         for l in u['lines']:
             pts_ = [float(x_) for x_ in MP.NUM.findall(l['d'])]
             if len(pts_) >= 4:
                 bb_ = (min(pts_[0::2]), min(pts_[1::2]), max(pts_[0::2]), max(pts_[1::2]))
                 if bb_[2] - bb_[0] < 14 and bb_[0] > 0.1 * u['w'] and bb_[3] - bb_[1] > 4 and not (
-                        (pre09 or MP.CHEM) and not re.search(r'[CcQqSs]', l['d']) and bb_[2] - bb_[0] < 1.5):
+                        (pre09 or MP.CHEM or alev16_) and not re.search(r'[CcQqSs]', l['d']) and bb_[2] - bb_[0] < 1.5):
                     pieces_.append(bb_)               # (pre-2009, chemistry: a straight thin rule is a column line, not a brace)
         pieces_.sort(key=lambda b_: b_[1])
         braces = []
@@ -1650,7 +1672,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                                                                          and not any(re.fullmatch(r'[a-h]', o) for o in pieces[:k_]) and False)
                     if pc.isdigit():
                         continue
-                    if pc == 'i' and state['l'] == 'h' and k_ == 0 and not (MP.CHEM and seg_letter):
+                    if pc == 'i' and state['l'] == 'h' and k_ == 0 and not ((MP.CHEM or alev16_) and seg_letter):   # (9702 2016 FM 33)
                         state['l'], state['r'] = 'i', None    # '(i)' after '(h)' is the letter i
                         continue
                     if MP.CHEM and pc == 'i' and k_ == 0 and len(pieces) == 1 and len(sg['labs']) == 1 and not seg_letter \
@@ -1721,20 +1743,61 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
             carry_ = []; newpos_ = {}; consumed_ = set()
             ruled_ = False
             tk_ = 1.0                                 # chemistry: a ruled table in this segment is never wrapped - scaled to fit (r60,
-            if MP.CHEM:                               # 2015 FM 32 2(b): its rows drifted one line below the cells)
+            alev_rt_ = False                          # (9702 A4, 517) 2010-2016 portrait MS: the limitations / improvements table
+            if MP.ALEVEL and 2010 <= int(q['id'].split('_')[1][:4]) <= 2016:     # (ruled, 3+ columns) was re-wrapped word by
+                sy0_ = min(t['y'] for lw_ in sg['lines'] for t in lw_) - 12; sy1_ = max(t['y'] for lw_ in sg['lines'] for t in lw_) + 6
+                vb_ = [MP._bbox(l['d']) for l in u['lines']]           # word into our narrower column: cells out of their rows
+                vb_ = [b_ for b_ in vb_ if b_ and b_[2] - b_[0] < 1.6 and b_[3] - b_[1] > 8 and b_[1] < sy1_ and b_[3] > sy0_
+                       and b_[0] < u['w'] - 3]
+                alev_rt_ = len({round(b_[0]) for b_ in vb_}) >= 3       # -> the chemistry ruled-table path: rigid, scaled to fit
+                if alev_rt_:                          # a table whose last column holds only the marks (planning 1: 'text | 1'):
+                    xs_ = sorted({round(b_[0], 1) for b_ in [b_ for b_ in (MP._bbox(l['d']) for l in u['lines']) if b_ and
+                                  b_[2] - b_[0] < 1.6 and b_[3] - b_[1] > 8 and b_[1] < sy1_ and b_[3] > sy0_]})
+                    last_ = [t for lw_ in sg['lines'] for t in lw_ if len(xs_) >= 2 and xs_[-2] < t['x'] < xs_[-1]]
+                    if last_ and all(re.fullmatch(r'\d{1,2}', t['t']) for t in last_):
+                        alev_rt_ = False              # our Answer | Marks rows, as before (the marks go to our column)
+            if alev16_ and not alev_rt_:              # (9702 A4, 523) a formula line with stacked fractions wider than our column
+                tl_ = [t for lw_ in sg['lines'] for t in lw_ if not in_marks(t, u)]   # (2015 MJ 52 2(e) 'Δf = (ΔI/I + ...)f'):
+                sw_ = (max(t['x'] + t['w'] for t in tl_) - ax0) if tl_ else 0         # scaled to fit, never wrapped (a wrap
+                if sw_ > A - 6:                                                        # tore it into pieces and lost bars)
+                    fy0_ = min(t['y'] for t in tl_) - 12; fy1_ = max(t['y'] for t in tl_) + 6
+                    for l in u['lines']:
+                        b_ = MP._bbox(l['d'])
+                        if b_ and b_[3] - b_[1] < 2 and 4 < b_[2] - b_[0] < 200 and fy0_ < b_[1] < fy1_ and any(
+                                2.5 < b_[1] - t['y'] < 8 and b_[0] - 2 <= t['x'] and t['x'] + t['w'] <= b_[2] + 2 for t in tl_) and any(
+                                6 < t['y'] - b_[1] < 11.5 and b_[0] - 2 <= t['x'] and t['x'] + t['w'] <= b_[2] + 2 for t in tl_) and any(
+                                abs(t['y'] - b_[1]) < 9 and (t['x'] > b_[2] or t['x'] + t['w'] < b_[0]) and t.get('s', 11) >= 9 for t in tl_) \
+                                and max(t['x'] + t['w'] for t in tl_ if abs(t['y'] - b_[1]) < 14) - ax0 > A - 6:   # (the fraction's own line)
+                            tk_ = max(0.6, round((A - 6) / sw_, 3))
+                            break
+            if MP.CHEM or alev_rt_:                   # 2015 FM 32 2(b): its rows drifted one line below the cells)
                 sy0_ = min(t['y'] for lw_ in sg['lines'] for t in lw_) - 12; sy1_ = max(t['y'] for lw_ in sg['lines'] for t in lw_) + 6
                 vb_ = [MP._bbox(l['d']) for l in u['lines']]
                 vb_ = [b_ for b_ in vb_ if b_ and b_[2] - b_[0] < 1.6 and b_[3] - b_[1] > 8 and b_[1] < sy1_ and b_[3] > sy0_
                        and b_[0] < u['w'] - 3]
                 ruled_ = (min(b_[1] for b_ in vb_) - 2, max(b_[3] for b_ in vb_) + 2) if len({round(b_[0]) for b_ in vb_}) >= 3 \
-                    and int(q['id'].split('_')[1][:4]) < 2009 else False
+                    and (int(q['id'].split('_')[1][:4]) < 2009 or alev_rt_) else False
                 #   (C7 457, 2008 ON 31/32 6(a)(i)): a ruled table that FITS is not re-flowed either - cells keep their
                 #   columns, its rules are no underlines (the R / NR cells moved under other metals)
                 if ruled_ and MAPQ is not None:
                     seg_sh = first_sh = 0.0           # (C7 457) a mapped row that opens with a table keeps the cells in place
                 if len({round(b_[0]) for b_ in vb_}) >= 3:
                     tw_ = max(b_[2] for b_ in vb_) - ax0
-                    if tw_ > A - 6:
+                    if alev_rt_:                      # (517) the table's right border (at the unit edge) and its last column count
+                        ab_ = [b_ for b_ in (MP._bbox(l['d']) for l in u['lines']) if b_ and b_[2] - b_[0] < 1.6
+                               and b_[3] - b_[1] > 8 and b_[1] < sy1_ and b_[3] > sy0_]
+                        tw_ = max([tw_] + [b_[2] - ax0 for b_ in ab_] + [t['x'] + t['w'] - ax0 for lw_ in sg['lines'] for t in lw_
+                                                                         if not in_marks(t, u)])
+                        mr_ = min([b_[0] for b_ in ab_] + [ax0])   # the table's left border (left of the answer text: its letter
+                        tw_ += ax0 - mr_                            # column) goes ON our Q | Answer rule, the table fits up to Marks
+                        if id(u) in alev_off_:    # the question's fullest table piece sets origin and scale for all
+                            mr_ = alev_ref_[0] - alev_off_[id(u)]
+                            tw_ = max(alev_ref_[1] - alev_ref_[0], max([t['x'] + t['w'] for lw_ in sg['lines'] for t in lw_
+                                                                        if not in_marks(t, u)] + [0]) - mr_)
+                        tk_ = min(1.0, round((M - L - 3) / tw_, 3)) if tw_ > 0 else 1.0
+                        seg_sh = first_sh = round(5 - tk_ * (ax0 - mr_), 2)
+                        alev_rt_ = 'fit'
+                    if tw_ > A - 6 and alev_rt_ != 'fit':
                         tk_ = round((A - 6) / tw_, 3)
             def ysh(y_):
                 return -sum(c_ for ly_, c_ in gaps_ if y_ >= ly_ - 10)
@@ -1766,7 +1829,9 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                 y = ly - top + extra
                 dx = 0.0; start = None
                 sh_l = (first_sh if lw is sg['lines'][0] else seg_sh)
-                if MP.CHEM:                           # C5 round 60: reflow (carry the overflow into the next printed line)
+                if MP.CHEM or alev_rt_ or alev16_:    # C5 round 60: reflow (carry the overflow into the next printed line)
+                    #                                   (9702 2010-2016 too, A4 522: planning lists wrapped word by word, marks and
+                    #                                   underlines left behind)
                     li_ = sg['lines'].index(lw)
                     small_ = lambda t: t.get('s', 11) < 9.5 or t['t'] in ('→', '⇌', '←') or (len(t['t']) <= 1 and not t['t'].isalpha())
                     while li_ + 1 < len(sg['lines']) and sg['lines'][li_ + 1] and all(small_(t) for t in sg['lines'][li_ + 1]) \
@@ -1793,7 +1858,9 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                         if not ba_ or not bb_ or bb_[0]['t'] in ('•', '-', '–') or re.match(r'\(?[a-z]{1,4}\)$|\d+$', bb_[0]['t']):
                             return False
                         lya_ = max(lw_a, key=lambda t: t.get('s', 11))['y']; lyb_ = max(lw_b, key=lambda t: t.get('s', 11))['y']
-                        if not (0 < lyb_ - lya_ < 1.6 * ba_[0].get('s', 11)) or abs(bb_[0]['x'] - ba_[0]['x']) > 4:
+                        xa0_ = ba_[1]['x'] if alev16_ and len(ba_) > 1 and re.fullmatch(r'[A-Z]|\d{1,2}', ba_[0]['t']) else ba_[0]['x']
+                        if not (0 < lyb_ - lya_ < 1.6 * ba_[0].get('s', 11)) or abs(bb_[0]['x'] - xa0_) > 4:   # (9702 522: after its
+                            #                                                                    code letter 'M' / item number)
                             return False
                         rmax_ = max(t['x'] + t['w'] for lw_ in sg['lines'] for t in lw_ if not in_marks(t, u))
                         return ba_[-1]['x'] + ba_[-1]['w'] > rmax_ - 15
@@ -1801,6 +1868,8 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                         n = dict(t); x = x + dx
                         if start is None:
                             start = x
+                        elif alev16_ and k3_ == 1 and re.fullmatch(r'[A-Z]|\d{1,2}', nat_[0][0]['t']) and x - start < 40:
+                            start = x                 # (9702 522) a wrapped line hangs under the text, not under 'M' / '7'
                         if x + t['w'] > L + 5 + A and x > start + 1 and tk_ == 1.0 and not (ruled_ and ruled_[0] <= ly <= ruled_[1]):
                             if _cont(lw, nxt_):
                                 b0_ = x
@@ -1863,7 +1932,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                     for t in marks_l:
                         n = dict(t, b=1 if re.fullmatch(r'\(?[ABCMP]\d{1,2}\)?', t['t']) else 0)   # only mark codes bold
                         n['x'] = round(W - 6 - (c_ - a_) + pos[id(t)], 2); n['y'] = round(max(lw, key=lambda t: t.get('s', 11))['y'] - top + ysh(ly), 2)
-                        if MP.CHEM:
+                        if MP.CHEM or alev16_:
                             n['y'] = round(y, 2)              # (C5 round 60) beside the line where its text ends, after any wrap
                         v['text'].append(n)                   # mark codes in bold, like the later years
             # drawings and pictures (underlines, braces, fraction bars, symbols) go with the segment they are printed in
@@ -1876,8 +1945,9 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
             for l in u['lines']:
                 pts_ = [float(x_) for x_ in MP.NUM.findall(l['d'])]
                 bb = MP._bbox(l['d']) or ((min(pts_[0::2]), min(pts_[1::2]), max(pts_[0::2]), max(pts_[1::2])) if len(pts_) >= 4 else None)
-                if bb is None or (min(bb[2] - bb[0], bb[3] - bb[1]) <= 1.0 and (bb[2] - bb[0] > 0.8 * u['w'] or bb[3] - bb[1] > 0.8 * u['h'])):
-                    continue                          # the old frame of the row: ours instead
+                if bb is None or (min(bb[2] - bb[0], bb[3] - bb[1]) <= 1.0 and (bb[2] - bb[0] > 0.8 * u['w'] or bb[3] - bb[1] > 0.8 * u['h'])
+                                  and not (alev_rt_ and ruled_ and bb[2] - bb[0] <= 1.0 and bb[2] < u['w'] - 3)):
+                    continue                          # the old frame of the row: ours instead (9702 517: a table's column rule stays)
                 if pre09 and bb[3] - bb[1] < 2 and bb[2] - bb[0] < 0.5 * u['w']:
                     # a bar just under words ('±' printed '+' over a bar, round 25; the underline of 'correctly', round 26):
                     # it goes with the line it is under, even when the next row starts right below that line
@@ -1908,7 +1978,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                     continue                          # the stubs of old column rules cut at a page end
                 if any(b_[0] - 1 <= bb[0] and bb[2] <= b_[2] + 1 and b_[1] - 1 <= bb[1] and bb[3] <= b_[3] + 1 for b_ in braces):
                     continue                          # a piece of a brace: ours is drawn instead (below)
-                if MP.CHEM and not (ruled_ and ruled_[0] <= bb[1] <= ruled_[1]) and bb[3] - bb[1] < 2 and bb[2] - bb[0] < 0.6 * u['w']:
+                if (MP.CHEM or (alev16_ and tk_ == 1.0)) and not (ruled_ and ruled_[0] <= bb[1] <= ruled_[1]) and bb[3] - bb[1] < 2 and bb[2] - bb[0] < 0.6 * u['w']:
                     und_ = [t for lw_ in sg['lines'] for t in lw_ if id(t) in newpos_ and 0 <= bb[1] - t['y'] <= 5
                             and t['x'] < bb[2] - 0.5 and bb[0] < t['x'] + t['w'] - 0.5]
                     if und_:                          # an underline under words that moved (reflow): redrawn under them (C5 r60)

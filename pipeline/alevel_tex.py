@@ -22,6 +22,9 @@ TXT = {'×': r'\times', '÷': r'\div', '−': '-', '–': '-', 'π': r'\pi', 'θ
        'ρ': r'\rho', 'μ': r'\mu', 'Δ': r'\Delta', '∝': r'\propto', '±': r'\pm', '≈': r'\approx', '°': r'^{\circ}',
        '%': r'\%', '√': r'\surd'}
 FUNCS = {'sin', 'cos', 'tan', 'ln', 'lg', 'log', 'exp'}
+GREEK = {'α': r'\alpha', 'β': r'\beta', 'γ': r'\gamma', 'δ': r'\delta', 'ε': r'\varepsilon', 'φ': r'\phi', 'σ': r'\sigma',
+         'τ': r'\tau', 'η': r'\eta', 'ν': r'\nu', 'Ω': r'\Omega', 'Φ': r'\Phi', '∆': r'\Delta', 'µ': r'\mu'}
+#   (A4, 520: 2017 ON 12 q17 'mg sin α' - a Symbol span already holding the Unicode letter; only read in Symbol spans)
 
 
 class Unsure(Exception):
@@ -59,6 +62,8 @@ def _tokens(page, rect):
                             kind, t = 'tex', TXT[base]
                         elif base in UNI:
                             kind, t = 'piece', UNI[base]
+                        elif base in GREEK:
+                            kind, t = 'tex', GREEK[base]
                         else:
                             raise Unsure(f'symbol {o:x}')
                     elif ch in UNI:
