@@ -22,21 +22,7 @@
  ],
  "text": "9\nThe resultant force F on a raindrop of mass m falling with velocity v is given by the equation\nF = mg – kv2\nwhere k is a constant and g is the acceleration of free fall.\nWhat is the velocity of the raindrop when it reaches a constant (terminal) velocity?\nmg\nmg\nk\nk\nA\nB\nC\nD\nmg\nmg\nk\nk",
  "marks": 1,
- "figures": [
-  {
-   "page": 7,
-   "bbox": [
-    67.9,
-    369.0,
-    412.0,
-    407.0
-   ],
-   "id": "9702_2020MJ_11_q09_figA",
-   "caption": null,
-   "part": "",
-   "alt": ""
-  }
- ],
+ "figures": [],
  "review": {
   "reasons": [],
   "status": "auto"
@@ -45,19 +31,23 @@
  "options": [
   {
    "label": "A",
-   "text": ""
+   "text": "√(k/mg)",
+   "tex": "\\sqrt{\\frac{k}{mg}}"
   },
   {
    "label": "B",
-   "text": ""
+   "text": "k/mg",
+   "tex": "\\frac{k}{mg}"
   },
   {
    "label": "C",
-   "text": ""
+   "text": "√(mg/k)",
+   "tex": "\\sqrt{\\frac{mg}{k}}"
   },
   {
    "label": "D",
-   "text": ""
+   "text": "mg/k",
+   "tex": "\\frac{mg}{k}"
   }
  ],
  "has_diagram": true,
@@ -101,9 +91,29 @@
    "text": "What is the velocity of the raindrop when it reaches a constant (terminal) velocity?"
   },
   {
-   "type": "figure",
-   "id": "9702_2020MJ_11_q09_figA",
-   "caption": null
+   "type": "options",
+   "options": [
+    {
+     "label": "A",
+     "html": "\\(\\sqrt{\\frac{k}{mg}}\\)",
+     "text": "√(k/mg)"
+    },
+    {
+     "label": "B",
+     "html": "\\(\\frac{k}{mg}\\)",
+     "text": "k/mg"
+    },
+    {
+     "label": "C",
+     "html": "\\(\\sqrt{\\frac{mg}{k}}\\)",
+     "text": "√(mg/k)"
+    },
+    {
+     "label": "D",
+     "html": "\\(\\frac{mg}{k}\\)",
+     "text": "mg/k"
+    }
+   ]
   }
  ]
 }

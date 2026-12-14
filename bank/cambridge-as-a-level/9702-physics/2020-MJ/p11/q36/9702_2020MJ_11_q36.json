@@ -35,19 +35,6 @@
    "caption": null,
    "part": "",
    "alt": ""
-  },
-  {
-   "page": 19,
-   "bbox": [
-    100.5,
-    278.0,
-    444.5,
-    316.5
-   ],
-   "id": "9702_2020MJ_11_q36_figB",
-   "caption": null,
-   "part": "",
-   "alt": ""
   }
  ],
  "review": {
@@ -58,19 +45,23 @@
  "options": [
   {
    "label": "A",
-   "text": "R"
+   "text": "R√(P/((R- r)))",
+   "tex": "R\\sqrt{\\frac{P}{(R- r)}}"
   },
   {
    "label": "B",
-   "text": "R"
+   "text": "R√(P/((R+ r)))",
+   "tex": "R\\sqrt{\\frac{P}{(R+ r)}}"
   },
   {
    "label": "C",
-   "text": "( R − r"
+   "text": "(R- r)√(P/R)",
+   "tex": "(R- r)\\sqrt{\\frac{P}{R}}"
   },
   {
    "label": "D",
-   "text": "( R + r"
+   "text": "(R+ r)√(P/R)",
+   "tex": "(R+ r)\\sqrt{\\frac{P}{R}}"
   }
  ],
  "has_diagram": true,
@@ -114,16 +105,27 @@
    "text": "What is the maximum value of E if the resistor does not overheat?"
   },
   {
-   "type": "figure",
-   "id": "9702_2020MJ_11_q36_figB",
-   "caption": null
-  },
-  {
    "type": "options",
    "options": [
     {
      "label": "A",
-     "html": "<i>R</i>"
+     "html": "\\(R\\sqrt{\\frac{P}{(R- r)}}\\)",
+     "text": "R√(P/((R- r)))"
+    },
+    {
+     "label": "B",
+     "html": "\\(R\\sqrt{\\frac{P}{(R+ r)}}\\)",
+     "text": "R√(P/((R+ r)))"
+    },
+    {
+     "label": "C",
+     "html": "\\((R- r)\\sqrt{\\frac{P}{R}}\\)",
+     "text": "(R- r)√(P/R)"
+    },
+    {
+     "label": "D",
+     "html": "\\((R+ r)\\sqrt{\\frac{P}{R}}\\)",
+     "text": "(R+ r)√(P/R)"
     }
    ]
   }
