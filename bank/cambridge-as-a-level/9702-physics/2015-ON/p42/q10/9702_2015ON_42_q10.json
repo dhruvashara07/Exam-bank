@@ -1,0 +1,381 @@
+{
+ "id": "9702_2015ON_42_q10",
+ "number": 10,
+ "segments": [],
+ "text": "",
+ "marks": 9,
+ "figures": [
+  {
+   "caption": "Fig. 10.1",
+   "page": 20,
+   "bbox": [
+    175.5,
+    243.5,
+    423.5,
+    410.5
+   ],
+   "id": "9702_2015ON_42_q10b_fig10-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 10.2",
+   "page": 20,
+   "bbox": [
+    227.0,
+    484.0,
+    368.0,
+    570.5
+   ],
+   "id": "9702_2015ON_42_q10b_fig10-2",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 20,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      197.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 136.2
+     }
+    }
+   ],
+   "text": "Explain what is meant by the sharpness and by the contrast of an X-ray image.\nsharpness:  ................................................................................................................................\n...................................................................................................................................................\ncontrast:  ....................................................................................................................................\n...................................................................................................................................................\n[2]",
+   "marks": 2,
+   "path": "10(a)",
+   "mark_scheme": [
+    {
+     "label": "10(a)",
+     "text": "",
+     "codes": [
+      "B1",
+      "B1",
+      "[2]"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        36.0,
+        326.5,
+        559.0,
+        359.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Explain what is meant by the <i>sharpness</i> and by the <i>contrast</i> of an X-ray image.",
+     "text": "Explain what is meant by the sharpness and by the contrast of an X-ray image."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "sharpness:"
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "contrast:"
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 20,
+     "bbox": [
+      30.0,
+      204.3,
+      570.0,
+      572.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 53.8,
+      "height_pt": 368.2
+     }
+    }
+   ],
+   "text": "A parallel X-ray beam of intensity Iis incident on a medium of thickness x, as illustrated in\nFig. 10.1.\nx\nincident\ntransmitted\nintensity I\nintensity IT\nmedium\nThe transmitted intensity is IT.\nData for the linear absorption (attenuation) coefficient μ for 80 keV X-rays in bone and in\nmuscle are given in Fig. 10.2.\nμ / cm–1\nbone\n3.0\nmuscle\n0.27",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 20,
+       "bbox": [
+        30.0,
+        579.0,
+        570.0,
+        676.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 97.5
+       }
+      }
+     ],
+     "text": "State, with reference to the production of X-rays, what is meant by 80 keV X-rays.\n...........................................................................................................................................\n...........................................................................................................................................\n.......................................................................................................................................[2]",
+     "marks": 2,
+     "path": "10(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "10(b)(i)",
+       "text": "either electrons have been accelerated through 80 kV\nor electrons have (kinetic) energy of 80 keV",
+       "codes": [
+        "B1",
+        "B1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          377.1,
+          559.0,
+          423.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State, with reference to the production of X-rays, what is meant by <i>80 keV X-rays</i>.",
+       "text": "State, with reference to the production of X-rays, what is meant by 80 keV X-rays."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 21,
+       "bbox": [
+        30.0,
+        61.3,
+        570.0,
+        235.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "ratio =  …… [2]",
+        "working_gap_pt": 141.3,
+        "height_pt": 174.2
+       }
+      }
+     ],
+     "text": "Calculate the ratio IT / I for 80 keV X-rays passing through a thickness of 1.4 cm of bone.\nratio =  .......................................................... [2]",
+     "marks": 2,
+     "path": "10(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "10(b)(ii)",
+       "text": "–3.0×1.4\nT\n= 0.015",
+       "codes": [
+        "C1",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          428.4,
+          559.0,
+          461.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the ratio <i>I</i><sub>T</sub> / <i>I</i> for 80 keV X-rays passing through a thickness of 1.4 cm of bone.",
+       "text": "Calculate the ratio IT / I for 80 keV X-rays passing through a thickness of 1.4 cm of bone."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "ratio ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "10(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A parallel X-ray beam of intensity <i>I</i> is incident on a medium of thickness <i>x</i>, as illustrated in Fig. 10.1.",
+     "text": "A parallel X-ray beam of intensity I is incident on a medium of thickness x, as illustrated in Fig. 10.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2015ON_42_q10b_fig10-1",
+     "caption": "Fig. 10.1"
+    },
+    {
+     "type": "text",
+     "html": "The transmitted intensity is <i>I</i><sub>T</sub>.",
+     "text": "The transmitted intensity is IT."
+    },
+    {
+     "type": "text",
+     "html": "Data for the linear absorption (attenuation) coefficient μ for 80 keV X-rays in bone and in muscle are given in Fig. 10.2.",
+     "text": "Data for the linear absorption (attenuation) coefficient μ for 80 keV X-rays in bone and in muscle are given in Fig. 10.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2015ON_42_q10b_fig10-2",
+     "caption": "Fig. 10.2"
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 21,
+     "bbox": [
+      30.0,
+      242.0,
+      570.0,
+      443.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 5,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 201.5
+     }
+    }
+   ],
+   "text": "An X-ray image of the upper leg of a student is produced.\nPart of the X-ray beam passes through a comparatively large thickness of muscle and part\nthrough some muscle and the leg bone.\nUse data from Fig. 10.2 to suggest whether the image has good contrast.\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...............................................................................................................................................[3]",
+   "marks": 3,
+   "path": "10(c)",
+   "mark_scheme": [
+    {
+     "label": "10(c)",
+     "text": "µx\n–µx\nor e\nmust be very different\nµx\n–µx\nor e\nfor bone and muscle will be different than that for muscle",
+     "codes": [
+      "B1",
+      "M1",
+      "A1",
+      "[3]"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        36.0,
+        479.8,
+        559.0,
+        526.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "An X-ray image of the upper leg of a student is produced. Part of the X-ray beam passes through a comparatively large thickness of muscle and part through some muscle and the leg bone.",
+     "text": "An X-ray image of the upper leg of a student is produced. Part of the X-ray beam passes through a comparatively large thickness of muscle and part through some muscle and the leg bone."
+    },
+    {
+     "type": "text",
+     "html": "Use data from Fig. 10.2 to suggest whether the image has good contrast.",
+     "text": "Use data from Fig. 10.2 to suggest whether the image has good contrast."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 5
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2015,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "total_marks": 9,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

@@ -1,0 +1,223 @@
+{
+ "id": "9702_2015ON_43_q10",
+ "number": 10,
+ "segments": [
+  {
+   "page": 19,
+   "bbox": [
+    30.0,
+    126.3,
+    570.0,
+    160.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 4.0,
+    "height_pt": 34.2
+   }
+  }
+ ],
+ "text": "The output potential VOUT from an operational amplifier is to be monitored using an output device.\nThe output VOUT can be either +5 V or −5 V.",
+ "marks": 7,
+ "figures": [
+  {
+   "caption": "Fig. 10.1",
+   "page": 19,
+   "bbox": [
+    152.0,
+    232.5,
+    445.0,
+    407.0
+   ],
+   "id": "9702_2015ON_43_q10a_fig10-1",
+   "part": "(a)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 10.2",
+   "page": 19,
+   "bbox": [
+    114.5,
+    470.0,
+    481.5,
+    644.5
+   ],
+   "id": "9702_2015ON_43_q10b_fig10-2",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 19,
+     "bbox": [
+      30.0,
+      165.3,
+      570.0,
+      422.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 145.4,
+      "height_pt": 256.7
+     }
+    }
+   ],
+   "text": "On Fig. 10.1, draw a circuit for the output device that consists of two light-emitting diodes B\nand G.\nDiode B alone is to emit light when VOUT is +5 V. Diode G alone is to emit light when\nVOUT is −5 V.\nVOUT\n[3]",
+   "marks": 3,
+   "path": "10(a)",
+   "mark_scheme": [
+    {
+     "label": "10(a)",
+     "text": "and earth with opposite polarities\nOUT\nto earth\nOUT",
+     "codes": [
+      "B1",
+      "M1",
+      "A1",
+      "[3]"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        36.0,
+        96.0,
+        559.0,
+        154.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "On Fig. 10.1, draw a circuit for the output device that consists of two light-emitting diodes B and G. Diode B alone is to emit light when <i>V</i><sub>OUT</sub> is +5 V. Diode G alone is to emit light when <i>V</i><sub>OUT</sub> is −5 V.",
+     "text": "On Fig. 10.1, draw a circuit for the output device that consists of two light-emitting diodes B and G. Diode B alone is to emit light when VOUT is +5 V. Diode G alone is to emit light when VOUT is −5 V."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2015ON_43_q10a_fig10-1",
+     "caption": "Fig. 10.1"
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 145.4
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 19,
+     "bbox": [
+      30.0,
+      428.6,
+      570.0,
+      659.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 66.3,
+      "height_pt": 230.9
+     }
+    }
+   ],
+   "text": "On Fig. 10.2, draw a circuit of the output device that consists of a relay and a diode such that\na high-power lamp is switched on only when VOUT is −5 V.\nVOUT\nhigh power\nlamp\npower supply\n[4]",
+   "marks": 4,
+   "path": "10(b)",
+   "mark_scheme": [
+    {
+     "label": "10(b)",
+     "text": "line\nOUT\nfrom earth\nOUT\nand earth\nOUT",
+     "codes": [
+      "M1",
+      "A1",
+      "M1",
+      "A1",
+      "[4]"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        36.0,
+        171.9,
+        559.0,
+        255.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "On Fig. 10.2, draw a circuit of the output device that consists of a relay and a diode such that a high-power lamp is switched on only when <i>V</i><sub>OUT</sub> is −5 V.",
+     "text": "On Fig. 10.2, draw a circuit of the output device that consists of a relay and a diode such that a high-power lamp is switched on only when VOUT is −5 V."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2015ON_43_q10b_fig10-2",
+     "caption": "Fig. 10.2"
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 66.3
+    },
+    {
+     "type": "marks",
+     "value": 4
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2015,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 3,
+ "paper_code": "9702/43",
+ "paper_type": "a_level_structured",
+ "total_marks": 7,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "The output potential <i>V</i><sub>OUT</sub> from an operational amplifier is to be monitored using an output device. The output <i>V</i><sub>OUT</sub> can be either +5 V or −5 V.",
+   "text": "The output potential VOUT from an operational amplifier is to be monitored using an output device. The output VOUT can be either +5 V or −5 V."
+  }
+ ]
+}

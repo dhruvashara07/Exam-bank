@@ -1,0 +1,367 @@
+{
+ "id": "9702_2015ON_43_q11",
+ "number": 11,
+ "segments": [],
+ "text": "",
+ "marks": 8,
+ "figures": [
+  {
+   "caption": "Fig. 11.1",
+   "page": 20,
+   "bbox": [
+    204.5,
+    89.5,
+    390.0,
+    229.5
+   ],
+   "id": "9702_2015ON_43_q11a_fig11-1",
+   "part": "(a)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 11.2",
+   "page": 20,
+   "bbox": [
+    157.0,
+    459.5,
+    439.0,
+    603.5
+   ],
+   "id": "9702_2015ON_43_q11b_fig11-2",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 11.3",
+   "page": 20,
+   "bbox": [
+    219.0,
+    690.0,
+    376.0,
+    797.5
+   ],
+   "id": "9702_2015ON_43_q11b_fig11-3",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 20,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      413.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 58.7,
+      "height_pt": 352.2
+     }
+    }
+   ],
+   "text": "An X-ray source is placed on one side of a metal plate, as shown in Fig. 11.1.\nmetal\nplate\nX-ray\nsource\nA\nB\nThe intensity of the X-ray beam is measured at points A and B.\nState two reasons, other than absorption of X-ray photons in the metal, for the intensity at\npoint A to be different to that at point B.\n1.  ..............................................................................................................................................\n...................................................................................................................................................\n2.  ..............................................................................................................................................\n...................................................................................................................................................\n[2]",
+   "marks": 2,
+   "path": "11(a)",
+   "mark_scheme": [
+    {
+     "label": "11(a)",
+     "text": "non-parallel beam (not just “A closer than B”)\nreflection (from metal)\ndiffraction in the metal/lattice",
+     "codes": [
+      "B2",
+      "[2]"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        36.0,
+        273.1,
+        559.0,
+        344.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "An X-ray source is placed on one side of a metal plate, as shown in Fig. 11.1.",
+     "text": "An X-ray source is placed on one side of a metal plate, as shown in Fig. 11.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2015ON_43_q11a_fig11-1",
+     "caption": "Fig. 11.1"
+    },
+    {
+     "type": "text",
+     "html": "The intensity of the X-ray beam is measured at points A and B.",
+     "text": "The intensity of the X-ray beam is measured at points A and B."
+    },
+    {
+     "type": "text",
+     "html": "State two reasons, other than absorption of X-ray photons in the metal, for the intensity at point A to be different to that at point B.",
+     "text": "State two reasons, other than absorption of X-ray photons in the metal, for the intensity at point A to be different to that at point B."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "1."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "2."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 20,
+     "bbox": [
+      30.0,
+      420.1,
+      570.0,
+      798.1
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 41.3,
+      "height_pt": 378.0
+     }
+    }
+   ],
+   "text": "A specimen of muscle and bone undergoes X-ray examination. Parallel beams of X-rays are\nincident on the specimen, as shown in Fig. 11.2.\nX-ray\nbeams\n1.5cm\nbone\nmuscle\n4.0cm\nThe specimen has a total thickness of 4.0 cm. One section contains a bone of thickness\n1.5 cm.\nData for the linear absorption (attenuation) coefficient μ for the bone and for the muscle in the\nspecimen are given in Fig. 11.3.\nμ / cm−1\nbone\n3.0\nmuscle\n0.27",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 21,
+       "bbox": [
+        30.0,
+        61.3,
+        570.0,
+        509.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 2,
+        "answer_line": "ratio  =   …… [2]",
+        "working_gap_pt": 144.6,
+        "height_pt": 447.7
+       }
+      }
+     ],
+     "text": "Calculate the ratio\nintensity of X-ray beam incident on the specimen\nintensity of X-ray beam emerging from the specimen\nfor the beam passing through\n1.\nthe 4.0 cm thickness of muscle alone,\nratio  =   ......................................................... [2]\n2.\nthe bone and the muscle.\nratio  =   ......................................................... [2]",
+     "marks": 4,
+     "path": "11(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "11(b)(i)",
+       "text": "µx\n1. ratio = e\n= exp(0.27 × 4.0)\n= 2.94 (2.9)\n2. ratio = exp(0.27 × 2.5) × exp(3.0 × 1.5)\n= 1.96 × 90\n= 177 (180)\n(do not penalise unit error more than once)",
+       "codes": [
+        "C1",
+        "A1",
+        "[2]",
+        "C1",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          36.0,
+          362.4,
+          559.0,
+          486.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the ratio",
+       "text": "Calculate the ratio"
+      },
+      {
+       "type": "text",
+       "html": "\\(\\frac{\\text{intensity of X-ray beam incident on the specimen}}{\\text{intensity of X-ray beam emerging from the specimen}}\\)",
+       "text": "(intensity of X-ray beam incident on the specimen)/(intensity of X-ray beam emerging from the specimen)"
+      },
+      {
+       "type": "text",
+       "html": "for the beam passing through",
+       "text": "for the beam passing through"
+      },
+      {
+       "type": "text",
+       "html": "<b> 1.</b> the 4.0 cm thickness of muscle alone,",
+       "text": "1. the 4.0 cm thickness of muscle alone,"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "ratio ="
+      },
+      {
+       "type": "text",
+       "html": "<b>2.</b> the bone and the muscle.",
+       "text": "2. the bone and the muscle."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "ratio ="
+      },
+      {
+       "type": "marks",
+       "value": 4
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 21,
+       "bbox": [
+        30.0,
+        515.5,
+        570.0,
+        626.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 110.5
+       }
+      }
+     ],
+     "text": "Using your answers in (i), suggest and explain whether an X-ray image of this specimen\nis likely to have good contrast.\n...........................................................................................................................................\n...........................................................................................................................................\n...................................................................................................................................... [2]",
+     "marks": 2,
+     "path": "11(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "11(b)(ii)",
+       "text": "ratios (in (i)) very different so good contrast",
+       "codes": [
+        "B1",
+        "B1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          36.0,
+          491.4,
+          559.0,
+          524.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Using your answers in <b>(i)</b>, suggest and explain whether an X-ray image of this specimen is likely to have good contrast.",
+       "text": "Using your answers in (i), suggest and explain whether an X-ray image of this specimen is likely to have good contrast."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "11(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A specimen of muscle and bone undergoes X-ray examination. Parallel beams of X-rays are incident on the specimen, as shown in Fig. 11.2.",
+     "text": "A specimen of muscle and bone undergoes X-ray examination. Parallel beams of X-rays are incident on the specimen, as shown in Fig. 11.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2015ON_43_q11b_fig11-2",
+     "caption": "Fig. 11.2"
+    },
+    {
+     "type": "text",
+     "html": "The specimen has a total thickness of 4.0 cm. One section contains a bone of thickness 1.5 cm.",
+     "text": "The specimen has a total thickness of 4.0 cm. One section contains a bone of thickness 1.5 cm."
+    },
+    {
+     "type": "text",
+     "html": "Data for the linear absorption (attenuation) coefficient μ for the bone and for the muscle in the specimen are given in Fig. 11.3.",
+     "text": "Data for the linear absorption (attenuation) coefficient μ for the bone and for the muscle in the specimen are given in Fig. 11.3."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2015ON_43_q11b_fig11-3",
+     "caption": "Fig. 11.3"
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2015,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 3,
+ "paper_code": "9702/43",
+ "paper_type": "a_level_structured",
+ "total_marks": 8,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

@@ -1,0 +1,280 @@
+{
+ "id": "9702_2015ON_41_q12",
+ "number": 12,
+ "segments": [],
+ "text": "",
+ "marks": 7,
+ "figures": [],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 23,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      80.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 19.2
+     }
+    }
+   ],
+   "text": "When infra-red radiation passes along an optic fibre, it is attenuated.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 23,
+       "bbox": [
+        30.0,
+        87.3,
+        570.0,
+        158.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 71.2
+       }
+      }
+     ],
+     "text": "State what is meant by attenuation.\n...........................................................................................................................................\n.......................................................................................................................................[1]",
+     "marks": 1,
+     "path": "12(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "12(a)(i)",
+       "text": "",
+       "codes": [
+        "B1",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          36.0,
+          71.9,
+          559.0,
+          92.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State what is meant by <i>attenuation</i>.",
+       "text": "State what is meant by attenuation."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 23,
+       "bbox": [
+        30.0,
+        165.3,
+        570.0,
+        392.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 6,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 227.2
+       }
+      }
+     ],
+     "text": "The infra-red radiation is transmitted as a series of pulses.\nState and explain two advantages of the digital, rather than the analogue, transmission\nof information.\n1. ........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n2. ........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n[4]",
+     "marks": 4,
+     "path": "12(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "12(a)(ii)",
+       "text": "because pulses can be regenerated\ne.g. much greater data handling/carrying capacity\nbecause many messages can be carried at the same time/greater\nbandwidth\ne.g. more secure\nbecause it can be encrypted\ne.g. error checking\nbecause extra information/parity bit can be added\n(allow any two sensible suggestions with ‘state’ M1 and ‘explain’ A1)",
+       "codes": [
+        "M1",
+        "A1",
+        "M1",
+        "A1",
+        "(M1)",
+        "(A1)",
+        "(M1)",
+        "(A1)",
+        "[4]"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          36.0,
+          97.1,
+          559.0,
+          282.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The infra-red radiation is transmitted as a series of pulses.",
+       "text": "The infra-red radiation is transmitted as a series of pulses."
+      },
+      {
+       "type": "text",
+       "html": "State and explain two advantages of the digital, rather than the analogue, transmission of information.",
+       "text": "State and explain two advantages of the digital, rather than the analogue, transmission of information."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "1."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "2."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 4
+      },
+      {
+       "type": "marks",
+       "value": 4
+      }
+     ]
+    }
+   ],
+   "path": "12(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "When infra-red radiation passes along an optic fibre, it is attenuated.",
+     "text": "When infra-red radiation passes along an optic fibre, it is attenuated."
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 23,
+     "bbox": [
+      30.0,
+      399.3,
+      570.0,
+      612.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "attenuation per unit length =  ……dB km–1 [2]",
+      "working_gap_pt": 142.7,
+      "height_pt": 213.2
+     }
+    }
+   ],
+   "text": "The input light power to an optic fibre of length 36 km is 145 mW. The output light power is\n29 mW.\nCalculate, in dB km–1, the attenuation per unit length of the optic fibre.\nattenuation per unit length =  .............................................dB km–1 [2]",
+   "marks": 2,
+   "path": "12(b)",
+   "mark_scheme": [
+    {
+     "label": "12(b)",
+     "text": "–1\n= 0.19 dB km",
+     "codes": [
+      "C1",
+      "A1",
+      "[2]"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        36.0,
+        299.5,
+        559.0,
+        358.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The input light power to an optic fibre of length 36 km is 145 mW. The output light power is mW.",
+     "text": "The input light power to an optic fibre of length 36 km is 145 mW. The output light power is mW."
+    },
+    {
+     "type": "text",
+     "html": "Calculate, in dB km<sup>–1</sup>, the attenuation per unit length of the optic fibre.",
+     "text": "Calculate, in dB km–1, the attenuation per unit length of the optic fibre."
+    },
+    {
+     "type": "text",
+     "html": "attenuation per unit length = ……dB km<sup>–1</sup>",
+     "text": "attenuation per unit length = ……dB km–1"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2015,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 1,
+ "paper_code": "9702/41",
+ "paper_type": "a_level_structured",
+ "total_marks": 7,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}
