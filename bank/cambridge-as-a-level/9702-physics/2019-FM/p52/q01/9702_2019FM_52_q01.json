@@ -1,0 +1,211 @@
+{
+ "id": "9702_2019FM_52_q01",
+ "number": 1,
+ "segments": [
+  {
+   "page": 2,
+   "bbox": [
+    30.0,
+    56.1,
+    570.0,
+    665.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 58.4,
+    "height_pt": 608.9
+   }
+  },
+  {
+   "page": 3,
+   "bbox": [
+    30.0,
+    61.0,
+    570.0,
+    780.0
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "lines",
+    "dotted_lines": 15,
+    "answer_line": null,
+    "working_gap_pt": 320.4,
+    "height_pt": 719.0
+   }
+  },
+  {
+   "page": 4,
+   "bbox": [
+    30.0,
+    80.5,
+    570.0,
+    769.5
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "lines",
+    "dotted_lines": 27,
+    "answer_line": null,
+    "working_gap_pt": 8.4,
+    "height_pt": 689.0
+   }
+  }
+ ],
+ "text": "1\nA student is investigating the behaviour of a capacitor-resistor circuit as shown in Fig. 1.1.\nR\nC\ninput\noutput\nA neon lamp flashes on and off when it is connected across the capacitor with a potential difference\nVF across the lamp of approximately 90 V.\nThe student has a number of unmarked resistors.\nIt is suggested that the period T of the flashes of the lamp is related to the resistance R of the\nresistor by the expression\nT = RCK\nwhere C is the capacitance of the capacitor and K is a constant.\nThe constant K is given by\nVi – VL\nK = ln \nVi – VF\nwhere Vi is the potential difference across the input, VF is the potential difference required to make\nthe lamp flash and VL is a constant.\nDesign a laboratory experiment to test the relationship between T and R.\nExplain how your results could be used to determine a value for K and VL.\nYou should draw a diagram, on page 3, showing the arrangement of your equipment. In your\naccount you should pay particular attention to:\n•\nthe procedure to be followed\n•\nthe measurements to be taken\n•\nthe control of variables\n•\nthe analysis of the data\n•\nany safety precautions to be taken.\nDiagram\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n.......................................................................................................................................................... [15]",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 1.1",
+   "page": 2,
+   "bbox": [
+    158.0,
+    92.5,
+    435.0,
+    247.0
+   ],
+   "id": "9702_2019FM_52_q01_fig1-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "type": "structured",
+ "mark_scheme": [
+  {
+   "label": "1",
+   "text": "Defining the problem\nR is the independent variable and T is the dependent variable, or vary R and measure T\nkeep C constant\nMethods of data collection\nlabelled diagram or correct symbols of workable circuit including:\n•\n(d.c.) power supply correctly positioned\n•\n(neon) lamp correctly positioned\ndo not accept ohmmeter in circuit\ncircuit diagram to determine resistance of resistors e.g. using ammeter and voltmeter OR ohmmeter\nmethod to determine period or T, e.g. use a stopwatch / timer / oscilloscope\ndo not accept counting the flashes in a specified time\ncircuit diagram showing voltmeter(s) or oscilloscope(s) to determine Vi and VF\nMethod of Analysis\nplots a graph of T against R\ngradient\nK =\nC\ngradient\nV =V −(V −V )e =V −(V −V )e\nK\nC\nL\ni\ni\nF\ni\ni\nF",
+   "codes": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      49.191001892089844,
+      76.5,
+      792.6510009765625,
+      448.5
+     ]
+    }
+   ]
+  },
+  {
+   "label": "1",
+   "text": "Additional detail including safety considerations\nswitch off (high voltage) circuit (before changing the resistor) / wear insulating gloves to prevent electrocution / shock\nresistance of resistors linked to diagram is V / I for ammeter / voltmeter method or gradient of appropriate graph or resistance\nfrom ohmmeter\ninput voltage or Vi is constant\nrepeat experiment for each value of R and average T\n90 V (or larger) power supply\ndo not accept a.c. or signal generator\nfor stopwatch method:\ntime 10 or more flashes and divide by number of flashes\nfor oscilloscope method:\nlength of wave × timebase\nrecord value of capacitance from the capacitor or method to determine capacitance\nappropriate circuit to enable capacitance to be determined\nrelationship valid if a straight line passing through the origin is produced\nmethod to obtain a measurable time period e.g. do a preliminary experiment to choose appropriate resistors, use large values\nof R or C",
+   "codes": [],
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      49.191001892089844,
+      76.5,
+      792.6510009765625,
+      420.6
+     ]
+    }
+   ]
+  }
+ ],
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2019,
+ "session": "FM",
+ "season": "February-March",
+ "paper": 5,
+ "variant": 2,
+ "paper_code": "9702/52",
+ "paper_type": "planning_analysis_evaluation",
+ "total_marks": 15,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student is investigating the behaviour of a capacitor-resistor circuit as shown in Fig. 1.1.",
+   "text": "A student is investigating the behaviour of a capacitor-resistor circuit as shown in Fig. 1.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2019FM_52_q01_fig1-1",
+   "caption": "Fig. 1.1"
+  },
+  {
+   "type": "text",
+   "html": "A neon lamp flashes on and off when it is connected across the capacitor with a potential difference <i>V</i><sub>F</sub> across the lamp of approximately 90 V. The student has a number of unmarked resistors. It is suggested that the period <i>T</i> of the flashes of the lamp is related to the resistance <i>R</i> of the resistor by the expression",
+   "text": "A neon lamp flashes on and off when it is connected across the capacitor with a potential difference VF across the lamp of approximately 90 V. The student has a number of unmarked resistors. It is suggested that the period T of the flashes of the lamp is related to the resistance R of the resistor by the expression"
+  },
+  {
+   "type": "text",
+   "html": "<i>T</i> = <i>RCK</i>",
+   "text": "T = RCK"
+  },
+  {
+   "type": "text",
+   "html": "where <i>C</i> is the capacitance of the capacitor and <i>K</i> is a constant. The constant K is given by",
+   "text": "where C is the capacitance of the capacitor and K is a constant. The constant K is given by"
+  },
+  {
+   "type": "text",
+   "html": "<i>K</i> = ln \\(\\frac{V_{\\text{i}} – V_{\\text{L}}}{V_{\\text{i}} – V_{\\text{F}}}\\)",
+   "text": "K = ln (V_i – V_L)/(V_i – V_F)"
+  },
+  {
+   "type": "text",
+   "html": "where <i>V</i><sub>i</sub> is the potential difference across the input, <i>V</i><sub>F</sub> is the potential difference required to make the lamp flash and <i>V</i><sub>L</sub> is a constant. Design a laboratory experiment to test the relationship between <i>T</i> and <i>R</i>. Explain how your results could be used to determine a value for <i>K</i> and <i>V</i><sub>L</sub>. You should draw a diagram, on page 3, showing the arrangement of your equipment. In your account you should pay particular attention to:",
+   "text": "where Vi is the potential difference across the input, VF is the potential difference required to make the lamp flash and VL is a constant. Design a laboratory experiment to test the relationship between T and R. Explain how your results could be used to determine a value for K and VL. You should draw a diagram, on page 3, showing the arrangement of your equipment. In your account you should pay particular attention to:"
+  },
+  {
+   "type": "list",
+   "items": [
+    "the procedure to be followed",
+    "the measurements to be taken",
+    "the control of variables",
+    "the analysis of the data",
+    "any safety precautions to be taken."
+   ]
+  },
+  {
+   "type": "answer",
+   "kind": "space",
+   "height_pt": 58.4
+  },
+  {
+   "type": "text",
+   "html": "<b>Diagram</b>",
+   "text": "Diagram"
+  },
+  {
+   "type": "answer",
+   "kind": "lines",
+   "lines": 15
+  },
+  {
+   "type": "answer",
+   "kind": "lines",
+   "lines": 27
+  },
+  {
+   "type": "marks",
+   "value": 15
+  }
+ ]
+}

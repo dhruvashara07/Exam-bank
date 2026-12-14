@@ -1,0 +1,443 @@
+{
+ "id": "9702_2019FM_42_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 6,
+   "bbox": [
+    30.0,
+    56.1,
+    570.0,
+    109.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 7.7,
+    "height_pt": 52.9
+   }
+  }
+ ],
+ "text": "2\nThe pressure p of an ideal gas having density ρ is given by the expression\np = 1\n3ρ〈c2〉.",
+ "marks": 10,
+ "figures": [],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      112.9,
+      570.0,
+      137.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 24.1
+     }
+    }
+   ],
+   "text": "State what is meant by:",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        138.9,
+        570.0,
+        241.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 102.1
+       }
+      }
+     ],
+     "text": "an ideal gas\n...........................................................................................................................................\n...........................................................................................................................................\n...................................................................................................................................... [2]",
+     "marks": 2,
+     "path": "2(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(a)(i)",
+       "text": "gas obeys formula pV / T = constant\nsymbols V and T explained",
+       "codes": [
+        "M1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          49.191001892089844,
+          76.5,
+          792.6510009765625,
+          123.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "an ideal gas",
+       "text": "an ideal gas"
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        242.9,
+        570.0,
+        319.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 76.1
+       }
+      }
+     ],
+     "text": "the symbol 〈c2〉.\n...........................................................................................................................................\n...................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "2(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(a)(ii)",
+       "text": "mean-square-speed (of atoms / molecules)",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          49.191001892089844,
+          125.4,
+          792.6510009765625,
+          147.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the symbol 〈<i>c</i><sup>2</sup>〉.",
+       "text": "the symbol 〈c2〉."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "2(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "State what is meant by:",
+     "text": "State what is meant by:"
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      320.9,
+      570.0,
+      358.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 37.1
+     }
+    }
+   ],
+   "text": "A cylinder contains a fixed mass of a gas at a temperature of 120 °C. The gas has a volume of\n6.8 × 10–3 m3 at a pressure 2.4 × 105 Pa.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        359.9,
+        570.0,
+        552.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 137.1,
+        "height_pt": 192.1
+       }
+      }
+     ],
+     "text": "Assuming the gas acts like an ideal gas, show that the number of atoms of gas in the\ncylinder is 3.0 × 1023.\n[3]",
+     "marks": 3,
+     "path": "2(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(b)(i)",
+       "text": "use of T = 393\npV = nRT\n2.4 × 10 × 6.8 × 10\n= n × 8.31 × 393\n5\n–3\nand N = n × 6.02 × 10\n= 3.0 × 10\n23\n23\nor\npV = NkT\n2.4 × 10 × 6.8 × 10\n= N × 1.38 x 10\n× 393\n5\n–3\n–23\nhence N = 3.0 × 10\n23",
+       "codes": [
+        "C1",
+        "C1",
+        "A1",
+        "(C1)",
+        "(A1)"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          49.191001892089844,
+          149.8,
+          792.6510009765625,
+          311.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Assuming the gas acts like an ideal gas, show that the number of atoms of gas in the cylinder is 3.0 × 10<sup>23</sup>.",
+       "text": "Assuming the gas acts like an ideal gas, show that the number of atoms of gas in the cylinder is 3.0 × 1023."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 137.1
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        553.7,
+        570.0,
+        758.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "volume =  …… m3 [2]",
+        "working_gap_pt": 136.3,
+        "height_pt": 204.8
+       }
+      }
+     ],
+     "text": "Each atom of the gas, assumed to be a sphere, has a radius of 3.2 × 10–11 m.\nUse the answer in (i) to estimate the actual volume occupied by the gas atoms.\nvolume =  ...................................................... m3 [2]",
+     "marks": 2,
+     "path": "2(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(b)(ii)",
+       "text": "volume of one atom = 4 / 3πr\n3\nvolume occupied = 3.0 × 10\n× 4 / 3 × π × (3.2 × 10\n)\n23\n–11 3\n= 4 × 10\n–8\nm\n3",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          49.191001892089844,
+          313.3,
+          792.6510009765625,
+          387.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Each atom of the gas, assumed to be a sphere, has a radius of 3.2 × 10<sup>–11</sup> m. Use the answer in <b>(i)</b> to estimate the actual volume occupied by the gas atoms.",
+       "text": "Each atom of the gas, assumed to be a sphere, has a radius of 3.2 × 10–11 m. Use the answer in (i) to estimate the actual volume occupied by the gas atoms."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "volume =",
+       "unit": "m3"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        56.1,
+        570.0,
+        249.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 4,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 193.4
+       }
+      }
+     ],
+     "text": "One of the assumptions of the kinetic theory of gases is related to the volume of the\natoms.\nState this assumption. Explain whether your answer in (ii) is consistent with this\nassumption.\n...........................................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n...................................................................................................................................... [2]\n[Total: 10]",
+     "marks": 2,
+     "path": "2(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(b)(iii)",
+       "text": "assumption: volume of atoms negligible compared to volume of container / cylinder\n4 × 10\n(m ) << 6.8 × 10\n–8\n3\n–3\n(m ) so yes\n3",
+       "codes": [
+        "B1",
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          49.191001892089844,
+          390.0,
+          792.6510009765625,
+          437.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "One of the assumptions of the kinetic theory of gases is related to the volume of the atoms. State this assumption. Explain whether your answer in <b>(ii)</b> is consistent with this assumption.",
+       "text": "One of the assumptions of the kinetic theory of gases is related to the volume of the atoms. State this assumption. Explain whether your answer in (ii) is consistent with this assumption."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 4
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "2(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A cylinder contains a fixed mass of a gas at a temperature of 120 °C. The gas has a volume of 6.8 × 10<sup>–3</sup> m<sup>3</sup> at a pressure 2.4 × 10<sup>5</sup> Pa.",
+     "text": "A cylinder contains a fixed mass of a gas at a temperature of 120 °C. The gas has a volume of 6.8 × 10–3 m3 at a pressure 2.4 × 105 Pa."
+    }
+   ]
+  }
+ ],
+ "total_marks": 10,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2019,
+ "session": "FM",
+ "season": "February-March",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "The pressure <i>p</i> of an ideal gas having density ρ is given by the expression",
+   "text": "The pressure p of an ideal gas having density ρ is given by the expression"
+  },
+  {
+   "type": "text",
+   "html": "<i>p</i> = \\(\\frac{^{1}}{_{3}}\\) ρ〈<i>c</i><sup>2</sup>〉.",
+   "text": "p = (^1)/_3 ρ〈c2〉."
+  }
+ ]
+}

@@ -1,0 +1,288 @@
+{
+ "id": "9702_2019FM_22_q03",
+ "number": 3,
+ "segments": [
+  {
+   "page": 8,
+   "bbox": [
+    30.0,
+    56.1,
+    570.0,
+    468.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 27.5,
+    "height_pt": 412.4
+   }
+  }
+ ],
+ "text": "3\nTwo balls, X and Y, move along a horizontal frictionless surface, as illustrated in Fig. 3.1.\n60°\n3.0ms–1\nX\nB\nA\n9.6ms–1\n2.5kg\nY\nBall X has an initial velocity of 3.0 m s–1 in a direction along line AB. Ball Y has a mass of 2.5 kg\nand an initial velocity of 9.6 m s–1 in a direction at an angle of 60° to line AB.\nThe two balls collide at point B. The balls stick together and then travel along the horizontal surface\nin a direction at right-angles to the line AB, as shown in Fig. 3.2.\nV\nX\nY\nA\nB",
+ "marks": 6,
+ "figures": [
+  {
+   "caption": "Fig. 3.1 (not to scale)",
+   "page": 8,
+   "bbox": [
+    166.0,
+    90.5,
+    429.5,
+    232.5
+   ],
+   "id": "9702_2019FM_22_q03_fig3-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 3.2",
+   "page": 8,
+   "bbox": [
+    210.5,
+    321.5,
+    393.5,
+    466.5
+   ],
+   "id": "9702_2019FM_22_q03_fig3-2",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      470.4,
+      570.0,
+      666.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 140.7,
+      "height_pt": 195.6
+     }
+    }
+   ],
+   "text": "By considering the components of momentum in the direction from A to B, show that ball X\nhas a mass of 4.0 kg.\n[2]",
+   "marks": 2,
+   "path": "3(a)",
+   "mark_scheme": [
+    {
+     "label": "3(a)",
+     "text": "(m × 3.0) or (2.5 × 9.6 × cos 60°)\n(m × 3.0) – (2.5 × 9.6 × cos 60°) = 0 so m = 4.0 (kg)",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        49.191001892089844,
+        396.8,
+        792.6510009765625,
+        445.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "By considering the components of momentum in the direction from A to B, show that ball X has a mass of 4.0 kg.",
+     "text": "By considering the components of momentum in the direction from A to B, show that ball X has a mass of 4.0 kg."
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 140.7
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 9,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      264.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "V =  …… m s–1 [2]",
+      "working_gap_pt": 165.9,
+      "height_pt": 208.4
+     }
+    }
+   ],
+   "text": "Calculate the common speed V of the two balls after the collision.\nV =  ................................................. m s–1 [2]",
+   "marks": 2,
+   "path": "3(b)",
+   "mark_scheme": [
+    {
+     "label": "3(b)",
+     "text": "2.5 × 9.6 × sin60° = (4.0 + 2.5) × V\nV = 3.2 m s\n–1\nor\nuse of momentum vector triangle:\n(4.0 × 3.0) + [(4.0 + 2.5) × V] = (2.5 × 9.6)\n2\n2\n2\nV = 3.2 m s\n–1",
+     "codes": [
+      "C1",
+      "A1",
+      "(C1)",
+      "(A1)"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        49.191001892089844,
+        76.5,
+        792.6510009765625,
+        199.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Calculate the common speed <i>V</i> of the two balls after the collision.",
+     "text": "Calculate the common speed V of the two balls after the collision."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "V =",
+     "unit": "m s–1"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 9,
+     "bbox": [
+      30.0,
+      266.5,
+      570.0,
+      501.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "difference in kinetic energy =  …… J [2]",
+      "working_gap_pt": 153.7,
+      "height_pt": 234.5
+     }
+    }
+   ],
+   "text": "Determine the difference between the initial kinetic energy of ball X and the initial kinetic\nenergy of ball Y.\ndifference in kinetic energy =  ....................................................... J [2]\n[Total: 6]",
+   "marks": 2,
+   "path": "3(c)",
+   "mark_scheme": [
+    {
+     "label": "3(c)",
+     "text": "E = ½mv\n2\ndifference in EK = ½ × 2.5 × (9.6) – ½ × 4.0 × (3.0)\n2\n2\n= 97 J",
+     "codes": [
+      "C1",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        49.191001892089844,
+        201.2,
+        792.6510009765625,
+        274.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Determine the difference between the initial kinetic energy of ball X and the initial kinetic energy of ball Y.",
+     "text": "Determine the difference between the initial kinetic energy of ball X and the initial kinetic energy of ball Y."
+    },
+    {
+     "type": "text",
+     "html": "difference in kinetic energy = …… J",
+     "text": "difference in kinetic energy = …… J"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "total_marks": 6,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2019,
+ "session": "FM",
+ "season": "February-March",
+ "paper": 2,
+ "variant": 2,
+ "paper_code": "9702/22",
+ "paper_type": "as_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "Two balls, X and Y, move along a horizontal frictionless surface, as illustrated in Fig. 3.1.",
+   "text": "Two balls, X and Y, move along a horizontal frictionless surface, as illustrated in Fig. 3.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2019FM_22_q03_fig3-1",
+   "caption": "Fig. 3.1 (not to scale)"
+  },
+  {
+   "type": "text",
+   "html": "Ball X has an initial velocity of 3.0 m s<sup>–1</sup> in a direction along line AB. Ball Y has a mass of 2.5 kg and an initial velocity of 9.6 m s<sup>–1</sup> in a direction at an angle of 60° to line AB. The two balls collide at point B. The balls stick together and then travel along the horizontal surface in a direction at right-angles to the line AB, as shown in Fig. 3.2.",
+   "text": "Ball X has an initial velocity of 3.0 m s–1 in a direction along line AB. Ball Y has a mass of 2.5 kg and an initial velocity of 9.6 m s–1 in a direction at an angle of 60° to line AB. The two balls collide at point B. The balls stick together and then travel along the horizontal surface in a direction at right-angles to the line AB, as shown in Fig. 3.2."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2019FM_22_q03_fig3-2",
+   "caption": "Fig. 3.2"
+  }
+ ]
+}
