@@ -1,0 +1,210 @@
+{
+ "id": "9702_2016ON_51_q01",
+ "number": 1,
+ "segments": [
+  {
+   "page": 2,
+   "bbox": [
+    30.0,
+    61.3,
+    570.0,
+    556.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 86.5,
+    "height_pt": 494.7
+   }
+  },
+  {
+   "page": 3,
+   "bbox": [
+    30.0,
+    61.0,
+    570.0,
+    780.0
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "lines",
+    "dotted_lines": 14,
+    "answer_line": null,
+    "working_gap_pt": 353.8,
+    "height_pt": 719.0
+   }
+  },
+  {
+   "page": 4,
+   "bbox": [
+    30.0,
+    80.5,
+    570.0,
+    795.5
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "lines",
+    "dotted_lines": 27,
+    "answer_line": null,
+    "working_gap_pt": 15.8,
+    "height_pt": 715.0
+   }
+  }
+ ],
+ "text": "1\nA student is investigating the motion of magnets falling through a vertical copper pipe as shown in\nFig. 1.1.\ncopper pipe\nfalling magnet\nThe student releases a magnet above the copper pipe. The magnet has speed v as it leaves the\npipe.\nIt is suggested that the relationship between v and B is\nv = v0e–λB\nwhere B is the magnetic flux density at the poles of the magnet and v0 and λ are constants.\nDesign a laboratory experiment to test the relationship between v and B. Explain how your results\ncould be used to determine values of v0 and λ. You should draw a diagram, on page 3, showing\nthe arrangement of your equipment. In your account you should pay particular attention to\n•\nthe procedure to be followed,\n•\nthe measurements to be taken,\n•\nthe control of variables,\n•\nthe analysis of the data,\n•\nany safety precautions to be taken.\n[15]\nDiagram\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n[Total: 15]",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 1.1",
+   "page": 2,
+   "bbox": [
+    164.0,
+    101.0,
+    428.0,
+    266.0
+   ],
+   "id": "9702_2016ON_51_q01_fig1-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "total_marks": 15,
+ "type": "structured",
+ "mark_scheme": [
+  {
+   "label": "1",
+   "text": "Defining the problem\nB is the independent variable and v is the dependent variable, or vary B\nmeasure v.\nKeep starting position of magnet constant/magnet always released from\nrest.\nMethods of data collection\nLabelled diagram showing a magnet and the vertical copper tube supported.\nMethod to ensure that copper tube is vertical, e.g. set square, spirit level,\nplumb line.\nMethod to determine time at bottom of tube e.g. use of light gate(s)/motion\nsensor attached to timer/datalogger/computer or distance between two fixed\nmarks at bottom of tube and stopwatch.\nDo not allow time over length of tube.\nMethod to measure B, e.g. Hall probe.\nMethod of analysis\nPlot a graph of ln v against B.\nλ = – gradient\ny-intercept\nv = e\n0\nAdditional detail including safety considerations\n1. Keep mass of magnet constant.\n2. Measurement of an appropriate length to determine v at bottom of tube,\ne.g. use ruler to measure distance between light gates/length of\nmagnet/between two fixed marks.\n3. v = d / t for appropriate lengths (not length of tube)\n4. Adjust Hall probe until maximum reading obtained/perpendicular to\nfield/pole\nor\nUse Hall probe to take readings for both poles and average.\n5. Method to calibrate Hall probe using a known field.\n6. Safety precaution linked to falling magnets/use sand tray/cushion to\nsoften fall.\n7. Repeat experiment with magnets reversed and average\nor\nRepeat v (or t) for same B and average.\n8. ln v = –λB + ln v\n0\n9. Relationship is valid if the graph is a straight line.\n10. Method to vary B, e.g. re-magnetise in a coil.",
+   "codes": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "6"
+   ],
+   "segments": [
+    {
+     "page": 2,
+     "bbox": [
+      47.040000915527344,
+      111.0,
+      548.3399658203125,
+      539.6
+     ]
+    },
+    {
+     "page": 3,
+     "bbox": [
+      47.040000915527344,
+      100.6,
+      548.3399658203125,
+      423.5
+     ]
+    }
+   ]
+  }
+ ],
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2016,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 5,
+ "variant": 1,
+ "paper_code": "9702/51",
+ "paper_type": "planning_analysis_evaluation",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student is investigating the motion of magnets falling through a vertical copper pipe as shown in Fig. 1.1.",
+   "text": "A student is investigating the motion of magnets falling through a vertical copper pipe as shown in Fig. 1.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2016ON_51_q01_fig1-1",
+   "caption": "Fig. 1.1"
+  },
+  {
+   "type": "text",
+   "html": "The student releases a magnet above the copper pipe. The magnet has speed <i>v</i> as it leaves the pipe.",
+   "text": "The student releases a magnet above the copper pipe. The magnet has speed v as it leaves the pipe."
+  },
+  {
+   "type": "text",
+   "html": "It is suggested that the relationship between <i>v</i> and <i>B</i> is",
+   "text": "It is suggested that the relationship between v and B is"
+  },
+  {
+   "type": "text",
+   "html": "λ<i>B</i>",
+   "text": "λB"
+  },
+  {
+   "type": "text",
+   "html": "<i>v</i> = <i>v</i><sub>0</sub>e<sup>–</sup>",
+   "text": "v = v0e–"
+  },
+  {
+   "type": "text",
+   "html": "where <i>B</i> is the magnetic flux density at the poles of the magnet and <i>v</i><sub>0</sub> and λ are constants.",
+   "text": "where B is the magnetic flux density at the poles of the magnet and v0 and λ are constants."
+  },
+  {
+   "type": "text",
+   "html": "Design a laboratory experiment to test the relationship between <i>v</i> and <i>B</i>. Explain how your results could be used to determine values of <i>v</i><sub>0</sub> and λ. You should draw a diagram, on page 3, showing the arrangement of your equipment. In your account you should pay particular attention to",
+   "text": "Design a laboratory experiment to test the relationship between v and B. Explain how your results could be used to determine values of v0 and λ. You should draw a diagram, on page 3, showing the arrangement of your equipment. In your account you should pay particular attention to"
+  },
+  {
+   "type": "list",
+   "items": [
+    "the procedure to be followed,",
+    "the measurements to be taken,",
+    "the control of variables,",
+    "the analysis of the data,",
+    "any safety precautions to be taken."
+   ]
+  },
+  {
+   "type": "answer",
+   "kind": "space",
+   "height_pt": 86.5
+  },
+  {
+   "type": "marks",
+   "value": 15
+  },
+  {
+   "type": "text",
+   "html": "<b>Diagram</b>",
+   "text": "Diagram"
+  },
+  {
+   "type": "answer",
+   "kind": "lines",
+   "lines": 14
+  },
+  {
+   "type": "answer",
+   "kind": "lines",
+   "lines": 27
+  }
+ ]
+}

@@ -1,0 +1,360 @@
+{
+ "id": "9702_2016ON_41_q04",
+ "number": 4,
+ "segments": [],
+ "text": "",
+ "marks": 8,
+ "figures": [],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 11,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      119.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 7.9,
+      "height_pt": 62.9
+     }
+    }
+   ],
+   "text": "4\n(a) Signals may be transmitted in either analogue or digital form. One advantage of digital\ntransmission is that the signal can be regenerated.\nExplain",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        30.0,
+        120.1,
+        570.0,
+        221.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 7.9,
+        "height_pt": 100.9
+       }
+      }
+     ],
+     "text": "what is meant by regeneration,\n...........................................................................................................................................\n...........................................................................................................................................\n...................................................................................................................................... [2]",
+     "marks": 2,
+     "path": "4(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "4(a)(i)",
+       "text": "the (original) signal is reformed/reproduced/recovered/restored\nor\nsignal detected above/below a threshold creates new signal\nof 1s and 0s",
+       "codes": [
+        "B1",
+        "B1",
+        "[2]",
+        "(B1)",
+        "(B1)"
+       ],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          479.7,
+          559.0,
+          577.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "what is meant by <i>regeneration</i>,",
+       "text": "what is meant by regeneration,"
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        30.0,
+        222.1,
+        570.0,
+        323.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 7.9,
+        "height_pt": 100.9
+       }
+      }
+     ],
+     "text": "why an analogue signal cannot be regenerated.\n...........................................................................................................................................\n...........................................................................................................................................\n...................................................................................................................................... [2]",
+     "marks": 2,
+     "path": "4(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "4(a)(ii)",
+       "text": "distinguished\nor\nanalogue/signal is continuous (so cannot be regenerated)\nor\nanalogue/signal is not discrete (so cannot be regenerated)\nnoise is amplified with the signal",
+       "codes": [
+        "B1",
+        "B1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          580.9,
+          559.0,
+          691.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "why an analogue signal cannot be regenerated.",
+       "text": "why an analogue signal cannot be regenerated."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "4(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> Signals may be transmitted in either analogue or digital form. One advantage of digital",
+     "text": "Signals may be transmitted in either analogue or digital form. One advantage of digital"
+    },
+    {
+     "type": "text",
+     "html": "transmission is that the signal can be regenerated. Explain",
+     "text": "transmission is that the signal can be regenerated. Explain"
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 11,
+     "bbox": [
+      30.0,
+      324.4,
+      570.0,
+      400.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 8.4,
+      "height_pt": 76.1
+     }
+    }
+   ],
+   "text": "Digital signals are transmitted along an optic fibre using infra-red radiation. The uninterrupted\nlength of the optic fibre is 58 km.\nThe effective noise level in the receiver at the end of the optic fibre is 0.38 μW.\nThe minimum acceptable signal-to-noise ratio in the receiver is 32 dB.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        30.0,
+        402.4,
+        570.0,
+        582.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "PMIN  =   …… W  [2]",
+        "working_gap_pt": 134.4,
+        "height_pt": 180.1
+       }
+      }
+     ],
+     "text": "Calculate the minimum acceptable power PMIN of the signal at the receiver.\nPMIN  =   .................................................... W  [2]",
+     "marks": 2,
+     "path": "4(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "4(b)(i)",
+       "text": "2\n1\n–6\n32 = 10 lg [P\n/ (0.38 × 10 )]\nMIN\nor\n–6\n–32 = 10 lg (0.38 × 10 / P\n)\nMIN\n–4\nP\n= 6.0 × 10\nW\nMIN",
+       "codes": [
+        "C1",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          70.0,
+          559.0,
+          168.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the minimum acceptable power <i>P</i><sub>MIN</sub> of the signal at the receiver.",
+       "text": "Calculate the minimum acceptable power PMIN of the signal at the receiver."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "PMIN =",
+       "unit": "W"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        30.0,
+        583.1,
+        570.0,
+        796.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "attenuation per unit length  =   …… dB km−1  [2]",
+        "working_gap_pt": 136.3,
+        "height_pt": 212.9
+       }
+      }
+     ],
+     "text": "The input signal power to the optic fibre is 9.5 mW. The output power is PMIN.\nCalculate the attenuation per unit length of the optic fibre.\nattenuation per unit length  =   ........................................... dB km−1  [2]\n[Total: 8]",
+     "marks": 2,
+     "path": "4(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "4(b)(ii)",
+       "text": "–3\n–4\n= 12 dB\n–1\nattenuation per unit length (= 12/58) = 0.21 dB km",
+       "codes": [
+        "C1",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          171.2,
+          559.0,
+          244.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The input signal power to the optic fibre is 9.5 mW. The output power is <i>P</i><sub>MIN</sub>. Calculate the attenuation per unit length of the optic fibre.",
+       "text": "The input signal power to the optic fibre is 9.5 mW. The output power is PMIN. Calculate the attenuation per unit length of the optic fibre."
+      },
+      {
+       "type": "text",
+       "html": "attenuation per unit length = …… dB km<sup>−1</sup>",
+       "text": "attenuation per unit length = …… dB km−1"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "4(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Digital signals are transmitted along an optic fibre using infra-red radiation. The uninterrupted length of the optic fibre is 58 km. The effective noise level in the receiver at the end of the optic fibre is 0.38 μW. The minimum acceptable signal-to-noise ratio in the receiver is 32 dB.",
+     "text": "Digital signals are transmitted along an optic fibre using infra-red radiation. The uninterrupted length of the optic fibre is 58 km. The effective noise level in the receiver at the end of the optic fibre is 0.38 μW. The minimum acceptable signal-to-noise ratio in the receiver is 32 dB."
+    }
+   ]
+  }
+ ],
+ "total_marks": 8,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2016,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 1,
+ "paper_code": "9702/41",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

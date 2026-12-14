@@ -1,0 +1,630 @@
+{
+ "id": "9702_2016ON_52_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    61.3,
+    570.0,
+    489.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 180.3,
+    "height_pt": 427.7
+   }
+  }
+ ],
+ "text": "2\nA student is investigating the characteristics of different light-emitting diodes (LEDs). Each LED\nneeds a minimum potential difference across it to emit light.\nThe circuit is set up as shown in Fig. 2.1.\nV\nThe potentiometer is adjusted until the LED just emits light. The potential difference V across the\nLED is measured.\nThe experiment is repeated for LEDs that emit light of different wavelength λ.\nIt is suggested that V and λare related by the equation\nV = pλq\nwhere p and q are constants.",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 5,
+   "bbox": [
+    206.0,
+    127.5,
+    389.5,
+    344.0
+   ],
+   "id": "9702_2016ON_52_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 2.2",
+   "page": 6,
+   "bbox": [
+    76.0,
+    87.0,
+    519.0,
+    313.5
+   ],
+   "id": "9702_2016ON_52_q02b_fig2-2",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2016ON_52_q02ciii_grid1",
+   "caption": null,
+   "page": 7,
+   "bbox": [
+    62.6,
+    71.0,
+    521.3,
+    681.1
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      495.8,
+      570.0,
+      710.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "gradient =  ……",
+      "working_gap_pt": 119.8,
+      "height_pt": 214.2
+     }
+    }
+   ],
+   "text": "A graph is plotted of lg V on the y-axis against lg λon the x-axis.\nDetermine expressions for the gradient and y-intercept.\ngradient =  ........................................................\ny-intercept =  ........................................................\n[1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "gradient = q\ny-intercept = lg p",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        46.79999923706055,
+        111.0,
+        548.5799560546875,
+        145.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A graph is plotted of lg<i> V</i> on the <i>y</i>-axis against lg λon the<i> x</i>-axis.",
+     "text": "A graph is plotted of lg V on the y-axis against lg λon the x-axis."
+    },
+    {
+     "type": "text",
+     "html": "Determine expressions for the gradient and <i>y</i>-intercept.",
+     "text": "Determine expressions for the gradient and y-intercept."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "gradient ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "y-intercept ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      354.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 26.6,
+      "height_pt": 293.2
+     }
+    }
+   ],
+   "text": "Values of λ and V are given in Fig. 2.2.\nλ / 10−9 m\nlg (λ / 10−9 m)\nV / V\nlg (V / V)\n630\n1.9 ± 0.1\n620\n2.0 ± 0.1\n590\n2.3 ± 0.1\n520\n3.1 ± 0.1\n490\n3.7 ± 0.1\n470\n4.1 ± 0.1\nCalculate and record values of lg (λ / 10−9 m) and lg (V / V)in Fig. 2.2.\nInclude the absolute uncertainties in lg (V / V).\n[3]",
+   "marks": 3,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "2.80 or 2.799 or 2.7993\n0.28 or 0.279\n2.79 or 2.792 or 2.7924\n0.30 or 0.301\n2.77 or 2.771 or 2.7709\n0.36 or 0.362\n2.72 or 2.716 or 2.7160\n0.49 or 0.491\n2.69 or 2.690 or 2.6902\n0.57 or 0.568\n2.67 or 2.672 or 2.6721\n0.61 or 0.613\nAll first column correct – either 2 and 3 decimal places or 3 and 4 decimal\nplaces.\nAll second column correct. Allow a mixture of decimal places.\nUncertainties in lg (V / V) from ± 0.02 to ± 0.01. Allow more than one\nsignificant figure.\nMust be within half a small square. No “blobs”.\nAll error bars in lg (V / V) plotted correctly.\nAll error bars to be plotted. Total length of bar must be accurate to less than\nhalf a small square and symmetrical.\nLine must not be drawn from top point to bottom point unless points are\nbalanced.\nUpper end of line should pass between (2.694, 0.55) and (2.700, 0.55) and\nlower end of line should pass between (2.770, 0.35) and (2.776, 0.35).\nWorst acceptable line drawn correctly.\nSteepest or shallowest possible line that passes through all the error bars.\nMark scored only if all error bars are plotted.\nline.\nRead-offs must be accurate to half a small square.\nGradient must be negative.\nMethod of determining absolute uncertainty.\nuncertainty = gradient of line of best fit – gradient of worst acceptable line\nor\nuncertainty = ½(steepest worst line gradient – shallowest worst line gradient)\nRead-offs must be accurate to half a small square.\nMethod of determining absolute uncertainty.\nuncertainty = y-intercept of line of best fit – y-intercept of worst acceptable\nline\nor\nuncertainty = ½(steepest worst line y-intercept – shallowest worst line\ny-intercept)\nNo ECF from false origin method.",
+     "codes": [
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        46.79999923706055,
+        148.1,
+        548.5799560546875,
+        743.6
+       ]
+      },
+      {
+       "page": 5,
+       "bbox": [
+        46.79999923706055,
+        100.6,
+        548.5799560546875,
+        246.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Values of λ and <i>V</i> are given in Fig. 2.2.",
+     "text": "Values of λ and V are given in Fig. 2.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2016ON_52_q02b_fig2-2",
+     "caption": "Fig. 2.2"
+    },
+    {
+     "type": "text",
+     "html": "Calculate and record values of lg (λ / 10<sup>−9</sup> m) and lg (<i>V</i> / V) in Fig. 2.2. Include the absolute uncertainties in lg (<i>V</i> / V).",
+     "text": "Calculate and record values of lg (λ / 10−9 m) and lg (V / V) in Fig. 2.2. Include the absolute uncertainties in lg (V / V)."
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        361.0,
+        570.0,
+        393.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 2.1,
+        "height_pt": 32.5
+       }
+      }
+     ],
+     "text": "Plot a graph of lg (V / V) against lg (λ / 10−9 m).\nInclude error bars for lg (V / V).\n[2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme_on": "2",
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of lg (<i>V</i> / V) against lg (λ / 10<sup>−9</sup> m).",
+       "text": "Plot a graph of lg (V / V) against lg (λ / 10−9 m)."
+      },
+      {
+       "type": "text",
+       "html": "Include error bars for lg (<i>V </i>/ V).",
+       "text": "Include error bars for lg (V / V)."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        395.0,
+        570.0,
+        427.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 32.5
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph.\nBoth lines should be clearly labelled.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme_on": "2",
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled.",
+       "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        429.0,
+        570.0,
+        700.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient =  …… [2]",
+        "working_gap_pt": 228.5,
+        "height_pt": 271.0
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        65.0,
+        570.0,
+        683.5
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 45.7,
+        "height_pt": 618.5
+       }
+      }
+     ],
+     "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your\nanswer.\ngradient =  ........................................................ [2]\n\u0013\u0011\u001a\u0013\n\u0013\u0011\u0019\u0018\n\u0013\u0011\u0019\u0013\n\u0013\u0011\u0018\u0018\n\u0013\u0011\u0018\u0013\nlg (9\u0003/9\n\u0013\u0011\u0017\u0018\n\u0013\u0011\u0017\u0013\n\u0013\u0011\u0016\u0018\n\u0013\u0011\u0016\u0013\n\u0013\u0011\u0015\u0018\n\u0013\u0011\u0015\u0013\n\u0015\u0011\u0019\u0019\n\u0015\u0011\u0019\u001b\n\u0015\u0011\u001a\u0013\n\u0015\u0011\u001a\u0015\n\u0015\u0011\u001a\u0017\n\u0015\u0011\u001a\u0019\n\u0015\u0011\u001a\u001b\n\u0015\u0011\u001b\u0013\n\u0003/\u0014\u0013²\u001cP\f\u0003\nlg (\nh",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme_on": "2",
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "figure",
+       "id": "9702_2016ON_52_q02ciii_grid1",
+       "caption": null
+      },
+      {
+       "type": "text",
+       "html": "\u0015\u0011\u001b\u0013",
+       "text": "\u0015\u0011\u001b\u0013"
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 45.7
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        61.3,
+        570.0,
+        275.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "y-intercept =  …… [2]",
+        "working_gap_pt": 171.8,
+        "height_pt": 214.2
+       }
+      }
+     ],
+     "text": "Determine the y-intercept of the line of best fit. Include the absolute uncertainty in your\nanswer.\ny-intercept =  ........................................................ [2]",
+     "marks": 2,
+     "path": "2(c)(iv)",
+     "mark_scheme_on": "2",
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the <i>y</i>-intercept of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the y-intercept of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "y-intercept ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "2(c)"
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      282.3,
+      570.0,
+      522.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "p =  ……",
+      "working_gap_pt": 158.8,
+      "height_pt": 240.2
+     }
+    }
+   ],
+   "text": "Using your answers to (a), (c)(iii) and (c)(iv),determine the values of p and q. You need not\nbe concerned with units.\np =  ........................................................\nq =  ........................................................\n[2]",
+   "marks": 2,
+   "path": "2(d)",
+   "mark_scheme": [
+    {
+     "label": "2(d)",
+     "text": "answer to 2(c)(iv)\nUse of p = 10\nor\nlg p = answer to 2(c)(iv)\nq = gradient and in the range –2.50 to –2.70 and given to 2 or 3 s.f.",
+     "codes": [
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        46.79999923706055,
+        248.4,
+        548.5799560546875,
+        320.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Using your answers to <b>(a)</b>, <b>(c)(iii) </b>and<b> (c)(iv)</b>, determine the values of <i>p</i> and <i>q</i>. You need not be concerned with units.",
+     "text": "Using your answers to (a), (c)(iii) and (c)(iv), determine the values of p and q. You need not be concerned with units."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "p ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "q ="
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "e",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      529.3,
+      570.0,
+      746.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "V =  …… V  [1]",
+      "working_gap_pt": 148.2,
+      "height_pt": 216.7
+     }
+    }
+   ],
+   "text": "A similar experiment is carried out with a diode emitting infra-red radiation of wavelength\n950 nm. Determine the minimum potential difference V needed to emit this radiation.\nV =  ........................................................ V  [1]\n[Total: 15]",
+   "marks": 1,
+   "path": "2(e)",
+   "mark_scheme": [
+    {
+     "label": "2(e)",
+     "text": "Use of V = p × 950\nq\nor\nlg V = q lg 950 + lg p\nor\nlg V = q lg 950 + y-intercept\nCorrect substitution of numbers must be seen to give V.",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        46.79999923706055,
+        327.6,
+        548.5799560546875,
+        426.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A similar experiment is carried out with a diode emitting infra-red radiation of wavelength 950 nm. Determine the minimum potential difference <i>V</i> needed to emit this radiation.",
+     "text": "A similar experiment is carried out with a diode emitting infra-red radiation of wavelength 950 nm. Determine the minimum potential difference V needed to emit this radiation."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "V =",
+     "unit": "V"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  }
+ ],
+ "total_marks": 15,
+ "type": "structured",
+ "mark_scheme": [
+  {
+   "label": "2",
+   "text": "",
+   "codes": [],
+   "segments": []
+  }
+ ],
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2016,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 5,
+ "variant": 2,
+ "paper_code": "9702/52",
+ "paper_type": "planning_analysis_evaluation",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student is investigating the characteristics of different light-emitting diodes (LEDs). Each LED needs a minimum potential difference across it to emit light.",
+   "text": "A student is investigating the characteristics of different light-emitting diodes (LEDs). Each LED needs a minimum potential difference across it to emit light."
+  },
+  {
+   "type": "text",
+   "html": "The circuit is set up as shown in Fig. 2.1<i>.</i>",
+   "text": "The circuit is set up as shown in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2016ON_52_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "The potentiometer is adjusted until the LED just emits light. The potential difference <i>V</i> across the LED is measured.",
+   "text": "The potentiometer is adjusted until the LED just emits light. The potential difference V across the LED is measured."
+  },
+  {
+   "type": "text",
+   "html": "The experiment is repeated for LEDs that emit light of different wavelength λ.",
+   "text": "The experiment is repeated for LEDs that emit light of different wavelength λ."
+  },
+  {
+   "type": "text",
+   "html": "It is suggested that<i> V</i> and λare related by the equation",
+   "text": "It is suggested that V and λare related by the equation"
+  },
+  {
+   "type": "text",
+   "html": "<i>V</i> = <i>p</i>λ<i><sup>q</sup></i>",
+   "text": "V = pλq"
+  },
+  {
+   "type": "text",
+   "html": "where <i>p</i> and <i>q</i> are constants.",
+   "text": "where p and q are constants."
+  }
+ ]
+}

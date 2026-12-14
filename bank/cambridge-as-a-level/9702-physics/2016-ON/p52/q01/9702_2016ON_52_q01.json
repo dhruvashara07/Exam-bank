@@ -1,0 +1,210 @@
+{
+ "id": "9702_2016ON_52_q01",
+ "number": 1,
+ "segments": [
+  {
+   "page": 2,
+   "bbox": [
+    30.0,
+    61.3,
+    570.0,
+    645.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 56.7,
+    "height_pt": 584.2
+   }
+  },
+  {
+   "page": 3,
+   "bbox": [
+    30.0,
+    61.0,
+    570.0,
+    780.0
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "lines",
+    "dotted_lines": 14,
+    "answer_line": null,
+    "working_gap_pt": 353.8,
+    "height_pt": 719.0
+   }
+  },
+  {
+   "page": 4,
+   "bbox": [
+    30.0,
+    80.5,
+    570.0,
+    795.5
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "lines",
+    "dotted_lines": 27,
+    "answer_line": null,
+    "working_gap_pt": 15.8,
+    "height_pt": 715.0
+   }
+  }
+ ],
+ "text": "1\nA student uses a Hall probe to investigate the magnetic flux density due to a U-shaped\nelectromagnet, as shown in Fig. 1.1.\nP\np\ncoil\niron core\nPoint P is equidistant from the poles of the electromagnet and distance p is the vertical distance\nbetween P and the top of the electromagnet. The magnetic flux density is B at point P.\nIt is suggested that the relationship between B and p is\nB = kNIe−αp\nwhere N is the number of turns on the coil, I is the current in the coil and αand k are constants.\nDesign a laboratory experiment using a Hall probe to test the relationship between B and p. Explain\nhow your results could be used to determine values for αand k. You should draw a diagram, on\npage 3, showing the arrangement of your equipment. In your account you should pay particular\nattention to\n•\nthe procedure to be followed,\n•\nthe measurements to be taken,\n•\nthe control of variables,\n•\nthe analysis of the data,\n•\nany safety precautions to be taken.\n[15]\nDiagram\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n..................................................................................................................................................................\n[Total: 15]",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 1.1",
+   "page": 2,
+   "bbox": [
+    137.0,
+    101.0,
+    459.0,
+    347.5
+   ],
+   "id": "9702_2016ON_52_q01_fig1-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "total_marks": 15,
+ "type": "structured",
+ "mark_scheme": [
+  {
+   "label": "1",
+   "text": "Defining the problem\np is the independent variable and B is the dependent variable, or vary p and\nmeasure B.\nKeep the current/I (in the electromagnet) constant.\nMethods of data collection\nLabelled diagram showing Hall probe correctly positioned (along p) and\nruler correctly positioned and either Hall probe or rule supported.\nCorrect circuit diagram to include d.c. power supply in series with coil and\nammeter. Must be a workable circuit diagram to measure current through\nthe coil.\nMeasure p with ruler.\nMethod to determine an accurate value of p.\nExamples include:\nHeight of P above bench – height of electromagnet\nHeight of P measured from ruler across the top of the electromagnet\nMethod of analysis\nPlot a graph of ln B against p.\nα = – gradient\ne\ny −intercept\nk =\nNI\nAdditional detail including safety considerations\n1. Keep the number of turns/N constant.\n2. Use large number of turns/current (to increase B).\n3. Avoid overheating the coil/do not touch hot coil.\n4. Use of variable resistor to keep ammeter reading constant.\n5. Method to ensure that Hall probe is equidistant from the poles, e.g.\ndetermine centre of electromagnet and use of plumb line/ruler and spirit\nlevel/set square.\n6. Adjust Hall probe until maximum reading obtained/perpendicular to field.\n7. Repeat each experiment for the same value of p and reverse the\ncurrent/Hall probe and average\n8. ln B = –αp + ln kNI\n9. Relationship is valid if the graph is a straight line.\n10. Calibrate Hall probe using a known field.",
+   "codes": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "6"
+   ],
+   "segments": [
+    {
+     "page": 2,
+     "bbox": [
+      47.040000915527344,
+      111.0,
+      548.3399658203125,
+      565.5
+     ]
+    },
+    {
+     "page": 3,
+     "bbox": [
+      47.040000915527344,
+      100.6,
+      548.3399658203125,
+      360.3
+     ]
+    }
+   ]
+  }
+ ],
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2016,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 5,
+ "variant": 2,
+ "paper_code": "9702/52",
+ "paper_type": "planning_analysis_evaluation",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student uses a Hall probe to investigate the magnetic flux density due to a U-shaped electromagnet, as shown in Fig. 1.1.",
+   "text": "A student uses a Hall probe to investigate the magnetic flux density due to a U-shaped electromagnet, as shown in Fig. 1.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2016ON_52_q01_fig1-1",
+   "caption": "Fig. 1.1"
+  },
+  {
+   "type": "text",
+   "html": "Point P is equidistant from the poles of the electromagnet and distance <i>p</i> is the vertical distance between P and the top of the electromagnet. The magnetic flux density is <i>B</i> at point P.",
+   "text": "Point P is equidistant from the poles of the electromagnet and distance p is the vertical distance between P and the top of the electromagnet. The magnetic flux density is B at point P."
+  },
+  {
+   "type": "text",
+   "html": "It is suggested that the relationship between <i>B</i> and <i>p</i> is",
+   "text": "It is suggested that the relationship between B and p is"
+  },
+  {
+   "type": "text",
+   "html": "<i>B</i> = <i>kN</i><i>I</i>e<sup>−</sup>",
+   "text": "B = kNIe−"
+  },
+  {
+   "type": "text",
+   "html": "α<i>p</i>",
+   "text": "αp"
+  },
+  {
+   "type": "text",
+   "html": "where <i>N</i> is the number of turns on the coil, <i>I</i> is the current in the coil and αand<i> k </i>are constants.",
+   "text": "where N is the number of turns on the coil, I is the current in the coil and αand k are constants."
+  },
+  {
+   "type": "text",
+   "html": "Design a laboratory experiment using a Hall probe to test the relationship between <i>B </i>and <i>p</i>. Explain how your results could be used to determine values for α and<i> k</i>. You should draw a diagram, on page 3, showing the arrangement of your equipment. In your account you should pay particular attention to",
+   "text": "Design a laboratory experiment using a Hall probe to test the relationship between B and p. Explain how your results could be used to determine values for α and k. You should draw a diagram, on page 3, showing the arrangement of your equipment. In your account you should pay particular attention to"
+  },
+  {
+   "type": "list",
+   "items": [
+    "the procedure to be followed,",
+    "the measurements to be taken,",
+    "the control of variables,",
+    "the analysis of the data,",
+    "any safety precautions to be taken."
+   ]
+  },
+  {
+   "type": "answer",
+   "kind": "space",
+   "height_pt": 56.7
+  },
+  {
+   "type": "marks",
+   "value": 15
+  },
+  {
+   "type": "text",
+   "html": "<b>Diagram</b>",
+   "text": "Diagram"
+  },
+  {
+   "type": "answer",
+   "kind": "lines",
+   "lines": 14
+  },
+  {
+   "type": "answer",
+   "kind": "lines",
+   "lines": 27
+  }
+ ]
+}

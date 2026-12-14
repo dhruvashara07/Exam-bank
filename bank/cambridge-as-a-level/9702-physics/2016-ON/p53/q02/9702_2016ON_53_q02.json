@@ -1,0 +1,654 @@
+{
+ "id": "9702_2016ON_53_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    58.6,
+    570.0,
+    612.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 56.1,
+    "height_pt": 553.9
+   }
+  }
+ ],
+ "text": "2\nA student is investigating a circuit containing capacitors.\nThe capacitors are initially uncharged. A capacitor of capacitance Y is charged by connecting it\nto a power supply. The charge is then shared with another capacitor of capacitance C connected\nbetween the terminals P and Q, as shown in Fig. 2.1.\nE\nY\nV\nC\nP\nQ\nA voltmeter is used to measure the maximum potential difference V between P and Q.\nThe experiment is repeated by adding additional capacitors, each of capacitance C, in series\nbetween P and Q.\nThe total capacitance X between P and Q may be determined by the equation\nX = C\nn\nwhere n is the number of capacitors in series.\nIt is suggested that V and X are related by the equation\nYE = (X + Y )V\nwhere E is the e.m.f. of the power supply.",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 5,
+   "bbox": [
+    213.5,
+    141.5,
+    383.5,
+    389.5
+   ],
+   "id": "9702_2016ON_53_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 2.2",
+   "page": 6,
+   "bbox": [
+    93.0,
+    86.5,
+    489.5,
+    348.0
+   ],
+   "id": "9702_2016ON_53_q02b_fig2-2",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2016ON_53_q02ciii_grid1",
+   "caption": null,
+   "page": 7,
+   "bbox": [
+    66.4,
+    64.8,
+    528.4,
+    733.0
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      615.4,
+      570.0,
+      781.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "gradient =  ……",
+      "working_gap_pt": 65.3,
+      "height_pt": 166.1
+     }
+    }
+   ],
+   "text": "A graph is plotted of 1\nV on the y-axis against X on the x-axis.\nDetermine expressions for the gradient and y-intercept.\ngradient =  ........................................................\ny-intercept =  ........................................................\n[1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "1\ngradient =\nYE\n1\ny-intercept =\nE",
+     "codes": [
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        40.97999954223633,
+        123.6,
+        549.0,
+        191.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A graph is plotted of \\(\\frac{1}{V}\\) on the <i>y</i>-axis against <i>X </i>on the<i> x</i>-axis.",
+     "text": "A graph is plotted of 1/V on the y-axis against X on the x-axis."
+    },
+    {
+     "type": "text",
+     "html": "Determine expressions for the gradient and <i>y</i>-intercept.",
+     "text": "Determine expressions for the gradient and y-intercept."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "gradient ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "y-intercept ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      58.6,
+      570.0,
+      402.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 23.7,
+      "height_pt": 343.4
+     }
+    }
+   ],
+   "text": "Values of n and V are given in Fig. 2.2.\nData: C = (2.7 ± 0.4) × 10–3 F\n1\nX / 10–3 F\n/  V–1\nn\nV / V\nV\n1\n1.20\n2\n1.95\n3\n2.35\n4\n2.75\n5\n2.90\n6\n3.05\n1\nCalculate and record values of X / 10–3 F and    /  V–1\nin Fig. 2.2.\nV\nInclude the absolute uncertainties in X.\n[3]",
+   "marks": 3,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "2.7 or 2.70\n0.833 or 0.8333\n1.4 or 1.35\n0.513 or 0.5128\n0.90 or 0.900\n0.426 or 0.4255\n0.68 or 0.675\n0.364 or 0.3636\n0.54 or 0.540\n0.345 or 0.3448\n0.45 or 0.450\n0.328 or 0.3279\nAll first column correct. Allow a mixture of significant figures.\nAll second column correct. Allow a mixture of significant figures.\nUncertainties in X from ± 0.4 to ± 0.07 (± 0.1). Allow more than one\nsignificant figure.",
+     "codes": [
+      "1",
+      "1",
+      "1"
+     ],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        40.97999954223633,
+        193.7,
+        549.0,
+        417.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Values of <i>n</i> and <i>V</i> are given in Fig. 2.2.",
+     "text": "Values of n and V are given in Fig. 2.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2016ON_53_q02b_fig2-2",
+     "caption": "Fig. 2.2"
+    },
+    {
+     "type": "text",
+     "html": "Calculate and record values of <i>X </i>/ 10<sup>–3</sup> F and / V\\(\\frac{1}{V}\\)<sup>–1</sup> in Fig. 2.2.",
+     "text": "Calculate and record values of X / 10–3 F and / V1/V–1 in Fig. 2.2."
+    },
+    {
+     "type": "text",
+     "html": "Include the absolute uncertainties in <i>X</i>.",
+     "text": "Include the absolute uncertainties in X."
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        405.5,
+        570.0,
+        454.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 3.9,
+        "height_pt": 48.5
+       }
+      }
+     ],
+     "text": "1\n(c) (i) Plot a graph of    /  V–1\nagainst X / 10–3 F.\nV\nInclude error bars for X.\n[2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "Six points plotted correctly.\nMust be within half a small square. No “blobs”.\nAll error bars in X plotted correctly.\nAll error bars to be plotted. Length of bar must be accurate to less than half\na small square and symmetrical.\nLine of best fit drawn.\nLine must not be drawn from top point to bottom point.\nThe lower end of line should pass between (0.95, 0.45) and (1.1, 0.45) and\nupper end of line should pass between (2.10, 0.70) and (2.25, 0.70).\nWorst acceptable line drawn correctly.\nSteepest or shallowest possible line that passes through all the error bars.\nMark scored only if all error bars are plotted.\nGradient determined with a triangle that is at least half the length of the\ndrawn line.\nRead-offs must be accurate to half a small square.\nMethod of determining absolute uncertainty.\nuncertainty = gradient of line of best fit – gradient of worst acceptable line\nor\nuncertainty = ½(steepest worst line gradient – shallowest worst line\ngradient)\ny-intercept determined correctly by substitution into y = mx + c.\nRead-offs must be accurate to half a small square.\nMethod of determining absolute uncertainty.\nuncertainty = y-intercept of line of best fit – y-intercept of worst acceptable\nline\nor\nuncertainty = ½(steepest worst line y-intercept – shallowest worst line\ny-intercept)\nNo ECF from false origin method.",
+       "codes": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          40.97999954223633,
+          419.6,
+          549.0,
+          778.2
+         ]
+        },
+        {
+         "page": 5,
+         "bbox": [
+          40.97999954223633,
+          100.6,
+          549.0,
+          209.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of / V\\(\\frac{1}{V}\\)<sup>–1</sup> against <i>X </i>/ 10<sup>–3</sup> F.",
+       "text": "Plot a graph of / V1/V–1 against X / 10–3 F."
+      },
+      {
+       "type": "text",
+       "html": "Include error bars for <i>X</i>.",
+       "text": "Include error bars for X."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        458.0,
+        570.0,
+        493.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 35.0
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph.  Both\nlines should be clearly labelled.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme_on": "2",
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled.",
+       "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        497.0,
+        570.0,
+        766.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient =  …… [2]",
+        "working_gap_pt": 221.4,
+        "height_pt": 269.0
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        67.0,
+        570.0,
+        731.0
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 39.1,
+        "height_pt": 664.0
+       }
+      }
+     ],
+     "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your\nanswer.\ngradient =  ........................................................ [2]\n0.85\n0.80\n0.75\n0.70\n0.65\n0.60\n1\nV/V–1\n0.55\n0.50\n0.45\n0.40\n0.35\n0.30\n0\n0.5\n1.0\n1.5\n2.0\n2.5\n3.0\n3.5\nX/10–3F",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme_on": "2",
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the gradient of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "figure",
+       "id": "9702_2016ON_53_q02ciii_grid1",
+       "caption": null
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        58.6,
+        570.0,
+        262.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "y-intercept =  ……[2]",
+        "working_gap_pt": 156.3,
+        "height_pt": 203.9
+       }
+      }
+     ],
+     "text": "Determine the y-intercept of the line of best fit. Include the absolute uncertainty in your\nanswer.\ny-intercept =  ........................................................[2]",
+     "marks": 2,
+     "path": "2(c)(iv)",
+     "mark_scheme_on": "2",
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the <i>y</i>-intercept of the line of best fit. Include the absolute uncertainty in your answer.",
+       "text": "Determine the y-intercept of the line of best fit. Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "y-intercept ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "2(c)"
+  },
+  {
+   "label": "d",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        266.6,
+        570.0,
+        524.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 2,
+        "answer_line": "E =  …… V",
+        "working_gap_pt": 170.4,
+        "height_pt": 257.4
+       }
+      }
+     ],
+     "text": "Using your answers to (a), (c)(iii) and (c)(iv),determine the values of E and Y. Include\nan appropriate unit for Y.\nE =  ....................................................... V\nY =  ..........................................................\n[2]",
+     "marks": 2,
+     "path": "2(d)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(d)(i)",
+       "text": "E = 1/y-intercept and given to 2 or 3 s.f.\ny −intercept\n1\nY =\nor\nE×gradient\ngradient\nY in the range (0.90 to 1.20) × 10 F.\n–3\nAppropriate unit required.\nCorrect substitution of numbers must be seen.\nPercentage uncertainty in Y\n∆m\n∆c\n=\n+\n×100 or\n\n\n\nm\nc\n\n∆m\n∆E \n=\n+\n×100 or\n\n\n\nm\nE\n\n∆Y\n=\n×100\nY\nMaximum/minimum methods:\nmax y −intercept\n1\nmaxY =\n=\nmin E×min gradient\nmin gradient\nmin y −intercept\n1\nminY =\n=\nmax E×max gradient\nmax gradient",
+       "codes": [
+        "1",
+        "1",
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          40.97999954223633,
+          211.3,
+          549.0,
+          560.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Using your answers to <b>(a)</b>, <b>(c)(iii)</b> and <b>(c)(iv)</b>, determine the values of <i>E</i> and <i>Y</i>. Include",
+       "text": "Using your answers to (a), (c)(iii) and (c)(iv), determine the values of E and Y. Include"
+      },
+      {
+       "type": "text",
+       "html": "an appropriate unit for <i>Y</i>.",
+       "text": "an appropriate unit for Y."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "E =",
+       "unit": "V"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "Y ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        527.7,
+        570.0,
+        747.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "percentage uncertainty in Y =  …… % [1]",
+        "working_gap_pt": 159.0,
+        "height_pt": 219.8
+       }
+      }
+     ],
+     "text": "Determine the percentage uncertainty in Y.\npercentage uncertainty in Y =  ............................................................ % [1]\n[Total: 15]",
+     "marks": 1,
+     "path": "2(d)(ii)",
+     "mark_scheme_on": "2",
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the percentage uncertainty in <i>Y</i>.",
+       "text": "Determine the percentage uncertainty in Y."
+      },
+      {
+       "type": "text",
+       "html": "percentage uncertainty in<i> Y</i> = …… %",
+       "text": "percentage uncertainty in Y = …… %"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "2(d)"
+  }
+ ],
+ "total_marks": 15,
+ "type": "structured",
+ "mark_scheme": [
+  {
+   "label": "2",
+   "text": "",
+   "codes": [],
+   "segments": []
+  }
+ ],
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2016,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 5,
+ "variant": 3,
+ "paper_code": "9702/53",
+ "paper_type": "planning_analysis_evaluation",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student is investigating a circuit containing capacitors.",
+   "text": "A student is investigating a circuit containing capacitors."
+  },
+  {
+   "type": "text",
+   "html": "The capacitors are initially uncharged. A capacitor of capacitance <i>Y</i> is charged by connecting it to a power supply. The charge is then shared with another capacitor of capacitance <i>C </i>connected between the terminals P and Q, as shown in Fig. 2.1.",
+   "text": "The capacitors are initially uncharged. A capacitor of capacitance Y is charged by connecting it to a power supply. The charge is then shared with another capacitor of capacitance C connected between the terminals P and Q, as shown in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2016ON_53_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "A voltmeter is used to measure the maximum potential difference <i>V</i> between P and Q.",
+   "text": "A voltmeter is used to measure the maximum potential difference V between P and Q."
+  },
+  {
+   "type": "text",
+   "html": "The experiment is repeated by adding additional capacitors, each of capacitance <i>C</i>, in series between P and Q.",
+   "text": "The experiment is repeated by adding additional capacitors, each of capacitance C, in series between P and Q."
+  },
+  {
+   "type": "text",
+   "html": "The total capacitance <i>X</i> between P and Q may be determined by the equation",
+   "text": "The total capacitance X between P and Q may be determined by the equation"
+  },
+  {
+   "type": "text",
+   "html": "<i>X</i> = \\(\\frac{C}{n}\\)",
+   "text": "X = C/n"
+  },
+  {
+   "type": "text",
+   "html": "where <i>n</i> is the number of capacitors in series.",
+   "text": "where n is the number of capacitors in series."
+  },
+  {
+   "type": "text",
+   "html": "It is suggested that<i> V </i>and <i>X</i> are related by the equation",
+   "text": "It is suggested that V and X are related by the equation"
+  },
+  {
+   "type": "text",
+   "html": "<i>YE</i> = (<i>X</i> + <i>Y </i>)<i>V</i>",
+   "text": "YE = (X + Y )V"
+  },
+  {
+   "type": "text",
+   "html": "where <i>E</i> is the e.m.f. of the power supply.",
+   "text": "where E is the e.m.f. of the power supply."
+  }
+ ]
+}

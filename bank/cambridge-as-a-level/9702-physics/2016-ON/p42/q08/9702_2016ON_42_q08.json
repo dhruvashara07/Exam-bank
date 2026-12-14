@@ -1,0 +1,361 @@
+{
+ "id": "9702_2016ON_42_q08",
+ "number": 8,
+ "segments": [
+  {
+   "page": 16,
+   "bbox": [
+    30.0,
+    56.1,
+    570.0,
+    380.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 66.2,
+    "height_pt": 323.9
+   }
+  }
+ ],
+ "text": "8\nA circuit incorporating an ideal operational amplifier (op-amp) is shown in Fig. 8.1.\n50kΩ\nRA\n+9V\n100Ω\n–\nRB\n+\n10kΩ\nVIN\n–9V\nV\nThe supply to the op-amp is +9 V / –9 V.\nThe output of the amplifier is measured using a voltmeter having a range 0 – 5.0 V.\nA switch enables the inverting input to the op-amp to be connected to either resistor RA or\nresistor RB.",
+ "marks": 5,
+ "figures": [
+  {
+   "caption": "Fig. 8.1",
+   "page": 16,
+   "bbox": [
+    106.5,
+    87.0,
+    493.0,
+    298.5
+   ],
+   "id": "9702_2016ON_42_q08_fig8-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      380.3,
+      570.0,
+      443.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 5.8,
+      "height_pt": 63.2
+     }
+    }
+   ],
+   "text": "A positive potential +VIN is applied to the input to the circuit.\nOn Fig. 8.1, mark with the letter P the positive connection of the voltmeter such that the\nvoltmeter shows a positive reading.\n[1]",
+   "marks": 1,
+   "path": "8(a)",
+   "mark_scheme": [
+    {
+     "label": "8(a)",
+     "text": "",
+     "codes": [
+      "B1",
+      "[1]"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        36.0,
+        70.0,
+        559.0,
+        92.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A positive potential +<i>V</i><sub>IN</sub> is applied to the input to the circuit. On Fig. 8.1, mark with the letter P the positive connection of the voltmeter such that the voltmeter shows a positive reading.",
+     "text": "A positive potential +VIN is applied to the input to the circuit. On Fig. 8.1, mark with the letter P the positive connection of the voltmeter such that the voltmeter shows a positive reading."
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      445.3,
+      570.0,
+      482.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 37.2
+     }
+    }
+   ],
+   "text": "Calculate the potential VIN such that the voltmeter has a full-scale deflection when the\ninverting input to the op-amp is connected to",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        30.0,
+        484.3,
+        570.0,
+        666.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "VIN =  …… V [2]",
+        "working_gap_pt": 135.7,
+        "height_pt": 181.7
+       }
+      }
+     ],
+     "text": "resistor RA of resistance 100 Ω,\nVIN =  ...................................................... V [2]",
+     "marks": 2,
+     "path": "8(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "8(b)(i)",
+       "text": "3\nV\n(= 5.0 / 500) = 0.010 V\nIN",
+       "codes": [
+        "C1",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          36.0,
+          110.4,
+          559.0,
+          158.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "resistor R<sub>A</sub> of resistance 100 Ω,",
+       "text": "resistor RA of resistance 100 Ω,"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "VIN =",
+       "unit": "V"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        56.1,
+        570.0,
+        237.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "VIN =  …… V [1]",
+        "working_gap_pt": 135.7,
+        "height_pt": 181.4
+       }
+      }
+     ],
+     "text": "resistor RB of resistance 10 kΩ.\nVIN =  ...................................................... V [1]",
+     "marks": 1,
+     "path": "8(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "8(b)(ii)",
+       "text": "(= 5.0 / 5.0) = 1.0 V\nIN",
+       "codes": [
+        "A1",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          36.0,
+          161.0,
+          559.0,
+          183.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "resistor R<sub>B</sub> of resistance 10 kΩ.",
+       "text": "resistor RB of resistance 10 kΩ."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "VIN =",
+       "unit": "V"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "8(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Calculate the potential <i>V</i><sub>IN</sub> such that the voltmeter has a full-scale deflection when the inverting input to the op-amp is connected to",
+     "text": "Calculate the potential VIN such that the voltmeter has a full-scale deflection when the inverting input to the op-amp is connected to"
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 17,
+     "bbox": [
+      30.0,
+      238.1,
+      570.0,
+      340.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 8.4,
+      "height_pt": 102.4
+     }
+    }
+   ],
+   "text": "Suggest a use for this type of circuit.\n...................................................................................................................................................\n...............................................................................................................................................[1]\n[Total: 5]",
+   "marks": 1,
+   "path": "8(c)",
+   "mark_scheme": [
+    {
+     "label": "8(c)",
+     "text": "",
+     "codes": [
+      "B1",
+      "[1]"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        36.0,
+        198.9,
+        559.0,
+        246.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Suggest a use for this type of circuit.",
+     "text": "Suggest a use for this type of circuit."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  }
+ ],
+ "total_marks": 5,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2016,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A circuit incorporating an ideal operational amplifier (op-amp) is shown in Fig. 8.1.",
+   "text": "A circuit incorporating an ideal operational amplifier (op-amp) is shown in Fig. 8.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2016ON_42_q08_fig8-1",
+   "caption": "Fig. 8.1"
+  },
+  {
+   "type": "text",
+   "html": "The supply to the op-amp is +9 V / –9 V. The output of the amplifier is measured using a voltmeter having a range 0 – 5.0 V. A switch enables the inverting input to the op-amp to be connected to either resistor R<sub>A</sub> or resistor R<sub>B</sub>.",
+   "text": "The supply to the op-amp is +9 V / –9 V. The output of the amplifier is measured using a voltmeter having a range 0 – 5.0 V. A switch enables the inverting input to the op-amp to be connected to either resistor RA or resistor RB."
+  }
+ ]
+}

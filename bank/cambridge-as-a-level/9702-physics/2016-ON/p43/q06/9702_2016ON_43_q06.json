@@ -1,0 +1,297 @@
+{
+ "id": "9702_2016ON_43_q06",
+ "number": 6,
+ "segments": [],
+ "text": "",
+ "marks": 9,
+ "figures": [
+  {
+   "caption": "Fig. 6.1",
+   "page": 14,
+   "bbox": [
+    70.0,
+    228.5,
+    525.5,
+    440.0
+   ],
+   "id": "9702_2016ON_43_q06b_fig6-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      56.1,
+      570.0,
+      184.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 8.4,
+      "height_pt": 128.4
+     }
+    }
+   ],
+   "text": "6\n(a) The slew rate of an ideal operational amplifier (op-amp) is said to be infinite.\nExplain what is meant by infinite slew rate.\n...................................................................................................................................................\n...................................................................................................................................................\n.............................................................................................................................................. [2]",
+   "marks": 2,
+   "path": "6(a)",
+   "mark_scheme": [
+    {
+     "label": "6(a)",
+     "text": "",
+     "codes": [
+      "B1",
+      "B1",
+      "[2]",
+      "(B1)",
+      "(B1)"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        36.0,
+        70.0,
+        559.0,
+        168.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> The slew rate of an ideal operational amplifier (op-amp) is said to be infinite.",
+     "text": "The slew rate of an ideal operational amplifier (op-amp) is said to be infinite."
+    },
+    {
+     "type": "text",
+     "html": "Explain what is meant by <i>infinite slew rate</i>.",
+     "text": "Explain what is meant by infinite slew rate."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      186.2,
+      570.0,
+      493.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 55.4,
+      "height_pt": 306.8
+     }
+    }
+   ],
+   "text": "The circuit of Fig. 6.1 is designed to indicate whether the temperature of the thermistor is\nabove or below 24 °C.\n+5V\n2.00kΩ\n–\n4.5V\nVOUT\n+\n3.00kΩ\n–5V\nR\nThe operational amplifier (op-amp) is assumed to be ideal.\nAt 24 °C, the resistance of the thermistor is 1.50 kΩ.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        30.0,
+        495.8,
+        570.0,
+        687.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "resistance  =   …… Ω  [2]",
+        "working_gap_pt": 137.1,
+        "height_pt": 191.7
+       }
+      }
+     ],
+     "text": "Determine the resistance of resistor R such that the output VOUT of the op-amp changes\nat 24 °C.\nresistance  =   ..................................................... Ω  [2]",
+     "marks": 2,
+     "path": "6(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(i)",
+       "text": "or\nV = (3.00 × 4.5) / (2.00 + 3.00) = 2.7\n+\n2.7 = 4.5 × R / (R + 1.50)\nresistance = 2.25 kΩ",
+       "codes": [
+        "C1",
+        "(C1)",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          183.8,
+          559.0,
+          295.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the resistance of resistor R such that the output <i>V</i><sub>OUT</sub> of the op-amp changes at 24 °C.",
+       "text": "Determine the resistance of resistor R such that the output VOUT of the op-amp changes at 24 °C."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "resistance =",
+       "unit": "Ω"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        56.1,
+        570.0,
+        262.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 8.4,
+        "height_pt": 206.4
+       }
+      }
+     ],
+     "text": "On Fig. 6.1,\n1.\ndraw two light-emitting diodes (LEDs) connected so as to indicate whether the\noutput VOUT of the op-amp is either +5 V or −5 V,\n[2]\n2.\nlabel with the letter G the LED that will be emitting light when the temperature is\nbelow 24 °C. Explain your working.\n...........................................................................................................................................\n...........................................................................................................................................\n...................................................................................................................................... [3]\n[Total: 9]",
+     "marks": 5,
+     "path": "6(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "6(b)(ii)",
+       "text": "correct symbol for LED\ntwo LEDs connected with opposite polarities between V\nand earth\nOUT\nbelow 24 °C, R > 1.5 kΩ or resistance of thermistor increases/high\n2.\nT\nV < V or V decreases/low (must not contradict initial statement)\n–\n+\n–\nV\nis positive/+5 (V) and LED labelled as ‘pointing’ from V\nto earth\nOUT\nOUT",
+       "codes": [
+        "M1",
+        "A1",
+        "[2]",
+        "B1",
+        "M1",
+        "A1",
+        "[3]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          298.5,
+          559.0,
+          410.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "On Fig. 6.1, <b>1. </b> draw two light-emitting diodes (LEDs) connected so as to indicate whether the",
+       "text": "On Fig. 6.1, 1. draw two light-emitting diodes (LEDs) connected so as to indicate whether the"
+      },
+      {
+       "type": "text",
+       "html": "output <i>V</i><sub>OUT</sub> of the op-amp is either +5 V or −5 V, <b>2. </b> label with the letter G the LED that will be emitting light when the temperature is below 24 °C. Explain your working.",
+       "text": "output VOUT of the op-amp is either +5 V or −5 V, 2. label with the letter G the LED that will be emitting light when the temperature is below 24 °C. Explain your working."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 5
+      }
+     ]
+    }
+   ],
+   "path": "6(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The circuit of Fig. 6.1 is designed to indicate whether the temperature of the thermistor is above or below 24 °C.",
+     "text": "The circuit of Fig. 6.1 is designed to indicate whether the temperature of the thermistor is above or below 24 °C."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2016ON_43_q06b_fig6-1",
+     "caption": "Fig. 6.1"
+    },
+    {
+     "type": "text",
+     "html": "The operational amplifier (op-amp) is assumed to be ideal. At 24 °C, the resistance of the thermistor is 1.50 kΩ.",
+     "text": "The operational amplifier (op-amp) is assumed to be ideal. At 24 °C, the resistance of the thermistor is 1.50 kΩ."
+    }
+   ]
+  }
+ ],
+ "total_marks": 9,
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2016,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 3,
+ "paper_code": "9702/43",
+ "paper_type": "a_level_structured",
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}
