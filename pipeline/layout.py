@@ -212,6 +212,11 @@ def _maths_page(page):
     return subjects.is_maths(subjects.path_syl(page.parent.name or '') or '')
 
 
+def _alev_page(page):
+    import subjects
+    return subjects.is_alevel(subjects.path_syl(page.parent.name or '') or '')
+
+
 def _chem_page(page):
     import subjects
     return subjects.subject(subjects.path_syl(page.parent.name or '') or '').get('chem', False)
@@ -314,6 +319,10 @@ def label_tokens(page, top, bottom):
                 toks.append({'kind': 'l', 'val': v, 'x0': x0, 'y0': y0, 'y1': y1, 'wide': True})
             elif ROMAN_X[0] <= x0 <= ROMAN_X[1] and v in ROMAN:
                 toks.append({'kind': 'r', 'val': v, 'x0': x0, 'y0': y0, 'y1': y1})
+            elif QNUM_X[1] < x0 < LETTER_X[0] and v in LETTERS and w.startswith('(') and _alev_page(page):
+                # 9702 (A3, 510): a letter printed 5-8 pt left of its column (2019 ON 23 4(b) at x 60.8, 2020 MJ 21 5(b) at
+                # 63.8): (b) and every later part went into (a)(iii). boundaries() takes it only as the NEXT letter
+                toks.append({'kind': 'l', 'val': v, 'x0': x0, 'y0': y0, 'y1': y1, 'wide': True})
             elif (LETTER_X[1] < x0 <= 100 and v in LETTERS and v not in ('i', 'v', 'x') and w.startswith('(') and _maths_page(page)
                   and any(abs(o[1] - y0) < 3 and QNUM_X[0] <= o[0] <= QNUM_X[1] + 30 for o in words) is False):
                 # maths: letters indented under a one-line stem ('6 Solve.' / '(a) 9x = 54' at x 93, 2025 ON 33 q6;

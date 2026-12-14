@@ -16,7 +16,8 @@ SYMBOL = {'q': r'\theta', 'p': r'\pi', 'w': r'\omega', 'l': r'\lambda', 'm': r'\
           '-': '-', '+': '+', '=': '=', '(': '(', ')': ')', '\xb3': r'\geq', '\xa3': r'\leq', '\xbb': r'\approx',
           '\xb5': r'\propto', '\xd6': r'\surd', '\xa2': "'", '\xb0': r'^{\circ}'}
 PIECE = {'\xe6': 'L', '\xe7': 'L', '\xe8': 'L', '\xf6': 'R', '\xf7': 'R', '\xf8': 'R'}      # ⎛⎜⎝ ⎞⎟⎠ (Symbol)
-UNI = {'⎛': 'L', '⎜': 'L', '⎝': 'L', '⎞': 'R', '⎟': 'R', '⎠': 'R'}
+UNI = {'⎛': 'L', '⎜': 'L', '⎝': 'L', '⎞': 'R', '⎟': 'R', '⎠': 'R',
+       '\uf8eb': 'L', '\uf8ec': 'L', '\uf8ed': 'L', '\uf8f6': 'R', '\uf8f7': 'R', '\uf8f8': 'R'}   # (Adobe Symbol PUA pieces, A3 512)
 TXT = {'×': r'\times', '÷': r'\div', '−': '-', '–': '-', 'π': r'\pi', 'θ': r'\theta', 'λ': r'\lambda', 'ω': r'\omega',
        'ρ': r'\rho', 'μ': r'\mu', 'Δ': r'\Delta', '∝': r'\propto', '±': r'\pm', '≈': r'\approx', '°': r'^{\circ}',
        '%': r'\%', '√': r'\surd'}
@@ -54,6 +55,10 @@ def _tokens(page, rect):
                             kind, t = 'piece', PIECE[base]
                         elif base in SYMBOL:
                             kind, t = 'tex', SYMBOL[base]
+                        elif base in TXT:           # a real Unicode sign in a Symbol span ('−' U+2212, 2020 MJ 11 q36; A3 512)
+                            kind, t = 'tex', TXT[base]
+                        elif base in UNI:
+                            kind, t = 'piece', UNI[base]
                         else:
                             raise Unsure(f'symbol {o:x}')
                     elif ch in UNI:
@@ -131,6 +136,15 @@ def _shapes(segs):
         if not any(r['x0'] - 1 <= min(xa, xb) and max(xa, xb) <= r['xr'] + 1 for r in roots):
             raise Unsure('slanted stroke')
     bars = [(min(h[0], h[2]), max(h[0], h[2]), h[1]) for h in horiz if id(h) not in used]
+    # (A3, 512: 2020 MJ 11 q36) a root sign printed as a thin stroke AND a filled outline: 2-3 copies of one root, the
+    # outline's lower edge a second 'overline'. One root per sign; bars lying on a root's overline belong to it.
+    one = []
+    for r in sorted(roots, key=lambda r: r['ybot'], reverse=True):
+        if not any(abs(r['x0'] - o['x0']) < 2 and abs(r['x1'] - o['x1']) < 1.5 and abs(r['y'] - o['y']) < 1.2 for o in one):
+            one.append(r)
+    if len(one) < len(roots):
+        roots = one
+        bars = [b for b in bars if not any(abs(b[2] - r['y']) < 1.2 and r['xr'] - 1.5 <= b[0] and b[1] <= r['x1'] + 1 for r in roots)]
     return roots, bars
 
 
@@ -335,7 +349,12 @@ def bank_options(doc, q):
         pg = doc[f['page'] - 1]
         B = fitz.Rect(f['bbox'])
         band = OPT.alevel_option_band(pg, B)
-        got = OPT.diagram_options(pg, band, with_labels=True, strict=True) if band is not None else None
+        if band is None:          # (A3, 512: 2020 MJ 11 q09) a crop that is ONLY the row of four formula options
+            lab = OPT.labels(pg, B)
+            if sorted(lab) == list(OPT.LETTERS) and all(len(v) == 1 for v in lab.values()) and B.height < 70 and \
+                    max(v[0].y0 for v in lab.values()) - min(v[0].y0 for v in lab.values()) < 3:
+                band = fitz.Rect(min(v[0].x0 for v in lab.values()) - 2, B.y0, B.x1, B.y1)
+        got =OPT.diagram_options(pg, band, with_labels=True, strict=True) if band is not None else None
         if not got or not OPT._pieces(pg, band):
             continue
         tx = {k: region_tex(pg, fitz.Rect(r)) for k, r in got[0].items()}

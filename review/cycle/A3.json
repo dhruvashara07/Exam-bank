@@ -13,21 +13,102 @@
  ],
  "created": "2026-12-14T08:42:42+00:00",
  "phases": {
-  "build": [],
-  "claude": [],
+  "build": [
+   {
+    "start": "2026-12-14T08:43:06+00:00",
+    "end": "2026-12-14T08:52:43+00:00"
+   }
+  ],
+  "claude": [
+   {
+    "start": "2026-12-14T08:53:10+00:00",
+    "end": null
+   }
+  ],
   "claude1": [],
   "claude2": [],
   "review": [],
   "fix": []
  },
- "github_runs": [],
+ "github_runs": [
+  {
+   "id": 49246800542,
+   "name": "Question bank",
+   "branch": "main",
+   "conclusion": null,
+   "start": "2026-12-14T08:43:07Z",
+   "end": "2026-12-14T08:43:11Z",
+   "minutes": 0.1
+  }
+ ],
  "counts": {},
- "errors": [],
+ "errors": [
+  {
+   "pattern": "510",
+   "kind": "new",
+   "what": "",
+   "fix": "",
+   "found_by": "claude",
+   "at": "2026-12-14T09:03:49+00:00"
+  },
+  {
+   "pattern": "511",
+   "kind": "new",
+   "what": "",
+   "fix": "",
+   "found_by": "claude",
+   "at": "2026-12-14T09:03:49+00:00"
+  },
+  {
+   "pattern": "512",
+   "kind": "new",
+   "what": "",
+   "fix": "",
+   "found_by": "claude",
+   "at": "2026-12-14T09:03:49+00:00"
+  }
+ ],
  "tokens": [],
  "events": [
   {
    "at": "2026-12-14T08:42:42+00:00",
    "task": "start A3 --subject"
+  },
+  {
+   "at": "2026-12-14T08:43:06+00:00",
+   "task": "phase A3 build"
+  },
+  {
+   "at": "2026-12-14T08:43:27+00:00",
+   "task": "gh A3 49246800542"
+  },
+  {
+   "at": "2026-12-14T08:52:43+00:00",
+   "task": "phase A3 build"
+  },
+  {
+   "at": "2026-12-14T08:53:10+00:00",
+   "task": "phase A3 claude"
+  },
+  {
+   "at": "2026-12-14T09:01:02+00:00",
+   "task": "pass-1 reasons: 510/511/512 fixed, align/flags/marksum/text/figure passed; reading 83 ms_table sheets"
+  },
+  {
+   "at": "2026-12-14T09:03:49+00:00",
+   "task": "error A3 --pattern"
+  },
+  {
+   "at": "2026-12-14T09:03:49+00:00",
+   "task": "error A3 --pattern"
+  },
+  {
+   "at": "2026-12-14T09:03:49+00:00",
+   "task": "error A3 --pattern"
+  },
+  {
+   "at": "2026-12-14T09:03:49+00:00",
+   "task": "reasons resolved (open 0); push + pass 2"
   }
  ]
 }

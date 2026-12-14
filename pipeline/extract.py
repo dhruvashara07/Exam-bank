@@ -1537,6 +1537,11 @@ def find_figures(doc, seg, lines):
                     l['text'].rstrip()[-1:] in '.:?' and any(0 < l['y0'] - p['y0'] < 1.6 * (l['y1'] - l['y0'])
                                                              and p['x0'] - 3 <= l['x0'] <= p['x0'] + 70 for p in prose_above):
                 prose_above.append(l)
+            elif l['y1'] <= cap['y0'] and l not in prose_above and re.search(r'\bFig\. \d+\.\d+\.?$', l['text'].rstrip()) and \
+                    not CAPTION.match(l['text']) and any(abs(l['x0'] - p['x1']) < 8 and p['y0'] - 6 < l['y0'] < p['y1']
+                                                         for p in prose_above) and subjects.is_alevel(subjects.path_syl(doc.name) or ''):
+                prose_above.append(l)     # 9702 (A3, 511): '(b) Values of n, I and 1/n are given in Fig. 2.2.' split at the
+                #   stacked fraction: the right half ('n are given in Fig. 2.2.', same row) is the sentence's end, not a label
         for l in lines:   # the denominator of an inline fraction at the end of a sentence ('ρ = m/VA'), hanging below it
             if l['y1'] <= cap['y0'] and l not in prose_above and 0 < len(l['text'].replace(' ', '')) <= 4 and \
                     re.search(r'[A-Za-z0-9]', l['text']) and any(

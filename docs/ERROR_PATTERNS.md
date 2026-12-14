@@ -2046,3 +2046,23 @@ Round 68 (Dhruv, 2026-12-14, recheck of round 67: 6 ok, 2 wrong) - fixed:
      Dhruv flags them (each redraw needs a spec read by eye).
 509. (r68, 2026 MJ 44 1(c)) empty band under a cell-layout row (the dropped tick table's sub-rows, 504): 9702 cell layouts
      close an empty bottom band too (_trim_bottom, as the re-wrap 503). Blast: 7 more rows 9-24 pt shorter, all match print.
+
+## AS & A Level Physics 9702 - batch A3 (2018-FM .. 2020-ON, 100 papers, 2026-12-14)
+GitHub pass 1 (run 49246800542, 10 min): 100/100 built, 163 reasons (ms_table 83, ms_marksum 23, checks.text 21 ...).
+No scanned answer pictures in any A3 mark scheme (only cover logos and the 2020 FM 52 annotation legend are images).
+510. (A3) a part letter printed 5-8 pt left of its column (2019 ON 23 4(b) at x 60.8, 2020 MJ 21 5(b) at x 63.8; the only two
+     in all 9702): (b) and every later part went into (a)(iii). layout.label_tokens: 9702 letter between QNUM_X and LETTER_X
+     = 'wide' letter (taken only as the NEXT letter).
+511. (A3, 2018 ON 52 2(b)) '(b) Values of n, I and 1/n are given in Fig. 2.2.' is split at the stacked fraction into two lines;
+     the right half ('n are given in Fig. 2.2.', same row, 24 chars) was not prose, so the table crop took the (b) line.
+     extract.find_figures 9702: a line ending 'Fig. N.N.' that continues a prose line on the same row is prose (8 lines in
+     all 9702, all in A3).
+512. (A3, 506 too narrow) fraction / root options left as pictures: (a) a Unicode minus U+2212 inside a Symbol span (2020 MJ
+     11 q36) -> Unsure; (b) a root sign drawn as a stroke AND a filled outline -> 3 roots + an extra 'bar' (one root per sign
+     now); (c) Adobe Symbol PUA bracket pieces U+F8EB-F8F8 (2019 ON 11 q2); (d) a crop that is ONLY the four-option row
+     (2020 MJ 11 q09) had no band. Blast over every 9702 MCQ: 6 questions change, all A3 (2018 MJ 12 q18, 2018 ON 11 q15,
+     2019 ON 11 q2 / q11, 2020 MJ 11 q9 / q36), all read right.
+513. KNOWN (A3, class 500): 2019 ON 51 / 53 2(a) 'y-intercept = lg(2pi/sqrt k) = lg 2pi - 1/2 lg k': the big brackets are
+     pictures; the words after the inline 1/2 close up under it ('1/lg2k'). Not a re-wrap (band fits); cell layout. 2 rows.
+514. KNOWN (A3): 2020 FM 52 q1 D1-D10 printed right-aligned INSIDE the Answer cell (x 714-720; 2018 / 2019 FM 52 print them
+     in the Marks column and are fine): the codes are re-flowed into the answer text, Marks cells of the D rows empty. 1 question.
