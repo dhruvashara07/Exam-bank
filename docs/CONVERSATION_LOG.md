@@ -996,3 +996,7 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   fallback - caught only by comparing row modes old/new (make that the first blast check). The first rebuild dispatch used
   reasons 'pass3' (not a command) - only the reasons step failed; omit reasons for a plain rebuild. The bank blast found the
   editable fraction gaps (507) that the store renders could not show - always KaTeX-check all bank formulas after a bank change.
+- 2026-12-14 (same chat): round 68 = 6 ok, 2 wrong: 2022 FM 42 4(b)(iii) 'redraw it on the question image' -> the answer
+  drawn on the vector Fig. 4.2 (alevel_draw + alevel_ms_draws.json, arrow direction checked by physics, 508); 2026 MJ 44
+  1(c) empty band -> cell layouts trim their bottom (509, 7 more rows shorter, all match print). A2 117/117 approved.
+  Dhruv asked for the next batch's prompt (NEXT_CHAT, A3).

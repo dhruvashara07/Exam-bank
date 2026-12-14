@@ -11,11 +11,11 @@ messages short.
 # Pipeline track: AS & A Level Physics 9702 (its own chat)
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: you are
 the PIPELINE track; read docs/ALEVEL_PLAN.md first (sections 3b-7), PROGRESS 'PIPELINE NEXT'. Section 5 (usage budget) applies.
-Task 1: read my round 68 answers (shared-account review page, collection feedback_r68), fix what I marked wrong as classes
-(9702-gated, golden 0), close round 68, approve A2 (117 papers pending), docs, push.
-Task 2: batch A3 = 9702 2018-FM .. 2020-ON (ALEVEL_PLAN 5) with the full cycle (two passes, Claude check, review round, fix,
-approve). Watch the known items 498-500 (ERROR_PATTERNS) if A3 shows more of them. Everything 9702-gated; 0625 / 0607 /
-0620 must not move (golden 0). Ask me with options only for real decisions. Keep messages short.
+Task: batch A3 = 9702 2018-FM .. 2020-ON (ALEVEL_PLAN 5; 2019-MJ is already done in A0) with the full cycle (two passes,
+Claude check, review round, fix, approve). Watch for the A2 classes in older papers: fraction / root options as LaTeX
+(506), big brackets (503), tick tables (504), empty bands (509), scanned MS pictures (505 clean / 508 redraw on the
+question figure - list every scanned answer picture in the round so I can say which to redraw). Known 498-500. Everything
+9702-gated; 0625 / 0607 / 0620 must not move (golden 0). Ask me with options only for real decisions. Keep messages short.
 
 # Prompt for the next chat
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: git pull,

@@ -9,13 +9,10 @@ Read this first in every session. Update it before ending a session.
   WAITING FOR DHRUV: check page T0b https://claude.ai/artifact/Pxih5gDxfcj5h4VB1hnWR3 (14 items: 4 topic rules,
   1 unclear, 10 random). Next: db_list collection T0b, apply answers, write docs/TOPIC_RULES.md, update TOPIC_LESSONS accuracy,
   then batch T1 (E3 by year, newest first) with the same method.
-- PIPELINE NEXT (pipeline track, docs/ALEVEL_PLAN.md): 2026-12-13 (chat 3) round 67 closed (15 answers, 7 wrong). Fixed as
-  classes 501-507 (LaTeX fraction / root MCQ options, big brackets whole at full size, tick-table Guidance dropped, blank-led
-  cells / empty bottoms trimmed, '(table)' brackets, question line out of the option-row picture, scanned MS pictures cleaned,
-  bank fractions italic / spacing / option text). All 9702 rebuilt on GitHub, blast checked (MS 29 + MCQ 14 + bank 30).
-  A0 + A1 approvals kept (cuts unchanged). WAITING FOR DHRUV: round 68 (8 rechecks) on
-  https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8 (shared account).
-  NEXT: read feedback_r68 (db_list), fix any wrong, close 68, approve A2 (117 pending), docs; then A3 2018-2020.
+- PIPELINE NEXT (pipeline track, docs/ALEVEL_PLAN.md): 2026-12-14 (chat 3) A2 DONE: rounds 67 + 68 closed (fixes 501-509:
+  LaTeX fraction / root options, big brackets, tick tables, empty bands, '(table)' brackets, scanned MS answer drawn on the
+  question figure - alevel_draw), A2 117/117 approved; 9702 pending 0 (A0 + A1 + A2 = 270 papers).
+  NEXT: batch A3 = 9702 2018-FM .. 2020-ON (2019-MJ already done in A0), prompt in docs/NEXT_CHAT.md.
 
 ## Chemistry 0620 (started 2026-11-25) - plan: docs/CHEM_PLAN.md, entry: docs/START_HERE.md, steps: docs/PLAYBOOK.md
 - 2026-11-25: analysis + CHEM_PLAN.md (Dhruv's decisions D1-D4: Unicode like physics + LaTeX only where needed; MS columns
