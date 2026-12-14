@@ -1,0 +1,326 @@
+{
+ "id": "9702_2015MJ_42_q10",
+ "number": 10,
+ "segments": [],
+ "text": "",
+ "marks": 9,
+ "figures": [
+  {
+   "caption": "Fig. 10.1",
+   "page": 20,
+   "bbox": [
+    213.0,
+    187.0,
+    382.5,
+    320.5
+   ],
+   "id": "9702_2015MJ_42_q10b_fig10-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 10.2",
+   "page": 21,
+   "bbox": [
+    200.5,
+    102.0,
+    395.0,
+    241.5
+   ],
+   "id": "9702_2015MJ_42_q10bii_fig10-2",
+   "part": "(b)(ii)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 20,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      158.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 97.2
+     }
+    }
+   ],
+   "text": "State what is meant by the specific acoustic impedance of a medium.\n...................................................................................................................................................\n...................................................................................................................................................\n...............................................................................................................................................[2]",
+   "marks": 2,
+   "path": "10(a)",
+   "mark_scheme": [
+    {
+     "label": "10(a)",
+     "text": "",
+     "codes": [
+      "M1",
+      "A1",
+      "[2]"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        36.0,
+        300.4,
+        559.0,
+        333.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "State what is meant by the <i>specific acoustic impedance</i> of a medium.",
+     "text": "State what is meant by the specific acoustic impedance of a medium."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 20,
+     "bbox": [
+      30.0,
+      165.3,
+      570.0,
+      322.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 23.1,
+      "height_pt": 157.2
+     }
+    }
+   ],
+   "text": "The specific acoustic impedances Z of some media are given in Fig. 10.1.\nZ / kg m–2 s–1\n4.3 × 102\nair\n1.5 × 106\ngel\n1.6 × 106\nsoft tissue\n7.0 × 106\nbone",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 20,
+       "bbox": [
+        30.0,
+        329.2,
+        570.0,
+        529.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "wavelength =  …… mm [3]",
+        "working_gap_pt": 144.6,
+        "height_pt": 200.3
+       }
+      }
+     ],
+     "text": "The density of a sample of bone is 1.7 × 103 kg m–3.\nDetermine the wavelength, in mm, of ultrasound of frequency 9.0 × 105 Hz  in the bone.\nwavelength =  ................................................... mm [3]",
+     "marks": 3,
+     "path": "10(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "10(b)(i)",
+       "text": "6\n3\n3\n–1\nspeed = 4.12 × 10 m s\n3\n5\nwavelength = (4.12 × 10 ) / (9.0 × 10 ) m\n= 4.6 mm (2 s.f. minimum)",
+       "codes": [
+        "C1",
+        "C1",
+        "A1",
+        "[3]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          351.0,
+          559.0,
+          409.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The density of a sample of bone is 1.7 × 10<sup>3</sup> kg m<sup>–3</sup>.",
+       "text": "The density of a sample of bone is 1.7 × 103 kg m–3."
+      },
+      {
+       "type": "text",
+       "html": "Determine the wavelength, in mm, of ultrasound of frequency 9.0 × 10<sup>5</sup> Hz in the bone.",
+       "text": "Determine the wavelength, in mm, of ultrasound of frequency 9.0 × 105 Hz in the bone."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "wavelength =",
+       "unit": "mm"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 21,
+       "bbox": [
+        30.0,
+        61.3,
+        570.0,
+        580.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 144.6,
+        "height_pt": 519.2
+       }
+      }
+     ],
+     "text": "Ultrasound of intensity I is incident normally on the boundary between two media of\nspecific acoustic impedances Z1 and Z2, as shown in Fig. 10.2.\nincident intensity I\nZ1\nZ2\nreflected intensity IR\nThe intensity of the ultrasound reflected from the boundary is IR.\nIR\nThe ratio\nI is given by the expression\nIR\nI = (Z1 – Z2)2\n(Z1 + Z2)2 .\nBy making reference to the data for air, gel and soft tissue, explain quantitatively why,\nduring medical diagnosis using ultrasound, a gel is usually put on the skin.\n...........................................................................................................................................\n...........................................................................................................................................\n.......................................................................................................................................[4]",
+     "marks": 4,
+     "path": "10(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "10(b)(ii)",
+       "text": "R\nfor air/tissue boundary, (almost) complete reflection/no transmission\n2\n2\nfor gel/tissue boundary, I / I = 0.1 / 3.1\nR\n–3\n= 1.04 × 10\n(accept 1 s.f.)\ngel enables (almost) complete transmission (into the tissue)",
+       "codes": [
+        "M1",
+        "A1",
+        "M1",
+        "A1",
+        "[4]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          414.9,
+          559.0,
+          487.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Ultrasound of intensity <i>I</i> is incident normally on the boundary between two media of specific acoustic impedances <i>Z</i><sub>1</sub> and <i>Z</i><sub>2</sub>, as shown in Fig. 10.2.",
+       "text": "Ultrasound of intensity I is incident normally on the boundary between two media of specific acoustic impedances Z1 and Z2, as shown in Fig. 10.2."
+      },
+      {
+       "type": "figure",
+       "id": "9702_2015MJ_42_q10bii_fig10-2",
+       "caption": "Fig. 10.2"
+      },
+      {
+       "type": "text",
+       "html": "The intensity of the ultrasound reflected from the boundary is <i>I</i><sub>R</sub>. The ratio \\(\\frac{I_{\\text{R}}}{I}\\) is given by the expression",
+       "text": "The intensity of the ultrasound reflected from the boundary is IR. The ratio I_R/I is given by the expression"
+      },
+      {
+       "type": "text",
+       "html": "<sup>2</sup>",
+       "text": "2"
+      },
+      {
+       "type": "text",
+       "html": "\\(\\frac{I_{\\text{R}}}{I}\\) = (\\(\\frac{Z_{1} – Z_{2})}{(Z + Z )^{2}}\\) .",
+       "text": "I_R/I = ((Z_1 – Z_2))/((Z + Z )^2) ."
+      },
+      {
+       "type": "text",
+       "html": "<sub>1</sub><sub>2</sub>",
+       "text": "12"
+      },
+      {
+       "type": "text",
+       "html": "By making reference to the data for air, gel and soft tissue, explain quantitatively why, during medical diagnosis using ultrasound, a gel is usually put on the skin.",
+       "text": "By making reference to the data for air, gel and soft tissue, explain quantitatively why, during medical diagnosis using ultrasound, a gel is usually put on the skin."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 4
+      }
+     ]
+    }
+   ],
+   "path": "10(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The specific acoustic impedances <i>Z</i> of some media are given in Fig. 10.1.",
+     "text": "The specific acoustic impedances Z of some media are given in Fig. 10.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2015MJ_42_q10b_fig10-1",
+     "caption": "Fig. 10.1"
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2015,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "total_marks": 9,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

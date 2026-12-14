@@ -1,0 +1,394 @@
+{
+ "id": "9702_2015MJ_41_q10",
+ "number": 10,
+ "segments": [
+  {
+   "page": 20,
+   "bbox": [
+    30.0,
+    126.3,
+    570.0,
+    357.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 61.4,
+    "height_pt": 230.7
+   }
+  }
+ ],
+ "text": "An operational amplifier (op-amp) is used in the comparator circuit of Fig. 10.1.\n+4.5V\n4.2k1\n+5V\n+\n–\n–5V\nVIN\nVOUT\nR\n1.2k1",
+ "marks": 8,
+ "figures": [
+  {
+   "caption": "Fig. 10.1",
+   "page": 20,
+   "bbox": [
+    107.5,
+    154.5,
+    489.5,
+    355.0
+   ],
+   "id": "9702_2015MJ_41_q10_fig10-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 10.2",
+   "page": 21,
+   "bbox": [
+    50.0,
+    90.0,
+    544.5,
+    316.5
+   ],
+   "id": "9702_2015MJ_41_q10b_fig10-2",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 20,
+       "bbox": [
+        30.0,
+        363.6,
+        570.0,
+        537.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 144.6,
+        "height_pt": 173.9
+       }
+      }
+     ],
+     "text": "Show that the potential at the inverting input of the op-amp is +1.0 V.\n[1]",
+     "marks": 1,
+     "path": "10(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "10(a)(i)",
+       "text": "",
+       "codes": [
+        "A1",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          97.9,
+          559.0,
+          118.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Show that the potential at the inverting input of the op-amp is +1.0 V.",
+       "text": "Show that the potential at the inverting input of the op-amp is +1.0 V."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 144.6
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 20,
+       "bbox": [
+        30.0,
+        544.3,
+        570.0,
+        745.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 6,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 201.2
+       }
+      }
+     ],
+     "text": "Explain why the potential difference across resistor R is + 5 V when VIN is greater than\n1.0 V and is zero when VIN is less than 1.0 V.\nVIN > 1.0 V:  .........................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\nVIN < 1.0 V:  .........................................................................................................................\n...........................................................................................................................................\n...........................................................................................................................................\n[4]",
+     "marks": 4,
+     "path": "10(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "10(a)(ii)",
+       "text": "+\n–\n> 1.0 V) V > V\nIN\noutput (of op-amp) is +5 V or positive\ndiode conducts giving +5 V across R or V\nis +5 V\nout\n(for V\n< 1.0 V) output of op-amp –5 V / negative so diode does not conduct,\nIN\ngiving V\n= 0 or 0 V across R\nout",
+       "codes": [
+        "B1",
+        "M1",
+        "A1",
+        "A1",
+        "[4]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          123.3,
+          559.0,
+          207.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Explain why the potential difference across resistor R is + 5 V when <i>V</i><sub>IN</sub> is greater than 1.0 V and is zero when <i>V</i><sub>IN</sub> is less than 1.0 V.",
+       "text": "Explain why the potential difference across resistor R is + 5 V when VIN is greater than 1.0 V and is zero when VIN is less than 1.0 V."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "VIN > 1.0 V:"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "VIN < 1.0 V:"
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 4
+      },
+      {
+       "type": "marks",
+       "value": 4
+      }
+     ]
+    }
+   ],
+   "path": "10(a)"
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 21,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      318.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 18.9,
+      "height_pt": 257.2
+     }
+    }
+   ],
+   "text": "The variation with time t of the input voltage VIN is shown in Fig. 10.2.\n6\n5\n4\nvoltage/V\n3\nVIN\n2\n+1V\n1\n0 0\ntime t",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 21,
+       "bbox": [
+        30.0,
+        325.0,
+        570.0,
+        346.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 21.0
+       }
+      }
+     ],
+     "text": "On the axes of Fig. 10.2, draw the variation with time t of the output potential VOUT.\n[2]",
+     "marks": 2,
+     "path": "10(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "10(b)(i)",
+       "text": "vertical sides in correct positions and correct phase",
+       "codes": [
+        "M1",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          211.8,
+          559.0,
+          245.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "On the axes of Fig. 10.2, draw the variation with time <i>t</i> of the output potential <i>V</i><sub>OUT</sub>.",
+       "text": "On the axes of Fig. 10.2, draw the variation with time t of the output potential VOUT."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 21,
+       "bbox": [
+        30.0,
+        346.0,
+        570.0,
+        417.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 71.5
+       }
+      }
+     ],
+     "text": "Suggest a use for this type of circuit.\n...........................................................................................................................................\n...................................................................................................................................... [1]",
+     "marks": 1,
+     "path": "10(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "10(b)(ii)",
+       "text": "",
+       "codes": [
+        "B1",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          249.8,
+          559.0,
+          270.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Suggest a use for this type of circuit.",
+       "text": "Suggest a use for this type of circuit."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "10(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The variation with time <i>t</i> of the input voltage <i>V</i><sub>IN</sub> is shown in Fig. 10.2.",
+     "text": "The variation with time t of the input voltage VIN is shown in Fig. 10.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2015MJ_41_q10b_fig10-2",
+     "caption": "Fig. 10.2"
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2015,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 1,
+ "paper_code": "9702/41",
+ "paper_type": "a_level_structured",
+ "total_marks": 8,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "An operational amplifier (op-amp) is used in the comparator circuit of Fig. 10.1.",
+   "text": "An operational amplifier (op-amp) is used in the comparator circuit of Fig. 10.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2015MJ_41_q10_fig10-1",
+   "caption": "Fig. 10.1"
+  }
+ ]
+}

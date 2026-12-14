@@ -1,0 +1,377 @@
+{
+ "id": "9702_2015MJ_23_q05",
+ "number": 5,
+ "segments": [
+  {
+   "page": 10,
+   "bbox": [
+    30.0,
+    61.3,
+    570.0,
+    91.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 4.0,
+    "height_pt": 30.2
+   }
+  }
+ ],
+ "text": "5\nA uniform resistance wire AB has length 50 cm and diameter 0.36 mm. The resistivity of the metal\nof the wire is 5.1 × 10–7Ω m.",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 5.1",
+   "page": 10,
+   "bbox": [
+    164.0,
+    286.5,
+    427.5,
+    445.0
+   ],
+   "id": "9702_2015MJ_23_q05b_fig5-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 10,
+     "bbox": [
+      30.0,
+      100.3,
+      570.0,
+      241.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 110.5,
+      "height_pt": 141.2
+     }
+    }
+   ],
+   "text": "Show that the resistance of the wire AB is 2.5 Ω.\n[2]",
+   "marks": 2,
+   "path": "5(a)",
+   "mark_scheme": [
+    {
+     "label": "5(a)",
+     "text": "−7\n−3 2\n= (5.1 × 10\n× 0.50) / π(0.18 × 10 ) = 2.5 (2.51) Ω",
+     "codes": [
+      "C1",
+      "M1",
+      "[2]"
+     ],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        555.8,
+        559.0,
+        602.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Show that the resistance of the wire AB is 2.5 Ω.",
+     "text": "Show that the resistance of the wire AB is 2.5 Ω."
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 110.5
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 10,
+     "bbox": [
+      30.0,
+      248.0,
+      570.0,
+      536.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 34.4,
+      "height_pt": 288.0
+     }
+    }
+   ],
+   "text": "The wire AB is connected in series with a power supply E and a resistor R as shown in\nFig. 5.1.\nE\nR\nM\nB\nA\n2.51\nC\nN\nD\nThe electromotive force (e.m.f.) of E is 6.0 V and its internal resistance is negligible.\nThe resistance of R is 2.5 Ω. A second uniform wire CD is connected across the terminals\nof E. The wire CD has length 100 cm, diameter 0.18 mm and is made of the same metal as\nwire AB.\nCalculate",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        30.0,
+        544.5,
+        570.0,
+        766.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "current =  …… A [4]",
+        "working_gap_pt": 191.9,
+        "height_pt": 221.5
+       }
+      }
+     ],
+     "text": "the current supplied by E,\ncurrent =  ...................................................... A [4]",
+     "marks": 4,
+     "path": "5(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(i)",
+       "text": "−1\ncircuit resistance = [1 / 5.0 + 1 / 20]\n= 4.0 (Ω)\ncurrent = V / R\n= 6.0 / 4.0\n= 1.5 A",
+       "codes": [
+        "C1",
+        "C1",
+        "C1",
+        "A1",
+        "[4]"
+       ],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          620.8,
+          559.0,
+          718.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the current supplied by E,",
+       "text": "the current supplied by E,"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "current =",
+       "unit": "A"
+      },
+      {
+       "type": "marks",
+       "value": 4
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        30.0,
+        61.3,
+        570.0,
+        189.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "power =  …… W [2]",
+        "working_gap_pt": 98.5,
+        "height_pt": 128.2
+       }
+      }
+     ],
+     "text": "the power transformed in wire AB,\npower =  ..................................................... W [2]",
+     "marks": 2,
+     "path": "5(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(ii)",
+       "text": "2\n2\nor power = V / R\n2\n2\n= (1.2) × 2.5 = 3.6 W\n= (3.0) / 2.5 = 3.6 W",
+       "codes": [
+        "C1",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          723.7,
+          559.0,
+          770.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the power transformed in wire AB,",
+       "text": "the power transformed in wire AB,"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "power =",
+       "unit": "W"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        30.0,
+        196.0,
+        570.0,
+        337.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "p.d. =  …… V [2]",
+        "working_gap_pt": 98.5,
+        "height_pt": 141.0
+       }
+      }
+     ],
+     "text": "the potential difference (p.d.) between the midpoint M of wire AB and the midpoint N of\nwire CD.\np.d. =  ...................................................... V [2]",
+     "marks": 2,
+     "path": "5(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(iii)",
+       "text": "potential drop C to N = 3.0 V\np.d. MN = 1.5 V",
+       "codes": [
+        "M1",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          85.2,
+          559.0,
+          144.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the potential difference (p.d.) between the midpoint M of wire AB and the midpoint N of wire CD.",
+       "text": "the potential difference (p.d.) between the midpoint M of wire AB and the midpoint N of wire CD."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "p.d. =",
+       "unit": "V"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "5(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The wire AB is connected in series with a power supply E and a resistor R as shown in Fig. 5.1.",
+     "text": "The wire AB is connected in series with a power supply E and a resistor R as shown in Fig. 5.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2015MJ_23_q05b_fig5-1",
+     "caption": "Fig. 5.1"
+    },
+    {
+     "type": "text",
+     "html": "The electromotive force (e.m.f.) of E is 6.0 V and its internal resistance is negligible. The resistance of R is 2.5 Ω. A second uniform wire CD is connected across the terminals of E. The wire CD has length 100 cm, diameter 0.18 mm and is made of the same metal as wire AB.",
+     "text": "The electromotive force (e.m.f.) of E is 6.0 V and its internal resistance is negligible. The resistance of R is 2.5 Ω. A second uniform wire CD is connected across the terminals of E. The wire CD has length 100 cm, diameter 0.18 mm and is made of the same metal as wire AB."
+    },
+    {
+     "type": "text",
+     "html": "Calculate",
+     "text": "Calculate"
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2015,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 3,
+ "paper_code": "9702/23",
+ "paper_type": "as_structured",
+ "total_marks": 10,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A uniform resistance wire AB has length 50 cm and diameter 0.36 mm. The resistivity of the metal of the wire is 5.1 × 10<sup>–7</sup> Ω m.",
+   "text": "A uniform resistance wire AB has length 50 cm and diameter 0.36 mm. The resistivity of the metal of the wire is 5.1 × 10–7 Ω m."
+  }
+ ]
+}

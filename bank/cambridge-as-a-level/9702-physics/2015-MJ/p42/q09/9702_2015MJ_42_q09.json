@@ -1,0 +1,316 @@
+{
+ "id": "9702_2015MJ_42_q09",
+ "number": 9,
+ "segments": [],
+ "text": "",
+ "marks": 8,
+ "figures": [
+  {
+   "caption": "Fig. 9.1",
+   "page": 18,
+   "bbox": [
+    181.5,
+    171.5,
+    422.5,
+    368.0
+   ],
+   "id": "9702_2015MJ_42_q09a_fig9-1",
+   "part": "(a)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 9.2",
+   "page": 19,
+   "bbox": [
+    143.5,
+    159.5,
+    451.5,
+    319.0
+   ],
+   "id": "9702_2015MJ_42_q09b_fig9-2",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 18,
+     "bbox": [
+      30.0,
+      126.3,
+      570.0,
+      603.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "potential difference =  …… mV [3]",
+      "working_gap_pt": 143.6,
+      "height_pt": 476.7
+     }
+    }
+   ],
+   "text": "9\n(a) The strain in a beam is to be monitored using a strain gauge.\nThe strain gauge is included in the potential divider circuit shown in Fig. 9.1.\n+2000mV\n120.01\n50001\nA\nB\nstrain\n50001\ngauge\nThe strain gauge has a resistance of 120.0 Ω when it is not strained. The resistance increases\nto 121.5 Ω when the strain is ε.\nCalculate the potential difference between points A and B on Fig. 9.1 when the strain in the\ngauge is ε.\npotential difference =  ................................................... mV [3]",
+   "marks": 3,
+   "path": "9(a)",
+   "mark_scheme": [
+    {
+     "label": "9(a)",
+     "text": "= 2000 × 121.5 / (121.5 +120.0)\nA\n= 1006.2 mV",
+     "codes": [
+      "C1",
+      "M1",
+      "A1",
+      "[3]"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        36.0,
+        97.1,
+        559.0,
+        155.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> The strain in a beam is to be monitored using a strain gauge.",
+     "text": "The strain in a beam is to be monitored using a strain gauge."
+    },
+    {
+     "type": "text",
+     "html": "The strain gauge is included in the potential divider circuit shown in Fig. 9.1.",
+     "text": "The strain gauge is included in the potential divider circuit shown in Fig. 9.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2015MJ_42_q09a_fig9-1",
+     "caption": "Fig. 9.1"
+    },
+    {
+     "type": "text",
+     "html": "The strain gauge has a resistance of 120.0 Ω when it is not strained. The resistance increases to 121.5 Ω when the strain is ε.",
+     "text": "The strain gauge has a resistance of 120.0 Ω when it is not strained. The resistance increases to 121.5 Ω when the strain is ε."
+    },
+    {
+     "type": "text",
+     "html": "Calculate the potential difference between points A and B on Fig. 9.1 when the strain in the gauge is ε.",
+     "text": "Calculate the potential difference between points A and B on Fig. 9.1 when the strain in the gauge is ε."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "potential difference =",
+     "unit": "mV"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 19,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      348.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 60.5,
+      "height_pt": 287.2
+     }
+    }
+   ],
+   "text": "An inverting amplifier, incorporating an operational amplifier (op-amp), uses a high-resistance\nvoltmeter to display the output. A partially completed circuit for the amplifier is shown in\nFig. 9.2.\n+9V\n–\n+\nVIN\nV\n–9V\nThe voltmeter is to indicate a full-scale deflection of +6.0 V for an input potential VIN of 0.15 V.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 19,
+       "bbox": [
+        30.0,
+        353.8,
+        570.0,
+        425.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 71.2
+       }
+      }
+     ],
+     "text": "On Fig. 9.2,\n1.\ncomplete the circuit for the inverting amplifier,\n[2]\n2.\nmark, with the letter P, the positive terminal of the voltmeter.\n[1]",
+     "marks": 3,
+     "path": "9(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "9(b)(i)",
+       "text": "–\n+\nand V and V connected to earth\nIN\n–\nresistor between V and V\nOUT\n2. P / + sign shown on earth side of voltmeter",
+       "codes": [
+        "B1",
+        "B1",
+        "[2]",
+        "B1",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          173.0,
+          559.0,
+          231.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "On Fig. 9.2,",
+       "text": "On Fig. 9.2,"
+      },
+      {
+       "type": "text",
+       "html": "<b> 1.</b> complete the circuit for the inverting amplifier,",
+       "text": "1. complete the circuit for the inverting amplifier,"
+      },
+      {
+       "type": "text",
+       "html": "<b> 2.</b> mark, with the letter P, the positive terminal of the voltmeter.",
+       "text": "2. mark, with the letter P, the positive terminal of the voltmeter."
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 19,
+       "bbox": [
+        30.0,
+        431.8,
+        570.0,
+        464.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 32.2
+       }
+      }
+     ],
+     "text": "Suggest appropriate values for the resistors you have shown in Fig. 9.2.\nLabel the resistors in Fig. 9.2 with these values.\n[2]",
+     "marks": 2,
+     "path": "9(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "9(b)(ii)",
+       "text": "F\nIN\nR between 100 Ω and 10 kΩ\nIN\n(any values must link to the correct resistors on the diagram)",
+       "codes": [
+        "M1",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          236.3,
+          559.0,
+          283.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Suggest appropriate values for the resistors you have shown in Fig. 9.2. Label the resistors in Fig. 9.2 with these values.",
+       "text": "Suggest appropriate values for the resistors you have shown in Fig. 9.2. Label the resistors in Fig. 9.2 with these values."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "9(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "An inverting amplifier, incorporating an operational amplifier (op-amp), uses a high-resistance voltmeter to display the output. A partially completed circuit for the amplifier is shown in Fig. 9.2.",
+     "text": "An inverting amplifier, incorporating an operational amplifier (op-amp), uses a high-resistance voltmeter to display the output. A partially completed circuit for the amplifier is shown in Fig. 9.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2015MJ_42_q09b_fig9-2",
+     "caption": "Fig. 9.2"
+    },
+    {
+     "type": "text",
+     "html": "The voltmeter is to indicate a full-scale deflection of +6.0 V for an input potential <i>V</i><sub>IN</sub> of 0.15 V.",
+     "text": "The voltmeter is to indicate a full-scale deflection of +6.0 V for an input potential VIN of 0.15 V."
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2015,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "total_marks": 8,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}
