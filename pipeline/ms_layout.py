@@ -3023,6 +3023,8 @@ def _cell_layout(u, h, e1, e2, L, M, has_marks, outer, rr, cov=(), force=None, g
         v['lines'].append(_rect(M - 0.3, 0, M + 0.3, wide_y if wide_y else v['h']))
     if guide:
         v['lines'].append(_rect(WR - 0.3, 0, WR + 0.3, wide_y if wide_y else v['h']))
+    if MP.ALEVEL and not wide_y:      # 9702 (Dhruv r68, 2026 MJ 44 1(c)): an empty band under the cells (a dropped tick table's
+        MP._trim_bottom(v)            # sub-rows, printed blank lines) closes up, as in the re-wrap (503)
     return v
 
 
@@ -3218,9 +3220,11 @@ def _chem_redraw(u, store):
     pipeline/chem_structs.json is replaced by OUR drawing (chem_draw: MS font 11 pt, clean bonds, printed colours); the row
     takes the drawing's own size. Pictures without a spec stay as printed."""
     global _CHEM_SPECS
-    if _CHEM_SPECS is None:
-        fp = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'chem_structs.json')
+    fn_ = 'alevel_ms_draws.json' if MP.ALEVEL else 'chem_structs.json'   # 9702: scans drawn on the question figure (alevel_draw)
+    if _CHEM_SPECS is None or _CHEM_SPECS.get('__file') != fn_:
+        fp = os.path.join(os.path.dirname(os.path.abspath(__file__)), fn_)
         _CHEM_SPECS = json.load(open(fp)) if os.path.exists(fp) else {}
+        _CHEM_SPECS['__file'] = fn_
     ims = u.get('images') or []
     parts = os.path.normpath(store).split(os.sep)
     key0 = f'{parts[-2]}/{parts[-1]}:'
@@ -3314,13 +3318,21 @@ def _chem_redraw(u, store):
     bands = []
     for im in sorted([i for i in u['images'] if key0 + i.get('file', '') in _CHEM_SPECS], key=lambda i: -i['x']):
         sp = _CHEM_SPECS[key0 + im['file']]
-        svg, w, h = chem_draw.draw(sp)
+        if 'onfig' in sp:
+            import alevel_draw
+            svg, w, h = alevel_draw.draw(sp, store)
+            above_ = [t['y'] + 3 for t in u['text'] if t['y'] - 0.75 * t.get('s', 11) < im['y'] + 8
+                      and t['x'] < im['x'] + w and t['x'] + t.get('w', 0) > im['x'] and t['y'] < im['y'] + im['h']]
+            if above_ and max(above_) + 4 > im['y']:   # the scan's blank top sat under the answer text: the drawing starts below it
+                im['y'] = round(max(above_) + 4, 2)
+        else:
+            svg, w, h = chem_draw.draw(sp)
         w, h = w / k, h / k
         xlim = cell_right(im['x']) - 2
         if im['x'] + w > xlim and xlim - im['x'] > 20:            # wider than its cell (4-column MS): scaled to fit
             f_ = (xlim - im['x']) / w
             w, h = w * f_, h * f_
-        name = 'chemfml_' + os.path.splitext(im['file'])[0] + '.svg'
+        name = ('msdraw_' if MP.ALEVEL else 'chemfml_') + os.path.splitext(im['file'])[0] + '.svg'
         os.makedirs(os.path.join(store, 'figures'), exist_ok=True)
         open(os.path.join(store, 'figures', name), 'w').write(svg)
         ox1, oy0, oy1 = im['x'] + im['w'], im['y'], im['y'] + im['h']
@@ -3379,6 +3391,8 @@ def build(q, store):
         return None
     if MP.CHEM:                                       # chemistry: displayed formulae REDRAWN from their checked specs (CHEM_PLAN 14)
         uniq = [(r, _chem_redraw(_chem_total(_chem_nuclide(copy.deepcopy(u))), store)) for r, u in uniq]
+    elif MP.ALEVEL:                                   # 9702: a scanned answer picture drawn on the question figure (Dhruv r68, 508)
+        uniq = [(r, _chem_redraw(copy.deepcopy(u), store)) for r, u in uniq]
     uniq.sort(key=lambda ru: (ru[1]['src']['page'], ru[1]['src']['box'][1]))   # the mark scheme's own order (2017 ON 41 q8: 8 Hydroelectric (a)(b)(c), 8 Tidal flow (a)(b)(c) ...)
     if MP.EQUAL_FLEX:                                 # maths: its own cell layout (pipeline/ms_maths.py, MS_TABLE_RULES 24)
         import ms_maths

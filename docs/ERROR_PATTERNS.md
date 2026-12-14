@@ -2037,3 +2037,12 @@ Round 67 (Dhruv, 2026-12-13, A2 round: 8 ok, 7 wrong; calibration 4/5) - fixed a
      = maths letters, upright words and units in \text{} with '\ ' at the edges, text = alevel_tex.plain_of; empty option
      text filled from the options block (run.py). editable._alev_html_to_tex, ALEV only (0607 untouched). A fraction
      holding glyphs with no Unicode (2009 ON 22 q1, 42 q5: control characters) stays flat text (KaTeX cannot show it).
+Round 68 (Dhruv, 2026-12-14, recheck of round 67: 6 ok, 2 wrong) - fixed:
+508. (r68, 2022 FM 42 4(b)(iii)) a scanned MS answer picture still looked bad after the clean-up (505): it is DRAWN AGAIN on
+     the question's own vector figure (Dhruv: 'you know the question image, draw the answer on it'). pipeline/alevel_draw.py
+     + pipeline/alevel_ms_draws.json (spec read from the scan by eye and checked by physics: arrow from X 16 deg below the
+     horizontal, grey dashed construction lines), placed by ms_layout._chem_redraw (the chemistry redraw code, 9702 file
+     names msdraw_*); the drawing starts below the answer text. Other scanned 9702 MS pictures stay cleaned scans unless
+     Dhruv flags them (each redraw needs a spec read by eye).
+509. (r68, 2026 MJ 44 1(c)) empty band under a cell-layout row (the dropped tick table's sub-rows, 504): 9702 cell layouts
+     close an empty bottom band too (_trim_bottom, as the re-wrap 503). Blast: 7 more rows 9-24 pt shorter, all match print.

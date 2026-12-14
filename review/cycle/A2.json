@@ -228,6 +228,22 @@
    "fix": "editable._alev_html_to_tex, run.py option text",
    "found_by": "claude",
    "at": "2026-12-13T17:06:09+00:00"
+  },
+  {
+   "pattern": "508",
+   "kind": "new",
+   "what": "scanned MS answer picture",
+   "fix": "alevel_draw on question figure",
+   "found_by": "claude",
+   "at": "2026-12-14T07:51:37+00:00"
+  },
+  {
+   "pattern": "509",
+   "kind": "repeat",
+   "what": "empty band under cell-layout row",
+   "fix": "_trim_bottom in _cell_layout",
+   "found_by": "claude",
+   "at": "2026-12-14T07:51:37+00:00"
   }
  ],
  "tokens": [],
@@ -367,6 +383,14 @@
   {
    "at": "2026-12-13T17:06:09+00:00",
    "task": "phase A2 review"
+  },
+  {
+   "at": "2026-12-14T07:51:37+00:00",
+   "task": "error A2 --pattern"
+  },
+  {
+   "at": "2026-12-14T07:51:37+00:00",
+   "task": "error A2 --pattern"
   }
  ]
 }
