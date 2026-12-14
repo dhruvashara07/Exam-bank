@@ -229,6 +229,41 @@ def strip_examiner_column(path, chem=False):
     return n
 
 
+def strip_examiner_boxes(path):
+    """9702 (Dhruv r69, 2018 FM 33): mark boxes (28 pt squares, drawn as rectangles or as four lines) and the total
+    circle printed in the right margin at x 533-561 with no examiner rule (the only 9702 paper found printing them).
+    Page furniture: removed (line art only). Returns the number of pages changed."""
+    import pymupdf as fitz
+    doc = fitz.open(path)
+    n = 0
+    for page in doc:
+        hits = []
+        for d in page.get_drawings():
+            r = d['rect']
+            if r.x0 < 500 or r.x1 > 575:
+                continue
+            kinds = {it[0] for it in d['items']}
+            sq = 24 < r.width < 32 and 24 < r.height < 32 and r.x0 > 525
+            circ = 'c' in kinds and 25 < r.width < 50 and 25 < r.height < 50
+            side = kinds <= {'l'} and r.x0 > 525 and ((r.height < 1 and 24 < r.width < 32) or (r.width < 1 and 24 < r.height < 32))
+            if sq or circ or side:
+                hits.append((r, sq or circ))
+        hz = [r for r, k in hits if r.height < 1]
+        vx = sorted({round(r.x0) for r, k in hits if r.width < 1})
+        boxes = len(hz) >= 2 and any(26 <= b - a <= 31 for a in vx for b in vx)   # line-drawn squares, not one long rule
+        if page.number == 0 or not (any(k for r, k in hits) or boxes):
+            continue
+        u = fitz.Rect(min(r.x0 for r, k in hits), min(r.y0 for r, k in hits),   # one strip over every box of the page (a
+                      max(r.x1 for r, k in hits), max(r.y1 for r, k in hits))   # line's box is empty: never a Rect union)
+        page.add_redact_annot(fitz.Rect(u.x0 - 1, u.y0 - 1, u.x1 + 1, u.y1 + 1), fill=False)
+        page.apply_redactions(images=fitz.PDF_REDACT_IMAGE_NONE, graphics=fitz.PDF_REDACT_LINE_ART_REMOVE_IF_TOUCHED,
+                              text=fitz.PDF_REDACT_TEXT_NONE)   # (one path holds every box of the page: touched, not covered)
+        n += 1
+    if n:
+        doc.save(path, incremental=True, encryption=fitz.PDF_ENCRYPT_KEEP)
+    return n
+
+
 def unrotate(path):
     """Pages stored with /Rotate (many mark schemes before 2020 are landscape this way): bake the
     rotation into the content so text runs left-to-right in page coordinates. Looks identical."""
@@ -398,6 +433,8 @@ def clean(src, dst):
         strip_corner_marks(dst)
         strip_examiner_rule_drawn(dst)
         strip_examiner_column(dst, chem='/0620/' in src.replace('\\', '/'))
+        if '/9702/' in src.replace('\\', '/'):
+            strip_examiner_boxes(dst)
         drop_answer_booklet(dst)
     if '/ms_' in src.replace('\\', '/'):
         strip_tier_column(dst)

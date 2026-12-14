@@ -2070,3 +2070,9 @@ No scanned answer pictures in any A3 mark scheme (only cover logos and the 2020 
      two spans 0.5 pt apart; the editable fraction (507) puts a space between them. 1 question. (alevel_tex now joins a word
      across spans of one line - no bank change in the blast.)
 Round 69 (A3 round, 11 items: 6 fixes 510-512, 5 calibration) published 2026-12-14 on the shared-account review page.
+Round 69 (Dhruv, 2026-12-14, A3: 7 ok, 4 'wrong'): (C1)/(A1) brackets in the Marks column (2019 ON 22 4(b)(iii), 2020 ON 23
+3(e)) - asked: KEEP brackets (Cambridge's alternative-method marks). 2020 MJ 21 5(c)(i) - a question ('line or image?'), answered.
+516. (r69, 2018 FM 33 q2) mark boxes (28 pt squares, rectangles or four lines) and the total circle in the right margin at x
+     533-561 with no examiner rule: kept in the question pictures. clean.strip_examiner_boxes (9702 qp): one strip over the
+     page's boxes, line art TOUCHED (each page's boxes are one path; a line's empty box never joins a Rect union). Blast over
+     every 9702 qp: only 2018 FM 33 changes, nothing left of x 525 removed.
