@@ -628,6 +628,7 @@ def check(u, v):
 
 MIN_LABEL, MIN_MARKS, PAD = 40.0, 40.0, 12.0
 CHEM_RULED = False          # set by ms_layout.build: a chemistry portrait MS printed as a ruled table (2017 FM 32/42) is re-laid out
+ALEV16_KIND = None          # (9702 r70, 527) set by ms_layout.build: the printed table kind of a 2010-2016 portrait MS
 FORCE_WRAP = False          # set by ms_layout.build: a portrait ruled table (2014 maths) is re-laid out like the landscape era
 ALEVEL = False              # set by ms_layout.build for 9702
 EQUAL_FLEX = False          # set by ms_layout.build for maths: the two text columns get equal widths

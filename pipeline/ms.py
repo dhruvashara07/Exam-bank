@@ -855,6 +855,11 @@ def structured_rows_columns(doc):
                 if nq:                                           # the question (no number in the number column)
                     toks.append((y0, 'q', int(nq[0][4])))
                     continue
+            if ALEV_ and re.fullmatch(r'\([a-hj-p]\)', w) and cur[0] and any(abs(v[1] - y0) < 3 and v[4] == 'Limitations'
+                                                                          and 0 < v[0] - x0 < 70 for v in words) \
+                    and not (OLD_L[0] <= x0 <= OLD_L[1]):
+                toks.append((y0, 'l', w[1]))                     # (r70, 2016 MJ 32) '(g) | (i) Limitations' right of the
+                continue                                         # letter column: still the part letter
             if ALEV_ and w == '(i)' and any(abs(v[1] - y0) < 3 and 0 < v[0] - x1 < 12 and v[4] == 'Limitations' for v in words):
                 continue      # (9702 A4, 518) '(g) | (i) Limitations | (ii) Improvements': the table's head, not a label (row 2(g))
             m = re.fullmatch(r'(\d{1,2})\(([a-p])\)[–-]\(([a-p])\)', w)         # '4(a)–(g)'

@@ -1307,7 +1307,8 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
         if MP.CHEM and re.fullmatch(r'\d{1,2}', t['t']) and int(q['id'].split('_')[1][:4]) < 2005 and sum(
                 1 for o in u['text'] if o is not t and abs(o['y'] - t['y']) < 2.5 and o['x'] < t['x'] and re.fullmatch(r'\d+(?:\.\d+)?', o['t'])) >= 4:
             return False                          # (C8) the last values of a row of numbers ('Time/Min 0 0.5 1 ... 4 4.5 5', 2004 MJ 06 q4)
-        if MP.CHEM and t['t'] == '+' and not any(o is not t and abs(o['y'] - t['y']) < 3 and CODE.match(o['t']) for o in u['text']):
+        if (MP.CHEM or (MP.ALEVEL and 2010 <= int(q['id'].split('_')[1][:4]) <= 2016)) and t['t'] == '+' and not any(
+                o is not t and abs(o['y'] - t['y']) < 3 and CODE.match(o['t']) for o in u['text']):   # (9702 r70: 'y = mx + c')
             return False                          # chemistry: 'Na+ + e -> Na': the '+' between terms (C5 r60)
         if pre09 and JOINED.match(t['t']) and t['x'] > 0.5 * u['w']:
             return True
@@ -1547,6 +1548,10 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                 if MP.CHEM and re.fullmatch(r'\d{1,2}', t['t']) and any(o is not t and o.get('s', 11) < 9 and re.fullmatch(r'st|nd|rd|th', o['t'])
                                                                     and -1 <= o['x'] - (t['x'] + t['w']) <= 2 for o in lw):
                     break                             # chemistry: '3rd box down ticked' - an ordinal, not the label 3 (C6)
+                if MP.ALEVEL and out_ == [] and cand(t) and re.fullmatch(r'\([a-hj-p]\)', t['t']) and any(
+                        o['t'] == 'Limitations' and abs(o['y'] - t['y']) < 2.5 and 0 < o['x'] - t['x'] < 70 for o in lw):
+                    out_.append(t)                    # (r70, 2016 MJ 32) '(g) | (i) Limitations': the letter heads the table row
+                    continue
                 if cand(t) and (t.get('b') or t['x'] + t['w'] <= indent_ + 1 or (out_ == [] and t['x'] < indent_ - 8 and COMBO_RE.match(t['t']))
                                 or (pre05_ and out_ and re.fullmatch(r'\((?:i|ii|iii|iv|v|vi|vii)\)', t['t']) and re.fullmatch(r'\([a-h]\)', out_[-1]['t'])
                                     and t['x'] - (out_[-1]['x'] + out_[-1]['w']) < 40)):
@@ -1646,14 +1651,19 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                 lone_ = len(a_['lines']) == 1 and not a_.get('forced') and not a_['labs']   # the unit starts with them
                 if (len(a_['lines']) < 2 and not lone_) or not b_['lines']:
                     continue
-                th_ = a_['lines'][-1]; fl_ = b_['lines'][0]
-                xs_ = [t['x'] for t in fl_ if not in_marks(t, u)]
-                if xs_ and all(len(t['t'].strip()) <= 3 and not in_marks(t, u) for t in th_) and \
-                        0 < size_(fl_) - size_(th_) < 9.5 and min(t['x'] for t in th_) >= min(xs_) - 2:
-                    b_['lines'][0] = fl_ + th_
-                    a_['lines'].pop()
-                    if not a_['lines']:
-                        orphan_.append(i_ - 1)
+                for rep_ in range(3 if alev16_ else 1):   # (r70) '3' and '1' of '3/2 kT = 1/2 m<c2>' a hair apart: two lines
+                    if not a_['lines'] or (len(a_['lines']) < 2 and not lone_ and rep_ == 0):
+                        break
+                    th_ = a_['lines'][-1]; fl_ = b_['lines'][0]
+                    xs_ = [t['x'] for t in fl_ if not in_marks(t, u)]
+                    if xs_ and all(len(t['t'].strip()) <= 3 and not in_marks(t, u) for t in th_) and \
+                            0 < size_(fl_) - size_(th_) < 9.5 and min(t['x'] for t in th_) >= min(xs_) - 2:
+                        b_['lines'][0] = fl_ + th_
+                        a_['lines'].pop()
+                        if not a_['lines']:
+                            orphan_.append(i_ - 1)
+                    else:
+                        break
             segs = [sg_ for k_, sg_ in enumerate(segs) if k_ not in orphan_]
             for sg_ in segs:                             # a stray '_' left at the end of a question (2012 ON 21 q12)
                 sg_['lines'] = [lw_ for lw_ in sg_['lines'] if not all(re.fullmatch(r'_+', t['t'].strip()) for t in lw_ if t['t'].strip())] or sg_['lines']
@@ -1744,7 +1754,8 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
             ruled_ = False
             tk_ = 1.0                                 # chemistry: a ruled table in this segment is never wrapped - scaled to fit (r60,
             alev_rt_ = False                          # (9702 A4, 517) 2010-2016 portrait MS: the limitations / improvements table
-            if MP.ALEVEL and 2010 <= int(q['id'].split('_')[1][:4]) <= 2016:     # (ruled, 3+ columns) was re-wrapped word by
+            wc_box_ = None                            # (r70) the whole-cell table's printed box (x0, x1, y0, y1)
+            if MP.ALEVEL and 2010 <= int(q['id'].split('_')[1][:4]) <= 2016 and MP.ALEV16_KIND not in ('P', 'P2', 'Q'):   # (ruled, 3+ columns) was re-wrapped word by
                 sy0_ = min(t['y'] for lw_ in sg['lines'] for t in lw_) - 12; sy1_ = max(t['y'] for lw_ in sg['lines'] for t in lw_) + 6
                 vb_ = [MP._bbox(l['d']) for l in u['lines']]           # word into our narrower column: cells out of their rows
                 vb_ = [b_ for b_ in vb_ if b_ and b_[2] - b_[0] < 1.6 and b_[3] - b_[1] > 8 and b_[1] < sy1_ and b_[3] > sy0_
@@ -1795,6 +1806,11 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                             tw_ = max(alev_ref_[1] - alev_ref_[0], max([t['x'] + t['w'] for lw_ in sg['lines'] for t in lw_
                                                                         if not in_marks(t, u)] + [0]) - mr_)
                         tk_ = min(1.0, round((M - L - 3) / tw_, 3)) if tw_ > 0 else 1.0
+                        if MP.ALEV16_KIND == 'T' and ab_:     # (r70, 527) Dhruv: the limitations table IS the cell - its outer
+                            rb_ = max([b_[2] for b_ in ab_] + [t['x'] + t['w'] + 3 for lw_ in sg['lines'] for t in lw_
+                                                               if not in_marks(t, u)])   # edges on our cell edges; scaled to fit
+                            tk_ = round((M - L) / max(rb_ - mr_, 1), 3)
+                            wc_box_ = (mr_, rb_, min(b_[1] for b_ in ab_), max(b_[3] for b_ in ab_))
                         seg_sh = first_sh = round(5 - tk_ * (ax0 - mr_), 2)
                         alev_rt_ = 'fit'
                     if tw_ > A - 6 and alev_rt_ != 'fit':
@@ -1863,7 +1879,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                             #                                                                    code letter 'M' / item number)
                             return False
                         rmax_ = max(t['x'] + t['w'] for lw_ in sg['lines'] for t in lw_ if not in_marks(t, u))
-                        return ba_[-1]['x'] + ba_[-1]['w'] > rmax_ - 15
+                        return ba_[-1]['x'] + ba_[-1]['w'] > rmax_ - (40 if alev16_ else 15)   # (r70: 9702 lists are ragged)
                     for k3_, (t, x, dyr_) in enumerate(nat_):
                         n = dict(t); x = x + dx
                         if start is None:
@@ -1907,6 +1923,10 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                         free_ = max(lw2_, key=lambda t: t.get('s', 11))['y'] - max(lw, key=lambda t: t.get('s', 11))['y']
                     extra += max(0.0, 12.5 * (len(codes_) - 1) - free_)
                     marks_l = []
+                if alev16_ and q['id'].split('_')[2][0] == '5':   # (r70, 528) a planning list item starts with its code ('P', 'M',
+                    f_ = sorted([t for t in lw if id(t) in newpos_], key=lambda t: t['x'])   # a tick, '7'): its mark goes
+                    if f_ and re.fullmatch(r'[A-Z]|\u2713|\d{1,2}', f_[0]['t']):          # beside its FIRST line (our way),
+                        sg['_iy'] = newpos_[id(f_[0])]['y']                                # not the last printed one
                 if marks_l:
                     a_ = min(t['x'] for t in marks_l); c_ = max(t['x'] + t['w'] for t in marks_l)
                     pos = {id(t): t['x'] - a_ for t in marks_l}
@@ -1934,7 +1954,11 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                         n['x'] = round(W - 6 - (c_ - a_) + pos[id(t)], 2); n['y'] = round(max(lw, key=lambda t: t.get('s', 11))['y'] - top + ysh(ly), 2)
                         if MP.CHEM or alev16_:
                             n['y'] = round(y, 2)              # (C5 round 60) beside the line where its text ends, after any wrap
+                        if alev16_ and q['id'].split('_')[2][0] == '5' and sg.get('_iy') is not None and MP.ALEV16_KIND is None:
+                            n['y'] = round(sg['_iy'], 2)     # (r70, 528) beside the first line of its item
                         v['text'].append(n)                   # mark codes in bold, like the later years
+                    if alev16_:
+                        sg['_iy'] = None                      # the next line starts a new item
             # drawings and pictures (underlines, braces, fraction bars, symbols) go with the segment they are printed in
             si = segs.index(sg)
             lo_ = -1e9 if si == 0 else sg['y0'] - 12
@@ -1963,6 +1987,13 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                         continue
                 elif not mine(bb[1], bb[3]):
                     continue
+                if wc_box_ and ((bb[2] - bb[0] < 1.6 and (abs(bb[0] - wc_box_[0]) < 1.5 or abs(bb[2] - wc_box_[1]) < 1.5)) or (
+                        bb[3] - bb[1] < 1.6 and (abs(bb[1] - wc_box_[2]) < 1.5 or abs(bb[3] - wc_box_[3]) < 1.5))):
+                    continue                          # (r70) its outer border: our cell's edges instead
+                if wc_box_ and bb[3] - bb[1] < 1.6 and mine(bb[1], bb[3]) and wc_box_[2] - 1 <= bb[1] <= wc_box_[3] + 1:
+                    v['lines'].append({**l, 'd': _map_path(l['d'], lambda x: L if x <= wc_box_[0] + 1.5 else M if x >= wc_box_[1] - 1.5
+                                                           else L + tk_ * (x - wc_box_[0]), lambda y: y - top + ysh(y))})
+                    continue                          # a row rule runs from our Q | Answer rule to our Answer | Marks rule
                 if ruled_ and ruled_[0] - 1 <= bb[1] and bb[3] <= ruled_[1] + 1 and mine(bb[1], bb[3]):
                     v['lines'].append({**l, 'd': _map_path(l['d'], lambda x, sh_=seg_sh: L + 5 + tk_ * (x - ax0) - sh_,
                                                            lambda y: y - top + ysh(y))})
@@ -2018,6 +2049,23 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
             cw = sum(CW_.get(c, 6.12) for c in label) if pre09 else sum(3.7 if c in '()' else 2.4 if c == 'i' else 5.5 if c in 'vx' else 6.1 for c in label)
             # (2013-2016 keep the old estimate until their layout is rebuilt: ERROR_PATTERNS 39)
             tb_ = [b_ for l in v['lines'] if (b_ := MP._bbox(l['d']))] if ruled_ else []
+            if wc_box_:                               # (r70) the table's top on our row's top, its bottom on our row's bottom
+                d_ = round(-(wc_box_[2] - top + ysh(wc_box_[2])), 2)
+                v['text'] = [dict(t, y=round(t['y'] + d_, 2)) for t in v['text']]
+                v['lines'] = [dict(l, d=_map_path(l['d'], lambda x: x, lambda y, d_=d_: y + d_)) for l in v['lines']]
+                for k_ in ('figs', 'images', 'glyphs'):
+                    if v.get(k_):
+                        v[k_] = [dict(f, y=round(f['y'] + d_, 2)) for f in v[k_]]
+                v['_wc_h'] = round(wc_box_[3] - top + ysh(wc_box_[3]) + d_, 2)
+                hd_ = [t for t in v['text'] if re.fullmatch(r'[\(\[]\d\]?', t['t']) or re.fullmatch(r'\d', t['t'])]
+                mx_ = [int(re.sub(r'\D', '', t['t'])) for t in v['text'] if re.fullmatch(r'[\(\[]\d', t['t'])
+                       and t['y'] < 16 and any(o['t'] in ('max.)', 'max)', 'max.]', 'max]') or o['t'].startswith('max') for o in v['text']
+                                                 if abs(o['y'] - t['y']) < 2 and 0 < o['x'] - t['x'] < 25)]
+                mx_ += [int(t['t'][1]) for t in v['text'] if re.fullmatch(r'\[\d\]', t['t']) and t['y'] < 16]
+                if mx_:                               # '(i) Limitations (4 max.)' + '(ii) Improvements (4 max.)' -> 8 in Marks
+                    n_ = str(sum(mx_))
+                    v['text'].append(dict(tpl, t=n_, b=0, s=11.0, w=round(6.1 * len(n_), 2), x=round(W - 10 - 6.1 * len(n_), 2), y=14.0))
+                tb_ = []
             if tb_ and min(b_[1] for b_ in tb_) < 4:     # (C7 r62, 2008 MJ 32 2(a)) a table at the top of its cell: a margin
                 d_ = round(5 - min(b_[1] for b_ in tb_), 2)
                 v['text'] = [dict(t, y=round(t['y'] + d_, 2)) for t in v['text']]
@@ -2026,12 +2074,25 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                     if v.get(k_):
                         v[k_] = [dict(f, y=round(f['y'] + d_, 2)) for f in v[k_]]
                 tb_ = [b_ for l in v['lines'] if (b_ := MP._bbox(l['d']))]
+            if alev16_ and not wc_box_ and v['text']:   # (r70, 530) a numerator / superscript on the row's top line: a margin
+                tp_ = min(t['y'] - 0.8 * t.get('s', 11) for t in v['text'])
+                if tp_ < 3:
+                    d_ = round(3 - tp_, 2)
+                    v['text'] = [dict(t, y=round(t['y'] + d_, 2)) for t in v['text']]
+                    v['lines'] = [dict(l, d=_map_path(l['d'], lambda x: x, lambda y, d_=d_: y + d_)) for l in v['lines']]
+                    for k_ in ('figs', 'images', 'glyphs'):
+                        if v.get(k_):
+                            v[k_] = [dict(f, y=round(f['y'] + d_, 2)) for f in v[k_]]
+                    tb_ = [b_ for l in v['lines'] if (b_ := MP._bbox(l['d']))] if tb_ else tb_
             lab = dict(tpl, t=label, b=0, s=11.0, w=round(cw, 2))
             lab['x'] = round((L - lab['w']) / 2, 2); lab['y'] = 14.0
             v['text'].append(lab)
             bot = [t['y'] + 6 for t in v['text']] + [f['y'] + f.get('h', 0) + 4 for k_ in ('figs', 'images', 'glyphs') for f in v.get(k_) or []] \
                 + [b_[3] + 4 for b_ in tb_]
             v['h'] = round(max(bot + [20.0]), 2)
+            if v.get('_wc_h') and max([t['y'] for t in v['text']] + [0]) < v['_wc_h']:
+                v['h'] = v['_wc_h']                  # (r70) nothing under the table: the row ends on its bottom rule
+            v.pop('_wc_h', None)
             v['lines'] += [_rect(L - 0.3, 0, L + 0.3, v['h']), _rect(M - 0.3, 0, M + 0.3, v['h'])]
             v['_lab'] = label
             rows.append(v)
@@ -2066,7 +2127,270 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
             b_['cont'] = True
         elif lb or not pre09:
             shown_ = lb[0]['t'] if lb else None   # (2013+: only the row just above, as before)
+    if MP.ALEVEL and 2010 <= int(q['id'].split('_')[1][:4]) <= 2016:
+        # (r70, 529) Dhruv: 'no need for a cell divider after the 6th point - the MS has a new page': a row with no label that
+        # starts a new printed page continues the row above (one cell)
+        mg_ = []
+        for b_ in rows:
+            lb = [t for t in b_['text'] if t.get('s') == 11.0 and t['x'] < L and t['y'] == 14.0]
+            if mg_ and not lb and (b_.get('src') or {}).get('page') != (mg_[-1].get('src') or {}).get('page') \
+                    and not b_.get('old_portrait') is False:
+                a_ = mg_[-1]; dy_ = a_['h']
+                def colr_(l, h_):
+                    bb_ = MP._bbox(l['d'])
+                    return bb_ and bb_[2] - bb_[0] < 1 and bb_[1] <= 0.5 and bb_[3] >= h_ - 0.5 and (abs(bb_[0] - (L - 0.3)) < 0.2
+                                                                                                or abs(bb_[0] - (M - 0.3)) < 0.2)
+                a_['lines'] = [l for l in a_['lines'] if not colr_(l, a_['h'])]
+                a_['text'] = a_['text'] + [dict(t, y=round(t['y'] + dy_, 2)) for t in b_['text']]
+                a_['lines'] = a_['lines'] + [dict(l, d=_map_path(l['d'], lambda x: x, lambda y, dy_=dy_: y + dy_))
+                                             for l in b_['lines'] if not colr_(l, b_['h'])]
+                for k_ in ('figs', 'images', 'glyphs'):
+                    if b_.get(k_):
+                        a_[k_] = (a_.get(k_) or []) + [dict(f, y=round(f['y'] + dy_, 2)) for f in b_[k_]]
+                a_['h'] = round(a_['h'] + b_['h'], 2)
+                a_['lines'] += [_rect(L - 0.3, 0, L + 0.3, a_['h']), _rect(M - 0.3, 0, M + 0.3, a_['h'])]
+                continue
+            mg_.append(b_)
+        rows = mg_
     return rows
+
+
+def _alev16_kind(units):
+    """(9702 r70, 527) the printed table of a 2010-2016 portrait mark scheme: 'P' planning 'Mark | Expected Answer |
+    Additional Guidance', 'T' practical limitations / improvements (kept as a table, whole cell), 'Q' a 'Question | Answer |
+    Marks' table (2016 ON 5x), None: free text."""
+    words_ = {t['t'] for u in units for t in u['text']}
+    if 'Guidance' in words_ and 'Expected' in words_:
+        return 'P'
+    if 'Expected' in words_ and 'Mark' in words_:
+        return 'P2'                                 # 2016 FM 52: 'Part | Mark | Expected Answer' (no Guidance column)
+    if 'Limitations' in words_ or 'Improvements' in words_:
+        return 'T'
+    for u in units:
+        cols_ = _alev16_cols(u)
+        if len(cols_) >= 2:
+            last_ = [t for t in u['text'] if cols_[-2] < t['x'] < cols_[-1] and not t['t'] in ('Marks', 'Mark')]
+            if last_ and all(re.fullmatch(r'\d{1,2}', t['t']) for t in last_):
+                return 'Q'
+    return None
+
+
+def _alev16_cols(u):
+    """x of the printed table's OUTER column rules: they run (nearly) the whole height of the table in this unit; the rules
+    of an inner data table (a cell's values table) start and end inside it."""
+    segs_ = {}
+    for l in u['lines']:
+        b_ = MP._bbox(l['d'])
+        if b_ and b_[2] - b_[0] < 1.6 and b_[3] - b_[1] > 4:
+            k_ = round((b_[0] + b_[2]) / 2)
+            hit_ = next((x for x in segs_ if abs(x - k_) <= 1.5), k_)
+            segs_.setdefault(hit_, []).append((b_[1], b_[3]))
+    if not segs_:
+        return []
+    y0_ = min(a for v in segs_.values() for a, _ in v); y1_ = max(b for v in segs_.values() for _, b in v)
+    if y1_ - y0_ < 8:
+        return []
+    def cover_(v):
+        v = sorted(v); tot = 0; ca, cb = v[0]
+        for a, b in v[1:]:
+            if a <= cb + 2:
+                cb = max(cb, b)
+            else:
+                tot += cb - ca; ca, cb = a, b
+        return tot + cb - ca
+    cols_ = sorted(x for x, v in segs_.items() if cover_(v) >= 0.85 * (y1_ - y0_))
+    if cols_ and max(cols_) < u['w'] - 30 and len(cols_) >= 2 and any(
+            t['x'] > max(cols_) + 2 and y0_ <= t['y'] <= y1_ for t in u['text']):
+        cols_.append(u['w'])                       # the right border sits on the unit's edge (dropped as its frame)
+    return cols_
+
+
+def _alev16_flatten(u, kind):
+    """(9702 r70, 527) Dhruv: 'do it like how we do it' - the printed planning table becomes OUR rows: the answer where the
+    Mark column was, the Additional Guidance under it, the codes (A1, T1, U2 ...) counted into the Marks column (1 each);
+    the printed grid goes (our row lines instead), an inner table inside a cell stays. 'Q' tables: only the grid goes.
+    '[4 max]' -> 4 in the Marks column; '[Maximum mark: 20]' / '[Total: 15 marks]' dropped."""
+    import copy
+    u = copy.deepcopy(u)
+    tx_ = u['text']
+    # '[4 max]' / '[4 max.]' -> a mark; '[Maximum mark: 20]', '[Total: 15 marks]' -> nothing
+    out_, i_ = [], 0
+    srt_ = sorted(tx_, key=lambda t: (round(t['y']), t['x']))
+    drop_ = set()
+    for k_, t in enumerate(srt_):
+        nx_ = [o for o in srt_ if abs(o['y'] - t['y']) < 2.5 and 0 <= o['x'] - (t['x'] + t['w']) < 12]
+        if re.fullmatch(r'\[\d{1,2}', t['t']) and nx_ and re.fullmatch(r'max\.?\]', nx_[0]['t']):
+            t['t'] = t['t'][1:]; t['x'] = round(u['w'] - 12 - 6 * len(t['t']), 2); t['w'] = round(6 * len(t['t']), 2)
+            drop_.add(id(nx_[0]))
+        if t['t'] in ('[Maximum', '[Total:', '[Total'):
+            run_ = [t] + [o for o in srt_ if abs(o['y'] - t['y']) < 2.5 and o['x'] > t['x'] and o['x'] - t['x'] < 120]
+            for o in run_:
+                drop_.add(id(o))
+                if o['t'].endswith(']'):
+                    break
+    u['text'] = [t for t in tx_ if id(t) not in drop_]
+    if kind not in ('P', 'P2', 'Q'):
+        return u
+    cols_ = _alev16_cols(u)
+    if kind == 'P2':                                # no Guidance column: an empty one after the last
+        cols_ = cols_ + [cols_[-1]] if cols_ else cols_
+    if len(cols_) < 3 if kind in ('P', 'P2') else len(cols_) < 2:
+        return u
+    left_, right_ = cols_[0], cols_[-1]
+    V_, H_, keep_ = [], [], []
+    for l in u['lines']:
+        b_ = MP._bbox(l['d'])
+        if not b_:
+            keep_.append((l, b_)); continue
+        if b_[2] - b_[0] < 1.6 and b_[3] - b_[1] > 8 and any(abs((b_[0] + b_[2]) / 2 - c_) <= 2 for c_ in cols_):
+            V_.append(b_); continue                # an outer column rule
+        keep_.append((l, b_))
+    if not V_:
+        return u
+    ty0_, ty1_ = min(b_[1] for b_ in V_), max(b_[3] for b_ in V_)
+    span0_ = cols_[-4] if kind in ('P', 'P2') and len(cols_) >= 4 else cols_[-3] if kind in ('P', 'P2') else cols_[0]
+    exp_l_, exp_r_ = (cols_[-3], cols_[-2]) if kind in ('P', 'P2') else (cols_[0], cols_[-1])
+    hy_ = {}                                        # horizontal pieces by y (a row rule is drawn cell by cell)
+    for l, b_ in keep_:
+        if b_ and b_[3] - b_[1] < 1.6 and b_[2] - b_[0] > 2 and ty0_ - 2 <= b_[1] <= ty1_ + 2:
+            k_ = next((y for y in hy_ if abs(y - b_[1]) <= 1.0), round(b_[1], 1))
+            hy_.setdefault(k_, []).append(b_)
+    rule_y_ = {k_ for k_, v in hy_.items() if sum(b_[2] - b_[0] for b_ in v) >= 0.55 * (right_ - span0_)
+               and min(b_[0] for b_ in v) <= span0_ + 3}
+    k2_ = []
+    for l, b_ in keep_:
+        if b_ and b_[3] - b_[1] < 1.6 and any(abs(b_[1] - y) <= 1.0 for y in rule_y_) and (b_[0] < exp_l_ + 3 or b_[2] > exp_r_ - 3
+                                                                                     or kind == 'Q'):
+            H_.append(b_); continue                # a row rule of the printed table (pieces touching a column rule)
+        k2_.append((l, b_))
+    keep_ = k2_
+    if kind == 'Q':
+        u['lines'] = [l for l, b_ in keep_ if not (b_ and (
+            (b_[2] - b_[0] < 1.6 and any(abs((b_[0] + b_[2]) / 2 - c_) <= 2 for c_ in cols_))
+            or (b_[3] - b_[1] < 1.6 and any(abs(b_[0] - c_) <= 2 for c_ in cols_) and any(abs(b_[2] - c_) <= 2 for c_ in cols_))
+            or (b_[3] - b_[1] < 1.6 and (any(abs(b_[1] - y) <= 1.0 for y in rule_y_) or abs(b_[1] - ty0_) <= 1.0
+                                         or abs(b_[1] - ty1_) <= 1.0) and (b_[0] < cols_[0] + 3 or b_[2] > cols_[-1] - 3
+                                                                           or b_[2] - b_[0] < 6))))]
+        return u
+    mark_ = (cols_[-4], cols_[-3]) if len(cols_) >= 4 else (cols_[-3] - 42, cols_[-3])
+    exp_ = (cols_[-3], cols_[-2]); gd_ = (cols_[-2], cols_[-1])
+    hs_ = sorted({round(b_[1], 1) for b_ in H_} | {round(ty0_, 1), round(ty1_, 1)})
+    hs_ = [h for k_, h in enumerate(hs_) if k_ == 0 or h - hs_[k_ - 1] > 3]
+    X0_ = mark_[0] + 4                              # the answer starts where the Mark column was
+    def bot_(t):
+        return t['y'] + 0.3 * t.get('s', 10)
+    def top_(t):
+        return t['y'] - 0.8 * t.get('s', 10)
+    moved_ = {}                                     # id(token) -> (dx, dy)
+    lmove_ = []                                     # (line, dx, dy)
+    gmove_ = []
+    cursor_ = hs_[0]
+    marks_new_ = []
+    for r0_, r1_ in zip(hs_, hs_[1:]):
+        inr_ = [t for t in u['text'] if r0_ < t['y'] + 0.3 * t.get('s', 10) <= r1_ + 0.5 and t['x'] < right_]
+        e_ = [t for t in inr_ if exp_[0] - 1 <= t['x'] < exp_[1] - 1]
+        g_ = [t for t in inr_ if gd_[0] - 1 <= t['x'] < gd_[1]]
+        m_ = [t for t in inr_ if mark_[0] - 1 <= t['x'] < mark_[1] - 1]
+        lb_ = [t for t in inr_ if t['x'] < mark_[0] - 1]
+        dy_e = cursor_ - r0_
+        dx_e = X0_ - exp_[0] - 4 + 4
+        if lb_ and e_:                              # a superscript / numerator line above the label's line ('k = 10^y-int'):
+            ly_ = min(t['y'] for t in lb_)          # the label moves up to it, so the row starts there (not a row above)
+            up_ = [t for t in e_ if ly_ - 9 < t['y'] < ly_ - 1.5]
+            if up_ and all(t.get('s', 10) < 0.85 * max(o.get('s', 10) for o in e_) or len(t['t']) <= 3 for t in up_):
+                for t in lb_:
+                    t['y'] = min(o['y'] for o in up_)
+        for t in e_ + lb_:
+            moved_[id(t)] = (dx_e if t in e_ else 0, dy_e)
+        ebot_ = max([bot_(t) + dy_e for t in e_] + [cursor_ + 2])
+        ebox_ = [(l, b_) for l, b_ in keep_ if b_ and exp_[0] - 1 <= b_[0] and b_[2] <= exp_[1] + 1 and r0_ - 1 <= b_[1] and b_[3] <= r1_ + 1]
+        for l, b_ in ebox_:
+            lmove_.append((l, dx_e, dy_e)); ebot_ = max(ebot_, b_[3] + dy_e + 2)
+        gl_ = [(l, b_) for l, b_ in keep_ if b_ and gd_[0] - 1 <= b_[0] and b_[2] <= gd_[1] + 1 and r0_ - 1 <= b_[1] and b_[3] <= r1_ + 1]
+        if g_ or gl_:
+            gtop_ = min([top_(t) for t in g_] + [b_[1] for _, b_ in gl_])
+            dy_g = (ebot_ + 4 if e_ or ebox_ else cursor_ + 3) - gtop_
+            dx_g = X0_ - gd_[0]
+            for t in g_:
+                moved_[id(t)] = (dx_g, dy_g)
+            for l, b_ in gl_:
+                lmove_.append((l, dx_g, dy_g))
+            gbot_ = max([bot_(t) + dy_g for t in g_] + [b_[3] + dy_g for _, b_ in gl_])
+        else:
+            gbot_ = ebot_
+        for f in u.get('glyphs') or []:
+            if r0_ - 1 <= f['y'] <= r1_ + 1:
+                gmove_.append((f, dx_e if f['x'] < exp_[1] else X0_ - gd_[0], dy_e))
+        if any(t['t'] == 'Expected' for t in e_) and (kind == 'P2' or any(t['t'] == 'Guidance' for t in g_)):
+            for t in inr_:
+                moved_[id(t)] = None               # the printed head 'Mark | Expected Answer | Additional Guidance' goes
+            for l, b_ in ebox_ + gl_:
+                lmove_.remove(next(x for x in lmove_ if x[0] is l))
+                keep_.remove((l, b_))
+            continue
+        codes_ = [t for t in m_ if re.fullmatch(r'[A-Z]\d{1,2}', t['t'])]
+        for t in m_:
+            moved_[id(t)] = None                    # the code goes (its mark is counted)
+        if codes_:
+            y_ = min([t['y'] for t in e_] + [min(t['y'] for t in codes_)]) + (dy_e if e_ else dy_e)
+            if not e_:
+                y_ = min(t['y'] for t in codes_) + dy_e
+            n_ = str(len(codes_)); s_ = codes_[0].get('s', 10)
+            marks_new_.append({'t': n_, 'x': round(u['w'] - 12 - 0.56 * s_ * len(n_), 2), 'y': round(y_, 2),
+                               'w': round(0.56 * s_ * len(n_), 2), 's': s_, 'f': codes_[0].get('f', 'sans')})
+        cursor_ = max(gbot_, ebot_) + 5
+    dyb_ = cursor_ - hs_[-1]
+    new_ = []
+    for t in u['text']:
+        mv_ = moved_.get(id(t), 'n')
+        if mv_ is None:
+            continue
+        if mv_ == 'n':
+            mv_ = (0, dyb_) if t['y'] > hs_[-1] + 0.5 else (0, 0)
+        new_.append(dict(t, x=round(t['x'] + mv_[0], 2), y=round(t['y'] + mv_[1], 2)))
+    new_ += marks_new_
+    lm_ = {id(l): (dx, dy) for l, dx, dy in lmove_}
+    nl_ = []
+    for l, b_ in keep_:
+        if id(l) in lm_:
+            dx, dy = lm_[id(l)]
+        elif b_ and b_[1] > hs_[-1]:
+            dx, dy = 0, dyb_
+        elif b_ and hs_[0] - 1 <= b_[1] <= hs_[-1] + 1:
+            continue                                 # a leftover piece of the printed grid inside the table
+        elif b_ and ((b_[2] - b_[0] < 1.6 and any(abs((b_[0] + b_[2]) / 2 - c_) <= 2 for c_ in cols_))
+                     or (b_[3] - b_[1] < 1.6 and any(abs(b_[1] - y) <= 1.0 for y in rule_y_ | set(hs_)))
+                     or (b_[3] - b_[1] < 1.6 and any(abs(b_[0] - c_) <= 2 for c_ in cols_)
+                         and any(abs(b_[2] - c_) <= 2 for c_ in cols_))):
+            continue                                 # a stub of a column / row rule (cut at the unit's edge), a border piece
+        else:
+            dx, dy = 0, 0
+        nl_.append(dict(l, d=_map_path(l['d'], lambda x, dx=dx: x + dx, lambda y, dy=dy: y + dy)))
+    gm_ = {id(f): (dx, dy) for f, dx, dy in gmove_}
+    for k_ in ('glyphs', 'figs'):
+        if u.get(k_):
+            u[k_] = [dict(f, x=round(f['x'] + gm_.get(id(f), (0, dyb_ if f['y'] > hs_[-1] else 0))[0], 2),
+                          y=round(f['y'] + gm_.get(id(f), (0, dyb_ if f['y'] > hs_[-1] else 0))[1], 2)) for f in u[k_]]
+    u['text'] = new_; u['lines'] = nl_; u['h'] = round(u['h'] + dyb_, 2)
+    yb_ = cursor_                                   # free text under the table ('Uncertainties in Question 2' printed
+    below_ = [t for t in u['text'] if t['y'] - 0.8 * t.get('s', 10) > yb_ - 2]   # further left): a unit of its own, so
+    if below_ and min(t['x'] for t in below_) < X0_ - 6:                          # the table rows keep their left edge
+        top_ = min(t['y'] - 0.8 * t.get('s', 10) for t in below_) - 3
+        def low_(y):
+            return y > top_
+        lo_ = dict(u, text=[dict(t, y=round(t['y'] - top_, 2)) for t in u['text'] if low_(t['y'] - 0.8 * t.get('s', 10))],
+                   lines=[dict(l, d=_map_path(l['d'], lambda x: x, lambda y: y - top_)) for l in u['lines']
+                          if (b_ := MP._bbox(l['d'])) and b_[1] > top_],
+                   h=round(u['h'] - top_, 2))
+        for k_ in ('glyphs', 'figs'):
+            if u.get(k_):
+                lo_[k_] = [dict(f, y=round(f['y'] - top_, 2)) for f in u[k_] if f['y'] > top_]
+                u[k_] = [f for f in u[k_] if f['y'] <= top_]
+        u['text'] = [t for t in u['text'] if not low_(t['y'] - 0.8 * t.get('s', 10))]
+        u['lines'] = [l for l in u['lines'] if not ((b_ := MP._bbox(l['d'])) and b_[1] > top_)]
+        u['h'] = round(top_, 2)
+        return [u, lo_]
+    return u
 
 
 def _cell_fallback(u, first):
@@ -3485,6 +3809,7 @@ def build(q, store):
             return res
     MP.FORCE_WRAP = False
     MP.CHEM_RULED = False
+    MP.ALEV16_KIND = None
     if MP.EQUAL_FLEX and all(u['w'] <= W + 2 for _, u in uniq):
         ruled = _maths_ruled(uniq)                    # 2014 maths: a ruled table without a header, Q | Answer | Mark | Notes
         if ruled:
@@ -3495,6 +3820,12 @@ def build(q, store):
     if MP.ALEVEL and int(q['id'].split('_')[1][:4]) < 2007 and (q.get('paper') or {}).get('paper') in (3, 5):
         uniq = _alev_old_practical(uniq, q)           # 9702 practical tests 2002-2006: rows by the reader's labels (480)
     units = [u for _, u in uniq]
+    if MP.ALEVEL and 2010 <= int(q['id'].split('_')[1][:4]) <= 2016 and all(u['w'] <= W + 2 for u in units):
+        kind_ = _alev16_kind(units)                   # (r70, 527) the printed planning table -> our rows; grids go
+        fl_ = [(r, _alev16_flatten(u, kind_)) for r, u in uniq]
+        uniq = [(r, x) for r, v in fl_ for x in (v if isinstance(v, list) else [v])]
+        units = [u for _, u in uniq]
+        MP.ALEV16_KIND = 'P' if kind_ == 'P2' else kind_
     if MP.CHEM and int(q['id'].split('_')[1][:4]) >= 2013 and all(u['w'] <= W + 2 for u in units) and _chem_ruled(units):
         MP.CHEM_RULED = True                          # (C4a) a ruled portrait table: re-laid out in our columns like the landscape era
         units = [_chem_rule_bottom(u) for u in units]  # the row box runs 6 pt past the table's bottom rule at a page end

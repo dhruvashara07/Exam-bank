@@ -357,3 +357,6 @@ row (317).
   into our Answer column, pieces over a page break lined up; a last column of marks only -> our Marks column); unruled lists are
   re-flowed (hanging indent after 'M' / '7', marks beside the line end, underlines follow their words); an overwide formula line
   with stacked fractions is scaled, never wrapped.
+- (9702 r70, 527-530) 2010-2016 portrait: a printed planning table is converted to OUR rows (answer + guidance below, codes ->
+  marks 1 each, no printed grid); the practical limitations table IS the cell (outer border = our cell edges); no row divider
+  at a printed page break; list marks beside the item's first line.

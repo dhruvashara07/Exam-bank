@@ -30,7 +30,7 @@
   "review": [
    {
     "start": "2026-12-14T11:18:48+00:00",
-    "end": null
+    "end": "2026-12-15T08:18:10+00:00"
    }
   ],
   "fix": []
@@ -142,6 +142,38 @@
    "fix": "heading-only question numbers",
    "found_by": "claude",
    "at": "2026-12-14T11:15:09+00:00"
+  },
+  {
+   "pattern": "527",
+   "kind": "new",
+   "what": "r70 see ERROR_PATTERNS 527",
+   "fix": "527",
+   "found_by": "claude",
+   "at": "2026-12-15T08:35:48+00:00"
+  },
+  {
+   "pattern": "528",
+   "kind": "new",
+   "what": "r70 see ERROR_PATTERNS 528",
+   "fix": "528",
+   "found_by": "claude",
+   "at": "2026-12-15T08:35:48+00:00"
+  },
+  {
+   "pattern": "529",
+   "kind": "new",
+   "what": "r70 see ERROR_PATTERNS 529",
+   "fix": "529",
+   "found_by": "claude",
+   "at": "2026-12-15T08:35:48+00:00"
+  },
+  {
+   "pattern": "530",
+   "kind": "new",
+   "what": "r70 see ERROR_PATTERNS 530",
+   "fix": "530",
+   "found_by": "claude",
+   "at": "2026-12-15T08:35:48+00:00"
   }
  ],
  "tokens": [],
@@ -241,6 +273,34 @@
   {
    "at": "2026-12-14T11:20:53+00:00",
    "task": "round 70 published (15 items); waiting for Dhruv"
+  },
+  {
+   "at": "2026-12-15T08:18:10+00:00",
+   "task": "phase A4 review"
+  },
+  {
+   "at": "2026-12-15T08:18:10+00:00",
+   "task": "r70 back: 11 wrong / 4 ok; calibration 2/5 wrong (planning 2016 ON 51 q2, 2016 FM 52 q1)"
+  },
+  {
+   "at": "2026-12-15T08:35:48+00:00",
+   "task": "error A4 --pattern"
+  },
+  {
+   "at": "2026-12-15T08:35:48+00:00",
+   "task": "error A4 --pattern"
+  },
+  {
+   "at": "2026-12-15T08:35:48+00:00",
+   "task": "error A4 --pattern"
+  },
+  {
+   "at": "2026-12-15T08:35:48+00:00",
+   "task": "error A4 --pattern"
+  },
+  {
+   "at": "2026-12-15T08:35:48+00:00",
+   "task": "r70 fixes 527-530 (local layout rebuild, all 2015-16 3x/5x sheets read)"
   }
  ]
 }

@@ -2116,3 +2116,20 @@ ms_sweep 35, checks.text 28, flags 22 ...). No scanned answer pictures in any A4
      from the labels, and the 'Additional detail' items 1-8 sat IN it: q2's rows went to questions 3-9 (q2 showed nothing).
      9702 planning 2010-2016: a number is a question only on its heading line; '(c)(i)' printed as one word = (c)(i).
      KNOWN: '[Total: 15 marks]' leaves 'marks]' at the end of q1 / q2 there (cosmetic).
+Round 70 (Dhruv, 2026-12-15, A4 round: 4 ok, 11 wrong; calibration 2/5 wrong - both 2015-16 planning) - 9702 2010-2016 gated:
+527. (r70) 'Do it like how we do it': the 2015-16 PLANNING table 'Mark | Expected Answer | Additional Guidance' (and 2016 FM
+     52 'Part | Mark | Expected Answer') becomes OUR rows before layout (ms_layout._alev16_flatten): answer where the Mark column
+     was, the Guidance under it, the codes (A1 T1 U2 ...) counted into the Marks column (1 each), the printed head row and the
+     whole printed grid gone (outer columns = rules covering >= 85 % of the unit's table height; row rules merged by y; stubs
+     and column-to-column border pieces dropped); an inner values table inside a cell stays; free text under the table
+     ('Uncertainties in Question 2') is a unit of its own. 2016 ON 5x 'Question | Answer | Marks' tables: only the grid goes.
+     The practical limitations table (517) is the WHOLE cell: its outer border on our cell edges (left on Q | Answer, right
+     on Answer | Marks, top / bottom on the row lines), row rules L..M, scaled to fit; '(i) ... (4 max.)' + '(ii) ...' -> 8 in
+     Marks. '[4 max]' -> 4 in Marks; '[Maximum mark: 20]' / '[Total: 15 marks]' dropped. '(g) | (i) Limitations' with the
+     letter right of the letter column is still the part letter (2016 MJ 32: the table had joined 2(f)(ii)).
+528. (r70, 2016 FM 52 q1) planning list marks beside the FIRST line of their item (P / M / tick / number), not the last
+     printed line; a ragged list line carries its overflow into the next printed line (40 pt, not 15).
+529. (r70, 2016 MJ 52 q1) a row with no label that starts a new printed page continues the row above: one cell, no divider.
+530. (r70, 2016 MJ 41 2(b)(ii)) both numerators of '3/2 kT = 1/2 m<c2>' join their line (the join repeats); a row starting
+     with a numerator / superscript line gets a 3 pt top margin. '+' between terms ('y = mx + c') is never a mark (it sat in
+     Marks in every practical q1). 2017 ON 12 q17: the second figure lying on the same drawing is dropped (alevel_tex).

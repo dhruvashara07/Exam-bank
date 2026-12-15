@@ -378,6 +378,13 @@ def bank_options(doc, q):
                 continue
             blocks.append(b)
         dr = [r for r in OPT._pieces(pg, up) if not (r.height < 1.6 and r.width > 8)] if keep_fig else []
+        if keep_fig:                                  # (r70, 2017 ON 12 q17) the same drawing found twice: a second figure lying
+            dup_ = [g for g in q.get('figures') or [] if g is not f and g['page'] == f['page'] and   # mostly on this one's
+                    (lambda G: G.get_area() > 0 and (G & up).get_area() >= 0.5 * G.get_area())(fitz.Rect(g['bbox']))]
+            if dup_:                                  # drawing part goes (it showed the drawing twice)
+                ids_ = {g['id'] for g in dup_}
+                blocks = [b for b in blocks if not (b.get('type') == 'figure' and b.get('id') in ids_)]
+                q['figures'] = [g for g in q['figures'] if g['id'] not in ids_]
         srect = fitz.Rect(B.x0, (max(r.y1 for r in dr) + 1) if dr else B.y0, max(B.x1, band.x1), band.y0 - 0.5)
         if srect.height > 6:                          # the question line that was inside the crop ('What is the ratio T_E/T_M ?')
             words = [w for w in pg.get_text('words', clip=srect) if srect.contains(fitz.Rect(w[:4]))]
