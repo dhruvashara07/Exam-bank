@@ -90,6 +90,29 @@ off-syllabus ones left out. We never delete a question: off-syllabus is a filter
 - **Default view = current syllabus**; questions whose every part is off-syllabus are not shown there, a filter can show
   them. No advance decision needed beyond storing the tags (any view is a filter on the same tags).
 
+## 4c. Decisions (Dhruv, 2026-12-15: why current / old, and how deep the filter goes)
+- **Why we mark current / old:** so a student never has to guess whether a question is in their syllabus. Decided **by
+  content, not by year** (Dhruv chose it over "strictly 2023+"): a question from any year whose content is in today's
+  syllabus is current; removed content is marked; added content simply has no old questions. Most topics are the same
+  since 2011 and are good to go. (Physics & Maths Tutor's current-syllabus topic questions also use pre-2023 papers.)
+- **Implied = current** (1b): a current student can answer it -> current.
+- **Topics with big changes** (tell Dhruv, decide how to show them on the website): 2.2 Thermal properties
+  (thermometers, thermal capacity, latent heat removed 2023), digital electronics / logic gates (removed 2023;
+  transistors, capacitors 2016), 1.8 Pressure (barometer / manometer removed), 4.1 Magnetism (magnetising methods
+  removed), 6 Space physics (new 2023: only 2023+ questions), 2.3 Thermal energy transfer (about 5 objectives added 2023).
+- **For now we only label** (current / not in the current syllabus) - nothing is hidden or deleted. Hiding is a website
+  matter for later: Dhruv wants a "current only" filter / button / card on the website. Not part of the tagging work.
+- **Mixed questions:** under every topic they test, whole question, main topic first (as section 4).
+- **Filter depth: unit -> topic, then subtopic where Cambridge has one** (Claude's call 2026-12-15 after a test; Dhruv
+  asked "do we need subtopic?"). Test on the 384 pilot parts: two blind passes agree on the topic 362 / 383 and on the
+  subtopic 356 / 383, so subtopic costs almost no accuracy. 11 topics have no subtopic (1.1-1.4, 1.6, 1.8, 3.1, 3.3,
+  3.4, 4.1, 4.4): already narrow, the topic says what kind of question it is. The other 13 mix very different question
+  types (3.2 Light = mirrors / refraction / lenses / dispersion; 4.5 = induction / generator / motor / transformer;
+  2.3 = conduction / convection / radiation; 1.7 = energy stores / work / energy resources / power), so they get a
+  second, optional subtopic filter. Tags already carry the subtopic: no extra work. Dhruv can still say "topic only".
+- **Dhruv does not check topic codes.** His check = a page per topic with question pictures ("which one does not
+  belong?"), plus a student "wrong topic?" button on the website later.
+
 ## 5. Where the tags live (safe with the pipeline running in parallel)
 
 - Tags are **not** written into bank/ (the pipeline rebuilds those files). They live in
