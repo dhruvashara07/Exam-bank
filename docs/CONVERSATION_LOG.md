@@ -1031,3 +1031,10 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   marks-only last column; underlines taken as fraction bars) - each found by looking at sheets before pushing. A broad
   `reasons.py set` after pass 2 overwrote 90 'verified' statuses (restored by hand) - set pass-2 classes with --match on the
   NEW details only. Next time: in an old-layout batch, sheet EVERY question 2 of practical / planning papers first.
+- 2026-12-15 round 70 back: "this batch has so many errors" - 11 wrong / 4 ok; 2 of my 5 calibration passes wrong (2015-16
+  planning). Dhruv's rule, stated plainly: we don't copy the printed MS layout - take its data and basic layout and put it in
+  OUR way (2017+ look); a printed table inside an answer is the whole cell (its edges = our cell edges). Fixed as classes
+  527-530 (one flatten pass for printed planning tables, whole-cell limitations tables, list marks, page breaks), re-read all
+  73 practical / planning MS of 2015-16, official rebuild matched the local writes, round 71 published (16 items).
+  Lesson: my pass-1 "= print" passes on old-layout tables were wrong in kind - for 2010-2016 portrait MS, "as printed" is not
+  the target; our 2017+ layout is.

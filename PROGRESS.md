@@ -12,12 +12,12 @@ Read this first in every session. Update it before ending a session.
   WAITING FOR DHRUV: check page T0b https://claude.ai/artifact/Pxih5gDxfcj5h4VB1hnWR3 (11 items: 1 topic rule,
   10 random). Next: db_list collection T0b, apply answers, write docs/TOPIC_RULES.md, update TOPIC_LESSONS accuracy,
   then batch T1 (E3 by year, newest first) with the same method.
-- PIPELINE NEXT (pipeline track, docs/ALEVEL_PLAN.md): 2026-12-14 (chat 5) A4 = 9702 2015-MJ .. 2017-ON, 112 papers (no 9702
-  2015 FM), all totals exact. Pass 1 299 reasons -> fixes 517 (2015-16 ruled portrait tables: practical limitations /
-  planning tables rigid), 518 ('(i) Limitations' head), 520 (Greek in Symbol options), 521 (2016 MJ 5x q2 restored), 522
-  (planning list reflow), 523 (wide fraction lines), 525, 526 (2016 FM 52 q2 restored); known 519, 520b, 523b, 524 (4 approved
-  MCQs readable as LaTeX). Pass 2 clean. WAITING FOR DHRUV: round 70 (15 items, one question: planning 2015-16 Marks column).
-  NEXT: read feedback_r70, fix wrong items as classes, approve A4 (approve.py), docs, then batch A5 (2010-2014, split).
+- PIPELINE NEXT (pipeline track, docs/ALEVEL_PLAN.md): 2026-12-15 (chat 5) A4 = 9702 2015-MJ .. 2017-ON, 112 papers (no 9702
+  2015 FM). Round 70: 4 ok / 11 wrong, calibration 2/5 wrong (2015-16 planning). Fixed as classes 527-530 (planning tables ->
+  our rows, limitations table = whole cell, list marks on the item's first line, no divider at page breaks, numerators, '+'
+  never a mark, q17 one figure); all 73 practical / planning MS of 2015-16 re-read; official GitHub rebuild = local writes.
+  WAITING FOR DHRUV: round 71 (16 items). NEXT: read feedback_r71, fix wrong items as classes, approve A4, docs, then A5
+  (2010-2014, split): the same 2010-2016 code paths apply there - sheet every practical / planning MS in pass 1.
 
 ## Chemistry 0620 (started 2026-11-25) - plan: docs/CHEM_PLAN.md, entry: docs/START_HERE.md, steps: docs/PLAYBOOK.md
 - 2026-11-25: analysis + CHEM_PLAN.md (Dhruv's decisions D1-D4: Unicode like physics + LaTeX only where needed; MS columns
