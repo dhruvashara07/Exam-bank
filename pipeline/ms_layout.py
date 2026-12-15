@@ -1740,7 +1740,10 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                     orl_ = lambda lw_: [t['t'].lower() for t in lw_ if t not in sg_['labs'] and not in_marks(t, u)] in (['or'], ['and'])
                     gdb_ = [t for t in b_ if not in_marks(t, u)]
                     two_ = any(in_marks(t, u) for t in b_) and any(in_marks(t, u) for lw_ in cur_['lines'] for t in lw_)
-                    cut_ = (gap_ > 1.6 * sz_ or heading_(b_) or heading_(a_) or starts_item_(b_) or two_) \
+                    gapc_ = gap_ > 1.6 * sz_ and (MP.ALEV16_KIND != 'P' or any(t.get('_rs') for t in b_)
+                                                  or not any(t.get('_rs') for lw_ in lns_ for t in lw_))
+                    #                                 (554: a flattened planning table cuts only where a printed row starts)
+                    cut_ = (gapc_ or heading_(b_) or heading_(a_) or starts_item_(b_) or two_) \
                         and not orl_(a_) and not orl_(b_) \
                         and not (gdb_ and all(t.get('_gd') for t in gdb_)) \
                         and (not (cols_line_(a_) or cols_line_(b_))     # (a printed table of columns, no rules: one cell -
@@ -2271,8 +2274,28 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
         rows.sort(key=lambda v: v['_k'])
     for v in rows:
         v.pop('_lab', None); v.pop('_k', None)
-        if any('_gd' in t for t in v['text']):
-            v['text'] = [{k: x for k, x in t.items() if k != '_gd'} for t in v['text']]
+        if MP.ALEVEL and 2010 <= int(q['id'].split('_')[1][:4]) <= 2016:   # (553) a big bracket token over its neighbour
+            tx_ = v['text']                                                 # (2015 ON 51 '(0.32 x 10-3)2'): moved clear
+            for t in tx_:
+                if t['t'] not in ('(', ')') or t.get('s', 11) < 12:
+                    continue
+                same_ = [o for o in tx_ if o is not t and abs(o['y'] - t['y']) < 3 and o.get('s', 11) >= 9]
+                if t['t'] == '(':
+                    nx_ = min([o for o in same_ if o['x'] > t['x']], key=lambda o: o['x'], default=None)
+                    if nx_ and t['x'] + max(t['w'], 0.33 * t['s']) > nx_['x']:
+                        t['x'] = round(nx_['x'] - max(t['w'], 0.33 * t['s']) - 0.3, 2)
+                else:
+                    for o in tx_:                       # its superscript ('...)2') right of the drawn bracket
+                        if o.get('s', 11) < 9 and t['x'] <= o['x'] < t['x'] + 0.34 * t['s'] + 0.3 and abs(o['y'] - t['y']) < 9:
+                            o['x'] = round(t['x'] + 0.34 * t['s'] + 0.3, 2)
+                    pv_ = max([o for o in same_ if o['x'] < t['x']], key=lambda o: o['x'] + o['w'], default=None)
+                    if pv_ and pv_['x'] + pv_['w'] > t['x']:
+                        d_ = round(pv_['x'] + pv_['w'] + 0.5 - t['x'], 2)
+                        for o in tx_:
+                            if o is t or (o['x'] >= t['x'] and abs(o['y'] - t['y']) < 9 and o['x'] - t['x'] < 6 + t['w']):
+                                o['x'] = round(o['x'] + d_, 2)
+        if any('_gd' in t or '_rs' in t for t in v['text']):
+            v['text'] = [{k: x for k, x in t.items() if k not in ('_gd', '_rs')} for t in v['text']]
         if MP.CHEM:                               # a page-header box edge of the next page, placed ABOVE the row's top and
             v['lines'] = [l for l in v['lines']   # drawn through the last line of the row before (2013 MJ 33 7(d), 434)
                           if not ((MP._bbox(l['d']) or (0, 0, 0, 1))[3] <= 0)]
@@ -2460,7 +2483,7 @@ def _alev16_flatten(u, kind):
             (b_[3] - b_[1] < 1.6 and (any(abs(b_[1] - y) <= 1.2 for y in rule_y_ | set(hs_))
                                       or (any(abs(b_[0] - c_) <= 2.5 for c_ in cols_) and any(abs(b_[2] - c_) <= 2.5 for c_ in cols_))))
     moved_ = {}                                     # id(token) -> (dx, dy)
-    gd_ids_ = set()
+    gd_ids_ = set(); rs_ids_ = set()
     lmove_ = []                                     # (line, dx, dy)
     gmove_ = []
     cursor_ = hs_[0]
@@ -2481,6 +2504,9 @@ def _alev16_flatten(u, kind):
                     t['y'] = min(o['y'] for o in up_)
         for t in e_ + lb_:
             moved_[id(t)] = (dx_e if t in e_ else 0, dy_e)
+        if e_:                                       # (554) the first line of a printed row: a point may start here
+            ty_ = min(t['y'] for t in e_)
+            rs_ids_.update(id(t) for t in e_ if t['y'] - ty_ < 2.5)
         ebot_ = max([bot_(t) + dy_e for t in e_] + [cursor_ + 2])
         ebox_ = [(l, b_) for l, b_ in keep_ if b_ and not grid_(b_) and exp_[0] - 1 <= b_[0] and b_[2] <= exp_[1] + 1 and r0_ - 1 <= b_[1] and b_[3] <= r1_ + 1]
         for l, b_ in ebox_:
@@ -2526,7 +2552,7 @@ def _alev16_flatten(u, kind):
             continue
         if mv_ == 'n':
             mv_ = (0, dyb_) if t['y'] > hs_[-1] + 0.5 else (0, 0)
-        new_.append(dict(t, x=round(t['x'] + mv_[0], 2), y=round(t['y'] + mv_[1], 2), **({'_gd': 1} if id(t) in gd_ids_ else {})))
+        new_.append(dict(t, x=round(t['x'] + mv_[0], 2), y=round(t['y'] + mv_[1], 2), **({'_gd': 1} if id(t) in gd_ids_ else {}), **({'_rs': 1} if id(t) in rs_ids_ else {})))
     new_ += marks_new_
     lm_ = {id(l): (dx, dy) for l, dx, dy in lmove_}
     nl_ = []

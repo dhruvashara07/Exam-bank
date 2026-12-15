@@ -2169,3 +2169,7 @@ point's first line); wide limitations table = full font, cells re-wrapped; value
 LESSON (r71, process): review every 2010-2016 practical / planning MS at 3/4 of zoom or full zoom, never 2/3 sheets; judge
 against the 2017-19 approved look, not against the print; after each fix re-render ALL of them (fixes broke others 4 times
 in this round: column tables, one-column tables, guidance, marks).
+553. (r71, 2015 ON 51 '(0.32 x 10-3)2') a big bracket token overlapping its neighbour is moved clear; the superscript after
+     ')' sits right of the drawn bracket.
+554. (r71, 2015 ON 51 2(d)(i)) in a flattened planning table a paragraph gap cuts only where a printed row starts ('Must be
+     in the range ...' is the same C3 point as 'rho = 2.415 ...').
