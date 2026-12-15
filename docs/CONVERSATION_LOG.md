@@ -1038,3 +1038,15 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   73 practical / planning MS of 2015-16, official rebuild matched the local writes, round 71 published (16 items).
   Lesson: my pass-1 "= print" passes on old-layout tables were wrong in kind - for 2010-2016 portrait MS, "as printed" is not
   the target; our 2017+ layout is.
+- 2026-12-15 round 71 back: 10 wrong / 6 ok. Dhruv: "first check how this practical paper is different from our pipeline ...
+  ask me if needed ... make no mistake / you are not learning from each iteration". Asked 4 questions; answers: planning
+  'like 2017-19' (heading = bold sub-row, every point a sub-row + divider + mark beside it), wide limitations table full font
+  re-wrapped, values table small in our style, 'Uncertainties in Question 2' working under its own part ([U3] dropped).
+  Fixed as classes 531-552 (sub-row split with its never-cut rules, marks top-aligned, superscripts / '5 points' never
+  marks, glyph brackets scale, guidance stays with its point, page-break merge never takes a marked point).
+  Honest reflection (Dhruv asked): I was not learning between rounds because I (1) looked at reduced 2/3 sheets where the
+  faults are invisible, (2) fixed the items he named instead of first deriving the target layout from the approved 2017-19
+  papers and checking every 2010-2016 practical / planning MS against it, (3) let one fix break other papers without
+  re-rendering them all - this round 4 fixes broke others (column tables, one-column tables, guidance, marks) and were only
+  caught because I re-rendered all 60 after each change. The chat is also very long (two compactions): detail is lost, so
+  the rules now live in ERROR_PATTERNS 531-552 / MS_TABLE_RULES and A5 should start in a fresh chat.

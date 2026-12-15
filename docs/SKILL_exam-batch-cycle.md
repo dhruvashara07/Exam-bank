@@ -255,3 +255,7 @@ MATHS_PLAN.md if the plan changed; docs/NEXT_CHAT.md prompt; `pipeline/push.sh`;
   totals still exact). Layout rules for those years are gated `alev16_` / `plan16_`; blast ms.py with old vs new
   structured_rows over every local 9702 MS. After pass 2, set the NEW classes with --match on their own details: a broad
   `reasons.py set` overwrites 'verified'.
+- (r71) Old portrait practical / planning MS: the target is the APPROVED 2017-19 look (one point per sub-row, mark beside
+  the first line), not the print. Before a round: render every distinct practical / planning MS of the batch at 3/4 zoom
+  (ms_compare --zoom, left half), and after EVERY layout fix render all of them again - a fix for one paper silently breaks
+  others (column tables without rules, one-column ruled tables, guidance, mark counts). Count marks per question too.

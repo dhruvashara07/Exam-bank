@@ -13,11 +13,12 @@ Read this first in every session. Update it before ending a session.
   10 random). Next: db_list collection T0b, apply answers, write docs/TOPIC_RULES.md, update TOPIC_LESSONS accuracy,
   then batch T1 (E3 by year, newest first) with the same method.
 - PIPELINE NEXT (pipeline track, docs/ALEVEL_PLAN.md): 2026-12-15 (chat 5) A4 = 9702 2015-MJ .. 2017-ON, 112 papers (no 9702
-  2015 FM). Round 70: 4 ok / 11 wrong, calibration 2/5 wrong (2015-16 planning). Fixed as classes 527-530 (planning tables ->
-  our rows, limitations table = whole cell, list marks on the item's first line, no divider at page breaks, numerators, '+'
-  never a mark, q17 one figure); all 73 practical / planning MS of 2015-16 re-read; official GitHub rebuild = local writes.
-  WAITING FOR DHRUV: round 71 (16 items). NEXT: read feedback_r71, fix wrong items as classes, approve A4, docs, then A5
-  (2010-2014, split): the same 2010-2016 code paths apply there - sheet every practical / planning MS in pass 1.
+  2015 FM). Round 70: 4 ok / 11 wrong -> classes 527-530. Round 71: 6 ok / 10 wrong -> Dhruv decided 'like 2017-19' (sub-row
+  per marking point, bold heading sub-rows, full-font limitations table, small values table, uncertainties under their part);
+  classes 531-552; all 60 distinct 2015-16 practical / planning MS re-read at 3/4 zoom after the last change.
+  WAITING FOR DHRUV: round 72 (r71 wrong items + new calibration). NEXT: read feedback_r72, fix as classes, approve A4,
+  docs, then A5 (2010-2014, split) in a FRESH chat: the same 2010-2016 code paths apply - re-render every practical /
+  planning MS after each fix (ERROR_PATTERNS 'LESSON (r71)').
 
 ## Chemistry 0620 (started 2026-11-25) - plan: docs/CHEM_PLAN.md, entry: docs/START_HERE.md, steps: docs/PLAYBOOK.md
 - 2026-11-25: analysis + CHEM_PLAN.md (Dhruv's decisions D1-D4: Unicode like physics + LaTeX only where needed; MS columns

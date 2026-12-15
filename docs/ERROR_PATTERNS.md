@@ -2133,3 +2133,39 @@ Round 70 (Dhruv, 2026-12-15, A4 round: 4 ok, 11 wrong; calibration 2/5 wrong - b
 530. (r70, 2016 MJ 41 2(b)(ii)) both numerators of '3/2 kT = 1/2 m<c2>' join their line (the join repeats); a row starting
      with a numerator / superscript line gets a 3 pt top margin. '+' between terms ('y = mx + c') is never a mark (it sat in
      Marks in every practical q1). 2017 ON 12 q17: the second figure lying on the same drawing is dropped (alevel_tex).
+Round 71 (Dhruv, 2026-12-15: 6 ok, 10 wrong - 'not learning from each iteration') - 9702 2010-2016 gated; decided with Dhruv:
+practical / planning MS look LIKE 2017-19 (every marking point its own sub-row, heading = bold sub-row, mark beside the
+point's first line); wide limitations table = full font, cells re-wrapped; values table = small table our style; the
+'Uncertainties in Question 2' working goes under its own part's row ('[U3]' dropped, total unchanged).
+531. (r71) the whole-cell limitations table is re-laid at FULL size in its columns (_wc_relayout): cells re-flowed by
+     paragraph, row rules merged by y, underlines follow their words, lines drawn new; its 8 beside the head row.
+     A single capital ('measuring / R e.g.') joins its line (548 family); an INDENTED line stays a line (548: 2015 ON 35
+     'e.g. air movement / force on release / ...').
+533. (r71) papers 3 / 5: a row splits into sub-rows at a paragraph gap (> 1.6 x size), before / after a bold heading line,
+     before a hanging item (P M A D S, tick, number WITH a tab gap >= 5 pt: '5 points).' and '1/V' are not items) and
+     before a second marked line. Never cut: inside a ruled table (rules through the gap, or the same column rules beside
+     both lines - drawn cell by cell, one-column tables too, 544), between a fraction's lines (a bar with the denominator
+     right under it; an underline sits 1.1-1.2 pt under its words, a bar 2.3+; a table's top rule is not a bar), a lone
+     numerator line and its formula, a printed column table with no rules (both lines column-laid, unless a heading or a
+     marked item starts), 'or' / 'and' lines, Guidance under its answer (546). Drawings in the gap stay with the sub-row
+     above (a table's bottom rule), cut above a table's top rule; underlines go with the line they are under (535).
+534. (r71) the planning 'Uncertainties in Question 2' pieces move under their part's last row and join it as one cell
+     (numbered pieces '1 / 2 / 3' stay sub-rows); heading and '[U3]' dropped; empty rows dropped.
+536. (r71) a superscript right after a word is never a mark ('pi2 x 10^2c' - the 2 sat in Marks; 2015 ON 21 'K2)').
+537. (r71) an unruled row's drawings count in its height (a small table's bottom ran over the divider).
+538. (r71) papers 3 / 5: a sub-row's single mark sits beside its first line (2017-19: 347 of 347 top-aligned).
+539. (r71) a number right after a word on its line ('(at least 5' + 'points).') is text, not a mark (every practical q1
+     had 25 marks for 20).
+540. (r71) a lone 'Section B' row under a question is dropped.
+541. (r71) a 2.8 pt '=' in its own font next to '<=' is a spacer (2015 MJ 33 '<=d').
+542. (r71) a merged page-break row loses its own full-width top / bottom rules.
+545. (r71) a scaled formula's bracket glyphs scale with it (2015 MJ 52 2(e) brackets stood at the unscaled places).
+547. (r71) 'affected by...' / '( = ...)': a word's ellipsis is kept (leaders still go, r64).
+549. (r71) a bar 1.1-1.2 pt under a word is its underline even with a line close below (2016 FM 52 'and' left behind).
+550. (r71) a full stop never wraps alone to a new line (6 pt overhang allowed).
+551. (r71) a sub-row whose table top rule sits above its first text gets the 3 pt top margin too.
+552. (r71) the page-break merge (529) never takes a row with its own mark in papers 3 / 5 (2016 ON 51 2(c)(iv)); an 'or'
+     alternative on a new page always joins (2016 ON 42).
+LESSON (r71, process): review every 2010-2016 practical / planning MS at 3/4 of zoom or full zoom, never 2/3 sheets; judge
+against the 2017-19 approved look, not against the print; after each fix re-render ALL of them (fixes broke others 4 times
+in this round: column tables, one-column tables, guidance, marks).

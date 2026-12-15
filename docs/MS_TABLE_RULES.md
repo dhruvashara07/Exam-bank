@@ -360,3 +360,7 @@ row (317).
 - (9702 r70, 527-530) 2010-2016 portrait: a printed planning table is converted to OUR rows (answer + guidance below, codes ->
   marks 1 each, no printed grid); the practical limitations table IS the cell (outer border = our cell edges); no row divider
   at a printed page break; list marks beside the item's first line.
+- 9702 2010-2016 papers 3 / 5 (r71, 531-552): like 2017-19 - one marking point per sub-row (paragraph gap / heading /
+  hanging item / second mark), mark beside the point's first line; never cut inside a ruled table (also cell-by-cell and
+  one-column), a fraction, an unruled column table, an 'or' line or Guidance under its answer; limitations table = whole
+  cell at full font, cells re-wrapped; values table small, our lines; planning uncertainties under their part.
