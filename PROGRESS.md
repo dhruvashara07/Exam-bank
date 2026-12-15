@@ -7,7 +7,8 @@ Read this first in every session. Update it before ending a session.
   tags, question pictures, blind second pass, compare) - 384 parts final in topics/0625/<session>_<paper>.json.
   Level now from the paper (syllabus/0625/paper_levels.json, Dhruv 2026-12-14), pilot levels reset. Old vs current now
   from the change register (docs/SYLLABUS_CHANGES_0625.md, built 2026-12-14); missing booklets 2002-2010 / 2012-2015
-  asked from Dhruv (verify, then extend the register).
+  asked from Dhruv (verify, then extend the register). Dhruv 2026-12-15: content no longer written but implied by
+  the current syllabus = current (syllabus/0625/changes/implied_current.json, 17 items; 2 pilot parts re-pointed).
   WAITING FOR DHRUV: check page T0b https://claude.ai/artifact/Pxih5gDxfcj5h4VB1hnWR3 (11 items: 1 topic rule,
   10 random). Next: db_list collection T0b, apply answers, write docs/TOPIC_RULES.md, update TOPIC_LESSONS accuracy,
   then batch T1 (E3 by year, newest first) with the same method.

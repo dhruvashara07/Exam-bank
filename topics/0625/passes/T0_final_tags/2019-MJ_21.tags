@@ -31,7 +31,7 @@
 31 ; 4.3.3.2 ; ; potential divider, variable p.d. ; .9
 32 ; E2:4.4.S2 E2:4.4.S5 ; ; logic gate, AND gate ; .95
 33 ; E2:4.4.S2 E2:4.4.S5 ; ; logic gates, NOR gate ; .95
-34 ; E2:4.3.3.S1 4.2.4.4 ; ; diode, rectification ; .9 ; register: diode use as a rectifier removed 2023 (diode behaviour stays)
+34 ; 4.2.4.4 4.3.1.2 ; ; diode, rectification ; .9 ; diode as rectifier: implied by current 4.2.4.4 (Dhruv rule 2026-12-15)
 35 ; 4.4.3 ; ; fuse rating ; .95
 36 ; 4.5.5.2 ; ; commutator, d.c. motor ; .95
 37 ; 4.5.1.4 4.5.4.2 ; ; induced current, Lenz's law, force on a current-carrying conductor ; .85

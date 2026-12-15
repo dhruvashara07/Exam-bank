@@ -765,12 +765,11 @@
   },
   "11(b)": {
    "obj": [
-    "E1:4.3(c).S3",
     "E1:4.3(c).S2",
+    "E1:4.3(c).S3",
     "4.3.3.2"
    ],
    "codes": [
-    "E2-4.3.3",
     "E1-4.3(c)",
     "4.3.3"
    ],
@@ -781,15 +780,17 @@
     "transistor"
    ],
    "by": "claude",
-   "conf": 0.9
+   "conf": 0.9,
+   "note": "X is a transistor: the circuit needs transistor switching (removed 2016)"
   },
   "11(c)": {
    "obj": [
+    "E1:4.3(c).S2",
     "E1:4.3(c).S3",
     "4.3.1.1"
    ],
    "codes": [
-    "E2-4.3.3",
+    "E1-4.3(c)",
     "4.3.1"
    ],
    "level": "extended",
@@ -798,7 +799,8 @@
     "temperature-operated alarm"
    ],
    "by": "claude",
-   "conf": 0.9
+   "conf": 0.9,
+   "note": "same transistor circuit (removed 2016)"
   }
  }
 }

@@ -26,7 +26,7 @@ Files: `syllabus/0625/sources.json` (where each PDF came from), `syllabus/0625/m
 **Tagging rule:** current content -> current objective id; content that is not (or only partly) current -> its own
 old objective id from the paper's era list (`E1:...` for 2002-2015 papers, `E2:...` for 2016-2022). The loader
 accepts only old ids the register lists as removed / partly removed, and groups them (`taxonomy.json` 'removed',
-regenerated from the register: 24 groups). 2002-2010 and 2012-2015 booklets are not yet verified (asked Dhruv for them).
+regenerated from the register: 14 groups). **Implied = current** (Dhruv 2026-12-15): an old objective that the current syllabus no longer writes but still implies (a current student can answer it, e.g. 'state Hooke's law', 'mass resists change in motion', diode as rectifier, speed of sound in solids) counts as current and is tagged with the current ids; list with reasons: `syllabus/0625/changes/implied_current.json` (17 items). A part that also needs truly removed content (e.g. a transistor in the circuit) stays old. 2002-2010 and 2012-2015 booklets are not yet verified (asked Dhruv for them).
 
 ## 2. The official names (levels confirmed by Dhruv 2026-12-08)
 
@@ -181,3 +181,6 @@ maths 0607 follow 0625 once the method is settled.
   syllabus/0625/paper_levels.json; practical 5 / 6 = both (Dhruv). Pilot levels reset from it (no re-tagging). Check
   page T0b cut to 14 items (level questions R6, R7, U1 removed). Next: read T0b answers, write TOPIC_RULES.md, then T1
   (include papers 1 and 3: the pilot had only one Core paper).
+- 2026-12-15: Dhruv rule 'implied = current' (TOPICS_PLAN 1b). Register rebuilt (14 removed groups; 2016 partial
+  losses now grouped under their 2002-2015 section). Re-pointed 2019-MJ/21 Q34 (diode rectifier -> current) and
+  2012-MJ/31 Q11(b)(c) (main = transistor switching, removed 2016). All 12 pilot papers: 0 problems.

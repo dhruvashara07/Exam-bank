@@ -381,9 +381,13 @@
     "E2:1.3.S1"
    ],
    "note_2016": "",
-   "last_year": 2022,
-   "status": "removed 2023",
-   "in_current": false
+   "last_year": 2029,
+   "status": "current",
+   "in_current": true,
+   "current": [
+    "1.3.1",
+    "1.5.1.11"
+   ]
   },
   {
    "id": "E1:1.3.S2",
@@ -552,9 +556,10 @@
    ],
    "note_2016": "",
    "last_year": 2029,
-   "status": "partly current",
-   "in_current": "partly",
+   "status": "current",
+   "in_current": true,
    "current": [
+    "1.5.1.10",
     "1.5.1.9"
    ]
   },
@@ -837,18 +842,23 @@
    "section_title": "Energy",
    "tier": "C",
    "text": "Give examples of energy in different forms, including kinetic, gravitational, chemical, strain, nuclear, internal, electrical, light and sound",
-   "in_2016": "PARTIAL",
+   "in_2016": "KEPT",
    "to_2016": [
     "E2:1.7.1.C1"
    ],
-   "note_2016": "kept: kinetic, gravitational, chemical, strain, nuclear, internal; gone: \"electrical, light and sound\" as forms of energy (new treats electrical currents and waves only as transfer routes, E2:1.7.1.C2)",
+   "note_2016": "implied by the current syllabus (Dhruv rule 2026-12-15): energy 'forms' electrical, light, sound = transfers by electrical current and waves",
    "last_year": 2029,
-   "status": "partly current",
-   "in_current": "partly",
+   "status": "current",
+   "in_current": true,
    "current": [
     "1.7.1.1",
     "1.7.1.2"
-   ]
+   ],
+   "implied_current": [
+    "1.7.1.1",
+    "1.7.1.2"
+   ],
+   "implied_why": "energy 'forms' electrical, light, sound = transfers by electrical current and waves"
   },
   {
    "id": "E1:1.6(a).C3",
@@ -923,8 +933,8 @@
    ],
    "note_2016": "now as \"renewability\" in the advantages/disadvantages of each method",
    "last_year": 2029,
-   "status": "partly current",
-   "in_current": "partly",
+   "status": "current",
+   "in_current": true,
    "current": [
     "1.7.3.2"
    ]
@@ -961,8 +971,8 @@
    ],
    "note_2016": "new adds renewability",
    "last_year": 2029,
-   "status": "partly current",
-   "in_current": "partly",
+   "status": "current",
+   "in_current": true,
    "current": [
     "1.7.3.2"
    ]
@@ -1741,8 +1751,8 @@
    ],
    "note_2016": "",
    "last_year": 2029,
-   "status": "partly current",
-   "in_current": "partly",
+   "status": "current",
+   "in_current": true,
    "current": [
     "2.2.3.1",
     "2.2.3.2"
@@ -2264,11 +2274,11 @@
    ],
    "note_2016": "",
    "last_year": 2029,
-   "status": "partly current",
-   "in_current": "partly",
+   "status": "current",
+   "in_current": true,
    "current": [
-    "3.2.2.9",
-    "3.3.7"
+    "3.2.2.5",
+    "3.2.2.9"
    ]
   },
   {
@@ -2420,11 +2430,12 @@
    ],
    "note_2016": "",
    "last_year": 2029,
-   "status": "partly current",
-   "in_current": "partly",
+   "status": "current",
+   "in_current": true,
    "current": [
+    "3.3.2",
     "3.3.3",
-    "3.3.5"
+    "3.3.4"
    ]
   },
   {
@@ -2649,8 +2660,8 @@
    ],
    "note_2016": "\"order of magnitude\" -> \"typical values\"; air -> gases",
    "last_year": 2029,
-   "status": "partly current",
-   "in_current": "partly",
+   "status": "current",
+   "in_current": true,
    "current": [
     "3.4.11",
     "3.4.5"
@@ -2701,17 +2712,21 @@
    "section_title": "Simple phenomena of magnetism",
    "tier": "C",
    "text": "Distinguish between ferrous and non-ferrous materials",
-   "in_2016": "PARTIAL",
+   "in_2016": "KEPT",
    "to_2016": [
     "E2:4.1.C3"
    ],
-   "note_2016": "distinction of materials kept as magnetic/non-magnetic; gone: the terms \"ferrous and non-ferrous\"",
+   "note_2016": "implied by the current syllabus (Dhruv rule 2026-12-15): ferrous / non-ferrous = magnetic / non-magnetic materials",
    "last_year": 2029,
-   "status": "partly current",
-   "in_current": "partly",
+   "status": "current",
+   "in_current": true,
    "current": [
     "4.1.4"
-   ]
+   ],
+   "implied_current": [
+    "4.1.4"
+   ],
+   "implied_why": "ferrous / non-ferrous = magnetic / non-magnetic materials"
   },
   {
    "id": "E1:4.1.C4",
@@ -2783,9 +2798,10 @@
    ],
    "note_2016": "",
    "last_year": 2029,
-   "status": "partly current",
-   "in_current": "partly",
+   "status": "current",
+   "in_current": true,
    "current": [
+    "4.1.3",
     "4.1.9"
    ]
   },
@@ -3242,8 +3258,8 @@
    ],
    "note_2016": "every listed symbol still present",
    "last_year": 2029,
-   "status": "partly current",
-   "in_current": "partly",
+   "status": "current",
+   "in_current": true,
    "current": [
     "4.3.1.1"
    ]
@@ -3452,8 +3468,8 @@
    ],
    "note_2016": "",
    "last_year": 2029,
-   "status": "partly current",
-   "in_current": "partly",
+   "status": "current",
+   "in_current": true,
    "current": [
     "4.3.1.1"
    ]
@@ -3505,8 +3521,8 @@
    ],
    "note_2016": "",
    "last_year": 2029,
-   "status": "partly current",
-   "in_current": "partly",
+   "status": "current",
+   "in_current": true,
    "current": [
     "4.2.4.4",
     "4.3.1.2"
@@ -3538,9 +3554,14 @@
     "E2:4.3.3.S2"
    ],
    "note_2016": "light-sensitive switches and temperature-operated alarms using a relay kept; gone: \"or a transistor\"",
-   "last_year": 2022,
-   "status": "removed 2023",
-   "in_current": false
+   "last_year": 2029,
+   "status": "partly current",
+   "in_current": "partly",
+   "current": [
+    "4.3.1.1",
+    "4.3.3.2",
+    "4.5.3.3"
+   ]
   },
   {
    "id": "E1:4.3(d).S1",
@@ -4001,8 +4022,8 @@
    ],
    "note_2016": "",
    "last_year": 2029,
-   "status": "partly current",
-   "in_current": "partly",
+   "status": "current",
+   "in_current": true,
    "current": [
     "4.5.4.3"
    ]
@@ -4955,13 +4976,21 @@
     "E1:1.3.S1"
    ],
    "note_2011": "",
-   "in_2023": "REMOVED",
-   "to_2023": [],
-   "note_2023": "mass as the property that 'resists' change in motion (inertia); implied only by 1.5.1.11 (F = ma)",
+   "in_2023": "KEPT",
+   "to_2023": [
+    "1.3.1",
+    "1.5.1.11"
+   ],
+   "note_2023": "implied by the current syllabus (Dhruv rule 2026-12-15): mass resisting change in motion follows from F = ma",
    "first_year_checked": 2011,
-   "last_year": 2022,
-   "status": "removed 2023",
-   "in_current": false
+   "last_year": 2029,
+   "status": "current",
+   "in_current": true,
+   "implied_current": [
+    "1.3.1",
+    "1.5.1.11"
+   ],
+   "implied_why": "mass resisting change in motion follows from F = ma"
   },
   {
    "id": "E2:1.3.S2",
@@ -5220,15 +5249,21 @@
     "E1:1.5(a).S2"
    ],
    "note_2011": "new: the term \"spring constant\" for k",
-   "in_2023": "PARTIAL",
+   "in_2023": "KEPT",
    "to_2023": [
-    "1.5.1.9"
+    "1.5.1.9",
+    "1.5.1.10"
    ],
-   "note_2023": "F = kx and spring constant kept (as k = F/x); gone: 'State Hooke's Law' (the named law / its statement); proportionality implied only by 1.5.1.9 1.5.1.10",
+   "note_2023": "implied by the current syllabus (Dhruv rule 2026-12-15): Hooke's law statement = proportionality up to the limit of proportionality, k = F/x",
    "first_year_checked": 2011,
    "last_year": 2029,
-   "status": "partly current",
-   "in_current": "partly"
+   "status": "current",
+   "in_current": true,
+   "implied_current": [
+    "1.5.1.9",
+    "1.5.1.10"
+   ],
+   "implied_why": "Hooke's law statement = proportionality up to the limit of proportionality, k = F/x"
   },
   {
    "id": "E2:1.5.1.S2",
@@ -5742,13 +5777,21 @@
    "from_2011": "NEW",
    "from_ids": [],
    "note_2011": "energy dissipation (spreading out to surroundings)",
-   "in_2023": "REMOVED",
-   "to_2023": [],
-   "note_2023": "energy becomes more spread out (dissipated) in any event or process; not stated in E3 (implied only by 1.7.3.3 efficiency / 1.7.1.6 Sankey diagrams)",
+   "in_2023": "KEPT",
+   "to_2023": [
+    "1.7.3.3",
+    "1.7.1.6"
+   ],
+   "note_2023": "implied by the current syllabus (Dhruv rule 2026-12-15): energy spreading out = wasted energy (efficiency, Sankey diagrams)",
    "first_year_checked": 2016,
-   "last_year": 2022,
-   "status": "removed 2023",
-   "in_current": false
+   "last_year": 2029,
+   "status": "current",
+   "in_current": true,
+   "implied_current": [
+    "1.7.3.3",
+    "1.7.1.6"
+   ],
+   "implied_why": "energy spreading out = wasted energy (efficiency, Sankey diagrams)"
   },
   {
    "id": "E2:1.7.2.C1",
@@ -5783,15 +5826,19 @@
     "E1:1.6(b).C3"
    ],
    "note_2011": "renewability as criterion (old C1 renewable/non-renewable)",
-   "in_2023": "PARTIAL",
+   "in_2023": "KEPT",
    "to_2023": [
     "1.7.3.2"
    ],
-   "note_2023": "advantages/disadvantages by renewability, reliability, scale, environmental impact kept; gone: 'cost' (E3 has 'availability' instead)",
+   "note_2023": "implied by the current syllabus (Dhruv rule 2026-12-15): 'cost' as one more advantage / disadvantage of an energy resource",
    "first_year_checked": 2011,
    "last_year": 2029,
-   "status": "partly current",
-   "in_current": "partly"
+   "status": "current",
+   "in_current": true,
+   "implied_current": [
+    "1.7.3.2"
+   ],
+   "implied_why": "'cost' as one more advantage / disadvantage of an energy resource"
   },
   {
    "id": "E2:1.7.2.C3",
@@ -6260,15 +6307,21 @@
    "from_2011": "NEW",
    "from_ids": [],
    "note_2011": "gas pressure from change of momentum of particles striking the walls",
-   "in_2023": "PARTIAL",
+   "in_2023": "KEPT",
    "to_2023": [
-    "2.1.2.7"
+    "2.1.2.7",
+    "1.6.4"
    ],
-   "note_2023": "gone: 'change of momentum' of the particles striking the walls (new: forces from colliding particles, force per unit area); implied only by 1.6.4 (F = delta p / delta t)",
+   "note_2023": "implied by the current syllabus (Dhruv rule 2026-12-15): gas pressure from change of momentum = force from colliding particles, F = change in momentum / time",
    "first_year_checked": 2016,
    "last_year": 2029,
-   "status": "partly current",
-   "in_current": "partly"
+   "status": "current",
+   "in_current": true,
+   "implied_current": [
+    "2.1.2.7",
+    "1.6.4"
+   ],
+   "implied_why": "gas pressure from change of momentum = force from colliding particles, F = change in momentum / time"
   },
   {
    "id": "E2:2.1.2.S3",
@@ -6767,16 +6820,21 @@
     "E1:2.2(d).C2"
    ],
    "note_2011": "",
-   "in_2023": "PARTIAL",
+   "in_2023": "KEPT",
    "to_2023": [
     "2.2.3.1",
     "2.2.3.2"
    ],
-   "note_2023": "gone: general meaning of 'melting point' and 'boiling point' (for any substance); kept: melting and boiling temperatures of water (2.2.3.2) and melting/boiling at constant temperature (2.2.3.1)",
+   "note_2023": "implied by the current syllabus (Dhruv rule 2026-12-15): meaning of melting / boiling point = melting / boiling at constant temperature",
    "first_year_checked": 2011,
    "last_year": 2029,
-   "status": "partly current",
-   "in_current": "partly"
+   "status": "current",
+   "in_current": true,
+   "implied_current": [
+    "2.2.3.1",
+    "2.2.3.2"
+   ],
+   "implied_why": "meaning of melting / boiling point = melting / boiling at constant temperature"
   },
   {
    "id": "E2:2.2.4.C3",
@@ -7554,16 +7612,21 @@
     "E1:3.2(b).S3"
    ],
    "note_2011": "new: \"explain\" the action of optical fibres",
-   "in_2023": "PARTIAL",
+   "in_2023": "KEPT",
    "to_2023": [
     "3.2.2.9",
-    "3.3.7"
+    "3.2.2.5"
    ],
-   "note_2023": "gone: optical fibres in medicine; 'explain the action' reduced to 'describe the use' (total internal reflection in a fibre implied only by 3.2.2.5); kept: use in (tele)communications",
+   "note_2023": "implied by the current syllabus (Dhruv rule 2026-12-15): optical fibres: total internal reflection and their use",
    "first_year_checked": 2011,
    "last_year": 2029,
-   "status": "partly current",
-   "in_current": "partly"
+   "status": "current",
+   "in_current": true,
+   "implied_current": [
+    "3.2.2.9",
+    "3.2.2.5"
+   ],
+   "implied_why": "optical fibres: total internal reflection and their use"
   },
   {
    "id": "E2:3.2.3.C1",
@@ -7808,16 +7871,23 @@
     "E1:3.2(e).C2"
    ],
    "note_2011": "new: typical properties and uses of radiations in all regions of the spectrum (old: only the four listed roles)",
-   "in_2023": "PARTIAL",
+   "in_2023": "KEPT",
    "to_2023": [
     "3.3.3",
-    "3.3.5"
+    "3.3.4",
+    "3.3.2"
    ],
-   "note_2023": "uses of every region incl. radio/TV (radio), satellite TV and phones (microwaves), appliances/remote controls/intruder alarms (infrared), medicine and security (X-rays) kept; gone: 'typical properties' of the radiations in every region (E3 gives only uses, harmful effects 3.3.4 and some communication reasons 3.3.7)",
+   "note_2023": "implied by the current syllabus (Dhruv rule 2026-12-15): typical properties of EM regions: same speed, uses, harmful effects",
    "first_year_checked": 2011,
    "last_year": 2029,
-   "status": "partly current",
-   "in_current": "partly"
+   "status": "current",
+   "in_current": true,
+   "implied_current": [
+    "3.3.3",
+    "3.3.4",
+    "3.3.2"
+   ],
+   "implied_why": "typical properties of EM regions: same speed, uses, harmful effects"
   },
   {
    "id": "E2:3.3.C4",
@@ -8059,16 +8129,21 @@
     "E1:3.3.S2"
    ],
    "note_2011": "order of magnitude -> typical values",
-   "in_2023": "PARTIAL",
+   "in_2023": "KEPT",
    "to_2023": [
-    "3.4.11",
-    "3.4.5"
+    "3.4.5",
+    "3.4.11"
    ],
-   "note_2023": "typical value in a gas kept (air 330–350 m/s, 3.4.5) and order solids > liquids > gases (3.4.11); gone: typical values of the speed of sound in liquids and in solids",
+   "note_2023": "implied by the current syllabus (Dhruv rule 2026-12-15): speed of sound in liquids / solids: faster than in gases (order of size)",
    "first_year_checked": 2011,
    "last_year": 2029,
-   "status": "partly current",
-   "in_current": "partly"
+   "status": "current",
+   "in_current": true,
+   "implied_current": [
+    "3.4.5",
+    "3.4.11"
+   ],
+   "implied_why": "speed of sound in liquids / solids: faster than in gases (order of size)"
   },
   {
    "id": "E2:4.1.C1",
@@ -8226,15 +8301,21 @@
     "E1:4.1.C7"
    ],
    "note_2011": "",
-   "in_2023": "PARTIAL",
+   "in_2023": "KEPT",
    "to_2023": [
+    "4.1.3",
     "4.1.9"
    ],
-   "note_2023": "uses of permanent magnets and electromagnets kept; gone: distinguishing their 'design' (implied only by 4.1.3 soft iron vs steel)",
+   "note_2023": "implied by the current syllabus (Dhruv rule 2026-12-15): design of permanent magnets vs electromagnets: steel vs soft iron, their uses",
    "first_year_checked": 2011,
    "last_year": 2029,
-   "status": "partly current",
-   "in_current": "partly"
+   "status": "current",
+   "in_current": true,
+   "implied_current": [
+    "4.1.3",
+    "4.1.9"
+   ],
+   "implied_why": "design of permanent magnets vs electromagnets: steel vs soft iron, their uses"
   },
   {
    "id": "E2:4.1.S1",
@@ -8887,15 +8968,19 @@
     "E1:4.3(a).C1"
    ],
    "note_2011": "new components: heaters, thermistors, light-dependent resistors, galvanometers",
-   "in_2023": "PARTIAL",
+   "in_2023": "KEPT",
    "to_2023": [
     "4.3.1.1"
    ],
-   "note_2023": "circuit symbols for sources, switches, fixed/variable resistors, heaters, thermistors, LDRs, lamps, ammeters, voltmeters, magnetising coils, transformers, bells, fuses, relays kept; gone: galvanometers",
+   "note_2023": "implied by the current syllabus (Dhruv rule 2026-12-15): galvanometer = a sensitive current meter in a circuit diagram",
    "first_year_checked": 2011,
    "last_year": 2029,
-   "status": "partly current",
-   "in_current": "partly"
+   "status": "current",
+   "in_current": true,
+   "implied_current": [
+    "4.3.1.1"
+   ],
+   "implied_why": "galvanometer = a sensitive current meter in a circuit diagram"
   },
   {
    "id": "E2:4.3.1.S1",
@@ -9138,15 +9223,19 @@
     "E1:4.3(c).C2"
    ],
    "note_2011": "",
-   "in_2023": "PARTIAL",
+   "in_2023": "KEPT",
    "to_2023": [
     "4.3.1.1"
    ],
-   "note_2023": "gone: 'use as input transducers'; kept: action of thermistors and LDRs as 'know how these components behave in the circuit' (4.3.1.1)",
+   "note_2023": "implied by the current syllabus (Dhruv rule 2026-12-15): thermistor / LDR as input sensors = how these components behave",
    "first_year_checked": 2011,
    "last_year": 2029,
-   "status": "partly current",
-   "in_current": "partly"
+   "status": "current",
+   "in_current": true,
+   "implied_current": [
+    "4.3.1.1"
+   ],
+   "implied_why": "thermistor / LDR as input sensors = how these components behave"
   },
   {
    "id": "E2:4.3.3.C3",
@@ -9181,16 +9270,21 @@
     "E1:4.3(c).S1"
    ],
    "note_2011": "",
-   "in_2023": "PARTIAL",
+   "in_2023": "KEPT",
    "to_2023": [
     "4.2.4.4",
     "4.3.1.2"
    ],
-   "note_2023": "gone: diode use as a rectifier; kept: diode action (behaviour in circuit 4.3.1.2, I-V graph 4.2.4.4)",
+   "note_2023": "implied by the current syllabus (Dhruv rule 2026-12-15): diode as a rectifier: a diode lets current through one way only (I-V graph)",
    "first_year_checked": 2011,
    "last_year": 2029,
-   "status": "partly current",
-   "in_current": "partly"
+   "status": "current",
+   "in_current": true,
+   "implied_current": [
+    "4.2.4.4",
+    "4.3.1.2"
+   ],
+   "implied_why": "diode as a rectifier: a diode lets current through one way only (I-V graph)"
   },
   {
    "id": "E2:4.3.3.S2",
@@ -9203,13 +9297,23 @@
     "E1:4.3(c).S3"
    ],
    "note_2011": "",
-   "in_2023": "REMOVED",
-   "to_2023": [],
-   "note_2023": "light-sensitive switches and temperature-operated alarms with a relay; implied only by 4.3.1.1 and 4.3.3.2 (component behaviour, potential divider)",
+   "in_2023": "KEPT",
+   "to_2023": [
+    "4.3.3.2",
+    "4.3.1.1",
+    "4.5.3.3"
+   ],
+   "note_2023": "implied by the current syllabus (Dhruv rule 2026-12-15): light-sensitive switch / temperature alarm with a relay: potential divider with thermistor or LDR, relay",
    "first_year_checked": 2011,
-   "last_year": 2022,
-   "status": "removed 2023",
-   "in_current": false
+   "last_year": 2029,
+   "status": "current",
+   "in_current": true,
+   "implied_current": [
+    "4.3.3.2",
+    "4.3.1.1",
+    "4.5.3.3"
+   ],
+   "implied_why": "light-sensitive switch / temperature alarm with a relay: potential divider with thermistor or LDR, relay"
   },
   {
    "id": "E2:4.4.S1",
@@ -9894,15 +9998,19 @@
     "E1:4.5(e).S1"
    ],
    "note_2011": "",
-   "in_2023": "PARTIAL",
+   "in_2023": "KEPT",
    "to_2023": [
     "4.5.4.3"
    ],
-   "note_2023": "gone: describing an experiment to show the force on beams of charged particles; kept: the force on such beams (new: determine its direction)",
+   "note_2023": "implied by the current syllabus (Dhruv rule 2026-12-15): force on beams of charged particles",
    "first_year_checked": 2011,
    "last_year": 2029,
-   "status": "partly current",
-   "in_current": "partly"
+   "status": "current",
+   "in_current": true,
+   "implied_current": [
+    "4.5.4.3"
+   ],
+   "implied_why": "force on beams of charged particles"
   },
   {
    "id": "E2:4.6.6.C1",

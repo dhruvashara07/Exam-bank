@@ -42,5 +42,8 @@ Accuracy line per batch at the bottom.
     laws' code with no content). Now: the change register (docs/SYLLABUS_CHANGES_0625.md), built from every booklet,
     objective by objective, two blind passes. Cambridge's own change list is incomplete - always compare objectives.
 15. **Tag old content with the paper's own syllabus id** (E1:... / E2:...), so it can be checked against that booklet.
+16. **'Not written' is not 'removed'.** Before calling old content off-syllabus, ask: can a student of the
+    current syllabus answer it? If yes it is current (Dhruv 2026-12-15); keep the list in changes/implied_current.json.
+    Ask Dhruv in plain words with a real example question, never in register jargon.
 
 Accuracy: T0 pass 1 vs pass 2 agree 319 / 384 (83%), +43 minor; Dhruv's random check: pending (T0b).

@@ -19,6 +19,30 @@ measurement of temperature, barometers / manometers, thermal capacity removed; a
 communications, kWh, space physics added; 'other sections have had learning objectives added and removed'
 (not listed by Cambridge - found below by comparing every objective).
 
+## No longer written, but implied by the current syllabus = CURRENT (Dhruv 2026-12-15)
+
+A student of the current syllabus can answer these, so old questions on them count as current and are tagged with the current objectives. A part that also needs truly removed content (below) stays old.
+
+| Old objective | Old wording | Current objectives | Why |
+| --- | --- | --- | --- |
+| E2:1.3.S1 | Demonstrate an understanding that mass is a property that ‘resists’ change in motion | 1.3.1, 1.5.1.11 | mass resisting change in motion follows from F = ma |
+| E2:1.5.1.S1 | State Hooke’s Law and recall and use the expression F = k x, where k is the spring constant | 1.5.1.9, 1.5.1.10 | Hooke's law statement = proportionality up to the limit of proportionality, k = F/x |
+| E2:1.7.1.S3 | Explain that in any event or process the energy tends to become more spread out among the objects and surround | 1.7.3.3, 1.7.1.6 | energy spreading out = wasted energy (efficiency, Sankey diagrams) |
+| E2:1.7.2.C2 | Give advantages and disadvantages of each method in terms of renewability, cost, reliability, scale and enviro | 1.7.3.2 | 'cost' as one more advantage / disadvantage of an energy resource |
+| E2:2.1.2.S2 | Explain pressure in terms of the change of momentum of the particles striking the walls creating a force | 2.1.2.7, 1.6.4 | gas pressure from change of momentum = force from colliding particles, F = change in momentum / time |
+| E2:2.2.4.C2 | State the meaning of melting point and boiling point | 2.2.3.1, 2.2.3.2 | meaning of melting / boiling point = melting / boiling at constant temperature |
+| E2:3.2.2.S4 | Describe and explain the action of optical fibres particularly in medicine and communications technology | 3.2.2.9, 3.2.2.5 | optical fibres: total internal reflection and their use |
+| E2:3.3.C3 | Describe typical properties and uses of radiations in all the different regions of the electromagnetic spectru | 3.3.3, 3.3.4, 3.3.2 | typical properties of EM regions: same speed, uses, harmful effects |
+| E2:3.4.S2 | State typical values of the speed of sound in gases, liquids and solids | 3.4.5, 3.4.11 | speed of sound in liquids / solids: faster than in gases (order of size) |
+| E2:4.1.C8 | Distinguish between the design and use of permanent magnets and electromagnets | 4.1.3, 4.1.9 | design of permanent magnets vs electromagnets: steel vs soft iron, their uses |
+| E2:4.3.1.C1 | Draw and interpret circuit diagrams containing sources, switches, resistors (fixed and variable), heaters, the | 4.3.1.1 | galvanometer = a sensitive current meter in a circuit diagram |
+| E2:4.3.3.C2 | Describe the action of thermistors and light- dependent resistors and show understanding of their use as input | 4.3.1.1 | thermistor / LDR as input sensors = how these components behave |
+| E2:4.3.3.S1 | Describe the action of a diode and show understanding of its use as a rectifier | 4.2.4.4, 4.3.1.2 | diode as a rectifier: a diode lets current through one way only (I-V graph) |
+| E2:4.3.3.S2 | Recognise and show understanding of circuits operating as light-sensitive switches and temperature-operated al | 4.3.3.2, 4.3.1.1, 4.5.3.3 | light-sensitive switch / temperature alarm with a relay: potential divider with thermistor or LDR, relay |
+| E2:4.6.5.S2 | Describe an experiment to show the corresponding force on beams of charged particles | 4.5.4.3 | force on beams of charged particles |
+| E1:1.6(a).C2 | Give examples of energy in different forms, including kinetic, gravitational, chemical, strain, nuclear, inter | 1.7.1.1, 1.7.1.2 | energy 'forms' electrical, light, sound = transfers by electrical current and waves |
+| E1:4.1.C3 | Distinguish between ferrous and non-ferrous materials | 4.1.4 | ferrous / non-ferrous = magnetic / non-magnetic materials |
+
 ## Content NOT in the current syllabus (old questions on it are marked off-syllabus)
 
 ### In the syllabus up to 2015, removed in 2016
@@ -39,8 +63,6 @@ communications, kWh, space physics added; 'other sections have had learning obje
 | Old objective | Content | Section |
 | --- | --- | --- |
 | E2:1.1.S1 | Understand that a micrometer screw gauge is used to measure very small distances | 1.1 Length and time |
-| E2:1.3.S1 | Demonstrate an understanding that mass is a property that ‘resists’ change in motion | 1.3 Mass and weight |
-| E2:1.7.1.S3 | Explain that in any event or process the energy tends to become more spread out among the objects and surroundings (dissipated) | 1.7.1 Energy |
 | E2:1.8.C3 | Describe the simple mercury barometer and its use in measuring atmospheric pressure | 1.8 Pressure |
 | E2:1.8.C5 | Use and describe the use of a manometer 2 Thermal physics | 1.8 Pressure |
 | E2:2.2.2.C1 | Appreciate how a physical property that varies with temperature may be used for the measurement of temperature, and state examples of such properties | 2.2.2 Measurement of temperature |
@@ -58,7 +80,6 @@ communications, kWh, space physics added; 'other sections have had learning obje
 | E2:4.1.C4 | Describe methods of magnetisation, to include stroking with a magnet, use of direct current (d.c.) in a coil and hammering in a magnetic field | 4.1 Simple phenomena of magnetism |
 | E2:4.1.S2 | Describe methods of demagnetisation, to include hammering, heating and use of alternating current (a.c.) in a coil | 4.1 Simple phenomena of magnetism |
 | E2:4.2.1.S5 | Give an account of charging by induction | 4.2.1 Electric charge |
-| E2:4.3.3.S2 | Recognise and show understanding of circuits operating as light-sensitive switches and temperature-operated alarms (to include the use of a relay) | 4.3.3 Action and use of circuit components |
 | E2:4.4.S2 | Describe the action of NOT, AND, OR, NAND and NOR gates | 4.4 Digital electronics |
 | E2:4.4.S3 | Recall and use the symbols for logic gates | 4.4 Digital electronics |
 | E2:4.4.S4 | Design and understand simple digital circuits combining several logic gates | 4.4 Digital electronics |
@@ -70,24 +91,10 @@ communications, kWh, space physics added; 'other sections have had learning obje
 | --- | --- | --- |
 | E1:1.1.S1 (2016) | kept: a mechanical device for small distances (now named: micrometer screw gauge). Gone: "use and describe the use of" the method - new only requires understanding that a | E2:1.1.C3 E2:1.1.S1 |
 | E1:1.5(e).S2 (2016) | gone: general graphical addition of vectors ("add vectors", not limited to two); new only "resultant of two vectors" (old S3 already said that) | E2:1.5.5.S3 |
-| E1:1.6(a).C2 (2016) | kept: kinetic, gravitational, chemical, strain, nuclear, internal; gone: "electrical, light and sound" as forms of energy (new treats electrical currents and waves only a | E2:1.7.1.C1 |
-| E1:4.1.C3 (2016) | distinction of materials kept as magnetic/non-magnetic; gone: the terms "ferrous and non-ferrous" | E2:4.1.C3 |
 | E1:4.3(a).S1 (2016) | diodes kept; gone: "transistors" in circuit diagrams | E2:4.3.1.S1 |
 | E1:4.3(c).S3 (2016) | light-sensitive switches and temperature-operated alarms using a relay kept; gone: "or a transistor" | E2:4.3.3.S2 |
 | E1:4.3(d).S5 (2016) | recall and use of logic gate symbols kept; gone: the stated requirement to use American ANSI Y32.14 symbols (2022 gives gate symbols only in its Appendix symbol list) | E2:4.4.S3 |
-| E2:1.5.1.S1 | F = kx and spring constant kept (as k = F/x); gone: 'State Hooke's Law' (the named law / its statement); proportionality implied only by 1.5.1.9 1.5.1.10 | 1.5.1.9 |
 | E2:1.5.5.S3 | gone: graphical resultant of two vectors at angles other than 90 degrees, and of vectors other than forces or velocities; kept: two vectors at right angles (forces/veloci | 1.1.7 |
-| E2:1.7.2.C2 | advantages/disadvantages by renewability, reliability, scale, environmental impact kept; gone: 'cost' (E3 has 'availability' instead) | 1.7.3.2 |
-| E2:2.1.2.S2 | gone: 'change of momentum' of the particles striking the walls (new: forces from colliding particles, force per unit area); implied only by 1.6.4 (F = delta p / delta t) | 2.1.2.7 |
-| E2:2.2.4.C2 | gone: general meaning of 'melting point' and 'boiling point' (for any substance); kept: melting and boiling temperatures of water (2.2.3.2) and melting/boiling at constan | 2.2.3.1 2.2.3.2 |
-| E2:3.2.2.S4 | gone: optical fibres in medicine; 'explain the action' reduced to 'describe the use' (total internal reflection in a fibre implied only by 3.2.2.5); kept: use in (tele)co | 3.2.2.9 3.3.7 |
-| E2:3.3.C3 | uses of every region incl. radio/TV (radio), satellite TV and phones (microwaves), appliances/remote controls/intruder alarms (infrared), medicine and security (X-rays) k | 3.3.3 3.3.5 |
-| E2:3.4.S2 | typical value in a gas kept (air 330–350 m/s, 3.4.5) and order solids > liquids > gases (3.4.11); gone: typical values of the speed of sound in liquids and in solids | 3.4.11 3.4.5 |
-| E2:4.1.C8 | uses of permanent magnets and electromagnets kept; gone: distinguishing their 'design' (implied only by 4.1.3 soft iron vs steel) | 4.1.9 |
-| E2:4.3.1.C1 | circuit symbols for sources, switches, fixed/variable resistors, heaters, thermistors, LDRs, lamps, ammeters, voltmeters, magnetising coils, transformers, bells, fuses, r | 4.3.1.1 |
-| E2:4.3.3.C2 | gone: 'use as input transducers'; kept: action of thermistors and LDRs as 'know how these components behave in the circuit' (4.3.1.1) | 4.3.1.1 |
-| E2:4.3.3.S1 | gone: diode use as a rectifier; kept: diode action (behaviour in circuit 4.3.1.2, I-V graph 4.2.4.4) | 4.2.4.4 4.3.1.2 |
-| E2:4.6.5.S2 | gone: describing an experiment to show the force on beams of charged particles; kept: the force on such beams (new: determine its direction) | 4.5.4.3 |
 
 ## Added content
 

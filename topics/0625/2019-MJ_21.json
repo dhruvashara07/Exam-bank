@@ -594,12 +594,12 @@
  "0625_2019MJ_21_q34": {
   "34": {
    "obj": [
-    "E2:4.3.3.S1",
-    "4.2.4.4"
+    "4.2.4.4",
+    "4.3.1.2"
    ],
    "codes": [
-    "E2-4.3.3",
-    "4.2.4"
+    "4.2.4",
+    "4.3.1"
    ],
    "level": "extended",
    "kw": [
@@ -608,7 +608,7 @@
    ],
    "by": "claude",
    "conf": 0.9,
-   "note": "register: diode use as a rectifier removed 2023 (diode behaviour stays)"
+   "note": "diode as rectifier: implied by current 4.2.4.4 (Dhruv rule 2026-12-15)"
   }
  },
  "0625_2019MJ_21_q35": {

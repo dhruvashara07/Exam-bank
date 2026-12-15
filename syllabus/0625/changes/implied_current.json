@@ -1,0 +1,23 @@
+{
+ "_note": "Dhruv's rule (2026-12-15): content the current syllabus no longer writes but still implies counts as CURRENT (a student of the current syllabus can answer it). Applied by pipeline/topics_register.py on top of the resolved mappings. Each entry: old objective -> current objectives that imply it. Content that is NOT implied (micrometer, latent heat, thermometers, thermal capacity, barometer / manometer, magnetising, charging by induction, logic gates, transistors, capacitors, cathode rays, vectors at angles other than 90 degrees) stays old.",
+ "decided": "2026-12-15",
+ "items": {
+  "E2:1.3.S1": [["1.3.1", "1.5.1.11"], "mass resisting change in motion follows from F = ma"],
+  "E2:1.5.1.S1": [["1.5.1.9", "1.5.1.10"], "Hooke's law statement = proportionality up to the limit of proportionality, k = F/x"],
+  "E2:1.7.1.S3": [["1.7.3.3", "1.7.1.6"], "energy spreading out = wasted energy (efficiency, Sankey diagrams)"],
+  "E2:1.7.2.C2": [["1.7.3.2"], "'cost' as one more advantage / disadvantage of an energy resource"],
+  "E2:2.1.2.S2": [["2.1.2.7", "1.6.4"], "gas pressure from change of momentum = force from colliding particles, F = change in momentum / time"],
+  "E2:2.2.4.C2": [["2.2.3.1", "2.2.3.2"], "meaning of melting / boiling point = melting / boiling at constant temperature"],
+  "E2:3.2.2.S4": [["3.2.2.9", "3.2.2.5"], "optical fibres: total internal reflection and their use"],
+  "E2:3.3.C3": [["3.3.3", "3.3.4", "3.3.2"], "typical properties of EM regions: same speed, uses, harmful effects"],
+  "E2:3.4.S2": [["3.4.5", "3.4.11"], "speed of sound in liquids / solids: faster than in gases (order of size)"],
+  "E2:4.1.C8": [["4.1.3", "4.1.9"], "design of permanent magnets vs electromagnets: steel vs soft iron, their uses"],
+  "E2:4.3.1.C1": [["4.3.1.1"], "galvanometer = a sensitive current meter in a circuit diagram"],
+  "E2:4.3.3.C2": [["4.3.1.1"], "thermistor / LDR as input sensors = how these components behave"],
+  "E2:4.3.3.S1": [["4.2.4.4", "4.3.1.2"], "diode as a rectifier: a diode lets current through one way only (I-V graph)"],
+  "E2:4.3.3.S2": [["4.3.3.2", "4.3.1.1", "4.5.3.3"], "light-sensitive switch / temperature alarm with a relay: potential divider with thermistor or LDR, relay"],
+  "E2:4.6.5.S2": [["4.5.4.3"], "force on beams of charged particles"],
+  "E1:1.6(a).C2": [["1.7.1.1", "1.7.1.2"], "energy 'forms' electrical, light, sound = transfers by electrical current and waves"],
+  "E1:4.1.C3": [["4.1.4"], "ferrous / non-ferrous = magnetic / non-magnetic materials"]
+ }
+}
