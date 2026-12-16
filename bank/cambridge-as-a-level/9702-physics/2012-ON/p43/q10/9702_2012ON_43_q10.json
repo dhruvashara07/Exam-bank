@@ -1,0 +1,423 @@
+{
+ "id": "9702_2012ON_43_q10",
+ "number": 10,
+ "segments": [
+  {
+   "page": 20,
+   "bbox": [
+    30.0,
+    61.3,
+    570.0,
+    664.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 42.4,
+    "height_pt": 603.2
+   }
+  }
+ ],
+ "text": "A simple model of one section of a CT scan is shown in Fig. 10.1.\nA\nB\nD\nC\nThe model consists of four voxels with pixel numbers A, B, C and D.\nIn this model, the voxels are viewed in turn along four different directions D1, D2, D3 and D4\nas shown in Fig. 10.2.\nD3\nD2\nD4\nA\nB\nD1\nD\nC\nThe pixel readings in each of the four directions are noted.\nThe total pixel reading for any one direction is 19.\nThe pixel readings for all of the directions are summed to give the pattern of readings shown\nin Fig. 10.3.\n25\n34\n28\n46",
+ "marks": 8,
+ "figures": [
+  {
+   "caption": "Fig. 10.1",
+   "page": 20,
+   "bbox": [
+    246.0,
+    87.5,
+    349.5,
+    198.5
+   ],
+   "id": "9702_2012ON_43_q10_fig10-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 10.2",
+   "page": 20,
+   "bbox": [
+    172.5,
+    272.5,
+    423.0,
+    478.0
+   ],
+   "id": "9702_2012ON_43_q10_fig10-2",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 10.3",
+   "page": 20,
+   "bbox": [
+    246.0,
+    551.5,
+    349.5,
+    662.5
+   ],
+   "id": "9702_2012ON_43_q10_fig10-3",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 20,
+     "bbox": [
+      30.0,
+      671.3,
+      570.0,
+      716.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "background reading =  ……[1]",
+      "working_gap_pt": 15.8,
+      "height_pt": 45.2
+     }
+    }
+   ],
+   "text": "State the background reading in this model.\nbackground reading =  ..................................................[1]",
+   "marks": 1,
+   "path": "10(a)",
+   "mark_scheme": [
+    {
+     "label": "10(a)",
+     "text": "",
+     "codes": [
+      "B1",
+      "[1]"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        36.0,
+        489.3,
+        559.0,
+        510.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "State the background reading in this model.",
+     "text": "State the background reading in this model."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "background reading ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 21,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      187.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 20.7,
+      "height_pt": 126.2
+     }
+    }
+   ],
+   "text": "Determine each of the pixel readings.\nA =\nB =\n............\n............\nD =\nC =\n............\n............\n[4]",
+   "marks": 4,
+   "path": "10(b)",
+   "mark_scheme": [
+    {
+     "label": "10(b)",
+     "text": "",
+     "codes": [
+      "A1",
+      "A1",
+      "A1",
+      "A1",
+      "[4]"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        36.0,
+        527.2,
+        559.0,
+        598.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Determine each of the pixel readings.",
+     "text": "Determine each of the pixel readings."
+    },
+    {
+     "type": "text",
+     "html": "<i>A </i>= <i>B </i>=",
+     "text": "A = B ="
+    },
+    {
+     "type": "text",
+     "html": "<i>D </i>= <i>C </i>=",
+     "text": "D = C ="
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 21,
+     "bbox": [
+      30.0,
+      207.2,
+      570.0,
+      226.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 19.3
+     }
+    }
+   ],
+   "text": "Use your answers in (b) to determine the pixel readings along",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 21,
+       "bbox": [
+        30.0,
+        233.2,
+        570.0,
+        278.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 12.5,
+        "height_pt": 45.3
+       }
+      }
+     ],
+     "text": "the direction D3,\n..............................................................................................................................[1]",
+     "marks": 1,
+     "path": "10(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "10(c)(i)",
+       "text": "",
+       "codes": [
+        "B1",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          615.7,
+          559.0,
+          636.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the direction D<sub>3</sub>,",
+       "text": "the direction D3,"
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 21,
+       "bbox": [
+        30.0,
+        285.2,
+        570.0,
+        330.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 12.5,
+        "height_pt": 45.3
+       }
+      }
+     ],
+     "text": "the direction D4.\n..............................................................................................................................[2]",
+     "marks": 2,
+     "path": "10(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "10(c)(ii)",
+       "text": "Three numbers and ‘outside’ numbers are either 2,9 or 9,2 (A,C or v.v.)",
+       "codes": [
+        "B1",
+        "B1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          641.1,
+          559.0,
+          674.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the direction D<sub>4</sub>.",
+       "text": "the direction D4."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "10(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Use your answers in <b>(b)</b> to determine the pixel readings along",
+     "text": "Use your answers in (b) to determine the pixel readings along"
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2012,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 3,
+ "paper_code": "9702/43",
+ "paper_type": "a_level_structured",
+ "total_marks": 8,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A simple model of one section of a CT scan is shown in Fig. 10.1.",
+   "text": "A simple model of one section of a CT scan is shown in Fig. 10.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2012ON_43_q10_fig10-1",
+   "caption": "Fig. 10.1"
+  },
+  {
+   "type": "text",
+   "html": "The model consists of four voxels with pixel numbers <i>A</i>, <i>B</i>, <i>C</i> and <i>D</i>.",
+   "text": "The model consists of four voxels with pixel numbers A, B, C and D."
+  },
+  {
+   "type": "text",
+   "html": "In this model, the voxels are viewed in turn along four different directions D<sub>1</sub>, D<sub>2</sub>, D<sub>3</sub> and D<sub>4</sub> as shown in Fig. 10.2.",
+   "text": "In this model, the voxels are viewed in turn along four different directions D1, D2, D3 and D4 as shown in Fig. 10.2."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2012ON_43_q10_fig10-2",
+   "caption": "Fig. 10.2"
+  },
+  {
+   "type": "text",
+   "html": "The pixel readings in each of the four directions are noted. The total pixel reading for any one direction is 19. The pixel readings for all of the directions are summed to give the pattern of readings shown in Fig. 10.3.",
+   "text": "The pixel readings in each of the four directions are noted. The total pixel reading for any one direction is 19. The pixel readings for all of the directions are summed to give the pattern of readings shown in Fig. 10.3."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2012ON_43_q10_fig10-3",
+   "caption": "Fig. 10.3"
+  }
+ ]
+}

@@ -1,0 +1,350 @@
+{
+ "id": "9702_2012ON_41_q09",
+ "number": 9,
+ "segments": [
+  {
+   "page": 16,
+   "bbox": [
+    30.0,
+    126.3,
+    570.0,
+    156.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 4.0,
+    "height_pt": 30.2
+   }
+  }
+ ],
+ "text": "9\nAn operational amplifier (op-amp) may be used as part of the processing unit in an electronic\nsensor.",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 9.1",
+   "page": 16,
+   "bbox": [
+    117.5,
+    310.5,
+    494.0,
+    497.5
+   ],
+   "id": "9702_2012ON_41_q09b_fig9-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 9.2",
+   "page": 17,
+   "bbox": [
+    85.5,
+    66.0,
+    519.0,
+    396.0
+   ],
+   "id": "9702_2012ON_41_q09bi_fig9-2",
+   "part": "(b)(i)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      165.3,
+      570.0,
+      275.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 110.2
+     }
+    }
+   ],
+   "text": "State three properties of an ideal op-amp.\n1.  ......................................................................................................................................\n2.  ......................................................................................................................................\n3.  ......................................................................................................................................\n[3]",
+   "marks": 3,
+   "path": "9(a)",
+   "mark_scheme": [
+    {
+     "label": "9(a)",
+     "text": "",
+     "codes": [
+      "B3",
+      "[3]"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        36.0,
+        96.7,
+        559.0,
+        181.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "State three properties of an ideal op-amp.",
+     "text": "State three properties of an ideal op-amp."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "1."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "2."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "3."
+    },
+    {
+     "type": "answer",
+     "kind": "lines"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      282.3,
+      570.0,
+      499.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 57.4,
+      "height_pt": 217.2
+     }
+    }
+   ],
+   "text": "A comparator circuit incorporating an ideal op-amp is shown in Fig. 9.1.\n+5V\n–\n+\nV1\nVOUT\n–5V\nV2",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        30.0,
+        506.3,
+        570.0,
+        549.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 43.2
+       }
+      },
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        65.0,
+        570.0,
+        426.0
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 20.2,
+        "height_pt": 361.0
+       }
+      }
+     ],
+     "text": "In one application of the comparator, V2 is kept constant at +1.5 V.\nThe variation with time tof the potential V1 is shown in Fig. 9.2. The potential V2 is\nalso shown.\n10\n8\npotential\n/V\n6\n4\nV2\n2\n0\nt\nV1\n–2\n–4\n–6\n–8\n–10\nOn Fig. 9.2, show the variation with time t  of the output potential VOUT .\n[4]",
+     "marks": 4,
+     "path": "9(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "9(b)(i)",
+       "text": "correct cross-over points where V = V\n2\n1\namplitude 5 V\ncorrect polarity (positive at t = 0)",
+       "codes": [
+        "M1",
+        "A1",
+        "A1",
+        "A1",
+        "[4]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          197.9,
+          559.0,
+          257.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "In one application of the comparator, <i>V</i><sub>2</sub> is kept constant at +1.5 V. The variation with time <i>t</i> of the potential <i>V</i><sub>1</sub> is shown in Fig. 9.2. The potential <i>V</i><sub>2</sub> is also shown.",
+       "text": "In one application of the comparator, V2 is kept constant at +1.5 V. The variation with time t of the potential V1 is shown in Fig. 9.2. The potential V2 is also shown."
+      },
+      {
+       "type": "figure",
+       "id": "9702_2012ON_41_q09bi_fig9-2",
+       "caption": "Fig. 9.2"
+      },
+      {
+       "type": "text",
+       "html": "On Fig. 9.2, show the variation with time <i>t</i> of the output potential <i>V</i><sub>OUT </sub>.",
+       "text": "On Fig. 9.2, show the variation with time t of the output potential VOUT ."
+      },
+      {
+       "type": "marks",
+       "value": 4
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        430.8,
+        570.0,
+        502.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 71.2
+       }
+      }
+     ],
+     "text": "Two light-emitting diodes (LEDs) R and G are connected to the output of the\nop-amp in Fig. 9.1 such that R emits light for a longer time than G.\nOn Fig. 9.1, draw the symbols for the two diodes connected to the output of the\nop-amp and label the diodes R and G.\n[3]",
+     "marks": 3,
+     "path": "9(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "9(b)(ii)",
+       "text": "diodes connected correctly between V\nand earth\nOUT\ncorrect polarity consistent with graph in (i)\n(R points ‘down’ if (i) correct)",
+       "codes": [
+        "M1",
+        "A1",
+        "A1",
+        "[3]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          261.1,
+          559.0,
+          320.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Two light-emitting diodes (LEDs) R and G are connected to the output of the op-amp in Fig. 9.1 such that R emits light for a longer time than G.",
+       "text": "Two light-emitting diodes (LEDs) R and G are connected to the output of the op-amp in Fig. 9.1 such that R emits light for a longer time than G."
+      },
+      {
+       "type": "text",
+       "html": "On Fig. 9.1, draw the symbols for the two diodes connected to the output of the op-amp and label the diodes R and G.",
+       "text": "On Fig. 9.1, draw the symbols for the two diodes connected to the output of the op-amp and label the diodes R and G."
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "9(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A comparator circuit incorporating an ideal op-amp is shown in Fig. 9.1.",
+     "text": "A comparator circuit incorporating an ideal op-amp is shown in Fig. 9.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2012ON_41_q09b_fig9-1",
+     "caption": "Fig. 9.1"
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2012,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 1,
+ "paper_code": "9702/41",
+ "paper_type": "a_level_structured",
+ "total_marks": 10,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "An operational amplifier (op-amp) may be used as part of the processing unit in an electronic sensor.",
+   "text": "An operational amplifier (op-amp) may be used as part of the processing unit in an electronic sensor."
+  }
+ ]
+}

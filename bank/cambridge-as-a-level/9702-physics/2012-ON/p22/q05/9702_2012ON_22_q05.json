@@ -1,0 +1,351 @@
+{
+ "id": "9702_2012ON_22_q05",
+ "number": 5,
+ "segments": [
+  {
+   "page": 9,
+   "bbox": [
+    30.0,
+    61.3,
+    570.0,
+    310.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 24.3,
+    "height_pt": 248.7
+   }
+  }
+ ],
+ "text": "5\nFig. 5.1 shows a 12 V power supply with negligible internal resistance connected to a uniform\nmetal wire AB. The wire has length 1.00 m and resistance 10 Ω. Two resistors of resistance\n4.0 Ω and 2.0 Ω are connected in series across the wire.\n12V\nI1\nI2\nC\nmetal wire\nA\nB\n40cm\nI3\n4.01\n2.01\nD\nCurrents І1, І2 and І3 in the circuit are as shown in Fig. 5.1.",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 5.1",
+   "page": 9,
+   "bbox": [
+    171.0,
+    115.5,
+    399.0,
+    280.5
+   ],
+   "id": "9702_2012ON_22_q05_fig5-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        30.0,
+        314.9,
+        570.0,
+        360.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 12.5,
+        "height_pt": 45.6
+       }
+      }
+     ],
+     "text": "Use Kirchhoff’s first law to state a relationship between І1, І2 and І3.\n..............................................................................................................................[1]",
+     "marks": 1,
+     "path": "5(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "5(a)(i)",
+       "text": "1\n2\n3",
+       "codes": [
+        "B1",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          441.9,
+          559.0,
+          463.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Use Kirchhoff’s first law to state a relationship between <i>І</i><sub>1</sub>, <i>І</i><sub>2</sub> and <i>І</i><sub>3</sub>.",
+       "text": "Use Kirchhoff’s first law to state a relationship between І1, І2 and І3."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        30.0,
+        366.9,
+        570.0,
+        482.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "І1 =  …… A [3]",
+        "working_gap_pt": 77.9,
+        "height_pt": 115.1
+       }
+      }
+     ],
+     "text": "Calculate І1.\nІ1 =  .............................................. A [3]",
+     "marks": 3,
+     "path": "5(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "5(a)(ii)",
+       "text": "or І = 12 / 10 (= 1.2 A)\n2\n–1\nR = [1/6 + 1 / 10]\n[total R = 3.75 Ω] or І = 12 / 6\n(= 2.0 A)\n3\nІ = 12 / 3.75 = 3.2 A\nor І = 1.2 + 2.0 = 3.2 A\n1\n1",
+       "codes": [
+        "C1",
+        "C1",
+        "A1",
+        "[3]"
+       ],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          467.9,
+          559.0,
+          516.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate <i>І</i><sub>1</sub>.",
+       "text": "Calculate І1."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "І1 =",
+       "unit": "A"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        30.0,
+        487.4,
+        570.0,
+        627.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "x =  …… [3]",
+        "working_gap_pt": 78.0,
+        "height_pt": 140.1
+       }
+      }
+     ],
+     "text": "Calculate the ratio x, where\npower in metal wire\nx =\npower in series resistors .\nx =  ................................................. [3]",
+     "marks": 3,
+     "path": "5(a)(iii)",
+     "mark_scheme": [
+      {
+       "label": "5(a)(iii)",
+       "text": "2\n2\n2\npower in wire\nI R\nVI\nV /R\n2\n2 w\n2\nw\nx =\n=\nor\nor\n2\npower in series resistors\nI R\nVI\nV /R\n2\n3\n3 s\ns\nx = 12 × 1.2 / 12 × 2.0 = 0.6(0) allow 3 / 5 or 3:5",
+       "codes": [
+        "C1",
+        "C1",
+        "A1",
+        "[3]"
+       ],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          520.8,
+          559.0,
+          616.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the ratio <i>x</i>, where",
+       "text": "Calculate the ratio x, where"
+      },
+      {
+       "type": "text",
+       "html": "<i>x</i> = \\(\\frac{\\text{power in metal wire}}{\\text{power in series resistors}}\\) .",
+       "text": "x = (power in metal wire)/(power in series resistors) ."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "x ="
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "5(a)"
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 9,
+     "bbox": [
+      30.0,
+      633.9,
+      570.0,
+      787.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "p.d. =  …… V [3]",
+      "working_gap_pt": 110.3,
+      "height_pt": 153.1
+     }
+    }
+   ],
+   "text": "Calculate the potential difference (p.d.) between the points C and D, as shown in Fig. 5.1.\nThe distance AC is 40 cm and D is the point between the two series resistors.\np.d. =  .............................................. V [3]",
+   "marks": 3,
+   "path": "5(b)",
+   "mark_scheme": [
+    {
+     "label": "5(b)",
+     "text": "",
+     "codes": [
+      "C1",
+      "C1",
+      "A1",
+      "[3]"
+     ],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        634.0,
+        559.0,
+        680.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Calculate the potential difference (p.d.) between the points C and D, as shown in Fig. 5.1. The distance AC is 40 cm and D is the point between the two series resistors.",
+     "text": "Calculate the potential difference (p.d.) between the points C and D, as shown in Fig. 5.1. The distance AC is 40 cm and D is the point between the two series resistors."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "p.d. =",
+     "unit": "V"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2012,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 2,
+ "variant": 2,
+ "paper_code": "9702/22",
+ "paper_type": "as_structured",
+ "total_marks": 10,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "Fig. 5.1 shows a 12 V power supply with negligible internal resistance connected to a uniform metal wire AB. The wire has length 1.00 m and resistance 10 Ω. Two resistors of resistance 4.0 Ω and 2.0 Ω are connected in series across the wire.",
+   "text": "Fig. 5.1 shows a 12 V power supply with negligible internal resistance connected to a uniform metal wire AB. The wire has length 1.00 m and resistance 10 Ω. Two resistors of resistance 4.0 Ω and 2.0 Ω are connected in series across the wire."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2012ON_22_q05_fig5-1",
+   "caption": "Fig. 5.1"
+  },
+  {
+   "type": "text",
+   "html": "Currents <i>І</i><sub>1</sub>, <i>І</i><sub>2</sub> and <i>І</i><sub>3</sub> in the circuit are as shown in Fig. 5.1.",
+   "text": "Currents І1, І2 and І3 in the circuit are as shown in Fig. 5.1."
+  }
+ ]
+}

@@ -1,0 +1,285 @@
+{
+ "id": "9702_2012ON_42_q12",
+ "number": 12,
+ "segments": [],
+ "text": "",
+ "marks": 7,
+ "figures": [
+  {
+   "caption": "Fig. 12.1",
+   "page": 20,
+   "bbox": [
+    119.0,
+    310.5,
+    503.0,
+    464.0
+   ],
+   "id": "9702_2012ON_42_q12b_fig12-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 20,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      80.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 19.2
+     }
+    }
+   ],
+   "text": "Wire pairs used for the transmission of telephone signals are subject to cross-linking.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 20,
+       "bbox": [
+        30.0,
+        87.3,
+        570.0,
+        158.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 71.2
+       }
+      }
+     ],
+     "text": "Explain what is meant by cross-linking.\n..................................................................................................................................\n..............................................................................................................................[1]",
+     "marks": 1,
+     "path": "12(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "12(a)(i)",
+       "text": "",
+       "codes": [
+        "B1",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          703.8,
+          559.0,
+          725.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Explain what is meant by <i>cross-linking</i>.",
+       "text": "Explain what is meant by cross-linking."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 20,
+       "bbox": [
+        30.0,
+        165.3,
+        570.0,
+        262.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 97.2
+       }
+      }
+     ],
+     "text": "Suggest why cross-linking in coaxial cables is much less than in wire pairs.\n..................................................................................................................................\n..................................................................................................................................\n..............................................................................................................................[2]",
+     "marks": 2,
+     "path": "12(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "12(a)(ii)",
+       "text": "outer shields the core from noise / external signals",
+       "codes": [
+        "B1",
+        "B1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          729.1,
+          559.0,
+          763.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Suggest why cross-linking in coaxial cables is much less than in wire pairs.",
+       "text": "Suggest why cross-linking in coaxial cables is much less than in wire pairs."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "12(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Wire pairs used for the transmission of telephone signals are subject to cross-linking.",
+     "text": "Wire pairs used for the transmission of telephone signals are subject to cross-linking."
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 20,
+     "bbox": [
+      30.0,
+      269.3,
+      570.0,
+      727.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "attenuation per unit length =  …… dB km–1 [4]",
+      "working_gap_pt": 171.0,
+      "height_pt": 457.7
+     }
+    }
+   ],
+   "text": "A wire pair has a length of 1.4 km and is connected to a receiver, as illustrated in\nFig. 12.1.\nwire pair\nconstant noise\npower 3.8 × 10–8W\ninput signal\nreceiver\npower 3.0 × 10–3W\n1.4km\nThe constant noise power in the wire pair is 3.8 × 10–8 W.\nFor an input signal to the wire pair of 3.0 × 10–3 W, the signal-to-noise ratio at the\nreceiver is 25 dB.\nCalculate the attenuation per unit length for the wire pair.\nattenuation per unit length =  ................................... dB km–1 [4]",
+   "marks": 4,
+   "path": "12(b)",
+   "mark_scheme": [
+    {
+     "label": "12(b)",
+     "text": "2\n1\n2.5\n–8\n× 3.8 × 10\n–5\n= 1.2 × 10 W\n–3\n–5\n= 24 dB\n–1\n= 17 dB km",
+     "codes": [
+      "C1",
+      "C1",
+      "C1",
+      "A1",
+      "[4]"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        36.0,
+        71.4,
+        559.0,
+        181.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A wire pair has a length of 1.4 km and is connected to a receiver, as illustrated in Fig. 12.1.",
+     "text": "A wire pair has a length of 1.4 km and is connected to a receiver, as illustrated in Fig. 12.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2012ON_42_q12b_fig12-1",
+     "caption": "Fig. 12.1"
+    },
+    {
+     "type": "text",
+     "html": "The constant noise power in the wire pair is 3.8 × 10<sup>–8 </sup>W. For an input signal to the wire pair of 3.0 × 10<sup>–3 </sup>W, the signal-to-noise ratio at the receiver is 25 dB.",
+     "text": "The constant noise power in the wire pair is 3.8 × 10–8 W. For an input signal to the wire pair of 3.0 × 10–3 W, the signal-to-noise ratio at the receiver is 25 dB."
+    },
+    {
+     "type": "text",
+     "html": "Calculate the attenuation per unit length for the wire pair.",
+     "text": "Calculate the attenuation per unit length for the wire pair."
+    },
+    {
+     "type": "text",
+     "html": "attenuation per unit length = …… dB km<sup>–1</sup>",
+     "text": "attenuation per unit length = …… dB km–1"
+    },
+    {
+     "type": "marks",
+     "value": 4
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2012,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "total_marks": 7,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}
