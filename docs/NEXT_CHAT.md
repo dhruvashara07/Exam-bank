@@ -10,13 +10,16 @@ messages short.
 
 # Pipeline track: AS & A Level Physics 9702 (its own chat)
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: you are
-the PIPELINE track; read docs/ALEVEL_PLAN.md first (sections 3b-7), PROGRESS 'PIPELINE NEXT'. Section 5 (usage budget) applies.
-Task: batch A4 = 9702 2015-FM .. 2017-ON (ALEVEL_PLAN 5) with the full cycle (two passes, Claude check, review round, fix,
-approve). 2015-2016 mark schemes are portrait text (472 / 475 area); 2017 the first landscape tables. Watch the A2/A3 classes:
-LaTeX options (506 / 512: read every picture option with alevel_tex), big brackets (503), tick tables (504), empty bands
-(509), margin mark boxes (516), scanned MS pictures (505 / 508: list every one in the round). (C1)/(A1) brackets stay
-(Dhruv r69). Known 498-500, 513-515. Everything 9702-gated; 0625 / 0607 / 0620 must not move (golden 0). Ask me with
-options only for real decisions. Keep messages short.
+the PIPELINE track; read docs/ALEVEL_PLAN.md (sections 3b-7), PROGRESS 'PIPELINE NEXT', ERROR_PATTERNS 517-554 and
+MS_TABLE_RULES (9702 2010-2016 lines). Section 5 (usage budget) applies.
+Task: finish batch A4 (9702 2015-MJ .. 2017-ON). Round 72 is closed (review/rounds/72.json): 7 wrong, mostly ONE class -
+the 2010-2016 practical / planning MS must REFLOW text to the whole Answer cell width and take extra lines (never keep the
+printed line breaks, never shrink / scale a long formula or a method-of-analysis cell); plus '1/I' unreadable (question and
+MS) and 'pi' crowding 'E'. First render all 60 distinct 2015-16 practical / planning MS (ms_compare --zoom, left half, 3/4
+size) and list every place text stops short of the cell edge or a formula is scaled / overlapped; fix as classes (9702
+2010-16 gated); re-render all 60 after EVERY change; golden 0, freeze proof 0, push with pipeline/push.sh, GitHub rebuild of
+the A4 sessions (must equal local), round 73 (the 7 + calibration) on the review page, then approve A4 with approve.py, docs,
+NEXT line. Ask me with options only for real decisions. Keep messages short.
 
 # Prompt for the next chat
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: git pull,

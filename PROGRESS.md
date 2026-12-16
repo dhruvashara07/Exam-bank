@@ -12,13 +12,17 @@ Read this first in every session. Update it before ending a session.
   WAITING FOR DHRUV: check page T0b https://claude.ai/artifact/Pxih5gDxfcj5h4VB1hnWR3 (11 items: 1 topic rule,
   10 random). Next: db_list collection T0b, apply answers, write docs/TOPIC_RULES.md, update TOPIC_LESSONS accuracy,
   then batch T1 (E3 by year, newest first) with the same method.
-- PIPELINE NEXT (pipeline track, docs/ALEVEL_PLAN.md): 2026-12-15 (chat 5) A4 = 9702 2015-MJ .. 2017-ON, 112 papers (no 9702
-  2015 FM). Round 70: 4 ok / 11 wrong -> classes 527-530. Round 71: 6 ok / 10 wrong -> Dhruv decided 'like 2017-19' (sub-row
-  per marking point, bold heading sub-rows, full-font limitations table, small values table, uncertainties under their part);
-  classes 531-552; all 60 distinct 2015-16 practical / planning MS re-read at 3/4 zoom after the last change.
-  WAITING FOR DHRUV: round 72 (r71 wrong items + new calibration). NEXT: read feedback_r72, fix as classes, approve A4,
-  docs, then A5 (2010-2014, split) in a FRESH chat: the same 2010-2016 code paths apply - re-render every practical /
-  planning MS after each fix (ERROR_PATTERNS 'LESSON (r71)').
+- PIPELINE NEXT (pipeline track, docs/ALEVEL_PLAN.md): 2026-12-16 A4 = 9702 2015-MJ .. 2017-ON, 112 papers (no 2015 FM).
+  Round 70: 4 ok / 11 wrong (527-530). Round 71: 6 ok / 10 wrong -> 'like 2017-19' decisions, classes 531-554 (ERROR_PATTERNS).
+  Round 72 (closed, review/rounds/72.json): 11 ok / 7 wrong. Dhruv r72 = ONE main class: REFLOW, not the printed line breaks -
+  answer text must use the whole Answer cell width (2015 MJ 51 q2, 2016 MJ 52 q2), take extra lines instead of squeezing /
+  scaling a long formula (2015 MJ 52 2(e): no scale, wrap; its last bracket broken), method-of-analysis cells congested with
+  overlapping fractions and a smaller font (2015 MJ 51 q1, 2016 MJ 52 q1; also no empty gap between its last 2 lines); plus
+  '1/I' unreadable in question AND MS (2015 ON 51 q2 - check the question picture / LaTeX too), 'pi' too close to 'E' in
+  2016 MJ 51 q2 first MS cell (check the formula spacing; answer Dhruv's 'do we use LaTeX' question: MS formulas are PDF text
+  laid out by ms_layout, question pictures by alevel_tex).
+  NEXT: fix as classes (9702 2010-16 gated), re-render ALL 60 distinct 2015-16 practical / planning MS after every change
+  (ERROR_PATTERNS 'LESSON (r71)'), round 73 = the 7 + calibration, then approve A4, docs, then A5 (2010-2014).
 
 ## Chemistry 0620 (started 2026-11-25) - plan: docs/CHEM_PLAN.md, entry: docs/START_HERE.md, steps: docs/PLAYBOOK.md
 - 2026-11-25: analysis + CHEM_PLAN.md (Dhruv's decisions D1-D4: Unicode like physics + LaTeX only where needed; MS columns
