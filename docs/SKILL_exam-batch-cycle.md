@@ -259,3 +259,7 @@ MATHS_PLAN.md if the plan changed; docs/NEXT_CHAT.md prompt; `pipeline/push.sh`;
   the first line), not the print. Before a round: render every distinct practical / planning MS of the batch at 3/4 zoom
   (ms_compare --zoom, left half), and after EVERY layout fix render all of them again - a fix for one paper silently breaks
   others (column tables without rules, one-column ruled tables, guidance, mark counts). Count marks per question too.
+- (r72) Our MS is OUR layout: never copy the printed line breaks - a full printed line continues on the line above (fill
+  the whole Answer cell); a formula or a graph-option stack takes extra lines, never scaled; never split a glued / operator
+  run; after each change diff the DATA of every changed file (a font leak into label / Total templates was invisible on
+  the target pictures). ERROR_PATTERNS 555-562.

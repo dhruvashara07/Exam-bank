@@ -10,16 +10,14 @@ messages short.
 
 # Pipeline track: AS & A Level Physics 9702 (its own chat)
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: you are
-the PIPELINE track; read docs/ALEVEL_PLAN.md (sections 3b-7), PROGRESS 'PIPELINE NEXT', ERROR_PATTERNS 517-554 and
+the PIPELINE track; read docs/ALEVEL_PLAN.md (sections 3b-7), PROGRESS 'PIPELINE NEXT', ERROR_PATTERNS 517-562 and
 MS_TABLE_RULES (9702 2010-2016 lines). Section 5 (usage budget) applies.
-Task: finish batch A4 (9702 2015-MJ .. 2017-ON). Round 72 is closed (review/rounds/72.json): 7 wrong, mostly ONE class -
-the 2010-2016 practical / planning MS must REFLOW text to the whole Answer cell width and take extra lines (never keep the
-printed line breaks, never shrink / scale a long formula or a method-of-analysis cell); plus '1/I' unreadable (question and
-MS) and 'pi' crowding 'E'. First render all 60 distinct 2015-16 practical / planning MS (ms_compare --zoom, left half, 3/4
-size) and list every place text stops short of the cell edge or a formula is scaled / overlapped; fix as classes (9702
-2010-16 gated); re-render all 60 after EVERY change; golden 0, freeze proof 0, push with pipeline/push.sh, GitHub rebuild of
-the A4 sessions (must equal local), round 73 (the 7 + calibration) on the review page, then approve A4 with approve.py, docs,
-NEXT line. Ask me with options only for real decisions. Keep messages short.
+Task: finish batch A4 (9702 2015-MJ .. 2017-ON). Round 73 is on the shared review page
+(https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8, collection feedback_r73): read my answers, close the round
+(review_round.py close 73). Any 'wrong' item: fix as a class (9702 2010-16 papers 3 / 5 gated, ERROR_PATTERNS 555-562 are the
+reflow rules), re-render all 62 distinct 2015-16 practical / planning MS after EVERY change and diff their data, golden 0,
+freeze proof 0, push with pipeline/push.sh, GitHub rebuild of the touched sessions (must equal local). Then approve A4 (112
+papers) with approve.py, docs, NEXT line; then A5 (2010-2014). Ask me with options only for real decisions. Keep messages short.
 
 # Prompt for the next chat
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: git pull,

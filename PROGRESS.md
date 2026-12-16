@@ -21,8 +21,14 @@ Read this first in every session. Update it before ending a session.
   '1/I' unreadable in question AND MS (2015 ON 51 q2 - check the question picture / LaTeX too), 'pi' too close to 'E' in
   2016 MJ 51 q2 first MS cell (check the formula spacing; answer Dhruv's 'do we use LaTeX' question: MS formulas are PDF text
   laid out by ms_layout, question pictures by alevel_tex).
-  NEXT: fix as classes (9702 2010-16 gated), re-render ALL 60 distinct 2015-16 practical / planning MS after every change
-  (ERROR_PATTERNS 'LESSON (r71)'), round 73 = the 7 + calibration, then approve A4, docs, then A5 (2010-2014).
+  2026-12-16: r72 fixed as ONE class for papers 3 / 5 (ERROR_PATTERNS 555-562): fill reflow to the whole Answer cell, formulas /
+  graph lists flow onto extra lines (never scaled), operator / glued runs never split, 10 pt lines at 11 pt, gaps closed, tall
+  brackets whole, Verdana I serif (key 'gi', 9702 2010-17, question + MS), Greek letters clear. All 62 distinct 2015-16
+  practical / planning MS re-rendered after every change (+ data-level diffs). Golden 0, freeze 0 (0625/0620/0607 old vs new
+  identical). Pushed 4cd16eee5; GitHub rebuild of all 8 A4 sessions (run 49755919529) = local (only checked_at stamps differ).
+  Round 73 (13 items: the 7 + 6 calibration) on the shared page https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8.
+  NEXT: read round 73 (db_list feedback_r73 on that page), close it (review_round.py close 73), fix any wrong as classes (same
+  re-render-all-62 rule), then approve A4 (112 papers) with approve.py, docs, then A5 (2010-2014) in a fresh chat.
 
 ## Chemistry 0620 (started 2026-11-25) - plan: docs/CHEM_PLAN.md, entry: docs/START_HERE.md, steps: docs/PLAYBOOK.md
 - 2026-11-25: analysis + CHEM_PLAN.md (Dhruv's decisions D1-D4: Unicode like physics + LaTeX only where needed; MS columns

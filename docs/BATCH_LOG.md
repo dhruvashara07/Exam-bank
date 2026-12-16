@@ -8,7 +8,7 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 | A1 | 2024-FM 2024-MJ 2024-ON 2025-FM 2025-MJ 2025-ON 2026-FM | 95 | 45.8 | 4.0 | 8.7 | 0.0 | 0.0 | 54.5 | 26 | 12 | 0 | n/a |
 | A2 | 2021-FM 2021-MJ 2021-ON 2022-FM 2022-MJ 2022-ON 2023-FM 2023-MJ 2023-ON | 117 | 17.5 | 49.4 | 40.3 | 0.0 | 0.0 | 57.8 | 15 | 18 | 2 | n/a |
 | A3 | 2018-FM 2018-MJ 2018-ON 2019-FM 2019-ON 2020-FM 2020-MJ 2020-ON | 100 | 9.6 | 10.9 | 24.5 | 0.0 | 10.1 | 44.2 | 11 | 4 | 1 | n/a |
-| A4 | 2015-MJ 2015-ON 2016-FM 2016-MJ 2016-ON 2017-FM 2017-MJ 2017-ON | 112 | 10.7 | 2.8 | 50.4 | 0.0 | 0.0 | 61.1 | 15 | 8 | 1 | n/a |
+| A4 | 2015-MJ 2015-ON 2016-FM 2016-MJ 2016-ON 2017-FM 2017-MJ 2017-ON | 112 | 10.7 | 15.4 | 50.4 | 0.0 | 76.0 | 137.1 | 13 | 19 | 3 | n/a |
 | C0 | 2005-MJ 2015-MJ 2024-MJ 2026-MJ | 56 | 9.0 | 0.2 | 79.2 | 0.0 | 58.0 | 146.2 | 16 | 26 | 1 | n/a |
 | C1 | 2024-FM 2024-ON 2025-FM 2025-MJ 2025-ON 2026-FM | 70 | 15.5 | 0.2 | 88.1 | 0.0 | 0.4 | 104.0 | 10 | 8 | 2 | n/a |
 | C2a | 2022-ON 2023-FM 2023-MJ 2023-ON | 58 | 14.1 | 0.1 | 52.0 | 0.0 | 0.4 | 66.5 | 10 | 8 | 2 | n/a |
@@ -100,6 +100,19 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 - [repeat] pattern 512: picture options: Unicode Greek in a Symbol span → 520 (found by claude)
 - [new] pattern 525: orphan numerators at a row start → pre-2013 join for 9702 2010-2016 (found by claude)
 - [new] pattern 526: planning MS q2 rows under detail numbers → heading-only question numbers (found by claude)
+- [new] pattern 527: r70 see ERROR_PATTERNS 527 → 527 (found by claude)
+- [new] pattern 528: r70 see ERROR_PATTERNS 528 → 528 (found by claude)
+- [new] pattern 529: r70 see ERROR_PATTERNS 529 → 529 (found by claude)
+- [new] pattern 530: r70 see ERROR_PATTERNS 530 → 530 (found by claude)
+- [new] pattern 533: r71: 2010-16 practical/planning MS not like 2017-19 (10 wrong) → sub-row per point + never-cut rules, 531-552 (found by claude)
+- [repeat] pattern 555: r72: printed line breaks kept, text short of the cell edge → fill reflow _al_soft (found by dhruv)
+- [repeat] pattern 557: r72: long formula / graph list squeezed or scaled, overlapping → formula bands at full size, _al_flow extra lines (found by dhruv)
+- [new] pattern 558: r72: tall bracket broken → _al_brackets whole path (found by dhruv)
+- [new] pattern 559: r72: 10 pt method-of-analysis line → 11 pt (found by dhruv)
+- [new] pattern 560: r72: empty gap inside a cell → gap closed (found by dhruv)
+- [new] pattern 561: r72: 1/I unreadable (q and MS) → Verdana I serif via key gi (found by dhruv)
+- [new] pattern 562: r72: pi crowding E → _al_greek_gap (found by dhruv)
+- [new] pattern 561: own: serif via 'f' leaked into label/Total templates → own key gi (found by claude)
 
 ### C0
 - [new] pattern 280: ms_align read chem labels at y 14.0 only → top Q-column word (tool) (found by claude)
@@ -474,6 +487,8 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 - A2: pattern 509 came back: empty band under cell-layout row
 - A3: pattern 506 came back: fraction/root options left as pictures (Unicode minus in Symbol span, double-drawn root, PUA bracket pieces, options-only crop)
 - A4: pattern 512 came back: picture options: Unicode Greek in a Symbol span
+- A4: pattern 555 came back: r72: printed line breaks kept, text short of the cell edge
+- A4: pattern 557 came back: r72: long formula / graph list squeezed or scaled, overlapping
 - C0: pattern 96 came back: straight lines have empty boxes: structure bonds ignored by intersects (my own new chem code)
 - C1: pattern 315 came back: end atom H beside a displayed formula became question text away from its bond (2025 ON 23 q37, 2025 FM 12 q10) - 285 too narrow
 - C1: pattern 319 came back: _wrap_overrun: row grew by a full line though the cell had room (2015 MJ 21 6(a)(iv)); and V path commands not moved -> stop-clock boxes black (2025 MJ 63 2(a)), missed by my own check

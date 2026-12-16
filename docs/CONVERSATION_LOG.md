@@ -1050,3 +1050,18 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   re-rendering them all - this round 4 fixes broke others (column tables, one-column tables, guidance, marks) and were only
   caught because I re-rendered all 60 after each change. The chat is also very long (two compactions): detail is lost, so
   the rules now live in ERROR_PATTERNS 531-552 / MS_TABLE_RULES and A5 should start in a fresh chat.
+
+## 2026-12-16 - 9702 pipeline chat 6 (A4 round 72 fixes, shared account)
+- Dhruv (r72 + this chat): 'use extra line in ms, don't squeeze it in the same row ... our ms has its own layout, we take the data
+  from the original ms and put it in our table, so space and line breaks will differ - don't copy the printed line breaks; ask
+  for every part: should it move to the next line, should empty space go; never break an equation partially; make it readable.
+  Most of the time is going in MS errors - make no mistake and learn.'
+- Done: rendered all 62 distinct 2015-16 practical / planning MS (left half, 3/4) and listed the classes first: printed breaks
+  kept (text short of the cell edge), formulas / graph-option stacks scaled and overlapping, 10 pt lines, empty bands, bracket
+  pieces clipped, Verdana I as a bare stroke, pi wider in our font. One class pass (555-562, gated papers 3 / 5 2010-16; store
+  'gi' for 9702 2010-17), then 9 render passes of all 62 with a token-level diff each time. Regressions caught inside the round
+  (not by Dhruv): lists after '/' split, sentences not joined, '(d2 - d1)' torn in a table cell, '10.0 <= d <= 25.0 mm' ranges
+  joined, serif leaking into labels / Total via templates (field-level diff of all 169 changed files). Golden 0, freeze 0,
+  GitHub rebuild = local. Round 73 published (13 items).
+- Lesson: judge each printed line by its role (continues / new statement / formula), not by its printed position; and diff the
+  data of every changed file, not only the pictures of the targets - the template leak was invisible on the 62 renders.

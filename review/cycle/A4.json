@@ -31,12 +31,16 @@
    {
     "start": "2026-12-14T11:18:48+00:00",
     "end": "2026-12-15T08:18:10+00:00"
+   },
+   {
+    "start": "2026-12-16T08:59:58+00:00",
+    "end": null
    }
   ],
   "fix": [
    {
     "start": "2026-12-16T07:43:50+00:00",
-    "end": null
+    "end": "2026-12-16T08:59:50+00:00"
    }
   ]
  },
@@ -76,13 +80,22 @@
    "start": "2026-12-15T08:36:02Z",
    "end": "2026-12-15T08:36:06Z",
    "minutes": 0.1
+  },
+  {
+   "id": 49755919529,
+   "name": "Question bank",
+   "branch": "main",
+   "conclusion": "success",
+   "start": "2026-12-16T08:42:04Z",
+   "end": "2026-12-16T08:54:34Z",
+   "minutes": 12.5
   }
  ],
  "counts": {
   "papers": 112,
   "questions": 1297,
   "flags": 299,
-  "round_items": 15
+  "round_items": 13
  },
  "errors": [
   {
@@ -196,6 +209,70 @@
    "fix": "sub-row per point + never-cut rules, 531-552",
    "found_by": "claude",
    "at": "2026-12-15T10:29:38+00:00"
+  },
+  {
+   "pattern": "555",
+   "kind": "repeat",
+   "what": "r72: printed line breaks kept, text short of the cell edge",
+   "fix": "fill reflow _al_soft",
+   "found_by": "dhruv",
+   "at": "2026-12-16T08:59:58+00:00"
+  },
+  {
+   "pattern": "557",
+   "kind": "repeat",
+   "what": "r72: long formula / graph list squeezed or scaled, overlapping",
+   "fix": "formula bands at full size, _al_flow extra lines",
+   "found_by": "dhruv",
+   "at": "2026-12-16T08:59:58+00:00"
+  },
+  {
+   "pattern": "558",
+   "kind": "new",
+   "what": "r72: tall bracket broken",
+   "fix": "_al_brackets whole path",
+   "found_by": "dhruv",
+   "at": "2026-12-16T08:59:58+00:00"
+  },
+  {
+   "pattern": "559",
+   "kind": "new",
+   "what": "r72: 10 pt method-of-analysis line",
+   "fix": "11 pt",
+   "found_by": "dhruv",
+   "at": "2026-12-16T08:59:58+00:00"
+  },
+  {
+   "pattern": "560",
+   "kind": "new",
+   "what": "r72: empty gap inside a cell",
+   "fix": "gap closed",
+   "found_by": "dhruv",
+   "at": "2026-12-16T08:59:58+00:00"
+  },
+  {
+   "pattern": "561",
+   "kind": "new",
+   "what": "r72: 1/I unreadable (q and MS)",
+   "fix": "Verdana I serif via key gi",
+   "found_by": "dhruv",
+   "at": "2026-12-16T08:59:58+00:00"
+  },
+  {
+   "pattern": "562",
+   "kind": "new",
+   "what": "r72: pi crowding E",
+   "fix": "_al_greek_gap",
+   "found_by": "dhruv",
+   "at": "2026-12-16T08:59:58+00:00"
+  },
+  {
+   "pattern": "561",
+   "kind": "new",
+   "what": "own: serif via 'f' leaked into label/Total templates",
+   "fix": "own key gi",
+   "found_by": "claude",
+   "at": "2026-12-16T08:59:58+00:00"
   }
  ],
  "tokens": [],
@@ -375,6 +452,66 @@
   {
    "at": "2026-12-16T08:35:02+00:00",
    "task": "serif-I moved to own key (template contamination); local A4 rebuild #2"
+  },
+  {
+   "at": "2026-12-16T08:42:03+00:00",
+   "task": "pushed 4cd16eee5; dispatch GitHub rebuild of A4 sessions"
+  },
+  {
+   "at": "2026-12-16T08:57:23+00:00",
+   "task": "gh A4 49755919529"
+  },
+  {
+   "at": "2026-12-16T08:57:33+00:00",
+   "task": "GitHub rebuild 49755919529 = local (only checked_at stamps differ); building round 73"
+  },
+  {
+   "at": "2026-12-16T08:59:50+00:00",
+   "task": "phase A4 fix"
+  },
+  {
+   "at": "2026-12-16T08:59:58+00:00",
+   "task": "error A4 --pattern"
+  },
+  {
+   "at": "2026-12-16T08:59:58+00:00",
+   "task": "error A4 --pattern"
+  },
+  {
+   "at": "2026-12-16T08:59:58+00:00",
+   "task": "error A4 --pattern"
+  },
+  {
+   "at": "2026-12-16T08:59:58+00:00",
+   "task": "error A4 --pattern"
+  },
+  {
+   "at": "2026-12-16T08:59:58+00:00",
+   "task": "error A4 --pattern"
+  },
+  {
+   "at": "2026-12-16T08:59:58+00:00",
+   "task": "error A4 --pattern"
+  },
+  {
+   "at": "2026-12-16T08:59:58+00:00",
+   "task": "error A4 --pattern"
+  },
+  {
+   "at": "2026-12-16T08:59:58+00:00",
+   "task": "error A4 --pattern"
+  },
+  {
+   "at": "2026-12-16T08:59:58+00:00",
+   "task": "phase A4 review"
+  },
+  {
+   "at": "2026-12-16T08:59:58+00:00",
+   "task": "count A4 round_items=13"
+  },
+  {
+   "at": "2026-12-16T09:00:26+00:00",
+   "task": "docs written; final push"
   }
  ]
 }
