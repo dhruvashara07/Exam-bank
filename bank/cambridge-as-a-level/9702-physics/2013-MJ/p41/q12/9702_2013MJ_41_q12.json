@@ -1,0 +1,271 @@
+{
+ "id": "9702_2013MJ_41_q12",
+ "number": 12,
+ "segments": [
+  {
+   "page": 23,
+   "bbox": [
+    30.0,
+    61.3,
+    570.0,
+    294.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 26.4,
+    "height_pt": 232.7
+   }
+  }
+ ],
+ "text": "An optic fibre is used for the transmission of digital telephone signals. The power input to the\noptic fibre is 9.8 mW. The effective noise level in the receiver circuit is 0.36 μW, as illustrated\nin Fig. 12.1.\n85km\nreceiver\ninput\ncircuit,\n9.8mW\ncircuit\noptic fibre\nnoise\n0.36+W\nThe signal-to-noise ratio at the receiver must not fall below 28 dB.\nFor this transmission without any repeater amplifiers, the maximum length of the optic fibre\nis 85 km.",
+ "marks": 5,
+ "figures": [
+  {
+   "caption": "Fig. 12.1",
+   "page": 23,
+   "bbox": [
+    73.0,
+    115.5,
+    495.5,
+    242.0
+   ],
+   "id": "9702_2013MJ_41_q12_fig12-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 23,
+     "bbox": [
+      30.0,
+      302.8,
+      570.0,
+      477.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "power =  …… W[2]",
+      "working_gap_pt": 142.7,
+      "height_pt": 174.2
+     }
+    }
+   ],
+   "text": "Calculate the minimum input signal power to the receiver.\npower =  ............................................. W[2]",
+   "marks": 2,
+   "path": "12(a)",
+   "mark_scheme": [
+    {
+     "label": "12(a)",
+     "text": "–6\n–4",
+     "codes": [
+      "C1",
+      "A1",
+      "[2]"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        36.0,
+        313.3,
+        559.0,
+        348.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Calculate the minimum input signal power to the receiver.",
+     "text": "Calculate the minimum input signal power to the receiver."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "power =",
+     "unit": "W"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 23,
+     "bbox": [
+      30.0,
+      483.5,
+      570.0,
+      657.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "attenuation =  …… dB [2]",
+      "working_gap_pt": 144.6,
+      "height_pt": 174.0
+     }
+    }
+   ],
+   "text": "Use your answer in (a) to calculate the attenuation in the fibre.\nattenuation =  ............................................ dB [2]",
+   "marks": 2,
+   "path": "12(b)",
+   "mark_scheme": [
+    {
+     "label": "12(b)",
+     "text": "–3\n–4\n= 16 dB",
+     "codes": [
+      "C1",
+      "[2]",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        36.0,
+        365.5,
+        559.0,
+        399.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Use your answer in <b>(a)</b> to calculate the attenuation in the fibre.",
+     "text": "Use your answer in (a) to calculate the attenuation in the fibre."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "attenuation =",
+     "unit": "dB"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 23,
+     "bbox": [
+      30.0,
+      664.2,
+      570.0,
+      793.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "attenuation per unit length =  …… dB km–1 [1]",
+      "working_gap_pt": 97.3,
+      "height_pt": 128.8
+     }
+    }
+   ],
+   "text": "Determine the attenuation per unit length of the fibre.\nattenuation per unit length =  ............................................ dB km–1 [1]",
+   "marks": 1,
+   "path": "12(c)",
+   "mark_scheme": [
+    {
+     "label": "12(c)",
+     "text": "= 16 / 85\n–1\n= 0.19 dB km",
+     "codes": [
+      "A1",
+      "[1]"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        36.0,
+        416.2,
+        559.0,
+        450.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Determine the attenuation per unit length of the fibre.",
+     "text": "Determine the attenuation per unit length of the fibre."
+    },
+    {
+     "type": "text",
+     "html": "attenuation per unit length = …… dB km<sup>–1</sup>",
+     "text": "attenuation per unit length = …… dB km–1"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2013,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 1,
+ "paper_code": "9702/41",
+ "paper_type": "a_level_structured",
+ "total_marks": 5,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "An optic fibre is used for the transmission of digital telephone signals. The power input to the optic fibre is 9.8 mW. The effective noise level in the receiver circuit is 0.36 μW, as illustrated in Fig. 12.1.",
+   "text": "An optic fibre is used for the transmission of digital telephone signals. The power input to the optic fibre is 9.8 mW. The effective noise level in the receiver circuit is 0.36 μW, as illustrated in Fig. 12.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2013MJ_41_q12_fig12-1",
+   "caption": "Fig. 12.1"
+  },
+  {
+   "type": "text",
+   "html": "The signal-to-noise ratio at the receiver must not fall below 28 dB. For this transmission without any repeater amplifiers, the maximum length of the optic fibre is 85 km.",
+   "text": "The signal-to-noise ratio at the receiver must not fall below 28 dB. For this transmission without any repeater amplifiers, the maximum length of the optic fibre is 85 km."
+  }
+ ]
+}

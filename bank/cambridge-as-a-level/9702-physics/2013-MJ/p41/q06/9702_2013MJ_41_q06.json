@@ -1,0 +1,306 @@
+{
+ "id": "9702_2013MJ_41_q06",
+ "number": 6,
+ "segments": [
+  {
+   "page": 14,
+   "bbox": [
+    30.0,
+    61.3,
+    570.0,
+    289.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 61.2,
+    "height_pt": 227.7
+   }
+  }
+ ],
+ "text": "6\nA simple transformer is illustrated in Fig. 6.1.\nload\ninput\nresistor\nprimary\nsecondary\ncoil\ncoil\nlaminated\niron core",
+ "marks": 5,
+ "figures": [
+  {
+   "caption": "Fig. 6.1",
+   "page": 14,
+   "bbox": [
+    128.5,
+    88.0,
+    435.0,
+    287.0
+   ],
+   "id": "9702_2013MJ_41_q06_fig6-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      295.6,
+      570.0,
+      315.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 19.4
+     }
+    }
+   ],
+   "text": "State",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        30.0,
+        321.6,
+        570.0,
+        419.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 97.4
+       }
+      }
+     ],
+     "text": "why the iron core is laminated,\n..................................................................................................................................\n..................................................................................................................................\n..............................................................................................................................[2]",
+     "marks": 2,
+     "path": "6(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "6(a)(i)",
+       "text": "due to eddy currents/induced currents",
+       "codes": [
+        "B1",
+        "B1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          304.0,
+          559.0,
+          337.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "why the iron core is laminated,",
+       "text": "why the iron core is laminated,"
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 14,
+       "bbox": [
+        30.0,
+        425.6,
+        570.0,
+        497.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 71.4
+       }
+      }
+     ],
+     "text": "what is meant by an ideal transformer.\n..................................................................................................................................\n..............................................................................................................................[1]",
+     "marks": 1,
+     "path": "6(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "6(a)(ii)",
+       "text": "no power loss in transformer\nor\ninput power = output power",
+       "codes": [
+        "B1",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          342.0,
+          559.0,
+          375.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "what is meant by an <i>ideal</i> transformer.",
+       "text": "what is meant by an ideal transformer."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "6(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "State",
+     "text": "State"
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      503.6,
+      570.0,
+      729.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "peak voltage =  …… V [2]",
+      "working_gap_pt": 144.6,
+      "height_pt": 225.9
+     }
+    }
+   ],
+   "text": "An ideal transformer has 300 turns on the primary coil and 8100 turns on the secondary\ncoil.\nThe root-mean-square input voltage to the primary coil is 9.0 V.\nCalculate the peak voltage across the load resistor connected to the secondary coil.\npeak voltage =  .............................................. V [2]",
+   "marks": 2,
+   "path": "6(b)",
+   "mark_scheme": [
+    {
+     "label": "6(b)",
+     "text": "r.m.s. voltage across load = 9.0 × (8100 / 300)\npeak voltage across load\n= √2 × 243\n= 340 V\npeak voltage across primary coil\n= 9.0 × √2\n= 12.7 × (8100/300)\npeak voltage across load\n= 340 V",
+     "codes": [
+      "C1",
+      "A1",
+      "[2]",
+      "(C1)",
+      "(A1)"
+     ],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        393.3,
+        559.0,
+        480.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "An ideal transformer has 300 turns on the primary coil and 8100 turns on the secondary coil. The root-mean-square input voltage to the primary coil is 9.0 V.",
+     "text": "An ideal transformer has 300 turns on the primary coil and 8100 turns on the secondary coil. The root-mean-square input voltage to the primary coil is 9.0 V."
+    },
+    {
+     "type": "text",
+     "html": "Calculate the peak voltage across the load resistor connected to the secondary coil.",
+     "text": "Calculate the peak voltage across the load resistor connected to the secondary coil."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "peak voltage =",
+     "unit": "V"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2013,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 1,
+ "paper_code": "9702/41",
+ "paper_type": "a_level_structured",
+ "total_marks": 5,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A simple transformer is illustrated in Fig. 6.1.",
+   "text": "A simple transformer is illustrated in Fig. 6.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2013MJ_41_q06_fig6-1",
+   "caption": "Fig. 6.1"
+  }
+ ]
+}

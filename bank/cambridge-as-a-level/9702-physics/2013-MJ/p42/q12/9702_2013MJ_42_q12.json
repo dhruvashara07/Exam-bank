@@ -1,0 +1,483 @@
+{
+ "id": "9702_2013MJ_42_q12",
+ "number": 12,
+ "segments": [
+  {
+   "page": 22,
+   "bbox": [
+    30.0,
+    61.3,
+    570.0,
+    191.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 26.4,
+    "height_pt": 130.2
+   }
+  }
+ ],
+ "text": "The digital transmission of speech may be represented by the block diagram of Fig. 12.1.\nparallel-\nserial-\nto-\nto-\nADC\nDAC\nserial\nparallel\nconverter\nconverter",
+ "marks": 11,
+ "figures": [
+  {
+   "caption": "Fig. 12.1",
+   "page": 22,
+   "bbox": [
+    42.5,
+    92.5,
+    526.0,
+    189.5
+   ],
+   "id": "9702_2013MJ_42_q12_fig12-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 12.2",
+   "page": 22,
+   "bbox": [
+    65.0,
+    335.5,
+    504.5,
+    638.0
+   ],
+   "id": "9702_2013MJ_42_q12b_fig12-2",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 12.3",
+   "page": 23,
+   "bbox": [
+    71.0,
+    341.5,
+    497.0,
+    644.0
+   ],
+   "id": "9702_2013MJ_42_q12c_fig12-3",
+   "part": "(c)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 22,
+     "bbox": [
+      30.0,
+      198.2,
+      570.0,
+      295.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 97.3
+     }
+    }
+   ],
+   "text": "State the purpose of the parallel-to-serial converter.\n..........................................................................................................................................\n..........................................................................................................................................\n..................................................................................................................................... [2]",
+   "marks": 2,
+   "path": "12(a)",
+   "mark_scheme": [
+    {
+     "label": "12(a)",
+     "text": "",
+     "codes": [
+      "B1",
+      "B1",
+      "[2]"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        36.0,
+        71.9,
+        559.0,
+        105.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "State the purpose of the parallel-to-serial converter.",
+     "text": "State the purpose of the parallel-to-serial converter."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 22,
+     "bbox": [
+      30.0,
+      302.2,
+      570.0,
+      640.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 23.2,
+      "height_pt": 337.8
+     }
+    },
+    {
+     "page": 23,
+     "bbox": [
+      30.0,
+      61.0,
+      570.0,
+      158.5
+     ],
+     "continued": true,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 97.5
+     }
+    }
+   ],
+   "text": "Part of the signal from the microphone is shown in Fig. 12.2.\n16\n14\n12\n10\nmicrophone\noutput\n8\n/mV\n6\n4\n2\n0\n0\n0.2\n0.4\n0.6\n0.8\n1.0\n1.2\ntime/ms\nThe ADC (analogue-to-digital converter) samples the analogue signal at a frequency\nof 5.0 kHz.\nEach sample from the ADC is a four-bit digital number where the smallest bit represents\n1.0 mV.\nThe first sample is taken at time zero.\nUse Fig. 12.2 to determine the four-bit digital number produced by the ADC at times",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 23,
+       "bbox": [
+        30.0,
+        165.3,
+        570.0,
+        210.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 45.2
+       }
+      }
+     ],
+     "text": "0.4 ms,\n............................................................................................................................. [1]",
+     "marks": 1,
+     "path": "12(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "12(b)(i)",
+       "text": "",
+       "codes": [
+        "A1",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          36.0,
+          122.5,
+          559.0,
+          143.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "0.4 ms,",
+       "text": "0.4 ms,"
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 23,
+       "bbox": [
+        30.0,
+        217.3,
+        570.0,
+        262.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 45.2
+       }
+      }
+     ],
+     "text": "0.8 ms.\n............................................................................................................................. [1]",
+     "marks": 1,
+     "path": "12(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "12(b)(ii)",
+       "text": "",
+       "codes": [
+        "A1",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 7,
+         "bbox": [
+          36.0,
+          147.7,
+          559.0,
+          168.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "0.8 ms.",
+       "text": "0.8 ms."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "12(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Part of the signal from the microphone is shown in Fig. 12.2.",
+     "text": "Part of the signal from the microphone is shown in Fig. 12.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2013MJ_42_q12b_fig12-2",
+     "caption": "Fig. 12.2"
+    },
+    {
+     "type": "text",
+     "html": "The ADC (analogue-to-digital converter) samples the analogue signal at a frequency of 5.0 kHz. Each sample from the ADC is a four-bit digital number where the smallest bit represents 1.0 mV. The first sample is taken at time zero.",
+     "text": "The ADC (analogue-to-digital converter) samples the analogue signal at a frequency of 5.0 kHz. Each sample from the ADC is a four-bit digital number where the smallest bit represents 1.0 mV. The first sample is taken at time zero."
+    },
+    {
+     "type": "text",
+     "html": "Use Fig. 12.2 to determine the four-bit digital number produced by the ADC at times",
+     "text": "Use Fig. 12.2 to determine the four-bit digital number produced by the ADC at times"
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 23,
+     "bbox": [
+      30.0,
+      269.3,
+      570.0,
+      646.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 22.2,
+      "height_pt": 376.7
+     }
+    }
+   ],
+   "text": "The digital signal is transmitted and then converted to an analogue form by the DAC\n(digital-to-analogue converter).\nUsing data from Fig. 12.2, draw, on the axes of Fig. 12.3, the output level of the\ntransmitted analogue signal for time zero to time 1.2 ms.\n16\n14\noutput\n12\nlevel\n10\n8\n6\n4\n2\n0\n0\n0.2\n0.4\n0.6\n0.8\n1.0\n1.2\ntime/ms\n[4]",
+   "marks": 4,
+   "path": "12(c)",
+   "mark_scheme": [
+    {
+     "label": "12(c)",
+     "text": "t\n0\n0.2\n0.4\n0.6\n0.8\n1.0\n1.2\n0\n8\n7\n15\n6\n5\n8",
+     "codes": [
+      "A2",
+      "M1",
+      "A1",
+      "[4]"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        36.0,
+        185.7,
+        559.0,
+        331.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The digital signal is transmitted and then converted to an analogue form by the DAC (digital-to-analogue converter). Using data from Fig. 12.2, draw, on the axes of Fig. 12.3, the output level of the transmitted analogue signal for time zero to time 1.2 ms.",
+     "text": "The digital signal is transmitted and then converted to an analogue form by the DAC (digital-to-analogue converter). Using data from Fig. 12.2, draw, on the axes of Fig. 12.3, the output level of the transmitted analogue signal for time zero to time 1.2 ms."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2013MJ_42_q12c_fig12-3",
+     "caption": "Fig. 12.3"
+    },
+    {
+     "type": "marks",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 23,
+     "bbox": [
+      30.0,
+      652.8,
+      570.0,
+      789.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 136.2
+     }
+    }
+   ],
+   "text": "State and explain the effect on the transmitted analogue waveform of increasing, for the\nADC and the DAC, both the sampling frequency and the number of bits in each sample.\n..........................................................................................................................................\n..........................................................................................................................................\n..........................................................................................................................................\n..................................................................................................................................... [3]",
+   "marks": 3,
+   "path": "12(d)",
+   "mark_scheme": [
+    {
+     "label": "12(d)",
+     "text": "",
+     "codes": [
+      "M1",
+      "M1",
+      "A1",
+      "[3]"
+     ],
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        36.0,
+        348.9,
+        559.0,
+        395.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "State and explain the effect on the transmitted analogue waveform of increasing, for the ADC and the DAC, both the sampling frequency and the number of bits in each sample.",
+     "text": "State and explain the effect on the transmitted analogue waveform of increasing, for the ADC and the DAC, both the sampling frequency and the number of bits in each sample."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 4
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2013,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "total_marks": 11,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "The digital transmission of speech may be represented by the block diagram of Fig. 12.1.",
+   "text": "The digital transmission of speech may be represented by the block diagram of Fig. 12.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2013MJ_42_q12_fig12-1",
+   "caption": "Fig. 12.1"
+  }
+ ]
+}

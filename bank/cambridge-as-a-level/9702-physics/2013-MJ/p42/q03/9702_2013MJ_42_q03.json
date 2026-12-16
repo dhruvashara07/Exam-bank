@@ -1,0 +1,324 @@
+{
+ "id": "9702_2013MJ_42_q03",
+ "number": 3,
+ "segments": [
+  {
+   "page": 7,
+   "bbox": [
+    30.0,
+    61.3,
+    570.0,
+    346.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 75.1,
+    "height_pt": 284.7
+   }
+  }
+ ],
+ "text": "3\nA mass of 78 g is suspended from a fixed point by means of a spring, as illustrated in Fig. 3.1.\nspring\nmass\n78g\nThe stationary mass is pulled vertically downwards through a distance of 2.1 cm and then\nreleased.\nThe mass is observed to perform simple harmonic motion with a period of 0.69 s.",
+ "marks": 8,
+ "figures": [
+  {
+   "caption": "Fig. 3.1",
+   "page": 7,
+   "bbox": [
+    198.0,
+    92.0,
+    367.0,
+    292.0
+   ],
+   "id": "9702_2013MJ_42_q03_fig3-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 7,
+     "bbox": [
+      30.0,
+      352.8,
+      570.0,
+      397.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 44.2
+     }
+    }
+   ],
+   "text": "The mass is released at time t = 0.\nFor the oscillations of the mass,",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        404.8,
+        570.0,
+        579.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "ω =  …… rad s–1  [2]",
+        "working_gap_pt": 141.7,
+        "height_pt": 174.2
+       }
+      }
+     ],
+     "text": "calculate the angular frequency ω,\nω =  ...................................... rad s–1  [2]",
+     "marks": 2,
+     "path": "3(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "3(a)(i)",
+       "text": "= 2π / 0.69\n–1\n= 9.1 rad s\n–1\n(allow use of f = 1.5 Hz to give ω = 9.4 rad s )",
+       "codes": [
+        "C1",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          72.6,
+          559.0,
+          133.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "calculate the angular frequency ω,",
+       "text": "calculate the angular frequency ω,"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "ω =",
+       "unit": "rad s–1"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        585.5,
+        570.0,
+        761.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 4,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 175.5
+       }
+      }
+     ],
+     "text": "determine numerical equations for the variation with time t of\n1. the displacement x in cm,\n..................................................................................................................................\n............................................................................................................................. [2]\n2. the speed v in m s–1.\n..................................................................................................................................\n............................................................................................................................. [2]",
+     "marks": 4,
+     "path": "3(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "3(a)(ii)",
+       "text": "x = 2.1 cos 9.1t\n2.1 and 9.1 numerical values\nuse of cos\n–2\n× 9.1 (allow ecf of value of x from (ii)1.)\n2.\nv = 2.1 × 10\n0\n0\n–1\nv = 0.19 m s\n0\nv = v sin 9.1t (allow cos 9.1t if sin used in (ii)1.)\n0",
+       "codes": [
+        "B1",
+        "B1",
+        "[2]",
+        "B1",
+        "B1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          137.6,
+          559.0,
+          235.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "determine numerical equations for the variation with time <i>t</i> of",
+       "text": "determine numerical equations for the variation with time t of"
+      },
+      {
+       "type": "text",
+       "html": "<b> 1.</b> the displacement <i>x</i> in cm,",
+       "text": "1. the displacement x in cm,"
+      },
+      {
+       "type": "text",
+       "html": "<b> 2.</b> the speed <i>v</i> in m s<sup>–1</sup>.",
+       "text": "2. the speed v in m s–1."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 4
+      },
+      {
+       "type": "marks",
+       "value": 4
+      }
+     ]
+    }
+   ],
+   "path": "3(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The mass is released at time <i>t</i> = 0.",
+     "text": "The mass is released at time t = 0."
+    },
+    {
+     "type": "text",
+     "html": "For the oscillations of the mass,",
+     "text": "For the oscillations of the mass,"
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      235.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "energy =  …… J  [2]",
+      "working_gap_pt": 144.6,
+      "height_pt": 174.2
+     }
+    }
+   ],
+   "text": "Calculate the total energy of oscillation of the mass.\nenergy =  ............................................... J  [2]",
+   "marks": 2,
+   "path": "3(b)",
+   "mark_scheme": [
+    {
+     "label": "3(b)",
+     "text": "2\n2 2\nor ½ mω x\n0\n0\n2\n2\n–2 2\n= either ½ × 0.078 × 0.19 or ½ × 0.078 × 9.1 × (2.1 × 10 )\n–3\n= 1.4 × 10\nJ",
+     "codes": [
+      "C1",
+      "A1",
+      "[2]"
+     ],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        253.0,
+        559.0,
+        300.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Calculate the total energy of oscillation of the mass.",
+     "text": "Calculate the total energy of oscillation of the mass."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "energy =",
+     "unit": "J"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2013,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "total_marks": 8,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A mass of 78 g is suspended from a fixed point by means of a spring, as illustrated in Fig. 3.1.",
+   "text": "A mass of 78 g is suspended from a fixed point by means of a spring, as illustrated in Fig. 3.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2013MJ_42_q03_fig3-1",
+   "caption": "Fig. 3.1"
+  },
+  {
+   "type": "text",
+   "html": "The stationary mass is pulled vertically downwards through a distance of 2.1 cm and then released. The mass is observed to perform simple harmonic motion with a period of 0.69 s.",
+   "text": "The stationary mass is pulled vertically downwards through a distance of 2.1 cm and then released. The mass is observed to perform simple harmonic motion with a period of 0.69 s."
+  }
+ ]
+}

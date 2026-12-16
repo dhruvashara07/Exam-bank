@@ -1,0 +1,380 @@
+{
+ "id": "9702_2013MJ_22_q01",
+ "number": 1,
+ "segments": [],
+ "text": "",
+ "marks": 11,
+ "figures": [
+  {
+   "caption": "Fig. 1.1",
+   "page": 4,
+   "bbox": [
+    140.0,
+    309.0,
+    428.5,
+    480.5
+   ],
+   "id": "9702_2013MJ_22_q01b_fig1-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      87.3,
+      570.0,
+      262.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 1,
+      "answer_line": null,
+      "working_gap_pt": 142.6,
+      "height_pt": 175.2
+     }
+    }
+   ],
+   "text": "Determine the SI base units of power.\n1\nSI base units of power  ................................................. [3]",
+   "marks": 3,
+   "path": "1(a)",
+   "mark_scheme": [
+    {
+     "label": "1(a)",
+     "text": "2 –2\n= (force × distance / time) = kg m s\n/ s\n2 –3\n= kg m s",
+     "codes": [
+      "C1",
+      "C1",
+      "A1",
+      "[3]"
+     ],
+     "segments": [
+      {
+       "page": 2,
+       "bbox": [
+        36.0,
+        71.9,
+        559.0,
+        118.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> Determine the SI base units of power.",
+     "text": "Determine the SI base units of power."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "SI base units of power"
+    },
+    {
+     "type": "answer",
+     "kind": "lines"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      269.3,
+      570.0,
+      597.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 88.8,
+      "height_pt": 328.2
+     }
+    }
+   ],
+   "text": "Fig. 1.1 shows a turbine that is used to generate electrical power from the wind.\nL\nwind\nturbine\nspeed v\nThe power P available from the wind is given by\nP = CL2ρv 3\nwhere L is the length of each blade of the turbine,\nρ is the density of air,\nv is the wind speed,\nC is a constant.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        30.0,
+        605.9,
+        570.0,
+        766.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 130.4,
+        "height_pt": 160.1
+       }
+      }
+     ],
+     "text": "Show that C has no units.\n[3]",
+     "marks": 3,
+     "path": "1(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(i)",
+       "text": "2\n2\n–3\n3\n3 –3\nand units of v : m s\n2\n3\n2 –3\n–2\n–1\n3\n–3 3\n(C = P / L ρ v ) hence units of C: kg m s\ns\nm\nkg\nm m\nor any correct statement of component units\nargument /discussion / cancelling leading to C having no units",
+       "codes": [
+        "C1",
+        "M1",
+        "A1",
+        "[3]"
+       ],
+       "segments": [
+        {
+         "page": 2,
+         "bbox": [
+          36.0,
+          135.9,
+          559.0,
+          196.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Show that <i>C</i> has no units.",
+       "text": "Show that C has no units."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 130.4
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        61.3,
+        570.0,
+        273.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "wind speed =  …… m s–1 [3]",
+        "working_gap_pt": 128.5,
+        "height_pt": 212.2
+       }
+      }
+     ],
+     "text": "The length L of each blade of the turbine is 25.0 m and the density ρ of air is 1.30 in\nSI units. The constant C is 0.931.\nThe efficiency of the turbine is 55% and the electric power output P is 3.50 × 105 W.\nCalculate the wind speed.\nwind speed =  ........................................ m s–1 [3]",
+     "marks": 3,
+     "path": "1(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(ii)",
+       "text": "5\n5\n3\n5\n2\nv = 3.5 × 10 × 100 / (55 × 0.931 × (25) × 1.3)\n–1\nv = 9.4 m s",
+       "codes": [
+        "C1",
+        "C1",
+        "A1",
+        "[3]"
+       ],
+       "segments": [
+        {
+         "page": 2,
+         "bbox": [
+          36.0,
+          200.1,
+          559.0,
+          246.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The length <i>L</i> of each blade of the turbine is 25.0 m and the density ρ of air is 1.30 in SI units. The constant <i>C</i> is 0.931. The efficiency of the turbine is 55% and the electric power output <i>P</i> is 3.50 × 10<sup>5</sup> W.",
+       "text": "The length L of each blade of the turbine is 25.0 m and the density ρ of air is 1.30 in SI units. The constant C is 0.931. The efficiency of the turbine is 55% and the electric power output P is 3.50 × 105 W."
+      },
+      {
+       "type": "text",
+       "html": "Calculate the wind speed.",
+       "text": "Calculate the wind speed."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "wind speed =",
+       "unit": "m s–1"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        279.9,
+        570.0,
+        429.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 4,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 149.6
+       }
+      }
+     ],
+     "text": "Suggest two reasons why the electrical power output of the turbine is less than the\npower available from the wind.\n1. ...............................................................................................................................\n..................................................................................................................................\n2. ...............................................................................................................................\n..................................................................................................................................\n[2]",
+     "marks": 2,
+     "path": "1(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "1(b)(iii)",
+       "text": "generator / conversion to electrical energy not 100% efficient / heat\nproduced in generator / bearings etc\n(there must be cause of loss and where located)",
+       "codes": [
+        "B1",
+        "B1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 2,
+         "bbox": [
+          36.0,
+          250.7,
+          559.0,
+          309.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Suggest two reasons why the electrical power output of the turbine is less than the power available from the wind.",
+       "text": "Suggest two reasons why the electrical power output of the turbine is less than the power available from the wind."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "1."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "2."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "1(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Fig. 1.1 shows a turbine that is used to generate electrical power from the wind.",
+     "text": "Fig. 1.1 shows a turbine that is used to generate electrical power from the wind."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2013MJ_22_q01b_fig1-1",
+     "caption": "Fig. 1.1"
+    },
+    {
+     "type": "text",
+     "html": "The power <i>P</i> available from the wind is given by",
+     "text": "The power P available from the wind is given by"
+    },
+    {
+     "type": "text",
+     "html": "<i>P</i> = <i>CL</i><sup>2</sup>ρ<i>v </i><sup>3</sup>",
+     "text": "P = CL2ρv 3"
+    },
+    {
+     "type": "text",
+     "html": "where <i>L</i> is the length of each blade of the turbine,",
+     "text": "where L is the length of each blade of the turbine,"
+    },
+    {
+     "type": "text",
+     "html": "ρ is the density of air, <i>v</i> is the wind speed, <i>C</i> is a constant.",
+     "text": "ρ is the density of air, v is the wind speed, C is a constant."
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2013,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 2,
+ "paper_code": "9702/22",
+ "paper_type": "as_structured",
+ "total_marks": 11,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

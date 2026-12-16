@@ -1,0 +1,740 @@
+{
+ "id": "9702_2013MJ_51_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    61.3,
+    570.0,
+    465.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 85.4,
+    "height_pt": 404.2
+   }
+  },
+  {
+   "page": 6,
+   "bbox": [
+    30.0,
+    61.0,
+    570.0,
+    111.0
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 9.7,
+    "height_pt": 50.0
+   }
+  }
+ ],
+ "text": "2\nA student is investigating the discharge of capacitors.\nA capacitor of capacitance W is charged by connecting it to a power supply of e.m.f. E. The\ncharge is then shared with another capacitor of capacitance C, which is initially uncharged.\nA voltmeter is used to measure the maximum voltage V across the second capacitor, as\nshown in Fig. 2.1.\nE\nW\nV\nC\nFor different values of C, the maximum voltage V is recorded.\nIt is suggested that C and V are related by the equation\nV = 1 + C\nE\nW .",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 5,
+   "bbox": [
+    188.0,
+    154.5,
+    406.0,
+    437.5
+   ],
+   "id": "9702_2013MJ_51_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 2.2",
+   "page": 6,
+   "bbox": [
+    111.0,
+    330.0,
+    457.5,
+    520.0
+   ],
+   "id": "9702_2013MJ_51_q02b_fig2-2",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2013MJ_51_q02ciii_grid1",
+   "caption": null,
+   "page": 7,
+   "bbox": [
+    38.6,
+    119.1,
+    519.5,
+    728.5
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      126.3,
+      570.0,
+      295.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "gradient = ……",
+      "working_gap_pt": 87.9,
+      "height_pt": 169.2
+     }
+    }
+   ],
+   "text": "A graph is plotted of 1 / V on the y-axis against C on the x-axis. Determine expressions\nfor the gradient and y-intercept in terms of E and W.\ngradient = ..................................................\ny-intercept = ..................................................\n[1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "Gradient = 1 / EW\ny-intercept = 1 / E",
+     "codes": [],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        126.6,
+        559.0,
+        160.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A graph is plotted of 1 / <i>V</i> on the <i>y</i>-axis against <i>C</i> on the <i>x</i>-axis. Determine expressions for the gradient and <i>y</i>-intercept in terms of <i>E</i> and <i>W</i>.",
+     "text": "A graph is plotted of 1 / V on the y-axis against C on the x-axis. Determine expressions for the gradient and y-intercept in terms of E and W."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "gradient ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "y-intercept ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      302.3,
+      570.0,
+      548.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 22.7,
+      "height_pt": 245.7
+     }
+    }
+   ],
+   "text": "Values of C and V are given in Fig. 2.2.\nC / 10–3 F\nV / V\n0.69 ± 0.09\n5.1\n1.00 ± 0.20\n4.5\n1.47 ± 0.29\n4.0\n2.20 ± 0.44\n3.3\n2.67 ± 0.54\n3.0\n3.20 ± 0.64\n2.7\nCalculate and record values of 1 / V in Fig. 2.2.\n[2]",
+   "marks": 2,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "1\nColumn heading. Allow equivalent unit.\n–1\n/ V\n–1\n–1\n–1\ne.g. V\n/ V\nor 1/V / 1/V or 1/V (V )\nV\nA mixture of 2 s.f. and 3 s.f. is allowed.\n0.20 or 0.196\n0.22 or 0.222\n0.25 or 0.250\n0.30 or 0.303\n0.33 or 0.333\n0.37 or 0.370",
+     "codes": [],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        163.7,
+        559.0,
+        360.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Values of <i>C</i> and <i>V</i> are given in Fig. 2.2.",
+     "text": "Values of C and V are given in Fig. 2.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2013MJ_51_q02b_fig2-2",
+     "caption": "Fig. 2.2"
+    },
+    {
+     "type": "text",
+     "html": "Calculate and record values of 1 / <i>V</i> in Fig. 2.2.",
+     "text": "Calculate and record values of 1 / V in Fig. 2.2."
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        554.4,
+        570.0,
+        574.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 2.1,
+        "height_pt": 19.6
+       }
+      }
+     ],
+     "text": "Plot a graph of (1 / V ) / V–1 against C / 10–3 F. Include error bars for C.\n[2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "Six points plotted correctly\nMust be less than half a small square. Ecf allowed\nfrom table. Penalise ‘blobs’.\nAll error bars in C plotted\nMust be within half a small square. Ecf allowed\ncorrectly\nfrom table. Horizontal.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          376.6,
+          559.0,
+          447.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of (1 / <i>V </i>) / V<sup>–1</sup> against <i>C</i> / 10<sup>–3</sup> F. Include error bars for <i>C</i>.",
+       "text": "Plot a graph of (1 / V ) / V–1 against C / 10–3 F. Include error bars for C."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        580.4,
+        570.0,
+        613.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 32.6
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph.\nBoth lines should be clearly labelled.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "Line of best fit\nIf points are plotted correctly then lower end of line\nshould pass between (0.75, 0.200) and (0.75,\n0.205) and upper end of line should pass between\n(3.0, 0.352) and (3.0, 0.358). Allow ecf from points\nplotted incorrectly – examiner judgement.\nWorst acceptable straight\nLine should be clearly labelled or dashed. Should\nline.\npass from top of top error bar to bottom of bottom\nSteepest or shallowest\nerror bar or bottom of top error bar to top of bottom\npossible line that passes\nerror bar. Mark scored only if error bars are plotted.\nthrough all the error bars.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          450.8,
+          559.0,
+          597.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled.",
+       "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        619.4,
+        570.0,
+        790.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient =  ……[2]",
+        "working_gap_pt": 141.7,
+        "height_pt": 171.1
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        117.0,
+        570.0,
+        730.0
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 46.5,
+        "height_pt": 613.0
+       }
+      }
+     ],
+     "text": "Determine the gradient of the line of best fit. Include the uncertainty in your answer.\ngradient =  ..................................................[2]\n0.38\n0.36\n(1/V)/V–1\n0.34\n0.32\n0.30\n0.28\n0.26\n0.24\n0.22\n0.20\n0.18\n0.5\n1.0\n1.5\n2.0\n2.5\n3.0\n3.5\n4.0\nC/10–3F",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iii)",
+       "text": "Gradient of best fit line\nThe triangle used should be at least half the length\nof the drawn line. Check the read offs. Work to half\na small square. Do not penalise POT.\nUncertainty in gradient\nMethod of determining absolute uncertainty\nDifference in worst gradient and gradient.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          600.9,
+          559.0,
+          684.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the line of best fit. Include the uncertainty in your answer.",
+       "text": "Determine the gradient of the line of best fit. Include the uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "figure",
+       "id": "9702_2013MJ_51_q02ciii_grid1",
+       "caption": null
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 46.5
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        61.3,
+        570.0,
+        206.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "y-intercept =  ……[2]",
+        "working_gap_pt": 102.0,
+        "height_pt": 144.7
+       }
+      }
+     ],
+     "text": "Determine the y-intercept of the line of best fit. Include the uncertainty in your\nanswer.\ny-intercept =  ..................................................[2]",
+     "marks": 2,
+     "path": "2(c)(iv)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iv)",
+       "text": "y-intercept\nExpect to see point substituted into y = mx + c\nFOX does not score. Do not penalise POT.\nShould be about 0.15.\nUncertainty in y-intercept\nDifference in worst y-intercept and y-intercept.\nFOX does not score. Allow ecf from (c)(iv).",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          687.7,
+          559.0,
+          770.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the <i>y</i>-intercept of the line of best fit. Include the uncertainty in your answer.",
+       "text": "Determine the y-intercept of the line of best fit. Include the uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "y-intercept ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "2(c)"
+  },
+  {
+   "label": "d",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        212.5,
+        570.0,
+        357.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "E =  ……[2]",
+        "working_gap_pt": 102.0,
+        "height_pt": 144.5
+       }
+      }
+     ],
+     "text": "Using your answer to (c)(iv), determine a value for E. Include an appropriate unit in\nyour answer. Include the absolute uncertainty in E.\nE =  ..................................................[2]",
+     "marks": 2,
+     "path": "2(d)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(d)(i)",
+       "text": "E = 1/ y-intercept and V\nMethod required. Do not check calculation.\nAllow ecf from (c)(iv).\nAbsolute uncertainty in E",
+       "codes": [],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          78.0,
+          559.0,
+          135.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Using your answer to <b>(c)(iv)</b>, determine a value for <i>E</i>. Include an appropriate unit in",
+       "text": "Using your answer to (c)(iv), determine a value for E. Include an appropriate unit in"
+      },
+      {
+       "type": "text",
+       "html": "your answer. Include the absolute uncertainty in <i>E</i>.",
+       "text": "your answer. Include the absolute uncertainty in E."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "E ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        363.7,
+        570.0,
+        508.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "W =  ……[1]",
+        "working_gap_pt": 102.0,
+        "height_pt": 144.8
+       }
+      }
+     ],
+     "text": "Using your answers to (c)(iii) and (d)(i), determine a value for W. Include an\nappropriate unit in your answer.\nW =  ..................................................[1]",
+     "marks": 1,
+     "path": "2(d)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(d)(ii)",
+       "text": "–3\nBetween 2.00 × 10\nF and\nMust be in range. Allow use of mF.\n–3\n2.40 × 10\nF and given to 2\nor 3 s.f.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          139.6,
+          559.0,
+          187.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Using your answers to <b>(c)(iii)</b> and <b>(d)(i)</b>, determine a value for <i>W</i>. Include an appropriate unit in your answer.",
+       "text": "Using your answers to (c)(iii) and (d)(i), determine a value for W. Include an appropriate unit in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "W ="
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        514.9,
+        570.0,
+        646.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "percentage uncertainty =  …… % [1]",
+        "working_gap_pt": 102.0,
+        "height_pt": 131.6
+       }
+      }
+     ],
+     "text": "Determine the percentage uncertainty in your value of W.\npercentage uncertainty =  ............................................ % [1]",
+     "marks": 1,
+     "path": "2(d)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(d)(iii)",
+       "text": "Percentage uncertainty in W\n%uncertainty in E + %uncertainty in gradient\nUncertainty = gradient of line of best fit – gradient of worst acceptable line\nUncertainty = ½ (steepest worst line gradient – shallowest worst line gradient)\nUncertainty = y-intercept of line of best fit – y-intercept of worst acceptable line\nUncertainty = ½ (steepest worst line y-intercept – shallowest worst line y-intercept)\n[U4]\nmaxE −minE\nAbsolute uncertainty = max E – E = E – min E =\n2\n∆c\nAbsolute uncertainty =\n×E\nc\n∆W\n×100\nPercentage uncertainty =\nW\nmaxW −minW\n∆W = max W – W = W – min W =\n2\n1\nmax W =\nminE×minm\n1\nmin W=\nmaxE×maxm\n∆m\n∆E \n∆m\n∆c\nPercentage uncertainty = \n+\n×100= \n+\n×100\nm\nE\nm\nc\n\n\n\n",
+       "codes": [],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          190.9,
+          559.0,
+          722.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the percentage uncertainty in your value of <i>W</i>.",
+       "text": "Determine the percentage uncertainty in your value of W."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "percentage uncertainty =",
+       "unit": "%"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "2(d)"
+  }
+ ],
+ "type": "structured",
+ "mark_scheme": [
+  {
+   "label": "2",
+   "text": "Expected Answer\nAdditional Guidance",
+   "codes": [],
+   "segments": [
+    {
+     "page": 3,
+     "bbox": [
+      36.0,
+      71.9,
+      559.0,
+      122.9
+     ]
+    }
+   ]
+  }
+ ],
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2013,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 5,
+ "variant": 1,
+ "paper_code": "9702/51",
+ "paper_type": "planning_analysis_evaluation",
+ "total_marks": 15,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student is investigating the discharge of capacitors.",
+   "text": "A student is investigating the discharge of capacitors."
+  },
+  {
+   "type": "text",
+   "html": "A capacitor of capacitance <i>W</i> is charged by connecting it to a power supply of e.m.f. <i>E</i>. The charge is then shared with another capacitor of capacitance <i>C</i>, which is initially uncharged. A voltmeter is used to measure the maximum voltage <i>V</i> across the second capacitor, as shown in Fig. 2.1.",
+   "text": "A capacitor of capacitance W is charged by connecting it to a power supply of e.m.f. E. The charge is then shared with another capacitor of capacitance C, which is initially uncharged. A voltmeter is used to measure the maximum voltage V across the second capacitor, as shown in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2013MJ_51_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "For different values of <i>C</i>, the maximum voltage <i>V</i> is recorded.",
+   "text": "For different values of C, the maximum voltage V is recorded."
+  },
+  {
+   "type": "text",
+   "html": "It is suggested that <i>C</i> and <i>V</i> are related by the equation",
+   "text": "It is suggested that C and V are related by the equation"
+  },
+  {
+   "type": "text",
+   "html": "\\(\\frac{E}{V}\\) = 1 + \\(\\frac{C}{W}\\) .",
+   "text": "E/V = 1 + C/W ."
+  }
+ ]
+}
