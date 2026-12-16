@@ -122,3 +122,19 @@ A5 2010-2014 (split), A6 2007-2009, A7 2002-2006 (scans, Options) - sizes ~60-70
 | D2 | Old Paper 6 Options (2002-2006): BUILD, each question tagged with its option (astrophysics, fluids, medical, environmental, telecommunications). |
 | D3 | Scanned question papers 2003-MJ 02 / 06, 2003-ON 02: LEFT OUT (listed as missing). Scanned MS 2002: no MS (as chemistry C8). |
 | D4 | Editable text: Unicode like 0625, LaTeX ONLY where Unicode cannot show it (stacked fractions, roots, matrices) - like chemistry D1: a check flags those parts. |
+
+## 8. THE target for every mark scheme (Dhruv 2026-12-16, after rounds 70-73 - read before every batch)
+"Our MS has its own layout. We take the DATA from the original MS (text, marks, formulas, values, pictures) and put it in
+OUR table the proper way." The printed page is the source of content, never of layout:
+- Layout = ours (the approved 2017-19 look): Q | Answer | Marks, one marking point per sub-row, mark beside its first line,
+  headings as bold sub-rows, full 11 pt text using the WHOLE Answer cell width.
+- Never copy the printed line breaks, column widths, font sizes or gaps. For each printed line ask: does it continue the
+  sentence (join it to the line above) or start a new point / sentence / formula (own line)? Is this empty space needed?
+- Never squeeze or scale: a long formula, a list of graph options or a wide line takes extra lines (break only between whole
+  blocks or before a top-level '='); an equation is never broken in the middle, glued words and operator runs stay together.
+- Printed tables inside an answer: a planning 'Mark | Expected Answer | Guidance' table becomes our rows; a limitations /
+  improvements table becomes the whole cell at full size, cells re-wrapped; a values table stays a small table in our style.
+- Pictures / drawings from the original (fraction bars, brackets, roots, figures) are carried over and drawn whole and
+  readable (no clipped bracket pieces, no glyph that changes meaning - I vs l vs 1, pi vs E spacing).
+- Check: render EVERY distinct practical / planning MS of the batch (ms_compare --zoom, left half, 3/4) before a round and
+  after every change, and diff the data of every changed file. Rules: ERROR_PATTERNS 517-563, MS_TABLE_RULES (9702 lines).

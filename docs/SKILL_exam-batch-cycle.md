@@ -262,4 +262,5 @@ MATHS_PLAN.md if the plan changed; docs/NEXT_CHAT.md prompt; `pipeline/push.sh`;
 - (r72) Our MS is OUR layout: never copy the printed line breaks - a full printed line continues on the line above (fill
   the whole Answer cell); a formula or a graph-option stack takes extra lines, never scaled; never split a glued / operator
   run; after each change diff the DATA of every changed file (a font leak into label / Total templates was invisible on
-  the target pictures). ERROR_PATTERNS 555-562.
+  the target pictures). ERROR_PATTERNS 555-563. THE target: ALEVEL_PLAN section 8 - our layout, the
+  original's data (text, marks, formulas, pictures) put in our table the proper way.

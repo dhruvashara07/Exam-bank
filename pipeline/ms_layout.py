@@ -1946,8 +1946,9 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                         e_ = e0_ if y_ <= ly_ + 0.6 * s_ else e1_
                 return r_ + (e_ or 0.0)
             for lw in sg['lines']:
-                if MP.CHEM and id(lw) in consumed_:
+                if (MP.CHEM or alev16_) and id(lw) in consumed_:
                     continue                          # its subscripts / arrows went onto the line above (C5 r60)
+                    #                                   (9702 r73: the '2' of a stacked 1/2 was drawn twice)
                 ly0_ = max(lw, key=lambda t: t.get('s', 11))['y']
                 if pre09 and prev_ly is not None and ly0_ - prev_ly > 15.5:
                     busy_ = any(prev_ly + 4 < (MP._bbox(l['d']) or (0, -1e9, 0, -1e9))[3] and (MP._bbox(l['d']) or (0, 1e9))[1] < ly0_ - 10
@@ -2212,6 +2213,9 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                         and bb[3] - bb[1] < 2 and bb[2] - bb[0] < 0.6 * u['w']:   # fraction bar, not an underline: mapped as drawn
                     und_ = [t for lw_ in sg['lines'] for t in lw_ if id(t) in newpos_ and 0 <= bb[1] - t['y'] <= 5
                             and t['x'] < bb[2] - 0.5 and bb[0] < t['x'] + t['w'] - 0.5]
+                    if und_ and alev16_ and sum(min(bb[2], t['x'] + t['w']) - max(bb[0], t['x']) for t in und_) < 0.6 * (bb[2] - bb[0]):
+                        und_ = []                     # (9702 r73) a bar far longer than the words just above it is a
+                        #                               fraction bar ('1/2 (max k - min k) / k'), not their underline
                     if und_:                          # an underline under words that moved (reflow): redrawn under them (C5 r60)
                         grp_ = {}
                         for t in und_:

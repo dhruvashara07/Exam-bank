@@ -10,14 +10,14 @@ messages short.
 
 # Pipeline track: AS & A Level Physics 9702 (its own chat)
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: you are
-the PIPELINE track; read docs/ALEVEL_PLAN.md (sections 3b-7), PROGRESS 'PIPELINE NEXT', ERROR_PATTERNS 517-562 and
+the PIPELINE track; read docs/ALEVEL_PLAN.md (sections 3b-7), PROGRESS 'PIPELINE NEXT', ERROR_PATTERNS 517-563 and
 MS_TABLE_RULES (9702 2010-2016 lines). Section 5 (usage budget) applies.
-Task: finish batch A4 (9702 2015-MJ .. 2017-ON). Round 73 is on the shared review page
-(https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8, collection feedback_r73): read my answers, close the round
-(review_round.py close 73). Any 'wrong' item: fix as a class (9702 2010-16 papers 3 / 5 gated, ERROR_PATTERNS 555-562 are the
-reflow rules), re-render all 62 distinct 2015-16 practical / planning MS after EVERY change and diff their data, golden 0,
-freeze proof 0, push with pipeline/push.sh, GitHub rebuild of the touched sessions (must equal local). Then approve A4 (112
-papers) with approve.py, docs, NEXT line; then A5 (2010-2014). Ask me with options only for real decisions. Keep messages short.
+Task: continue batch A5a (9702 2012-MJ .. 2014-ON, 102 papers; PROGRESS 'PIPELINE NEXT' says the step). FIRST read
+ALEVEL_PLAN section 8 (our layout, the original's data) - every mark scheme is judged against it. Full cycle (PLAYBOOK 1a):
+reasons as classes, render every distinct practical / planning MS of the batch (ms_compare --zoom, left half, 3/4) before
+the round and after every change, data diff of changed files, golden 0, freeze 0, push with pipeline/push.sh, pass 2,
+round on the shared review page (https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8), approve, docs, then A5b (2010-2011).
+Ask me with options only for real decisions. Keep messages short.
 
 # Prompt for the next chat
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: git pull,

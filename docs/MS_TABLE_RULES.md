@@ -369,3 +369,5 @@ row (317).
   instead of squeezing: no formula is ever scaled - wide formulas and column stacks flow onto more lines (blocks whole, a
   break only before a top-level '='); words glued or joined by an operator never part; 10 pt lines at 11 pt; empty bands
   inside a cell closed; tall brackets drawn whole; Verdana 'I' in serif; Greek letters clear of the next word.
+- 9702 r73 (563): a bar whose words just above cover < 60 % of it is a fraction bar, not their underline; a small line joined
+  onto the line above is never placed again. THE target for every 9702 MS: docs/ALEVEL_PLAN.md section 8 (our layout, their data).

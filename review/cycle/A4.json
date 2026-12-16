@@ -34,13 +34,17 @@
    },
    {
     "start": "2026-12-16T08:59:58+00:00",
-    "end": null
+    "end": "2026-12-16T09:33:13+00:00"
    }
   ],
   "fix": [
    {
     "start": "2026-12-16T07:43:50+00:00",
     "end": "2026-12-16T08:59:50+00:00"
+   },
+   {
+    "start": "2026-12-16T09:33:13+00:00",
+    "end": "2026-12-16T09:37:01+00:00"
    }
   ]
  },
@@ -273,6 +277,14 @@
    "fix": "own key gi",
    "found_by": "claude",
    "at": "2026-12-16T08:59:58+00:00"
+  },
+  {
+   "pattern": "563",
+   "kind": "new",
+   "what": "r73: 1/2 drawn twice, long fraction bar shortened as an underline",
+   "fix": "consumed-line skip + bar coverage test",
+   "found_by": "dhruv",
+   "at": "2026-12-16T09:36:22+00:00"
   }
  ],
  "tokens": [],
@@ -512,6 +524,26 @@
   {
    "at": "2026-12-16T09:00:26+00:00",
    "task": "docs written; final push"
+  },
+  {
+   "at": "2026-12-16T09:33:13+00:00",
+   "task": "phase A4 review"
+  },
+  {
+   "at": "2026-12-16T09:33:13+00:00",
+   "task": "phase A4 fix"
+  },
+  {
+   "at": "2026-12-16T09:36:22+00:00",
+   "task": "error A4 --pattern"
+  },
+  {
+   "at": "2026-12-16T09:37:01+00:00",
+   "task": "phase A4 fix"
+  },
+  {
+   "at": "2026-12-16T09:37:01+00:00",
+   "task": "count A4 papers=112"
   }
  ]
 }

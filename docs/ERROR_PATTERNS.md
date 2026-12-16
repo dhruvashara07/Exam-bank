@@ -2213,3 +2213,9 @@ new statement', and for every formula 'take an extra line, never scale'. Review 
 Known (r72, cosmetic, < 5 Qs): a numbered planning item whose printed continuation starts under its number (2016 ON 51 q1
 2., 2016 ON 52 q1 7.) keeps that flush start (no hanging indent); 'must / be <= half a small square' wraps before 'be'
 (the '<=' run kept whole).
+Round 73 (Dhruv, 2026-12-16: 12 ok, 1 wrong) - 9702 2010-2016 gated:
+563. (r73, 2015 MJ 51 2(d)(ii) '1/2 looks weird and broken') '1/2 (max k - min k) / k': (a) the lone '2' line was merged onto
+     the line above (small-line join) AND placed again - drawn twice (the skip was chemistry-only; now alev16_ too); (b) the
+     long fraction bar sits 1.2 pt under the '2' of 1/2, so it was taken as the 2's underline and redrawn 6 pt long: a bar
+     whose words just above cover < 60 % of it is a fraction bar, drawn as printed. Blast: 4 planning q2 (2015 MJ 51,
+     2016 MJ 51, 2016 ON 51 / 53), all checked.

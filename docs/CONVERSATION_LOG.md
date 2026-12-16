@@ -1065,3 +1065,7 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   GitHub rebuild = local. Round 73 published (13 items).
 - Lesson: judge each printed line by its role (continues / new statement / formula), not by its printed position; and diff the
   data of every changed file, not only the pictures of the targets - the template leak was invisible on the 62 renders.
+- 2026-12-16 (same chat) round 73 back: 12 ok / 1 wrong (2015 MJ 51 2(d)(ii) '1/2 looks weird and broken') -> 563 (the '2'
+  drawn twice, the long fraction bar taken for its underline). A4 approved (112). Dhruv: 'now you understand - MS layout is
+  ours, data / images from the original put in the proper way; that is where we got stuck; this is what we want for the
+  upcoming batches' -> written as ALEVEL_PLAN section 8 (+ MS_TABLE_RULES, skill doc). Started A5a (2012-2014).
