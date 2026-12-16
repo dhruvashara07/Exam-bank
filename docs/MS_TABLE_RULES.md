@@ -364,3 +364,8 @@ row (317).
   hanging item / second mark), mark beside the point's first line; never cut inside a ruled table (also cell-by-cell and
   one-column), a fraction, an unruled column table, an 'or' line or Guidance under its answer; limitations table = whole
   cell at full font, cells re-wrapped; values table small, our lines; planning uncertainties under their part.
+- 9702 2010-2016 papers 3 / 5 (r72, 555-562): REFLOW to the whole Answer cell - a printed line that was full (or ends
+  mid-clause) continues on the line above; new items / headings / sentences / '=' lines keep their own line. Extra lines
+  instead of squeezing: no formula is ever scaled - wide formulas and column stacks flow onto more lines (blocks whole, a
+  break only before a top-level '='); words glued or joined by an operator never part; 10 pt lines at 11 pt; empty bands
+  inside a cell closed; tall brackets drawn whole; Verdana 'I' in serif; Greek letters clear of the next word.

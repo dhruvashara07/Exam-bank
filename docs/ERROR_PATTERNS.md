@@ -2173,3 +2173,43 @@ in this round: column tables, one-column tables, guidance, marks).
      ')' sits right of the drawn bracket.
 554. (r71, 2015 ON 51 2(d)(i)) in a flattened planning table a paragraph gap cuts only where a printed row starts ('Must be
      in the range ...' is the same C3 point as 'rho = 2.415 ...').
+Round 72 (Dhruv, 2026-12-15: 11 ok, 7 wrong - ONE main class: 'reflow, not the printed line breaks') - 9702 2010-2016 papers
+3 / 5 gated (ms_layout al35_):
+555. (r72) FILL REFLOW: a printed line that was full in its printed column continues on the line above in our wider cell
+     (_al_soft): the next word (with what is glued to it) did not fit before the column's right edge (planning table column:
+     '_cr' from _alev16_flatten, minus the 5.4 pt cell padding; free text: the question's text right edge), or the line ends
+     mid-clause (',', 'and', 'e.g.', a lower-case word) and goes on in lower case / digits. Never joined: a new item (code
+     letter / number + tab), a bold heading, 'or' / 'and' lines, after ':', a new sentence (Capital after '.'), a Capitalised
+     statement line, a line with its own '=' / '<=' ..., Guidance vs answer (other column), a formula band. Joined text keeps
+     its marks; underlines and drawings follow their words (ysh line map). 'y-' + 'intercept' joins without a space.
+556. (r72) never break an equation partially (Dhruv): at a wrap, words glued to each other ('(L-x' + ')/clamp'), joined by an
+     operator (= + x / <= ->), a range dash ('2 - 5') or a number + unit ('0.90 s.', 'mA-1 mm-1') move to the new line
+     together (_al_bound; the limitations-table relayout too).
+557. (r72) FORMULA BANDS (_al_bands): printed lines whose ink overlaps (a fraction: numerator / bar / denominator) or lines
+     printed in columns ('f2 / against / 1/V' stacks, the 'or' row under them) are ONE band, laid at full size as printed
+     (never scaled: the 523 / r71 scaling is off for papers 3 / 5) and flowed by _al_flow when wider than the cell: column gaps
+     closed to 14 pt, blocks moved onto new lines (never split), a block still too wide broken before a top-level '=' (not
+     inside a bracket; the new line starts under the first '='); everything below moves down. A superscript alone on the
+     mark's line is no baseline (2015 ON 53 'v2' kept the line from joining).
+558. (r72, 2015 MJ 52 2(e) 'last bracket looks broken') tall brackets printed as Symbol pieces (PUA F8EB-F8FB top /
+     extension / bottom): each piece picture was clipped at its character box (the hooks lost). Drawn whole as one path
+     from the first piece's top to the last piece's bottom (_al_brackets; a top piece starts a new bracket, so two stacked
+     brackets stay two - 2016 ON 51 2(d)(ii)).
+559. (r72, 2016 MJ 52 q1 'smaller font') a 10 pt printed line of words / columns is laid at our 11 pt (the most used size
+     of its words; formula bands keep their printed size).
+560. (r72, 2016 MJ 52 q1 'no need for empty space between 2 lines') an empty band inside one cell is closed to one line
+     pitch (5 pt around a formula), also between the two pieces of a cell merged over a page break (529).
+561. (r72, 2015 ON 51 q2 '1/I not readable', question AND MS) the variable I is printed in Verdana (serif I); in our sans it
+     was a bare stroke like 'l' / '1'. store.py: a lone 'I' in Verdana (or a nameless TT subset with Verdana's I width
+     0.40-0.45 em) gets key 'gi' and is drawn in serif (a token 'IR' glued later: its leading I only) - 9702 2010-2017 only,
+     needs a run.py rebuild. NOT via 'f': serif - the label / Total templates copy a row's first token ('5(b)(ii)' and
+     'Total' came out in serif on the first try; caught by the field-level diff of all 169 changed files).
+562. (r72, 2016 MJ 51 2(a) 'pi too close to E') a lone Greek letter is drawn in our font wider than printed (pi 0.69 em
+     vs 0.55): the word after it moves clear of our glyph (_al_greek_gap, real Liberation Sans widths).
+LESSON (r72): the target is OUR cell, not the printed line: for every printed line ask 'does it continue (join) or start a
+new statement', and for every formula 'take an extra line, never scale'. Review = all 62 renders at 3/4 + a data-level diff
+(token positions per row) after each change: regressions found this way inside the round (r8: lines after '/' split,
+'Scatter ... x/h' / 'direction.' not joined, '(d2 - d1)' torn) were fixed before the round went out.
+Known (r72, cosmetic, < 5 Qs): a numbered planning item whose printed continuation starts under its number (2016 ON 51 q1
+2., 2016 ON 52 q1 7.) keeps that flush start (no hanging indent); 'must / be <= half a small square' wraps before 'be'
+(the '<=' run kept whole).

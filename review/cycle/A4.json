@@ -33,7 +33,12 @@
     "end": "2026-12-15T08:18:10+00:00"
    }
   ],
-  "fix": []
+  "fix": [
+   {
+    "start": "2026-12-16T07:43:50+00:00",
+    "end": null
+   }
+  ]
  },
  "github_runs": [
   {
@@ -330,6 +335,46 @@
   {
    "at": "2026-12-15T10:29:38+00:00",
    "task": "error A4 --pattern"
+  },
+  {
+   "at": "2026-12-16T07:43:50+00:00",
+   "task": "phase A4 fix"
+  },
+  {
+   "at": "2026-12-16T07:43:50+00:00",
+   "task": "round 72 fixes: render all 60 practical/planning MS"
+  },
+  {
+   "at": "2026-12-16T07:58:48+00:00",
+   "task": "r72: survey done (classes A-H), coding fill reflow + flow pass"
+  },
+  {
+   "at": "2026-12-16T08:10:06+00:00",
+   "task": "r72 fixes coded (fill/flow/brackets/I/greek/gaps); reviewing all 62 renders"
+  },
+  {
+   "at": "2026-12-16T08:15:06+00:00",
+   "task": "r72: full review pass r7 of all 62"
+  },
+  {
+   "at": "2026-12-16T08:20:33+00:00",
+   "task": "r72: rules refined after full review; r8 render"
+  },
+  {
+   "at": "2026-12-16T08:23:15+00:00",
+   "task": "r72 fixes final (r9 all 62 reviewed); golden + freeze + local A4 rebuild"
+  },
+  {
+   "at": "2026-12-16T08:25:40+00:00",
+   "task": "local A4 rebuild (run.py all 8 sessions) start"
+  },
+  {
+   "at": "2026-12-16T08:33:30+00:00",
+   "task": "local A4 rebuild done; compare to ms_rebuild state"
+  },
+  {
+   "at": "2026-12-16T08:35:02+00:00",
+   "task": "serif-I moved to own key (template contamination); local A4 rebuild #2"
   }
  ]
 }

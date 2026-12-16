@@ -1436,6 +1436,17 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
     rows = []
     used = set()
     qparts = {p.get('path') for p in q.get('parts', [])}
+    # (r72) Dhruv: 'use the whole cell width, not the printed line breaks' - 9702 2010-2016 papers 3 / 5: a printed line that
+    # was full (its next word did not fit in the printed column) continues on the line above in our wider cell. The printed
+    # column's right edge: a planning table column ('_cr', set by _alev16_flatten), else the text's right edge in the question
+    al35_ = MP.ALEVEL and 2010 <= int(q['id'].split('_')[1][:4]) <= 2016 and q['id'].split('_')[2][0] in '35'
+    al_rgap_ = None
+    if al35_:
+        rg_ = [u_['w'] - (t['x'] + t['w']) for u_ in units for t in u_['text'] if t.get('s', 11) >= 9 and '_cr' not in t
+               and not in_marks(t, u_) and t['x'] > 0.1 * u_['w'] and t['x'] + t['w'] < 0.97 * u_['w']
+               and len({round(b_[0]) for l in u_['lines'] if (b_ := MP._bbox(l['d'])) and b_[2] - b_[0] < 1.6
+                        and b_[3] - b_[1] > 8}) < 3]          # (a ruled table's cells: not the text column)
+        al_rgap_ = min(rg_) if rg_ else None
     for u in units:
         ws = [t for t in u['text'] if t.get('s', 10) >= 5]
         if pre09:
@@ -1743,12 +1754,14 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                     gapc_ = gap_ > 1.6 * sz_ and (MP.ALEV16_KIND != 'P' or any(t.get('_rs') for t in b_)
                                                   or not any(t.get('_rs') for lw_ in lns_ for t in lw_))
                     #                                 (554: a flattened planning table cuts only where a printed row starts)
+                    b2_ = b_ + lns_[k_ + 1] if (al35_ and k_ + 1 < len(lns_) and base_(lns_[k_ + 1]) - base_(b_) < 8) else b_
+                    #   (r72: the item's code letter on the line just under a stacked first line - 'k =' over 'A k = ...')
                     cut_ = (gapc_ or heading_(b_) or heading_(a_) or starts_item_(b_) or two_) \
                         and not orl_(a_) and not orl_(b_) \
                         and not (gdb_ and all(t.get('_gd') for t in gdb_)) \
                         and (not (cols_line_(a_) or cols_line_(b_))     # (a printed table of columns, no rules: one cell -
                              or heading_(a_) or heading_(b_)                # unless a heading ends / starts, or a marked
-                             or (starts_item_(b_) and any(in_marks(t, u) for t in b_)))   # point starts)
+                             or (starts_item_(b2_) and any(in_marks(t, u) for t in b2_)))   # point starts)
                     if cut_ and not ruled_in_(base_(a_), base_(b_)) and not frac_pair_(a_, b_):
                         nsegs_.append(cur_)
                         cur_ = {'y0': min(t['y'] for t in b_) - 0.5, 'labs': [], 'lines': [b_], '_sub': True,
@@ -1864,14 +1877,15 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                     last_ = [t for lw_ in sg['lines'] for t in lw_ if len(xs_) >= 2 and xs_[-2] < t['x'] < xs_[-1]]
                     if last_ and all(re.fullmatch(r'\d{1,2}', t['t']) for t in last_):
                         alev_rt_ = False              # our Answer | Marks rows, as before (the marks go to our column)
-            if alev16_ and not alev_rt_ and tk_ == 1.0:   # (r71) a line printed in columns ('Plot a graph of ... or ... or ...')
+            if alev16_ and not al35_ and not alev_rt_ and tk_ == 1.0:   # (r71) a line printed in columns ('Plot a graph of ... or ... or ...')
                 for lw_ in sg['lines']:                   # wider than our column: the sub-row is scaled, not wrapped
                     bd_ = sorted([t for t in lw_ if not in_marks(t, u) and t not in sg['labs']], key=lambda t: t['x'])
                     big_g_ = sum(1 for a_, b_ in zip(bd_, bd_[1:]) if b_['x'] - (a_['x'] + a_['w']) > 25)
                     if big_g_ >= 2 and bd_ and bd_[-1]['x'] + bd_[-1]['w'] - ax0 > A - 6:
                         tk_ = max(0.6, round((A - 6) / (bd_[-1]['x'] + bd_[-1]['w'] - ax0), 3))
                         break
-            if alev16_ and not alev_rt_:              # (9702 A4, 523) a formula line with stacked fractions wider than our column
+            if alev16_ and not al35_ and not alev_rt_:   # (9702 A4, 523) a formula line with stacked fractions wider than our column
+            #   (r72, papers 3 / 5: never scaled - laid at full size, then broken at its '=' by _al_flow)
                 tl_ = [t for lw_ in sg['lines'] for t in lw_ if not in_marks(t, u)]   # (2015 MJ 52 2(e) 'Δf = (ΔI/I + ...)f'):
                 sw_ = (max(t['x'] + t['w'] for t in tl_) - ax0) if tl_ else 0         # scaled to fit, never wrapped (a wrap
                 if sw_ > A - 6 and tk_ == 1.0:                                         # tore it into pieces and lost bars)
@@ -1919,8 +1933,18 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                         alev_rt_ = 'fit'
                     if tw_ > A - 6 and alev_rt_ != 'fit':
                         tk_ = round((A - 6) / tw_, 3)
+            fill_ = al35_ and not wc_box_ and not alev_rt_ and tk_ == 1.0 and not ruled_
+            struct_ = {}; band_of_ = {}; pen_ = None; ymap_ = []
+            if fill_:                                 # (r72) the segment's printed lines grouped into bands (ink overlapping:
+                band_of_, struct_ = _al_bands(sg, u, in_marks)   # a fraction, a stacked column group); a band with
+                #                                       several baselines, drawings or columns is a formula: no wrap, no join
             def ysh(y_):
-                return -sum(c_ for ly_, c_ in gaps_ if y_ >= ly_ - 10)
+                r_ = -sum(c_ for ly_, c_ in gaps_ if y_ >= ly_ - 10)
+                e_ = None                             # (r72) drawings follow their line's move (joins, wraps, gaps closed)
+                for ly_, s_, e0_, e1_ in ymap_:
+                    if y_ >= ly_ - 0.9 * s_:
+                        e_ = e0_ if y_ <= ly_ + 0.6 * s_ else e1_
+                return r_ + (e_ or 0.0)
             for lw in sg['lines']:
                 if MP.CHEM and id(lw) in consumed_:
                     continue                          # its subscripts / arrows went onto the line above (C5 r60)
@@ -1946,6 +1970,15 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                         n_['w'] = round(6.1 * len(n_['t']), 2)
                     marks_l = nums_
                 ly = max(lw, key=lambda t: t.get('s', 11))['y']
+                if fill_ and pen_ is not None and id(lw) in band_of_ and pen_['bo'] is not None and band_of_[id(lw)][0] != pen_['bo'][0]:
+                    cb_, pb_ = band_of_[id(lw)], pen_['bo']   # (r72) Dhruv: 'no need for an empty space between the 2
+                    gi_ = cb_[2] - pb_[3]                     # lines' - an empty band inside one cell is closed up
+                    tg_ = 5.0 if (cb_[1] or pb_[1]) else 1.0  # (a formula keeps a little air)
+                    if gi_ > tg_ + 4 and not any((b_ := MP._bbox(l['d'])) and b_[1] > pb_[3] - 0.5 and b_[3] < cb_[2] + 0.5
+                                                 for l in u['lines']) \
+                            and not any(pb_[3] < f['y'] + f.get('h', 0) / 2 < cb_[2] for k2_ in ('figs', 'images', 'glyphs')
+                                        for f in u.get(k2_) or []):
+                        extra -= gi_ - tg_
                 y = ly - top + extra
                 dx = 0.0; start = None
                 sh_l = (first_sh if lw is sg['lines'][0] else seg_sh)
@@ -1984,22 +2017,77 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                             return False
                         rmax_ = max(t['x'] + t['w'] for lw_ in sg['lines'] for t in lw_ if not in_marks(t, u))
                         return ba_[-1]['x'] + ba_[-1]['w'] > rmax_ - (40 if alev16_ else 15)   # (r70: 9702 lists are ragged)
+                    join_ = False; wr_ = False; placed_ = []; vf_ = 0
+                    ms_ = max([t.get('s', 11) for t in body_l if t.get('s', 11) >= 9] or [11.0])
+                    e0_ = extra
+                    cp_ = {}
+                    if fill_ and nat_ and id(lw) in band_of_ and not band_of_[id(lw)][1]:
+                        bg_ = [round(e_[0].get('s', 11), 1) for e_ in nat_ if e_[0].get('s', 11) >= 9 and (
+                            len(e_[0]['t']) > 1 or e_[0]['t'].isalpha()) and not re.fullmatch(r'[A-Z]', e_[0]['t'])]
+                        md_ = max(set(bg_), key=bg_.count) if bg_ else 11.0    # (the most used size of its words)
+                        if 9.5 <= md_ < 10.8:                 # (r72, 2016 MJ 52 q1 'method of analysis has a smaller font'):
+                            k_ = round(11.0 / md_, 4)         # a 10 pt line of words / columns at our 11 pt (formulas keep
+                            o_ = L + 5 + (band_of_[id(lw)][4] - ax0) - sh_l   # their printed size)
+                            nat2_ = []
+                            for (t, x, dyr_) in nat_:
+                                k2_ = k_ if t.get('s', 11) < 10.8 else 1.0
+                                c_ = dict(t, s=round(t.get('s', 11) * k2_, 2), w=round(t['w'] * k2_, 2)); cp_[id(c_)] = t
+                                nat2_.append((c_, o_ + (x - o_) * k_, dyr_ * k_))
+                            nat_ = nat2_; ms_ = 11.0
+                    if fill_ and nat_ and pen_ is not None and id(lw) not in struct_ and id(pen_['lw']) not in struct_ \
+                            and not (band_of_.get(id(lw)) or (0,) * 6)[5] \
+                            and _al_soft(pen_['lw'], lw, pen_['wr'], sg, u, in_marks, (u['w'] - al_rgap_) if al_rgap_ else None):
+                        join_ = True                  # (r72) a full printed line continues: on the line above, after its last word
+                        dx = pen_['xe'] + (0.0 if pen_.get('hy') else 0.27 * pen_['s']) - nat_[0][1]   # ('y-' + 'intercept': no space)
+                        extra += pen_['y'] - y; y = pen_['y']; e0_ = extra
+                        start = pen_['start']
                     for k3_, (t, x, dyr_) in enumerate(nat_):
                         n = dict(t); x = x + dx
                         if start is None:
                             start = x
-                        elif alev16_ and k3_ == 1 and re.fullmatch(r'[A-Z]|\d{1,2}', nat_[0][0]['t']) and x - start < 40:
+                        elif alev16_ and k3_ == 1 and not join_ and re.fullmatch(r'[A-Z]|\d{1,2}' + (r'\.?' if fill_ else ''), nat_[0][0]['t']) and x - start < 40 \
+                                and not (fill_ and nat_[1][1] - (nat_[0][1] + nat_[0][0]['w']) < 4):   # ('Or' printed 'O' + 'r', r72)
                             start = x                 # (9702 522) a wrapped line hangs under the text, not under 'M' / '7'
                         if x + t['w'] > L + 5 + A and x > start + 1 and tk_ == 1.0 and not (ruled_ and ruled_[0] <= ly <= ruled_[1]) \
-                                and not (alev16_ and re.fullmatch(r'[.,;:)\]]{1,2}', t['t']) and x + t['w'] <= L + 5 + A + 6):
+                                and not (alev16_ and re.fullmatch(r'[.,;:)\]]{1,2}', t['t']) and x + t['w'] <= L + 5 + A + (3.5 if fill_ else 6)) \
+                                and not (fill_ and id(lw) in struct_):
                             # (550) a full stop never wraps alone onto a line of its own
-                            if _cont(lw, nxt_):
+                            if not fill_ and _cont(lw, nxt_):
                                 b0_ = x
                                 carry_ = [(c_[0], c_[1] + dx - b0_, c_[2]) for c_ in nat_[k3_:]]
                                 break
-                            dx = start - x + dx; x = start
-                            extra += t.get('s', 11) * 1.25; y += t.get('s', 11) * 1.25
+                            if fill_:                 # (r72) Dhruv: 'don't break an equation partially' - a glued word ('(L-x' +
+                                j_ = k3_              # ')') or a run joined by '=', '+', 'x' ... moves to the new line whole
+                                while j_ > vf_ and _al_bound(nat_[j_ - 1], nat_[j_]):
+                                    j_ -= 1
+                                if j_ == vf_ and not (j_ == 0 and join_ and not wr_):
+                                    j_ = k3_
+                                pt_ = 1.15 * ms_
+                                if j_ < k3_:
+                                    xj_ = next(n_['x'] for kk_, n_ in placed_ if kk_ == j_)
+                                    for kk_, n_ in placed_:
+                                        if kk_ >= j_:
+                                            n_['x'] = round(start + (n_['x'] - xj_), 2); n_['y'] = round(n_['y'] + pt_, 2)
+                                    dx = dx + (start - xj_); x = x + (start - xj_)
+                                else:
+                                    dx = start - x + dx; x = start
+                                extra += pt_; y += pt_; vf_ = j_; wr_ = True
+                            else:
+                                dx = start - x + dx; x = start
+                                extra += t.get('s', 11) * 1.25; y += t.get('s', 11) * 1.25
                         n['x'] = round(x, 2); n['y'] = round(y + dyr_, 2); v['text'].append(n); newpos_[id(t)] = n
+                        if fill_:
+                            if id(t) in cp_:
+                                newpos_[id(cp_[id(t)])] = n
+                            placed_.append((k3_, n))
+                            if id(lw) in struct_:
+                                n['_bd'] = f"{id(sg)}_{struct_[id(lw)]}"
+                    if fill_ and placed_:
+                        last_ = [n_ for kk_, n_ in placed_ if kk_ >= vf_] or [placed_[-1][1]]
+                        ln_ = max(last_, key=lambda n_: n_['x'] + n_['w'])
+                        pen_ = {'lw': lw, 'xe': ln_['x'] + ln_['w'], 'y': y, 'start': start, 'wr': wr_,
+                                'bo': band_of_.get(id(lw)), 's': ms_, 'hy': bool(re.search(r'[A-Za-z]-$', ln_['t']))}
+                        ymap_.append((ly, ms_, e0_, extra))
                         if tk_ != 1.0:
                             for o_ in body_l:
                                 if o_['x'] == t['x'] and o_['y'] == t['y'] and o_['t'] == t['t']:
@@ -2294,8 +2382,14 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                         for o in tx_:
                             if o is t or (o['x'] >= t['x'] and abs(o['y'] - t['y']) < 9 and o['x'] - t['x'] < 6 + t['w']):
                                 o['x'] = round(o['x'] + d_, 2)
-        if any('_gd' in t or '_rs' in t for t in v['text']):
-            v['text'] = [{k: x for k, x in t.items() if k not in ('_gd', '_rs')} for t in v['text']]
+        if al35_:                                 # (r72) bracket pieces drawn whole; a wide formula / a line printed in
+            _al_brackets(v)                       # columns flowed at full size onto more lines (never scaled)
+            _al_flow(v, L, M)
+            _al_greek_gap(v, L, M)
+        if any('_gd' in t or '_rs' in t or '_cr' in t or '_bd' in t for t in v['text']):
+            v['text'] = [{k: x for k, x in t.items() if k not in ('_gd', '_rs', '_cr', '_bd')} for t in v['text']]
+        if any('_br' in l for l in v['lines']):
+            v['lines'] = [{k: x for k, x in l.items() if k != '_br'} for l in v['lines']]
         if MP.CHEM:                               # a page-header box edge of the next page, placed ABOVE the row's top and
             v['lines'] = [l for l in v['lines']   # drawn through the last line of the row before (2013 MJ 33 7(d), 434)
                           if not ((MP._bbox(l['d']) or (0, 0, 0, 1))[3] <= 0)]
@@ -2331,6 +2425,20 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                 #                                         (r71: only a point's tail, or an 'or' alternative - never a
                 #                                          point with a mark of its own, 552)
                 a_ = mg_[-1]; dy_ = a_['h']
+                if al35_:                                # (r72) the two pieces of one cell: no empty band between them
+                    def ebot_(r_):
+                        ys_ = [t['y'] + 0.3 * t.get('s', 11) for t in r_['text'] if L < t['x'] < M] + \
+                              [b2_[3] for l in r_['lines'] if (b2_ := MP._bbox(l['d'])) and L + 1 < b2_[0] and b2_[2] < M - 1
+                               and b2_[3] < r_['h'] - 1] + [f['y'] + f.get('h', 0) for k_ in ('glyphs', 'figs') for f in r_.get(k_) or []]
+                        return max(ys_) if ys_ else None
+                    def etop_(r_):
+                        ys_ = [t['y'] - 0.8 * t.get('s', 11) for t in r_['text'] if L < t['x'] < M] + \
+                              [b2_[1] for l in r_['lines'] if (b2_ := MP._bbox(l['d'])) and L + 1 < b2_[0] and b2_[2] < M - 1
+                               and b2_[1] > 1] + [f['y'] for k_ in ('glyphs', 'figs') for f in r_.get(k_) or []]
+                        return min(ys_) if ys_ else None
+                    ab_, bt_ = ebot_(a_), etop_(b_)
+                    if ab_ is not None and bt_ is not None and dy_ + bt_ - ab_ > 7:
+                        dy_ = round(ab_ + 5 - bt_, 2)
                 def colr_(l, h_):
                     bb_ = MP._bbox(l['d'])
                     if bb_ and bb_[3] - bb_[1] < 1.6 and bb_[0] <= 0.5 and bb_[2] >= W - 0.5 and (bb_[1] <= 1 or bb_[3] >= h_ - 1):
@@ -2344,12 +2452,334 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                 for k_ in ('figs', 'images', 'glyphs'):
                     if b_.get(k_):
                         a_[k_] = (a_.get(k_) or []) + [dict(f, y=round(f['y'] + dy_, 2)) for f in b_[k_]]
-                a_['h'] = round(a_['h'] + b_['h'], 2)
+                a_['h'] = round(dy_ + b_['h'], 2)
                 a_['lines'] += [_rect(L - 0.3, 0, L + 0.3, a_['h']), _rect(M - 0.3, 0, M + 0.3, a_['h'])]
                 continue
             mg_.append(b_)
         rows = mg_
     return rows
+
+
+_AL_OPS = {'=', '+', '×', '±', '≤', '≥', '<', '>', '÷', '≈', '−', '/', '→', '∝'}
+_AL_CONN = {'and', 'or', 'of', 'the', 'to', 'a', 'an', 'with', 'in', 'on', 'for', 'from', 'by', 'at', 'be', 'is', 'are', 'if',
+            'that', 'than', 'as', 'e.g.', 'i.e.', 'must', 'not', 'should', 'can', 'will', 'between', 'into', 'using', 'use'}
+
+
+def _al_bands(sg, u, in_marks):
+    """(r72) 9702 2010-2016 papers 3 / 5: the printed lines of one sub-row grouped into bands - lines whose ink overlaps
+    (a fraction: numerator, bar line, denominator) or lines printed in columns close together (a stacked 'f2 / against / 1/V'
+    group). Returns id(line) -> (band, formula?, ink top, ink bottom) and id(line) -> band for the bands that are laid at
+    full size as printed (several baselines, drawings, columns): never wrapped word by word, never joined (_al_flow breaks them)."""
+    def bd_(lw_):
+        return [t for t in lw_ if t not in sg['labs'] and not in_marks(t, u)]
+    def base_(lw_):
+        return max(lw_, key=lambda t: t.get('s', 11))['y']
+    def ink_(lw_):                                   # (sub / superscripts do not tie two text lines together)
+        ts_ = [t for t in bd_(lw_) if t.get('s', 11) >= 9] or bd_(lw_) or lw_
+        return (min(t['y'] - 0.8 * t.get('s', 11) for t in ts_), max(t['y'] + 0.25 * t.get('s', 11) for t in ts_))
+    def cols_(lw_):
+        ts_ = sorted(bd_(lw_), key=lambda t: t['x'])
+        return sum(1 for p_, n_ in zip(ts_, ts_[1:]) if n_['x'] - (p_['x'] + p_['w']) > 25) >= 2
+    bands_ = []
+    for lw_ in sg['lines']:
+        if not bd_(lw_):
+            continue
+        i0_, i1_ = ink_(lw_)
+        if bands_ and (i0_ < bands_[-1]['y1'] - 0.3 or (
+                bands_[-1]['cols'] and i0_ - bands_[-1]['y1'] < 1.2 * max(t.get('s', 11) for t in lw_)
+                and (cols_(lw_) or min(t['x'] for t in bd_(lw_)) > bands_[-1]['cx0'] + 5))):   # (an 'or' row / the next stacks under
+            b_ = bands_[-1]; b_['lines'].append(lw_); b_['y0'] = min(b_['y0'], i0_); b_['y1'] = max(b_['y1'], i1_)   # the
+            b_['cols'] = b_['cols'] or cols_(lw_)    # column group, not a sentence starting at the margin)
+        else:
+            ts_ = sorted(bd_(lw_), key=lambda t: t['x'])
+            cx0_ = ts_[1]['x'] if len(ts_) > 1 and re.fullmatch(r'[A-Z]|\u2713|\d{1,2}\.?', ts_[0]['t']) \
+                and ts_[1]['x'] - (ts_[0]['x'] + ts_[0]['w']) >= 5 else ts_[0]['x']
+            bands_.append({'lines': [lw_], 'y0': i0_, 'y1': i1_, 'cols': cols_(lw_), 'cx0': cx0_})
+            continue
+        ts_ = sorted(bd_(lw_), key=lambda t: t['x'])
+        b_ = bands_[-1]
+        b_['cx0'] = min(b_['cx0'], ts_[1]['x'] if len(ts_) > 1 and re.fullmatch(r'[A-Z]|\u2713|\d{1,2}\.?', ts_[0]['t'])
+                        and ts_[1]['x'] - (ts_[0]['x'] + ts_[0]['w']) >= 5 else ts_[0]['x'])
+    dr_ = [b_ for l in u['lines'] if (b_ := MP._bbox(l['d'])) and b_[2] - b_[0] < 0.8 * u['w']]
+    for bd in bands_:                                # a formula's bars, roots and bracket pieces are part of its ink
+        xs_ = [t for lw_ in bd['lines'] for t in bd_(lw_)]
+        x0_, x1_ = min(t['x'] for t in xs_) - 3, max(t['x'] + t['w'] for t in xs_) + 3
+        for b_ in dr_:
+            if bd['y0'] - 2 <= (b_[1] + b_[3]) / 2 <= bd['y1'] + 2 and b_[0] < x1_ and x0_ < b_[2] and b_[3] - b_[1] < 40:
+                bd['y0'] = min(bd['y0'], b_[1]); bd['y1'] = max(bd['y1'], b_[3])
+        for k2_ in ('glyphs', 'figs', 'images'):
+            for f in u.get(k2_) or []:
+                if bd['y0'] - 2 <= f['y'] + f.get('h', 0) / 2 <= bd['y1'] + 2 and x0_ < f['x'] + f.get('w', 0) / 2 < x1_:
+                    bd['y0'] = min(bd['y0'], f['y']); bd['y1'] = max(bd['y1'], f['y'] + f.get('h', 0))
+    band_of_, struct_ = {}, {}
+    for k_, bd in enumerate(bands_):
+        xs_ = [t for lw_ in bd['lines'] for t in bd_(lw_)]
+        x0_, x1_ = min(t['x'] for t in xs_), max(t['x'] + t['w'] for t in xs_)
+        bigl_ = [lw_ for lw_ in bd['lines'] if any(t.get('s', 11) >= 9 for t in bd_(lw_))]
+        multi_ = len(bigl_) >= 2                     # (a superscript left on the mark's line is no baseline of its own)
+        drawn_ = any(bd['y0'] - 1 <= b_[1] and b_[3] <= bd['y1'] + 1 and b_[0] < x1_ and x0_ < b_[2]
+                     and not (b_[3] - b_[1] < 2 and any(0.5 <= b_[1] - t['y'] <= 2.6 and t['x'] < b_[2] and b_[0] < t['x'] + t['w']
+                                                        for t in xs_))          # (an underline is text decoration)
+                     for b_ in dr_) or any(bd['y0'] - 2 <= f['y'] + f.get('h', 0) / 2 <= bd['y1'] + 2
+                                           and x0_ - 3 < f['x'] + f.get('w', 0) / 2 < x1_ + 3
+                                           for k2_ in ('glyphs', 'figs', 'images') for f in u.get(k2_) or [])
+        st_ = multi_ or drawn_ or any(cols_(lw_) for lw_ in bd['lines'])
+        for lw_ in bd['lines']:
+            pin_ = len(bigl_) < len(bd['lines'])     # (its line may not move: the small piece would stay behind)
+            band_of_[id(lw_)] = (k_, multi_ or drawn_, bd['y0'], bd['y1'], min(t['x'] for t in xs_), pin_)
+            if st_:
+                struct_[id(lw_)] = k_
+    return band_of_, struct_
+
+
+def _al_soft(pl, lw, wrapped, sg, u, in_marks, col_r):
+    """(r72) Dhruv: 'use the whole cell width, no need to copy the printed line breaks': does printed line lw continue the
+    paragraph of the line above it (pl)? Yes when pl was FULL in its printed column (lw's first word did not fit after it),
+    or pl ends a clause (',', 'and', 'e.g.' ...) and lw goes on in lower case; never a new item, a heading, an 'or' line,
+    after a ':' heading, or across columns (answer / guidance of a planning table)."""
+    ba_ = sorted([t for t in pl if t not in sg['labs'] and not in_marks(t, u)], key=lambda t: t['x'])
+    bb_ = sorted([t for t in lw if t not in sg['labs'] and not in_marks(t, u)], key=lambda t: t['x'])
+    big_a = [t for t in ba_ if t.get('s', 11) >= 9]; big_b = [t for t in bb_ if t.get('s', 11) >= 9]
+    if not big_a or not big_b:
+        return False
+    s_ = max(t.get('s', 11) for t in big_a)
+    ya_ = max(pl, key=lambda t: t.get('s', 11))['y']; yb_ = max(lw, key=lambda t: t.get('s', 11))['y']
+    if not (0.95 * s_ <= yb_ - ya_ <= 1.6 * s_):
+        return False
+    if any(abs(t['y'] - ya_) > 1.5 for t in big_a) or any(abs(t['y'] - yb_) > 1.5 for t in big_b):
+        return False
+    if bool(big_a[0].get('_gd')) != bool(big_b[0].get('_gd')) or big_a[-1].get('_cr') != big_b[0].get('_cr'):
+        return False                                # (another printed column: answer vs guidance)
+    def item_(ts_):
+        return len(ts_) > 1 and bool(re.fullmatch(r'[A-Z]|✓|\d{1,2}\.?', ts_[0]['t'])) \
+            and ts_[1]['x'] - (ts_[0]['x'] + ts_[0]['w']) >= 5
+    xa0_ = big_a[1]['x'] if item_(big_a) else big_a[0]['x']
+    if abs(big_b[0]['x'] - xa0_) > 4 or item_(big_b):
+        return False
+    f_ = big_b[0]['t']
+    if f_ in ('•', '-', '–', '*') or re.fullmatch(r'\(?(?:[a-h]|[ivx]{1,4})\)', f_):
+        return False
+    if all(t.get('b') for t in big_a) or all(t.get('b') for t in big_b):
+        return False                                # a bold heading keeps its own line
+    ta_ = ' '.join(t['t'] for t in big_a).strip().lower(); tb_ = ' '.join(t['t'] for t in big_b).strip().lower()
+    if ta_ in ('or', 'and', 'either', 'either:', 'or:') or tb_ in ('or', 'and', 'or:'):
+        return False
+    if big_a[-1]['t'].endswith(':'):
+        return False
+    if re.fullmatch(r'[A-Z][a-z]{2,}\W*', f_) and not big_a[-1]['t'].endswith(',') and big_a[-1]['t'].lower() not in _AL_CONN:
+        return False                                # ('... absolute uncertainty' / 'Difference in ...': a statement of its own)
+    if any(re.fullmatch(r'[=≤≥<>≈⩽⩾]|[A-Za-z]{0,3}=', t['t']) for t in big_b):
+        return False                                # a line with its own '=' is a statement of its own ('k = ...')
+    if re.search(r'[.!?;]["\u201d\u2019)]*$', big_a[-1]['t']) and big_a[-1]['t'] not in ('e.g.', 'i.e.') \
+            and re.match(r'[A-Z"\u201c\u2018]', f_):
+        return False                                # a new sentence on a new line stays there (each statement its own line)
+    ra_ = max(t['x'] + t['w'] for t in ba_)
+    col_r = (big_a[-1]['_cr'] - 5.4) if big_a[-1].get('_cr') else col_r   # (a table cell's text stops 5.4 pt inside its rule)
+    if col_r:                                       # the next word (with what is glued to it: '2.7 x 10^7') did not fit
+        e_ = big_b[0]['x'] + big_b[0]['w']; k_ = 1
+        while k_ < len(bb_) and (bb_[k_]['x'] - e_ <= 0.8 or bb_[k_]['t'] in ('×', '±') or bb_[k_ - 1]['t'] in ('×', '±')):
+            e_ = max(e_, bb_[k_]['x'] + bb_[k_]['w']); k_ += 1
+        if ra_ + 0.25 * s_ + (e_ - big_b[0]['x']) > col_r - 1.0:
+            return True
+        if wrapped and ra_ > col_r - 40:
+            return True
+    if (big_a[-1]['t'].endswith(',') or big_a[-1]['t'].lower() in _AL_CONN) and re.match(r'[a-z(\d]', f_) \
+            and not any(re.search(r'[=≤≥<>≈⩽⩾]', t['t']) for t in big_a + big_b):
+        return True
+    if ((not re.search(r'[.:;!?]["\u201d\u2019)]*$', big_a[-1]['t']) and re.match(r'\(?[a-z]', f_))
+            or (re.fullmatch(r'[a-z][a-z\-]+', big_a[-1]['t']) and re.match(r'\d', f_) and len(big_b) >= 2)) \
+            and not any(re.search(r'[=≤≥<>≈⩽⩾]', t['t']) for t in big_a + big_b):
+        return True                                 # (a sentence going on in lower case: '... significant figures' / 'given by')
+    return False
+
+
+def _al_bound(e1, e2):
+    """(r72) two neighbouring words that never part at a wrap: glued (no space: '(L-x' + ')', a superscript) or joined by
+    an operator ('y = mx + c')."""
+    return e2[1] - (e1[1] + e1[0]['w']) <= 0.8 or e1[0]['t'] in _AL_OPS or e2[0]['t'] in _AL_OPS \
+        or e1[0]['t'] in ('–', '-') or e2[0]['t'] in ('–', '-') or bool(re.match(r'[–−-]\d', e2[0]['t'])) \
+        or (e1[0].get('s', 11) < 9 and e2[1] - (e1[1] + e1[0]['w']) <= 2.0) \
+        or (bool(re.fullmatch(r'[\d.,]+', e1[0]['t'])) and bool(re.fullmatch(r'[a-zA-Z\u03a9\u03bc\u00b0%]{1,3}[.,;)]*', e2[0]['t']))
+            and e2[1] - (e1[1] + e1[0]['w']) <= 3.5)   # ('1.4 -1.5', '2 - 5'; a unit 'mA-1 mm-1'; '0.90 s.')
+
+
+_AL_BR = {0xf8eb: '(', 0xf8ec: '(', 0xf8ed: '(', 0xf8ee: '[', 0xf8ef: '[', 0xf8f0: '[',
+          0xf8f6: ')', 0xf8f7: ')', 0xf8f8: ')', 0xf8f9: ']', 0xf8fa: ']', 0xf8fb: ']'}
+
+
+def _al_brackets(v):
+    """(r72, 2015 MJ 52 2(e): 'that last bracket looks broken') a tall bracket printed as Symbol pieces (top / extension /
+    bottom, PUA F8EB-F8FB): each piece picture is cut at the character box and the hooks above it were lost. One bracket
+    drawn whole from its first piece's top to its last piece's bottom (the font's own proportions)."""
+    gs_ = v.get('glyphs') or []
+    pcs_ = []
+    for g in gs_:
+        m_ = re.match(r'g_[A-Za-z0-9]*_([0-9a-f]{4})_', g.get('file', ''))
+        if m_ and int(m_.group(1), 16) in _AL_BR:
+            pcs_.append((g, _AL_BR[int(m_.group(1), 16)]))
+    if not pcs_:
+        return
+    grs_ = []
+    for g, k in sorted(pcs_, key=lambda e: e[0]['y']):
+        S_ = g['h'] - 1.0
+        t_, b_ = g['y'] + 0.5 - 0.127 * S_, g['y'] + 0.5 + 0.881 * S_
+        cd_ = int(re.match(r'g_[A-Za-z0-9]*_([0-9a-f]{4})_', g['file']).group(1), 16)
+        top_ = cd_ in (0xf8eb, 0xf8ee, 0xf8f6, 0xf8f9)    # a top piece starts a bracket, a bottom piece ends it (two
+        hit_ = None if top_ else next((r_ for r_ in grs_ if r_['k'] == k and not r_['end'] and abs(r_['x'] - g['x']) < 1.5   # brackets
+                                       and t_ <= r_['y1'] + 3 and b_ >= r_['y0'] - 3), None)   # stacked: two, not one tall)
+        if hit_:
+            hit_['y0'] = min(hit_['y0'], t_); hit_['y1'] = max(hit_['y1'], b_); hit_['g'].append(g)
+        else:
+            hit_ = {'k': k, 'x': g['x'], 'S': S_, 'y0': t_, 'y1': b_, 'g': [g], 'end': False}; grs_.append(hit_)
+        if cd_ in (0xf8ed, 0xf8f0, 0xf8f8, 0xf8fb):
+            hit_['end'] = True
+    drop_ = {id(g) for r_ in grs_ for g in r_['g']}
+    v['glyphs'] = [g for g in gs_ if id(g) not in drop_]
+    for r_ in grs_:
+        S_, x_ = r_['S'], r_['x'] + 0.5
+        sw_ = round(0.048 * S_, 2); y0_ = r_['y0'] + sw_ / 2; y1_ = r_['y1'] - sw_ / 2; H_ = y1_ - y0_
+        if r_['k'] in '[]':
+            xs_, xh_ = (x_ + 0.024 * S_, x_ + 0.342 * S_) if r_['k'] == '[' else (x_ + 0.336 * S_, x_ + 0.02 * S_)
+            d_ = f'M{xh_:.2f} {y0_:.2f}L{xs_:.2f} {y0_:.2f}L{xs_:.2f} {y1_:.2f}L{xh_:.2f} {y1_:.2f}'
+        else:
+            xs_, xt_ = (x_ + 0.064 * S_, x_ + 0.43 * S_) if r_['k'] == '(' else (x_ + 0.318 * S_, x_ - 0.05 * S_)
+            pts_ = []                                 # the curve as short straight pieces (every path stays M / L: its
+            for i_ in range(17):                      # box is known to the layout passes)
+                c_ = i_ / 16.0
+                bx_ = (1 - c_) ** 3 * xt_ + 3 * (1 - c_) ** 2 * c_ * xs_ + 3 * (1 - c_) * c_ ** 2 * xs_ + c_ ** 3 * xt_
+                by_ = (1 - c_) ** 3 * y0_ + 3 * (1 - c_) ** 2 * c_ * (y0_ + 0.22 * H_) + 3 * (1 - c_) * c_ ** 2 * (y1_ - 0.22 * H_) + c_ ** 3 * y1_
+                pts_.append(f'{bx_:.2f} {by_:.2f}')
+            d_ = 'M' + 'L'.join(pts_)
+        v['lines'].append({'d': d_, 'stroke': '#000000', 'sw': sw_, 'fill': 'none', '_br': r_['k']})
+
+
+def _al_flow(v, L, M):
+    """(r72) Dhruv: 'if you need an extra line take it - never squeeze or scale': a band laid at full size as printed (a
+    formula, a line printed in columns, 'f2 / against / 1/V' stacks) that runs past the Answer cell is flowed: its column
+    gaps closed up to 14 pt, its blocks (never split) moved onto new lines under the first; a block still too wide breaks
+    before a top-level '=' (not inside a bracket), the new line starting under the first '='. Everything below moves down."""
+    R_ = M - 5.0
+    bds_ = {}
+    for t in v['text']:
+        if t.get('_bd') and L < t['x']:              # (a superscript pushed past the cell edge belongs to it too: '10^2c')
+            bds_.setdefault(t['_bd'], []).append(t)
+    for key_ in sorted(bds_, key=lambda k_: min(t['y'] for t in bds_[k_])):
+        ts_ = bds_[key_]
+        y0_ = min(t['y'] - 0.8 * t.get('s', 11) for t in ts_); y1_ = max(t['y'] + 0.25 * t.get('s', 11) for t in ts_)
+        H0_ = y1_ - y0_
+        lns_ = [l for l in v['lines'] if (b_ := MP._bbox(l['d'])) and y0_ - 1.5 <= (b_[1] + b_[3]) / 2 <= y1_ + 1.5
+                and L + 1 < b_[0] and b_[0] < M + 60 and not (b_[1] <= 0.6 and b_[3] >= v['h'] - 0.6)
+                and b_[3] - b_[1] < H0_ + 16 and b_[2] - b_[0] < 0.8 * (M - L)]   # (a tall bracket is the formula's)
+        gls_ = [g for g in v.get('glyphs') or [] if y0_ - 2 <= g['y'] + g['h'] / 2 <= y1_ + 2 and L < g['x'] < M + 60]
+        items_ = [('t', t, t['x'], t['x'] + t['w']) for t in ts_] + \
+                 [('l', l, MP._bbox(l['d'])[0], MP._bbox(l['d'])[2]) for l in lns_] + [('g', g, g['x'], g['x'] + g['w']) for g in gls_]
+        if max(e_[3] for e_ in items_) <= R_ + 0.5:
+            continue
+        ys_ = [y0_, y1_] + [MP._bbox(l['d'])[1] for l in lns_] + [MP._bbox(l['d'])[3] for l in lns_] + \
+              [g['y'] + 0.1 * g['h'] for g in gls_] + [g['y'] + 0.85 * g['h'] for g in gls_]
+        y0_, y1_ = min(ys_), max(ys_)
+        H_ = y1_ - y0_
+        spans_, stk_ = [], []                        # bracket pairs: a '=' inside is not top level
+        brs_ = sorted([(MP._bbox(l['d'])[0], l['_br']) for l in lns_ if l.get('_br')] +
+                      [(t['x'], t['t']) for t in ts_ if t['t'] in ('(', ')', '[', ']') and t.get('s', 11) >= 13])
+        for x_, k_ in brs_:
+            if k_ in '([':
+                stk_.append(x_)
+            elif stk_:
+                spans_.append((stk_.pop(), x_))
+        blocks_ = []
+        for e_ in sorted(items_, key=lambda e_: e_[2]):
+            if blocks_ and (e_[2] - blocks_[-1]['x1'] < 7 or any(a_ < e_[2] < b_ for a_, b_ in spans_)):
+                blocks_[-1]['it'].append(e_); blocks_[-1]['x1'] = max(blocks_[-1]['x1'], e_[3])
+            else:
+                blocks_.append({'x0': e_[2], 'x1': e_[3], 'it': [e_]})
+        code_ = len(blocks_) > 1 and len(blocks_[0]['it']) == 1 and blocks_[0]['it'][0][0] == 't' and \
+            re.fullmatch(r'[A-Z]|✓|\d{1,2}\.?', blocks_[0]['it'][0][1]['t'])
+        xh_ = blocks_[1]['x0'] if code_ else blocks_[0]['x0']
+        pieces_ = []
+        for b_ in blocks_:                           # a block wider than the cell: cut before its top-level '='
+            eqs_ = sorted(e_[2] for e_ in b_['it'] if e_[0] == 't' and e_[1]['t'] == '=' and e_[1].get('s', 11) >= 9
+                          and not any(a_ < e_[2] < c_ for a_, c_ in spans_))
+            if b_['x1'] - b_['x0'] > R_ - xh_ and eqs_:
+                cuts_ = [b_['x0']] + [x_ for x_ in eqs_ if x_ > b_['x0'] + 1] + [1e9]
+                for a_, c_ in zip(cuts_, cuts_[1:]):
+                    it_ = [e_ for e_ in b_['it'] if a_ <= e_[2] < c_ or (a_ == b_['x0'] and e_[2] < a_)]
+                    if it_:
+                        pieces_.append({'x0': min(e_[2] for e_ in it_), 'x1': max(e_[3] for e_ in it_), 'it': it_, 'eq': a_ != b_['x0']})
+            else:
+                pieces_.append(dict(b_, eq=False))
+        xeq_ = None; cur_ = None; row_ = 0; nrow_ = 0
+        for k_, p_ in enumerate(pieces_):
+            w_ = p_['x1'] - p_['x0']
+            if cur_ is None:
+                nx_ = p_['x0']
+            else:
+                g_ = min(p_['x0'] - pieces_[k_ - 1]['x1'], 14.0)
+                nx_ = cur_ + max(g_, 0.0)
+                if nx_ + w_ > R_ and nrow_ > (1 if code_ and row_ == 0 else 0):
+                    row_ += 1; nrow_ = 0
+                    nx_ = xeq_ if (p_['eq'] and xeq_ is not None) else xh_
+            dx_ = nx_ - p_['x0']; dy_ = row_ * (H_ + 6)
+            for kind_, o_, _, _ in p_['it']:
+                if kind_ == 't':
+                    o_['x'] = round(o_['x'] + dx_, 2); o_['y'] = round(o_['y'] + dy_, 2)
+                    if o_['t'] == '=' and xeq_ is None and not any(a_ < o_['x'] - dx_ < c_ for a_, c_ in spans_):
+                        xeq_ = o_['x']
+                elif kind_ == 'l':
+                    o_['d'] = _map_path(o_['d'], lambda x, d=dx_: x + d, lambda y, d=dy_: y + d)
+                else:
+                    o_['x'] = round(o_['x'] + dx_, 2); o_['y'] = round(o_['y'] + dy_, 2)
+            cur_ = nx_ + w_; nrow_ += 1
+        if row_ == 0:
+            continue
+        add_ = row_ * (H_ + 6)
+        moved_ = {id(e_[1]) for p_ in pieces_ for e_ in p_['it']}
+        for t in v['text']:
+            if id(t) not in moved_ and t['y'] - 0.8 * t.get('s', 11) >= y1_ - 0.5:
+                t['y'] = round(t['y'] + add_, 2)
+        h0_ = v['h']
+        nl_ = []
+        for l in v['lines']:
+            b_ = MP._bbox(l['d'])
+            if id(l) in moved_ or not b_:
+                nl_.append(l)
+            elif b_[2] - b_[0] < 1.0 and b_[1] <= 0.6 and b_[3] >= h0_ - 0.6:
+                nl_.append(dict(l, d=_map_path(l['d'], lambda x: x, lambda y: y if y < 1 else y + add_)))   # the cell's sides
+            elif b_[1] >= y1_ - 0.5:
+                nl_.append(dict(l, d=_map_path(l['d'], lambda x: x, lambda y: y + add_)))
+            else:
+                nl_.append(l)
+        v['lines'] = nl_
+        for k2_ in ('glyphs', 'figs'):
+            for f in v.get(k2_) or []:
+                if id(f) not in moved_ and f['y'] >= y1_ - 0.5:
+                    f['y'] = round(f['y'] + add_, 2)
+        v['h'] = round(v['h'] + add_, 2)
+
+
+_AL_GREEK_W = {'Δ': 0.668, 'Θ': 0.778, 'Λ': 0.668, 'Σ': 0.618, 'Φ': 0.798, 'Ψ': 0.835, 'Ω': 0.748, 'α': 0.578, 'β': 0.575,
+               'γ': 0.500, 'δ': 0.557, 'ε': 0.446, 'ζ': 0.441, 'η': 0.556, 'θ': 0.556, 'κ': 0.500, 'λ': 0.500, 'μ': 0.576,
+               'ν': 0.500, 'ξ': 0.448, 'π': 0.690, 'ρ': 0.569, 'σ': 0.617, 'τ': 0.395, 'υ': 0.547, 'φ': 0.648, 'χ': 0.525,
+               'ψ': 0.713, 'ω': 0.781}     # advance widths of our font (Liberation Sans), per em
+
+
+def _al_greek_gap(v, L, M):
+    """(r72, 2016 MJ 51 2(a) 'pi too close to E'): a single Greek letter is drawn in our font wider than printed (pi: 0.69 em,
+    printed 0.55) - the word right after it moves clear of what our font draws, when there is room."""
+    ts_ = [t for t in v['text'] if L < t['x'] < M + 60 and t.get('s', 11) >= 9]
+    for t in sorted(ts_, key=lambda t: t['x']):
+        if len(t['t']) != 1 or t['t'] not in _AL_GREEK_W:
+            continue
+        need_ = t['x'] + _AL_GREEK_W[t['t']] * t.get('s', 11) + (0.2 if t['t'] in 'Δδ' else 0.6)
+        nx_ = min((o for o in ts_ if o is not t and abs(o['y'] - t['y']) < 1.0 and o['x'] >= t['x'] + 0.5 * t['w']),
+                  key=lambda o: o['x'], default=None)
+        if nx_ is None or nx_['x'] >= need_ or not re.match(r'[A-Za-z0-9(Α-ω]', nx_['t']):
+            continue
+        d_ = need_ - nx_['x']
+        nn_ = min((o for o in ts_ if o is not nx_ and abs(o['y'] - nx_['y']) < 1.0 and o['x'] > nx_['x']),
+                  key=lambda o: o['x'], default=None)
+        if nn_ is None or nn_['x'] - (nx_['x'] + nx_['w']) > d_ + 0.3:
+            nx_['x'] = round(nx_['x'] + d_, 2)
 
 
 def _alev16_kind(units):
@@ -2552,7 +2982,12 @@ def _alev16_flatten(u, kind):
             continue
         if mv_ == 'n':
             mv_ = (0, dyb_) if t['y'] > hs_[-1] + 0.5 else (0, 0)
-        new_.append(dict(t, x=round(t['x'] + mv_[0], 2), y=round(t['y'] + mv_[1], 2), **({'_gd': 1} if id(t) in gd_ids_ else {}), **({'_rs': 1} if id(t) in rs_ids_ else {})))
+        cr_ = {}                                    # (r72) the printed column's right edge, where it now stands: a line that
+        if mv_ != (0, 0) and exp_[0] - 1 <= t['x'] < exp_[1] - 1 and id(t) not in gd_ids_:   # filled its column wrapped
+            cr_ = {'_cr': round(exp_[1] + mv_[0], 2)}                                        # there (the fill reflow)
+        elif id(t) in gd_ids_:
+            cr_ = {'_cr': round(gd_[1] + mv_[0], 2)}
+        new_.append(dict(t, x=round(t['x'] + mv_[0], 2), y=round(t['y'] + mv_[1], 2), **({'_gd': 1} if id(t) in gd_ids_ else {}), **({'_rs': 1} if id(t) in rs_ids_ else {}), **cr_))
     new_ += marks_new_
     lm_ = {id(l): (dx, dy) for l, dx, dy in lmove_}
     nl_ = []
@@ -2658,7 +3093,10 @@ def _wc_relayout(v, L, M, H0, tk):
                     first_t = toks_[0]['t']
                     para_gap_ = py_ - prev_[0] > 1.6 * big_
                     start_new_ = para_gap_ or last_t.endswith(('/', ':')) or bool(re.match(r'[A-Z"“‘]', first_t)
-                                                                                      and not re.fullmatch(r'[A-Z]', first_t)) \
+                                                                                      and not re.fullmatch(r'[A-Z]', first_t)
+                                                                                      and not (re.fullmatch(r'[A-Z]{2,}', first_t)
+                                                                                               and re.fullmatch(r'[a-z]+', last_t))
+                                                                                      and last_t not in ('e.g.', 'i.e.')) \
                         or len(toks_) == 1 and len(prev_[1]) == 1 \
                         or toks_[0]['x'] > min(t['x'] for t in ct_) + 6   # (548) an indented list line stays a line
                 if start_new_:
@@ -2684,10 +3122,22 @@ def _wc_relayout(v, L, M, H0, tk):
                 first_ = False
                 cx_ = x_l
                 base_ = None
-                for t, g_, py_ in para_[1]:
+                pl_ = para_[1]
+                for k4_, (t, g_, py_) in enumerate(pl_):
                     w_ = t['w'] / tk
                     main_ = t.get('s', 11) >= 0.85 * big_
-                    if g_ is not None and main_ and cx_ + g_ + w_ > x_r + 0.5 and cx_ > x_l:
+                    def glu_(pt_, g2_, nt_):          # glued, or joined by an operator ('(d2 - d1)')
+                        return g2_ is not None and (g2_ <= 0.8 or pt_['t'] in _AL_OPS or nt_['t'] in _AL_OPS
+                                                    or pt_['t'] in ('–', '-') or nt_['t'] in ('–', '-'))
+                    gw_ = w_                          # (r72) a glued word ('(L-x' + ')/clamp') wraps whole, never split
+                    pv_ = t
+                    for t2_, g2_, _ in pl_[k4_ + 1:]:
+                        if not glu_(pv_, g2_, t2_):
+                            break
+                        gw_ += g2_ + t2_['w'] / tk; pv_ = t2_
+                    if k4_ > 0 and glu_(pl_[k4_ - 1][0], g_, t):
+                        gw_ = 0.0                     # (inside a glued word: its start decided)
+                    if g_ is not None and main_ and gw_ and cx_ + g_ + gw_ > x_r + 0.5 and cx_ > x_l:
                         y_ += lh_; cx_ = x_l; g_ = None
                     if g_:
                         cx_ += g_

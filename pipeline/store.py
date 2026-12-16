@@ -341,6 +341,7 @@ def _chem_cell_pictures(doc, pno, clip, store):
 def unit(doc, pno, clip, figs, cstyle, store, docname, ctx=None):
     _old_alev_ = bool(re.search(r'[/\\]9702[/\\](?:19|20)(?:0\d)-', str(doc.name or '')))   # 9702 to 2009 (round 65)
     _alev_run_ = False   # (round 65 try: splitting words by glyph style showed the classifier's noise - 'r', 'f' - reverted)
+    _i_alev_ = bool(re.search(r'[/\\]9702[/\\]201[0-7]-', str(doc.name or '')))   # 9702 2010-2017 (r72: Verdana 'I')
     _cst_ = lambda c_: cstyle.get((round(c_['origin'][0], 1), round(c_['origin'][1], 1)), 'r')
     page = doc[pno]
     import layout as _lay_t
@@ -492,6 +493,11 @@ def unit(doc, pno, clip, figs, cstyle, store, docname, ctx=None):
                     if '\ufffd\ufffd\ufffd' in w['t'] and _is_chem_doc(doc):
                         w['t'] = re.sub('\x08?\ufffd+', lambda m_: '.' * m_.group().count('\ufffd'), w['t'])   # chemistry: answer-line dots in an unmapped font (2019-2024: a
                         # backspace + U+FFFD per dot) are dots on the page - S3, CHEM_PLAN 14 (each glyph is one dot wide)
+                    if _i_alev_ and w['t'] == 'I' and w['f'] == 'sans' and ('verdana' in font.lower() or (
+                            re.search(r'TT[0-9A-F]+o00$', font) and 0.40 <= w['w'] / max(w['s'], 1.0) <= 0.45)):
+                        w['gi'] = 1                    # (9702 r72) the variable I is printed in Verdana, whose I has serifs:
+                        #                                in our sans it was a bare stroke ('1/I' unreadable, 2015 ON 51 q2):
+                        #                                drawn in serif (a key of its own: label / Total templates copy 'f')
                     if MATHS and w['f'] == 'sans' and re.match(r'TT[0-9A-F]+o00$', font.split('+')[-1]) and (s['flags'] & 4):
                         w['f'] = 'serif'           # 2014 maths: nameless subset fonts are Times (the font's serif flag)
                     if MATHS and w['f'] == 'sans' and font.split('+')[-1].startswith('AllAndNone') and (s['flags'] & 4):
@@ -2039,7 +2045,13 @@ def unit_svg(u, base, dx=0, dy=0, renumber=None, drop_total=False, figs=None, vi
             txt = re.sub(r'^\d+', renumber, t['t'])
         esc = txt.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
         y = t['y'] - shift(t['y'])
-        a = [f'x="{t["x"]}"', f'y="{y:.2f}"', f'font-family="{CSS_FAM[t["f"]]}"', f'font-size="{t["s"]}"']
+        fam_ = CSS_FAM[t['f']]
+        if t.get('gi') and txt[:1] == 'I' and t['f'] == 'sans':   # (9702 r72) Verdana's serif I ('1/I', 'IR' glued)
+            if txt == 'I':
+                fam_ = CSS_FAM['serif']
+            else:
+                esc = f'<tspan font-family="{CSS_FAM["serif"]}">I</tspan>' + esc[1:]
+        a = [f'x="{t["x"]}"', f'y="{y:.2f}"', f'font-family="{fam_}"', f'font-size="{t["s"]}"']
         if t.get('b'): a.append('font-weight="bold"')
         if t.get('i'): a.append('font-style="italic"')
         if t.get('c'): a.append(f'fill="{t["c"]}"')
