@@ -1,0 +1,283 @@
+{
+ "id": "9702_2012MJ_22_q01",
+ "number": 1,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    87.3,
+    570.0,
+    330.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 29.1,
+    "height_pt": 242.7
+   }
+  }
+ ],
+ "text": "1\nThe volume V of liquid flowing in time t through a pipe of radius r is given by the equation\nπPr 4\nV\n=\n8Cl\nt\nwhere P is the pressure difference between the ends of the pipe of length l, and C depends\non the frictional effects of the liquid.\nAn experiment is performed to determine C. The measurements made are shown in Fig. 1.1.\nV\nl / m\nP / 103 N m–2\n/ 10–6 m3 s–1\nr / mm\nt\n1.20 ± 0.01\n2.50 ± 0.05\n0.75 ± 0.01\n0.250 ± 0.001",
+ "marks": 6,
+ "figures": [
+  {
+   "caption": "Fig. 1.1",
+   "page": 5,
+   "bbox": [
+    99.5,
+    229.0,
+    469.0,
+    328.0
+   ],
+   "id": "9702_2012MJ_22_q01_fig1-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      336.8,
+      570.0,
+      486.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "C =  …… N s m–2 [2]",
+      "working_gap_pt": 118.0,
+      "height_pt": 149.2
+     }
+    }
+   ],
+   "text": "Calculate the value of C.\nC =  ..................................... N s m–2 [2]",
+   "marks": 2,
+   "path": "1(a)",
+   "mark_scheme": [
+    {
+     "label": "1(a)",
+     "text": "4\nπ P r\n=\n8 C l\n3\n–3 4\n–6\n× 0.25)\n–3\n–2\n= 1.04 × 10\nN s m",
+     "codes": [
+      "C1",
+      "A1",
+      "[2]"
+     ],
+     "segments": [
+      {
+       "page": 2,
+       "bbox": [
+        36.0,
+        77.1,
+        559.0,
+        136.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Calculate the value of <i>C</i>.",
+     "text": "Calculate the value of C."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "C =",
+     "unit": "N s m–2"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      492.8,
+      570.0,
+      655.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "uncertainty =  …… N s m–2 [3]",
+      "working_gap_pt": 130.9,
+      "height_pt": 162.2
+     }
+    }
+   ],
+   "text": "Calculate the uncertainty in C.\nuncertainty =  ..................................... N s m–2 [3]",
+   "marks": 3,
+   "path": "1(b)",
+   "mark_scheme": [
+    {
+     "label": "1(b)",
+     "text": "= 2% + 5.3% + 0.83% + 0.4% (= 8.6%)\n–3\n–2\nN s m",
+     "codes": [
+      "C1",
+      "A1",
+      "A1",
+      "[3]"
+     ],
+     "segments": [
+      {
+       "page": 2,
+       "bbox": [
+        36.0,
+        153.0,
+        559.0,
+        213.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Calculate the uncertainty in <i>C</i>.",
+     "text": "Calculate the uncertainty in C."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "uncertainty =",
+     "unit": "N s m–2"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      661.8,
+      570.0,
+      772.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "C = …… ± …… N s m–2 [1]",
+      "working_gap_pt": 78.9,
+      "height_pt": 110.2
+     }
+    }
+   ],
+   "text": "State the value of C and its uncertainty to the appropriate number of significant figures.\nC = ........................................... ± ........................................... N s m–2 [1]",
+   "marks": 1,
+   "path": "1(c)",
+   "mark_scheme": [
+    {
+     "label": "1(c)",
+     "text": "–3\n–2\nN s m",
+     "codes": [
+      "A1",
+      "[1]"
+     ],
+     "segments": [
+      {
+       "page": 2,
+       "bbox": [
+        36.0,
+        230.0,
+        559.0,
+        251.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "State the value of <i>C</i> and its uncertainty to the appropriate number of significant figures.",
+     "text": "State the value of C and its uncertainty to the appropriate number of significant figures."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "C =",
+     "unit": "N s m–2"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2012,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 2,
+ "paper_code": "9702/22",
+ "paper_type": "as_structured",
+ "total_marks": 6,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "The volume <i>V</i> of liquid flowing in time <i>t</i> through a pipe of radius <i>r</i> is given by the equation",
+   "text": "The volume V of liquid flowing in time t through a pipe of radius r is given by the equation"
+  },
+  {
+   "type": "text",
+   "html": "\\(\\frac{V}{t}\\) = \\(\\frac{πPr ^{4}}{8Cl}\\)",
+   "text": "V/t = (πPr ^4)/8Cl"
+  },
+  {
+   "type": "text",
+   "html": "where <i>P</i> is the pressure difference between the ends of the pipe of length <i>l</i>, and <i>C </i>depends on the frictional effects of the liquid.",
+   "text": "where P is the pressure difference between the ends of the pipe of length l, and C depends on the frictional effects of the liquid."
+  },
+  {
+   "type": "text",
+   "html": "An experiment is performed to determine <i>C</i>. The measurements made are shown in Fig. 1.1.",
+   "text": "An experiment is performed to determine C. The measurements made are shown in Fig. 1.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2012MJ_22_q01_fig1-1",
+   "caption": "Fig. 1.1"
+  }
+ ]
+}

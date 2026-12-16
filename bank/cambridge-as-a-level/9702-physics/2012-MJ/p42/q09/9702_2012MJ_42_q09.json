@@ -1,0 +1,329 @@
+{
+ "id": "9702_2012MJ_42_q09",
+ "number": 9,
+ "segments": [
+  {
+   "page": 18,
+   "bbox": [
+    30.0,
+    126.3,
+    570.0,
+    156.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 4.0,
+    "height_pt": 30.2
+   }
+  }
+ ],
+ "text": "9\nAn operational amplifier (op-amp) may be used as part of the processing unit in an electronic\nsensor.",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 9.1",
+   "page": 18,
+   "bbox": [
+    176.5,
+    334.0,
+    393.0,
+    487.5
+   ],
+   "id": "9702_2012MJ_42_q09b_fig9-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 9.2",
+   "page": 18,
+   "bbox": [
+    118.5,
+    521.5,
+    450.0,
+    736.5
+   ],
+   "id": "9702_2012MJ_42_q09b_fig9-2",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 9.3",
+   "page": 19,
+   "bbox": [
+    168.0,
+    150.5,
+    400.5,
+    314.0
+   ],
+   "id": "9702_2012MJ_42_q09c_fig9-3",
+   "part": "(c)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 18,
+     "bbox": [
+      30.0,
+      165.3,
+      570.0,
+      301.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 136.2
+     }
+    }
+   ],
+   "text": "State four properties of an ideal operational amplifier.\n1.  ......................................................................................................................................\n2.  ......................................................................................................................................\n3.  ......................................................................................................................................\n4.  ......................................................................................................................................\n[4]",
+   "marks": 4,
+   "path": "9(a)",
+   "mark_scheme": [
+    {
+     "label": "9(a)",
+     "text": "zero output impedance/resistance\ninfinite (open loop) gain\ninfinite bandwidth\ninfinite slew rate\nB4",
+     "codes": [
+      "[4]"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        36.0,
+        97.1,
+        559.0,
+        181.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "State four properties of an ideal operational amplifier.",
+     "text": "State four properties of an ideal operational amplifier."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "1."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "2."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "3."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "4."
+    },
+    {
+     "type": "answer",
+     "kind": "lines"
+    },
+    {
+     "type": "marks",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 18,
+     "bbox": [
+      30.0,
+      308.3,
+      570.0,
+      779.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 48.8,
+      "height_pt": 471.2
+     }
+    }
+   ],
+   "text": "A comparator circuit incorporating an ideal op-amp is shown in Fig. 9.1.\n+5V\n–\n+\nVIN\nVOUT\n–5V\nThe variation with time t of the input potential VIN is shown in Fig. 9.2.\n6\npotential\n4\n/V\n2\nVIN\nVIN\n0\nt\n–2\n–4\n–6\nOn the axes of Fig. 9.2, draw a graph to show the variation with time t of the output\npotential VOUT .\n[3]",
+   "marks": 3,
+   "path": "9(b)",
+   "mark_scheme": [
+    {
+     "label": "9(b)",
+     "text": "square wave\nM1\n180° phase change\nA1\namplitude 5.0 V\nA1",
+     "codes": [
+      "[3]"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        36.0,
+        198.3,
+        559.0,
+        244.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A comparator circuit incorporating an ideal op-amp is shown in Fig. 9.1.",
+     "text": "A comparator circuit incorporating an ideal op-amp is shown in Fig. 9.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2012MJ_42_q09b_fig9-1",
+     "caption": "Fig. 9.1"
+    },
+    {
+     "type": "text",
+     "html": "The variation with time <i>t</i> of the input potential <i>V</i><sub>IN</sub> is shown in Fig. 9.2.",
+     "text": "The variation with time t of the input potential VIN is shown in Fig. 9.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2012MJ_42_q09b_fig9-2",
+     "caption": "Fig. 9.2"
+    },
+    {
+     "type": "text",
+     "html": "On the axes of Fig. 9.2, draw a graph to show the variation with time <i>t</i> of the output potential <i>V</i><sub>OUT </sub>.",
+     "text": "On the axes of Fig. 9.2, draw a graph to show the variation with time t of the output potential VOUT ."
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 48.8
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 19,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      329.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 83.7,
+      "height_pt": 267.7
+     }
+    }
+   ],
+   "text": "The output potential VOUT is to be displayed using two light-emitting diodes (LEDs). A\ndiode emitting red light is to indicate when VOUT is positive and a diode emitting green\nlight is to be used to indicate when VOUT is negative.\nComplete Fig. 9.3 to show the connections of the two LEDs to the output of the op-amp.\nLabel each LED with the colour of light that it emits.\nVOUT\n[3]",
+   "marks": 3,
+   "path": "9(c)",
+   "mark_scheme": [
+    {
+     "label": "9(c)",
+     "text": "M1\nand earth\nA1\nOUT\nA1\nnd\nrd\nand 3 marks to be scored)",
+     "codes": [
+      "[3]"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        36.0,
+        261.6,
+        559.0,
+        320.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The output potential <i>V</i><sub>OUT</sub> is to be displayed using two light-emitting diodes (LEDs). A diode emitting red light is to indicate when <i>V</i><sub>OUT</sub> is positive and a diode emitting green light is to be used to indicate when <i>V</i><sub>OUT</sub> is negative.",
+     "text": "The output potential VOUT is to be displayed using two light-emitting diodes (LEDs). A diode emitting red light is to indicate when VOUT is positive and a diode emitting green light is to be used to indicate when VOUT is negative."
+    },
+    {
+     "type": "text",
+     "html": "Complete Fig. 9.3 to show the connections of the two LEDs to the output of the op-amp. Label each LED with the colour of light that it emits.",
+     "text": "Complete Fig. 9.3 to show the connections of the two LEDs to the output of the op-amp. Label each LED with the colour of light that it emits."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2012MJ_42_q09c_fig9-3",
+     "caption": "Fig. 9.3"
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 83.7
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2012,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "total_marks": 10,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "An operational amplifier (op-amp) may be used as part of the processing unit in an electronic sensor.",
+   "text": "An operational amplifier (op-amp) may be used as part of the processing unit in an electronic sensor."
+  }
+ ]
+}

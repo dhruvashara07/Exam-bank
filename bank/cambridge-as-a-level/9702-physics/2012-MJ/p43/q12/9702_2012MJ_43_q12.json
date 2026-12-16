@@ -1,0 +1,290 @@
+{
+ "id": "9702_2012MJ_43_q12",
+ "number": 12,
+ "segments": [
+  {
+   "page": 22,
+   "bbox": [
+    30.0,
+    61.3,
+    570.0,
+    80.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 4.0,
+    "height_pt": 19.2
+   }
+  }
+ ],
+ "text": "A person is to be investigated using a magnetic resonance (MR) scanner.",
+ "marks": 7,
+ "figures": [],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 22,
+     "bbox": [
+      30.0,
+      87.3,
+      570.0,
+      275.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 6,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 188.2
+     }
+    }
+   ],
+   "text": "This technique involves the use of two superimposed magnetic fields.\nDescribe the functions of these two magnetic fields.\n..........................................................................................................................................\n..........................................................................................................................................\n..........................................................................................................................................\n..........................................................................................................................................\n..........................................................................................................................................\n..................................................................................................................................... [4]",
+   "marks": 4,
+   "path": "12(a)",
+   "mark_scheme": [
+    {
+     "label": "12(a)",
+     "text": "M1\naligns nuclei\ngives rise to Larmor/resonant frequency in r.f. region\nA1\nM1\nenables nuclei to be located\nchanges the Larmor/resonant frequency\nA1",
+     "codes": [
+      "[4]"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        36.0,
+        591.3,
+        559.0,
+        675.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "This technique involves the use of two superimposed magnetic fields. Describe the functions of these two magnetic fields.",
+     "text": "This technique involves the use of two superimposed magnetic fields. Describe the functions of these two magnetic fields."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 6
+    },
+    {
+     "type": "marks",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 22,
+     "bbox": [
+      30.0,
+      282.3,
+      570.0,
+      431.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 149.2
+     }
+    }
+   ],
+   "text": "The frequency f of the electromagnetic waves emitted by protons on relaxation in an MR\nscanner is given by the equation\nf  =  2cB\nwhere B is the total magnetic flux density and c is a constant equal to 1.34 × 108 s–1 T–1.\nThe magnetic flux density changes by 2.0 × 10–4 T for each 1.0 cm thickness of tissue in\na section.\nThe scanner is adjusted so that the thickness of each section is 3.0 mm.\nCalculate, for corresponding points in neighbouring sections,",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 22,
+       "bbox": [
+        30.0,
+        438.3,
+        570.0,
+        612.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "difference in flux density =  …… T [1]",
+        "working_gap_pt": 144.6,
+        "height_pt": 174.2
+       }
+      }
+     ],
+     "text": "the difference in magnetic flux density,\ndifference in flux density =  .............................................. T [1]",
+     "marks": 1,
+     "path": "12(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "12(b)(i)",
+       "text": "–2\n–3\n–5\n× 3.0 × 10\n= 6.0 × 10 T\nA1",
+       "codes": [
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          36.0,
+          692.5,
+          559.0,
+          713.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the difference in magnetic flux density,",
+       "text": "the difference in magnetic flux density,"
+      },
+      {
+       "type": "text",
+       "html": "difference in flux density = …… T",
+       "text": "difference in flux density = …… T"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 22,
+       "bbox": [
+        30.0,
+        619.0,
+        570.0,
+        793.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "frequency change =  …… Hz  [2]",
+        "working_gap_pt": 144.6,
+        "height_pt": 174.0
+       }
+      }
+     ],
+     "text": "the change in emitted frequency.\nfrequency change =  ........................................... Hz  [2]",
+     "marks": 2,
+     "path": "12(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "12(b)(ii)",
+       "text": "= 2 × c × ∆B\nC1\n8\n–5\n= 2 × 1.34 × 10 × 6.0 × 10\n4\n= 1.6 × 10 Hz\nA1",
+       "codes": [
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          36.0,
+          718.5,
+          559.0,
+          764.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the change in emitted frequency.",
+       "text": "the change in emitted frequency."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "frequency change =",
+       "unit": "Hz"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "12(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The frequency <i>f</i> of the electromagnetic waves emitted by protons on relaxation in an MR scanner is given by the equation",
+     "text": "The frequency f of the electromagnetic waves emitted by protons on relaxation in an MR scanner is given by the equation"
+    },
+    {
+     "type": "text",
+     "html": "<i>f</i> = 2<i>cB</i>",
+     "text": "f = 2cB"
+    },
+    {
+     "type": "text",
+     "html": "where <i>B</i> is the total magnetic flux density and <i>c</i> is a constant equal to 1.34 × 10<sup>8</sup> s<sup>–1</sup> T<sup>–1</sup>. The magnetic flux density changes by 2.0 × 10<sup>–4</sup> T for each 1.0 cm thickness of tissue in a section. The scanner is adjusted so that the thickness of each section is 3.0 mm.",
+     "text": "where B is the total magnetic flux density and c is a constant equal to 1.34 × 108 s–1 T–1. The magnetic flux density changes by 2.0 × 10–4 T for each 1.0 cm thickness of tissue in a section. The scanner is adjusted so that the thickness of each section is 3.0 mm."
+    },
+    {
+     "type": "text",
+     "html": "Calculate, for corresponding points in neighbouring sections,",
+     "text": "Calculate, for corresponding points in neighbouring sections,"
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2012,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 3,
+ "paper_code": "9702/43",
+ "paper_type": "a_level_structured",
+ "total_marks": 7,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A person is to be investigated using a magnetic resonance (MR) scanner.",
+   "text": "A person is to be investigated using a magnetic resonance (MR) scanner."
+  }
+ ]
+}

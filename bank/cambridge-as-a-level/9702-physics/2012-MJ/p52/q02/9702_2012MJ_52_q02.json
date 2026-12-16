@@ -1,0 +1,818 @@
+{
+ "id": "9702_2012MJ_52_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    61.3,
+    570.0,
+    452.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 76.1,
+    "height_pt": 390.7
+   }
+  },
+  {
+   "page": 6,
+   "bbox": [
+    30.0,
+    61.0,
+    570.0,
+    132.5
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 11.3,
+    "height_pt": 71.5
+   }
+  }
+ ],
+ "text": "2\nA student investigates how the resonant length L of a loaded wire varies with frequency f.\nwire\nL\nsignal\ngenerator\n30N\nFor six different frequencies, the student records the length L.\nIt is suggested that f and L are related by the equation\nf = 1\nT\n2L\nμ\nwhere T is the tension in the wire and μ is a constant.",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 5,
+   "bbox": [
+    149.0,
+    90.5,
+    422.0,
+    424.0
+   ],
+   "id": "9702_2012MJ_52_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 2.2",
+   "page": 6,
+   "bbox": [
+    118.0,
+    311.0,
+    450.5,
+    501.0
+   ],
+   "id": "9702_2012MJ_52_q02b_fig2-2",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2012MJ_52_q02ciii_grid1",
+   "caption": null,
+   "page": 7,
+   "bbox": [
+    55.3,
+    70.5,
+    513.7,
+    683.0
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      139.3,
+      570.0,
+      275.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "gradient = …… [1]",
+      "working_gap_pt": 93.2,
+      "height_pt": 136.2
+     }
+    }
+   ],
+   "text": "A graph is plotted of f on the y-axis against 1 / L on the x-axis. Determine an expression\nfor the gradient in terms of T and μ.\ngradient = .................................................. [1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "A1\n1 T\nT\nGradient =\nAllow equivalent, e.g.\n2\nµ\n4µ",
+     "codes": [],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        119.3,
+        559.0,
+        158.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A graph is plotted of <i>f</i> on the <i>y</i>-axis against 1 / <i>L</i> on the <i>x</i>-axis. Determine an expression for the gradient in terms of <i>T</i> and <i>μ</i>.",
+     "text": "A graph is plotted of f on the y-axis against 1 / L on the x-axis. Determine an expression for the gradient in terms of T and μ."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "gradient ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      282.3,
+      570.0,
+      541.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 23.7,
+      "height_pt": 259.2
+     }
+    }
+   ],
+   "text": "Values of f and L are given in Fig. 2.2.\nL  / 10–2 m\nf  / Hz\n256\n54.5 ± 0.5\n294\n48.0 ± 0.5\n330\n42.5 ± 0.5\n350\n40.0 ± 0.5\n396\n35.5 ± 0.5\n440\n32.0 ± 0.5\nCalculate and record values of (1 / L) / m–1 in Fig. 2.2. Include the absolute uncertainties\nin 1 / L.\n[3]",
+   "marks": 3,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "–1\n–1\n–1\n1/L / m or (1/L) / m\nAllow 1/L (m ), 1/L / 1/m, 1/L (1/m)\nT1\nT2\n1.83 or 1.835\nValues must correspond to table. A mixture of\n2.08 or 2.083\n3 s.f. and 4 s.f. is allowed\n2.35 or 2.353\n2.50 or 2.500\n2.82 or 2.817\n3.13 or 3.125\nU1\nAllow more than one significant figure.\nFrom ± 0.01 or ± 0.02, to ± 0.05",
+     "codes": [],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        159.5,
+        559.0,
+        280.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Values of<i> f</i> and <i>L</i> are given in Fig. 2.2.",
+     "text": "Values of f and L are given in Fig. 2.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2012MJ_52_q02b_fig2-2",
+     "caption": "Fig. 2.2"
+    },
+    {
+     "type": "text",
+     "html": "Calculate and record values of (1 / <i>L</i>) / m<sup>–1</sup> in Fig. 2.2. Include the absolute uncertainties in 1 / <i>L</i>.",
+     "text": "Calculate and record values of (1 / L) / m–1 in Fig. 2.2. Include the absolute uncertainties in 1 / L."
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        548.4,
+        570.0,
+        568.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 2.1,
+        "height_pt": 19.6
+       }
+      }
+     ],
+     "text": "Plot a graph of f  / Hz against (1 / L) / m–1. Include error bars for 1 / L.\n[2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "G1\nSix points plotted correctly\nMust be within half a small square. Penalise\n‘blobs’ (more than half a small square). Ecf\nallowed from table.\n–1\nU2\nAll Error bars in 1/L/m\nplotted\nCheck second and last point for accuracy.\ncorrectly.\nMust be accurate within half a small square.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          280.2,
+          559.0,
+          355.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of <i>f</i> / Hz against (1 / <i>L</i>) / m<sup>–1</sup>. Include error bars for 1 / <i>L</i>.",
+       "text": "Plot a graph of f / Hz against (1 / L) / m–1. Include error bars for 1 / L."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        574.4,
+        570.0,
+        606.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 32.1
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph.\nBoth lines should be clearly labelled.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "G2\nLine of best fit\nIf points are plotted correctly then lower end\nof line should pass between (1.8, 250) and\n(1.8, 254) and upper end of line should pass\nbetween (3.18, 450) and (3.2, 448). Allow ecf\nfrom points plotted incorrectly – examiner\njudgement.\nG3\nWorst acceptable straight line.\nLine should be clearly labelled or dashed.\nSteepest or shallowest possible\nShould pass from left of top error bar to right\nline that passes through all the\nof bottom error bar or right of top error bar to\nerror bars.\nleft of bottom error bar. Mark scored only if all\nerror bars are plotted.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          355.8,
+          559.0,
+          507.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled.",
+       "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        613.4,
+        570.0,
+        762.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient = …… [2]",
+        "working_gap_pt": 119.8,
+        "height_pt": 149.1
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        68.5,
+        570.0,
+        686.0
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 46.5,
+        "height_pt": 617.5
+       }
+      }
+     ],
+     "text": "Determine the gradient of the line of best fit.  Include the uncertainty in your answer.\ngradient = .................................................. [2]\n450\n430\nf /Hz\n410\n390\n370\n350\n330\n310\n290\n270\n250\n1.8\n2.0\n2.2\n2.4\n2.6\n2.8\n3.0\n3.2\n(1/L)/m–1",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iii)",
+       "text": "C1\nGradient of best fit line\nThe triangle used should be at least half the\nlength of the drawn line. Check the read offs.\nWork to half a small square. Do not penalise\nPOT. (Should be about 140)\nU3\nUncertainty in gradient\nMethod of determining absolute uncertainty\nDifference in worst gradient and gradient.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          507.3,
+          559.0,
+          595.6
+         ]
+        }
+       ]
+      },
+      {
+       "label": "2(c)(iii)",
+       "text": "Uncertainty = gradient of line of best fit – gradient of worst acceptable line\nUncertainty = ½ (steepest worst line gradient – shallowest worst line gradient)",
+       "codes": [],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          198.6,
+          559.0,
+          244.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the line of best fit. Include the uncertainty in your answer.",
+       "text": "Determine the gradient of the line of best fit. Include the uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "figure",
+       "id": "9702_2012MJ_52_q02ciii_grid1",
+       "caption": null
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 46.5
+      }
+     ]
+    }
+   ],
+   "path": "2(c)"
+  },
+  {
+   "label": "d",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        61.3,
+        570.0,
+        223.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "μ = …… [2]",
+        "working_gap_pt": 118.5,
+        "height_pt": 162.2
+       }
+      }
+     ],
+     "text": "The tension T in the wire is 30 ± 3 N. Using your answer to (c)(iii), determine the\nvalue of μ. Include an appropriate unit in your answer.\nμ = .................................................. [2]",
+     "marks": 2,
+     "path": "2(d)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(d)(i)",
+       "text": "2\nC2\nValue of µ using gradient\nµ = 7.5/gradient\nGradient must be used.\n(Should be about 0.00037 or 3.7 × 10 )\n–1\n–2\n–2\n2\nor N Hz\nAllow other correct units e.g. N s m\nC3\nkg m\nm\n–2\nor N (Hz m)",
+       "codes": [
+        "2",
+        "2"
+       ],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          595.6,
+          559.0,
+          673.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The tension <i>T</i> in the wire is 30 ± 3 N. Using your answer to <b>(c)(iii)</b>, determine the",
+       "text": "The tension T in the wire is 30 ± 3 N. Using your answer to (c)(iii), determine the"
+      },
+      {
+       "type": "text",
+       "html": "value of <i>μ</i>. Include an appropriate unit in your answer.",
+       "text": "value of μ. Include an appropriate unit in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "μ ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        230.3,
+        570.0,
+        366.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "percentage uncertainty = ……% [1]",
+        "working_gap_pt": 106.2,
+        "height_pt": 136.2
+       }
+      }
+     ],
+     "text": "Determine the percentage uncertainty in μ.\npercentage uncertainty = ..................................................% [1]",
+     "marks": 1,
+     "path": "2(d)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(d)(ii)",
+       "text": "U4\n10% + 2 × percentage\nCheck working. Must be larger than 10%.\nuncertainty in gradient",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          673.3,
+          559.0,
+          706.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the percentage uncertainty in <i>μ</i>.",
+       "text": "Determine the percentage uncertainty in μ."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "percentage uncertainty =",
+       "unit": "%"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "2(d)",
+   "mark_scheme": [
+    {
+     "label": "2(d)",
+     "text": "∆m\nPercentage uncertainty = 10 + 2\nm\nmax T\n−µ\n2\n4×min m\nPercentage uncertainty =\n×100\nµ\nmin T\n−µ\n2\n4×max m\nPercentage uncertainty =\n×100\nµ",
+     "codes": [],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        261.8,
+        559.0,
+        437.3
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "e",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      373.3,
+      570.0,
+      445.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 13.4,
+      "height_pt": 71.7
+     }
+    }
+   ],
+   "text": "An expression for μ is\nμ = ρ π r 2\nwhere the density ρ of the wire is 8800 kg m–3 and r is the radius of the wire.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        451.3,
+        570.0,
+        574.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "r = ……m [1]",
+        "working_gap_pt": 93.8,
+        "height_pt": 123.2
+       }
+      }
+     ],
+     "text": "Using your answer to (d)(i), determine a value for r.\nr = ..................................................m [1]",
+     "marks": 1,
+     "path": "2(e)(i)",
+     "mark_scheme_on": "2(e)",
+     "content": [
+      {
+       "type": "text",
+       "html": "Using your answer to <b>(d)(i)</b>, determine a value for <i>r</i>.",
+       "text": "Using your answer to (d)(i), determine a value for r."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "r =",
+       "unit": "m"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        581.3,
+        570.0,
+        691.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "percentage uncertainty = ……% [1]",
+        "working_gap_pt": 80.8,
+        "height_pt": 110.2
+       }
+      }
+     ],
+     "text": "Determine the percentage uncertainty in your value of r.\npercentage uncertainty = ..................................................% [1]",
+     "marks": 1,
+     "path": "2(e)(ii)",
+     "mark_scheme_on": "2(e)",
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the percentage uncertainty in your value of <i>r</i>.",
+       "text": "Determine the percentage uncertainty in your value of r."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "percentage uncertainty =",
+       "unit": "%"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "2(e)",
+   "mark_scheme": [
+    {
+     "label": "2(e)",
+     "text": "C4\nr given to 2 or 3 s.f. and\nAllow 1.2 to 2 s.f.\n–4\nin the range 1.15 × 10\nto\nPenalise 1 s.f. or >3 s.f.\n–4\n1.18 × 10\nU5\n(d)(ii) / 2\nCheck working if not (d)(ii) / 2",
+     "codes": [],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        75.2,
+        559.0,
+        194.1
+       ]
+      }
+     ]
+    },
+    {
+     "label": "2(e)",
+     "text": "max r − r\n×100\nPercentage uncertainty =\nr\nmin r − r\nPercentage uncertainty =\n×100\nr",
+     "codes": [],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        456.7,
+        559.0,
+        560.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "An expression for <i>μ</i> is",
+     "text": "An expression for μ is"
+    },
+    {
+     "type": "text",
+     "html": "<i>μ</i> = ρ π <i>r </i><sup>2</sup>",
+     "text": "μ = ρ π r 2"
+    },
+    {
+     "type": "text",
+     "html": "where the density ρ of the wire is 8800 kg m<sup>–3</sup> and <i>r</i> is the radius of the wire.",
+     "text": "where the density ρ of the wire is 8800 kg m–3 and r is the radius of the wire."
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "mark_scheme": [
+  {
+   "label": "2",
+   "text": "Mark\nExpected Answer\nAdditional Guidance",
+   "codes": [],
+   "segments": [
+    {
+     "page": 3,
+     "bbox": [
+      36.0,
+      71.9,
+      559.0,
+      119.3
+     ]
+    }
+   ]
+  }
+ ],
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2012,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 5,
+ "variant": 2,
+ "paper_code": "9702/52",
+ "paper_type": "planning_analysis_evaluation",
+ "total_marks": 15,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student investigates how the resonant length <i>L</i> of a loaded wire varies with frequency <i>f</i>.",
+   "text": "A student investigates how the resonant length L of a loaded wire varies with frequency f."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2012MJ_52_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "For six different frequencies, the student records the length <i>L</i>.",
+   "text": "For six different frequencies, the student records the length L."
+  },
+  {
+   "type": "text",
+   "html": "It is suggested that <i>f</i> and <i>L</i> are related by the equation",
+   "text": "It is suggested that f and L are related by the equation"
+  },
+  {
+   "type": "text",
+   "html": "<i>f</i> = \\(\\frac{1}{2L}\\) \\(\\frac{T}{μ}\\)",
+   "text": "f = 1/2L T/μ"
+  },
+  {
+   "type": "text",
+   "html": "where <i>T</i> is the tension in the wire and <i>μ</i> is a constant.",
+   "text": "where T is the tension in the wire and μ is a constant."
+  }
+ ]
+}

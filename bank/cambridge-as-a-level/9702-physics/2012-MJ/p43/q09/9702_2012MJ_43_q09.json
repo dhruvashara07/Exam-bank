@@ -1,0 +1,366 @@
+{
+ "id": "9702_2012MJ_43_q09",
+ "number": 9,
+ "segments": [],
+ "text": "",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 9.1",
+   "page": 17,
+   "bbox": [
+    157.0,
+    429.0,
+    412.0,
+    667.5
+   ],
+   "id": "9702_2012MJ_43_q09b_fig9-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        61.3,
+        570.0,
+        158.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 97.2
+       }
+      }
+     ],
+     "text": "9\n(a) (i) State what is meant by the decay constant of a radioactive isotope.\n..................................................................................................................................\n..................................................................................................................................\n............................................................................................................................. [2]",
+     "marks": 2,
+     "path": "9(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "9(a)(i)",
+       "text": "probability of decay (of a nucleus)\nM1\nper unit time\nA1\nλ = (–)(dN/dt) / N\nor\n(M1)\n(–)dN/dt and N explained\n(A1)",
+       "codes": [
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          71.9,
+          559.0,
+          131.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "<b>) </b> State what is meant by the <i>decay constant</i> of a radioactive isotope.",
+       "text": "State what is meant by the decay constant of a radioactive isotope."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        166.3,
+        570.0,
+        380.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 142.3,
+        "height_pt": 214.2
+       }
+      }
+     ],
+     "text": "Show that the decay constant λ and the half-life t \u0002\u0003of an isotope are related by the\nexpression\nλt \u0002\u0003=  0.693.\n[3]",
+     "marks": 3,
+     "path": "9(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "9(a)(ii)",
+       "text": "B1\n½\n0\n0\n½ = exp(–λ t )\nor\n2 = exp (λ t )\nB1\n½\n½\nln (½) = –λ t and ln (½) = –0.693\nln 2 = λ t and ln 2 = 0.693\nor\nB1\n½\n½\n0.693 = λ t\nA0\n½",
+       "codes": [
+        "[3]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          135.9,
+          559.0,
+          197.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Show that the decay constant λ and the half-life <i>t</i> \u0002\u0003 of an isotope are related by the expression",
+       "text": "Show that the decay constant λ and the half-life t \u0002\u0003 of an isotope are related by the expression"
+      },
+      {
+       "type": "text",
+       "html": "λ<i>t</i> \u0002\u0003 = 0.693.",
+       "text": "λt \u0002\u0003 = 0.693."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 142.3
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "9(a)"
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 17,
+     "bbox": [
+      30.0,
+      387.0,
+      570.0,
+      669.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 53.2,
+      "height_pt": 282.5
+     }
+    },
+    {
+     "page": 18,
+     "bbox": [
+      30.0,
+      61.0,
+      570.0,
+      274.5
+     ],
+     "continued": true,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "half-life =  …… hours  [3]",
+      "working_gap_pt": 144.6,
+      "height_pt": 213.5
+     }
+    }
+   ],
+   "text": "In order to determine the half-life of a sample of a radioactive isotope, a student\nmeasures the count rate near to the sample, as illustrated in Fig. 9.1.\nto\ncounter\ndetector\nshielding\nsample of\nradioactive\nmaterial\nInitially, the measured count rate is 538 per minute. After a time of 8.0 hours, the\nmeasured count rate is 228 per minute.\nUse these data to estimate the half-life of the isotope.\nhalf-life =  ...................................... hours  [3]",
+   "marks": 3,
+   "path": "9(b)",
+   "mark_scheme": [
+    {
+     "label": "9(b)",
+     "text": "C1\n–1\nC1\nA1",
+     "codes": [
+      "[3]"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        36.0,
+        214.3,
+        559.0,
+        261.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "In order to determine the half-life of a sample of a radioactive isotope, a student measures the count rate near to the sample, as illustrated in Fig. 9.1.",
+     "text": "In order to determine the half-life of a sample of a radioactive isotope, a student measures the count rate near to the sample, as illustrated in Fig. 9.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2012MJ_43_q09b_fig9-1",
+     "caption": "Fig. 9.1"
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 53.2
+    },
+    {
+     "type": "text",
+     "html": "Initially, the measured count rate is 538 per minute. After a time of 8.0 hours, the measured count rate is 228 per minute.",
+     "text": "Initially, the measured count rate is 538 per minute. After a time of 8.0 hours, the measured count rate is 228 per minute."
+    },
+    {
+     "type": "text",
+     "html": "Use these data to estimate the half-life of the isotope.",
+     "text": "Use these data to estimate the half-life of the isotope."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "half-life =",
+     "unit": "hours"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 18,
+     "bbox": [
+      30.0,
+      281.0,
+      570.0,
+      469.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 188.5
+     }
+    }
+   ],
+   "text": "The accepted value of the half-life of the isotope in (b) is 5.8 hours.\nThe difference between this value for the half-life and that calculated in (b) cannot be\nexplained by reference to faulty equipment.\nSuggest two possible reasons for this difference.\n1.  ......................................................................................................................................\n..........................................................................................................................................\n2.  ......................................................................................................................................\n..........................................................................................................................................\n[2]",
+   "marks": 2,
+   "path": "9(c)",
+   "mark_scheme": [
+    {
+     "label": "9(c)",
+     "text": "B2",
+     "codes": [
+      "[2]"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        36.0,
+        278.4,
+        559.0,
+        337.1
+       ]
+      },
+      {
+       "page": 6,
+       "bbox": [
+        36.0,
+        56.9,
+        559.0,
+        92.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The accepted value of the half-life of the isotope in <b>(b)</b> is 5.8 hours. The difference between this value for the half-life and that calculated in <b>(b) </b>cannot be explained by reference to faulty equipment.",
+     "text": "The accepted value of the half-life of the isotope in (b) is 5.8 hours. The difference between this value for the half-life and that calculated in (b) cannot be explained by reference to faulty equipment."
+    },
+    {
+     "type": "text",
+     "html": "Suggest two possible reasons for this difference.",
+     "text": "Suggest two possible reasons for this difference."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "1."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "2."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2012,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 3,
+ "paper_code": "9702/43",
+ "paper_type": "a_level_structured",
+ "total_marks": 10,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

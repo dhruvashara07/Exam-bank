@@ -1,0 +1,644 @@
+{
+ "id": "9702_2012MJ_53_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    61.3,
+    570.0,
+    404.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 187.2,
+    "height_pt": 342.7
+   }
+  },
+  {
+   "page": 6,
+   "bbox": [
+    30.0,
+    61.0,
+    570.0,
+    130.5
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 15.8,
+    "height_pt": 69.5
+   }
+  }
+ ],
+ "text": "2\nA current-carrying wire is clamped at each end, as shown in Fig 2.1. A student investigates\nhow the deflection y at the centre of the wire varies with the current I.\nto\nI\nto\ncircuit\ncircuit\ny\nFor different currents, the deflection is recorded.\nIt is suggested that y and I are related by the equation\ny = sI r\nwhere r and s are constants.",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 5,
+   "bbox": [
+    76.0,
+    105.5,
+    489.0,
+    377.0
+   ],
+   "id": "9702_2012MJ_53_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 2.2",
+   "page": 6,
+   "bbox": [
+    82.5,
+    343.0,
+    486.0,
+    533.0
+   ],
+   "id": "9702_2012MJ_53_q02b_fig2-2",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2012MJ_53_q02ciii_grid1",
+   "caption": null,
+   "page": 7,
+   "bbox": [
+    39.1,
+    67.6,
+    525.3,
+    736.8
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      139.3,
+      570.0,
+      308.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "gradient = ……",
+      "working_gap_pt": 87.9,
+      "height_pt": 169.2
+     }
+    }
+   ],
+   "text": "A graph is plotted of lg y on the y-axis against lg I on the x-axis. Determine expressions\nfor the gradient and y-intercept in terms of r and s.\ngradient = ..................................................\ny-intercept = ..................................................\n[1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "Gradient = r\nA1\nAllow log or ln\ny-intercept = lg s",
+     "codes": [],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        127.8,
+        559.0,
+        161.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A graph is plotted of lg <i>y</i> on the <i>y</i>-axis against lg <i>I</i> on the <i>x</i>-axis. Determine expressions for the gradient and <i>y</i>-intercept in terms of<i> r</i> and <i>s</i>.",
+     "text": "A graph is plotted of lg y on the y-axis against lg I on the x-axis. Determine expressions for the gradient and y-intercept in terms of r and s."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "gradient ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "y-intercept ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      315.3,
+      570.0,
+      574.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 21.4,
+      "height_pt": 258.7
+     }
+    }
+   ],
+   "text": "Values of I and y are given in Fig. 2.2.\nI / 10–2 A\nlg (I / 10–2 A)\ny  / mm\nlg (y  / mm)\n50\n2.6 ± 0.2\n60\n3.4 ± 0.2\n70\n4.4 ± 0.2\n80\n5.4 ± 0.2\n90\n6.6 ± 0.2\n95\n7.2 ± 0.2\nCalculate and record values of lg (I / 10–2 A) and lg (y  / mm) in Fig. 2.2. Include the\nabsolute uncertainties in lg (y  / mm).\n[3]",
+   "marks": 3,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "T1\n1.70 or 1.699\n0.41 or 0.415\nIgnore significant figures. A mixture is allowed.\nT2\n1.78 or 1.778\n0.53 or 0.531\n1.85 or 1.845\n0.64 or 0.643\n1.90 or 1.903\n0.73 or 0.732\n1.95 or 1.954\n0.82 or 0.820\n1.98 or 1.978\n0.86 or 0.857\nU1\nFrom ± 0.03 or ± 0.04, to\nAllow more than one significant figure.\n± 0.01 (±0.012)",
+     "codes": [],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        164.8,
+        559.0,
+        300.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Values of <i>I</i> and <i>y</i> are given in Fig. 2.2.",
+     "text": "Values of I and y are given in Fig. 2.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2012MJ_53_q02b_fig2-2",
+     "caption": "Fig. 2.2"
+    },
+    {
+     "type": "text",
+     "html": "Calculate and record values of lg (<i>I</i> / 10<sup>–2 </sup> A) and lg (<i>y </i> / mm) in Fig. 2.2. Include the absolute uncertainties in lg (<i>y </i> / mm).",
+     "text": "Calculate and record values of lg (I / 10–2 A) and lg (y / mm) in Fig. 2.2. Include the absolute uncertainties in lg (y / mm)."
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        580.4,
+        570.0,
+        600.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 0.8,
+        "height_pt": 19.6
+       }
+      }
+     ],
+     "text": "Plot a graph of lg (y  / mm) against lg (I / 10–2 A). Include error bars for lg (y  / mm). [2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "G1\nSix points plotted correctly\nMust be within half a small square. Penalise\n‘blobs’ (more than half a small square). Ecf\nallowed from table.\nError bars in lg (y / mm)\nU2\nMust be accurate within half a small square.\nplotted correctly.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          303.9,
+          559.0,
+          387.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of lg (<i>y </i> / mm) against lg (<i>I</i> / 10<sup>–2 </sup>A). Include error bars for lg (<i>y</i> / mm).",
+       "text": "Plot a graph of lg (y / mm) against lg (I / 10–2 A). Include error bars for lg (y / mm)."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        606.4,
+        570.0,
+        639.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 32.6
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph.\nBoth lines should be clearly labelled.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "G2\nLine of best fit\nIf points are plotted correctly then lower end of\nline should pass between (1.655, 0.35) and\n(1.665, 0.35) and upper end of line should pass\nbetween (2.00, 0.89) and (2.00, 0.90). Allow ecf\nfrom points plotted incorrectly – examiner\njudgement.\nG3\nWorst acceptable straight\nLine should be clearly labelled or dashed.\nline.\nShould pass from top of top error bar to bottom\nSteepest or shallowest\nof bottom error bar or bottom of top error bar to\npossible line that passes\ntop of bottom error bar. Mark scored only if error\nthrough all the error bars.\nbars are plotted.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          390.8,
+          559.0,
+          549.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled.",
+       "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        645.4,
+        570.0,
+        789.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient = …… [2]",
+        "working_gap_pt": 113.8,
+        "height_pt": 143.6
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        65.5,
+        570.0,
+        740.0
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 46.5,
+        "height_pt": 674.5
+       }
+      }
+     ],
+     "text": "Determine the gradient of the line of best fit. Include the uncertainty in your answer.\ngradient = .................................................. [2]\n0.90\n0.85\n0.80\nlg(y /mm)\n0.75\n0.70\n0.65\n0.60\n0.55\n0.50\n0.45\n0.40\n0.35\n1.65\n1.70\n1.75\n1.80\n1.85\n1.90\n1.95\n2.00\nlg(I/10–2A)",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iii)",
+       "text": "C1\nGradient of best fit line\nThe triangle used should be at least half the\nlength of the drawn line. Check the read offs.\nWork to half a small square. Do not penalise\nPOT. (Should be about 1.6)\nU3\nUncertainty in gradient\nMethod of determining absolute uncertainty.\nDifference in worst gradient and gradient.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          553.5,
+          559.0,
+          649.3
+         ]
+        }
+       ]
+      },
+      {
+       "label": "2(c)(iii)",
+       "text": "Uncertainty = gradient of line of best fit – gradient of worst acceptable line\nUncertainty = ½ (steepest worst line gradient – shallowest worst line gradient)\nUncertainty = y-intercept of line of best fit – y-intercept of worst acceptable line\nUncertainty = ½ (steepest worst line gradient – shallowest worst line gradient)",
+       "codes": [],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          272.2,
+          559.0,
+          368.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the line of best fit. Include the uncertainty in your answer.",
+       "text": "Determine the gradient of the line of best fit. Include the uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "figure",
+       "id": "9702_2012MJ_53_q02ciii_grid1",
+       "caption": null
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 46.5
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        61.3,
+        570.0,
+        249.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "y-intercept = …… [2]",
+        "working_gap_pt": 145.8,
+        "height_pt": 188.2
+       }
+      }
+     ],
+     "text": "Determine the y-intercept of the line of best fit. Include the uncertainty in your\nanswer.\ny-intercept = .................................................. [2]",
+     "marks": 2,
+     "path": "2(c)(iv)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iv)",
+       "text": "C2\nNegative y-intercept\nMust be negative. FOX does not score.\nExpect to see point substituted into y = mx + c\nAllow ecf from (c)(iii)\nUncertainty in y-intercept\nU4\nUses worst gradient and point on WAL.\nDo not check calculation.\nFOX does not score.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          653.0,
+          559.0,
+          748.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the <i>y</i>-intercept of the line of best fit. Include the uncertainty in your answer.",
+       "text": "Determine the y-intercept of the line of best fit. Include the uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "y-intercept ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "2(c)"
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      256.3,
+      570.0,
+      535.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "r = ……",
+      "working_gap_pt": 197.8,
+      "height_pt": 279.2
+     }
+    }
+   ],
+   "text": "Using your answers to (c)(iii) and (c)(iv), determine values for r and s. Include the\nuncertainties in your answers. You need not be concerned with the units of r and s.\nr = ..................................................\ns = ..................................................\n[3]",
+   "marks": 3,
+   "path": "2(d)",
+   "mark_scheme": [
+    {
+     "label": "2(d)",
+     "text": "C3\nr = gradient and is given to 2\nAllow 1.6 to 2 s.f.\nor 3 s.f. and in the range 1.57\nPenalise 1 s.f. or >3 s.f.\nto 1.64\ny-intercept\ns = 10\ny-intercept must be used.\nC4\n–3\n(Should be about 0.005 or 5 × 10 )\nAllow ecf for method from (c)(iv).\nAbsolute uncertainty in r and\nUncertainty in r should be the same as the\nU5\ns\nuncertainty in the gradient.\nDifference in worst s and s.",
+     "codes": [],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        78.0,
+        559.0,
+        267.7
+       ]
+      }
+     ]
+    },
+    {
+     "label": "2(d)",
+     "text": "",
+     "codes": [],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        386.0,
+        559.0,
+        419.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Using your answers to <b>(c)(iii)</b> and <b>(c)(iv)</b>, determine values for <i>r</i> and <i>s</i>. Include the uncertainties in your answers. You need not be concerned with the units of <i>r</i> and <i>s</i>.",
+     "text": "Using your answers to (c)(iii) and (c)(iv), determine values for r and s. Include the uncertainties in your answers. You need not be concerned with the units of r and s."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "r ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "s ="
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "mark_scheme": [
+  {
+   "label": "2",
+   "text": "Mark\nExpected Answer\nAdditional Guidance",
+   "codes": [],
+   "segments": [
+    {
+     "page": 3,
+     "bbox": [
+      36.0,
+      71.9,
+      559.0,
+      124.1
+     ]
+    }
+   ]
+  }
+ ],
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2012,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 5,
+ "variant": 3,
+ "paper_code": "9702/53",
+ "paper_type": "planning_analysis_evaluation",
+ "total_marks": 15,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A current-carrying wire is clamped at each end, as shown in Fig 2.1. A student investigates how the deflection <i>y</i> at the centre of the wire varies with the current <i>I</i>.",
+   "text": "A current-carrying wire is clamped at each end, as shown in Fig 2.1. A student investigates how the deflection y at the centre of the wire varies with the current I."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2012MJ_53_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "For different currents, the deflection is recorded.",
+   "text": "For different currents, the deflection is recorded."
+  },
+  {
+   "type": "text",
+   "html": "It is suggested that <i>y</i> and <i>I</i> are related by the equation",
+   "text": "It is suggested that y and I are related by the equation"
+  },
+  {
+   "type": "text",
+   "html": "<i>y</i> = <i>s</i><i>I </i> <i>r</i>",
+   "text": "y = sI r"
+  },
+  {
+   "type": "text",
+   "html": "where <i>r</i> and <i>s</i> are constants.",
+   "text": "where r and s are constants."
+  }
+ ]
+}
