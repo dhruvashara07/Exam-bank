@@ -1283,7 +1283,9 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
     tot_x = None                                  # no codes, plain marks '1' + a part-total column right of them (2004 ON 03)
     if pre09 and not code_xs:
         nx = sorted({round(t['x'] / u['w'], 2) for u in units for t in u['text']
-                     if re.fullmatch(r'\(?\d{1,2}\)?', t['t']) and t['x'] > 0.72 * u['w']
+                     if re.fullmatch(r'\(?\d{1,2}\)?' if not (MP.ALEVEL and 2010 <= int(q['id'].split('_')[1][:4]) <= 2016)
+                                     else r'\[\d{1,2}\]', t['t']) and t['x'] > 0.72 * u['w']   # (9702 A5a: marks are '[n]';
+                     #                                     'scores 4 marks' / 'at least 4 points' in the text made a 'total column')
                      and not (MP.ALEVEL and t.get('nomark'))})   # (9702 480) '(1 mark)' notes are no marks column
         if nx and nx[-1] - nx[0] > 0.04:
             mk_x, tot_x = nx[0] - 0.01, nx[-1] - 0.02
@@ -1295,9 +1297,14 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                 o is not t and abs(o['y'] - t['y']) < 2.5 and 0 <= t['x'] - (o['x'] + o['w']) <= 7 and re.search(r'[A-Za-z]', o['t'])
                 and not re.fullmatch(r'[A-Z]\d{0,2}|max\.?|marks?', o['t']) for o in u['text']):
             return False                          # (539) '(at least 5' at a line end: a word right before it, not a mark
+        if MP.ALEVEL and 2010 <= int(q['id'].split('_')[1][:4]) <= 2014 and re.fullmatch(r'\d{1,2}', t['t']) and any(
+                o is not t and abs(o['y'] - t['y']) < 2.5 and 0 <= o['x'] - (t['x'] + t['w']) <= 8
+                and not re.fullmatch(r'[\[(]?\d{1,2}[\])]?|[ABCM]\d{1,2}|max\.?|marks?', o['t']) for o in u['text']):
+            return False                          # (A5a, 'n + 1/I / A-1' at the line end) a mark is the last thing on its line
         if (MP.CHEM or (MP.ALEVEL and 2010 <= int(q['id'].split('_')[1][:4]) <= 2016)) and t.get('s', 11) < 9 and any(
-                o is not t and o.get('s', 11) >= 9 and abs(o['y'] - t['y']) < 5 and -1 <= t['x'] - (o['x'] + o['w']) <= 2
-                for o in u['text']):                  # (9702 2010-16 too, 536: the '2' of 'k = pi2 x 10^2c' at the line end)
+                o is not t and o.get('s', 11) >= 9 and abs(o['y'] - t['y']) < (6.5 if MP.ALEVEL else 5) and -1 <= t['x'] - (o['x'] + o['w']) <= 2
+                for o in u['text']):                  # (9702 2010-16 too, 536: the '2' of 'k = pi2 x 10^2c' at the line end;
+            #                                           A5a: 'A-1' raised 5 pt at the line end was a mark)
             return False                          # chemistry: the subscript of 'V2O5' at the line end (2005 MJ 03 4(c)(i), 294)
         if MP.CHEM and re.fullmatch(r'\(?\d{1,2}\)?,?', t['t']) and t['x'] > mk_x * u['w'] and (
                 any(o is not t and abs(o['y'] - t['y']) < 3 and 0 <= t['x'] - (o['x'] + o['w']) <= 7 and o['x'] < t['x']
@@ -1379,7 +1386,8 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                     gap_ = b_['x'] - (a_['x'] + a_['w'])
                     if gap_ <= 40 or a_['x'] < 0.12 * u['w']:
                         continue
-                    if MP.CHEM and int(q['id'].split('_')[1][:4]) < 2009 and any(
+                    al1012_ = MP.ALEVEL and 2010 <= int(q['id'].split('_')[1][:4]) <= 2016   # (9702 A5a: 2012 is 'pre09')
+                    if ((MP.CHEM and int(q['id'].split('_')[1][:4]) < 2009) or al1012_) and any(
                             (bv_ := MP._bbox(l['d'])) and bv_[2] - bv_[0] < 1.6 and bv_[3] - bv_[1] > 8
                             and a_['x'] + a_['w'] <= bv_[0] <= b_['x'] and bv_[1] - 2 <= b_['y'] <= bv_[3] + 10 for l in u['lines']):
                         continue                  # (C7 457) cells of a ruled table: a column rule between them, no note
@@ -1720,7 +1728,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                     return False
                 f_ = min(bd_, key=lambda t: t['x'])
                 nx_ = sorted(bd_, key=lambda t: t['x'])
-                return bool(re.fullmatch(r'[PMADS]|\u2713|\d{1,2}', f_['t'])) and len(bd_) > 1 \
+                return bool(re.fullmatch(r'[PMADS]\d?|\u2713|\d{1,2}', f_['t'])) and len(bd_) > 1 \
                     and nx_[1]['x'] - (f_['x'] + f_['w']) >= 5   # (a hanging item: a tab after its number / code;
                 #                                     '5 points).' wrapped from '(at least', '1/V': no gap - not items)
             def heading_(lw_):
@@ -1762,12 +1770,24 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                         and (not (cols_line_(a_) or cols_line_(b_))     # (a printed table of columns, no rules: one cell -
                              or heading_(a_) or heading_(b_)                # unless a heading ends / starts, or a marked
                              or (starts_item_(b2_) and any(in_marks(t, u) for t in b2_)))   # point starts)
+                    if cut_ and len(cur_['lines']) == 1 and all(t in sg_['labs'] for t in a_):
+                        cut_ = False                  # (A5a) the part label alone on its line ('(g)' above the table): no empty sub-row
                     if cut_ and not ruled_in_(base_(a_), base_(b_)) and not frac_pair_(a_, b_):
+                        tail_ = []
+                        if two_ and int(q['id'].split('_')[1][:4]) < 2015 and not (gapc_ or heading_(b_) or heading_(a_)
+                                                                                  or starts_item_(b_)):
+                            mk_i_ = max((i_ for i_, lw_ in enumerate(cur_['lines']) if any(in_marks(t, u) for t in lw_)), default=None)
+                            if mk_i_ is not None and mk_i_ < len(cur_['lines']) - 1 and not any(
+                                    frac_pair_(cur_['lines'][mk_i_], cur_['lines'][mk_i_ + 1]) for _ in [0]):
+                                tail_ = cur_['lines'][mk_i_ + 1:]       # (A5a 2012-14) a point ENDS with its mark ('... F also /
+                                cur_ = dict(cur_, lines=cur_['lines'][:mk_i_ + 1])   # increases ... and vice versa. [1]'): the
+                                #                                         new point starts after the line holding the last mark
                         nsegs_.append(cur_)
-                        cur_ = {'y0': min(t['y'] for t in b_) - 0.5, 'labs': [], 'lines': [b_], '_sub': True,
-                                '_cut': min([min(t['y'] - 0.8 * t.get('s', 11) for t in b_)] + [   # (a table's top rule
-                                    h_[1] for h_ in hb_ if 0 < min(t['y'] - 0.8 * t.get('s', 11) for t in b_) - h_[1] < 8
-                                    and any(t['x'] < h_[2] and h_[0] < t['x'] + t['w'] for t in b_)]) - 1.5}   # above b_)
+                        b0_ = tail_[0] if tail_ else b_
+                        cur_ = {'y0': min(t['y'] for t in b0_) - 0.5, 'labs': [], 'lines': tail_ + [b_], '_sub': True,
+                                '_cut': min([min(t['y'] - 0.8 * t.get('s', 11) for t in b0_)] + [   # (a table's top rule
+                                    h_[1] for h_ in hb_ if 0 < min(t['y'] - 0.8 * t.get('s', 11) for t in b0_) - h_[1] < 8
+                                    and any(t['x'] < h_[2] and h_[0] < t['x'] + t['w'] for t in b0_)]) - 1.5}   # above b_)
                         # drawings in the gap (a
                         #                         table's bottom rule, an underline) stay with the sub-row above
                     else:
@@ -1950,7 +1970,8 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                     continue                          # its subscripts / arrows went onto the line above (C5 r60)
                     #                                   (9702 r73: the '2' of a stacked 1/2 was drawn twice)
                 ly0_ = max(lw, key=lambda t: t.get('s', 11))['y']
-                if pre09 and prev_ly is not None and ly0_ - prev_ly > 15.5:
+                if pre09 and not fill_ and prev_ly is not None and ly0_ - prev_ly > 15.5:   # (A5a: with the fill reflow its own
+                    #                                                                           band gap closer does this - not twice)
                     busy_ = any(prev_ly + 4 < (MP._bbox(l['d']) or (0, -1e9, 0, -1e9))[3] and (MP._bbox(l['d']) or (0, 1e9))[1] < ly0_ - 10
                                 for l in u['lines']) or any(prev_ly + 4 < f['y'] + f.get('h', 0) and f['y'] < ly0_ - 10
                                                             for k_ in ('figs', 'images', 'glyphs') for f in u.get(k_) or [])
@@ -2035,6 +2056,19 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                                 c_ = dict(t, s=round(t.get('s', 11) * k2_, 2), w=round(t['w'] * k2_, 2)); cp_[id(c_)] = t
                                 nat2_.append((c_, o_ + (x - o_) * k_, dyr_ * k_))
                             nat_ = nat2_; ms_ = 11.0
+                    if fill_ and int(q['id'].split('_')[1][:4]) < 2015 and id(lw) not in struct_ and len(nat_) > 2:
+                        gs_ = [b2_[1] - (a2_[1] + a2_[0]['w']) for a2_, b2_ in zip(nat_, nat_[1:])]
+                        big2_ = [k_ for k_, g_ in enumerate(gs_) if 0.33 * ms_ < g_ < 2.5 * ms_ and nat_[k_][0].get('s', 11) >= 9
+                                 and nat_[k_ + 1][0].get('s', 11) >= 9]
+                        hang_ = 0 if (re.fullmatch(r'[A-Z]\d?|\u2713|\d{1,2}\.?', nat_[0][0]['t']) and gs_[0] >= 5) else None
+                        big2_ = [k_ for k_ in big2_ if k_ != hang_]
+                        if len(big2_) >= 2:           # (A5a 2012-14) a JUSTIFIED printed line: its stretched word gaps go
+                            sh2_ = 0.0; nn_ = [nat_[0]]   # back to a normal space (Dhruv: 'remove empty space not needed')
+                            for k_, e_ in enumerate(nat_[1:]):
+                                if k_ in big2_:
+                                    sh2_ += 0.278 * ms_ - gs_[k_]
+                                nn_.append((e_[0], e_[1] + sh2_, e_[2]))
+                            nat_ = nn_
                     if fill_ and nat_ and pen_ is not None and id(lw) not in struct_ and id(pen_['lw']) not in struct_ \
                             and not (band_of_.get(id(lw)) or (0,) * 6)[5] \
                             and _al_soft(pen_['lw'], lw, pen_['wr'], sg, u, in_marks, (u['w'] - al_rgap_) if al_rgap_ else None):
@@ -2046,7 +2080,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                         n = dict(t); x = x + dx
                         if start is None:
                             start = x
-                        elif alev16_ and k3_ == 1 and not join_ and re.fullmatch(r'[A-Z]|\d{1,2}' + (r'\.?' if fill_ else ''), nat_[0][0]['t']) and x - start < 40 \
+                        elif alev16_ and k3_ == 1 and not join_ and re.fullmatch(r'[A-Z]|\d{1,2}' + (r'\.?|[A-Z]\d' if fill_ else ''), nat_[0][0]['t']) and x - start < 40 \
                                 and not (fill_ and nat_[1][1] - (nat_[0][1] + nat_[0][0]['w']) < 4):   # ('Or' printed 'O' + 'r', r72)
                             start = x                 # (9702 522) a wrapped line hangs under the text, not under 'M' / '7'
                         if x + t['w'] > L + 5 + A and x > start + 1 and tk_ == 1.0 and not (ruled_ and ruled_[0] <= ly <= ruled_[1]) \
@@ -2264,12 +2298,16 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                         v[k_] = [dict(f, y=round(f['y'] + d_, 2)) for f in v[k_]]
                 v['_wc_h'] = round(wc_box_[3] - top + ysh(wc_box_[3]) + d_, 2)
                 hy0_ = min([t['y'] for t in v['text'] if L < t['x'] < M] + [14.0])
+                hy_ = min([t['y'] for t in v['text'] if L < t['x'] < M] + [1e9])      # (A5a 2012-14: '4 max.' unbracketed on
+                pre_mx_ = [int(t['t']) for t in v['text'] if re.fullmatch(r'\d', t['t']) and abs(t['y'] - hy_) < 2 and any(   # the head
+                    re.fullmatch(r'max\.?', o['t']) and abs(o['y'] - t['y']) < 2 and 0 < o['x'] - t['x'] < 14 for o in v['text'])]   # row)
                 v['_wc_h'] = _wc_relayout(v, L, M, v['_wc_h'], tk_)   # (r71, 531) full size, re-wrapped in its columns
                 hd_ = [t for t in v['text'] if re.fullmatch(r'[\(\[]\d\]?', t['t']) or re.fullmatch(r'\d', t['t'])]
                 mx_ = [int(re.sub(r'\D', '', t['t'])) for t in v['text'] if re.fullmatch(r'[\(\[]\d', t['t'])
                        and t['y'] < 22 and any(o['t'] in ('max.)', 'max)', 'max.]', 'max]') or o['t'].startswith('max') for o in v['text']
                                                  if abs(o['y'] - t['y']) < 2 and 0 < o['x'] - t['x'] < 30)]
                 mx_ += [int(t['t'][1]) for t in v['text'] if re.fullmatch(r'\[\d\]', t['t']) and t['y'] < 22]
+                mx_ += pre_mx_
                 if mx_:                               # '(i) Limitations (4 max.)' + '(ii) Improvements (4 max.)' -> 8 in Marks
                     n_ = str(sum(mx_))                # (r71) placed like every other mark: right-aligned, 11 pt, on the head line
                     hb_ = min([t['y'] for t in v['text'] if L < t['x'] < M] + [14.0])
@@ -2390,6 +2428,8 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
             _al_brackets(v)                       # columns flowed at full size onto more lines (never scaled)
             _al_flow(v, L, M)
             _al_greek_gap(v, L, M)
+            if int(q['id'].split('_')[1][:4]) < 2015:
+                _al_op_gap(v, L, M)
         if any('_gd' in t or '_rs' in t or '_cr' in t or '_bd' in t for t in v['text']):
             v['text'] = [{k: x for k, x in t.items() if k not in ('_gd', '_rs', '_cr', '_bd')} for t in v['text']]
         if any('_br' in l for l in v['lines']):
@@ -2496,13 +2536,13 @@ def _al_bands(sg, u, in_marks):
             b_['cols'] = b_['cols'] or cols_(lw_)    # column group, not a sentence starting at the margin)
         else:
             ts_ = sorted(bd_(lw_), key=lambda t: t['x'])
-            cx0_ = ts_[1]['x'] if len(ts_) > 1 and re.fullmatch(r'[A-Z]|\u2713|\d{1,2}\.?', ts_[0]['t']) \
+            cx0_ = ts_[1]['x'] if len(ts_) > 1 and re.fullmatch(r'[A-Z]\d?|\u2713|\d{1,2}\.?', ts_[0]['t']) \
                 and ts_[1]['x'] - (ts_[0]['x'] + ts_[0]['w']) >= 5 else ts_[0]['x']
             bands_.append({'lines': [lw_], 'y0': i0_, 'y1': i1_, 'cols': cols_(lw_), 'cx0': cx0_})
             continue
         ts_ = sorted(bd_(lw_), key=lambda t: t['x'])
         b_ = bands_[-1]
-        b_['cx0'] = min(b_['cx0'], ts_[1]['x'] if len(ts_) > 1 and re.fullmatch(r'[A-Z]|\u2713|\d{1,2}\.?', ts_[0]['t'])
+        b_['cx0'] = min(b_['cx0'], ts_[1]['x'] if len(ts_) > 1 and re.fullmatch(r'[A-Z]\d?|\u2713|\d{1,2}\.?', ts_[0]['t'])
                         and ts_[1]['x'] - (ts_[0]['x'] + ts_[0]['w']) >= 5 else ts_[0]['x'])
     dr_ = [b_ for l in u['lines'] if (b_ := MP._bbox(l['d'])) and b_[2] - b_[0] < 0.8 * u['w']]
     for bd in bands_:                                # a formula's bars, roots and bracket pieces are part of its ink
@@ -2555,7 +2595,7 @@ def _al_soft(pl, lw, wrapped, sg, u, in_marks, col_r):
     if bool(big_a[0].get('_gd')) != bool(big_b[0].get('_gd')) or big_a[-1].get('_cr') != big_b[0].get('_cr'):
         return False                                # (another printed column: answer vs guidance)
     def item_(ts_):
-        return len(ts_) > 1 and bool(re.fullmatch(r'[A-Z]|✓|\d{1,2}\.?', ts_[0]['t'])) \
+        return len(ts_) > 1 and bool(re.fullmatch(r'[A-Z]\d?|✓|\d{1,2}\.?', ts_[0]['t'])) \
             and ts_[1]['x'] - (ts_[0]['x'] + ts_[0]['w']) >= 5
     xa0_ = big_a[1]['x'] if item_(big_a) else big_a[0]['x']
     if abs(big_b[0]['x'] - xa0_) > 4 or item_(big_b):
@@ -2570,10 +2610,19 @@ def _al_soft(pl, lw, wrapped, sg, u, in_marks, col_r):
         return False
     if big_a[-1]['t'].endswith(':'):
         return False
+    def colgap_(ts_):                               # (A5a 2012 MJ 51 2(b)) a line printed in columns ('1.70 or 1.699   0.41 or
+        k0_ = 1 if item_(ts_) else 0                # 0.415'): an unruled values table, never joined
+        return any(b2_['x'] - (a2_['x'] + a2_['w']) > 18 for a2_, b2_ in zip(ts_[k0_:], ts_[k0_ + 1:]))
+    def cstarts_(ts_):                              # column starts: words after a gap over 8 pt
+        k0_ = 1 if item_(ts_) else 0
+        return [b2_['x'] for a2_, b2_ in zip(ts_[k0_:], ts_[k0_ + 1:]) if b2_['x'] - (a2_['x'] + a2_['w']) > 8]
+    if colgap_(big_a) or colgap_(big_b) or any(abs(x1_ - x2_) < 1.5 for x1_ in cstarts_(big_a) for x2_ in cstarts_(big_b)):
+        return False                                # (the same column start on both lines: a table)
     if re.fullmatch(r'[A-Z][a-z]{2,}\W*', f_) and not big_a[-1]['t'].endswith(',') and big_a[-1]['t'].lower() not in _AL_CONN:
         return False                                # ('... absolute uncertainty' / 'Difference in ...': a statement of its own)
-    if any(re.fullmatch(r'[=≤≥<>≈⩽⩾]|[A-Za-z]{0,3}=', t['t']) for t in big_b):
-        return False                                # a line with its own '=' is a statement of its own ('k = ...')
+    if any(re.fullmatch(r'[=≤≥<>≈⩽⩾].*|[A-Za-z]{0,3}=.*', t['t']) for t in big_b[:4]):
+        return False                                # a line that opens an equation is a statement of its own ('k = ...',
+        #                                             'max k = ...'); an '=' later in a running sentence is not (A5a 2012 ON 51)
     if re.search(r'[.!?;]["\u201d\u2019)]*$', big_a[-1]['t']) and big_a[-1]['t'] not in ('e.g.', 'i.e.') \
             and re.match(r'[A-Z"\u201c\u2018]', f_):
         return False                                # a new sentence on a new line stays there (each statement its own line)
@@ -2588,11 +2637,11 @@ def _al_soft(pl, lw, wrapped, sg, u, in_marks, col_r):
         if wrapped and ra_ > col_r - 40:
             return True
     if (big_a[-1]['t'].endswith(',') or big_a[-1]['t'].lower() in _AL_CONN) and re.match(r'[a-z(\d]', f_) \
-            and not any(re.search(r'[=≤≥<>≈⩽⩾]', t['t']) for t in big_a + big_b):
+            and not any(re.fullmatch(r'[=≤≥<>≈⩽⩾].*|[A-Za-z]{0,3}=.*', t['t']) for t in big_b[:4]):
         return True
     if ((not re.search(r'[.:;!?]["\u201d\u2019)]*$', big_a[-1]['t']) and re.match(r'\(?[a-z]', f_))
             or (re.fullmatch(r'[a-z][a-z\-]+', big_a[-1]['t']) and re.match(r'\d', f_) and len(big_b) >= 2)) \
-            and not any(re.search(r'[=≤≥<>≈⩽⩾]', t['t']) for t in big_a + big_b):
+            and not any(re.fullmatch(r'[=≤≥<>≈⩽⩾].*|[A-Za-z]{0,3}=.*', t['t']) for t in big_b[:4]):
         return True                                 # (a sentence going on in lower case: '... significant figures' / 'given by')
     return False
 
@@ -2698,7 +2747,7 @@ def _al_flow(v, L, M):
             else:
                 blocks_.append({'x0': e_[2], 'x1': e_[3], 'it': [e_]})
         code_ = len(blocks_) > 1 and len(blocks_[0]['it']) == 1 and blocks_[0]['it'][0][0] == 't' and \
-            re.fullmatch(r'[A-Z]|✓|\d{1,2}\.?', blocks_[0]['it'][0][1]['t'])
+            re.fullmatch(r'[A-Z]\d?|✓|\d{1,2}\.?', blocks_[0]['it'][0][1]['t'])
         xh_ = blocks_[1]['x0'] if code_ else blocks_[0]['x0']
         pieces_ = []
         for b_ in blocks_:                           # a block wider than the cell: cut before its top-level '='
@@ -2784,6 +2833,43 @@ def _al_greek_gap(v, L, M):
                   key=lambda o: o['x'], default=None)
         if nn_ is None or nn_['x'] - (nx_['x'] + nx_['w']) > d_ + 0.3:
             nx_['x'] = round(nx_['x'] + d_, 2)
+
+
+_AL_OP_W = {'<': 0.584, '>': 0.584, '=': 0.584, '+': 0.584, '±': 0.549, '×': 0.584, '≤': 0.549, '≥': 0.549, '−': 0.584,
+            '÷': 0.549, '≈': 0.549, '⩽': 0.549, '⩾': 0.549}
+
+
+def _al_op_gap(v, L, M):
+    """(A5a 2012-14, 0.70 m >h0 >0.50 m) a relation / operator sign printed in a narrow symbol font is drawn in ours at full
+    width and ran into its neighbours: the words after it on its line move right by what our glyph needs (with 1.2 pt air),
+    and the sign moves clear of the word before it - while the line still fits the cell."""
+    ts_ = [t for t in v['text'] if L < t['x'] < M + 60 and t.get('s', 11) >= 9]
+    for t in sorted(ts_, key=lambda t: (round(t['y']), t['x'])):
+        if t['t'] not in _AL_OP_W:
+            continue
+        s_ = t.get('s', 11)
+        same_ = sorted([o for o in ts_ if o is not t and abs(o['y'] - t['y']) < 1.0], key=lambda o: o['x'])
+        pv_ = max((o for o in same_ if o['x'] < t['x']), key=lambda o: o['x'] + o['w'], default=None)
+        nx_ = [o for o in same_ if o['x'] >= t['x']]
+        d0_ = 0.0
+        if pv_ is not None and pv_['x'] + pv_['w'] > t['x'] - 1.0 and t['x'] - (pv_['x'] + pv_['w']) > -2:
+            d0_ = pv_['x'] + pv_['w'] + 1.2 - t['x']
+        need_ = t['x'] + d0_ + _AL_OP_W[t['t']] * s_ + 1.2
+        d1_ = max(0.0, need_ - nx_[0]['x']) if nx_ else 0.0
+        end_ = max([o['x'] + o['w'] for o in nx_] + [t['x'] + t['w']])
+        if d0_ + d1_ <= 0 or end_ + d0_ + d1_ > M - 3:
+            continue
+        if any((b_ := MP._bbox(l['d'])) and b_[2] > t['x'] and L + 1 < b_[0] < M - 1 and abs((b_[1] + b_[3]) / 2 - t['y']) < 14
+               and b_[3] - b_[1] < 30 for l in v['lines']) or any(
+                abs(g['y'] + g.get('h', 0) / 2 - t['y']) < 14 and g['x'] > t['x'] - 2 for g in v.get('glyphs') or []):
+            continue                                # (a formula with bars / drawn pieces: its parts stay where they are)
+        x0_, xn_ = t['x'], (nx_[0]['x'] if nx_ else 1e9)
+        subs_ = [o for o in v['text'] if o.get('s', 11) < 9 and abs(o['y'] - t['y']) < 6 and o['x'] >= x0_ + 0.5 and L < o['x'] < M + 60]
+        t['x'] = round(t['x'] + d0_, 2)
+        for o in nx_:
+            o['x'] = round(o['x'] + d0_ + d1_, 2)
+        for o in subs_:                             # small pieces on the line (subscripts) move with their word
+            o['x'] = round(o['x'] + (d0_ + d1_ if o['x'] >= xn_ - 0.5 else d0_), 2)
 
 
 def _alev16_kind(units):
@@ -3051,7 +3137,28 @@ def _wc_relayout(v, L, M, H0, tk):
         tk = 1.0
     lb_ = [(l, b_) for l in v['lines'] if (b_ := MP._bbox(l['d']))]
     vx_ = sorted({round((b_[0] + b_[2]) / 2, 1) for _, b_ in lb_ if b_[2] - b_[0] < 1.6 and b_[3] - b_[1] > 6 and L + 2 < b_[0] < M - 2})
+    cov_ = {x: sum(b_[3] - b_[1] for _, b_ in lb_ if b_[2] - b_[0] < 1.6 and abs((b_[0] + b_[2]) / 2 - x) <= 1.0) for x in vx_}
+    vx_ = [x for x in vx_ if cov_[x] >= 0.3 * H0]   # (A5a 2013 MJ 33: the page-header box's rules caught in the unit are no
+    #                                                 columns - a column rule runs through most of the table)
     cols_ = [L] + [x for k_, x in enumerate(vx_) if k_ == 0 or x - vx_[k_ - 1] > 2] + [M]
+    lets_ = [t for t in v['text'] if t['x'] < L and 4 < t['y'] <= H0 + 1 and re.fullmatch(r'[A-H]', t['t']) and not t.get('i')]
+    if len(lets_) >= 3 and not any(L < t['x'] < L + 14 and re.fullmatch(r'[A-H]', t['t']) for t in v['text']):
+        # (A5a 2014 ON 35 2(f)) the row letters A-F printed OUTSIDE the table's left rule (no border there): they drifted in
+        # the Q column. A letter column of our own (like 2015-16 print it): the other columns narrow to make room
+        LW_ = 16.0
+        k_ = (M - L - LW_) / (M - L)
+        for t in v['text']:                          # each word keeps its place in its column (gaps unchanged)
+            if L < t['x'] < M and 0 < t['y'] <= H0 + 1:
+                c0_ = max([c for c in cols_[:-1] if c <= t['x'] + 0.5] or [L])
+                t['x'] = round(L + LW_ + (c0_ - L) * k_ + (t['x'] - c0_), 2)
+        for t in lets_:
+            t['x'] = round(L + 4.0, 2)
+        cols_ = [L, L + LW_] + [L + LW_ + (x - L) * k_ for x in cols_[1:-1]] + [M]
+        for l, b_ in lb_:                            # underlines move with their words
+            if b_[3] - b_[1] < 1.6 and L < b_[0] < M:
+                c0_ = max([c for c in cols_[:-1] if c <= b_[0] + 0.5] or [L])
+                l['d'] = _map_path(l['d'], lambda x, c0_=c0_: L + LW_ + (c0_ - L) * k_ + (x - c0_), lambda y: y)
+        lb_ = [(l, b_) for l in v['lines'] if (b_ := MP._bbox(l['d']))]
     hz_ = {}
     for _, b_ in lb_:
         if b_[3] - b_[1] < 1.6 and b_[2] - b_[0] > 3 and 1 < b_[1] < H0 - 1:
@@ -3133,13 +3240,24 @@ def _wc_relayout(v, L, M, H0, tk):
                     def glu_(pt_, g2_, nt_):          # glued, or joined by an operator ('(d2 - d1)')
                         return g2_ is not None and (g2_ <= 0.8 or pt_['t'] in _AL_OPS or nt_['t'] in _AL_OPS
                                                     or pt_['t'] in ('–', '-') or nt_['t'] in ('–', '-'))
+                    if k4_ == 0:                      # where a wrap may come: not inside a glued word or an operator run;
+                        ok_ = [True] + [not glu_(pl_[j_ - 1][0], pl_[j_][1], pl_[j_][0]) for j_ in range(1, len(pl_))]
+                        j_ = 0                        # (A5a) a run wider than its column may break at its spaces
+                        while j_ < len(pl_):
+                            e_ = j_ + 1
+                            while e_ < len(pl_) and not ok_[e_]:
+                                e_ += 1
+                            rw_ = sum(pl_[m_][0]['w'] / tk + (pl_[m_][1] or 0) for m_ in range(j_, e_)) - (pl_[j_][1] or 0)
+                            if rw_ > x_r - x_l:
+                                for m_ in range(j_ + 1, e_):
+                                    ok_[m_] = not (pl_[m_][1] is not None and pl_[m_][1] <= 0.8)
+                            j_ = e_
                     gw_ = w_                          # (r72) a glued word ('(L-x' + ')/clamp') wraps whole, never split
-                    pv_ = t
-                    for t2_, g2_, _ in pl_[k4_ + 1:]:
-                        if not glu_(pv_, g2_, t2_):
+                    for m_ in range(k4_ + 1, len(pl_)):
+                        if ok_[m_]:
                             break
-                        gw_ += g2_ + t2_['w'] / tk; pv_ = t2_
-                    if k4_ > 0 and glu_(pl_[k4_ - 1][0], g_, t):
+                        gw_ += (pl_[m_][1] or 0) + pl_[m_][0]['w'] / tk
+                    if not ok_[k4_]:
                         gw_ = 0.0                     # (inside a glued word: its start decided)
                     if g_ is not None and main_ and gw_ and cx_ + g_ + gw_ > x_r + 0.5 and cx_ > x_l:
                         y_ += lh_; cx_ = x_l; g_ = None

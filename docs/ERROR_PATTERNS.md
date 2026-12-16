@@ -2219,3 +2219,29 @@ Round 73 (Dhruv, 2026-12-16: 12 ok, 1 wrong) - 9702 2010-2016 gated:
      long fraction bar sits 1.2 pt under the '2' of 1/2, so it was taken as the 2's underline and redrawn 6 pt long: a bar
      whose words just above cover < 60 % of it is a fraction bar, drawn as printed. Blast: 4 planning q2 (2015 MJ 51,
      2016 MJ 51, 2016 ON 51 / 53), all checked.
+A5a (9702 2012-MJ .. 2014-ON, 2026-12-16) - found by rendering all 86 distinct practical / planning MS before the round
+(ALEVEL_PLAN 8), 9702 2010-2016 gated unless said:
+564. 2012 is 'pre09' (< 2013): the old note gap-closer moved the CELLS of a ruled limitations table ('two readings are not
+     enough' pulled under (i)): a column rule between two words = cells, never a note (9702 too).
+565. 'scores 4 marks' / 'at least 4 points' in the text made a 'part-total column' -> every practical q1 lost its marks (0 in
+     the Marks column): 9702 2010-16 marks columns are found from '[n]' only.
+566. '(i) Limitations 4 max.' (no brackets) -> the 8 beside the head row (pre_mx_ read before the relayout).
+567. 2012-14 points END with their mark ('... F also / increases ... vice versa. [1]'): when a second mark starts a sub-row,
+     the new point starts after the line holding the previous mark (not mid-sentence). Also a part label alone on its line
+     ('(g)' above the table) makes no empty sub-row.
+568. Justified printed lines (2012-14 Word export): stretched word gaps go back to one space before the fill reflow.
+569. A relation sign in a narrow symbol font ('0.70 m >h0 >0.50 m') ran into its neighbours: words after it move clear
+     (_al_op_gap, 2010-2014; formulas with bars / drawn pieces untouched).
+570. A raised '-1' at a line end ('n + 1/I / A-1', 5 pt above) and a number with a word right after it are never marks.
+571. Limitations table with its row letters A-F printed OUTSIDE the left rule (2014 ON 35 2(f)): a letter column of our own;
+     each word keeps its place in its column; the page-header box's rules caught in the unit are no columns (need >= 30 % of
+     the table height, 2013 MJ 33).
+572. A glued / operator run wider than its table column may break at its spaces ('video/film/record/(camera + playback)'
+     overlapped the next column); wrap points decided once per paragraph.
+573. 2012 planning item codes 'P1 / M3 / A1 / S1' hang like 'P / M' (wrapped lines under the text); unruled values tables
+     (same column start on both lines, or a gap > 18 pt) are never joined; the pre09 double-space closer is off where the
+     fill reflow runs (it closed the same gap twice: overlapping lines, 2012 MJ 51 2(c)(ii)); only a line that OPENS an
+     equation ('k =', '=y-intercept', 'max k =') stays on its own line, an '=' later in a sentence does not block a join.
+     Approved A4: 2015 MJ 34 q1, 2015 ON 34 q1, 2016 MJ 52 q1 fill better (one word moved up) - re-show + re-approve.
+KNOWN (A5a, 1 question): 2013 ON 53 q1 method-of-analysis ruled table keeps its '[1]' marks inside the table (making it our
+rows re-wrapped it word by word); marks visible, Marks column 13 of 15.

@@ -29,8 +29,16 @@ Read this first in every session. Update it before ending a session.
   Round 73 (13 items: the 7 + 6 calibration) on the shared page https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8.
   2026-12-16: round 73 closed (12 ok, 1 wrong: 2015 MJ 51 2(d)(ii) '1/2' drawn twice + long bar shortened -> 563, 4 planning q2
   rebuilt locally = run.py). A4 APPROVED (112 papers). Dhruv's target for every batch written as ALEVEL_PLAN section 8.
-  NEXT: batch A5a = 9702 2012-MJ .. 2014-ON (102 papers; A5b = 2010-2011 after it). GitHub pass 1 dispatched (see below),
-  then reasons as classes, every 2012-14 practical / planning MS rendered against ALEVEL_PLAN 8 BEFORE the round.
+  A5a (9702 2012-MJ .. 2014-ON, 102 papers): GitHub pass 1 run 49765840869 (12.8 min, 174 reasons, 0 'No module').
+  All 86 distinct practical / planning MS rendered against ALEVEL_PLAN 8 BEFORE the reasons: classes 564-573 fixed (marks
+  column lost in every practical q1, table cells moved, letter column, '4 max.', points ending with their mark, justified gaps,
+  operator clearance, P1/M3 codes, values tables, double gap close). Golden 0, freeze 0. Rendered r30 (/tmp, not kept):
+  pairs p00-p05 + every changed one looked at; p06-p42 NOT yet looked at one by one after the last changes.
+  NEXT: (1) render all 86 again (ms_compare --zoom, left half 3/4) and look at EVERY pair against ALEVEL_PLAN 8 - fix as classes,
+  re-render all after each change, data diff; (2) resolve the other reason classes (reasons.py classes A5a: ms_marksum after the
+  marks fix, checks.text, ms_table, verify, ms_align (parent), MCQ 'options not found', ms_sweep codes, figures, 2 'no mark
+  scheme for' flags); (3) pass 2 (sessions 9702/2012-MJ .. 2014-ON + 9702/2015-MJ 2015-ON 2016-MJ for the 3 re-shown A4
+  questions); (4) round on https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8; approve A5a + re-approve the 3 A4 papers; then A5b.
 
 ## Chemistry 0620 (started 2026-11-25) - plan: docs/CHEM_PLAN.md, entry: docs/START_HERE.md, steps: docs/PLAYBOOK.md
 - 2026-11-25: analysis + CHEM_PLAN.md (Dhruv's decisions D1-D4: Unicode like physics + LaTeX only where needed; MS columns

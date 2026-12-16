@@ -1069,3 +1069,7 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   drawn twice, the long fraction bar taken for its underline). A4 approved (112). Dhruv: 'now you understand - MS layout is
   ours, data / images from the original put in the proper way; that is where we got stuck; this is what we want for the
   upcoming batches' -> written as ALEVEL_PLAN section 8 (+ MS_TABLE_RULES, skill doc). Started A5a (2012-2014).
+- 2026-12-16 (same chat) A5a started: pass 1 on GitHub, then - following the r72/r73 lesson - every distinct 2012-14 practical /
+  planning MS (86) rendered BEFORE resolving reasons. 2012-14 bring new print habits (justified lines, '[n]' marks, 'P1' codes,
+  marks at the END of a point, unbordered letter columns); classes 564-573. Checkpoint pushed; review of the remaining pairs,
+  the other reason classes, pass 2 and the round continue in the next chat (context budget).

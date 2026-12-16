@@ -10,9 +10,9 @@ messages short.
 
 # Pipeline track: AS & A Level Physics 9702 (its own chat)
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: you are
-the PIPELINE track; read docs/ALEVEL_PLAN.md (sections 3b-7), PROGRESS 'PIPELINE NEXT', ERROR_PATTERNS 517-563 and
+the PIPELINE track; read docs/ALEVEL_PLAN.md (sections 3b-7), PROGRESS 'PIPELINE NEXT', ERROR_PATTERNS 517-573 and
 MS_TABLE_RULES (9702 2010-2016 lines). Section 5 (usage budget) applies.
-Task: continue batch A5a (9702 2012-MJ .. 2014-ON, 102 papers; PROGRESS 'PIPELINE NEXT' says the step). FIRST read
+Task: continue batch A5a (9702 2012-MJ .. 2014-ON, 102 papers; PROGRESS 'PIPELINE NEXT' lists the 4 steps left). FIRST read
 ALEVEL_PLAN section 8 (our layout, the original's data) - every mark scheme is judged against it. Full cycle (PLAYBOOK 1a):
 reasons as classes, render every distinct practical / planning MS of the batch (ms_compare --zoom, left half, 3/4) before
 the round and after every change, data diff of changed files, golden 0, freeze 0, push with pipeline/push.sh, pass 2,
