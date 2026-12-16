@@ -1,0 +1,371 @@
+{
+ "id": "9702_2014ON_23_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    58.6,
+    570.0,
+    378.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 163.8,
+    "height_pt": 319.4
+   }
+  }
+ ],
+ "text": "2\nA microphone detects a musical note of frequency f. The microphone is connected to a cathode-\nray oscilloscope (c.r.o.). The signal from the microphone is observed on the c.r.o. as illustrated in\nFig. 2.1.\n1.0cm\n1.0cm\nThe time-base setting of the c.r.o. is 0.50 ms cm–1. TheY-plate setting is 2.5 mV cm–1.",
+ "marks": 8,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 5,
+   "bbox": [
+    162.0,
+    113.5,
+    468.5,
+    350.0
+   ],
+   "id": "9702_2014ON_23_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      382.0,
+      570.0,
+      404.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 22.0
+     }
+    }
+   ],
+   "text": "Use Fig. 2.1 to determine",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        408.0,
+        570.0,
+        495.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "amplitude =  …… mV [2]",
+        "working_gap_pt": 52.3,
+        "height_pt": 87.0
+       }
+      }
+     ],
+     "text": "the amplitude of the signal,\namplitude =  ................................................... mV [2]",
+     "marks": 2,
+     "path": "2(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(a)(i)",
+       "text": "amplitude = 2.2 × 2.5 = 5.5 mV",
+       "codes": [
+        "C1",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 2,
+         "bbox": [
+          36.0,
+          223.6,
+          559.0,
+          257.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the amplitude of the signal,",
+       "text": "the amplitude of the signal,"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "amplitude =",
+       "unit": "mV"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        499.0,
+        570.0,
+        586.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "f =  …… Hz [3]",
+        "working_gap_pt": 52.3,
+        "height_pt": 87.0
+       }
+      }
+     ],
+     "text": "the frequency f,\nf =  .................................................... Hz [3]",
+     "marks": 3,
+     "path": "2(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(a)(ii)",
+       "text": "–3\ntime period = 3.8 × 0.5 × 10\n= 0.0019 (s)\nfrequency f = 1 / 0.0019 = 530 (526) Hz",
+       "codes": [
+        "C1",
+        "C1",
+        "A1",
+        "[3]"
+       ],
+       "segments": [
+        {
+         "page": 2,
+         "bbox": [
+          36.0,
+          262.4,
+          559.0,
+          322.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the frequency <i>f</i>,",
+       "text": "the frequency f,"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "f =",
+       "unit": "Hz"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        590.0,
+        570.0,
+        703.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "actual uncertainty =  …… Hz [2]",
+        "working_gap_pt": 78.3,
+        "height_pt": 113.0
+       }
+      }
+     ],
+     "text": "the actual uncertainty in f caused by reading the scale on the c.r.o.\nactual uncertainty =  .................................................... Hz [2]",
+     "marks": 2,
+     "path": "2(a)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(a)(iii)",
+       "text": "or 2.6% [allow other variations of the distance on the x-axis]\nactual uncertainty = 5.3% of 526 = 27.7 or 28 Hz\nor 2.6% of 526 = 13 or 14",
+       "codes": [
+        "M1",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 2,
+         "bbox": [
+          36.0,
+          326.5,
+          559.0,
+          397.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the actual uncertainty in <i>f </i>caused by reading the scale on the c.r.o.",
+       "text": "the actual uncertainty in f caused by reading the scale on the c.r.o."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "actual uncertainty =",
+       "unit": "Hz"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "2(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Use Fig. 2.1 to determine",
+     "text": "Use Fig. 2.1 to determine"
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      707.0,
+      570.0,
+      768.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "f = …… ± …… Hz [1]",
+      "working_gap_pt": 26.3,
+      "height_pt": 61.0
+     }
+    }
+   ],
+   "text": "State f with its actual uncertainty.\nf = ................................ ± ................................ Hz [1]",
+   "marks": 1,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "",
+     "codes": [
+      "A1",
+      "[1]"
+     ],
+     "segments": [
+      {
+       "page": 2,
+       "bbox": [
+        36.0,
+        415.0,
+        559.0,
+        435.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "State <i>f</i> with its actual uncertainty.",
+     "text": "State f with its actual uncertainty."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "f =",
+     "unit": "Hz"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2014,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 2,
+ "variant": 3,
+ "paper_code": "9702/23",
+ "paper_type": "as_structured",
+ "total_marks": 8,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A microphone detects a musical note of frequency <i>f</i>. The microphone is connected to a cathode- ray oscilloscope (c.r.o.). The signal from the microphone is observed on the c.r.o. as illustrated in Fig. 2.1.",
+   "text": "A microphone detects a musical note of frequency f. The microphone is connected to a cathode- ray oscilloscope (c.r.o.). The signal from the microphone is observed on the c.r.o. as illustrated in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2014ON_23_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "The time-base setting of the c.r.o. is 0.50 ms cm<sup>–1</sup>. The Y-plate setting is 2.5 mV cm<sup>–1</sup>.",
+   "text": "The time-base setting of the c.r.o. is 0.50 ms cm–1. The Y-plate setting is 2.5 mV cm–1."
+  }
+ ]
+}

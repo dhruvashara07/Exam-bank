@@ -1,0 +1,748 @@
+{
+ "id": "9702_2014ON_53_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    61.3,
+    570.0,
+    431.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 90.2,
+    "height_pt": 369.7
+   }
+  }
+ ],
+ "text": "2\nA student investigates how the final velocity v of a cylinder rolling down a board varies with\nthe height h of the board as shown in Fig. 2.1.\ncylinder\nh\nboard\nv\nFor different values of h, the velocity v is determined using a light sensor connected to a data\nlogger.\nIt is suggested that v and h are related by the equation\n2gh = v 2Z\nwhere g is the acceleration of free fall and Z is a constant.",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 5,
+   "bbox": [
+    86.0,
+    102.5,
+    476.0,
+    312.0
+   ],
+   "id": "9702_2014ON_53_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 2.2",
+   "page": 6,
+   "bbox": [
+    136.5,
+    87.0,
+    432.0,
+    316.5
+   ],
+   "id": "9702_2014ON_53_q02b_fig2-2",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2014ON_53_q02ciii_grid1",
+   "caption": null,
+   "page": 7,
+   "bbox": [
+    68.7,
+    66.9,
+    497.5,
+    731.9
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      437.7,
+      570.0,
+      661.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "gradient =  …… [1]",
+      "working_gap_pt": 181.2,
+      "height_pt": 223.8
+     }
+    }
+   ],
+   "text": "A graph is plotted of v 2on the y-axis against h on the x-axis. Determine an expression\nfor the gradient in terms of g and Z.\ngradient =  ................................................. [1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "A1\n2g\ngradient =\nZ",
+     "codes": [],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        126.6,
+        559.0,
+        163.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A graph is plotted of <i>v </i><sup>2</sup> on the <i>y</i>-axis against <i>h</i> on the<i> x</i>-axis. Determine an expression for the gradient in terms of <i>g</i> and<i> Z</i>.",
+     "text": "A graph is plotted of v 2 on the y-axis against h on the x-axis. Determine an expression for the gradient in terms of g and Z."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "gradient ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      357.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 23.5,
+      "height_pt": 296.2
+     }
+    }
+   ],
+   "text": "Values of h and v are given in Fig. 2.2.\nv/ m s–1\nh / m\n0.230\n1.40 ± 0.05\n0.280\n1.55 ± 0.05\n0.320\n1.65 ± 0.05\n0.360\n1.75 ± 0.05\n0.400\n1.85 ± 0.05\n0.450\n1.95 ± 0.05\nCalculate and record values of v 2/ m2 s–2in Fig. 2.2. Include the absolute uncertainties\nin v 2.\n[3]",
+   "marks": 3,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "2\n2 –2\n2\n2 –2\nT1\nv / m s\nAllow v (m s )\nT2\nMust be table values.\n1.96 or 1.960\nAllow a mixture of significant figures.\n2.40 or 2.403\n2.72 or 2.723\n3.06 or 3.063\n3.42 or 3.423\n3.80 or 3.803\nU1\nAllow more than one significant figure.\nFrom ± 0.1 to ± 0.2 with\nuncertainties increasing",
+     "codes": [],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        167.3,
+        559.0,
+        323.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Values of <i>h</i> and <i>v </i>are given in Fig. 2.2.",
+     "text": "Values of h and v are given in Fig. 2.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2014ON_53_q02b_fig2-2",
+     "caption": "Fig. 2.2"
+    },
+    {
+     "type": "text",
+     "html": "Calculate and record values of <i>v </i><sup>2</sup> / m<sup>2</sup> s<sup>–2</sup> in Fig. 2.2. Include the absolute uncertainties in <i>v </i><sup>2</sup>.",
+     "text": "Calculate and record values of v 2 / m2 s–2 in Fig. 2.2. Include the absolute uncertainties in v 2."
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        364.0,
+        570.0,
+        383.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 2.1,
+        "height_pt": 19.5
+       }
+      }
+     ],
+     "text": "Plot a graph of v 2/ m2 s–2 against h / m. Include error bars for v 2.\n[2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "G1\nSix points plotted correctly\nMust be within half a small square. Penalise\n“blobs”.\nEcf allowed from table.\n2\nU2\nError bars in v plotted correctly\nAll error bars to be plotted. Must be accurate to\nless than half a small square.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          327.2,
+          559.0,
+          410.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of <i>v </i><sup>2</sup> / m<sup>2</sup> s<sup>–2</sup> against<i> h </i>/ m. Include error bars for <i>v </i><sup>2</sup>.",
+       "text": "Plot a graph of v 2 / m2 s–2 against h / m. Include error bars for v 2."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        385.0,
+        570.0,
+        417.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 32.5
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph.\nBoth lines should be clearly labelled.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "G2\nLine of best fit\nIf points are plotted correctly then lower end of\nline should pass between (0.24, 2.04) and\n(0.24, 2.10) and upper end of line should pass\nbetween (0.42, 3.54) and (0.42, 3.60). Line\nshould not be from top point to bottom point.\nG3\nWorst acceptable straight line.\nLine should be clearly labelled or dashed.\nSteepest or shallowest possible\nExaminer judgement on worst acceptable line.\nline that passes through all the\nLines must cross. Mark scored only if all error\nerror bars.\nbars are plotted.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          414.1,
+          559.0,
+          547.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled.",
+       "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        419.0,
+        570.0,
+        742.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient =  …… [2]",
+        "working_gap_pt": 293.5,
+        "height_pt": 323.0
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        65.0,
+        570.0,
+        733.0
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 46.5,
+        "height_pt": 668.0
+       }
+      }
+     ],
+     "text": "Determine the gradient of the line of best fit. Include the uncertainty in your answer.\ngradient =  ................................................. [2]\n4.0\n3.8\nv2/m2s–2\n3.6\n3.4\n3.2\n3.0\n2.8\n2.6\n2.4\n2.2\n2.0\n1.8\n0.22\n0.26\n0.30\n0.34\n0.38\n0.42\n0.46\nh /m",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iii)",
+       "text": "C1\nGradient of best fit line\nThe triangle used should be at least half the\nlength of the drawn line. Check the read-offs.\nWork to half a small square. Do not penalise\nPOT. (Should be about 8.4.)\nU3\nUncertainty in gradient\nMethod of determining absolute uncertainty:\ndifference in worst gradient and gradient.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          551.5,
+          559.0,
+          647.3
+         ]
+        }
+       ]
+      },
+      {
+       "label": "2(c)(iii)",
+       "text": "",
+       "codes": [],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          248.5,
+          559.0,
+          319.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the line of best fit. Include the uncertainty in your answer.",
+       "text": "Determine the gradient of the line of best fit. Include the uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "figure",
+       "id": "9702_2014ON_53_q02ciii_grid1",
+       "caption": null
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 46.5
+      }
+     ]
+    }
+   ],
+   "path": "2(c)"
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      80.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 19.2
+     }
+    }
+   ],
+   "text": "The experiment is repeated with h = 0.700 m.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        87.3,
+        570.0,
+        210.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "v =  ……m s–1 [1]",
+        "working_gap_pt": 92.0,
+        "height_pt": 123.2
+       }
+      }
+     ],
+     "text": "Using your answer to (c)(iii), determine the value of v using the relationship given.\nv =  .........................................m s–1 [1]",
+     "marks": 1,
+     "path": "2(d)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(d)(i)",
+       "text": "C2\nGradient must be used (no substitution\nv =\ngradient×h\nmethods).\nShould be between 2.39 and 2.46.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          651.0,
+          559.0,
+          697.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Using your answer to <b>(c)(iii)</b>, determine the value of <i>v </i>using the relationship given.",
+       "text": "Using your answer to (c)(iii), determine the value of v using the relationship given."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "v =",
+       "unit": "m s–1"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        217.3,
+        570.0,
+        327.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "percentage uncertainty=  …… % [1]",
+        "working_gap_pt": 80.8,
+        "height_pt": 110.2
+       }
+      }
+     ],
+     "text": "Determine the percentage uncertainty in the value of v.\npercentage uncertainty=  ............................................. % [1]",
+     "marks": 1,
+     "path": "2(d)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(d)(ii)",
+       "text": "U4\n1 ∆gradient\n∆v\nAllow ecf from (d)(i).\n×100 =\n×100\nv\n2 gradient",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          700.8,
+          559.0,
+          737.2
+         ]
+        }
+       ]
+      },
+      {
+       "label": "2(d)(ii)",
+       "text": "min gradient×h",
+       "codes": [],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          337.1,
+          559.0,
+          418.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the percentage uncertainty in the value of <i>v</i>.",
+       "text": "Determine the percentage uncertainty in the value of v."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "percentage uncertainty =",
+       "unit": "%"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "2(d)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The experiment is repeated with <i>h</i> = 0.700 m.",
+     "text": "The experiment is repeated with h = 0.700 m."
+    }
+   ]
+  },
+  {
+   "label": "e",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      334.3,
+      570.0,
+      716.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "K =  …… [3]",
+      "working_gap_pt": 223.8,
+      "height_pt": 382.2
+     }
+    }
+   ],
+   "text": "The constant Z is given by\n⎛               ⎞\nK\nZ =\n⎜               ⎟\n1 +\nmr 2\n⎝               ⎠\nwhere m is the mass of the cylinder and r is the radius of the cylinder.\nUsing your answers to (a) and (c)(iii), determine the value of K. Include the absolute\nuncertainty in your value and an appropriate unit.\nData: g = 9.81 m s–2, m = 2.5 kg and r = 0.015 m.\nK =  ................................................. [3]",
+   "marks": 3,
+   "path": "2(e)",
+   "mark_scheme": [
+    {
+     "label": "2(e)",
+     "text": "–4\nC3\nK in the range 7.20 × 10\nto\n\n2g\n\n2\nK = mr \n−1\n–4\n7.80 × 10\nand given to\n\n\ngradient\n\n\n2 or 3 s.f.\n2\nC4\nkg m\nAbsolute uncertainty in K\nU5\nUses worst gradient.\nAllow ecf.",
+     "codes": [],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        78.0,
+        559.0,
+        244.0
+       ]
+      }
+     ]
+    },
+    {
+     "label": "2(e)",
+     "text": "\n2g\n\n2\n−1\n\n\nmingradient\n\n\n\n\n2g\n2\n−1\n\n\nmax gradient\n\n",
+     "codes": [],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        439.8,
+        559.0,
+        552.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The constant <i>Z</i> is given by",
+     "text": "The constant Z is given by"
+    },
+    {
+     "type": "text",
+     "html": "⎛ ⎞ <i>Z</i> = ⎜ ⎟1 + \\(\\frac{K}{mr ^{2}}\\) ⎝ ⎠",
+     "text": "⎛ ⎞ Z = ⎜ ⎟1 + K/(mr ^2) ⎝ ⎠"
+    },
+    {
+     "type": "text",
+     "html": "where<i> m</i> is the mass of the cylinder and <i>r</i> is the radius of the cylinder.",
+     "text": "where m is the mass of the cylinder and r is the radius of the cylinder."
+    },
+    {
+     "type": "text",
+     "html": "Using your answers to <b>(a)</b> and <b>(c)(iii)</b>, determine the value of <i>K</i>. Include the absolute uncertainty in your value and an appropriate unit.",
+     "text": "Using your answers to (a) and (c)(iii), determine the value of K. Include the absolute uncertainty in your value and an appropriate unit."
+    },
+    {
+     "type": "text",
+     "html": "Data: <i>g</i> = 9.81 m s<sup>–2</sup>, <i>m</i> = 2.5 kg and <i>r</i> = 0.015 m.",
+     "text": "Data: g = 9.81 m s–2, m = 2.5 kg and r = 0.015 m."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "K ="
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "mark_scheme": [
+  {
+   "label": "2",
+   "text": "Mark Expected Answer\nAdditional Guidance",
+   "codes": [],
+   "segments": [
+    {
+     "page": 3,
+     "bbox": [
+      36.0,
+      71.9,
+      559.0,
+      122.9
+     ]
+    }
+   ]
+  }
+ ],
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2014,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 5,
+ "variant": 3,
+ "paper_code": "9702/53",
+ "paper_type": "planning_analysis_evaluation",
+ "total_marks": 15,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student investigates how the final velocity <i>v</i> of a cylinder rolling down a board varies with the height <i>h</i> of the board as shown in Fig. 2.1.",
+   "text": "A student investigates how the final velocity v of a cylinder rolling down a board varies with the height h of the board as shown in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2014ON_53_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "For different values of <i>h</i>, the velocity <i>v</i> is determined using a light sensor connected to a data logger.",
+   "text": "For different values of h, the velocity v is determined using a light sensor connected to a data logger."
+  },
+  {
+   "type": "text",
+   "html": "It is suggested that<i> v</i> and <i>h </i>are related by the equation",
+   "text": "It is suggested that v and h are related by the equation"
+  },
+  {
+   "type": "text",
+   "html": "2<i>gh</i> =<i> v </i><sup>2</sup><i>Z</i>",
+   "text": "2gh = v 2Z"
+  },
+  {
+   "type": "text",
+   "html": "where <i>g</i> is the acceleration of free fall and <i>Z </i>is a constant.",
+   "text": "where g is the acceleration of free fall and Z is a constant."
+  }
+ ]
+}
