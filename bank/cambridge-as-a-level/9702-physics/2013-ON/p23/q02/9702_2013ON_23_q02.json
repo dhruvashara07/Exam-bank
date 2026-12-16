@@ -1,0 +1,234 @@
+{
+ "id": "9702_2013ON_23_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    58.6,
+    570.0,
+    156.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 5.4,
+    "height_pt": 97.9
+   }
+  }
+ ],
+ "text": "2\nThe time T for a satellite to orbit the Earth is given by\nKR3\nc\nm\nT\n=\nM\nwhere R is the distance of the satellite from the centre of the Earth,\nM is the mass of the Earth,\nand\nK is a constant.",
+ "marks": 6,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 5,
+   "bbox": [
+    162.0,
+    349.0,
+    406.5,
+    465.0
+   ],
+   "id": "9702_2013ON_23_q02b_fig2-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      162.6,
+      570.0,
+      316.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 1,
+      "answer_line": null,
+      "working_gap_pt": 118.5,
+      "height_pt": 153.9
+     }
+    }
+   ],
+   "text": "Determine the SI base units of K.\nSI base units of K  ................................................ [2]",
+   "marks": 2,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "2\ns kg\n2\n3\n2\n–3\n2\n3\n(allow s kg / m or\n)\n3\nm",
+     "codes": [
+      "C1",
+      "A1",
+      "[2]"
+     ],
+     "segments": [
+      {
+       "page": 2,
+       "bbox": [
+        36.0,
+        175.1,
+        559.0,
+        227.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Determine the SI base units of <i>K</i>.",
+     "text": "Determine the SI base units of K."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "SI base units of K"
+    },
+    {
+     "type": "answer",
+     "kind": "lines"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      320.6,
+      570.0,
+      676.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "K = …… ± …… SI units [4]",
+      "working_gap_pt": 169.6,
+      "height_pt": 355.4
+     }
+    }
+   ],
+   "text": "Data for a particular satellite are given in Fig. 2.1.\nquantity\nmeasurement\nuncertainty\n8.64 × 104 s\nT\n± 0.5%\n4.23 × 107 m\nR\n± 1%\n6.0 × 1024 kg\nM\n± 2%\nCalculate K and its actual uncertainty in SI units.\nK = ....................................... ± .................................... SI units [4]",
+   "marks": 4,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "2\n24\n7 3\n11\n11\n11\n(SI units) correct power of ten required for both",
+     "codes": [
+      "C1",
+      "C1",
+      "C1",
+      "[4]",
+      "A1"
+     ],
+     "segments": [
+      {
+       "page": 2,
+       "bbox": [
+        36.0,
+        244.0,
+        559.0,
+        318.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Data for a particular satellite are given in Fig. 2.1.",
+     "text": "Data for a particular satellite are given in Fig. 2.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2013ON_23_q02b_fig2-1",
+     "caption": "Fig. 2.1"
+    },
+    {
+     "type": "text",
+     "html": "Calculate <i>K</i> and its actual uncertainty in SI units.",
+     "text": "Calculate K and its actual uncertainty in SI units."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "K =",
+     "unit": "SI units"
+    },
+    {
+     "type": "marks",
+     "value": 4
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2013,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 2,
+ "variant": 3,
+ "paper_code": "9702/23",
+ "paper_type": "as_structured",
+ "total_marks": 6,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "The time <i>T</i> for a satellite to orbit the Earth is given by",
+   "text": "The time T for a satellite to orbit the Earth is given by"
+  },
+  {
+   "type": "text",
+   "html": "<i>T</i> = c\\(\\frac{KR^{3}}{M}\\)m",
+   "text": "T = c(KR^3)/Mm"
+  },
+  {
+   "type": "text",
+   "html": "where <i>R </i>is the distance of the satellite from the centre of the Earth,",
+   "text": "where R is the distance of the satellite from the centre of the Earth,"
+  },
+  {
+   "type": "text",
+   "html": "<i>M </i>is the mass of the Earth,",
+   "text": "M is the mass of the Earth,"
+  },
+  {
+   "type": "text",
+   "html": "and <i>K</i> is a constant.",
+   "text": "and K is a constant."
+  }
+ ]
+}

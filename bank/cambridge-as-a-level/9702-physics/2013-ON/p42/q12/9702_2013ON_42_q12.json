@@ -1,0 +1,260 @@
+{
+ "id": "9702_2013ON_42_q12",
+ "number": 12,
+ "segments": [],
+ "text": "",
+ "marks": 5,
+ "figures": [],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 22,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      145.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 84.2
+     }
+    }
+   ],
+   "text": "Suggest why attenuation of a signal in channels of communication is usually measured\non a logarithmic rather than a linear scale.\n..........................................................................................................................................\n......................................................................................................................................[1]",
+   "marks": 1,
+   "path": "12(a)",
+   "mark_scheme": [
+    {
+     "label": "12(a)",
+     "text": "",
+     "codes": [
+      "B1",
+      "[1]"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        36.0,
+        210.5,
+        559.0,
+        257.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Suggest why attenuation of a signal in channels of communication is usually measured",
+     "text": "Suggest why attenuation of a signal in channels of communication is usually measured"
+    },
+    {
+     "type": "text",
+     "html": "on a logarithmic rather than a linear scale.",
+     "text": "on a logarithmic rather than a linear scale."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 22,
+     "bbox": [
+      30.0,
+      152.3,
+      570.0,
+      184.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 32.2
+     }
+    }
+   ],
+   "text": "For a particular channel of communication having low attenuation, the input power is\n6.5 mW and the attenuation per unit length is 1.8 dB km–1.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 22,
+       "bbox": [
+        30.0,
+        191.3,
+        570.0,
+        236.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 45.2
+       }
+      }
+     ],
+     "text": "Suggest the name of this channel of communication.\n..............................................................................................................................[1]",
+     "marks": 1,
+     "path": "12(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "12(b)(i)",
+       "text": "",
+       "codes": [
+        "B1",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          36.0,
+          273.8,
+          559.0,
+          295.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Suggest the name of this channel of communication.",
+       "text": "Suggest the name of this channel of communication."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 22,
+       "bbox": [
+        30.0,
+        243.3,
+        570.0,
+        416.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "distance =  …… km [3]",
+        "working_gap_pt": 130.4,
+        "height_pt": 173.2
+       }
+      }
+     ],
+     "text": "Calculate the distance over which the power of the signal is reduced to\n1.5 × 10–15 W.\ndistance =  ........................................... km [3]",
+     "marks": 3,
+     "path": "12(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "12(b)(ii)",
+       "text": "2\n1\n–3\n–15\nattenuation/dB = 10 lg({6.5 × 10 }/{1.5 × 10\n})\nattenuation/dB = 126\nlength = 126 / 1.8\nlength = 70 km",
+       "codes": [
+        "C1",
+        "C1",
+        "A1",
+        "[3]"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          36.0,
+          299.1,
+          559.0,
+          371.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the distance over which the power of the signal is reduced to 1.5 × 10<sup>–15</sup> W.",
+       "text": "Calculate the distance over which the power of the signal is reduced to 1.5 × 10–15 W."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "distance =",
+       "unit": "km"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "12(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "For a particular channel of communication having low attenuation, the input power is 6.5 mW and the attenuation per unit length is 1.8 dB km<sup>–1</sup>.",
+     "text": "For a particular channel of communication having low attenuation, the input power is 6.5 mW and the attenuation per unit length is 1.8 dB km–1."
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2013,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "total_marks": 5,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

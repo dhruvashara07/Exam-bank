@@ -1,0 +1,812 @@
+{
+ "id": "9702_2013ON_51_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    58.6,
+    570.0,
+    671.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 178.4,
+    "height_pt": 612.4
+   }
+  },
+  {
+   "page": 6,
+   "bbox": [
+    30.0,
+    61.0,
+    570.0,
+    132.5
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 6.8,
+    "height_pt": 71.5
+   }
+  }
+ ],
+ "text": "2\nA student is investigating resonance of the air column in a tube using the apparatus shown in\nFig. 2.1.\ntuning fork\nd\ntube\nwater\nFor different tuning forks, the water level is adjusted until resonance occurs. For each tuning\nfork, the frequency f and distance d are recorded.\nIt is suggested that f and d are related by the equation\nv\n4\n(\nd\nk\n)\n+\n=\nf\nwhere v is the speed of sound in air and k is a constant.",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 5,
+   "bbox": [
+    163.0,
+    102.5,
+    402.0,
+    630.0
+   ],
+   "id": "9702_2013ON_51_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 2.2",
+   "page": 6,
+   "bbox": [
+    137.5,
+    326.0,
+    453.5,
+    506.0
+   ],
+   "id": "9702_2013ON_51_q02b_fig2-2",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2013ON_51_q02ciii_grid1",
+   "caption": null,
+   "page": 7,
+   "bbox": [
+    49.0,
+    75.3,
+    513.9,
+    755.1
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      137.6,
+      570.0,
+      293.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "gradient =  ……",
+      "working_gap_pt": 65.3,
+      "height_pt": 155.9
+     }
+    }
+   ],
+   "text": "on the x-axis. Determine expressions for\n(a) A graph is plotted of d on the y-axis against f\nthe gradient and y-intercept in terms of k and v.\ngradient =  .....................................................\ny-intercept =  .....................................................\n[1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "A1\nGradient = v/4\ny-intercept must be negative.\ny-intercept = –k",
+     "codes": [],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        127.8,
+        559.0,
+        161.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A graph is plotted of <i>d </i>on the <i>y</i>-axis against \\(\\frac{1}{f}\\) on the<i> x</i>-axis. Determine expressions for the gradient and <i>y</i>-intercept in terms of <i>k</i> and <i>v</i>.",
+     "text": "A graph is plotted of d on the y-axis against 1/f on the x-axis. Determine expressions for the gradient and y-intercept in terms of k and v."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "gradient ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "y-intercept ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      297.6,
+      570.0,
+      542.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 19.2,
+      "height_pt": 244.4
+     }
+    }
+   ],
+   "text": "Values of f and d are given in Fig. 2.2.\nf / Hz\nd / cm\n320\n24.5 ± 0.5\n340\n23.0 ± 0.5\n378\n20.5 ± 0.5\n428\n18.0 ± 0.5\n480\n16.0 ± 0.5\n512\n15.0 ± 0.5\n1 /10–3 s in Fig. 2.2.\nCalculate and record values of f\n[2]",
+   "marks": 2,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "–3\nT1\n1/f / 10\ns\nColumn heading. Allow equivalent unit.\n–1\n–3\n–1\n–3\ne.g. f / 10\nHz\nor 1/f (10\ns)\nT2\nA mixture of 3 s.f. and 4 s.f. is allowed.\n3.13 or 3.125\n2.94 or 2.941\n2.65 or 2.646\n2.34 or 2.336\n2.08 or 2.083\n1.95 or 1.953",
+     "codes": [],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        164.8,
+        559.0,
+        357.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Values of <i>f</i> and <i>d</i> are given in Fig. 2.2.",
+     "text": "Values of f and d are given in Fig. 2.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2013ON_51_q02b_fig2-2",
+     "caption": "Fig. 2.2"
+    },
+    {
+     "type": "text",
+     "html": "Calculate and record values of \\(\\frac{1}{f}\\) / 10<sup>–3</sup> s in Fig. 2.2.",
+     "text": "Calculate and record values of 1/f / 10–3 s in Fig. 2.2."
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        545.7,
+        570.0,
+        571.7
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": -2.2,
+        "height_pt": 26.0
+       }
+      }
+     ],
+     "text": "/ 10–3 s. Include error bars for d.\n(c) (i) Plot a graph of d / cm against f\n[2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "G1\nSix points plotted correctly\nMust be less than half a small square. Ecf allowed\nfrom table. Penalise “blobs”.\nU1\nAll error bars in d plotted\nMust be within half a small square. Each error\ncorrectly\nbars should be five small squares",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          367.3,
+          559.0,
+          437.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of <i>d</i> / cm against \\(\\frac{1}{f}\\) / 10<sup>–3</sup> s. Include error bars for <i>d</i>.",
+       "text": "Plot a graph of d / cm against 1/f / 10–3 s. Include error bars for d."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        571.7,
+        570.0,
+        607.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 35.3
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph.\nBoth lines should be clearly labelled.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "G2\nLine of best fit\nIf points are plotted correctly then lower end of\nline should pass between (2.06, 16) and\n(2.10, 16) and upper end of line should pass\nbetween (3.12, 24.5) and (3.16, 24.5).\nG3\nWorst acceptable straight\nLine should be clearly labelled or dashed. Should\nline.\npass from top of top error bar to bottom of bottom\nSteepest or shallowest\nerror bar or bottom of top error bar to top of\npossible line that passes\nbottom error bar. Mark scored only if error bars\nthrough all the error bars.\nare plotted.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          441.5,
+          559.0,
+          575.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled.",
+       "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        610.7,
+        570.0,
+        793.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient =  …… [2]",
+        "working_gap_pt": 147.9,
+        "height_pt": 182.8
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        75.5,
+        570.0,
+        754.5
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 44.0,
+        "height_pt": 679.0
+       }
+      }
+     ],
+     "text": "Determine the gradient of the line of best fit. Include the uncertainty in your answer.\ngradient =  ................................................ [2]\n25\nd/cm\n24\n23\n22\n21\n20\n19\n18\n17\n16\n15\n14\n1.9\n2.1\n2.3\n2.5\n2.7\n2.9\n3.1\n3.3\n1\n/10–3s\nf",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iii)",
+       "text": "C1\nGradient of best fit line\nThe triangle used should be at least half the\nlength of the drawn line. Check the read offs.\nWork to half a small square. Do not penalise\nPOT.\nU2\nUncertainty in gradient\nMethod of determining absolute uncertainty\nDifference in worst gradient and gradient.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          578.9,
+          559.0,
+          674.7
+         ]
+        }
+       ]
+      },
+      {
+       "label": "2(c)(iii)",
+       "text": "",
+       "codes": [],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          316.6,
+          559.0,
+          386.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the line of best fit. Include the uncertainty in your answer.",
+       "text": "Determine the gradient of the line of best fit. Include the uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "figure",
+       "id": "9702_2013ON_51_q02ciii_grid1",
+       "caption": null
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 44.0
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        58.6,
+        570.0,
+        191.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "y-intercept =  …… [2]",
+        "working_gap_pt": 85.3,
+        "height_pt": 132.9
+       }
+      }
+     ],
+     "text": "Determine the y-intercept of the line of best fit. Include the uncertainty in your\nanswer.\ny-intercept =  ................................................. [2]",
+     "marks": 2,
+     "path": "2(c)(iv)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iv)",
+       "text": "C2\ny-intercept – must be\nCheck substitution in y = mx + c.\nnegative\nAllow ecf from (c)(iii). FOX does not score.\nShould be about –1 (–0.35 to –1.33).\nU3\nUncertainty in y-intercept\nCheck substitution in y = mx + c.\nDifference in worst y-intercept and y-intercept.\nAllow ecf from (c)(iv) but FOX does not score.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          678.4,
+          559.0,
+          774.2
+         ]
+        }
+       ]
+      },
+      {
+       "label": "2(c)(iv)",
+       "text": "",
+       "codes": [],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          391.4,
+          559.0,
+          461.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the<i> y</i>-intercept of the line of best fit. Include the uncertainty in your answer.",
+       "text": "Determine the y-intercept of the line of best fit. Include the uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "y-intercept ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "2(c)"
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      195.6,
+      570.0,
+      376.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "k =  ……",
+      "working_gap_pt": 93.8,
+      "height_pt": 180.9
+     }
+    }
+   ],
+   "text": "Using your answers to (c)(iii) and (c)(iv), determine values for k and v. Include\nappropriate units in your answers. Include the absolute uncertainties in k and v.\nk =  ......................................................\nv =  ......................................................\n[2]",
+   "marks": 2,
+   "path": "2(d)",
+   "mark_scheme": [
+    {
+     "label": "2(d)",
+     "text": "C3\nk = – y-intercept cm or m\nMethod required with appropriate unit.\n–1\nv = 4 × gradient cm s\nor\nDo not penalise POT. Allow ecf from (c)(iii) and\n–1\n(iv).\nm s\nU4\nDetermines absolute\nUncertainty k = uncertainty in y-intercept.\nuncertainties in k and v\nUncertainty in v = 4 × uncertainty in gradient.",
+     "codes": [],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        78.0,
+        559.0,
+        162.7
+       ]
+      }
+     ]
+    },
+    {
+     "label": "2(d)",
+     "text": "",
+     "codes": [],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        466.1,
+        559.0,
+        537.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Using your answers to <b>(c)(iii)</b> and <b>(c)(iv)</b>, determine values for <i>k</i> and <i>v</i>. Include appropriate units in your answers. Include the absolute uncertainties in <i>k</i> and <i>v</i>.",
+     "text": "Using your answers to (c)(iii) and (c)(iv), determine values for k and v. Include appropriate units in your answers. Include the absolute uncertainties in k and v."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "k ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "v ="
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "e",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        380.2,
+        570.0,
+        519.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "f =  ……Hz [1]",
+        "working_gap_pt": 91.0,
+        "height_pt": 138.8
+       }
+      }
+     ],
+     "text": "The experiment is repeated with a tuning fork of unknown frequency. The distance\nd is measured as 31.0 ± 0.5 cm. Determine the frequency of the tuning fork.\nf =  .............................................Hz [1]",
+     "marks": 1,
+     "path": "2(e)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(e)(i)",
+       "text": "C4\nBetween 250 and 260 given\nMust be in range. Check method.\nto 2 or 3 s.f.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          166.5,
+          559.0,
+          199.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The experiment is repeated with a tuning fork of unknown frequency. The distance",
+       "text": "The experiment is repeated with a tuning fork of unknown frequency. The distance"
+      },
+      {
+       "type": "text",
+       "html": "<i>d </i>is measured as 31.0 ± 0.5 cm. Determine the frequency of the tuning fork.",
+       "text": "d is measured as 31.0 ± 0.5 cm. Determine the frequency of the tuning fork."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "f =",
+       "unit": "Hz"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        522.9,
+        570.0,
+        699.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "percentage uncertainty=  ……% [1]",
+        "working_gap_pt": 142.0,
+        "height_pt": 176.6
+       }
+      }
+     ],
+     "text": "Determine the percentage uncertainty in your value of f.\npercentage uncertainty=  ..............................................% [1]",
+     "marks": 1,
+     "path": "2(e)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(e)(ii)",
+       "text": "U5\nPercentage uncertainty in f\nAbsolute uncertainties in d and k must be added.\n∆(d + k) = ∆d + ∆k\n% uncertainty in v + % uncertainty in (d + k).",
+       "codes": [],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          203.6,
+          559.0,
+          313.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the percentage uncertainty in your value of <i>f</i>.",
+       "text": "Determine the percentage uncertainty in your value of f."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "percentage uncertainty =",
+       "unit": "%"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "2(e)",
+   "mark_scheme": [
+    {
+     "label": "2(e)",
+     "text": "max v\nmax gradient\n=\n4(min d +min k)\n(min d +min k)\nmin v\nmin gradient\n=\n4(max d +max k)\n4(max d +max k)",
+     "codes": [],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        541.7,
+        559.0,
+        687.2
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "mark_scheme": [
+  {
+   "label": "2",
+   "text": "Mark\nExpected Answer\nAdditional Guidance",
+   "codes": [],
+   "segments": [
+    {
+     "page": 3,
+     "bbox": [
+      36.0,
+      71.9,
+      559.0,
+      124.1
+     ]
+    }
+   ]
+  }
+ ],
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2013,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 5,
+ "variant": 1,
+ "paper_code": "9702/51",
+ "paper_type": "planning_analysis_evaluation",
+ "total_marks": 15,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student is investigating resonance of the air column in a tube using the apparatus shown in Fig. 2.1.",
+   "text": "A student is investigating resonance of the air column in a tube using the apparatus shown in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2013ON_51_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "For different tuning forks, the water level is adjusted until resonance occurs. For each tuning fork, the frequency <i>f</i> and distance <i>d</i> are recorded.",
+   "text": "For different tuning forks, the water level is adjusted until resonance occurs. For each tuning fork, the frequency f and distance d are recorded."
+  },
+  {
+   "type": "text",
+   "html": "It is suggested that <i>f</i> and <i>d</i> are related by the equation",
+   "text": "It is suggested that f and d are related by the equation"
+  },
+  {
+   "type": "text",
+   "html": "(<i>d</i> + <i>k</i>) = \\(\\frac{v}{f}\\)",
+   "text": "(d + k) = v/f"
+  },
+  {
+   "type": "text",
+   "html": "where <i>v</i> is the speed of sound in air and <i>k</i> is a constant.",
+   "text": "where v is the speed of sound in air and k is a constant."
+  }
+ ]
+}
