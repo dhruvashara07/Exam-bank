@@ -1,0 +1,767 @@
+{
+ "id": "9702_2014MJ_51_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    58.6,
+    570.0,
+    452.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 49.5,
+    "height_pt": 393.4
+   }
+  }
+ ],
+ "text": "2\nA student is investigating a circuit containing an operational amplifier (op-amp).\nThe circuit is set up as shown in Fig. 2.1.\nR\n+15V\nP\n–\nQ\n+\nE\n–15V\nV\nThe op-amp is connected to a +15 V and –15 V power supply.\nAn experiment is carried out to investigate how the reading V on the voltmeter varies with the\nresistance Q of resistor Q.\nIt is suggested that V and Q are related by the equation\nJ\nN\n1\n1\nKK\nOO\nV = –ER\n+\nP\nQ\nL\nP\nwhere E is the e.m.f. of the cell, P is the resistance of resistor P and R is the resistance of\nresistor R.",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 5,
+   "bbox": [
+    127.0,
+    113.5,
+    444.0,
+    296.0
+   ],
+   "id": "9702_2014MJ_51_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 2.2",
+   "page": 6,
+   "bbox": [
+    84.5,
+    113.0,
+    483.5,
+    338.5
+   ],
+   "id": "9702_2014MJ_51_q02b_fig2-2",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2014MJ_51_q02ciii_grid1",
+   "caption": null,
+   "page": 7,
+   "bbox": [
+    52.5,
+    91.2,
+    512.2,
+    685.8
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 5,
+     "bbox": [
+      30.0,
+      457.3,
+      570.0,
+      719.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "gradient =  ……",
+      "working_gap_pt": 161.9,
+      "height_pt": 262.2
+     }
+    }
+   ],
+   "text": "V on the y-axis against Q\n1 on the x-axis.\n(a) A graph is plotted of E\nDetermine expressions for the gradient and the y-intercept in terms of P and R.\ngradient =  ......................................................\ny-intercept =  ......................................................\n[1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "A1\ngradient = –R\nMust be negative.\ny-intercept = –R/P",
+     "codes": [],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        126.6,
+        559.0,
+        160.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A graph is plotted of \\(\\frac{V}{E}\\) on the <i>y</i>-axis against \\(\\frac{1}{Q}\\) on the <i>x</i>-axis.",
+     "text": "A graph is plotted of V/E on the y-axis against 1/Q on the x-axis."
+    },
+    {
+     "type": "text",
+     "html": "Determine expressions for the gradient and the <i>y</i>-intercept in terms of <i>P</i> and <i>R</i>.",
+     "text": "Determine expressions for the gradient and the y-intercept in terms of P and R."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "gradient ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "y-intercept ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      58.6,
+      570.0,
+      396.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 19.0,
+      "height_pt": 337.9
+     }
+    }
+   ],
+   "text": "The e.m.f. E of the cell has a value of 1.6 ± 0.1 V.\nValues of V and Q are given in Fig. 2.2.\n1 / 10–3Ω–1\nV\nQ / 103Ω\nV / V\nQ\nE\n0.15\n–8.2 ± 0.1\n0.22\n–6.0 ± 0.1\n0.33\n–4.4 ± 0.1\n0.50\n–3.3 ± 0.1\n0.66\n–2.8 ± 0.1\n0.90\n–2.4 ± 0.1\n1 / 10–3Ω–1 and E\nV in Fig. 2.2.\nCalculate and record values of Q\nV .\nInclude the absolute uncertainties in E\n[3]",
+   "marks": 3,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "T1\nAllow a mixture of significant figures.\n6.7 or 6.67\n–5.1 or –5.13\nT2\nT1 and T2 must be table values.\nIgnore “–” omissions.\n4.5 or 4.55\n–3.8 or –3.75\n3.0 or 3.03\n–2.8 or –2.75\n2.0 or 2.00\n–2.1 or –2.06\n1.5 or 1.52\n–1.8 or –1.75\n1.1 or 1.11\n–1.5 or –1.50\nU1\nAllow more than one significant figure.\nFrom ± 0.3 or ± 0.4 to ± 0.1 or ± 0.2",
+     "codes": [],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        163.7,
+        559.0,
+        316.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The e.m.f. <i>E</i> of the cell has a value of 1.6 ± 0.1 V.",
+     "text": "The e.m.f. E of the cell has a value of 1.6 ± 0.1 V."
+    },
+    {
+     "type": "text",
+     "html": "Values of <i>V</i> and <i>Q</i> are given in Fig. 2.2.",
+     "text": "Values of V and Q are given in Fig. 2.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2014MJ_51_q02b_fig2-2",
+     "caption": "Fig. 2.2"
+    },
+    {
+     "type": "text",
+     "html": "Calculate and record values of \\(\\frac{1}{Q}\\) / 10<sup>–3</sup> Ω<sup>–1</sup> and \\(\\frac{V}{E}\\) in Fig. 2.2.",
+     "text": "Calculate and record values of 1/Q / 10–3 Ω–1 and V/E in Fig. 2.2."
+    },
+    {
+     "type": "text",
+     "html": ".",
+     "text": "."
+    },
+    {
+     "type": "text",
+     "html": "Include the absolute uncertainties in \\(\\frac{V}{E}\\)",
+     "text": "Include the absolute uncertainties in V/E"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        396.6,
+        570.0,
+        419.1
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": -1.6,
+        "height_pt": 22.5
+       }
+      }
+     ],
+     "text": "V against Q\n1 / 10–3Ω–1. Include error bars for E\nV .\n(c) (i) Plot a graph of E\n[2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "G1\nSix points plotted correctly\nMust be within half a small square.\nPenalise “blobs”.\nEcf allowed from table.\nU2\nError bars in V / E plotted correctly\nAll error bars to be plotted. Must be\naccurate to less than half a small\nsquare.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          320.7,
+          559.0,
+          416.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": ".",
+       "text": "."
+      },
+      {
+       "type": "text",
+       "html": "Plot a graph of \\(\\frac{V}{E}\\) against \\(\\frac{1}{Q}\\) / 10<sup>–3</sup> Ω<sup>–1</sup>. Include error bars for \\(\\frac{V}{E}\\)",
+       "text": "Plot a graph of V/E against 1/Q / 10–3 Ω–1. Include error bars for V/E"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        419.1,
+        570.0,
+        451.6
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 2.5,
+        "height_pt": 32.5
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph.\nBoth lines should be clearly labelled.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "G2\nLine of best fit\nIf points are plotted correctly then\nlower end of line should pass between\n(6.4,–5.0) and (6.6,–5.0) and upper\nend of line should pass between\n(1.0,–1.5) and (1.2,–1.5).\nG3\nWorst acceptable straight line.\nLine should be clearly labelled or\nSteepest or shallowest possible line\ndashed. Should pass from top of top\nthat passes through all the error bars.\nerror bar to bottom of bottom error bar\nor bottom of top error bar to top of\nbottom error bar. Mark scored only if all\nerror bars are plotted.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          420.2,
+          559.0,
+          579.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled.",
+       "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        451.6,
+        570.0,
+        733.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient =  ……[2]",
+        "working_gap_pt": 246.9,
+        "height_pt": 281.9
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        65.0,
+        570.0,
+        687.0
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 44.2,
+        "height_pt": 622.0
+       }
+      }
+     ],
+     "text": "Determine the gradient of the line of best fit. Include the uncertainty in your answer.\ngradient =  ..................................................[2]\n1\n/10–3Ω–1\nQ\n0\n1\n2\n3\n4\n5\n6\n7\n–1.0\n–1.5\nV\nE\n–2.0\n–2.5\n–3.0\n–3.5\n–4.0\n–4.5\n–5.0\n–5.5\n–6.0",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iii)",
+       "text": "C1\nGradient of best fit line\nMust be negative. The triangle used\nshould be at least half the length of the\ndrawn line. Check the read offs. Work\nto half a small square. Do not penalise\nPOT. (Should be about –650.)\nU3\nUncertainty in gradient\nMethod of determining absolute\nuncertainty.\nDifference in worst gradient and\ngradient.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          582.9,
+          559.0,
+          716.7
+         ]
+        }
+       ]
+      },
+      {
+       "label": "2(c)(iii)",
+       "text": "Uncertainty = gradient of line of best fit – gradient of worst acceptable line\nUncertainty = ½ (steepest worst line gradient – shallowest worst line\ngradient)",
+       "codes": [],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          372.5,
+          559.0,
+          456.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the line of best fit. Include the uncertainty in your answer.",
+       "text": "Determine the gradient of the line of best fit. Include the uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "text",
+       "html": "\\(\\frac{1}{Q}\\) / 10<sup>–3</sup> Ω<sup>–1</sup>",
+       "text": "1/Q / 10–3 Ω–1"
+      },
+      {
+       "type": "figure",
+       "id": "9702_2014MJ_51_q02ciii_grid1",
+       "caption": null
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 44.2
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        58.6,
+        570.0,
+        220.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "y-intercept =  ……[2]",
+        "working_gap_pt": 113.7,
+        "height_pt": 161.4
+       }
+      }
+     ],
+     "text": "Determine the y-intercept of the line of best fit. Include the uncertainty in your\nanswer.\ny-intercept =  ..................................................[2]",
+     "marks": 2,
+     "path": "2(c)(iv)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iv)",
+       "text": "C2\nNegative y-intercept\nMust be negative.\nCheck substitution into y = mx + c\nAllow ecf from (c)(iii). (Should be\nabout –0.8.)\nFOX does not score.\nU4\nUncertainty in y-intercept\nUses worst gradient and point on WAL.\nCheck method.\nFOX does not score.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          78.0,
+          559.0,
+          199.1
+         ]
+        }
+       ]
+      },
+      {
+       "label": "2(c)(iv)",
+       "text": "Uncertainty = y-intercept of line of best fit – y-intercept of worst acceptable\nline\nUncertainty = ½ (steepest worst line y-intercept – shallowest worst line y-intercept)",
+       "codes": [],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          461.1,
+          559.0,
+          545.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the <i>y</i>-intercept of the line of best fit. Include the uncertainty in your answer.",
+       "text": "Determine the y-intercept of the line of best fit. Include the uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "y-intercept ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "2(c)"
+  },
+  {
+   "label": "d",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        224.0,
+        570.0,
+        495.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 2,
+        "answer_line": "P =  ……",
+        "working_gap_pt": 184.5,
+        "height_pt": 271.5
+       }
+      }
+     ],
+     "text": "Using your answers to (c)(iii) and (c)(iv), determine the values of P and R. Include\nappropriate units.\nP =  ......................................................\nR =  ......................................................\n[2]",
+     "marks": 2,
+     "path": "2(d)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(d)(i)",
+       "text": "C3\nP = R / y-intercept\nInclude unit [Ω] for P and R.\n= –gradient / y-intercept\nDo not penalise POT.\nC4\nR = gradient in the range 620 to 680\nand given to 2 or 3 s.f.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          202.8,
+          559.0,
+          274.1
+         ]
+        }
+       ]
+      },
+      {
+       "label": "2(d)(i)",
+       "text": "Percentage uncertainty in gradient + percentage uncertainty in y-intercept\nmax R\nmax gradient\n=\nmax P =\nmin y−intercept\nmin y−intercept\nmin R\nmin gradient\nmin f =\n=\nmax y−intercept\nmax y−intercept",
+       "codes": [],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          562.2,
+          559.0,
+          693.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Using your answers to <b>(c)(iii)</b> and <b>(c)(iv)</b>, determine the values of <i>P</i> and <i>R</i>. Include",
+       "text": "Using your answers to (c)(iii) and (c)(iv), determine the values of P and R. Include"
+      },
+      {
+       "type": "text",
+       "html": "appropriate units.",
+       "text": "appropriate units."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "P ="
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "R ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        499.2,
+        570.0,
+        676.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "percentage uncertainty =  ……% [1]",
+        "working_gap_pt": 142.0,
+        "height_pt": 176.8
+       }
+      }
+     ],
+     "text": "Determine the percentage uncertainty in P.\npercentage uncertainty =  ..............................................% [1]",
+     "marks": 1,
+     "path": "2(d)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(d)(ii)",
+       "text": "U5\nPercentage uncertainty in P\nPercentage uncertainty in gradient +\npercentage uncertainty in y-intercept",
+       "codes": [],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          277.8,
+          559.0,
+          368.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the percentage uncertainty in <i>P</i>.",
+       "text": "Determine the percentage uncertainty in P."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "percentage uncertainty =",
+       "unit": "%"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "2(d)"
+  }
+ ],
+ "type": "structured",
+ "mark_scheme": [
+  {
+   "label": "2",
+   "text": "Mark\nExpected Answer\nAdditional Guidance",
+   "codes": [],
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      36.0,
+      71.9,
+      559.0,
+      122.9
+     ]
+    }
+   ]
+  }
+ ],
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2014,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 5,
+ "variant": 1,
+ "paper_code": "9702/51",
+ "paper_type": "planning_analysis_evaluation",
+ "total_marks": 15,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student is investigating a circuit containing an operational amplifier (op-amp).",
+   "text": "A student is investigating a circuit containing an operational amplifier (op-amp)."
+  },
+  {
+   "type": "text",
+   "html": "The circuit is set up as shown in Fig. 2.1.",
+   "text": "The circuit is set up as shown in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2014MJ_51_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "The op-amp is connected to a +15 V and –15 V power supply.",
+   "text": "The op-amp is connected to a +15 V and –15 V power supply."
+  },
+  {
+   "type": "text",
+   "html": "An experiment is carried out to investigate how the reading <i>V</i> on the voltmeter varies with the resistance <i>Q</i> of resistor Q.",
+   "text": "An experiment is carried out to investigate how the reading V on the voltmeter varies with the resistance Q of resistor Q."
+  },
+  {
+   "type": "text",
+   "html": "It is suggested that <i>V</i> and <i>Q</i> are related by the equation",
+   "text": "It is suggested that V and Q are related by the equation"
+  },
+  {
+   "type": "text",
+   "html": "J N",
+   "text": "J N"
+  },
+  {
+   "type": "text",
+   "html": "<i>V</i> = –<i>ER</i> KK\\(\\frac{1}{P}\\) + \\(\\frac{1}{Q}\\)OO",
+   "text": "V = –ER KK1/P + 1/QOO"
+  },
+  {
+   "type": "text",
+   "html": "L P",
+   "text": "L P"
+  },
+  {
+   "type": "text",
+   "html": "where <i>E</i> is the e.m.f. of the cell, <i>P</i> is the resistance of resistor P and <i>R</i> is the resistance of resistor R.",
+   "text": "where E is the e.m.f. of the cell, P is the resistance of resistor P and R is the resistance of resistor R."
+  }
+ ]
+}

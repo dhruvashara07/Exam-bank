@@ -1,0 +1,386 @@
+{
+ "id": "9702_2014MJ_42_q11",
+ "number": 11,
+ "segments": [],
+ "text": "",
+ "marks": 12,
+ "figures": [
+  {
+   "caption": "Fig. 11.1",
+   "page": 20,
+   "bbox": [
+    216.5,
+    404.0,
+    379.0,
+    511.5
+   ],
+   "id": "9702_2014MJ_42_q11b_fig11-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 11.2",
+   "page": 20,
+   "bbox": [
+    155.0,
+    555.5,
+    440.0,
+    735.0
+   ],
+   "id": "9702_2014MJ_42_q11b_fig11-2",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 20,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      353.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 10,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 292.2
+     }
+    }
+   ],
+   "text": "Distinguish between an X-ray image of a body structure and a CT scan.\nX-ray image:  ..............................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\nCT scan:  ...................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n[5]",
+   "marks": 5,
+   "path": "11(a)",
+   "mark_scheme": [
+    {
+     "label": "11(a)",
+     "text": "regardless of depth of object / depth not indicated\nimage is three-dimensional\nimage can be rotated / viewed at different angles",
+     "codes": [
+      "B1",
+      "B1",
+      "B1",
+      "B1",
+      "B1",
+      "[5]"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        36.0,
+        430.1,
+        559.0,
+        514.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Distinguish between an X-ray image of a body structure and a CT scan.",
+     "text": "Distinguish between an X-ray image of a body structure and a CT scan."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "X-ray image:"
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "CT scan:"
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 8
+    },
+    {
+     "type": "marks",
+     "value": 5
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 20,
+     "bbox": [
+      30.0,
+      360.3,
+      570.0,
+      765.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 65.0,
+      "height_pt": 404.7
+     }
+    }
+   ],
+   "text": "Data for the linear absorption (attenuation) coefficient μ of X-ray radiation of energy 80 keV\nare given in Fig. 11.1.\nμ  / mm−1\nmetal\naluminium\n0.46\ncopper\n0.69\nA parallel X-ray beam is incident on a copper filter, as shown in Fig. 11.2.\ncopper\nfilter\nincident beam\nemergent\nintensity I0\nbeam\nThe intensity of the incident beam is I0.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 21,
+       "bbox": [
+        30.0,
+        61.3,
+        570.0,
+        248.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "thickness  =   …… mm  [2]",
+        "working_gap_pt": 141.3,
+        "height_pt": 187.2
+       }
+      }
+     ],
+     "text": "Calculate the thickness of copper required to reduce the intensity of the emergent beam\nto 0.25 I0.\nthickness  =   ................................................. mm  [2]",
+     "marks": 2,
+     "path": "11(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "11(b)(i)",
+       "text": "–µx\nI R I e\n0\n–0.69x\n0.25 R e\nx R2.0 mm (allow 1 s.f.)",
+       "codes": [
+        "C1",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          532.0,
+          559.0,
+          579.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the thickness of copper required to reduce the intensity of the emergent beam to 0.25<i> I</i><sub>0</sub>.",
+       "text": "Calculate the thickness of copper required to reduce the intensity of the emergent beam to 0.25 I0."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "thickness =",
+       "unit": "mm"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 21,
+       "bbox": [
+        30.0,
+        255.0,
+        570.0,
+        481.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "fraction  =   …… [2]",
+        "working_gap_pt": 144.6,
+        "height_pt": 226.0
+       }
+      }
+     ],
+     "text": "An aluminium filter of thickness 2.4 mm is now placed in the X-ray beam, together with\nthe copper filter in (i).\nCalculate the fraction of the incident intensity that emerges after passing through the two\nfilters.\nfraction  =   ......................................................... [2]",
+     "marks": 2,
+     "path": "11(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "11(b)(ii)",
+       "text": "–0.46 × 2.4\n0\nR 0.33\nfraction R 0.33 × 0.25\n=\nR 0.083",
+       "codes": [
+        "C1",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          584.5,
+          559.0,
+          645.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "An aluminium filter of thickness 2.4 mm is now placed in the X-ray beam, together with the copper filter in <b>(i)</b>.",
+       "text": "An aluminium filter of thickness 2.4 mm is now placed in the X-ray beam, together with the copper filter in (i)."
+      },
+      {
+       "type": "text",
+       "html": "Calculate the fraction of the incident intensity that emerges after passing through the two filters.",
+       "text": "Calculate the fraction of the incident intensity that emerges after passing through the two filters."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "fraction ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 21,
+       "bbox": [
+        30.0,
+        487.8,
+        570.0,
+        662.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gain  =   …… dB  [3]",
+        "working_gap_pt": 144.6,
+        "height_pt": 174.2
+       }
+      }
+     ],
+     "text": "Express your answer in (ii) as a gain in decibels (dB).\ngain  =   ................................................... dB  [3]",
+     "marks": 3,
+     "path": "11(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "11(b)(iii)",
+       "text": "0\nR 10 lg(0.083)\n=\nR (–) 10.8 dB (allow 2 s.f.)\nwith negative sign",
+       "codes": [
+        "C1",
+        "A1",
+        "B1",
+        "[3]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          650.4,
+          559.0,
+          710.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Express your answer in <b>(ii) </b>as a gain in decibels (dB).",
+       "text": "Express your answer in (ii) as a gain in decibels (dB)."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gain =",
+       "unit": "dB"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "11(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Data for the linear absorption (attenuation) coefficient μ of X-ray radiation of energy 80 keV are given in Fig. 11.1.",
+     "text": "Data for the linear absorption (attenuation) coefficient μ of X-ray radiation of energy 80 keV are given in Fig. 11.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2014MJ_42_q11b_fig11-1",
+     "caption": "Fig. 11.1"
+    },
+    {
+     "type": "text",
+     "html": "A parallel X-ray beam is incident on a copper filter, as shown in Fig. 11.2.",
+     "text": "A parallel X-ray beam is incident on a copper filter, as shown in Fig. 11.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2014MJ_42_q11b_fig11-2",
+     "caption": "Fig. 11.2"
+    },
+    {
+     "type": "text",
+     "html": "The intensity of the incident beam is <i>I</i><sub>0</sub>.",
+     "text": "The intensity of the incident beam is I0."
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2014,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "total_marks": 12,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

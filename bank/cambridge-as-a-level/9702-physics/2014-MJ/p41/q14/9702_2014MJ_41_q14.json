@@ -1,0 +1,327 @@
+{
+ "id": "9702_2014MJ_41_q14",
+ "number": 14,
+ "segments": [],
+ "text": "",
+ "marks": 6,
+ "figures": [],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 27,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      132.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 71.2
+     }
+    }
+   ],
+   "text": "State what is meant by the attenuation of a signal.\n...................................................................................................................................................\n.............................................................................................................................................. [1]",
+   "marks": 1,
+   "path": "14(a)",
+   "mark_scheme": [
+    {
+     "label": "14(a)",
+     "text": "(allow intensity/amplitude)",
+     "codes": [
+      "B1",
+      "[1]"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        36.0,
+        514.1,
+        559.0,
+        535.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "State what is meant by the <i>attenuation</i> of a signal.",
+     "text": "State what is meant by the attenuation of a signal."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 27,
+     "bbox": [
+      30.0,
+      139.3,
+      570.0,
+      197.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 58.2
+     }
+    }
+   ],
+   "text": "A transmission cable has a length of 30 km. The attenuation per unit length of the cable is\n2.4 dB km−1.\nCalculate, for a signal being transmitted along the cable,",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 27,
+       "bbox": [
+        30.0,
+        204.3,
+        570.0,
+        378.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "attenuation  =   …… dB  [1]",
+        "working_gap_pt": 144.6,
+        "height_pt": 174.2
+       }
+      }
+     ],
+     "text": "the total attenuation, in dB,\nattenuation  =   ................................................... dB  [1]",
+     "marks": 1,
+     "path": "14(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "14(b)(i)",
+       "text": "= 72 dB",
+       "codes": [
+        "A1",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          36.0,
+          552.8,
+          559.0,
+          586.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the total attenuation, in dB,",
+       "text": "the total attenuation, in dB,"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "attenuation =",
+       "unit": "dB"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 27,
+       "bbox": [
+        30.0,
+        385.0,
+        570.0,
+        600.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "ratio  =   …… [3]",
+        "working_gap_pt": 148.5,
+        "height_pt": 215.0
+       }
+      }
+     ],
+     "text": "the ratio\ninput power of signal\noutput power of signal .\nratio  =   ......................................................... [3]",
+     "marks": 3,
+     "path": "14(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "14(b)(ii)",
+       "text": "2\n1\n72 = 10 lg(P /P\n)\nor\n–72 = 10 lg(P\n/P )\nIN\nOUT\nOUT\nIN\n7\nratio = 1.6 × 10",
+       "codes": [
+        "C1",
+        "C1",
+        "A1",
+        "[3]"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          36.0,
+          590.8,
+          559.0,
+          638.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the ratio",
+       "text": "the ratio"
+      },
+      {
+       "type": "text",
+       "html": "\\(\\frac{\\text{input power of signal}}{\\text{output power of signal}}\\) .",
+       "text": "(input power of signal)/(output power of signal) ."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "ratio ="
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "14(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A transmission cable has a length of 30 km. The attenuation per unit length of the cable is 2.4 dB km<sup>−1</sup>.",
+     "text": "A transmission cable has a length of 30 km. The attenuation per unit length of the cable is 2.4 dB km−1."
+    },
+    {
+     "type": "text",
+     "html": "Calculate, for a signal being transmitted along the cable,",
+     "text": "Calculate, for a signal being transmitted along the cable,"
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 27,
+     "bbox": [
+      30.0,
+      606.5,
+      570.0,
+      691.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 84.5
+     }
+    }
+   ],
+   "text": "By reference to your answers in (b), suggest why the attenuation of transmitted signals is\nusually expressed in dB.\n...................................................................................................................................................\n.............................................................................................................................................. [1]",
+   "marks": 1,
+   "path": "14(c)",
+   "mark_scheme": [
+    {
+     "label": "14(c)",
+     "text": "",
+     "codes": [
+      "B1",
+      "[1]"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        36.0,
+        654.9,
+        559.0,
+        688.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "By reference to your answers in <b>(b)</b>, suggest why the attenuation of transmitted signals is usually expressed in dB.",
+     "text": "By reference to your answers in (b), suggest why the attenuation of transmitted signals is usually expressed in dB."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2014,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 1,
+ "paper_code": "9702/41",
+ "paper_type": "a_level_structured",
+ "total_marks": 6,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

@@ -1,0 +1,374 @@
+{
+ "id": "9702_2014MJ_42_q10",
+ "number": 10,
+ "segments": [],
+ "text": "",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 10.1",
+   "page": 18,
+   "bbox": [
+    107.5,
+    290.5,
+    489.5,
+    514.0
+   ],
+   "id": "9702_2014MJ_42_q10b_fig10-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 10.2",
+   "page": 19,
+   "bbox": [
+    148.0,
+    107.5,
+    448.0,
+    328.0
+   ],
+   "id": "9702_2014MJ_42_q10biii_fig10-2",
+   "part": "(b)(iii)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 18,
+     "bbox": [
+      30.0,
+      126.3,
+      570.0,
+      249.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 123.2
+     }
+    }
+   ],
+   "text": "State the function of a comparator circuit incorporating an operational amplifier (op-amp).\n...................................................................................................................................................\n...................................................................................................................................................\n...................................................................................................................................................\n.............................................................................................................................................. [3]",
+   "marks": 3,
+   "path": "10(a)",
+   "mark_scheme": [
+    {
+     "label": "10(a)",
+     "text": "output (potential) dependent on which input is the larger\n+\n–\nV > V , then V\nis positive\nOUT",
+     "codes": [
+      "B1",
+      "B1",
+      "B1",
+      "[3]"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        36.0,
+        161.8,
+        559.0,
+        233.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "State the function of a comparator circuit incorporating an operational amplifier (op-amp).",
+     "text": "State the function of a comparator circuit incorporating an operational amplifier (op-amp)."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 4
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 18,
+     "bbox": [
+      30.0,
+      256.3,
+      570.0,
+      516.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 60.4,
+      "height_pt": 259.7
+     }
+    }
+   ],
+   "text": "An ideal op-amp is incorporated into the circuit of Fig. 10.1.\n+1.5V\n1.2k1\n+5V\n–\n+\nG\n–5V\nVIN\n2.4k1\nR",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 18,
+       "bbox": [
+        30.0,
+        522.6,
+        570.0,
+        555.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 32.4
+       }
+      }
+     ],
+     "text": "On Fig. 10.1, draw a circle around the part of the circuit that is being used as an output\ndevice.\n[1]",
+     "marks": 1,
+     "path": "10(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "10(b)(i)",
+       "text": "",
+       "codes": [
+        "B1",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          250.3,
+          559.0,
+          271.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "On Fig. 10.1, draw a circle around the part of the circuit that is being used as an output device.",
+       "text": "On Fig. 10.1, draw a circle around the part of the circuit that is being used as an output device."
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 18,
+       "bbox": [
+        30.0,
+        556.6,
+        570.0,
+        730.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 144.6,
+        "height_pt": 173.9
+       }
+      }
+     ],
+     "text": "Show that the potential at the non-inverting input of the op-amp is 1.0 V.\n[1]",
+     "marks": 1,
+     "path": "10(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "10(b)(ii)",
+       "text": "–\n(allow 1.5 × 2.4 / 3.6 R 1.0 V)",
+       "codes": [
+        "B1",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          276.4,
+          559.0,
+          311.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Show that the potential at the non-inverting input of the op-amp is 1.0 V.",
+       "text": "Show that the potential at the non-inverting input of the op-amp is 1.0 V."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 144.6
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 19,
+       "bbox": [
+        30.0,
+        61.3,
+        570.0,
+        473.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 23.2,
+        "height_pt": 411.7
+       }
+      }
+     ],
+     "text": "The variation with time t  of the potential VIN at the inverting input of the op-amp is shown\nin Fig. 10.2.\n6\npotential\n4\n/V\nVIN\n2\n+1.0\n0\nt1\nt2\ntime t\n–2\n–4\n–6\n1.  On the axes of Fig. 10.2, draw the variation with time t  of the output potential of the\nop-amp.\n[3]\n2.  State whether each diode is emitting light or is not emitting light at time t1 and at\ntime t2.\nAt time t1, diode R will .................................  and diode G will ................................. .\nAt time t2, diode R will .................................  and diode G will ................................. .\n[2]",
+     "marks": 5,
+     "path": "10(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "10(b)(iii)",
+       "text": "V\nswitches at N1.0 V\nOUT\nmaximum V\nis 5.0 V\nOUT\nwhen curve is above N1.0 V, V\nis negative (or v.v.)\nOUT\n2.\nat time t , diode R is emitting light, diode G is not emitting\n1\nat time t , diode R is not emitting, diode G is emitting\n2\n(must be consistent with graph line. If no graph line then 0 / 2)",
+       "codes": [
+        "B1",
+        "B1",
+        "B1",
+        "[3]",
+        "B1",
+        "B1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          315.7,
+          559.0,
+          413.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The variation with time <i>t </i> of the potential <i>V</i><sub>IN</sub> at the inverting input of the op-amp is shown in Fig. 10.2.",
+       "text": "The variation with time t of the potential VIN at the inverting input of the op-amp is shown in Fig. 10.2."
+      },
+      {
+       "type": "figure",
+       "id": "9702_2014MJ_42_q10biii_fig10-2",
+       "caption": "Fig. 10.2"
+      },
+      {
+       "type": "text",
+       "html": "<b> 1.</b> On the axes of Fig. 10.2, draw the variation with time <i>t </i> of the output potential of the op-amp.",
+       "text": "1. On the axes of Fig. 10.2, draw the variation with time t of the output potential of the op-amp."
+      },
+      {
+       "type": "text",
+       "html": "<b> 2.</b> State whether each diode is emitting light or is not emitting light at time <i>t</i><sub>1</sub> and at time <i>t</i><sub>2</sub>.",
+       "text": "2. State whether each diode is emitting light or is not emitting light at time t1 and at time t2."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "At time t1, diode R will",
+       "unit": "."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "At time t2, diode R will",
+       "unit": "."
+      },
+      {
+       "type": "answer",
+       "kind": "lines"
+      },
+      {
+       "type": "marks",
+       "value": 5
+      }
+     ]
+    }
+   ],
+   "path": "10(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "An ideal op-amp is incorporated into the circuit of Fig. 10.1.",
+     "text": "An ideal op-amp is incorporated into the circuit of Fig. 10.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2014MJ_42_q10b_fig10-1",
+     "caption": "Fig. 10.1"
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2014,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "total_marks": 10,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}
