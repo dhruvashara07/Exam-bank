@@ -8,7 +8,7 @@
 - 'Total: n' is its own last row (label "Total" in the answer column, number under Marks).
 Units are the same layout units as everywhere else (draw with store.unit_svg).
 """
-import collections
+import collections, difflib
 import os, json, copy, re
 import fitz
 import ms_portrait as MP
@@ -19,6 +19,7 @@ def _R(name):
     return subjects.rule(getattr(MP, 'SYL', '0625'), name)
 
 
+AL_FIX = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'alevel_ms_fix.json')))   # 9702 slips (r75)
 MS_MAP = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ms_map.json')))   # rows by meaning (ms_align.py)
 
 W = 523.0
@@ -2325,7 +2326,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                                 v['lines'].append({'d': _map_path(f'M{ib_[0]:.2f} {ye_ - 0.24:.2f}L{ib_[1]:.2f} {ye_ - 0.24:.2f}'
                                                                   f'L{ib_[1]:.2f} {ye_ + 0.24:.2f}L{ib_[0]:.2f} {ye_ + 0.24:.2f}Z',
                                                                   lambda x: x + itab_[4], lambda y: y - top + ysh(y)),
-                                                   'fill': '#000000'})
+                                                   'fill': '#000000', '_it': 1})
             for l in u['lines']:
                 pts_ = [float(x_) for x_ in MP.NUM.findall(l['d'])]
                 bb = MP._bbox(l['d']) or ((min(pts_[0::2]), min(pts_[1::2]), max(pts_[0::2]), max(pts_[1::2])) if len(pts_) >= 4 else None)
@@ -2348,7 +2349,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                 elif not mine(bb[1], bb[3]):
                     continue
                 if itab_ and itab_[0] - 1.5 <= bb[0] and bb[2] <= itab_[1] + 1.5 and itab_[2] - 1.5 <= bb[1] and bb[3] <= itab_[3] + 1.5:
-                    v['lines'].append({**l, 'd': _map_path(l['d'], lambda x: x + itab_[4], lambda y: y - top + ysh(y))})
+                    v['lines'].append({**l, 'd': _map_path(l['d'], lambda x: x + itab_[4], lambda y: y - top + ysh(y)), '_it': 1})
                     continue                          # (A5b 612) the rules of a small values table inside the cell: as drawn
                 if wc_box_ and ((bb[2] - bb[0] < 1.6 and (abs(bb[0] - wc_box_[0]) < 1.5 or abs(bb[2] - wc_box_[1]) < 1.5)) or (
                         bb[3] - bb[1] < 1.6 and (abs(bb[1] - wc_box_[2]) < 1.5 or abs(bb[3] - wc_box_[3]) < 1.5))):
@@ -2489,6 +2490,8 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
             lab = dict(tpl, t=label, b=0, s=11.0, w=round(cw, 2))
             lab['x'] = round((L - lab['w']) / 2, 2); lab['y'] = 14.0
             v['text'].append(lab)
+            if any(l.get('_it') for l in v['lines']):
+                _al_itab_flat(v, L, M)                # (r75, 629) a small values table: one line per cell, columns widened
             bot = [t['y'] + 6 for t in v['text']] + [f['y'] + f.get('h', 0) + 4 for k_ in ('figs', 'images', 'glyphs') for f in v.get(k_) or []] \
                 + [b_[3] + 4 for b_ in tb_]
             v['h'] = round(max(bot + [20.0]), 2)
@@ -2631,6 +2634,13 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
             _al_greek_sub(v, L, M)                # (r74, 602) a sub / superscript after a Greek letter clear of our glyph
             _al_half(v, L, M)                     # (r74, 603) a tiny stacked 1/2 -> '½' at the line's size
             _al_boxbar(v, M)                      # (A5b 619) '│d│' printed with box-drawing bars -> '|d|' (604's look)
+            _al_half_big(v, L, M)                 # (r75, 628) '½' drawn 1.3x the line's size (Dhruv: 'looks small')
+        if MP.ALEVEL and q['id'] in AL_FIX:
+            _al_fix(v, L, M, AL_FIX[q['id']])     # (r75, 632-633) Cambridge's own slips, approved by Dhruv (data file)
+        if MP.ALEVEL and int(q['id'].split('_')[1][:4]) <= 2016:
+            _al_marks_w(v, M)                     # (r75, 627) codes in the Marks column at our font's own width
+        if any('_it' in l for l in v['lines']):
+            v['lines'] = [{k: x for k, x in l.items() if k != '_it'} for l in v['lines']]
         if any('_gd' in t or '_rs' in t or '_cr' in t or '_bd' in t or '_nl' in t or '_codes' in t for t in v['text']):
             v['text'] = [{k: x for k, x in t.items() if k not in ('_gd', '_rs', '_cr', '_bd', '_nl', '_codes')} for t in v['text']]
         if any('_br' in l for l in v['lines']):
@@ -3138,6 +3148,229 @@ def _al_greek_sub(v, L, M):
         t['w'] = round(max(t['w'], ours_), 2)
 
 
+def _al_tw(t, f, s, b=False):
+    """Our font's width of a word: the metrics know Latin-1 only; a Greek letter takes its own width (_AL_GREEK_W), any
+    other character 0.6 em (r75: 'ωa' measured 3 pt put '½' over it)."""
+    from ms_maths import text_width as tw0_
+    if all(ord(ch) < 256 for ch in t):
+        return tw0_(t, f, s, b)
+    return round(sum(tw0_(ch, f, s, b) if ord(ch) < 256 else _AL_GREEK_W.get(ch, 0.6) * s for ch in t), 2)
+
+
+def _al_itab_flat(v, L, M):
+    """(r75, 629, 2010 MJ 51 2(b) 'the number below in each cell: move it up, widen that column, remove the empty space'):
+    a small values table inside an answer (612, rules kept) printed with narrow columns, so '330 or' / '333' wrapped in
+    every cell. Our layout: each cell on one line, a column as wide as its widest cell, the rows one line high; what is
+    under the table moves up by the height saved. Nothing changes when no cell wraps."""
+    its_ = [l for l in v['lines'] if l.get('_it')]
+    for l in its_:
+        l.pop('_it', None)
+    pcs_ = [b_ for l in its_ for pc_ in (re.findall(r'M[^M]+', l['d']) or [l['d']]) if (b_ := MP._bbox(pc_))]
+    vx_ = MP._cluster([(b_[0] + b_[2]) / 2 for b_ in pcs_ if b_[2] - b_[0] < 1.6 and b_[3] - b_[1] > 8])
+    hy_ = MP._cluster([(b_[1] + b_[3]) / 2 for b_ in pcs_ if b_[3] - b_[1] < 1.6 and b_[2] - b_[0] > 8])
+    if len(vx_) < 2 or len(hy_) < 2:
+        return
+    X_, Y_ = sorted(vx_), sorted(hy_)
+    inb_ = lambda t: X_[0] < t['x'] < X_[-1] and Y_[0] < t['y'] < Y_[-1] + 2
+    tx_ = [t for t in v['text'] if inb_(t)]
+    cells_, wrap_ = {}, False
+    for t in tx_:
+        i_ = max(k for k in range(len(X_) - 1) if t['x'] >= X_[k] - 0.5)
+        j_ = max([k for k in range(len(Y_) - 1) if t['y'] > Y_[k]] or [0])
+        cells_.setdefault((i_, j_), []).append(t)
+    lines_ = {}
+    for k_, ts_ in cells_.items():
+        ls_ = []
+        for t in sorted(ts_, key=lambda t: (t['y'], t['x'])):
+            if ls_ and abs(ls_[-1][0]['y'] - t['y']) < 2:
+                ls_[-1].append(t)
+            else:
+                ls_.append([t])
+        lines_[k_] = [sorted(l_, key=lambda t: t['x']) for l_ in ls_]
+        wrap_ = wrap_ or len(ls_) > 1
+    if not wrap_:
+        return
+    pad_ = {i: min([l_[0][0]['x'] - X_[i] for (i2, _), l_ in lines_.items() if i2 == i] or [4.0]) for i in range(len(X_) - 1)}
+    flat_, need_ = {}, collections.defaultdict(float)
+    for (i, j), ls_ in lines_.items():
+        x_, out_ = 0.0, []
+        for n_, l_ in enumerate(ls_):
+            x0_ = l_[0]['x']
+            if n_:
+                x_ += 0.28 * l_[0].get('s', 11)
+            for t in l_:
+                out_.append((t, x_ + t['x'] - x0_))
+            x_ = out_[-1][1] + _al_tw(l_[-1]['t'], l_[-1].get('f', 'sans'), l_[-1].get('s', 11), bool(l_[-1].get('b')))
+        flat_[(i, j)] = out_
+        need_[i] = max(need_[i], x_ + 2 * pad_[i])
+    nX_ = [X_[0]]
+    for i in range(len(X_) - 1):
+        nX_.append(nX_[-1] + max(X_[i + 1] - X_[i], need_[i]))
+    if nX_[-1] > M - 6:
+        return                                    # one line per cell does not fit the Answer column: as printed
+    one_ = [Y_[j + 1] - Y_[j] for j in range(len(Y_) - 1) if all(len(ls_) == 1 for (i, j2), ls_ in lines_.items() if j2 == j)]
+    pit_ = [ls_[1][0]['y'] - ls_[0][0]['y'] for ls_ in lines_.values() if len(ls_) > 1]
+    nY_ = [Y_[0]]
+    for j in range(len(Y_) - 1):
+        nl_ = max([len(ls_) for (i, j2), ls_ in lines_.items() if j2 == j] or [1])
+        nY_.append(nY_[-1] + max(16.0, min(one_) if one_ else Y_[j + 1] - Y_[j] - (nl_ - 1) * min(pit_)))
+    for (i, j), out_ in flat_.items():
+        b0_ = (nY_[j + 1] - nY_[j]) / 2 + 0.35 * lines_[(i, j)][0][0].get('s', 11)   # one line, centred in its row
+        for t, dx_ in out_:
+            t['x'] = round(nX_[i] + pad_[i] + dx_, 2); t['y'] = round(nY_[j] + b0_, 2)
+    dy_ = Y_[-1] - nY_[-1]
+    for t in v['text']:
+        if t not in tx_ and t['y'] > Y_[-1] + 2:
+            t['y'] = round(t['y'] - dy_, 2)
+    for k_ in ('figs', 'glyphs', 'images'):
+        for f in v.get(k_) or []:
+            if f['y'] > Y_[-1]:
+                f['y'] = round(f['y'] - dy_, 2)
+    keep_ = []
+    for l in v['lines']:
+        if any(l is o for o in its_):
+            continue
+        bb_ = MP._bbox(l['d'])
+        if bb_ and bb_[1] >= Y_[-1] - 0.5 and dy_:
+            l = dict(l, d=_map_path(l['d'], lambda x: x, lambda y: y - dy_))
+        keep_.append(l)
+    keep_ += [_rect(x - 0.25, nY_[0] - 0.25, x + 0.25, nY_[-1] + 0.25, '#000000') for x in nX_]
+    keep_ += [_rect(nX_[0] - 0.25, y - 0.25, nX_[-1] + 0.25, y + 0.25, '#000000') for y in nY_]
+    v['lines'] = keep_
+
+
+def _al_fix(v, L, M, fx):
+    """(r75, 632-633) Cambridge's own slips in a 9702 scheme, corrected as Dhruv decided (pipeline/alevel_ms_fix.json):
+    'lines': a printed line's words, old -> new (a blank glyph where a range sign belongs, a wrong count): new words are
+    placed in the line's style, what follows moves right; 'marks': the mark beside the first line of the sub-row whose
+    answer starts with the given words (a point Cambridge printed without its [1])."""
+    main_ = sorted([t for t in v['text'] if L < t['x'] < M and t.get('s', 11) >= 9], key=lambda t: (t['y'], t['x']))
+    lines_ = []
+    for t in main_:
+        if lines_ and abs(lines_[-1][0]['y'] - t['y']) < 1.5:
+            lines_[-1].append(t)
+        else:
+            lines_.append([t])
+    for old_, new_ in fx.get('lines', []):
+        ln_ = next((sorted(l_, key=lambda t: t['x']) for l_ in lines_
+                    if ' '.join(t['t'] for t in sorted(l_, key=lambda t: t['x'])) == old_), None)
+        if ln_ is None:
+            continue
+        ow_, nw_ = [t['t'] for t in ln_], new_.split(' ')
+        y_ = ln_[0]['y']
+        def shift_(x0_, d_):
+            for o in v['text']:
+                dy_ = o['y'] - y_
+                if o['x'] >= x0_ - 0.01 and o['x'] < M and ((o.get('s', 11) >= 9 and abs(dy_) < 1.5)
+                                                            or (o.get('s', 11) < 9 and -7 < dy_ < 4.5)):
+                    o['x'] = round(o['x'] + d_, 2)
+        ops_ = difflib.SequenceMatcher(None, ow_, nw_, autojunk=False).get_opcodes()
+        for tag_, i1, i2, j1, j2 in reversed(ops_):    # (right to left: earlier positions stay valid)
+            if tag_ == 'equal':
+                continue
+            if tag_ == 'replace' and i2 - i1 == j2 - j1:
+                for k_ in range(i2 - i1):
+                    t = ln_[i1 + k_]
+                    w_ = _al_tw(nw_[j1 + k_], t.get('f', 'sans'), t.get('s', 11), bool(t.get('b')))
+                    shift_(t['x'] + 0.5, round(w_ - t['w'], 2))
+                    t['t'], t['w'] = nw_[j1 + k_], round(w_, 2)
+            elif tag_ == 'insert':
+                prv_ = ln_[i1 - 1] if i1 else None
+                st_ = prv_ or ln_[0]
+                x_ = (prv_['x'] + prv_['w'] + 3.06) if prv_ else ln_[0]['x']
+                sub_ = [o for o in v['text'] if prv_ is not None and o.get('s', 11) < 9 and -7 < o['y'] - y_ < 4.5
+                        and prv_['x'] + prv_['w'] - 0.5 <= o['x'] < x_]   # (a subscript right after the word: after it)
+                if sub_:
+                    x_ = max(o['x'] + o['w'] for o in sub_) + 3.06
+                add_ = []
+                for w0_ in nw_[j1:j2]:
+                    w_ = _al_tw(w0_, 'sans', st_.get('s', 11))
+                    add_.append({'t': w0_, 'x': round(x_, 2), 'y': y_, 'w': round(w_, 2), 's': st_.get('s', 11), 'f': 'sans'})
+                    x_ += w_ + 3.06
+                if i1 < len(ln_):                     # the next word right after it: a printed blank gap closes
+                    shift_(ln_[i1]['x'], round(x_ - ln_[i1]['x'], 2))
+                v['text'] += add_
+            else:
+                return                                # (a deletion / uneven replace: not a slip this table describes)
+    for pre_, mk_ in fx.get('marks', []):
+        if not main_ or not ' '.join(t['t'] for t in sorted(lines_[0], key=lambda t: t['x'])).startswith(pre_):
+            continue
+        y0_ = lines_[0][0]['y']
+        cur_ = [t for t in v['text'] if t['x'] >= M - 1 and re.fullmatch(r'\d{1,2}', t['t'])]
+        w_ = _al_tw(mk_, 'sans', 11.0)
+        if cur_:
+            c_ = min(cur_, key=lambda t: t['y'])
+            r_ = c_['x'] + c_['w']
+            c_.update({'t': mk_, 'w': round(w_, 2), 'x': round(r_ - w_, 2)})
+        else:
+            v['text'].append({'t': mk_, 'x': round(M + (v['w'] - M) - 6.0 - w_, 2), 'y': y0_, 'w': round(w_, 2), 's': 11.0,
+                              'f': 'sans', 'b': 0})
+
+
+def _al_marks_w(v, M):
+    """(r75, 627, 2011 MJ 42 11(a) '(M1) (A1) should be in our font and size', 2013 ON 41 q10 'B1 B2 look a different
+    font'): a code keeps the printed font's width, and the SVG draws it with that width (textLength), so '(M1)' was
+    stretched 19 % and 'B1' squeezed 4 %. Codes and marks in the Marks column take our font's own width, right edge kept."""
+    from ms_maths import text_width as tw_
+    for t in v['text']:
+        if t['x'] < M - 1 or len(t['t']) < 2 or not MARK_RE.match(t['t']):
+            continue
+        n_ = round(tw_(t['t'], t.get('f', 'sans'), t.get('s', 11), bool(t.get('b'))), 2)
+        if n_ > 0 and abs(n_ - t.get('w', 0)) > 0.05:
+            t['x'] = round(t['x'] + t.get('w', 0) - n_, 2)
+            t['w'] = n_
+
+
+def _al_half_big(v, L, M):
+    """(r75, 628, 2012 ON 51 2(d)(ii) 'still 1/2 looks small, this is what I want', 2016 MJ 23 3(b)): our font's '½' is
+    drawn small (its digits about half the line's figures). Every '½' in the Answer column is drawn at 1.3x its line's size,
+    a token holding it ('½mv') split around it; what follows on its line moves right by the extra width."""
+    K0_ = 1.3
+    tg_ = [t for t in v['text'] if '½' in t['t'] and L < t['x'] < M and t.get('s', 11) >= 9 and not t.get('_hb')]
+    for t in tg_:                                   # one size in the cell: a full line (no room to grow) keeps every '½'
+        ln_ = [o for o in v['text'] if L < o['x'] < M and abs(o['y'] - t['y']) <= 8]   # of the cell at the size it fits
+        n_ = sum(o['t'].count('½') for o in ln_ if o in tg_ and abs(o['y'] - t['y']) < 1.5)
+        sl_ = M - 4 - max(o['x'] + o.get('w', 0) for o in ln_)
+        K0_ = min(K0_, max(1.0, 1 + max(0.0, sl_) / (n_ * 0.834 * t.get('s', 11))))
+    for t in tg_:
+        if t not in v['text']:
+            continue
+        s_ = t.get('s', 11); f_ = t.get('f', 'sans'); b_ = bool(t.get('b'))
+        K_ = K0_
+        bits_ = [b for b in re.split(r'(½)', t['t']) if b]
+        x_, new_ = t['x'], []
+        for b in bits_:
+            if b == '½':
+                w_ = round(0.834 * s_ * K_, 2)
+                new_.append(dict(t, t='½', x=round(x_, 2), s=round(s_ * K_, 2), w=w_, _hb=1))
+            else:
+                w_ = round(_al_tw(b, f_, s_, b_), 2)
+                new_.append(dict(t, t=b, x=round(x_, 2), w=w_, _hb=1))
+            x_ += w_
+        d_ = round(x_ - (t['x'] + t.get('w', 0)), 2)
+        i_ = v['text'].index(t)
+        if d_ > 0:
+            for o in v['text']:
+                dy_o = o['y'] - t['y']             # its line: words and a fraction's parts (|dy| <= 8), its own scripts
+                if o is not t and o['x'] > t['x'] + 0.5 and o['x'] < M and (                # (not the line above's /
+                        (o.get('s', 11) >= 9 and abs(dy_o) <= 8) or (o.get('s', 11) < 9 and -7 < dy_o < 4.5)):   # below's)
+                    o['x'] = round(o['x'] + d_, 2)
+            for l in v.get('lines', []):          # an underline / fraction bar right of it on its line moves too
+                pcs_ = re.findall(r'M[^M]+', l['d']) if not re.search(r'[CcQqSsAa]', l['d']) else [l['d']]
+                out_ = []                         # (bars printed as ONE path: each piece decided on its own)
+                for pc_ in pcs_:
+                    bb_ = MP._bbox(pc_)
+                    if bb_ and bb_[0] > t['x'] + 0.5 and bb_[2] < M - 1 and t['y'] - 9 < bb_[1] and bb_[3] < t['y'] + 6 \
+                            and bb_[3] - bb_[1] < 2:
+                        pc_ = _map_path(pc_, lambda x: x + d_, lambda y: y)
+                    out_.append(pc_)
+                if len(pcs_) > 1 or out_[0] != l['d']:
+                    l['d'] = ''.join(out_)
+        v['text'][i_:i_ + 1] = new_
+    for t in v['text']:
+        t.pop('_hb', None)
+
+
 def _al_half(v, L, M):
     """(r74, 603, 2012 ON 51 2(d)(ii) '1/2 looks small'): a tiny stacked fraction 1 over 2 (7 pt digits and a short bar) in a
     formula is written as one '½' at the formula's size; what follows on its lines moves right to make room."""
@@ -3515,6 +3748,17 @@ def _wc_relayout(v, L, M, H0, tk):
     v: the row after the shift (table in y 0..H0). Returns the new table height."""
     if tk <= 0 or tk >= 0.999:
         tk = 1.0
+    if MP.ALEVEL and not any(L < t['x'] < M and 0 < t['y'] <= H0 + 1 for t in v['text']) \
+            and any(L < t['x'] < M and t['y'] > H0 + 1 for t in v['text']) and not v.get('figs') and not v.get('glyphs'):
+        # (r75, 631, 2012 ON 34 / 35 2(f)) the table's last printed row ran onto the next unit empty (its blank foot):
+        # no table here - the note under it starts at the top of our cell
+        v['lines'] = [dict(l, d=_map_path(l['d'], lambda x: x, lambda y: y - H0)) for l in v['lines']
+                      if (b_ := MP._bbox(l['d'])) and b_[1] > H0 + 1]
+        for t in v['text']:
+            if t['y'] > H0 + 1:
+                t['y'] = round(t['y'] - H0, 2)
+        _wc_note_flow(v, L, M, 0.0, tk)
+        return 0.0
     lb_ = [(l, b_) for l in v['lines'] if (b_ := MP._bbox(l['d']))]
     vx_ = sorted({round((b_[0] + b_[2]) / 2, 1) for _, b_ in lb_ if b_[2] - b_[0] < 1.6 and b_[3] - b_[1] > 6 and L + 2 < b_[0] < M - 2})
     cov_ = {x: sum(b_[3] - b_[1] for _, b_ in lb_ if b_[2] - b_[0] < 1.6 and abs((b_[0] + b_[2]) / 2 - x) <= 1.0) for x in vx_}
@@ -3752,7 +3996,66 @@ def _wc_relayout(v, L, M, H0, tk):
     for k_ in ('figs', 'images', 'glyphs'):
         if v.get(k_):
             v[k_] = [dict(f, y=round(f['y'] + dh_, 2)) if f['y'] > H0 + 1 else f for f in v[k_]]
+    if MP.ALEVEL and not v.get('figs') and not v.get('glyphs'):
+        _wc_note_flow(v, L, M, H1, tk)            # (r75, 630) the note under the table: 11 pt, one line's gap
     return H1
+
+
+def _wc_note_flow(v, L, M, H1, tk):
+    """(r75, 630, 2014 MJ 33 2(f) 'why space between the bottom of the table and the note, and the note should be in
+    normal font size'): the words printed under a limitations table were scaled with the table (9.6 pt) and kept their
+    printed distance under it (two lines). Ours: 11 pt, flowed from the cell's text left to the Answer column's right,
+    a new line only where the printed line ended short; the first line one line under the table."""
+    nt_ = sorted([t for t in v['text'] if t['y'] > H1 + 1 and L < t['x'] < M], key=lambda t: (round(t['y']), t['x']))
+    bbs_ = [MP._bbox(l['d']) for l in v['lines']]
+    if not nt_ or any(b_ and b_[1] > H1 + 1 and not (b_[3] - b_[1] < 2.5 and b_[2] - b_[0] < 200) for b_ in bbs_):
+        return                                    # (drawings under it other than underlines: as placed)
+    big_ = max(t.get('s', 11) for t in nt_)
+    k_ = 11.0 / big_ if big_ < 11 else 1.0
+    lns_ = []
+    for t in nt_:
+        if t.get('s', 11) >= 0.85 * big_ and (not lns_ or abs(lns_[-1][0]['y'] - t['y']) >= 2.5):
+            lns_.append([t])
+        elif lns_:
+            lns_[-1].append(t)
+    X0_, X1_ = L + 5.0, M - 5.0
+    x_, y_ = X0_, H1 + 14.0
+    moves_ = {}
+    for n_, ln_ in enumerate(lns_):
+        ln_.sort(key=lambda t: t['x'])
+        if n_:
+            prev_end_ = max(t['x'] + t['w'] for t in lns_[n_ - 1])
+            if prev_end_ < M - 5 - 0.15 * (M - L) or ln_[0]['t'].startswith('*'):   # the printed line ended short /
+                #                                 a new footnote ('** Credit in ...'): a new line
+                x_, y_ = X0_, y_ + 12.64
+            else:
+                x_ += 3.06
+        for j_, t in enumerate(ln_):
+            sm_ = t.get('s', 11) < 0.85 * big_
+            s_ = round(t.get('s', 11) * k_, 2)
+            w_ = round(_al_tw(t['t'], t.get('f', 'sans'), s_, bool(t.get('b'))), 2) if not sm_ else round(t['w'] * k_, 2)
+            if j_ and not sm_:
+                g_ = t['x'] - (ln_[j_ - 1]['x'] + ln_[j_ - 1]['w'])
+                if g_ > 0.5:
+                    x_ += 3.06
+            if not sm_ and x_ + w_ > X1_ and x_ > X0_ + 1:
+                x_, y_ = X0_, y_ + 12.64
+            base_ = ln_[0]['y']
+            moves_[id(t)] = (round(x_, 2), round(y_ + (t['y'] - base_) * k_, 2), s_, w_, t['x'], t['y'])
+            x_ += w_
+    nl_ = []
+    for l in v['lines']:                          # underlines go with their word
+        b_ = MP._bbox(l['d'])
+        if b_ and b_[1] > H1 + 1:
+            o_ = next((t for t in nt_ if 0 <= b_[1] - t['y'] <= 4 and t['x'] - 1 <= b_[0] <= t['x'] + t['w']), None)
+            if o_ is None:
+                continue
+            nx_, ny_, _, nw_, ox_, oy_ = moves_[id(o_)]
+            l = dict(l, d=_map_path(l['d'], lambda x: nx_ + (x - ox_) * (nw_ / o_['w'] if o_['w'] else 1), lambda y: ny_ + (y - oy_)))
+        nl_.append(l)
+    v['lines'] = nl_
+    for t in nt_:
+        t['x'], t['y'], t['s'], t['w'] = moves_[id(t)][:4]
 
 def _cell_fallback(u, first):
     """A row the re-wrap cannot handle (inner table, drawn symbol, fraction bars ...): keep OUR columns and sizes.
@@ -5553,6 +5856,13 @@ def build(q, store):
 
     if MP.CHEM and first:
         _chem_left(out, first)
+    if MP.ALEVEL and first and first.get('new_edges') and int(q['id'].split('_')[1][:4]) > 2016:
+        ne_ = first['new_edges']                      # (r75, 628: Dhruv 'yes, all years') the same '½' in 2017+:
+        eg_ = list(ne_[:2]) if len(ne_) < 3 else list(ne_[:3]) + [W]   # the Answer and Guidance columns, each on its own
+        for v in out:
+            for c0_, c1_ in zip(eg_, eg_[1:]):
+                if c1_ - c0_ > 60:
+                    _al_half_big(v, c0_, c1_)
     return {'w': W, 'h': round(sum(v['h'] for v in out), 2), 'rows': out, 'problems': problems, 'modes': modes,
             'printed_total': printed_total,
             'info': {k: first[k] for k in ('edges', 'new_edges', 'new_w')} if first else None,

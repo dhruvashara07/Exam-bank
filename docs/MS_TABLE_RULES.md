@@ -380,4 +380,4 @@ row (317).
 - 9702 A5b (605-626, 2010-11): limitations heads '(4)' / '[4]' read as 4 max (never a part-total column); every label form of the
   table ('(f)(i),(ii)', '(i) Problems', none printed -> MS_SPLIT) gives ONE row; marks on a point's FIRST line in 2010-11 (2012-14
   at its end); planning '[E3]' = U3; small values tables keep their rules; tight planning rows by word middles; '|x|' bars as '|'.
-
+- 9702 r75 (627-631): Marks-column codes at our font's width; '½' 1.3x (all years, one size per cell); small values tables one line per cell; notes under limitations tables 11 pt one line under the table; an empty table tail dropped.

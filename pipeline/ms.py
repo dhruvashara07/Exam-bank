@@ -196,7 +196,9 @@ MS_SPLIT = {'0625_2005MJ_02_q07': [('sound ticked', '7(b)')],
             '0620_2004ON_03_q07': [('blue (solid)', '7(b)'), ('Mark consequentially', '7(c)')],   # (C8) printed under 7(a)(iii)
             '9702_2010MJ_33_q02': [('Limitations', '2(g)')],   # (A5b 608) the limitations table printed with no '(g)'
             '9702_2010MJ_31_q02': [('Limitations', '2(f)')],   # (A5b 608) ... with no '(f)' (on the page after 2(e))
-            '9702_2010ON_33_q02': [('Measurement of d', '2(a)')]}   # (A5b 608) the first two points printed with no '(a)'
+            '9702_2010ON_33_q02': [('Measurement of d', '2(a)')],   # (A5b 608) the first two points printed with no '(a)'
+            '9702_2011MJ_35_q01': [('Evidence of repeat', '1(b)(iv)')],   # (r75 632) Cambridge printed no [1] beside it: its
+            '9702_2011MJ_35_q02': [('Evidence of repeat', '2(a)')]}       # own point (the paper gives (b) / (a) 2 marks)
 
 
 QHEAD = re.compile(r'^(\d{1,2})\.?$')

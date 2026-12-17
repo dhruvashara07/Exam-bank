@@ -27,10 +27,15 @@
   "review": [
    {
     "start": "2026-12-17T09:39:44+00:00",
-    "end": null
+    "end": "2026-12-17T10:45:52+00:00"
    }
   ],
-  "fix": []
+  "fix": [
+   {
+    "start": "2026-12-17T10:45:52+00:00",
+    "end": null
+   }
+  ]
  },
  "github_runs": [
   {
@@ -55,7 +60,8 @@
  "counts": {
   "papers": 68,
   "questions": 58,
-  "round_items": 22
+  "round_items": 22,
+  "wrong_items": 11
  },
  "errors": [
   {
@@ -233,6 +239,70 @@
    "fix": "kept as text",
    "found_by": "claude",
    "at": "2026-12-17T09:17:49+00:00"
+  },
+  {
+   "pattern": null,
+   "kind": "new",
+   "what": "",
+   "fix": "",
+   "found_by": "dhruv",
+   "at": "2026-12-17T10:48:12+00:00"
+  },
+  {
+   "pattern": null,
+   "kind": "new",
+   "what": "",
+   "fix": "",
+   "found_by": "dhruv",
+   "at": "2026-12-17T10:48:12+00:00"
+  },
+  {
+   "pattern": null,
+   "kind": "new",
+   "what": "",
+   "fix": "",
+   "found_by": "dhruv",
+   "at": "2026-12-17T10:48:12+00:00"
+  },
+  {
+   "pattern": null,
+   "kind": "new",
+   "what": "",
+   "fix": "",
+   "found_by": "dhruv",
+   "at": "2026-12-17T10:48:12+00:00"
+  },
+  {
+   "pattern": null,
+   "kind": "new",
+   "what": "",
+   "fix": "",
+   "found_by": "dhruv",
+   "at": "2026-12-17T10:48:12+00:00"
+  },
+  {
+   "pattern": null,
+   "kind": "new",
+   "what": "",
+   "fix": "",
+   "found_by": "dhruv",
+   "at": "2026-12-17T10:48:12+00:00"
+  },
+  {
+   "pattern": null,
+   "kind": "new",
+   "what": "",
+   "fix": "",
+   "found_by": "dhruv",
+   "at": "2026-12-17T10:48:12+00:00"
+  },
+  {
+   "pattern": null,
+   "kind": "new",
+   "what": "",
+   "fix": "",
+   "found_by": "dhruv",
+   "at": "2026-12-17T10:48:12+00:00"
   }
  ],
  "tokens": [],
@@ -408,6 +478,50 @@
   {
    "at": "2026-12-17T09:39:44+00:00",
    "task": "phase A5b review"
+  },
+  {
+   "at": "2026-12-17T10:45:52+00:00",
+   "task": "phase A5b review"
+  },
+  {
+   "at": "2026-12-17T10:45:52+00:00",
+   "task": "phase A5b fix"
+  },
+  {
+   "at": "2026-12-17T10:48:12+00:00",
+   "task": "error A5b 627"
+  },
+  {
+   "at": "2026-12-17T10:48:12+00:00",
+   "task": "error A5b 628"
+  },
+  {
+   "at": "2026-12-17T10:48:12+00:00",
+   "task": "error A5b 629"
+  },
+  {
+   "at": "2026-12-17T10:48:12+00:00",
+   "task": "error A5b 630"
+  },
+  {
+   "at": "2026-12-17T10:48:12+00:00",
+   "task": "error A5b 631"
+  },
+  {
+   "at": "2026-12-17T10:48:12+00:00",
+   "task": "error A5b 632"
+  },
+  {
+   "at": "2026-12-17T10:48:12+00:00",
+   "task": "error A5b 633"
+  },
+  {
+   "at": "2026-12-17T10:48:12+00:00",
+   "task": "error A5b 627b"
+  },
+  {
+   "at": "2026-12-17T10:48:12+00:00",
+   "task": "count A5b wrong_items=11"
   }
  ]
 }

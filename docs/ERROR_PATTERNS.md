@@ -2372,3 +2372,31 @@ q1 / q2 the printed MS adds up to 18 / 19 of [Total: 20]; 2010 ON 33 q2 first po
 Approved re-show (blast 2012-16, 20 questions, all read old vs new): 614 fractions (2015 MJ 22 q1, 2016 FM 22 q5, 2016 ON 21 / 23
 q6), 626 'max n' (5 theory), 606 gaps (2012 MJ 41 q7, 42 q2, 2012 ON 22 q6, 23 q5), 612 values-table rules (2012 ON 51 / 53 q2),
 623 (2015 MJ 31 q2, 2016 ON 33 q2), 624 note (2012 ON 34 q2), 617 'i.e. b = ...' joined (2012 MJ 34 q1), 2012 ON 35 q2 (0.6 pt).
+
+### Round 75 (A5b, Dhruv 2026-12-17: 11 of 22 wrong) - 627-633
+627. (all 9702 <= 2016) Codes in the Marks column kept the printed font's WIDTH and the SVG draws a word with that width
+     (textLength): '(M1)' stretched 19 %, 'B1' squeezed 4 % - 'should be in our font and size' (2011 MJ 42 q11, 2013 ON 41 q10).
+     Every code / mark in the Marks column takes our font's own width, right edge kept (_al_marks_w). 2017+ were already right.
+628. (all 9702, Dhruv 'yes, all years') Our font's '½' is small (digits half the line's figures): every '½' in the Answer /
+     Guidance columns is drawn at 1.3x its line's size, '½mv' split around it, what follows on its line (words, scripts, a
+     fraction's parts and bars, never the line above / below) moves right; a full line keeps all '½' of its cell at the size
+     that fits (one size per cell). Hooks: 2010-16 portrait post pass, 2017+ in the general return of build().
+629. (2010-12 papers 3 / 5, inner values tables 612) '330 or' / '333' wrapped in narrow printed columns: each cell on one line, a
+     column as wide as its widest cell (never narrower than printed), rows one line high, what is under the table moves up
+     (_al_itab_flat; 2010 MJ 51 / 52 / 53 2(b); 2012 ON 53 2(b)).
+630. (2010-16 limitations tables) the note under the table was scaled with it (9.6 pt) and kept its printed two-line gap:
+     11 pt, flowed from the cell's text left, a new line where the printed line ended short or a new footnote ('**') starts,
+     one line under the table (2014 MJ 33 2(f), 2012 ON 35 2(g)) (_wc_note_flow).
+631. A limitations table whose last row ran empty onto the next unit (2012 ON 34 / 35 2(f)/(g): an empty band + rule over the
+     note): no table in that unit - the note starts at the top of our cell.
+632. (data, Dhruv: 'follow the question paper') 2011 MJ 35: 'Evidence of repeat times / readings' printed with no [1] (the
+     paper gives (b) / (a) 2 marks) -> its own sub-row (MS_SPLIT) with mark 1; q1(c) 'scores 4 marks, five sets 3' -> '5 / 4'
+     (the paper gives (c) 9). pipeline/alevel_ms_fix.json; both questions now add up to 20.
+633. (data, Dhruv: 'fill in <=') the blank glyphs of 2011 MJ 31 / 33 / 35 range lines filled in: '0.5 <= V <= 1.5 V', '1.8 s <= T
+     <= 4.5 s', '55 cm <= l <= 65 cm', '1.5 cm <= l0 <= 3.0 cm', '20 s >= T >= 5 s' (descending), 'and <= 10 mA'; a printed blank gap
+     after the sign closes (alevel_ms_fix.json 'lines', word-level old -> new). 2011 ON 33 had its signs (not affected).
+Question side: 627b (2010 ON 31 / 33 / 34 / 35 / 36 graph grids) the grid's cut box held 16 pt of blank page right of the
+drawn grid, so 'centred' grids sat left: _grid_centre centres what a pure grid (no words) draws (store.py _grid_drawn_x).
+Answered, no change: 2010 MJ 23 q5 '(M1)(A1) as printed' = our text in our font (627 made the width ours).
+Blast: 9702 2005-2026: 608 questions only code widths (627), ~330 '½' (628) - read old vs new as row-hash diff sheets (2010-16
+143 questions, 2017-26 236 questions); 242 approved papers re-approved after the check (2009 ON waits for A6).

@@ -1544,7 +1544,42 @@ def row_marks(codes):
     if coded:
         return sum(coded)
     return sum(int(x) for c in codes for x in re.findall(r'\d+', c)[-1:])
-def _grid_centre(rec):
+def _grid_drawn_x(svg_path):
+    """(A5b r75, 627, 2010 ON 3x 'empty grid should be centre'): the x extent of what a pure grid figure (no words) draws;
+    its cut box can hold blank page on one side (2010 ON: 16 pt right of the grid). None when unknown / it has words."""
+    try:
+        s = open(svg_path).read()
+    except OSError:
+        return None
+    if re.search(r'<text|<use|<image', s):
+        return None
+    s = re.sub(r'<(clipPath|defs|mask)\b.*?</\1>', '', s, flags=re.S)
+    xs = []
+    for m in re.finditer(r'<path([^>]*)>', s):
+        a = m.group(1)
+        d = re.search(r'\bd="([^"]*)"', a)
+        if not d or (re.search(r'fill="none"', a) and not re.search(r'stroke="(?!none)', a)):
+            continue
+        tm = re.search(r'transform="matrix\(([^)]*)\)"', a)
+        mt = [float(v) for v in re.split(r'[ ,]+', tm.group(1).strip())] if tm else [1, 0, 0, 1, 0, 0]
+        if abs(mt[1]) > 1e-6 or abs(mt[2]) > 1e-6:
+            return None
+        cmd, nums = None, []
+        for t in re.findall(r'[A-Za-z]|-?\d*\.?\d+(?:e-?\d+)?', d.group(1)) + ['Z']:
+            if t.isalpha():
+                if cmd in ('M', 'L', 'C'):
+                    xs += [mt[0] * nums[i] + mt[4] for i in range(0, len(nums) - 1, 2)]
+                elif cmd == 'H':
+                    xs += [mt[0] * x + mt[4] for x in nums]
+                elif cmd and cmd not in 'VZ':
+                    return None                       # relative / other commands: not a plain grid
+                cmd, nums = t, []
+            else:
+                nums.append(float(t))
+    return (min(xs), max(xs)) if xs else None
+
+
+def _grid_centre(rec, store=None):
     """9702 (Dhruv r66 'make every grid centre'): a graph grid alone in its unit (no words) moves sideways so that it sits in
     the middle of the question's width (the widest unit); its background box moves with it and the unit widens to hold it."""
     from ms_maths import _shift, _bbox
@@ -1561,6 +1596,9 @@ def _grid_centre(rec):
         b = grids[g['id']]['source']['box']
         fw = b[2] - b[0]
         dx = round((W - fw) / 2 - g['x'], 2)
+        ext_ = _grid_drawn_x(os.path.join(store, 'figures', g['id'] + '.svg')) if store else None
+        if ext_ and ext_[0] > -1 and ext_[1] < fw + 1 and abs((fw - ext_[1]) - ext_[0]) > 6:
+            dx = round((W - (ext_[1] - ext_[0])) / 2 - (g['x'] + ext_[0]), 2)   # (627) centre what is drawn, not the cut box
         if fw >= W or abs(dx) < 0.5:
             continue
         keep, moved = [], []
@@ -1776,7 +1814,7 @@ def build(pid):
             rec['parts'].append({'path': path, 'label': n.get('label'), 'parent': parent, 'marks': n['marks'],
                                  'text': plain(lay), 'layout': lay, 'ms': ms})
         if _sj_c_.is_alevel(meta['syllabus']) and not meta.get('is_mcq'):   # 9702 (Dhruv r66): every graph grid centred
-            _grid_centre(rec)                      # in the question's width (old papers kept the examiner-column gap)
+            _grid_centre(rec, store)               # in the question's width (old papers kept the examiner-column gap)
         if meta.get('is_mcq'):
             if opts is None:
                 opts = OPT.text_options([u for p in rec['parts'] for u in p['layout']])
