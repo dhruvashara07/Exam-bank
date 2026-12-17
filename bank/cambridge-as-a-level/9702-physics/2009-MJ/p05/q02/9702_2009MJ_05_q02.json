@@ -1,0 +1,490 @@
+{
+ "id": "9702_2009MJ_05_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    61.3,
+    570.0,
+    311.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 71.6,
+    "height_pt": 250.2
+   }
+  },
+  {
+   "page": 6,
+   "bbox": [
+    30.0,
+    61.0,
+    527.0,
+    132.5
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 15.8,
+    "height_pt": 71.5
+   }
+  }
+ ],
+ "text": "An experiment is carried out to investigate how the current I required to melt a wire varies\n2\nwith the diameter d of the wire.\nThe equipment is set up as shown in Fig. 2.1.\nA\nwire\nIt is suggested that Iand d are related by the equation\nI= pd q\nwhere p and q are constants.",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 5,
+   "bbox": [
+    177.0,
+    133.0,
+    390.5,
+    309.5
+   ],
+   "id": "9702_2009MJ_05_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 2.2",
+   "page": 6,
+   "bbox": [
+    76.5,
+    312.0,
+    527.0,
+    486.0
+   ],
+   "id": "9702_2009MJ_05_q02b_fig2-2",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2009MJ_05_q02ciii_grid1",
+   "caption": null,
+   "page": 7,
+   "bbox": [
+    42.3,
+    71.8,
+    525.8,
+    679.8
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [
+   "no mark scheme for 2(a), 2(b), 2(c)(i), 2(c)(ii), 2(c)(iii), 2(c)(iv), 2(d)"
+  ],
+  "status": "flagged"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      139.3,
+      527.0,
+      275.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 54.8,
+      "height_pt": 136.2
+     }
+    }
+   ],
+   "text": "A graph is plotted with lg Ion the y-axis and lg d on the x-axis. Express the gradient and\ny-intercept in terms of p and q.\ngradient = …………………………………\ny-intercept = …………………………………\n[1]",
+   "marks": 1,
+   "path": "2(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A graph is plotted with lg <i>I</i> on the <i>y</i>-axis and lg <i>d </i>on the<i> x</i>-axis. Express the gradient and <i>y</i>-intercept in terms of <i>p</i> and <i>q</i>.",
+     "text": "A graph is plotted with lg I on the y-axis and lg d on the x-axis. Express the gradient and y-intercept in terms of p and q."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "gradient ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "y-intercept ="
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 54.8
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      282.3,
+      527.0,
+      527.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 25.1,
+      "height_pt": 244.7
+     }
+    }
+   ],
+   "text": "Values of dand Iare given in Fig. 2.2.\nI / A\nlg (I / A)\nd / 10–5 m\nlg (d / 10–5 m)\n2.6 ± 0.1\n15\n3.5 ± 0.1\n19\n4.4 ± 0.1\n23\n5.4 ± 0.1\n27\n6.4 ± 0.1\n31\nCalculate and record values of lg (d / 10–5 m)and lg (I/ A) in Fig. 2.2. Include in the table\nthe absolute errors in lg (I/ A).\n[3]",
+   "marks": 3,
+   "path": "2(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Values of <i>d</i> and <i>I</i> are given in Fig. 2.2.",
+     "text": "Values of d and I are given in Fig. 2.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2009MJ_05_q02b_fig2-2",
+     "caption": "Fig. 2.2"
+    },
+    {
+     "type": "text",
+     "html": "Calculate and record values of lg (<i>d </i>/ 10<sup>–5</sup> m) and lg (<i>I</i> / A) in Fig. 2.2. Include in the table the absolute errors in lg (<i>I</i> / A).",
+     "text": "Calculate and record values of lg (d / 10–5 m) and lg (I / A) in Fig. 2.2. Include in the table the absolute errors in lg (I / A)."
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        541.6,
+        527.0,
+        561.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 0.8,
+        "height_pt": 19.4
+       }
+      }
+     ],
+     "text": "Plot a graph of lg (I/ A) against lg (d / 10–5 m). Include error bars for lg (I/ A).\n[2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of lg (<i>I</i> / A) against lg (<i>d </i>/ 10<sup>–5</sup> m). Include error bars for lg (<i>I</i>/ A).",
+       "text": "Plot a graph of lg (I / A) against lg (d / 10–5 m). Include error bars for lg (I/ A)."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        562.6,
+        527.0,
+        595.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 32.4
+       }
+      }
+     ],
+     "text": "Draw the line of best fit and a worst acceptable straight line on your graph. Both\nlines should be clearly labelled.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled.",
+       "text": "Draw the line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        596.6,
+        527.0,
+        759.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 132.8,
+        "height_pt": 162.4
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        69.5,
+        527.0,
+        683.0
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 46.5,
+        "height_pt": 613.5
+       }
+      }
+     ],
+     "text": "Determine the gradient of the line of best fit. Include the error in your answer.\ngradient = ………………………………… [2]\n0.85\n0.80\nlg (I/A)\n0.75\n0.70\n0.65\n0.60\n0.55\n0.50\n0.45\n0.40\n0.35\n1.15\n1.20\n1.25\n1.30\n1.35\n1.40\n1.45\n1.50\nlg (d/10-5 m)",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the line of best fit. Include the error in your answer.",
+       "text": "Determine the gradient of the line of best fit. Include the error in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 132.8
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "figure",
+       "id": "9702_2009MJ_05_q02ciii_grid1",
+       "caption": null
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 46.5
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        61.3,
+        527.0,
+        231.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 140.8,
+        "height_pt": 170.2
+       }
+      }
+     ],
+     "text": "Determine the y-intercept of the line of best fit. Include the error in your answer.\ny-intercept = ………………………………… [2]",
+     "marks": 2,
+     "path": "2(c)(iv)",
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the <i>y</i>-intercept of the line of best fit. Include the error in your answer.",
+       "text": "Determine the y-intercept of the line of best fit. Include the error in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "y-intercept ="
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 140.8
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "2(c)"
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      238.3,
+      527.0,
+      511.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 191.9,
+      "height_pt": 273.2
+     }
+    }
+   ],
+   "text": "Using your answers to (c)(iii) and (c)(iv), determine the values of p and q. Include the\nerror in your values. You need not give the units of p and q.\np = …………………………………\nq = …………………………………\n[3]",
+   "marks": 3,
+   "path": "2(d)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Using your answers to <b>(c)(iii)</b> and <b>(c)(iv)</b>, determine the values of <i>p</i> and <i>q</i>. Include the error in your values. You need not give the units of <i>p </i>and <i>q</i>.",
+     "text": "Using your answers to (c)(iii) and (c)(iv), determine the values of p and q. Include the error in your values. You need not give the units of p and q."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "p ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "q ="
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 191.9
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2009,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 5,
+ "variant": 0,
+ "paper_code": "9702/05",
+ "paper_type": "planning_analysis_evaluation",
+ "total_marks": 15,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "An experiment is carried out to investigate how the current <i>I</i> required to melt a wire varies with the diameter <i>d</i> of the wire.",
+   "text": "An experiment is carried out to investigate how the current I required to melt a wire varies with the diameter d of the wire."
+  },
+  {
+   "type": "text",
+   "html": "The equipment is set up as shown in Fig. 2.1.",
+   "text": "The equipment is set up as shown in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2009MJ_05_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "It is suggested that <i>I</i> and <i>d</i> are related by the equation",
+   "text": "It is suggested that I and d are related by the equation"
+  },
+  {
+   "type": "text",
+   "html": "<i>I</i> = <i>pd </i><i><sup>q</sup></i>",
+   "text": "I = pd q"
+  },
+  {
+   "type": "text",
+   "html": "where <i>p</i> and <i>q</i> are constants.",
+   "text": "where p and q are constants."
+  }
+ ]
+}
