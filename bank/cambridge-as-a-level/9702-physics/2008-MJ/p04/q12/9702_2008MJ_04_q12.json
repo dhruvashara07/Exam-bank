@@ -1,0 +1,264 @@
+{
+ "id": "9702_2008MJ_04_q12",
+ "number": 12,
+ "segments": [],
+ "text": "",
+ "marks": 9,
+ "figures": [],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 22,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      119.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 58.2
+     }
+    }
+   ],
+   "text": "Optic fibre transmission has, in some instances, replaced transmission using co-axial\ncables and wire pairs.\nOptic fibres have negligible cross-talk and are less noisy than co-axial cables.\nExplain what is meant by",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 22,
+       "bbox": [
+        30.0,
+        126.3,
+        570.0,
+        223.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 97.2
+       }
+      }
+     ],
+     "text": "cross-talk,\n..................................................................................................................................\n..................................................................................................................................\n..............................................................................................................................[2]",
+     "marks": 2,
+     "path": "12(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "12(a)(i)",
+       "text": "from a second (nearby) cable",
+       "codes": [
+        "M1",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          591.3,
+          559.0,
+          624.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "cross-talk,",
+       "text": "cross-talk,"
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 22,
+       "bbox": [
+        30.0,
+        230.3,
+        570.0,
+        327.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 97.2
+       }
+      }
+     ],
+     "text": "noise.\n..................................................................................................................................\n..................................................................................................................................\n..............................................................................................................................[2]",
+     "marks": 2,
+     "path": "12(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "12(a)(ii)",
+       "text": "that masks / added to / interferes with / distorts transmitted signal\n(allow this mark in (i) or (ii))",
+       "codes": [
+        "B1",
+        "B1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          629.2,
+          559.0,
+          675.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "noise.",
+       "text": "noise."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "12(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Optic fibre transmission has, in some instances, replaced transmission using co-axial",
+     "text": "Optic fibre transmission has, in some instances, replaced transmission using co-axial"
+    },
+    {
+     "type": "text",
+     "html": "cables and wire pairs. Optic fibres have negligible cross-talk and are less noisy than co-axial cables. Explain what is meant by",
+     "text": "cables and wire pairs. Optic fibres have negligible cross-talk and are less noisy than co-axial cables. Explain what is meant by"
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 22,
+     "bbox": [
+      30.0,
+      334.3,
+      570.0,
+      561.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "length = …… km  [5]",
+      "working_gap_pt": 145.8,
+      "height_pt": 227.2
+     }
+    }
+   ],
+   "text": "An optic fibre has a signal attenuation of 0.20 dB km–1.\nThe input signal to the optic fibre has a power of 26 mW. The receiver at the output of\nthe fibre has a noise power of 6.5 µW.\nCalculate the maximum uninterrupted length of optic fibre given that the signal-to-noise\nratio at the receiver must not be less than 30 dB.\nlength = ........................................... km  [5]",
+   "marks": 5,
+   "path": "12(b)",
+   "mark_scheme": [
+    {
+     "label": "12(b)",
+     "text": "–6\n–3\nW\n–3\n-3\n= 6.0 dB",
+     "codes": [
+      "C1",
+      "C1",
+      "C1",
+      "C1",
+      "A1",
+      "[5]"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        36.0,
+        692.5,
+        559.0,
+        779.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "An optic fibre has a signal attenuation of 0.20 dB km<sup>–1</sup>. The input signal to the optic fibre has a power of 26 mW. The receiver at the output of the fibre has a noise power of 6.5 µW. Calculate the maximum uninterrupted length of optic fibre given that the signal-to-noise ratio at the receiver must not be less than 30 dB.",
+     "text": "An optic fibre has a signal attenuation of 0.20 dB km–1. The input signal to the optic fibre has a power of 26 mW. The receiver at the output of the fibre has a noise power of 6.5 µW. Calculate the maximum uninterrupted length of optic fibre given that the signal-to-noise ratio at the receiver must not be less than 30 dB."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "length =",
+     "unit": "km"
+    },
+    {
+     "type": "marks",
+     "value": 5
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2008,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 0,
+ "paper_code": "9702/04",
+ "paper_type": "a_level_structured",
+ "total_marks": 9,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

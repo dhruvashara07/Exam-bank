@@ -1,0 +1,363 @@
+{
+ "id": "9702_2008MJ_04_q04",
+ "number": 4,
+ "segments": [],
+ "text": "",
+ "marks": 9,
+ "figures": [
+  {
+   "caption": "Fig. 4.1",
+   "page": 10,
+   "bbox": [
+    175.5,
+    204.0,
+    392.5,
+    309.5
+   ],
+   "id": "9702_2008MJ_04_q04b_fig4-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 4.2",
+   "page": 10,
+   "bbox": [
+    81.5,
+    357.0,
+    486.0,
+    742.0
+   ],
+   "id": "9702_2008MJ_04_q04b_fig4-2",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 10,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      158.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 97.2
+     }
+    }
+   ],
+   "text": "4\n(a) Define electric potential at a point.\n..........................................................................................................................................\n..........................................................................................................................................\n......................................................................................................................................[2]",
+   "marks": 2,
+   "path": "4(a)",
+   "mark_scheme": [
+    {
+     "label": "4(a)",
+     "text": "",
+     "codes": [
+      "M1",
+      "A1",
+      "[2]"
+     ],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        417.5,
+        559.0,
+        450.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> Define <i>electric potential</i> at a point.",
+     "text": "Define electric potential at a point."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 10,
+     "bbox": [
+      30.0,
+      165.3,
+      570.0,
+      744.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 46.5,
+      "height_pt": 578.7
+     }
+    }
+   ],
+   "text": "Two isolated point charges A and B are separated by a distance of 30.0 cm, as shown in\nFig. 4.1.\n30.0cm\nA\nB\nx\nThe charge at A is + 3.6 × 10–9 C.\nThe variation with distance x from A along AB of the potential V is shown in Fig. 4.2.\n600\nV / V\n400\n200\n0\n0\n5\n10\n15\n20\n25\n30\nx / cm\n–200\n–400\n–600",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        30.0,
+        61.3,
+        570.0,
+        106.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "x = …… cm  [1]",
+        "working_gap_pt": 15.8,
+        "height_pt": 45.2
+       }
+      }
+     ],
+     "text": "State the value of x at which the potential is zero.\nx = ........................................... cm  [1]",
+     "marks": 1,
+     "path": "4(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "4(b)(i)",
+       "text": "",
+       "codes": [
+        "A1",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          468.1,
+          559.0,
+          488.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State the value of <i>x</i> at which the potential is zero.",
+       "text": "State the value of x at which the potential is zero."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "x =",
+       "unit": "cm"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        30.0,
+        113.3,
+        570.0,
+        288.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "charge = …… C  [3]",
+        "working_gap_pt": 145.8,
+        "height_pt": 175.2
+       }
+      }
+     ],
+     "text": "Use your answer in (i) to determine the charge at B.\ncharge = ........................................... C  [3]",
+     "marks": 3,
+     "path": "4(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "4(b)(ii)",
+       "text": "= 0\nA\nB\n–9\n–2\n–2\n(3.6 × 10 ) / (4πε × 18 × 10 ) + q / (4πε × 12 × 10 ) = 0\n0\n0\n–9\nq = –2.4 × 10\nC\n–9\n(use of V = V giving 2.4 × 10\nC scores one mark)\nA\nB",
+       "codes": [
+        "C1",
+        "C1",
+        "A1",
+        "[3]"
+       ],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          493.4,
+          559.0,
+          555.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Use your answer in <b>(i)</b> to determine the charge at B.",
+       "text": "Use your answer in (i) to determine the charge at B."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "charge =",
+       "unit": "C"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "4(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Two isolated point charges A and B are separated by a distance of 30.0 cm, as shown in Fig. 4.1.",
+     "text": "Two isolated point charges A and B are separated by a distance of 30.0 cm, as shown in Fig. 4.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2008MJ_04_q04b_fig4-1",
+     "caption": "Fig. 4.1"
+    },
+    {
+     "type": "text",
+     "html": "The charge at A is + 3.6 × 10<sup>–9</sup> C. The variation with distance <i>x</i> from A along AB of the potential <i>V</i> is shown in Fig. 4.2.",
+     "text": "The charge at A is + 3.6 × 10–9 C. The variation with distance x from A along AB of the potential V is shown in Fig. 4.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2008MJ_04_q04b_fig4-2",
+     "caption": "Fig. 4.2"
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 11,
+     "bbox": [
+      30.0,
+      295.3,
+      570.0,
+      431.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 136.2
+     }
+    }
+   ],
+   "text": "A small test charge is now moved along the line AB in (b) from x = 5.0 cm to x = 27 cm.\nState and explain the value of x at which the force on the test charge will be maximum.\n..........................................................................................................................................\n..........................................................................................................................................\n..........................................................................................................................................\n......................................................................................................................................[3]",
+   "marks": 3,
+   "path": "4(c)",
+   "mark_scheme": [
+    {
+     "label": "4(c)",
+     "text": "",
+     "codes": [
+      "B1",
+      "B1",
+      "B1",
+      "[3]"
+     ],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        571.8,
+        559.0,
+        618.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A small test charge is now moved along the line AB in <b>(b)</b> from <i>x</i> = 5.0 cm to <i>x</i> = 27 cm. State and explain the value of <i>x</i> at which the force on the test charge will be maximum.",
+     "text": "A small test charge is now moved along the line AB in (b) from x = 5.0 cm to x = 27 cm. State and explain the value of x at which the force on the test charge will be maximum."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 4
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2008,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 0,
+ "paper_code": "9702/04",
+ "paper_type": "a_level_structured",
+ "total_marks": 9,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

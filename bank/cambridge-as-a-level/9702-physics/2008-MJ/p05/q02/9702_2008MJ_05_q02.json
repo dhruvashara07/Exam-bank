@@ -1,0 +1,640 @@
+{
+ "id": "9702_2008MJ_05_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    61.3,
+    570.0,
+    379.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 92.0,
+    "height_pt": 318.2
+   }
+  },
+  {
+   "page": 6,
+   "bbox": [
+    30.0,
+    61.0,
+    527.0,
+    370.0
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 21.2,
+    "height_pt": 309.0
+   }
+  }
+ ],
+ "text": "2\nA radioactive source was placed facing a Geiger-Müller tube. An experiment was carried out\nto investigate how the count rate registered by the tube varied with the thickness of a lead\nabsorber placed between the source and the tube.\nThe equipment was set up as shown in Fig. 2.1.\nx\nratemeter\nradioactive\nGeiger-Müller\nlead\nsource\ntube\nabsorber\nThe count rate R reaching the Geiger-Müller tube from the source was recorded for different\nthicknesses x of the lead absorbers.\nValues of x and R are given in Fig. 2.2.\nR / s–1\nx / m\n0.0050\n750 ± 20\n0.0100\n580 ± 20\n0.0150\n430 ± 20\n0.0200\n330 ± 20\n0.0250\n250 ± 20\n0.0300\n190 ± 20\nIt is suggested that R and x are related by the formula\nR = R 0e–ρηx\nwhere R0 is the count rate with no absorbers, ρ is the density of lead and η is a quantity\ncalled the mass absorption coefficient.",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 5,
+   "bbox": [
+    88.0,
+    137.0,
+    480.0,
+    340.5
+   ],
+   "id": "9702_2008MJ_05_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 2.2",
+   "page": 6,
+   "bbox": [
+    116.0,
+    87.0,
+    527.0,
+    277.0
+   ],
+   "id": "9702_2008MJ_05_q02_fig2-2",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "id": "9702_2008MJ_05_q02ciii_grid1",
+   "caption": null,
+   "page": 7,
+   "bbox": [
+    47.6,
+    74.9,
+    524.5,
+    679.8
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      376.5,
+      527.0,
+      461.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "gradient =  ……",
+      "working_gap_pt": 15.8,
+      "height_pt": 84.5
+     }
+    }
+   ],
+   "text": "If a graph of In R against x were plotted, what quantities in the above equation would\nthe gradient and y-intercept represent?\ngradient =  .....................................................\ny -intercept =  ................................................. [1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "0\ne\n0",
+     "codes": [
+      "[1]"
+     ],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        96.0,
+        559.0,
+        129.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "If a graph of In <i>R</i> against <i>x</i> were plotted, what quantities in the above equation would the gradient and <i>y</i>-intercept represent?",
+     "text": "If a graph of In R against x were plotted, what quantities in the above equation would the gradient and y-intercept represent?"
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "gradient ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "y -intercept ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      467.5,
+      527.0,
+      500.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 32.5
+     }
+    }
+   ],
+   "text": "Calculate and record values of In R in the table. Include in the table the absolute errors\nin In R.\n[3]",
+   "marks": 3,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "–1\nln (R / s )\nErrors in ln R\n6.620 or 6.62\n± 0.02 – 0.03\n6.363 or 6.36\n± 0.03\n6.064 or 6.06\n± 0.05\n5.799 or 5.80\n± 0.06\n5.521 or 5.52\n± 0.08\n5.247 or 5.25\n± 0.10 – 0.11",
+     "codes": [
+      "[1]",
+      "[1]",
+      "[1]"
+     ],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        144.3,
+        559.0,
+        378.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Calculate and record values of In <i>R</i> in the table. Include in the table the absolute errors in In <i>R</i>.",
+     "text": "Calculate and record values of In R in the table. Include in the table the absolute errors in In R."
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        506.5,
+        527.0,
+        539.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 32.5
+       }
+      }
+     ],
+     "text": "Plot a graph of In R on the y-axis against x on the x-axis. Include error bars for In R.\n[2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "Error bars in ln R plotted correctly. Check x = 0.0300 m. Allow ecf.",
+       "codes": [
+        "[1]",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          393.8,
+          559.0,
+          427.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of In <i>R</i> on the <i>y</i>-axis against <i>x</i> on the <i>x</i>-axis. Include error bars for In <i>R</i>.",
+       "text": "Plot a graph of In R on the y-axis against x on the x-axis. Include error bars for In R."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        545.5,
+        527.0,
+        578.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 32.5
+       }
+      }
+     ],
+     "text": "Draw the best-fit straight line and a worst acceptable straight line on your graph.\nBoth lines should be clearly labelled.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "Worst acceptable straight line. Line should be clearly labelled.",
+       "codes": [
+        "[1]",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          430.6,
+          559.0,
+          464.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the best-fit straight line and a worst acceptable straight line on your graph. Both lines should be clearly labelled.",
+       "text": "Draw the best-fit straight line and a worst acceptable straight line on your graph. Both lines should be clearly labelled."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        584.5,
+        527.0,
+        747.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient =  …… [2]",
+        "working_gap_pt": 132.8,
+        "height_pt": 162.5
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        73.0,
+        527.0,
+        681.0
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 47.0,
+        "height_pt": 608.0
+       }
+      }
+     ],
+     "text": "Determine the gradient of the best-fit line. Include the error in your answer.\ngradient =  ................................................ [2]\n7.0\n6.8\nIn (R / s–1)\n6.6\n6.4\n6.2\n6.0\n5.8\n5.6\n5.4\n5.2\n5.0\n0\n0.0050\n0.0100\n0.0150\n0.0200\n0.0250\n0.0300\n0.0350\nx / m",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iii)",
+       "text": "Award this mark if in range –54.0 to –56.0.\nIf out of range, check the read offs. Work to half a small square.\nThe triangle used should be greater than half the length of the drawn line.\nError in gradient\nMethod of determining absolute error. Expect to see difference between gradient\nfrom best-fit line and the worst acceptable line correctly evaluated.",
+       "codes": [
+        "[1]",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          467.4,
+          559.0,
+          575.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the best-fit line. Include the error in your answer.",
+       "text": "Determine the gradient of the best-fit line. Include the error in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "figure",
+       "id": "9702_2008MJ_05_q02ciii_grid1",
+       "caption": null
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 47.0
+      }
+     ]
+    }
+   ],
+   "path": "2(c)"
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      61.3,
+      527.0,
+      256.3
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "η =  …… [3]",
+      "working_gap_pt": 144.8,
+      "height_pt": 195.0
+     }
+    }
+   ],
+   "text": "The density of lead is given as 11 300 kg m–3. Using the answer to (c)(iii) determine the\nvalue of η. Include the error in your value. Include an appropriate unit.\nη =  ................................................ [3]",
+   "marks": 3,
+   "path": "2(d)",
+   "mark_scheme": [
+    {
+     "label": "2(d)",
+     "text": "2\n–1",
+     "codes": [
+      "[1]",
+      "[1]",
+      "[1]"
+     ],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        590.4,
+        559.0,
+        661.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The density of lead is given as 11 300 kg m<sup>–3</sup>. Using the answer to <b>(c)(iii) </b>determine the value of η. Include the error in your value. Include an appropriate unit.",
+     "text": "The density of lead is given as 11 300 kg m–3. Using the answer to (c)(iii) determine the value of η. Include the error in your value. Include an appropriate unit."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "η ="
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "e",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      256.3,
+      527.0,
+      728.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "x =  …… m  [2]",
+      "working_gap_pt": 143.8,
+      "height_pt": 472.2
+     }
+    }
+   ],
+   "text": "Use your answer from (d) to determine the thickness of lead required to reduce R to\n10% of R0. Include the error in your value.\nx =  ........................................... m  [2]",
+   "marks": 2,
+   "path": "2(e)",
+   "mark_scheme": [
+    {
+     "label": "2(e)",
+     "text": "",
+     "codes": [
+      "[1]",
+      "[1]"
+     ],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        676.7,
+        559.0,
+        748.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Use your answer from <b>(d) </b> to determine the thickness of lead required to reduce <i>R</i> to 10% of<i> R</i><sub>0</sub>. Include the error in your value.",
+     "text": "Use your answer from (d) to determine the thickness of lead required to reduce R to 10% of R0. Include the error in your value."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "x =",
+     "unit": "m"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "mark_scheme": [
+  {
+   "label": "2",
+   "text": "",
+   "codes": [],
+   "segments": [
+    {
+     "page": 3,
+     "bbox": [
+      36.0,
+      71.9,
+      559.0,
+      92.6
+     ]
+    }
+   ]
+  }
+ ],
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2008,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 5,
+ "variant": 0,
+ "paper_code": "9702/05",
+ "paper_type": "planning_analysis_evaluation",
+ "total_marks": 15,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A radioactive source was placed facing a Geiger-Müller tube. An experiment was carried out to investigate how the count rate registered by the tube varied with the thickness of a lead absorber placed between the source and the tube.",
+   "text": "A radioactive source was placed facing a Geiger-Müller tube. An experiment was carried out to investigate how the count rate registered by the tube varied with the thickness of a lead absorber placed between the source and the tube."
+  },
+  {
+   "type": "text",
+   "html": "The equipment was set up as shown in Fig. 2.1.",
+   "text": "The equipment was set up as shown in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2008MJ_05_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "The count rate <i>R</i> reaching the Geiger-Müller tube from the source was recorded for different thicknesses <i>x</i> of the lead absorbers.",
+   "text": "The count rate R reaching the Geiger-Müller tube from the source was recorded for different thicknesses x of the lead absorbers."
+  },
+  {
+   "type": "text",
+   "html": "Values of <i>x</i> and <i>R</i> are given in Fig. 2.2.",
+   "text": "Values of x and R are given in Fig. 2.2."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2008MJ_05_q02_fig2-2",
+   "caption": "Fig. 2.2"
+  },
+  {
+   "type": "text",
+   "html": "It is suggested that <i>R</i> and <i>x</i> are related by the formula",
+   "text": "It is suggested that R and x are related by the formula"
+  },
+  {
+   "type": "text",
+   "html": "ρη<i>x</i>",
+   "text": "ρηx"
+  },
+  {
+   "type": "text",
+   "html": "<i>R </i>=<i> R </i><sub>0</sub>e<sup>–</sup>",
+   "text": "R = R 0e–"
+  },
+  {
+   "type": "text",
+   "html": "where <i>R</i><sub>0</sub> is the count rate with no absorbers, ρ is the density of lead and η is a quantity called the mass absorption coefficient.",
+   "text": "where R0 is the count rate with no absorbers, ρ is the density of lead and η is a quantity called the mass absorption coefficient."
+  }
+ ]
+}
