@@ -1,0 +1,457 @@
+{
+ "id": "9702_2008ON_04_q10",
+ "number": 10,
+ "segments": [],
+ "text": "",
+ "marks": 16,
+ "figures": [
+  {
+   "caption": "Fig. 10.1",
+   "page": 18,
+   "bbox": [
+    119.5,
+    106.0,
+    448.0,
+    298.0
+   ],
+   "id": "9702_2008ON_04_q10a_fig10-1",
+   "part": "(a)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 10.2",
+   "page": 19,
+   "bbox": [
+    87.5,
+    103.5,
+    482.5,
+    346.5
+   ],
+   "id": "9702_2008ON_04_q10b_fig10-2",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 18,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      300.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 70.0,
+      "height_pt": 238.7
+     }
+    }
+   ],
+   "text": "The circuit for an amplifier incorporating an ideal operational amplifier (op-amp) is shown\nin Fig. 10.1.\nR2\n+9V\nR1\n–\nP\n+\n–9V\nVIN\nVOUT",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 18,
+       "bbox": [
+        30.0,
+        306.8,
+        570.0,
+        508.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 5,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 201.2
+       }
+      }
+     ],
+     "text": "State\n1.  the name of this type of amplifier circuit,\n..............................................................................................................................[1]\n2.  why the point P is referred to as a virtual earth.\n..................................................................................................................................\n..................................................................................................................................\n..................................................................................................................................\n..............................................................................................................................[3]",
+     "marks": 4,
+     "path": "10(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "10(a)(i)",
+       "text": "2. gain of op-amp is very large / infinite\nnon-inverting input is at earth / 0 V\nfor amplifier not to saturate, P must be at about earth / 0 V",
+       "codes": [
+        "B1",
+        "[1]",
+        "B1",
+        "B1",
+        "B1",
+        "[3]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          273.8,
+          559.0,
+          332.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State",
+       "text": "State"
+      },
+      {
+       "type": "text",
+       "html": "<b> 1.</b> the name of this type of amplifier circuit,",
+       "text": "1. the name of this type of amplifier circuit,"
+      },
+      {
+       "type": "text",
+       "html": "<b> 2.</b> why the point P is referred to as a <i>virtual earth</i>.",
+       "text": "2. why the point P is referred to as a virtual earth."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 5
+      },
+      {
+       "type": "marks",
+       "value": 4
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 18,
+       "bbox": [
+        30.0,
+        514.8,
+        570.0,
+        789.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 192.7,
+        "height_pt": 274.2
+       }
+      }
+     ],
+     "text": "Show that the gain G of this amplifier circuit is given by the expression\nR2\nG = –\n–––\n.\nR1\nExplain your working.\n[4]",
+     "marks": 4,
+     "path": "10(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "10(a)(ii)",
+       "text": "(so) current in R = current in R\n1\n2\nI = V\n/ R\nIN\n1\nI = – V\n/ R\n(minus sign can be in either of the equations)\nOUT\n2\nhence gain = V\n/ V\n= –R / R\nOUT\nIN\n2\n1",
+       "codes": [
+        "B1",
+        "B1",
+        "B1",
+        "B1",
+        "A0",
+        "[4]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          337.0,
+          559.0,
+          409.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Show that the gain <i>G</i> of this amplifier circuit is given by the expression",
+       "text": "Show that the gain G of this amplifier circuit is given by the expression"
+      },
+      {
+       "type": "text",
+       "html": "<i>R</i><sub>2</sub>",
+       "text": "R2"
+      },
+      {
+       "type": "text",
+       "html": "<i>G</i> = – ––– .",
+       "text": "G = – ––– ."
+      },
+      {
+       "type": "text",
+       "html": "<i>R</i><sub>1</sub>",
+       "text": "R1"
+      },
+      {
+       "type": "text",
+       "html": "Explain your working.",
+       "text": "Explain your working."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 192.7
+      },
+      {
+       "type": "marks",
+       "value": 4
+      }
+     ]
+    }
+   ],
+   "path": "10(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The circuit for an amplifier incorporating an ideal operational amplifier (op-amp) is shown",
+     "text": "The circuit for an amplifier incorporating an ideal operational amplifier (op-amp) is shown"
+    },
+    {
+     "type": "text",
+     "html": "in Fig. 10.1.",
+     "text": "in Fig. 10.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2008ON_04_q10a_fig10-1",
+     "caption": "Fig. 10.1"
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 19,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      400.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 67.8,
+      "height_pt": 339.2
+     }
+    }
+   ],
+   "text": "The circuit of Fig. 10.1 is modified by connecting a light-dependent resistor (LDR) as\nshown in Fig. 10.2.\nR2\n+9V\nR1\n–\n+\n–9V\nVIN\n= +1.2V\nVOUT\nV\nThe resistances R1 and R2 are 5.0 kΩ and 50 kΩ respectively.\nThe input voltage VIN is +1.2 V. A high-resistance voltmeter measures the output VOUT.\nThe circuit is used to monitor low light intensities.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 19,
+       "bbox": [
+        30.0,
+        406.9,
+        570.0,
+        796.1
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 2,
+        "answer_line": "reading =  …… V [3]",
+        "working_gap_pt": 144.6,
+        "height_pt": 389.2
+       }
+      }
+     ],
+     "text": "Determine the voltmeter reading for light intensities such that the LDR has a\nresistance of\n1.  100 kΩ,\nreading =  .............................................. V [3]\n2.  10 kΩ.\nreading =  .............................................. V [2]",
+     "marks": 5,
+     "path": "10(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "10(b)(i)",
+       "text": "gain (= 33.3 / 5) = 6.66\nV\n(= 6.66 × 1.2) = 8.0 V\n(+ or – acceptable, allow 1 s.f.)\nOUT\n2. feedback resistance = 8.33 kΩ\nV\n(= {6.66 × 1.2} / 5) = 2.0 V (+ or – acceptable, allow 1 s.f.)\nOUT",
+       "codes": [
+        "C1",
+        "C1",
+        "A1",
+        "[3]",
+        "C1",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          426.8,
+          559.0,
+          501.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the voltmeter reading for light intensities such that the LDR has a resistance of",
+       "text": "Determine the voltmeter reading for light intensities such that the LDR has a resistance of"
+      },
+      {
+       "type": "text",
+       "html": "<b>1. </b>100 kΩ,",
+       "text": "1. 100 kΩ,"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "reading =",
+       "unit": "V"
+      },
+      {
+       "type": "text",
+       "html": "<b>2. </b>10 kΩ.",
+       "text": "2. 10 kΩ."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "reading =",
+       "unit": "V"
+      },
+      {
+       "type": "marks",
+       "value": 5
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 20,
+       "bbox": [
+        30.0,
+        61.3,
+        570.0,
+        236.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 5,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 175.2
+       }
+      }
+     ],
+     "text": "The light incident on the LDR is provided by a single lamp. Use your answers in (i)\nto describe and explain qualitatively the variation of the voltmeter reading as the\nlamp is moved away from the LDR.\n..................................................................................................................................\n..................................................................................................................................\n..................................................................................................................................\n..................................................................................................................................\n..............................................................................................................................[3]",
+     "marks": 3,
+     "path": "10(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "10(b)(ii)",
+       "text": "Feedback / LDR resistance increases\nvoltmeter reading increases / becomes more negative",
+       "codes": [
+        "M1",
+        "M1",
+        "A1",
+        "[3]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          505.3,
+          559.0,
+          551.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The light incident on the LDR is provided by a single lamp. Use your answers in <b>(i)</b> to describe and explain qualitatively the variation of the voltmeter reading as the lamp is moved away from the LDR.",
+       "text": "The light incident on the LDR is provided by a single lamp. Use your answers in (i) to describe and explain qualitatively the variation of the voltmeter reading as the lamp is moved away from the LDR."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 5
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "10(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The circuit of Fig. 10.1 is modified by connecting a light-dependent resistor (LDR) as shown in Fig. 10.2.",
+     "text": "The circuit of Fig. 10.1 is modified by connecting a light-dependent resistor (LDR) as shown in Fig. 10.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2008ON_04_q10b_fig10-2",
+     "caption": "Fig. 10.2"
+    },
+    {
+     "type": "text",
+     "html": "The resistances <i>R</i><sub>1</sub> and <i>R</i><sub>2</sub> are 5.0 kΩ and 50 kΩ respectively. The input voltage <i>V</i><sub>IN</sub> is +1.2 V. A high-resistance voltmeter measures the output <i>V</i><sub>OUT</sub>. The circuit is used to monitor low light intensities.",
+     "text": "The resistances R1 and R2 are 5.0 kΩ and 50 kΩ respectively. The input voltage VIN is +1.2 V. A high-resistance voltmeter measures the output VOUT. The circuit is used to monitor low light intensities."
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2008,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 0,
+ "paper_code": "9702/04",
+ "paper_type": "a_level_structured",
+ "total_marks": 16,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

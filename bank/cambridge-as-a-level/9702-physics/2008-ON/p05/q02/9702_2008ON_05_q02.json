@@ -1,0 +1,698 @@
+{
+ "id": "9702_2008ON_05_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    61.3,
+    570.0,
+    408.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 74.5,
+    "height_pt": 346.7
+   }
+  },
+  {
+   "page": 6,
+   "bbox": [
+    30.0,
+    61.0,
+    527.0,
+    363.5
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 27.4,
+    "height_pt": 302.5
+   }
+  }
+ ],
+ "text": "2\nAn experiment was carried out to investigate how the diameter d of the path of a beam of\nelectrons varied with the accelerating voltage V when a magnetic field of flux density B was\napplied at right angles to the electron beam.\nThe equipment was set up as shown in Fig. 2.1.\n+\nd\nV\n–\nelectron gun\nThe diameter d was recorded for different voltages V.\nValues of Vand d are given in Fig. 2.2.\nV/ V\nd / 10–2 m\nd 2 / 10–4 m2\n500\n2.1  0.1\n1000\n2.8  0.1\n1500\n3.4  0.1\n2000\n3.9  0.1\n2500\n4.3  0.1\n3000\n4.7  0.1\nIt is suggested that V and d are related by the formula\ne\n8V\n––\nm =\n––––\nB 2d 2\nwhere e is the charge on the electron and m is the electron mass.",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 5,
+   "bbox": [
+    123.0,
+    142.0,
+    445.5,
+    380.0
+   ],
+   "id": "9702_2008ON_05_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 2.2",
+   "page": 6,
+   "bbox": [
+    133.5,
+    94.0,
+    527.0,
+    283.5
+   ],
+   "id": "9702_2008ON_05_q02_fig2-2",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "id": "9702_2008ON_05_q02ciii_grid1",
+   "caption": null,
+   "page": 7,
+   "bbox": [
+    55.6,
+    62.5,
+    512.6,
+    731.5
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      370.3,
+      527.0,
+      480.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 1,
+      "answer_line": null,
+      "working_gap_pt": 67.8,
+      "height_pt": 110.2
+     }
+    }
+   ],
+   "text": "A graph of d 2 on the y-axis against V on the x-axis is to be plotted. Write down an\nexpression for the gradient in terms of e, m and B.\n.............................................. [1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "A1\n8m\n8\nAllow gradient =\n2\n2\ne\neB\nB\nm",
+     "codes": [
+      "2"
+     ],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        115.6,
+        559.0,
+        151.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A graph of <i>d </i><sup>2</sup> on the <i>y</i>-axis against <i>V</i> on the <i>x</i>-axis is to be plotted. Write down an expression for the gradient in terms of <i>e</i>, <i>m</i> and <i>B</i>.",
+     "text": "A graph of d 2 on the y-axis against V on the x-axis is to be plotted. Write down an expression for the gradient in terms of e, m and B."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 1
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      487.3,
+      527.0,
+      519.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 2.1,
+      "height_pt": 32.2
+     }
+    }
+   ],
+   "text": "Calculate and record values of (d 2 / 10–4 m2) in Fig. 2.2. Include in the table the absolute\nerrors in d 2.\n[3]",
+   "marks": 3,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "T1\nIgnore significant figures\n4.4 or 4.41\n7.8 or 7.84\n12 or 11.6 (or 11.56)\n15 or 15.2 (or 15.21)\n18 or 18.5 (or 18.49)\n22 or 22.1 (or 22.09)\nT2\nAll values given to two or three\nMust be to two or three significant figures. A\nsignificant figures.\nmixture of 2s.f. and 3s.f. is allowed.\nE1\n± 0.4 (allow ± 0.5), ± 0.6, ± 0.7,\nAllow more than one significant figure.\n± 0.8, ± 0.9, ± 0.9 or ± 1.0",
+     "codes": [],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        151.1,
+        559.0,
+        299.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Calculate and record values of (<i>d </i><sup>2</sup> / 10<sup>–4</sup> m<sup>2</sup>) in Fig. 2.2. Include in the table the absolute errors in <i>d </i><sup>2</sup>.",
+     "text": "Calculate and record values of (d 2 / 10–4 m2) in Fig. 2.2. Include in the table the absolute errors in d 2."
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        526.3,
+        527.0,
+        558.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 2.8,
+        "height_pt": 32.2
+       }
+      }
+     ],
+     "text": "Plot a graph of d 2 on the y-axis against V on the x-axis. Include error bars for d 2.\n[2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "G1\nSix points plotted correctly.\nMust be within half a small square. Use\ntransparency. E.c.f. allowed from table.\n2\nE2\nError bars in d plotted correctly.\nCheck first and last point. Must be accurate\nwithin half a small square.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          299.7,
+          559.0,
+          360.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of <i>d </i><sup>2</sup> on the <i>y</i>-axis against <i>V</i> on the <i>x</i>-axis. Include error bars for <i>d </i><sup>2</sup>.",
+       "text": "Plot a graph of d 2 on the y-axis against V on the x-axis. Include error bars for d 2."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        560.3,
+        527.0,
+        592.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 32.2
+       }
+      }
+     ],
+     "text": "Draw the best-fit straight line and a worst acceptable straight line on your graph.\nBoth lines should be clearly labelled.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "G2\nLine of best fit.\nIf points are plotted correctly then lower end\nof line should pass between (150, 2) and\n(200, 2) and upper end of line should pass\nbetween (3200, 24) and (3250, 23.7). Allow\ne.c.f. from points plotted incorrectly –\nexaminer judgement.\nG3\nWorst acceptable straight line.\nLine should be clearly labelled or dashed.\nSteepest or shallowest possible\nShould pass from top of top error bar to\nline that passes through all the\nbottom of bottom error bar or bottom of top\nerror bars.\nerror bar to top of bottom error bar. Mark\nscored only if error bars are plotted.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          360.3,
+          559.0,
+          506.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the best-fit straight line and a worst acceptable straight line on your graph. Both lines should be clearly labelled.",
+       "text": "Draw the best-fit straight line and a worst acceptable straight line on your graph. Both lines should be clearly labelled."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        594.3,
+        527.0,
+        790.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient = …… [2]",
+        "working_gap_pt": 166.8,
+        "height_pt": 196.2
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        60.5,
+        527.0,
+        732.5
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 47.5,
+        "height_pt": 672.0
+       }
+      }
+     ],
+     "text": "Determine the gradient of the best-fit line. Include the error in your answer.\ngradient = ............................. [2]\n24\n22\n20\n18\n16\n14\nd 2/10–4m2\n12\n10\n8\n6\n4\n2 0\n500\n1000\n1500\n2000\n2500\n3000\nV/V",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme_on": "2(c)",
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the best-fit line. Include the error in your answer.",
+       "text": "Determine the gradient of the best-fit line. Include the error in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "figure",
+       "id": "9702_2008ON_05_q02ciii_grid1",
+       "caption": null
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 47.5
+      }
+     ]
+    }
+   ],
+   "path": "2(c)",
+   "mark_scheme": [
+    {
+     "label": "2(c)",
+     "text": "C1\nGradient of best fit line.\nThe triangle used should be greater than half\nthe length of the drawn line. Check the read\noffs. Work to half a small square. Do not\npenalise POT.\nIf points and BFL correct then gradient should\nbe in numerical range (7.00 – 7.35) (× 10 ).\nE3\nError in gradient\nMethod of determining absolute error.\nDifference in worst gradient and gradient.",
+     "codes": [],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        506.4,
+        559.0,
+        617.6
+       ]
+      }
+     ]
+    },
+    {
+     "label": "2(c)",
+     "text": "1. Uncertainty = gradient of line of best fit – gradient of worst acceptable line\n2. Uncertainty = ½ (steepest worst line gradient – shallowest worst line gradient)",
+     "codes": [],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        285.1,
+        559.0,
+        343.9
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      61.3,
+      527.0,
+      281.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "m = …… [3]",
+      "working_gap_pt": 153.3,
+      "height_pt": 220.2
+     }
+    }
+   ],
+   "text": "The magnetic flux density B of the magnetic field is 7.9 × 10–3 T. Using the answer to\n(c)(iii), determine the value of e\nm. Include the error in your value and an appropriate\n––\nunit.\ne\nm = .............................................................. [3]\n––",
+   "marks": 3,
+   "path": "2(d)",
+   "mark_scheme": [
+    {
+     "label": "2(d)",
+     "text": "2\nC2\ne/m = 8/(gradient × B )\nGradient must be used.\n5\n= 1.28 × 10 /gradient\nAllow e.c.f. from (c) (iii) but penalise POT.\n11\n= 1.8 × 10\nIf gradient within range given, then e/m in\n11\nrange (1.74 – 1.83) × 10 .\nE4\nMethod of determining error in e/m.\nUses worst gradient and finds difference.\nAllow fractional error methods.\nDo not check calculation.\n–1\n–2 –2\nC3\nUnit of e/m: C kg .\nAccept V m\nT .",
+     "codes": [],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        617.6,
+        559.0,
+        742.9
+       ]
+      }
+     ]
+    },
+    {
+     "label": "2(d)",
+     "text": "e\n∆\n∆gradient\nm\n=\ne\ngradient\nm",
+     "codes": [],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        361.0,
+        559.0,
+        441.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The magnetic flux density <i>B</i> of the magnetic field is 7.9 × 10<sup>–3</sup> T. Using the answer to",
+     "text": "The magnetic flux density B of the magnetic field is 7.9 × 10–3 T. Using the answer to"
+    },
+    {
+     "type": "text",
+     "html": "<i>e</i>",
+     "text": "e"
+    },
+    {
+     "type": "text",
+     "html": ", determine the value of –– . Include the error in your value and an appropriate",
+     "text": ", determine the value of –– . Include the error in your value and an appropriate"
+    },
+    {
+     "type": "text",
+     "html": "<i>m</i>",
+     "text": "m"
+    },
+    {
+     "type": "text",
+     "html": "unit.",
+     "text": "unit."
+    },
+    {
+     "type": "text",
+     "html": "<i>e</i>",
+     "text": "e"
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "–– ="
+    },
+    {
+     "type": "text",
+     "html": "<i>m</i>",
+     "text": "m"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "e",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      282.3,
+      527.0,
+      522.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "B = …… T [2]",
+      "working_gap_pt": 184.8,
+      "height_pt": 240.2
+     }
+    }
+   ],
+   "text": "The experiment is repeated with a different magnetic flux density. When V is 500 V, the\nmeasured value of d is (3.8 ± 0.1) × 10–2  m. Using your answer to (d), determine a value\nfor the new magnetic flux density, B. Include the error in your value.\nB = .................................................. T [2]",
+   "marks": 2,
+   "path": "2(e)",
+   "mark_scheme": [
+    {
+     "label": "2(e)",
+     "text": "-3\nC4\n3.80 – 4.00 × 10\n8×500\nCheck method. B =\n[If POT in (d) allow 0.38 – 0.40]\ne\n×(3.8×10\nm\nAnswer must be in range given.\nE5\nMethod for determining largest\nThis mark can only be scored if B is in range.\nerror in correct value of B.\nExpect to see similar calculation to above\n–2 2\nwith largest e/m x (3.9 × 10 ) or\n–2 2\nsmallest e/m x (3.7 × 10 ) .\nAllow fractional error methods.",
+     "codes": [],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        75.3,
+        559.0,
+        280.6
+       ]
+      }
+     ]
+    },
+    {
+     "label": "2(e)",
+     "text": "Substitution method to find worst acceptable B using either\n–2 2\nlargest e/m × (3.9 × 10 ) or\n–2 2\nsmallest e/m × (3.7 × 10 ) .\n∆\ne\n\n∆\ne\n\n∆B\n1\n2∆d\n∆d\n\nm\n =\nm\n\n+\n+\n=\n e\n\n\n\ne\n2\n2\nB\nd\nd\n m\n\n\n\nm",
+     "codes": [],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        459.3,
+        559.0,
+        567.9
+       ]
+      },
+      {
+       "page": 5,
+       "bbox": [
+        36.0,
+        56.9,
+        559.0,
+        626.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The experiment is repeated with a different magnetic flux density. When <i>V</i> is 500 V, the measured value of <i>d</i> is (3.8 ± 0.1) × 10<sup>–2 </sup> m. Using your answer to <b>(d)</b>, determine a value for the new magnetic flux density, <i>B</i>. Include the error in your value.",
+     "text": "The experiment is repeated with a different magnetic flux density. When V is 500 V, the measured value of d is (3.8 ± 0.1) × 10–2 m. Using your answer to (d), determine a value for the new magnetic flux density, B. Include the error in your value."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "B =",
+     "unit": "T"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "mark_scheme": [
+  {
+   "label": "2",
+   "text": "Expected Answer\nAdditional Guidance",
+   "codes": [],
+   "segments": [
+    {
+     "page": 3,
+     "bbox": [
+      36.0,
+      71.9,
+      559.0,
+      115.6
+     ]
+    }
+   ]
+  }
+ ],
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2008,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 5,
+ "variant": 0,
+ "paper_code": "9702/05",
+ "paper_type": "planning_analysis_evaluation",
+ "total_marks": 15,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "An experiment was carried out to investigate how the diameter <i>d</i> of the path of a beam of electrons varied with the accelerating voltage <i>V</i> when a magnetic field of flux density <i>B</i> was applied at right angles to the electron beam.",
+   "text": "An experiment was carried out to investigate how the diameter d of the path of a beam of electrons varied with the accelerating voltage V when a magnetic field of flux density B was applied at right angles to the electron beam."
+  },
+  {
+   "type": "text",
+   "html": "The equipment was set up as shown in Fig. 2.1.",
+   "text": "The equipment was set up as shown in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2008ON_05_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "The diameter <i>d</i> was recorded for different voltages <i>V</i>.",
+   "text": "The diameter d was recorded for different voltages V."
+  },
+  {
+   "type": "text",
+   "html": "Values of <i>V</i> and <i>d</i> are given in Fig. 2.2.",
+   "text": "Values of V and d are given in Fig. 2.2."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2008ON_05_q02_fig2-2",
+   "caption": "Fig. 2.2"
+  },
+  {
+   "type": "text",
+   "html": "It is suggested that <i>V</i> and <i>d </i>are related by the formula",
+   "text": "It is suggested that V and d are related by the formula"
+  },
+  {
+   "type": "text",
+   "html": "<i>e</i> 8<i>V</i> –– = –––– <i>m</i> <i>B </i><sup>2</sup><i>d </i><sup>2</sup>",
+   "text": "e 8V –– = –––– m B 2d 2"
+  },
+  {
+   "type": "text",
+   "html": "where <i>e</i> is the charge on the electron and <i>m</i> is the electron mass.",
+   "text": "where e is the charge on the electron and m is the electron mass."
+  }
+ ]
+}

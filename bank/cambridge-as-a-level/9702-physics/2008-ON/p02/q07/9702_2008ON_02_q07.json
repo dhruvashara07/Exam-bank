@@ -1,0 +1,342 @@
+{
+ "id": "9702_2008ON_02_q07",
+ "number": 7,
+ "segments": [
+  {
+   "page": 14,
+   "bbox": [
+    30.0,
+    61.0,
+    570.0,
+    320.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 64.6,
+    "height_pt": 259.5
+   }
+  }
+ ],
+ "text": "7\nA potential divider circuit consists of two resistors of resistances P and Q, as shown in\nFig. 7.1.\nE\nP\nQ\nV\nThe battery has e.m.f. E and negligible internal resistance.",
+ "marks": 9,
+ "figures": [
+  {
+   "caption": "Fig. 7.1",
+   "page": 14,
+   "bbox": [
+    192.5,
+    110.0,
+    398.5,
+    292.5
+   ],
+   "id": "9702_2008ON_02_q07_fig7-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 7.2",
+   "page": 15,
+   "bbox": [
+    191.5,
+    121.0,
+    399.0,
+    305.0
+   ],
+   "id": "9702_2008ON_02_q07b_fig7-2",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 14,
+     "bbox": [
+      30.0,
+      340.3,
+      570.0,
+      554.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 138.9,
+      "height_pt": 214.2
+     }
+    }
+   ],
+   "text": "Deduce that the potential difference V across the resistor of resistance P is given by the\nexpression\nP\nV =\nP + QE.\n[2]",
+   "marks": 2,
+   "path": "7(a)",
+   "mark_scheme": [
+    {
+     "label": "7(a)",
+     "text": "V = IP\ncurrent in circuit = E / (P + Q)\nhence V = EP / (P + Q)\ncurrent is the same throughout the circuit\n(M1)\nV / P = E / (P + Q)\n(A1)\nhence V = EP / (P + Q)\n(A0)",
+     "codes": [
+      "B1",
+      "B1",
+      "A0",
+      "[2]"
+     ],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        645.6,
+        559.0,
+        730.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Deduce that the potential difference <i>V</i> across the resistor of resistance <i>P</i> is given by the expression",
+     "text": "Deduce that the potential difference V across the resistor of resistance P is given by the expression"
+    },
+    {
+     "type": "text",
+     "html": "<i>V</i> = \\(\\frac{P}{P + Q}\\) <i>E</i>.",
+     "text": "V = P/(P + Q) E."
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 138.9
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 15,
+     "bbox": [
+      30.0,
+      61.0,
+      570.0,
+      333.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 55.2,
+      "height_pt": 272.0
+     }
+    }
+   ],
+   "text": "The resistances P and Q are 2000 Ω and 5000 Ω respectively.\nA voltmeter is connected in parallel with the 2000 Ω resistor and a thermistor is connected\nin parallel with the 5000 Ω resistor, as shown in Fig. 7.2.\n6.0 V\n2000Ω\n5000Ω\nV\nThe battery has e.m.f. 6.0 V.  The voltmeter has infinite resistance.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        339.7,
+        570.0,
+        476.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 4,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 136.3
+       }
+      }
+     ],
+     "text": "State and explain qualitatively the change in the reading of the voltmeter as the\ntemperature of the thermistor is raised.\n..................................................................................................................................\n..................................................................................................................................\n..................................................................................................................................\n............................................................................................................................. [3]",
+     "marks": 3,
+     "path": "7(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(i)",
+       "text": "(as temperature rises), resistance of (thermistor) decreases\neither resistance of parallel combination decreases\nor p.d. across 5 kΩ resistor / thermistor decreases\np.d. across 2000 Ω resistor / voltmeter reading increases",
+       "codes": [
+        "M1",
+        "M1",
+        "A1",
+        "[3]"
+       ],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          71.4,
+          559.0,
+          132.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State and explain qualitatively the change in the reading of the voltmeter as the temperature of the thermistor is raised.",
+       "text": "State and explain qualitatively the change in the reading of the voltmeter as the temperature of the thermistor is raised."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 4
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        482.7,
+        570.0,
+        671.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 144.9,
+        "height_pt": 188.3
+       }
+      }
+     ],
+     "text": "The voltmeter reads 3.6 V when the temperature of the thermistor is 19 °C.\nCalculate the resistance of the thermistor at 19 °C.\nresistance  =  ………………………  Ω  [4]",
+     "marks": 4,
+     "path": "7(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "7(b)(ii)",
+       "text": "either 3.6 = (2 × 6) / (2 + R) or current in 2 kΩ resistor = 1.8 mA\nR = 1.33 kΩ\ncurrent in 5 kΩ resistor = 0.48 mA\n1\n1\n1\n=\n+\ncurrent in thermistor = 1.32 mA\n1.33\n5\nT\nT = 1.82 kΩ\nT = 2.4 / 1.32 = 1.82 kΩ",
+       "codes": [
+        "C1",
+        "C1",
+        "C1",
+        "A1",
+        "[4]"
+       ],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          136.3,
+          559.0,
+          228.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The voltmeter reads 3.6 V when the temperature of the thermistor is 19 °C. Calculate the resistance of the thermistor at 19 °C.",
+       "text": "The voltmeter reads 3.6 V when the temperature of the thermistor is 19 °C. Calculate the resistance of the thermistor at 19 °C."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "resistance =",
+       "unit": "Ω"
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 144.9
+      },
+      {
+       "type": "marks",
+       "value": 4
+      }
+     ]
+    }
+   ],
+   "path": "7(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The resistances <i>P</i> and <i>Q</i> are 2000 Ω and 5000 Ω respectively. A voltmeter is connected in parallel with the 2000 Ω resistor and a thermistor is connected in parallel with the 5000 Ω resistor, as shown in Fig. 7.2.",
+     "text": "The resistances P and Q are 2000 Ω and 5000 Ω respectively. A voltmeter is connected in parallel with the 2000 Ω resistor and a thermistor is connected in parallel with the 5000 Ω resistor, as shown in Fig. 7.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2008ON_02_q07b_fig7-2",
+     "caption": "Fig. 7.2"
+    },
+    {
+     "type": "text",
+     "html": "The battery has e.m.f. 6.0 V. The voltmeter has infinite resistance.",
+     "text": "The battery has e.m.f. 6.0 V. The voltmeter has infinite resistance."
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2008,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 2,
+ "variant": 0,
+ "paper_code": "9702/02",
+ "paper_type": "as_structured",
+ "total_marks": 9,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A potential divider circuit consists of two resistors of resistances <i>P</i> and <i>Q</i>, as shown in Fig. 7.1.",
+   "text": "A potential divider circuit consists of two resistors of resistances P and Q, as shown in Fig. 7.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2008ON_02_q07_fig7-1",
+   "caption": "Fig. 7.1"
+  },
+  {
+   "type": "text",
+   "html": "The battery has e.m.f. <i>E</i> and negligible internal resistance.",
+   "text": "The battery has e.m.f. E and negligible internal resistance."
+  }
+ ]
+}
