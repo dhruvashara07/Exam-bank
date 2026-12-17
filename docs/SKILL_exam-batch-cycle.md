@@ -276,3 +276,8 @@ MATHS_PLAN.md if the plan changed; docs/NEXT_CHAT.md prompt; `pipeline/push.sh`;
   list the forms first, fix the class once. A printed blank (missing glyph in Cambridge's PDF) is '= print', but put it in
   the round as calibration. Old vs new code proofs for frozen subjects: two git worktrees (HEAD and HEAD + changed
   pipeline files), `ms_rebuild --write` in each, `diff -rq` the stores - never write frozen files in the main clone.
+- (r75, 627-633) 'Different font / size' on one word: compare its stored width with our font's width (the SVG draws the word
+  at its stored width - textLength). A glyph made bigger moves what follows on its line only (not the lines above / below) and
+  never pushes a line past its cell (one size per cell). Slips in Cambridge's own file (a missing [1], a blank glyph): ask
+  once with options, store the decision as data (pipeline/alevel_ms_fix.json), never edit a JSON. Re-approve every approved
+  paper a blast changes after reading its old-vs-new diff bands.
