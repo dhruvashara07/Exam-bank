@@ -377,3 +377,7 @@ row (317).
 - 9702 r74 (600-604): no stray heading ('Section B') in a row; a table's edges only where its own table is (no top edge in the
   row above, no doubled border, a bottom edge over a note under it); Greek letters at the line size with their scripts clear;
   a tiny stacked 1/2 -> '½'; |b| bars as characters.
+- 9702 A5b (605-626, 2010-11): limitations heads '(4)' / '[4]' read as 4 max (never a part-total column); every label form of the
+  table ('(f)(i),(ii)', '(i) Problems', none printed -> MS_SPLIT) gives ONE row; marks on a point's FIRST line in 2010-11 (2012-14
+  at its end); planning '[E3]' = U3; small values tables keep their rules; tight planning rows by word middles; '|x|' bars as '|'.
+

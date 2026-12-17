@@ -37,7 +37,8 @@ def msum(rec):
     for v in rows:
         if v is hdr: continue
         tx=v.get('text',[])
-        if any(re.match(r'(?i)total',t['t']) for t in tx if t['x']<lo): continue
+        if any(re.match(r'(?i)total',t['t']) for t in tx if t['x']<lo) and (not ALEVEL or any(
+                re.fullmatch(r'(?i)total:?',t['t']) and t.get('b') for t in tx if t['x']<lo)): continue   # 9702: 'a ringed total' is text
         for t in tx:
             c=t['x']+t['w']/2
             if lo<c<hi and re.fullmatch(r'\d{1,2}',t['t']): s+=int(t['t'])

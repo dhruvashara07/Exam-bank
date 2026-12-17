@@ -2313,3 +2313,62 @@ start left of the Answer column; 2014 MJ 33 2(f) top-border stubs over
 the head row; planning 'Uncertainties' working keeps its printed indent (as approved A4).
 LESSON (chat 7): the marks check by script (Marks column sum = question total on every practical / planning MS) found 6
 wrong totals the renders alone had passed earlier (12/20, 16/20, 21/20, 0/15) - run it with every render pass.
+A5b (9702 2010-MJ .. 2011-ON, 2026-12-17, chat 8) - all 58 distinct practical / planning MS rendered (left half 3/4) and read
+one by one against ALEVEL_PLAN 8, re-rendered after the fixes (row-hash image diff r1 -> r2) + Marks-sum script; 9702 2010-2016
+gated unless said:
+605. 2010-11 limitations head 'Limitations    (4) | Improvements    (4)' (the '(4)' right-aligned in its cell, no 'max'): the
+     8 was lost (2010 MJ 31-35 q2: 12 of 20). A '(n)' whose left neighbour on the head line is Limitations / Problems /
+     Improvements counts; with its 8 the table is its own sub-row (552), not merged into the row above at a page break.
+606. The pre-2013 note-gap closer pulled '<' over the subscripts of 't longer tube < t shorter tube' (2010 MJ 31-35) and
+     '(allow ...)' over a superscript ('10^36  (A1)', theory 2010-16): the gap is measured from the end of the line's sub /
+     superscripts that follow the word (within 8 pt); only a gap still > 40 pt is a note gap.
+607. '(f)(i),(ii) Identify limitations and improvements' printed as ONE word (2010 MJ 32-35): read as the part letter (ms.py +
+     layout) -> one row 2(f) (518); a heading line above the whole-cell table starts at the cell's left (was shifted with the
+     table's letter column).
+608. Cambridge label slips (ms.py MS_SPLIT for 9702, run.py splits / relabels): 2010 MJ 31 / 33 the limitations table printed
+     on the next page with no '(f)' / '(g)'; 2010 ON 33 the first two points with no '(a)'; MS_RELABEL 2011 ON 34 '(a)' = the
+     paper's 1(b). The forced label's line drops the printed question number ('2' beside '2(a)').
+609. '(minimum 5) must be' near the right edge: a token 'n)' is text, never a mark (2010 MJ 34 1(e)(ii): '5)' in Marks).
+610. '(i) Identifying limitations and suggesting improvements' over the table in the same unit: the table is a sub-row of its
+     own (the heading had been scaled to 9.4 pt and drawn over the row above at y < 0).
+611. 2010-11 planning working is named '[E3] / [E4] / [E5]' (not '[U3]'): read as U3 / U4 / U5 - each piece goes under its
+     own point ('C [E4]' and 'tau [E5]' had all gone under U3).
+612. A small ruled values table inside a planning cell (2010 MJ 51 2(b), 2010 ON 53 ...): the pre-2013 'old column stub' rule
+     dropped all its vertical rules - kept as drawn; a top / bottom edge lost with the grid's row rule is drawn again.
+613. '(ii) Improvements [4] | Do not credit': the head's '[4]' (not the last thing on its line) made a part-total column and
+     every '[1]' right of it a part total - 2010 ON 31 / 33 q2 had 8 of 20. A '[n]' with words to its right is no mark column.
+614. A numerator line over a fraction bar above the label's line joins it however long its words ('A/B = (y - intercept)/
+     |-gradient|', 2010 ON 33 1(e); 'p.d. = work done .../charge' 2015 MJ 22, 2016 ON 21/23, 2016 FM 22 - approved, better);
+     bars drawn as ONE path are split per piece for the fraction tests (note-gap closer too).
+615. '(Graph) Axes -' printed in the label column set the unit's indent: every line of 1(d)(iii) moved right 55 pt (2010 ON
+     34 / 36). A '(Word)' side heading starts its line at the answer's left edge.
+616. 'Or:' (with a colon) is an alternative line like 'or': no sub-row cut before it.
+617. A line 'square; penalise >= half a small square.' did not join the full line above ('opens an equation' test matched the
+     '>=' as 3rd word). An equation opens a line only when the words before the sign form a short name (<= 14 chars, no ; , .).
+618. Whole-cell table cells: a numbered item '2.  Use thinner rule' starts its own line; a line hanging under the item's text
+     ('x value.' under '1.  Use larger ...') continues it (2011 MJ 32 / 34).
+619. Absolute-value bars printed as the box character U+2502 ('|d| < ...', 2011 MJ 33) or as one path of two strokes around a
+     letter ('|b|', '|A/B|', 2011 ON 31 / 34) are written as '|' tight to the letter (604's look).
+620. A bare digit under a fraction bar (the '2' of 'sqrt(g/2)' at the right edge, 2011 MJ 52 A2) is no mark.
+621. A line printed in columns (2+ gaps > 25 pt: 'q2 against p | q against sqrt p | ...') gets no note-gap close (the roots
+     were left behind: 2011 MJ 52 A1 overlapped); flattened planning tables get none either.
+622. 2010-11 planning rows printed tight to their rules (2011 MJ 52 q2: baseline 1-2 pt over the row rule): a word belongs to
+     the row where its middle is; the last row keeps text over the unit's bottom rule. The whole q2 had fallen apart (head row
+     kept, answers / guidance interleaved, 13 of 15).
+623. A glued run wider than its table column ('timer/frame-by-' + 'frame/increase', 2011 ON 33) breaks after its '/' (only
+     that run; 2015 MJ 31 'thickness/cross-sectional', 2016 ON 33 'Air conditioning/draughts' approved - now fit).
+624. Notes under the limitations table start at the cell's text left also when printed indented (2011 ON 34 / 35).
+625. (papers 2 / 4) a code is never a side note: 2011 MJ 42 q11(b) 'B1 B1' printed further right than (a)'s '(M1)' codes were
+     dropped (Marks empty).
+626. (papers 2 / 4, all 9702) 'max n' inside a bracketed note mid-line ('(any two ..., 1 each, max 2)') is text: it had been
+     moved to Marks / dropped with a lone ')' left (2010-11 + approved 2012 ON 41 q8, 2013 ON 41 q9/10, 43 q9, 2014 MJ 41 q13,
+     2009 ON 42 q9).
+Also: 567 'points END with their mark' is 2012-14 only (2010-11 print the mark on a point's FIRST line: 2011 ON 36 'Column
+headings:' had its own sub-row); ms_marksum.py: a 'ringed total of plotted points' row was skipped as the Total row (19/20
+false hits in every 2010-11 practical q1).
+KNOWN / = print (A5b): 2011 MJ 31 / 33 / 35, 2011 ON 33 'Value of I [<] non-zero value and [<] 10 mA', '55 cm [<=] l [<=] 65 cm':
+the printed PDF has NO glyph for these signs (Type1 subsets of 87 bytes; MuPDF shows blanks too) - shown as printed; 2011 MJ 35
+q1 / q2 the printed MS adds up to 18 / 19 of [Total: 20]; 2010 ON 33 q2 first points unlabelled in print (now 2(a), 608).
+Approved re-show (blast 2012-16, 20 questions, all read old vs new): 614 fractions (2015 MJ 22 q1, 2016 FM 22 q5, 2016 ON 21 / 23
+q6), 626 'max n' (5 theory), 606 gaps (2012 MJ 41 q7, 42 q2, 2012 ON 22 q6, 23 q5), 612 values-table rules (2012 ON 51 / 53 q2),
+623 (2015 MJ 31 q2, 2016 ON 33 q2), 624 note (2012 ON 34 q2), 617 'i.e. b = ...' joined (2012 MJ 34 q1), 2012 ON 35 q2 (0.6 pt).

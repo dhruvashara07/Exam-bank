@@ -12,18 +12,211 @@
   "build": [
    {
     "start": "2026-12-17T06:27:46+00:00",
+    "end": "2026-12-17T09:17:48+00:00",
+    "note": "pass 1 run 49992189166 (prev chat)"
+   }
+  ],
+  "claude": [
+   {
+    "start": "2026-12-17T09:17:58+00:00",
     "end": null
    }
   ],
-  "claude": [],
   "claude1": [],
   "claude2": [],
   "review": [],
   "fix": []
  },
- "github_runs": [],
+ "github_runs": [
+  {
+   "id": 49992189166,
+   "name": "Question bank",
+   "branch": "main",
+   "conclusion": "success",
+   "start": "2026-12-17T06:28:01Z",
+   "end": "2026-12-17T06:39:17Z",
+   "minutes": 11.3
+  }
+ ],
  "counts": {},
- "errors": [],
+ "errors": [
+  {
+   "pattern": "605",
+   "kind": "new",
+   "what": "limitations head (4) without max: 8 lost (2010 MJ 31-35 q2)",
+   "fix": "read (n) after Limitations/Improvements",
+   "found_by": "claude",
+   "at": "2026-12-17T09:17:48+00:00"
+  },
+  {
+   "pattern": "606",
+   "kind": "new",
+   "what": "note-gap closer pulled < over subscripts / (allow) over superscripts",
+   "fix": "gap measured after the line's scripts",
+   "found_by": "claude",
+   "at": "2026-12-17T09:17:48+00:00"
+  },
+  {
+   "pattern": "607",
+   "kind": "new",
+   "what": "'(f)(i),(ii)' label as one word: table under 2(e)",
+   "fix": "read as part letter, heading at cell left",
+   "found_by": "claude",
+   "at": "2026-12-17T09:17:48+00:00"
+  },
+  {
+   "pattern": "608",
+   "kind": "new",
+   "what": "tables / first points printed with no part label",
+   "fix": "MS_SPLIT / MS_RELABEL for 9702 (run.py)",
+   "found_by": "claude",
+   "at": "2026-12-17T09:17:48+00:00"
+  },
+  {
+   "pattern": "609",
+   "kind": "new",
+   "what": "'5)' near the right edge taken as a mark",
+   "fix": "n) is text",
+   "found_by": "claude",
+   "at": "2026-12-17T09:17:48+00:00"
+  },
+  {
+   "pattern": "610",
+   "kind": "new",
+   "what": "table heading in the same unit drawn over the row above (scaled)",
+   "fix": "table its own sub-row",
+   "found_by": "claude",
+   "at": "2026-12-17T09:17:48+00:00"
+  },
+  {
+   "pattern": "611",
+   "kind": "new",
+   "what": "planning [E3]/[E4]/[E5] working all under U3",
+   "fix": "E = U code",
+   "found_by": "claude",
+   "at": "2026-12-17T09:17:48+00:00"
+  },
+  {
+   "pattern": "612",
+   "kind": "new",
+   "what": "values table in a planning cell lost its rules",
+   "fix": "kept as drawn + lost edge redrawn",
+   "found_by": "claude",
+   "at": "2026-12-17T09:17:48+00:00"
+  },
+  {
+   "pattern": "613",
+   "kind": "new",
+   "what": "head [4] made a part-total column: 12 marks lost (2010 ON 31/33)",
+   "fix": "[n] with words right of it is no mark column",
+   "found_by": "claude",
+   "at": "2026-12-17T09:17:48+00:00"
+  },
+  {
+   "pattern": "614",
+   "kind": "new",
+   "what": "long numerator over a bar above the label line torn into the row above",
+   "fix": "joins its line; compound paths split",
+   "found_by": "claude",
+   "at": "2026-12-17T09:17:49+00:00"
+  },
+  {
+   "pattern": "615",
+   "kind": "new",
+   "what": "(Graph) side heading shifted all text 55 pt",
+   "fix": "starts at answer left",
+   "found_by": "claude",
+   "at": "2026-12-17T09:17:49+00:00"
+  },
+  {
+   "pattern": "616",
+   "kind": "new",
+   "what": "'Or:' cut into its own sub-row",
+   "fix": "Or: is an alternative",
+   "found_by": "claude",
+   "at": "2026-12-17T09:17:49+00:00"
+  },
+  {
+   "pattern": "617",
+   "kind": "new",
+   "what": "line with >= mid-sentence not joined",
+   "fix": "equation opens only after a short name",
+   "found_by": "claude",
+   "at": "2026-12-17T09:17:49+00:00"
+  },
+  {
+   "pattern": "618",
+   "kind": "new",
+   "what": "numbered items joined / continuation split in table cells",
+   "fix": "item lines + hanging continuation",
+   "found_by": "claude",
+   "at": "2026-12-17T09:17:49+00:00"
+  },
+  {
+   "pattern": "619",
+   "kind": "new",
+   "what": "box-drawing / two-stroke ",
+   "fix": "x| bars|written as |",
+   "found_by": "claude",
+   "at": "2026-12-17T09:17:49+00:00"
+  },
+  {
+   "pattern": "620",
+   "kind": "new",
+   "what": "denominator 2 at the right edge taken as a mark",
+   "fix": "digit under a bar is no mark",
+   "found_by": "claude",
+   "at": "2026-12-17T09:17:49+00:00"
+  },
+  {
+   "pattern": "621",
+   "kind": "new",
+   "what": "column line A1 closed by note-gap: roots left behind",
+   "fix": "no close on column lines / flattened tables",
+   "found_by": "claude",
+   "at": "2026-12-17T09:17:49+00:00"
+  },
+  {
+   "pattern": "622",
+   "kind": "new",
+   "what": "planning rows tight to rules: q2 fell apart (2011 MJ 52)",
+   "fix": "row by word middle",
+   "found_by": "claude",
+   "at": "2026-12-17T09:17:49+00:00"
+  },
+  {
+   "pattern": "623",
+   "kind": "new",
+   "what": "glued slash run overflowed the next column",
+   "fix": "break after / when wider than column",
+   "found_by": "claude",
+   "at": "2026-12-17T09:17:49+00:00"
+  },
+  {
+   "pattern": "624",
+   "kind": "new",
+   "what": "note under table kept printed indent",
+   "fix": "cell text left",
+   "found_by": "claude",
+   "at": "2026-12-17T09:17:49+00:00"
+  },
+  {
+   "pattern": "625",
+   "kind": "new",
+   "what": "B1 codes right of (a)'s codes dropped as side notes",
+   "fix": "a code is never a note",
+   "found_by": "claude",
+   "at": "2026-12-17T09:17:49+00:00"
+  },
+  {
+   "pattern": "626",
+   "kind": "new",
+   "what": "'max n' inside a bracketed note dropped",
+   "fix": "kept as text",
+   "found_by": "claude",
+   "at": "2026-12-17T09:17:49+00:00"
+  }
+ ],
  "tokens": [],
  "events": [
   {
@@ -33,6 +226,142 @@
   {
    "at": "2026-12-17T06:27:46+00:00",
    "task": "phase A5b build"
+  },
+  {
+   "at": "2026-12-17T08:03:22+00:00",
+   "task": "start chat 8: read docs, reasons classes"
+  },
+  {
+   "at": "2026-12-17T08:05:30+00:00",
+   "task": "ms_rebuild A5b with 600-604 (local, current state)"
+  },
+  {
+   "at": "2026-12-17T08:10:46+00:00",
+   "task": "fix classes 605-607 (limitations (4), subscript gap, (f)(i),(ii) label)"
+  },
+  {
+   "at": "2026-12-17T08:19:33+00:00",
+   "task": "fixes 605-612; ms_rebuild all A5b + render r1"
+  },
+  {
+   "at": "2026-12-17T08:37:35+00:00",
+   "task": "fixes 613-624; local run.py all 68 (background)"
+  },
+  {
+   "at": "2026-12-17T08:48:20+00:00",
+   "task": "blast 2012-16 (approved) for 605-626"
+  },
+  {
+   "at": "2026-12-17T08:57:39+00:00",
+   "task": "golden + freeze checks"
+  },
+  {
+   "at": "2026-12-17T09:08:40+00:00",
+   "task": "resolve reasons (classes)"
+  },
+  {
+   "at": "2026-12-17T09:12:35+00:00",
+   "task": "final rebuild + blasts + freeze"
+  },
+  {
+   "at": "2026-12-17T09:17:48+00:00",
+   "task": "gh A5b 49992189166"
+  },
+  {
+   "at": "2026-12-17T09:17:48+00:00",
+   "task": "phase A5b build"
+  },
+  {
+   "at": "2026-12-17T09:17:48+00:00",
+   "task": "error A5b --pattern"
+  },
+  {
+   "at": "2026-12-17T09:17:48+00:00",
+   "task": "error A5b --pattern"
+  },
+  {
+   "at": "2026-12-17T09:17:48+00:00",
+   "task": "error A5b --pattern"
+  },
+  {
+   "at": "2026-12-17T09:17:48+00:00",
+   "task": "error A5b --pattern"
+  },
+  {
+   "at": "2026-12-17T09:17:48+00:00",
+   "task": "error A5b --pattern"
+  },
+  {
+   "at": "2026-12-17T09:17:48+00:00",
+   "task": "error A5b --pattern"
+  },
+  {
+   "at": "2026-12-17T09:17:48+00:00",
+   "task": "error A5b --pattern"
+  },
+  {
+   "at": "2026-12-17T09:17:48+00:00",
+   "task": "error A5b --pattern"
+  },
+  {
+   "at": "2026-12-17T09:17:48+00:00",
+   "task": "error A5b --pattern"
+  },
+  {
+   "at": "2026-12-17T09:17:49+00:00",
+   "task": "error A5b --pattern"
+  },
+  {
+   "at": "2026-12-17T09:17:49+00:00",
+   "task": "error A5b --pattern"
+  },
+  {
+   "at": "2026-12-17T09:17:49+00:00",
+   "task": "error A5b --pattern"
+  },
+  {
+   "at": "2026-12-17T09:17:49+00:00",
+   "task": "error A5b --pattern"
+  },
+  {
+   "at": "2026-12-17T09:17:49+00:00",
+   "task": "error A5b --pattern"
+  },
+  {
+   "at": "2026-12-17T09:17:49+00:00",
+   "task": "error A5b --pattern"
+  },
+  {
+   "at": "2026-12-17T09:17:49+00:00",
+   "task": "error A5b --pattern"
+  },
+  {
+   "at": "2026-12-17T09:17:49+00:00",
+   "task": "error A5b --pattern"
+  },
+  {
+   "at": "2026-12-17T09:17:49+00:00",
+   "task": "error A5b --pattern"
+  },
+  {
+   "at": "2026-12-17T09:17:49+00:00",
+   "task": "error A5b --pattern"
+  },
+  {
+   "at": "2026-12-17T09:17:49+00:00",
+   "task": "error A5b --pattern"
+  },
+  {
+   "at": "2026-12-17T09:17:49+00:00",
+   "task": "error A5b --pattern"
+  },
+  {
+   "at": "2026-12-17T09:17:49+00:00",
+   "task": "error A5b --pattern"
+  },
+  {
+   "at": "2026-12-17T09:17:58+00:00",
+   "task": "phase A5b claude"
   }
  ]
 }

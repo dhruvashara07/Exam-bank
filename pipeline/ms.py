@@ -181,6 +181,7 @@ MS_RELABEL = {'9702_2009ON_21': {'5(b)(iii)': ('5(b)(ii)', (5, 'b', 'ii'))},    
               '9702_2009ON_31': {'2(a)(i)': ('2(a)', (2, 'a'))},
               '9702_2009ON_33': {'2(i)': ('2(h)', (2, 'h'))},                 # '(i) and (ii)' head of the limitations table
               '9702_2026MJ_34': {'1(a)(i)': ('1(a)', (1, 'a')), '1(a)(ii)': ('1(a)', (1, 'a'))},
+              '9702_2011ON_34': {'1(a)': ('1(b)', (1, 'b'))},                 # A5b: 'Measurement for V ...' is the paper's (b)
               '9702_2005ON_04': {'1(b)(i)': ('1(b)', (1, 'b'))},
               '9702_2026FM_33': {'1(e)': ('1(d)', (1, 'd')), '2(g)(ii)': ('2(f)(ii)', (2, 'f', 'ii'))},   # A1: 1(d)'s units mark, 2(f)(ii)
               '2006ON_06': {'4(b)': ('4(b)(i)', (4, 'b', 'i')), '4(c)': ('4(b)(ii)', (4, 'b', 'ii')), '4(d)': ('4(b)(iii)', (4, 'b', 'iii'))},
@@ -192,7 +193,10 @@ MS_RELABEL = {'9702_2009ON_21': {'5(b)(iii)': ('5(b)(ii)', (5, 'b', 'ii'))},    
 # a part the mark scheme does not label: (text the line starts with, label) - read by eye (Dhruv, round 23)
 MS_SPLIT = {'0625_2005MJ_02_q07': [('sound ticked', '7(b)')],
             '0625_2005ON_06_q03': [('well judged', '3(c)')],
-            '0620_2004ON_03_q07': [('blue (solid)', '7(b)'), ('Mark consequentially', '7(c)')]}   # (C8) printed under 7(a)(iii)
+            '0620_2004ON_03_q07': [('blue (solid)', '7(b)'), ('Mark consequentially', '7(c)')],   # (C8) printed under 7(a)(iii)
+            '9702_2010MJ_33_q02': [('Limitations', '2(g)')],   # (A5b 608) the limitations table printed with no '(g)'
+            '9702_2010MJ_31_q02': [('Limitations', '2(f)')],   # (A5b 608) ... with no '(f)' (on the page after 2(e))
+            '9702_2010ON_33_q02': [('Measurement of d', '2(a)')]}   # (A5b 608) the first two points printed with no '(a)'
 
 
 QHEAD = re.compile(r'^(\d{1,2})\.?$')
@@ -855,12 +859,15 @@ def structured_rows_columns(doc):
                 if nq:                                           # the question (no number in the number column)
                     toks.append((y0, 'q', int(nq[0][4])))
                     continue
-            if ALEV_ and re.fullmatch(r'\([a-hj-p]\)', w) and cur[0] and any(abs(v[1] - y0) < 3 and v[4] == 'Limitations'
+            if ALEV_ and re.fullmatch(r'\([a-hj-p]\)', w) and cur[0] and any(abs(v[1] - y0) < 3 and v[4] in ('Limitations', 'Problems')
                                                                           and 0 < v[0] - x0 < 70 for v in words) \
                     and not (OLD_L[0] <= x0 <= OLD_L[1]):
                 toks.append((y0, 'l', w[1]))                     # (r70, 2016 MJ 32) '(g) | (i) Limitations' right of the
                 continue                                         # letter column: still the part letter
-            if ALEV_ and w == '(i)' and any(abs(v[1] - y0) < 3 and 0 < v[0] - x1 < 12 and v[4] == 'Limitations' for v in words):
+            if ALEV_ and OLD_L[0] <= x0 <= OLD_L[1] and re.fullmatch(r'\(([a-p])\)\(i\),\(ii\)', w):
+                toks.append((y0, 'l', w[1]))                     # (A5b 607, 2010 MJ 32-35) '(f)(i),(ii) Identify limitations
+                continue                                         # and improvements': the table is ONE row 2(f) (as 518)
+            if ALEV_ and w == '(i)' and any(abs(v[1] - y0) < 3 and 0 < v[0] - x1 < 16 and v[4] in ('Limitations', 'Problems') for v in words):
                 continue      # (9702 A4, 518) '(g) | (i) Limitations | (ii) Improvements': the table's head, not a label (row 2(g))
             m = re.fullmatch(r'(\d{1,2})\(([a-p])\)[–-]\(([a-p])\)', w)         # '4(a)–(g)'
             m2 = re.fullmatch(r'\(([a-p])\)[–-]?\(([a-p])\)', w)                # '(h)(l)' = (h) to (l)

@@ -90,10 +90,8 @@
   }
  ],
  "review": {
-  "reasons": [
-   "no mark scheme for 2(f)(i), 2(f)(ii)"
-  ],
-  "status": "flagged"
+  "reasons": [],
+  "status": "auto"
  },
  "parts": [
   {
@@ -694,7 +692,7 @@
    "mark_scheme": [
     {
      "label": "2(e)",
-     "text": "(4)\nImprovements\n(4)\nDo not credit\nTake more (sets of) readings and\nRepeat readings.\nplot a graph\nB Practical method of recording\nParallax error.\ns\nmaximum value e.g. video with\nSolution for parallax\nplayback in slow motion / max-min\nerror.\nnewton metre / force sensor with\n‘Use of computer’ to\ndata logger / masses with pulley.\nmeasure maximum\nforce.\nMethod of attaching newton meter\nwithout thread / measure and add\nthread thickness.\nAdjust zero / practical vertical\nCondition of newton\narrangement.\nmeter.\nUse a variety of materials to separate\nReference to Earth’s\nmagnets and test if material affects\nfield.\nresults / use a non magnetic clamp /\nglue first magnet to bench.\nMethod of reducing friction.\nMethod of raising magnets / longer\nloop.\nMore sensitive newton meter.",
+     "text": "",
      "codes": [
       "[1]",
       "[1]"
@@ -707,15 +705,6 @@
         605.6,
         559.0,
         664.3
-       ]
-      },
-      {
-       "page": 4,
-       "bbox": [
-        36.0,
-        56.9,
-        559.0,
-        566.1
        ]
       }
      ]
@@ -779,6 +768,7 @@
      "text": "(i) Describe four sources of uncertainty or limitations of the procedure in this\nexperiment.\n1. ...............................................................................................................................\n..................................................................................................................................\n2. ...............................................................................................................................\n..................................................................................................................................\n3. ...............................................................................................................................\n..................................................................................................................................\n4. ...............................................................................................................................\n..................................................................................................................................",
      "marks": 4,
      "path": "2(f)(i)",
+     "mark_scheme_on": "2(f)",
      "content": [
       {
        "type": "text",
@@ -841,6 +831,7 @@
      "text": "Describe four improvements that could be made to this experiment. You may\nsuggest the use of other apparatus or different procedures.\n1. ...............................................................................................................................\n..................................................................................................................................\n2. ...............................................................................................................................\n..................................................................................................................................\n3. ...............................................................................................................................\n..................................................................................................................................\n4. ...............................................................................................................................\n..................................................................................................................................",
      "marks": 4,
      "path": "2(f)(ii)",
+     "mark_scheme_on": "2(f)",
      "content": [
       {
        "type": "text",
@@ -875,7 +866,25 @@
      ]
     }
    ],
-   "path": "2(f)"
+   "path": "2(f)",
+   "mark_scheme": [
+    {
+     "label": "2(f)",
+     "text": "(4)\nImprovements\n(4)\nDo not credit\nTake more (sets of) readings and\nRepeat readings.\nplot a graph\nB Practical method of recording\nParallax error.\ns\nmaximum value e.g. video with\nSolution for parallax\nplayback in slow motion / max-min\nerror.\nnewton metre / force sensor with\n‘Use of computer’ to\ndata logger / masses with pulley.\nmeasure maximum\nforce.\nMethod of attaching newton meter\nwithout thread / measure and add\nthread thickness.\nAdjust zero / practical vertical\nCondition of newton\narrangement.\nmeter.\nUse a variety of materials to separate\nReference to Earth’s\nmagnets and test if material affects\nfield.\nresults / use a non magnetic clamp /\nglue first magnet to bench.\nMethod of reducing friction.\nMethod of raising magnets / longer\nloop.\nMore sensitive newton meter.",
+     "codes": [],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        71.9,
+        559.0,
+        566.1
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "type": "structured",

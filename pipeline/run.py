@@ -460,6 +460,29 @@ def process(qp_path):
                         r0['text'] = '\n'.join(tl_[:i_])
                         ms_rows.insert(ms_rows.index(r0) + 1, new_)
                         break
+            if q['id'].startswith('9702_') and MS_SPLIT.get(q['id']) and msdoc is not None:
+                # (A5b 608) 9702: an unlabelled part printed on the next page of the part above (2010 MJ 33 2(g): the
+                # limitations table has no '(g)') - the segment that starts with the text becomes a row of its own
+                for pre_, lab_ in MS_SPLIT[q['id']]:
+                    pth_ = (q['number'],) + tuple(re.findall(r'\(([a-z]+)\)', lab_))
+                    for r0 in [r for r in ms_rows if r['path'][0] == q['number']]:
+                        if len(r0['path']) == 1 and r0['segments'] and re.sub(r'^.{0,80}?\b9702\s+\d{1,2}\s+|^\d{1,2}\s+', '', ' '.join(
+                                msdoc[r0['segments'][0]['page'] - 1].get_text('text', clip=fitz.Rect(r0['segments'][0]['bbox'])).split())
+                                ).startswith(pre_):
+                            r0['path'], r0['label'] = pth_, lab_   # (2010 ON 33: the question-level row IS the unlabelled part)
+                            break
+                        k_ = next((k for k, sg in enumerate(r0['segments']) if k and re.sub(r'^.{0,80}?\b9702\s+\d{1,2}\s+', '', ' '.join(
+                            msdoc[sg['page'] - 1].get_text('text', clip=fitz.Rect(sg['bbox'])).split())).startswith(pre_)), None)
+                        #   (the segment's text after the page-header box 'GCE AS/A LEVEL - May/June 2010 | 9702 | 33')
+                        if k_ is None:
+                            continue
+                        tl_ = r0['text'].split('\n')
+                        i_ = next((i for i, l_ in enumerate(tl_) if l_.strip().startswith(pre_)), len(tl_))
+                        new_ = dict(r0, path=pth_, label=lab_, segments=r0['segments'][k_:], marks_codes=[],
+                                    text='\n'.join(tl_[i_:]))
+                        r0['segments'] = r0['segments'][:k_]; r0['text'] = '\n'.join(tl_[:i_])
+                        ms_rows.insert(ms_rows.index(r0) + 1, new_)
+                        break
             for row in [r for r in ms_rows if r['path'][0] == q['number']]:
                 node, exact = find_node(q, row['path'])
                 segs = []
