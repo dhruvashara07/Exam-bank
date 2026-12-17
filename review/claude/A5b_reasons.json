@@ -87,7 +87,8 @@
 "status": "passed",
 "note": "missing words are nuclide prescripts (217/85 At) and labels / numbers inside figures (as A1-A5a); question renders read",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2010MJ_12_q38",
@@ -99,7 +100,8 @@
 "status": "passed",
 "note": "missing words are nuclide prescripts (217/85 At) and labels / numbers inside figures (as A1-A5a); question renders read",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2010MJ_13_q39",
@@ -111,7 +113,8 @@
 "status": "passed",
 "note": "missing words are nuclide prescripts (217/85 At) and labels / numbers inside figures (as A1-A5a); question renders read",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2010MJ_22_q05",
@@ -123,7 +126,8 @@
 "status": "passed",
 "note": "hint only (papers 2 / 4): (B1)/(M1)(A1) alternatives, OR groups, 'max' groups, a mark removed from the assessment - = print; practical / planning: script false hit fixed (a 'ringed total of plotted points' row was skipped as the Total row), Marks column = 20",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2010MJ_22_q06",
@@ -135,7 +139,8 @@
 "status": "passed",
 "note": "hint only (papers 2 / 4): (B1)/(M1)(A1) alternatives, OR groups, 'max' groups, a mark removed from the assessment - = print; practical / planning: script false hit fixed (a 'ringed total of plotted points' row was skipped as the Total row), Marks column = 20",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2010MJ_23_q05",
@@ -147,7 +152,8 @@
 "status": "passed",
 "note": "hint only (papers 2 / 4): (B1)/(M1)(A1) alternatives, OR groups, 'max' groups, a mark removed from the assessment - = print; practical / planning: script false hit fixed (a 'ringed total of plotted points' row was skipped as the Total row), Marks column = 20",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2010MJ_23_q06",
@@ -159,7 +165,8 @@
 "status": "passed",
 "note": "hint only (papers 2 / 4): (B1)/(M1)(A1) alternatives, OR groups, 'max' groups, a mark removed from the assessment - = print; practical / planning: script false hit fixed (a 'ringed total of plotted points' row was skipped as the Total row), Marks column = 20",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2010MJ_31_q01",
@@ -171,7 +178,8 @@
 "status": "passed",
 "note": "the limitations / improvements table is ONE row 2(e)-(i) marked as a whole (= print, as A4/A5a); '1(d) Graph' heading row with marks on (i)-(iii) = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2010MJ_31_q01",
@@ -183,7 +191,8 @@
 "status": "passed",
 "note": "hint only (papers 2 / 4): (B1)/(M1)(A1) alternatives, OR groups, 'max' groups, a mark removed from the assessment - = print; practical / planning: script false hit fixed (a 'ringed total of plotted points' row was skipped as the Total row), Marks column = 20",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2010MJ_31_q02",
@@ -192,10 +201,11 @@
 "part": "2(f)(i)",
 "blocking": false,
 "rid": "bbf9bb738a",
-"status": "fixed",
+"status": "verified",
 "note": "607 / 608: the table row is 2(f)/2(g)",
 "pattern": 607,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2010MJ_31_q02",
@@ -204,10 +214,23 @@
 "part": "2(f)(i)",
 "blocking": false,
 "rid": "9d58ae7d72",
-"status": "fixed",
+"status": "verified",
 "note": "'(f)(i),(ii)' label read (607) / table printed with no '(f)'/'(g)' split by MS_SPLIT (608): one row 2(f)/2(g) now",
 "pattern": 607,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
+},
+{
+"qid": "9702_2010MJ_31_q02",
+"check": "ms_align",
+"detail": "2(f)(parent)",
+"part": "2(f)",
+"blocking": false,
+"rid": "a598bddc00",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2010MJ_31_q02",
@@ -216,10 +239,11 @@
 "part": "",
 "blocking": false,
 "rid": "139f00d64c",
-"status": "fixed",
+"status": "verified",
 "note": "'Limitations (4) | Improvements (4)': 8 in Marks; 20 of 20 (script, all 58 renders)",
 "pattern": 605,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2010MJ_32_q01",
@@ -231,7 +255,8 @@
 "status": "passed",
 "note": "hint only (papers 2 / 4): (B1)/(M1)(A1) alternatives, OR groups, 'max' groups, a mark removed from the assessment - = print; practical / planning: script false hit fixed (a 'ringed total of plotted points' row was skipped as the Total row), Marks column = 20",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2010MJ_32_q02",
@@ -240,10 +265,11 @@
 "part": "2(f)(i)",
 "blocking": false,
 "rid": "3c4c816f6b",
-"status": "fixed",
+"status": "verified",
 "note": "607 / 608: the table row is 2(f)/2(g)",
 "pattern": 607,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2010MJ_32_q02",
@@ -252,10 +278,23 @@
 "part": "2(f)(i)",
 "blocking": false,
 "rid": "7b1359fb45",
-"status": "fixed",
+"status": "verified",
 "note": "'(f)(i),(ii)' label read (607) / table printed with no '(f)'/'(g)' split by MS_SPLIT (608): one row 2(f)/2(g) now",
 "pattern": 607,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
+},
+{
+"qid": "9702_2010MJ_32_q02",
+"check": "ms_align",
+"detail": "2(f)(parent)",
+"part": "2(f)",
+"blocking": false,
+"rid": "1e62d9e669",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2010MJ_32_q02",
@@ -264,10 +303,11 @@
 "part": "",
 "blocking": false,
 "rid": "6303b3271e",
-"status": "fixed",
+"status": "verified",
 "note": "'Limitations (4) | Improvements (4)': 8 in Marks; 20 of 20 (script, all 58 renders)",
 "pattern": 605,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2010MJ_33_q01",
@@ -279,7 +319,8 @@
 "status": "passed",
 "note": "the limitations / improvements table is ONE row 2(e)-(i) marked as a whole (= print, as A4/A5a); '1(d) Graph' heading row with marks on (i)-(iii) = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2010MJ_33_q01",
@@ -291,7 +332,8 @@
 "status": "passed",
 "note": "hint only (papers 2 / 4): (B1)/(M1)(A1) alternatives, OR groups, 'max' groups, a mark removed from the assessment - = print; practical / planning: script false hit fixed (a 'ringed total of plotted points' row was skipped as the Total row), Marks column = 20",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2010MJ_33_q02",
@@ -300,10 +342,11 @@
 "part": "2(g)(i)",
 "blocking": false,
 "rid": "2bdab75fb1",
-"status": "fixed",
+"status": "verified",
 "note": "607 / 608: the table row is 2(f)/2(g)",
 "pattern": 607,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2010MJ_33_q02",
@@ -312,10 +355,23 @@
 "part": "2(g)(i)",
 "blocking": false,
 "rid": "cbca9fcfaa",
-"status": "fixed",
+"status": "verified",
 "note": "'(f)(i),(ii)' label read (607) / table printed with no '(f)'/'(g)' split by MS_SPLIT (608): one row 2(f)/2(g) now",
 "pattern": 607,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
+},
+{
+"qid": "9702_2010MJ_33_q02",
+"check": "ms_align",
+"detail": "2(g)(parent)",
+"part": "2(g)",
+"blocking": false,
+"rid": "4e68aa3545",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2010MJ_33_q02",
@@ -324,10 +380,11 @@
 "part": "",
 "blocking": false,
 "rid": "9293f9afd2",
-"status": "fixed",
+"status": "verified",
 "note": "'Limitations (4) | Improvements (4)': 8 in Marks; 20 of 20 (script, all 58 renders)",
 "pattern": 605,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2010MJ_34_q02",
@@ -339,7 +396,8 @@
 "status": "passed",
 "note": "the limitations / improvements table is ONE row 2(e)-(i) marked as a whole (= print, as A4/A5a); '1(d) Graph' heading row with marks on (i)-(iii) = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2010MJ_34_q02",
@@ -348,10 +406,11 @@
 "part": "",
 "blocking": false,
 "rid": "1565415a89",
-"status": "fixed",
+"status": "verified",
 "note": "'Limitations (4) | Improvements (4)': 8 in Marks; 20 of 20 (script, all 58 renders)",
 "pattern": 605,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2010MJ_34_q02",
@@ -363,7 +422,20 @@
 "status": "passed",
 "note": "tables drawn as lines in our cells = print: limitations / improvements tables are the whole 2(f)/(g)/(h)/(i) cell (as A4/A5a); 2010 ON 41 2(b)(iii), 2011 ON 22 7(b) values tables in our style; all practical renders read",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
+},
+{
+"qid": "9702_2010MJ_34_q02",
+"check": "ms_table",
+"detail": "row 14: table / graph drawn as lines",
+"part": "",
+"blocking": false,
+"rid": "3291fc970b",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2010MJ_35_q01",
@@ -375,7 +447,8 @@
 "status": "passed",
 "note": "hint only (papers 2 / 4): (B1)/(M1)(A1) alternatives, OR groups, 'max' groups, a mark removed from the assessment - = print; practical / planning: script false hit fixed (a 'ringed total of plotted points' row was skipped as the Total row), Marks column = 20",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2010MJ_35_q02",
@@ -387,7 +460,8 @@
 "status": "passed",
 "note": "the limitations / improvements table is ONE row 2(e)-(i) marked as a whole (= print, as A4/A5a); '1(d) Graph' heading row with marks on (i)-(iii) = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2010MJ_35_q02",
@@ -396,10 +470,11 @@
 "part": "",
 "blocking": false,
 "rid": "4c4a9de318",
-"status": "fixed",
+"status": "verified",
 "note": "'Limitations (4) | Improvements (4)': 8 in Marks; 20 of 20 (script, all 58 renders)",
 "pattern": 605,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2010MJ_41_q02",
@@ -411,7 +486,8 @@
 "status": "passed",
 "note": "hint only (papers 2 / 4): (B1)/(M1)(A1) alternatives, OR groups, 'max' groups, a mark removed from the assessment - = print; practical / planning: script false hit fixed (a 'ringed total of plotted points' row was skipped as the Total row), Marks column = 20",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2010MJ_41_q10",
@@ -423,7 +499,8 @@
 "status": "passed",
 "note": "hint only (papers 2 / 4): (B1)/(M1)(A1) alternatives, OR groups, 'max' groups, a mark removed from the assessment - = print; practical / planning: script false hit fixed (a 'ringed total of plotted points' row was skipped as the Total row), Marks column = 20",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2010MJ_42_q02",
@@ -435,7 +512,8 @@
 "status": "passed",
 "note": "hint only (papers 2 / 4): (B1)/(M1)(A1) alternatives, OR groups, 'max' groups, a mark removed from the assessment - = print; practical / planning: script false hit fixed (a 'ringed total of plotted points' row was skipped as the Total row), Marks column = 20",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2010MJ_42_q11",
@@ -447,7 +525,8 @@
 "status": "passed",
 "note": "hint only (papers 2 / 4): (B1)/(M1)(A1) alternatives, OR groups, 'max' groups, a mark removed from the assessment - = print; practical / planning: script false hit fixed (a 'ringed total of plotted points' row was skipped as the Total row), Marks column = 20",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2010MJ_51_q01",
@@ -459,7 +538,8 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/A2 (as A5a 573), '(C1)/(A1)' alternatives, 'M1 & A1 for each, max 4', 'two B1 marks plus ...' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2010MJ_51_q01",
@@ -471,7 +551,20 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/A2 (as A5a 573), '(C1)/(A1)' alternatives, 'M1 & A1 for each, max 4', 'two B1 marks plus ...' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
+},
+{
+"qid": "9702_2010MJ_51_q02",
+"check": "ms_table",
+"detail": "2(b): table / graph drawn as lines",
+"part": "2(b)",
+"blocking": false,
+"rid": "a1f7f1f314",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2010MJ_52_q01",
@@ -483,7 +576,8 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/A2 (as A5a 573), '(C1)/(A1)' alternatives, 'M1 & A1 for each, max 4', 'two B1 marks plus ...' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2010MJ_52_q01",
@@ -495,7 +589,20 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/A2 (as A5a 573), '(C1)/(A1)' alternatives, 'M1 & A1 for each, max 4', 'two B1 marks plus ...' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
+},
+{
+"qid": "9702_2010MJ_52_q02",
+"check": "ms_table",
+"detail": "row 4: table / graph drawn as lines",
+"part": "",
+"blocking": false,
+"rid": "d73c34df88",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2010MJ_53_q01",
@@ -507,7 +614,8 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/A2 (as A5a 573), '(C1)/(A1)' alternatives, 'M1 & A1 for each, max 4', 'two B1 marks plus ...' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2010MJ_53_q01",
@@ -519,7 +627,20 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/A2 (as A5a 573), '(C1)/(A1)' alternatives, 'M1 & A1 for each, max 4', 'two B1 marks plus ...' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
+},
+{
+"qid": "9702_2010MJ_53_q02",
+"check": "ms_table",
+"detail": "row 4: table / graph drawn as lines",
+"part": "",
+"blocking": false,
+"rid": "b3c4387340",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2010ON_11_q17",
@@ -531,7 +652,8 @@
 "status": "passed",
 "note": "missing words are nuclide prescripts (217/85 At) and labels / numbers inside figures (as A1-A5a); question renders read",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2010ON_11_q24",
@@ -543,7 +665,8 @@
 "status": "passed",
 "note": "MCQ options A-D are labels inside the diagram (as A1-A5a); renders read",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2010ON_11_q38",
@@ -555,7 +678,8 @@
 "status": "passed",
 "note": "missing words are nuclide prescripts (217/85 At) and labels / numbers inside figures (as A1-A5a); question renders read",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2010ON_12_q23",
@@ -567,7 +691,8 @@
 "status": "passed",
 "note": "crop edges checked on the page: drawings whole; hatching / dashed guide lines run to the crop edge as printed; option row picture whole",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2010ON_13_q16",
@@ -579,7 +704,8 @@
 "status": "passed",
 "note": "missing words are nuclide prescripts (217/85 At) and labels / numbers inside figures (as A1-A5a); question renders read",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2010ON_13_q25",
@@ -591,7 +717,8 @@
 "status": "passed",
 "note": "MCQ options A-D are labels inside the diagram (as A1-A5a); renders read",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2010ON_13_q39",
@@ -603,7 +730,8 @@
 "status": "passed",
 "note": "missing words are nuclide prescripts (217/85 At) and labels / numbers inside figures (as A1-A5a); question renders read",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2010ON_21_q06",
@@ -615,7 +743,8 @@
 "status": "passed",
 "note": "hint only (papers 2 / 4): (B1)/(M1)(A1) alternatives, OR groups, 'max' groups, a mark removed from the assessment - = print; practical / planning: script false hit fixed (a 'ringed total of plotted points' row was skipped as the Total row), Marks column = 20",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2010ON_21_q07",
@@ -627,7 +756,8 @@
 "status": "passed",
 "note": "missing words are nuclide prescripts (217/85 At) and labels / numbers inside figures (as A1-A5a); question renders read",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2010ON_23_q05",
@@ -639,7 +769,8 @@
 "status": "passed",
 "note": "crop edges checked on the page: drawings whole; hatching / dashed guide lines run to the crop edge as printed; option row picture whole",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2010ON_23_q07",
@@ -651,7 +782,8 @@
 "status": "passed",
 "note": "hint only (papers 2 / 4): (B1)/(M1)(A1) alternatives, OR groups, 'max' groups, a mark removed from the assessment - = print; practical / planning: script false hit fixed (a 'ringed total of plotted points' row was skipped as the Total row), Marks column = 20",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2010ON_31_q01",
@@ -663,7 +795,8 @@
 "status": "passed",
 "note": "hint only (papers 2 / 4): (B1)/(M1)(A1) alternatives, OR groups, 'max' groups, a mark removed from the assessment - = print; practical / planning: script false hit fixed (a 'ringed total of plotted points' row was skipped as the Total row), Marks column = 20",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2010ON_31_q02",
@@ -675,7 +808,8 @@
 "status": "passed",
 "note": "the limitations / improvements table is ONE row 2(e)-(i) marked as a whole (= print, as A4/A5a); '1(d) Graph' heading row with marks on (i)-(iii) = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2010ON_31_q02",
@@ -684,10 +818,11 @@
 "part": "",
 "blocking": false,
 "rid": "c52850848d",
-"status": "fixed",
+"status": "verified",
 "note": "the head's '[4]' no longer makes a part-total column: the 12 '[1]' marks back; 20 of 20",
 "pattern": 613,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2010ON_33_q01",
@@ -699,7 +834,8 @@
 "status": "passed",
 "note": "hint only (papers 2 / 4): (B1)/(M1)(A1) alternatives, OR groups, 'max' groups, a mark removed from the assessment - = print; practical / planning: script false hit fixed (a 'ringed total of plotted points' row was skipped as the Total row), Marks column = 20",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2010ON_33_q02",
@@ -708,10 +844,11 @@
 "part": "",
 "blocking": false,
 "rid": "f0952cb977",
-"status": "fixed",
+"status": "verified",
 "note": "the first two points printed with no '(a)': MS_SPLIT -> 2(a); part marks 20 of 20",
 "pattern": 608,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2010ON_33_q02",
@@ -723,7 +860,8 @@
 "status": "passed",
 "note": "the limitations / improvements table is ONE row 2(e)-(i) marked as a whole (= print, as A4/A5a); '1(d) Graph' heading row with marks on (i)-(iii) = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2010ON_33_q02",
@@ -732,10 +870,11 @@
 "part": "",
 "blocking": false,
 "rid": "7629460abe",
-"status": "fixed",
+"status": "verified",
 "note": "the head's '[4]' no longer makes a part-total column: the 12 '[1]' marks back; 20 of 20",
 "pattern": 613,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2010ON_34_q02",
@@ -747,7 +886,8 @@
 "status": "passed",
 "note": "the limitations / improvements table is ONE row 2(e)-(i) marked as a whole (= print, as A4/A5a); '1(d) Graph' heading row with marks on (i)-(iii) = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2010ON_35_q02",
@@ -759,7 +899,8 @@
 "status": "passed",
 "note": "the limitations / improvements table is ONE row 2(e)-(i) marked as a whole (= print, as A4/A5a); '1(d) Graph' heading row with marks on (i)-(iii) = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2010ON_36_q02",
@@ -771,7 +912,8 @@
 "status": "passed",
 "note": "the limitations / improvements table is ONE row 2(e)-(i) marked as a whole (= print, as A4/A5a); '1(d) Graph' heading row with marks on (i)-(iii) = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2010ON_36_q02",
@@ -783,7 +925,8 @@
 "status": "passed",
 "note": "hint only (papers 2 / 4): (B1)/(M1)(A1) alternatives, OR groups, 'max' groups, a mark removed from the assessment - = print; practical / planning: script false hit fixed (a 'ringed total of plotted points' row was skipped as the Total row), Marks column = 20",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2010ON_36_q02",
@@ -795,7 +938,8 @@
 "status": "passed",
 "note": "tables drawn as lines in our cells = print: limitations / improvements tables are the whole 2(f)/(g)/(h)/(i) cell (as A4/A5a); 2010 ON 41 2(b)(iii), 2011 ON 22 7(b) values tables in our style; all practical renders read",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2010ON_41_q02",
@@ -807,7 +951,8 @@
 "status": "passed",
 "note": "tables drawn as lines in our cells = print: limitations / improvements tables are the whole 2(f)/(g)/(h)/(i) cell (as A4/A5a); 2010 ON 41 2(b)(iii), 2011 ON 22 7(b) values tables in our style; all practical renders read",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2010ON_41_q06",
@@ -819,7 +964,8 @@
 "status": "passed",
 "note": "missing words are nuclide prescripts (217/85 At) and labels / numbers inside figures (as A1-A5a); question renders read",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2010ON_41_q12",
@@ -831,7 +977,8 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/A2 (as A5a 573), '(C1)/(A1)' alternatives, 'M1 & A1 for each, max 4', 'two B1 marks plus ...' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2010ON_42_q06",
@@ -843,7 +990,8 @@
 "status": "passed",
 "note": "missing words are nuclide prescripts (217/85 At) and labels / numbers inside figures (as A1-A5a); question renders read",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2010ON_51_q01",
@@ -855,7 +1003,8 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/A2 (as A5a 573), '(C1)/(A1)' alternatives, 'M1 & A1 for each, max 4', 'two B1 marks plus ...' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2010ON_51_q01",
@@ -867,7 +1016,20 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/A2 (as A5a 573), '(C1)/(A1)' alternatives, 'M1 & A1 for each, max 4', 'two B1 marks plus ...' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
+},
+{
+"qid": "9702_2010ON_51_q02",
+"check": "ms_table",
+"detail": "2(b): table / graph drawn as lines",
+"part": "2(b)",
+"blocking": false,
+"rid": "a10f12e722",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2010ON_53_q01",
@@ -879,7 +1041,8 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/A2 (as A5a 573), '(C1)/(A1)' alternatives, 'M1 & A1 for each, max 4', 'two B1 marks plus ...' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2010ON_53_q01",
@@ -891,7 +1054,20 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/A2 (as A5a 573), '(C1)/(A1)' alternatives, 'M1 & A1 for each, max 4', 'two B1 marks plus ...' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
+},
+{
+"qid": "9702_2010ON_53_q02",
+"check": "ms_table",
+"detail": "2(b): table / graph drawn as lines",
+"part": "2(b)",
+"blocking": false,
+"rid": "9d05e6efa5",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2011MJ_11_q38",
@@ -903,7 +1079,8 @@
 "status": "passed",
 "note": "missing words are nuclide prescripts (217/85 At) and labels / numbers inside figures (as A1-A5a); question renders read",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011MJ_11_q39",
@@ -915,7 +1092,8 @@
 "status": "passed",
 "note": "missing words are nuclide prescripts (217/85 At) and labels / numbers inside figures (as A1-A5a); question renders read",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011MJ_12_q39",
@@ -927,7 +1105,8 @@
 "status": "passed",
 "note": "missing words are nuclide prescripts (217/85 At) and labels / numbers inside figures (as A1-A5a); question renders read",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011MJ_12_q40",
@@ -939,7 +1118,8 @@
 "status": "passed",
 "note": "missing words are nuclide prescripts (217/85 At) and labels / numbers inside figures (as A1-A5a); question renders read",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011MJ_13_q39",
@@ -951,7 +1131,8 @@
 "status": "passed",
 "note": "missing words are nuclide prescripts (217/85 At) and labels / numbers inside figures (as A1-A5a); question renders read",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011MJ_13_q40",
@@ -963,7 +1144,8 @@
 "status": "passed",
 "note": "missing words are nuclide prescripts (217/85 At) and labels / numbers inside figures (as A1-A5a); question renders read",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011MJ_21_q03",
@@ -975,7 +1157,8 @@
 "status": "passed",
 "note": "hint only (papers 2 / 4): (B1)/(M1)(A1) alternatives, OR groups, 'max' groups, a mark removed from the assessment - = print; practical / planning: script false hit fixed (a 'ringed total of plotted points' row was skipped as the Total row), Marks column = 20",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011MJ_21_q07",
@@ -987,7 +1170,8 @@
 "status": "passed",
 "note": "hint only (papers 2 / 4): (B1)/(M1)(A1) alternatives, OR groups, 'max' groups, a mark removed from the assessment - = print; practical / planning: script false hit fixed (a 'ringed total of plotted points' row was skipped as the Total row), Marks column = 20",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011MJ_31_q02",
@@ -999,7 +1183,8 @@
 "status": "passed",
 "note": "the limitations / improvements table is ONE row 2(e)-(i) marked as a whole (= print, as A4/A5a); '1(d) Graph' heading row with marks on (i)-(iii) = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011MJ_32_q02",
@@ -1011,7 +1196,8 @@
 "status": "passed",
 "note": "the limitations / improvements table is ONE row 2(e)-(i) marked as a whole (= print, as A4/A5a); '1(d) Graph' heading row with marks on (i)-(iii) = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011MJ_33_q01",
@@ -1023,7 +1209,8 @@
 "status": "passed",
 "note": "hint only (papers 2 / 4): (B1)/(M1)(A1) alternatives, OR groups, 'max' groups, a mark removed from the assessment - = print; practical / planning: script false hit fixed (a 'ringed total of plotted points' row was skipped as the Total row), Marks column = 20",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2011MJ_33_q02",
@@ -1035,7 +1222,8 @@
 "status": "passed",
 "note": "the limitations / improvements table is ONE row 2(e)-(i) marked as a whole (= print, as A4/A5a); '1(d) Graph' heading row with marks on (i)-(iii) = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011MJ_34_q02",
@@ -1047,7 +1235,8 @@
 "status": "passed",
 "note": "the limitations / improvements table is ONE row 2(e)-(i) marked as a whole (= print, as A4/A5a); '1(d) Graph' heading row with marks on (i)-(iii) = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011MJ_35_q01",
@@ -1059,7 +1248,8 @@
 "status": "passed",
 "note": "= print: the printed MS itself adds up to 18 / 19 of its [Total: 20] (Cambridge)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011MJ_35_q02",
@@ -1071,7 +1261,8 @@
 "status": "passed",
 "note": "the table is ONE row 2(h) marked (i)+(ii) together (as A4/A5a)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011MJ_35_q02",
@@ -1083,7 +1274,8 @@
 "status": "passed",
 "note": "the limitations / improvements table is ONE row 2(e)-(i) marked as a whole (= print, as A4/A5a); '1(d) Graph' heading row with marks on (i)-(iii) = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011MJ_35_q02",
@@ -1095,7 +1287,8 @@
 "status": "passed",
 "note": "= print: the printed MS itself adds up to 18 / 19 of its [Total: 20] (Cambridge)",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011MJ_41_q03",
@@ -1107,7 +1300,8 @@
 "status": "passed",
 "note": "crop edges checked on the page: drawings whole; hatching / dashed guide lines run to the crop edge as printed; option row picture whole",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011MJ_41_q03",
@@ -1119,7 +1313,8 @@
 "status": "passed",
 "note": "crop edges checked on the page: drawings whole; hatching / dashed guide lines run to the crop edge as printed; option row picture whole",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011MJ_41_q04",
@@ -1131,7 +1326,8 @@
 "status": "passed",
 "note": "crop edges checked on the page: drawings whole; hatching / dashed guide lines run to the crop edge as printed; option row picture whole",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011MJ_42_q01",
@@ -1143,7 +1339,8 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/A2 (as A5a 573), '(C1)/(A1)' alternatives, 'M1 & A1 for each, max 4', 'two B1 marks plus ...' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011MJ_42_q01",
@@ -1155,7 +1352,8 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/A2 (as A5a 573), '(C1)/(A1)' alternatives, 'M1 & A1 for each, max 4', 'two B1 marks plus ...' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011MJ_42_q01",
@@ -1167,7 +1365,8 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/A2 (as A5a 573), '(C1)/(A1)' alternatives, 'M1 & A1 for each, max 4', 'two B1 marks plus ...' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011MJ_42_q03",
@@ -1179,7 +1378,8 @@
 "status": "passed",
 "note": "hint only (papers 2 / 4): (B1)/(M1)(A1) alternatives, OR groups, 'max' groups, a mark removed from the assessment - = print; practical / planning: script false hit fixed (a 'ringed total of plotted points' row was skipped as the Total row), Marks column = 20",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2011MJ_42_q10",
@@ -1191,7 +1391,8 @@
 "status": "passed",
 "note": "hint only (papers 2 / 4): (B1)/(M1)(A1) alternatives, OR groups, 'max' groups, a mark removed from the assessment - = print; practical / planning: script false hit fixed (a 'ringed total of plotted points' row was skipped as the Total row), Marks column = 20",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011MJ_42_q11",
@@ -1200,10 +1401,11 @@
 "part": "",
 "blocking": false,
 "rid": "7d9550baf2",
-"status": "fixed",
+"status": "not fixed",
 "note": "(b)'s B1 B1 were taken for side notes (625); 'max 4' kept in the note (626)",
 "pattern": 625,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011MJ_42_q11",
@@ -1215,7 +1417,8 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/A2 (as A5a 573), '(C1)/(A1)' alternatives, 'M1 & A1 for each, max 4', 'two B1 marks plus ...' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011MJ_51_q01",
@@ -1227,7 +1430,8 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/A2 (as A5a 573), '(C1)/(A1)' alternatives, 'M1 & A1 for each, max 4', 'two B1 marks plus ...' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011MJ_51_q01",
@@ -1239,7 +1443,8 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/A2 (as A5a 573), '(C1)/(A1)' alternatives, 'M1 & A1 for each, max 4', 'two B1 marks plus ...' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011MJ_52_q01",
@@ -1248,10 +1453,11 @@
 "part": "",
 "blocking": false,
 "rid": "3e074a2c1f",
-"status": "fixed",
+"status": "verified",
 "note": "q1: a denominator '2' under its bar is no mark (620), columns kept (621); q2: planning table flattened (622); 15 of 15",
 "pattern": 620,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2011MJ_52_q01",
@@ -1263,7 +1469,8 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/A2 (as A5a 573), '(C1)/(A1)' alternatives, 'M1 & A1 for each, max 4', 'two B1 marks plus ...' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011MJ_52_q01",
@@ -1275,7 +1482,8 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/A2 (as A5a 573), '(C1)/(A1)' alternatives, 'M1 & A1 for each, max 4', 'two B1 marks plus ...' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011MJ_52_q01",
@@ -1287,7 +1495,8 @@
 "status": "passed",
 "note": "codes printed in the text: planning item names A1/A2 (as A5a 573), '(C1)/(A1)' alternatives, 'M1 & A1 for each, max 4', 'two B1 marks plus ...' = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011MJ_52_q02",
@@ -1296,10 +1505,11 @@
 "part": "",
 "blocking": false,
 "rid": "fb6fb018f4",
-"status": "fixed",
+"status": "verified",
 "note": "q1: a denominator '2' under its bar is no mark (620), columns kept (621); q2: planning table flattened (622); 15 of 15",
 "pattern": 620,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2011MJ_52_q02",
@@ -1308,10 +1518,11 @@
 "part": "",
 "blocking": false,
 "rid": "e0307ca2f4",
-"status": "fixed",
+"status": "verified",
 "note": "planning table flattened again (rows printed tight to their rules): A1 counted into Marks",
 "pattern": 622,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2011ON_11_q05",
@@ -1323,7 +1534,8 @@
 "status": "passed",
 "note": "missing words are nuclide prescripts (217/85 At) and labels / numbers inside figures (as A1-A5a); question renders read",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011ON_12_q30",
@@ -1335,7 +1547,8 @@
 "status": "passed",
 "note": "MCQ options A-D are labels inside the diagram (as A1-A5a); renders read",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011ON_12_q31",
@@ -1347,7 +1560,8 @@
 "status": "passed",
 "note": "MCQ options A-D are labels inside the diagram (as A1-A5a); renders read",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011ON_12_q40",
@@ -1359,7 +1573,8 @@
 "status": "passed",
 "note": "missing words are nuclide prescripts (217/85 At) and labels / numbers inside figures (as A1-A5a); question renders read",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011ON_13_q03",
@@ -1371,7 +1586,8 @@
 "status": "passed",
 "note": "missing words are nuclide prescripts (217/85 At) and labels / numbers inside figures (as A1-A5a); question renders read",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011ON_21_q07",
@@ -1383,7 +1599,8 @@
 "status": "passed",
 "note": "missing words are nuclide prescripts (217/85 At) and labels / numbers inside figures (as A1-A5a); question renders read",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011ON_22_q02",
@@ -1395,7 +1612,8 @@
 "status": "passed",
 "note": "hint only (papers 2 / 4): (B1)/(M1)(A1) alternatives, OR groups, 'max' groups, a mark removed from the assessment - = print; practical / planning: script false hit fixed (a 'ringed total of plotted points' row was skipped as the Total row), Marks column = 20",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011ON_22_q07",
@@ -1407,7 +1625,8 @@
 "status": "passed",
 "note": "tables drawn as lines in our cells = print: limitations / improvements tables are the whole 2(f)/(g)/(h)/(i) cell (as A4/A5a); 2010 ON 41 2(b)(iii), 2011 ON 22 7(b) values tables in our style; all practical renders read",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011ON_31_q02",
@@ -1419,7 +1638,8 @@
 "status": "passed",
 "note": "the limitations / improvements table is ONE row 2(e)-(i) marked as a whole (= print, as A4/A5a); '1(d) Graph' heading row with marks on (i)-(iii) = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011ON_33_q02",
@@ -1431,7 +1651,8 @@
 "status": "passed",
 "note": "the limitations / improvements table is ONE row 2(e)-(i) marked as a whole (= print, as A4/A5a); '1(d) Graph' heading row with marks on (i)-(iii) = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011ON_34_q01",
@@ -1440,10 +1661,11 @@
 "part": "1(b)",
 "blocking": false,
 "rid": "2639aba5ec",
-"status": "fixed",
+"status": "verified",
 "note": "MS_RELABEL 1(a)->1(b)",
 "pattern": 608,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2011ON_34_q01",
@@ -1452,10 +1674,11 @@
 "part": "1(b)",
 "blocking": false,
 "rid": "cb534b03ff",
-"status": "fixed",
+"status": "verified",
 "note": "Cambridge slip: MS '(a) Measurement for V' is the paper's 1(b) (MS_RELABEL)",
 "pattern": 608,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2011ON_34_q02",
@@ -1467,7 +1690,8 @@
 "status": "passed",
 "note": "the limitations / improvements table is ONE row 2(e)-(i) marked as a whole (= print, as A4/A5a); '1(d) Graph' heading row with marks on (i)-(iii) = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011ON_35_q02",
@@ -1479,7 +1703,8 @@
 "status": "passed",
 "note": "the limitations / improvements table is ONE row 2(e)-(i) marked as a whole (= print, as A4/A5a); '1(d) Graph' heading row with marks on (i)-(iii) = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011ON_36_q02",
@@ -1491,7 +1716,8 @@
 "status": "passed",
 "note": "the limitations / improvements table is ONE row 2(e)-(i) marked as a whole (= print, as A4/A5a); '1(d) Graph' heading row with marks on (i)-(iii) = print",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011ON_36_q02",
@@ -1503,7 +1729,8 @@
 "status": "passed",
 "note": "tables drawn as lines in our cells = print: limitations / improvements tables are the whole 2(f)/(g)/(h)/(i) cell (as A4/A5a); 2010 ON 41 2(b)(iii), 2011 ON 22 7(b) values tables in our style; all practical renders read",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
 },
 {
 "qid": "9702_2011ON_43_q04",
@@ -1515,7 +1742,8 @@
 "status": "passed",
 "note": "hint only (papers 2 / 4): (B1)/(M1)(A1) alternatives, OR groups, 'max' groups, a mark removed from the assessment - = print; practical / planning: script false hit fixed (a 'ringed total of plotted points' row was skipped as the Total row), Marks column = 20",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "gone"
 },
 {
 "qid": "9702_2011ON_43_q07",
@@ -1527,7 +1755,32 @@
 "status": "passed",
 "note": "crop edges checked on the page: drawings whole; hatching / dashed guide lines run to the crop edge as printed; option row picture whole",
 "pattern": null,
-"from": "pass1"
+"from": "pass1",
+"pass2": "present"
+},
+{
+"qid": "9702_2011ON_51_q02",
+"check": "ms_table",
+"detail": "2(b): table / graph drawn as lines",
+"part": "2(b)",
+"blocking": false,
+"rid": "628d7fa6b4",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
+},
+{
+"qid": "9702_2011ON_53_q02",
+"check": "ms_table",
+"detail": "2(b): table / graph drawn as lines",
+"part": "2(b)",
+"blocking": false,
+"rid": "68fb82889c",
+"status": "open",
+"note": "",
+"pattern": null,
+"from": "pass2"
 }
 ]
 }
