@@ -2541,6 +2541,9 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
             _al_greek_gap(v, L, M)
             if int(q['id'].split('_')[1][:4]) < 2015:
                 _al_op_gap(v, L, M)
+        if MP.ALEVEL and 2010 <= int(q['id'].split('_')[1][:4]) <= 2016:
+            _al_greek_sub(v, L, M)                # (r74, 602) a sub / superscript after a Greek letter clear of our glyph
+            _al_half(v, L, M)                     # (r74, 603) a tiny stacked 1/2 -> '½' at the line's size
         if any('_gd' in t or '_rs' in t or '_cr' in t or '_bd' in t or '_nl' in t or '_codes' in t for t in v['text']):
             v['text'] = [{k: x for k, x in t.items() if k not in ('_gd', '_rs', '_cr', '_bd', '_nl', '_codes')} for t in v['text']]
         if any('_br' in l for l in v['lines']):
@@ -2799,15 +2802,14 @@ def _al_brackets(v):
             hit_['end'] = True
     drop_ = {id(g) for r_ in grs_ for g in r_['g']}
     v['glyphs'] = [g for g in gs_ if id(g) not in drop_]
+    bars_ = []
     for r_ in grs_:
         S_, x_ = r_['S'], r_['x'] + 0.5
         sw_ = round(0.048 * S_, 2); y0_ = r_['y0'] + sw_ / 2; y1_ = r_['y1'] - sw_ / 2; H_ = y1_ - y0_
         cds_ = {int(re.match(r'g_[A-Za-z0-9]*_([0-9a-f]{4})_', g['file']).group(1), 16) for g in r_['g']}
         if cds_ <= {0xf8ef, 0xf8fa, 0xf8ec, 0xf8f7}:   # (A5a 594, 2013 ON 36 '|b| in range') extension pieces only - no
-            xm_ = x_ + 0.19 * S_                         # top, no bottom: an absolute-value bar, one straight stroke
-            d_ = f'M{xm_:.2f} {r_["y0"] + 0.1 * S_:.2f}L{xm_:.2f} {r_["y1"] - 0.12 * S_:.2f}'
-            v['lines'].append({'d': d_, 'stroke': '#000000', 'sw': max(sw_, 0.55), 'fill': 'none', '_br': '|'})
-            continue
+            bars_.append((x_ + 0.19 * S_, (r_['y0'] + r_['y1']) / 2))   # top, no bottom: an absolute-value bar (r74 604:
+            continue                                     # written as the character '|', tight to its letter, below)
         if r_['k'] in '[]':
             xs_, xh_ = (x_ + 0.024 * S_, x_ + 0.342 * S_) if r_['k'] == '[' else (x_ + 0.336 * S_, x_ + 0.02 * S_)
             d_ = f'M{xh_:.2f} {y0_:.2f}L{xs_:.2f} {y0_:.2f}L{xs_:.2f} {y1_:.2f}L{xh_:.2f} {y1_:.2f}'
@@ -2821,6 +2823,31 @@ def _al_brackets(v):
                 pts_.append(f'{bx_:.2f} {by_:.2f}')
             d_ = 'M' + 'L'.join(pts_)
         v['lines'].append({'d': d_, 'stroke': '#000000', 'sw': sw_, 'fill': 'none', '_br': r_['k']})
+    tx_ = v['text']
+    for k_, (bx_, by_) in enumerate(sorted(bars_)):
+        ln_ = [t for t in tx_ if t.get('s', 11) >= 9 and abs(t['y'] - 0.35 * t.get('s', 11) - by_) < 7]
+        if not ln_:
+            continue
+        base_ = min(ln_, key=lambda t: abs(t['x'] - bx_))
+        s_ = base_.get('s', 11); bw_ = round(0.26 * s_, 2)
+        rt_ = [t for t in ln_ if t['x'] >= bx_ - 1]
+        lf_ = [t for t in ln_ if t['x'] + t['w'] <= bx_ + 1]
+        opening_ = k_ % 2 == 0
+        if opening_ and rt_:
+            nx_ = min(rt_, key=lambda t: t['x'])
+            x_ = nx_['x'] - bw_ - 0.6
+        elif lf_:
+            pv_ = max(lf_, key=lambda t: t['x'] + t['w'])
+            x_ = pv_['x'] + pv_['w'] + 0.6
+            nxt_ = [t for t in ln_ if t['x'] > x_ - 0.5]
+            if nxt_ and min(t['x'] for t in nxt_) != x_ + bw_ + 3.0:   # (one space after the closing bar)
+                d_ = x_ + bw_ + 3.0 - min(t['x'] for t in nxt_)
+                for t in nxt_:
+                    t['x'] = round(t['x'] + d_, 2)
+        else:
+            x_ = bx_ - bw_ / 2
+        tx_.append(dict(base_, t='|', x=round(x_, 2), w=bw_, s=s_, f='sans', **{'i': 0}))
+        tx_[-1].pop('i', None); tx_[-1].pop('b', None)
 
 
 def _al_flow(v, L, M):
@@ -2931,6 +2958,76 @@ _AL_GREEK_W = {'Δ': 0.668, 'Θ': 0.778, 'Λ': 0.668, 'Σ': 0.618, 'Φ': 0.798, 
                'γ': 0.500, 'δ': 0.557, 'ε': 0.446, 'ζ': 0.441, 'η': 0.556, 'θ': 0.556, 'κ': 0.500, 'λ': 0.500, 'μ': 0.576,
                'ν': 0.500, 'ξ': 0.448, 'π': 0.690, 'ρ': 0.569, 'σ': 0.617, 'τ': 0.395, 'υ': 0.547, 'φ': 0.648, 'χ': 0.525,
                'ψ': 0.713, 'ω': 0.781}     # advance widths of our font (Liberation Sans), per em
+
+
+def _al_greek_sub(v, L, M):
+    """(r74, 602, 2014 MJ 51 '5g / 28 pi2' - 'that 2 looks odd'): a lone Greek letter printed in a symbol font larger than its
+    line (pi at 13.9 pt among 10.9 pt words) is drawn at the line's size; a sub / superscript right after it (pi2, eps0,
+    theta1, lambda max) moves clear of what our font draws, with the rest of its line when there is room."""
+    tx_ = v['text']
+    for t in sorted([t for t in tx_ if len(t['t']) == 1 and t['t'] in _AL_GREEK_W and L < t['x'] < M], key=lambda t: t['x']):
+        s_ = t.get('s', 11)
+        nb_ = [o.get('s', 11) for o in tx_ if o is not t and abs(o['y'] - t['y']) < 2 and o.get('s', 11) >= 9
+               and abs(o['x'] - t['x']) < 80]
+        if s_ >= 9 and nb_ and s_ > 1.15 * max(nb_):
+            s_ = round(max(nb_), 2); t['s'] = s_
+        ours_ = _AL_GREEK_W[t['t']] * s_
+        sub_ = [o for o in tx_ if o.get('s', 11) < 9 and t['x'] + 0.4 * max(t['w'], 1) <= o['x'] < t['x'] + ours_ + 0.8
+                and -0.75 * s_ < o['y'] - t['y'] < 0.4 * s_]
+        if not sub_ or s_ < 9:
+            continue
+        d_ = t['x'] + ours_ + 0.4 - min(o['x'] for o in sub_)
+        if d_ <= 0.05:
+            continue
+        x0_ = min(o['x'] for o in sub_) - 0.01
+        mv_ = [o for o in tx_ if o is not t and o['x'] >= x0_ and o['x'] < M and (
+            abs(o['y'] - t['y']) < 1.5 or (o.get('s', 11) < 9 and -0.75 * s_ < o['y'] - t['y'] < 0.4 * s_))]
+        if max(o['x'] + o['w'] for o in mv_) + d_ > M - 2:
+            mv_ = [o for o in mv_ if o.get('s', 11) < 9 and o['x'] < t['x'] + ours_ + 3]   # (no room: the script alone)
+        for o in mv_:
+            o['x'] = round(o['x'] + d_, 2)
+        t['w'] = round(max(t['w'], ours_), 2)
+
+
+def _al_half(v, L, M):
+    """(r74, 603, 2012 ON 51 2(d)(ii) '1/2 looks small'): a tiny stacked fraction 1 over 2 (7 pt digits and a short bar) in a
+    formula is written as one '½' at the formula's size; what follows on its lines moves right to make room."""
+    tx_ = v['text']
+    for a in [t for t in tx_ if t['t'] == '1' and t.get('s', 11) < 9 and L < t['x'] < M]:
+        b = next((t for t in tx_ if t['t'] == '2' and t.get('s', 11) < 9 and abs(t['x'] - a['x']) < 1.5
+                  and 4 < t['y'] - a['y'] < 10), None)
+        if b is None or a not in tx_:
+            continue
+        mid_ = (a['y'] + b['y']) / 2
+        main_ = [o for o in tx_ if o.get('s', 11) >= 9 and abs(o['y'] - (mid_ + 1.5)) < 4 and abs(o['x'] - a['x']) < 120]
+        if not main_:
+            continue
+        base_ = min(main_, key=lambda o: abs(o['y'] - (mid_ + 1.5)))['y']
+        s_ = max(o.get('s', 11) for o in main_)
+        hw_ = round(0.834 * s_, 2)
+        x0_, x1_ = min(a['x'], b['x']), max(a['x'] + a['w'], b['x'] + b['w'])
+        d_ = max(0.0, x0_ + hw_ + 1.0 - x1_ - 0.5)
+        y0_, y1_ = a['y'] - 9, b['y'] + 4
+        nl_ = []                                    # (bars printed as ONE path: each piece decided on its own)
+        for l in v['lines']:
+            pcs_ = re.findall(r'M[^M]+', l['d']) if not re.search(r'[CcQqSsAa]', l['d']) else [l['d']]
+            keep_ = []
+            for pc_ in pcs_:
+                bb_ = MP._bbox(pc_)
+                if bb_ and bb_[3] - bb_[1] < 1.6 and bb_[2] - bb_[0] < 8 and x0_ - 2 <= bb_[0] and bb_[2] <= x1_ + 2 \
+                        and a['y'] - 1 < bb_[1] < b['y']:
+                    continue                        # the small fraction's own bar
+                if bb_ and bb_[0] > x0_ + 0.5 and y0_ - 10 < bb_[1] and bb_[3] < y1_ + 6 and bb_[2] < M - 1:
+                    pc_ = _map_path(pc_, lambda x, d_=d_: x + d_, lambda y: y)
+                keep_.append(pc_)
+            if keep_:
+                nl_.append(dict(l, d=''.join(keep_)) if len(pcs_) > 1 or keep_[0] != l['d'] else l)
+        for o in tx_:                               # the formula's band: everything right of the fraction moves right
+            if o is not a and o is not b and o['x'] > x0_ + 0.5 and y0_ < o['y'] < y1_ and o['x'] < M:
+                o['x'] = round(o['x'] + d_, 2)
+        v['lines'] = nl_
+        tx_.remove(b)
+        a.update({'t': '½', 'x': round(x0_ + 0.5, 2), 'y': round(base_, 2), 's': s_, 'w': hw_})
 
 
 def _al_greek_gap(v, L, M):
@@ -3267,7 +3364,9 @@ def _wc_relayout(v, L, M, H0, tk):
     lb_ = [(l, b_) for l in v['lines'] if (b_ := MP._bbox(l['d']))]
     vx_ = sorted({round((b_[0] + b_[2]) / 2, 1) for _, b_ in lb_ if b_[2] - b_[0] < 1.6 and b_[3] - b_[1] > 6 and L + 2 < b_[0] < M - 2})
     cov_ = {x: sum(b_[3] - b_[1] for _, b_ in lb_ if b_[2] - b_[0] < 1.6 and abs((b_[0] + b_[2]) / 2 - x) <= 1.0) for x in vx_}
-    vx_ = [x for x in vx_ if cov_[x] >= 0.3 * H0]   # (A5a 2013 MJ 33: the page-header box's rules caught in the unit are no
+    vx_ = [x for x in vx_ if cov_[x] >= 0.3 * H0 and L + 4 < x < M - 4]   # (r74 601: a border 3 pt inside our cell edge is
+    #                                                 the table's own outer border - drawn on our edge, never twice)
+    #                                                 (A5a 2013 MJ 33: the page-header box's rules caught in the unit are no
     #                                                 columns - a column rule runs through most of the table)
     cols_ = [L] + [x for k_, x in enumerate(vx_) if k_ == 0 or x - vx_[k_ - 1] > 2] + [M]
     if len(cols_) >= 4 and cols_[1] - cols_[0] > 26:   # (A5a 591, 2014 MJ 33 / 34 2(f)) the printed first column holds only the
@@ -3460,7 +3559,10 @@ def _wc_relayout(v, L, M, H0, tk):
         new_l.append({**sty_, 'd': f'M{x - 0.25:.2f} 0.00H{x + 0.25:.2f}V{H1:.2f}H{x - 0.25:.2f}Z'})
     for _, y1_ in out_rows[:-1]:
         new_l.append({**sty_, 'd': f'M{L:.2f} {y1_ - 0.25:.2f}H{M:.2f}V{y1_ + 0.25:.2f}H{L:.2f}Z'})
-    keep_l = [l for l, b_ in lb_ if b_[1] > H0 + 1]
+    if out_rows and any(t['y'] > H0 + 1 and L < t['x'] < M for t in rest_):
+        new_l.append({**sty_, 'd': f'M{L:.2f} {H1 - 0.25:.2f}H{M:.2f}V{H1 + 0.25:.2f}H{L:.2f}Z'})   # (r74 601) a note under
+        #                                                 the table in the same cell: the table's bottom edge drawn
+    keep_l = [l for l, b_ in lb_ if b_[1] > H0 + 1 and not (b_[2] - b_[0] < 1.6 and b_[1] < H0 + 3)]
     dh_ = H1 - H0
     v['text'] = new_t + [dict(t, y=round(t['y'] + dh_, 2)) if t['y'] > H0 + 1 else t for t in rest_]
     v['lines'] = new_l + [dict(l, d=_map_path(l['d'], lambda x: x, lambda y: y + dh_)) for l in keep_l]
@@ -4926,7 +5028,25 @@ def build(q, store):
                 else:
                     out_.append(t)
             return dict(u, text=out_) if skip_ else u
-        uniq = [(r, _split_lab(_hdr_box(u))) for r, u in uniq]
+        def _sec_edge(u):                             # (r74, 600) a 'Section B' heading line inside a unit (2013 ON 41 q8: in
+            tx_ = u['text']                           # its last cell) is the next section's heading - not ours
+            ys_ = {round(t['y']) for t in tx_ if t['t'] == 'Section'}
+            drop_ = set()
+            for y_ in ys_:
+                ln_ = [t for t in tx_ if abs(t['y'] - y_) < 2]
+                if re.fullmatch(r'Section [AB]', ' '.join(t['t'] for t in sorted(ln_, key=lambda t: t['x']))):
+                    drop_ |= {id(t) for t in ln_}
+            ls_ = u['lines']
+            if MP.ALEVEL and (q.get('paper') or {}).get('paper') in (3, 5):   # (r74, 601, 2014 MJ 33) a ruled table's top edge
+                bs_ = [(l, MP._bbox(l['d'])) for l in ls_]                        # printed at the very bottom of the unit
+                stubs_ = [b_ for l, b_ in bs_ if b_ and b_[2] - b_[0] < 1.6 and b_[3] >= u['h'] - 1 and b_[3] - b_[1] < 4]
+                if len(stubs_) >= 2:                  # above (its column stubs hang to the unit's bottom): it belongs to the
+                    y0_ = min(b_[1] for b_ in stubs_) - 1   # table in the next unit, not to this row
+                    ls_ = [l for l, b_ in bs_ if not (b_ and b_[1] >= y0_ and b_[3] - b_[1] < 4)]
+            if not drop_ and ls_ is u['lines']:
+                return u
+            return dict(u, text=[t for t in tx_ if id(t) not in drop_], lines=ls_)
+        uniq = [(r, _sec_edge(_split_lab(_hdr_box(u)))) for r, u in uniq]
         units = [u for _, u in uniq]
         kind_ = _alev16_kind(units)                   # (r70, 527) the printed planning table -> our rows; grids go
         fl_ = [(r, _alev16_flatten(u, kind_)) for r, u in uniq]

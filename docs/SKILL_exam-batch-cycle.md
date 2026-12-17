@@ -268,3 +268,5 @@ MATHS_PLAN.md if the plan changed; docs/NEXT_CHAT.md prompt; `pipeline/push.sh`;
   batch's 3x / 5x papers: every Marks column must add up to the question (renders alone passed 12/20, 16/20, 21/20, 0/15).
   Re-encoded symbol letters ('Y' <=, '[' >=, 'R' =, '#') hide in italic twin fonts 'TT...oI00' too. Question side of old
   MCQ: page furniture between questions ('Space for working', 2009-2014) is dropped in store.py, not in segmentation.
+- (r74) Never park a wrong word / heading as 'known, cosmetic' (Dhruv marked 'Section B' in a row wrong): known is only for
+  looks that do not change content. When Dhruv says 'check others too', blast the class over every 2010-16 MS, not the batch.

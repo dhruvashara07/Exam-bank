@@ -28,10 +28,15 @@
   "review": [
    {
     "start": "2026-12-17T06:27:15+00:00",
-    "end": null
+    "end": "2026-12-17T07:30:32+00:00"
    }
   ],
-  "fix": []
+  "fix": [
+   {
+    "start": "2026-12-17T07:30:32+00:00",
+    "end": "2026-12-17T07:45:54+00:00"
+   }
+  ]
  },
  "github_runs": [
   {
@@ -55,7 +60,8 @@
  ],
  "counts": {
   "papers": 102,
-  "round_items": 20
+  "round_items": 20,
+  "wrong_items": 5
  },
  "errors": [
   {
@@ -81,6 +87,46 @@
    "fix": "strip restored for <2012; found by the pass-2 rebuild of approved 2009-ON",
    "found_by": "claude",
    "at": "2026-12-17T06:27:15+00:00"
+  },
+  {
+   "pattern": "600",
+   "kind": "new",
+   "what": "Section B heading kept inside the last MS row (2013 ON 41 q8 + 7 more)",
+   "fix": "dropped before layout (9702 2010-16)",
+   "found_by": "dhruv",
+   "at": "2026-12-17T07:44:58+00:00"
+  },
+  {
+   "pattern": "601",
+   "kind": "new",
+   "what": "limitations table: top edge of the table drawn in the row above, own border drawn twice, no bottom edge over the note (2014 MJ 33)",
+   "fix": "edge stubs at a unit bottom dropped; border near our cell edge not a column; bottom edge drawn",
+   "found_by": "dhruv",
+   "at": "2026-12-17T07:44:59+00:00"
+  },
+  {
+   "pattern": "602",
+   "kind": "new",
+   "what": "superscript after a big symbol-font pi ran into it (28 pi2, 2014 MJ 51/52/53)",
+   "fix": "Greek letter at its line size, script moved clear",
+   "found_by": "dhruv",
+   "at": "2026-12-17T07:44:59+00:00"
+  },
+  {
+   "pattern": "603",
+   "kind": "new",
+   "what": "tiny stacked 1/2 in a formula (2012 ON 51/53, 2016 MJ 23)",
+   "fix": "written as one ½ at the formula size",
+   "found_by": "dhruv",
+   "at": "2026-12-17T07:44:59+00:00"
+  },
+  {
+   "pattern": "604",
+   "kind": "new",
+   "what": "absolute-value bars drawn as thin strokes far from b (2013 ON 36)",
+   "fix": "written as | characters tight to the letter",
+   "found_by": "dhruv",
+   "at": "2026-12-17T07:44:59+00:00"
   }
  ],
  "tokens": [],
@@ -188,6 +234,50 @@
   {
    "at": "2026-12-17T06:27:15+00:00",
    "task": "round 74 published (20 items); docs + push; A5b pass 1"
+  },
+  {
+   "at": "2026-12-17T07:30:32+00:00",
+   "task": "phase A5a review"
+  },
+  {
+   "at": "2026-12-17T07:30:32+00:00",
+   "task": "phase A5a fix"
+  },
+  {
+   "at": "2026-12-17T07:30:33+00:00",
+   "task": "r74: 15 ok / 5 wrong - pi2 superscript, 1/2 small, |b| bars, Section B, 2014MJ33 table edges"
+  },
+  {
+   "at": "2026-12-17T07:42:23+00:00",
+   "task": "r74 fixes 600-604 written; full render r36 + marks"
+  },
+  {
+   "at": "2026-12-17T07:44:58+00:00",
+   "task": "error A5a --pattern"
+  },
+  {
+   "at": "2026-12-17T07:44:59+00:00",
+   "task": "error A5a --pattern"
+  },
+  {
+   "at": "2026-12-17T07:44:59+00:00",
+   "task": "error A5a --pattern"
+  },
+  {
+   "at": "2026-12-17T07:44:59+00:00",
+   "task": "error A5a --pattern"
+  },
+  {
+   "at": "2026-12-17T07:44:59+00:00",
+   "task": "error A5a --pattern"
+  },
+  {
+   "at": "2026-12-17T07:44:59+00:00",
+   "task": "count A5a wrong_items=5"
+  },
+  {
+   "at": "2026-12-17T07:45:54+00:00",
+   "task": "phase A5a fix"
   }
  ]
 }

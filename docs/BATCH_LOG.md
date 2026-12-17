@@ -9,7 +9,8 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 | A2 | 2021-FM 2021-MJ 2021-ON 2022-FM 2022-MJ 2022-ON 2023-FM 2023-MJ 2023-ON | 117 | 17.5 | 49.4 | 40.3 | 0.0 | 0.0 | 57.8 | 15 | 18 | 2 | n/a |
 | A3 | 2018-FM 2018-MJ 2018-ON 2019-FM 2019-ON 2020-FM 2020-MJ 2020-ON | 100 | 9.6 | 10.9 | 24.5 | 0.0 | 10.1 | 44.2 | 11 | 4 | 1 | n/a |
 | A4 | 2015-MJ 2015-ON 2016-FM 2016-MJ 2016-ON 2017-FM 2017-MJ 2017-ON | 112 | 10.7 | 15.4 | 50.4 | 0.0 | 79.8 | 140.9 | 13 | 20 | 3 | n/a |
-| A5a | 2012-MJ 2012-ON 2013-MJ 2013-ON 2014-MJ 2014-ON | 102 | 13.0 | 25.3 | 0.0 | 0.0 | 0.0 | 13.0 | 20 | 2 | 1 | n/a |
+| A5a | 2012-MJ 2012-ON 2013-MJ 2013-ON 2014-MJ 2014-ON | 102 | 13.0 | 25.3 | 0.0 | 0.0 | 15.4 | 28.4 | 20 | 7 | 1 | n/a |
+| A5b | 2010-MJ 2010-ON 2011-MJ 2011-ON |  | 0.0 | 0 | 0.0 | 0.0 | 0.0 | 0.0 |  | 0 | 0 | n/a |
 | C0 | 2005-MJ 2015-MJ 2024-MJ 2026-MJ | 56 | 9.0 | 0.2 | 79.2 | 0.0 | 58.0 | 146.2 | 16 | 26 | 1 | n/a |
 | C1 | 2024-FM 2024-ON 2025-FM 2025-MJ 2025-ON 2026-FM | 70 | 15.5 | 0.2 | 88.1 | 0.0 | 0.4 | 104.0 | 10 | 8 | 2 | n/a |
 | C2a | 2022-ON 2023-FM 2023-MJ 2023-ON | 58 | 14.1 | 0.1 | 52.0 | 0.0 | 0.4 | 66.5 | 10 | 8 | 2 | n/a |
@@ -120,6 +121,11 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 - [new] pattern 579: limitations head 'max. 4' / '(4 max)' re-wrapped: 8 marks lost (6 schemes) → read the head marks before relayout; marks-sum script with every render (found by claude)
 - [new] pattern 598: 'Space for working' kept as question text in old MCQ (362 q) → store.py drops the line (9702 qp 2009-2016) (found by claude)
 - [repeat] pattern 599: dotted leaders back in 2009-ON MS (547 change put the strip inside its branch) → strip restored for <2012; found by the pass-2 rebuild of approved 2009-ON (found by claude)
+- [new] pattern 600: Section B heading kept inside the last MS row (2013 ON 41 q8 + 7 more) → dropped before layout (9702 2010-16) (found by dhruv)
+- [new] pattern 601: limitations table: top edge of the table drawn in the row above, own border drawn twice, no bottom edge over the note (2014 MJ 33) → edge stubs at a unit bottom dropped; border near our cell edge not a column; bottom edge drawn (found by dhruv)
+- [new] pattern 602: superscript after a big symbol-font pi ran into it (28 pi2, 2014 MJ 51/52/53) → Greek letter at its line size, script moved clear (found by dhruv)
+- [new] pattern 603: tiny stacked 1/2 in a formula (2012 ON 51/53, 2016 MJ 23) → written as one ½ at the formula size (found by dhruv)
+- [new] pattern 604: absolute-value bars drawn as thin strokes far from b (2013 ON 36) → written as | characters tight to the letter (found by dhruv)
 
 ### C0
 - [new] pattern 280: ms_align read chem labels at y 14.0 only → top Q-column word (tool) (found by claude)

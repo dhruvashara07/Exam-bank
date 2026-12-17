@@ -1085,3 +1085,7 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   mark change): re-show.
 - Lesson: the Marks-sum script found totals the pictures had passed - it now runs with every render pass (skill doc). A fix
   attempt that broke label detection (moving the planning working left) was reverted at once and written as known, not chased.
+- 2026-12-17 (same chat) round 74 back: 15 ok / 5 wrong. Dhruv: '1/2 looks small', '|b| does not look good', 'what is that
+  Section B for', '2f looks messed up - two edges above, broken below', 'pi square - that 2 looks odd, check others too'.
+  Fixed as classes 600-604 with a blast over 2010-16 (50 questions read old vs new); calibration 2013 ON 41 q8 was one I had
+  written down as 'known, cosmetic' - a stray heading is wrong content, not cosmetic. A5a approved (102).

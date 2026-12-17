@@ -12,12 +12,12 @@ messages short.
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: you are
 the PIPELINE track; read docs/ALEVEL_PLAN.md (sections 3b-7, then 8 FIRST), PROGRESS 'PIPELINE NEXT', ERROR_PATTERNS 517-599
 and MS_TABLE_RULES (9702 2010-2016 lines). Section 5 (usage budget) applies.
-Task: (1) round 74 is on the shared review page (https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8): read my answers
-(feedback_r74), fix what is wrong as classes (re-render every distinct 2012-16 practical / planning MS + ms_marksum after each
-change, data diff), close the round, approve A5a (9702 2012-MJ .. 2014-ON). (2) Then batch A5b (2010-2011; pass 1 may already
-be built - BATCH_LOG / PROGRESS say): full cycle (PLAYBOOK 1a), render every distinct practical / planning MS (ms_compare --zoom,
-left half, 3/4) before the round and after every change, golden 0, freeze 0, push with pipeline/push.sh, pass 2, round on the
-same page, approve, docs.
+Task: batch A5b (9702 2010-MJ .. 2011-ON, 68 papers; GitHub pass 1 already built, PROGRESS 'PIPELINE NEXT'). FIRST read
+ALEVEL_PLAN section 8 (our layout, the original's data). Full cycle (PLAYBOOK 1a): reasons as classes, render every distinct
+practical / planning MS (ms_compare --zoom, left half, 3/4) + ms_marksum before the round and after every change, data diff
+of changed files, golden 0, freeze 0, push with pipeline/push.sh, pass 2, round 75 on the shared review page
+(https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8) with the 6 round-74 rechecks, approve, docs; then A6 (2007-2009, incl.
+re-approving 2009 ON after its rebuild).
 Ask me with options only for real decisions. Keep messages short.
 
 # Prompt for the next chat

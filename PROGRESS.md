@@ -44,10 +44,15 @@ Read this first in every session. Update it before ending a session.
   collateral all explained (359 MCQ = 598, MS = the classes). It also rebuilt approved 2009 ON and showed leaders back (599,
   fixed) and practical cut drift since A0 -> 2009 ON restored to its approved state (approvals back), handled with A6.
   Round 74 (20 items: 12 fixes, 3 approved A4 re-shows, 5 calibration) on https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8.
-  NEXT: (1) read round 74 (db_list feedback_r74), fix what is wrong as classes, review_round.py close 74, approve A5a (102
-  papers; approve.py --pending) - A4 approvals stayed (cuts unchanged, MS re-wrap shown in r74); (2) A5b (2010-2011): pass 1
-  dispatched with this push if GitHub was free (see BATCH_LOG A5b) - then render every distinct practical / planning MS +
-  ms_marksum, reasons as classes, pass 2, round.
+  2026-12-17: round 74 closed (15 ok, 5 wrong incl. calibration 2013 ON 41 q8 'Section B'): fixed as 600-604 (Section B,
+  limitations table edges, Greek letter scripts, tiny 1/2, |b| bars); blast 2010-16 read old vs new (50 q); all 86 re-rendered
+  (r36), marks script 0 off in 2012-16 (2013 ON 53 q1 known). Golden 0, freeze 0. A5a APPROVED (102 papers). The 5 fixes and
+  2016 MJ 23 q3 (approved A4, '½') go into the next round as rechecks.
+  A5b (2010-2011, 68 papers): GitHub pass 1 run 49992189166 built; marks script shows 19 practical / planning Marks columns off
+  (2010 MJ/ON q1 19/20, q2 8-12/20, 2011 MJ 52 17/15).
+  NEXT: A5b - reasons.py classes A5b; render every distinct 2010-11 practical / planning MS (left half 3/4) + ms_marksum, fix as
+  classes (gated, blast 2010-16), pass 2, round 75 on https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8 with the r74 rechecks,
+  approve, docs.
 
 ## Chemistry 0620 (started 2026-11-25) - plan: docs/CHEM_PLAN.md, entry: docs/START_HERE.md, steps: docs/PLAYBOOK.md
 - 2026-11-25: analysis + CHEM_PLAN.md (Dhruv's decisions D1-D4: Unicode like physics + LaTeX only where needed; MS columns

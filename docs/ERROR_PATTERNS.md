@@ -2293,9 +2293,23 @@ against ALEVEL_PLAN 8; every change re-rendered + token / marks diff of every ch
      them in 16 approved questions). Restored for years < 2012 (2012+ kept as approved: a single '…' at a word is an
      ellipsis). 2009 ON put back to its approved state (its rebuild also changed practical question cuts - examiner column
      527 -> 570 - drift since A0): 'Space for working' (598) for 2009 ON 21 questions + that drift go with batch A6.
+Round 74 (Dhruv, 2026-12-17: 15 ok, 5 wrong - calibration 2013 ON 41 q8 wrong: my 'known, cosmetic' for 'Section B' was not
+acceptable), 9702 2010-2016 gated:
+600. (r74) 'Section A / B' printed inside a question's last MS row (the next section's heading) is dropped before layout
+     (2013 ON 41 q8 and 7 more papers 4 / 1 2010-14). Not 'known': a stray heading is wrong content.
+601. (r74, 2014 MJ 33 2(f) 'two edges above, broken below, text written') the limitations table's top edge printed at the
+     bottom of the unit above (its column stubs hanging to the unit edge) is dropped there; a printed outer border 3 pt inside
+     our cell edge is no column (it was drawn twice); a note under the table in the same cell gets the table's bottom edge.
+602. (r74, 2014 MJ 51 'pi square - that 2 looks odd, check others') a lone Greek letter printed in a symbol font larger than
+     its line (pi 13.9 pt among 10.9 pt words) is drawn at the line's size; a sub / superscript after a Greek letter (pi2,
+     eps0, theta1, lambda max) moves clear of our glyph. Blast: 50 questions 2010-16 (papers 2-5), all read old vs new.
+603. (r74, 2012 ON 51 2(d)(ii) '1/2 looks small') a tiny stacked 1 over 2 (7 pt) in a formula is written as one '½' at the
+     formula's size (2012 ON 51/53, 2016 MJ 23); bars printed as one path are split per piece first.
+604. (r74, 2013 ON 36 1(f) '|b| does not look good') absolute-value bars (bracket-extension pieces alone) are written as the
+     character '|' tight to their letter, one space after, not drawn as thin strokes.
 KNOWN (A5a, 1 question each, text and marks right): 2013 MJ 21 q5(a) the ')' of a bold '(B1)' sits left in the Answer cell and
 'max. 3' overlaps the last '(B1)'; 2013 MJ 42 q12(c) the label overlaps 'levels shown' and the lines under its values table
-start left of the Answer column; 2013 ON 43 q8 'Section B' printed inside the last row; 2014 MJ 33 2(f) top-border stubs over
+start left of the Answer column; 2014 MJ 33 2(f) top-border stubs over
 the head row; planning 'Uncertainties' working keeps its printed indent (as approved A4).
 LESSON (chat 7): the marks check by script (Marks column sum = question total on every practical / planning MS) found 6
 wrong totals the renders alone had passed earlier (12/20, 16/20, 21/20, 0/15) - run it with every render pass.

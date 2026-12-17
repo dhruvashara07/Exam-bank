@@ -374,3 +374,6 @@ row (317).
 - 9702 A5a (574-598): symbols re-encoded as letters ('Y' <=, '[' >=, 'R' =, '#' <=, U+0336 minus) are written as the symbol;
   formulas are never torn by gap closers (a fraction bar over / under = a formula); root strokes are drawings, not braces;
   every 2012-16 practical / planning Marks column must add up to the question (checked by script with every render pass).
+- 9702 r74 (600-604): no stray heading ('Section B') in a row; a table's edges only where its own table is (no top edge in the
+  row above, no doubled border, a bottom edge over a note under it); Greek letters at the line size with their scripts clear;
+  a tiny stacked 1/2 -> '½'; |b| bars as characters.
