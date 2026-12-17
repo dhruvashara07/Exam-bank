@@ -1,0 +1,231 @@
+{
+ "id": "9702_2007MJ_04_q10",
+ "number": 10,
+ "segments": [
+  {
+   "page": 23,
+   "bbox": [
+    30.0,
+    59.6,
+    570.0,
+    223.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 22.4,
+    "height_pt": 163.9
+   }
+  }
+ ],
+ "text": "An analogue signal is sampled at a frequency of 5.0 kHz. Each sample is converted into a\nfour-bit number and transmitted as a digital signal.\nFig. 10.1 shows part of the digital signal.\nSTART\n0010     0101     1010     1111     0100     0010     0101     1010     1111     0100\nmost significant bit\nThe digital signal is transmitted and is finally converted into an analogue signal.",
+ "marks": 6,
+ "figures": [
+  {
+   "caption": "Fig. 10.1",
+   "page": 23,
+   "bbox": [
+    84.5,
+    119.0,
+    484.5,
+    195.5
+   ],
+   "id": "9702_2007MJ_04_q10_fig10-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 10.2",
+   "page": 23,
+   "bbox": [
+    108.0,
+    274.0,
+    459.0,
+    501.0
+   ],
+   "id": "9702_2007MJ_04_q10a_fig10-2",
+   "part": "(a)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 23,
+     "bbox": [
+      30.0,
+      230.3,
+      570.0,
+      503.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 19.5,
+      "height_pt": 272.7
+     }
+    }
+   ],
+   "text": "On the axes of Fig. 10.2, sketch a graph to show the variation with time t of this final\nanalogue signal.\n18\n16\nsignal\n14\n12\n10\n8\n6\n4\n2\n0\n0\n0.2\n0.4\n0.6\n0.8\n1.0\n1.2\n1.4\n1.6\n1.8\n2.0\nt/ms\n[4]",
+   "marks": 4,
+   "path": "10(a)",
+   "mark_scheme": [
+    {
+     "label": "10(a)",
+     "text": "",
+     "codes": [
+      "B2",
+      "M1",
+      "A1",
+      "[4]"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        36.0,
+        261.6,
+        559.0,
+        307.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "On the axes of Fig. 10.2, sketch a graph to show the variation with time <i>t</i> of this final analogue signal.",
+     "text": "On the axes of Fig. 10.2, sketch a graph to show the variation with time t of this final analogue signal."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2007MJ_04_q10a_fig10-2",
+     "caption": "Fig. 10.2"
+    },
+    {
+     "type": "marks",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 23,
+     "bbox": [
+      30.0,
+      509.7,
+      570.0,
+      646.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 136.3
+     }
+    }
+   ],
+   "text": "Suggest two ways in which the reproduction of the original analogue signal could be\nimproved.\n1.   .....................................................................................................................................\n..........................................................................................................................................\n2.   .....................................................................................................................................\n..................................................................................................................................... [2]",
+   "marks": 2,
+   "path": "10(b)",
+   "mark_scheme": [
+    {
+     "label": "10(b)",
+     "text": "",
+     "codes": [
+      "B1",
+      "B1",
+      "[2]"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        36.0,
+        324.8,
+        559.0,
+        358.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Suggest two ways in which the reproduction of the original analogue signal could be improved.",
+     "text": "Suggest two ways in which the reproduction of the original analogue signal could be improved."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "1."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "2."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2007,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 0,
+ "paper_code": "9702/04",
+ "paper_type": "a_level_structured",
+ "total_marks": 6,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "An analogue signal is sampled at a frequency of 5.0 kHz. Each sample is converted into a four-bit number and transmitted as a digital signal. Fig. 10.1 shows part of the digital signal.",
+   "text": "An analogue signal is sampled at a frequency of 5.0 kHz. Each sample is converted into a four-bit number and transmitted as a digital signal. Fig. 10.1 shows part of the digital signal."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2007MJ_04_q10_fig10-1",
+   "caption": "Fig. 10.1"
+  },
+  {
+   "type": "text",
+   "html": "The digital signal is transmitted and is finally converted into an analogue signal.",
+   "text": "The digital signal is transmitted and is finally converted into an analogue signal."
+  }
+ ]
+}
