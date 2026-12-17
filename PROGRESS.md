@@ -64,8 +64,11 @@ Read this first in every session. Update it before ending a session.
   what they draw; 2011 MJ 35 marks per the question paper and 2011 MJ 31/33/35 range signs filled in - Dhruv's choices, data in
   pipeline/alevel_ms_fix.json). Blast 2005-2026 read as old-vs-new diff sheets; marks sums exact; golden 0; freeze 0.
   A5b APPROVED (68) + 238 changed approved papers re-approved (2012-2026, 2005 ON). 2009 ON (4 papers changed) waits for A6.
-  NEXT: A6 (2007-MJ .. 2009-ON, incl. re-approving 2009 ON after its rebuild): GitHub pass 1 run 50035365173 dispatched
-  2026-12-17 10:49 (sessions + reasons=pass1 A6). Next chat: git pull, reasons.py status / classes A6, full cycle.
+  NEXT: A6 (2007-MJ .. 2009-ON, incl. re-approving 2009 ON after its rebuild): GitHub pass 1 run 50035365173 (5.7 min) built
+  41 papers (2007-MJ/ON 6+6, 2008-MJ/ON 6+6, 2009-MJ 5, 2009-ON 12). Its reasons step found 0 papers (A6 record was not yet
+  pushed with subject 9702 -> SYL 0607): pass1 re-run locally (--skip-checks) -> 84 open reasons (ms_marksum 20, ms_sweep 18,
+  checks.text 15, ms_align 10, flags 6, figure 6, piece 6, build 2, marks 1 - 2007 MJ 01 26/40). Next chat: git pull,
+  reasons.py classes A6, full cycle. (Lesson: `batch_log.py start <b> --subject 9702` and push BEFORE dispatching pass 1.)
 
 ## Chemistry 0620 (started 2026-11-25) - plan: docs/CHEM_PLAN.md, entry: docs/START_HERE.md, steps: docs/PLAYBOOK.md
 - 2026-11-25: analysis + CHEM_PLAN.md (Dhruv's decisions D1-D4: Unicode like physics + LaTeX only where needed; MS columns
