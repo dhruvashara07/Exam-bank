@@ -1,0 +1,743 @@
+{
+ "id": "9702_2010ON_53_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    61.3,
+    570.0,
+    417.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 84.6,
+    "height_pt": 356.2
+   }
+  },
+  {
+   "page": 6,
+   "bbox": [
+    30.0,
+    61.0,
+    570.0,
+    145.5
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 12.5,
+    "height_pt": 84.5
+   }
+  }
+ ],
+ "text": "2\nA student is investigating how the discharge of a capacitor through a resistor depends on the\nresistance of the resistor.\nThe equipment is set up as shown in Fig. 2.1.\nC\nV\nR\nThe student charges the capacitor of capacitance C and then discharges it through a\nresistor of resistance R. After 15.0 s the student records the potential difference V across the\ncapacitor. The student repeats this procedure for different values of R.\nIt is suggested that V and R are related by the equation\nt\nV = V0e\nCR\nwhere V0 is the initial potential difference across the capacitor and t is the time over which\nthe capacitor has discharged.",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 5,
+   "bbox": [
+    186.0,
+    129.5,
+    382.5,
+    363.5
+   ],
+   "id": "9702_2010ON_53_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 2.2",
+   "page": 6,
+   "bbox": [
+    86.5,
+    285.0,
+    481.5,
+    492.5
+   ],
+   "id": "9702_2010ON_53_q02b_fig2-2",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2010ON_53_q02ciii_grid1",
+   "caption": null,
+   "page": 7,
+   "bbox": [
+    45.9,
+    64.2,
+    519.9,
+    740.3
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      149.3,
+      570.0,
+      249.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "gradient =  …… [1]",
+      "working_gap_pt": 54.8,
+      "height_pt": 100.2
+     }
+    }
+   ],
+   "text": "A graph is plotted of ln V on the y-axis against 1\nR on the x-axis. Express the gradient in\nterms of C.\ngradient =  ................................................ [1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "t\n15\n−\nMust be negative. Allow −\n.\nC\nC",
+     "codes": [],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        127.8,
+        559.0,
+        166.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A graph is plotted of ln <i>V</i> on the <i>y</i>-axis against \\(\\frac{1}{R}\\) on the<i> x</i>-axis. Express the gradient in terms of <i>C</i>.",
+     "text": "A graph is plotted of ln V on the y-axis against 1/R on the x-axis. Express the gradient in terms of C."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "gradient ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      256.3,
+      570.0,
+      533.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 30.6,
+      "height_pt": 277.2
+     }
+    }
+   ],
+   "text": "Values of R and V for t = 15.0 s are given in Fig. 2.2.\n1\nR / 10–6Ω–1\nR / kΩ\nV  /  V\nln (V  /  V)\n6.67\n3.6 ± 0.2\n10.0\n5.0 ± 0.2\n15.0\n6.4 ± 0.2\n20.0\n7.2 ± 0.2\n30.0\n8.0 ± 0.2\nCalculate and record values of 1\nR  / 10–6Ω–1 and ln (V  /  V) in Fig. 2.2. Include the absolute\nuncertainties in ln (V  /  V).\n[3]",
+   "marks": 3,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "T1 for 1/R column – ignore sf and rounding\n150\n1.28 or 1.281\nerrors\nT2 for ln (V/V) column – must be values given\n100\n1.61 or 1.609\nA mixture is allowed\n66.7\n1.86 or 1.856\n50.0\n1.97 or 1.974\n33.3\n2.08 or 2.079\nAllow more than one significant figure.\nFrom ± 0.05 or ± 0.06 to ± 0.02 or\n± 0.03",
+     "codes": [],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        170.5,
+        559.0,
+        318.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Values of <i>R</i> and <i>V</i> for <i>t</i> = 15.0 s are given in Fig. 2.2.",
+     "text": "Values of R and V for t = 15.0 s are given in Fig. 2.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2010ON_53_q02b_fig2-2",
+     "caption": "Fig. 2.2"
+    },
+    {
+     "type": "text",
+     "html": "\\(\\frac{1}{R}\\) Ω<sup>–1</sup>",
+     "text": "1/R Ω–1"
+    },
+    {
+     "type": "text",
+     "html": "Calculate and record values of / 10<sup>–6</sup> and ln (<i>V</i> / V) in Fig. 2.2. Include the absolute uncertainties in ln (<i>V</i> / V).",
+     "text": "Calculate and record values of / 10–6 and ln (V / V) in Fig. 2.2. Include the absolute uncertainties in ln (V / V)."
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        534.6,
+        570.0,
+        560.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 0.9,
+        "height_pt": 25.9
+       }
+      }
+     ],
+     "text": "Plot a graph of ln (V  /  V) against 1\nR  / 10–6Ω–1. Include error bars for ln (V  /  V).\n[2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "Five points plotted correctly\nMust be within half a small square; penalise ≥\nhalf a small square. Ecf allowed from table.\nPenalise ‘blobs’ ≥ half a small square.\nError bars in ln(V/V) plotted\nAll plots to have error bars; penalise ≥ half a\ncorrectly.\nsmall square. Check first and last point. Must\nbe accurate within half a small square.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          322.2,
+          559.0,
+          420.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "\\(\\frac{1}{R}\\) Ω<sup>–1</sup>",
+       "text": "1/R Ω–1"
+      },
+      {
+       "type": "text",
+       "html": "Plot a graph of ln (<i>V</i> / V) against / 10<sup>–6</sup> . Include error bars for ln (<i>V</i> / V).",
+       "text": "Plot a graph of ln (V / V) against / 10–6 . Include error bars for ln (V / V)."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        566.1,
+        570.0,
+        598.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 32.4
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph.\nBoth lines should be clearly labelled.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "Line of best fit\nIf points are plotted correctly then upper end of\nline should pass between (20, 2.16) and\n(20, 2.18) and lower end of line should pass\nbetween (160, 1.20) and (160, 1.225). Allow\necf from points plotted incorrectly – examiner\njudgement.\nWorst acceptable straight line.\nLine should be clearly labelled or dashed.\nSteepest or shallowest possible\nShould pass from top of top error bar to\nline that passes through all the\nbottom of bottom error bar or bottom of top\nerror bars.\nerror bar to top of bottom error bar. Mark\nscored only if all error bars are plotted.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          424.2,
+          559.0,
+          583.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled.",
+       "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        605.1,
+        570.0,
+        791.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient =  …… [2]",
+        "working_gap_pt": 143.4,
+        "height_pt": 185.9
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        62.0,
+        570.0,
+        741.0
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 46.5,
+        "height_pt": 679.0
+       }
+      }
+     ],
+     "text": "Determine the gradient of the line of best fit. Include the uncertainty in your\nanswer.\ngradient =  ................................................ [2]\n2.2\n2.1\n2.0\nln(V/V)\n1.9\n1.8\n1.7\n1.6\n1.5\n1.4\n1.3\n1.2\n1.1\n20\n40\n60\n80\n100\n120\n140\n160\n1––R\n/ 10–6Ω–1",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iii)",
+       "text": "Gradient of best fit line\nThe triangle used should be at least half the\nMust be negative\nlength of the drawn line. Check the read offs.\nWork to half a small square; penalise ≥ half a\nsmall square. Do not penalise POT.\nUncertainty in gradient\nMethod of determining absolute uncertainty.\nDifference in worst gradient and gradient.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          586.9,
+          559.0,
+          683.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the line of best fit. Include the uncertainty in your answer.",
+       "text": "Determine the gradient of the line of best fit. Include the uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "figure",
+       "id": "9702_2010ON_53_q02ciii_grid1",
+       "caption": null
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 46.5
+      }
+     ]
+    }
+   ],
+   "path": "2(c)",
+   "mark_scheme": [
+    {
+     "label": "2(c)",
+     "text": "Uncertainty = gradient of line of best fit – gradient of worst acceptable line\nUncertainty = ½ (steepest worst line gradient – shallowest worst line gradient)",
+     "codes": [],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        260.4,
+        559.0,
+        331.7
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "d",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        61.3,
+        570.0,
+        234.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "C =  …… [2]",
+        "working_gap_pt": 143.4,
+        "height_pt": 173.2
+       }
+      }
+     ],
+     "text": "Using your answer to (c)(iii), determine the value of C. Include an appropriate unit.\nC =  ................................................ [2]",
+     "marks": 2,
+     "path": "2(d)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(d)(i)",
+       "text": "C = –15/gradient\nGradient must be used.\nAllow ecf from (c)(iii). Do not penalise POT.\n–3\n–3\n2.14 × 10\nF to 2.24 × 10\nF\nMust be in range – penalise POT.\nand to 2 or 3 sf\nAllow equivalent unit including s Ω , C V ,\n–1\nA s V",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          687.2,
+          559.0,
+          771.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Using your answer to <b>(c)(iii)</b>, determine the value of <i>C</i>. Include an appropriate unit.",
+       "text": "Using your answer to (c)(iii), determine the value of C. Include an appropriate unit."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "C ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        240.9,
+        570.0,
+        385.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "percentage uncertainty =  …… [1]",
+        "working_gap_pt": 115.0,
+        "height_pt": 144.6
+       }
+      }
+     ],
+     "text": "Determine the percentage uncertainty in your value of C.\npercentage uncertainty =  ................................................ [1]",
+     "marks": 1,
+     "path": "2(d)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(d)(ii)",
+       "text": "Determines % uncertainty in C\nUses worst gradient or worst calculated C\nvalue.\nDo not check calculation.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          78.0,
+          559.0,
+          124.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the percentage uncertainty in your value of <i>C</i>.",
+       "text": "Determine the percentage uncertainty in your value of C."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "percentage uncertainty ="
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "2(d)",
+   "mark_scheme": [
+    {
+     "label": "2(d)",
+     "text": "Works out worst C then determines % uncertainty\nWorks out percentage uncertainty in gradient",
+     "codes": [],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        348.9,
+        559.0,
+        420.3
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "e",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      392.1,
+      570.0,
+      578.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "R =  …… Ω [2]",
+      "working_gap_pt": 143.4,
+      "height_pt": 185.9
+     }
+    }
+   ],
+   "text": "Determine the value of R for which the capacitor will discharge to 10% of its original\npotential difference in 15.0 s.  Include the absolute uncertainty in your answer.\nR =  ............................................. Ω [2]",
+   "marks": 2,
+   "path": "2(e)",
+   "mark_scheme": [
+    {
+     "label": "2(e)",
+     "text": "Determines R correctly\nExpect to see an answer about 3000 Ω.\nR = 6.514/candidate’s C; allow ecf from (d)(i)\nDetermines absolute uncertainty\nDetermines worst value of R or (d)(ii) × R",
+     "codes": [],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        127.8,
+        559.0,
+        255.9
+       ]
+      }
+     ]
+    },
+    {
+     "label": "2(e)",
+     "text": "Works out worst R then determines difference\n∆gradient\n∆C\n∆R =\nR =\nR\n\n\nC\ngradient\n\n\n\n",
+     "codes": [],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        424.8,
+        559.0,
+        516.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Determine the value of <i>R</i> for which the capacitor will discharge to 10% of its original potential difference in 15.0 s. Include the absolute uncertainty in your answer.",
+     "text": "Determine the value of R for which the capacitor will discharge to 10% of its original potential difference in 15.0 s. Include the absolute uncertainty in your answer."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "R =",
+     "unit": "Ω"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "mark_scheme": [
+  {
+   "label": "2",
+   "text": "Expected Answer\nAdditional Guidance",
+   "codes": [],
+   "segments": [
+    {
+     "page": 3,
+     "bbox": [
+      36.0,
+      71.9,
+      559.0,
+      124.1
+     ]
+    }
+   ]
+  }
+ ],
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2010,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 5,
+ "variant": 3,
+ "paper_code": "9702/53",
+ "paper_type": "planning_analysis_evaluation",
+ "total_marks": 15,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student is investigating how the discharge of a capacitor through a resistor depends on the resistance of the resistor.",
+   "text": "A student is investigating how the discharge of a capacitor through a resistor depends on the resistance of the resistor."
+  },
+  {
+   "type": "text",
+   "html": "The equipment is set up as shown in Fig. 2.1.",
+   "text": "The equipment is set up as shown in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2010ON_53_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "The student charges the capacitor of capacitance<i> C</i> and then discharges it through a resistor of resistance <i>R</i>. After 15.0 s the student records the potential difference <i>V </i>across the capacitor. The student repeats this procedure for different values of <i>R</i>.",
+   "text": "The student charges the capacitor of capacitance C and then discharges it through a resistor of resistance R. After 15.0 s the student records the potential difference V across the capacitor. The student repeats this procedure for different values of R."
+  },
+  {
+   "type": "text",
+   "html": "It is suggested that<i> V</i> and <i>R</i> are related by the equation",
+   "text": "It is suggested that V and R are related by the equation"
+  },
+  {
+   "type": "text",
+   "html": "\\(\\frac{t}{CR}\\)",
+   "text": "t/CR"
+  },
+  {
+   "type": "text",
+   "html": "<i>V</i> = <i>V</i><sub>0</sub>e<sup>– </sup>",
+   "text": "V = V0e–"
+  },
+  {
+   "type": "text",
+   "html": "where <i>V</i><sub>0</sub> is the initial potential difference across the capacitor and <i>t</i> is the time over which the capacitor has discharged.",
+   "text": "where V0 is the initial potential difference across the capacitor and t is the time over which the capacitor has discharged."
+  }
+ ]
+}

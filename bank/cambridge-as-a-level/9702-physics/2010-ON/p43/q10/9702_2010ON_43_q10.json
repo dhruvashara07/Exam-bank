@@ -1,0 +1,313 @@
+{
+ "id": "9702_2010ON_43_q10",
+ "number": 10,
+ "segments": [],
+ "text": "",
+ "marks": 8,
+ "figures": [
+  {
+   "caption": "Fig. 10.1",
+   "page": 20,
+   "bbox": [
+    73.0,
+    243.0,
+    496.0,
+    495.0
+   ],
+   "id": "9702_2010ON_43_q10b_fig10-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 20,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      171.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 110.2
+     }
+    }
+   ],
+   "text": "State three properties of an ideal operational amplifier (op-amp).\n1.  ......................................................................................................................................\n2.  ......................................................................................................................................\n3.  ......................................................................................................................................\n[3]",
+   "marks": 3,
+   "path": "10(a)",
+   "mark_scheme": [
+    {
+     "label": "10(a)",
+     "text": "zero output impedance / resistance\ninfinite gain\ninfinite bandwidth\ninfinite slew rate",
+     "codes": [
+      "B3",
+      "[3]"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        36.0,
+        286.4,
+        559.0,
+        370.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "State three properties of an ideal operational amplifier (op-amp).",
+     "text": "State three properties of an ideal operational amplifier (op-amp)."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "1."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "2."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "3."
+    },
+    {
+     "type": "answer",
+     "kind": "lines"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 20,
+     "bbox": [
+      30.0,
+      178.3,
+      570.0,
+      534.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 55.3,
+      "height_pt": 355.7
+     }
+    }
+   ],
+   "text": "A circuit incorporating an ideal op-amp is to be used to indicate whether a door is open\nor closed.\nResistors, each of resistance R, are connected to the inputs of the op-amp, as shown in\nFig. 10.1.\n+3V\nS\nR\nR\n+9V\n–\n+\n–9V\nR\nR\nR\nThe switch S is attached to the door so that, when the door is open, the switch is open.\nThe switch closes when the door is closed.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 21,
+       "bbox": [
+        30.0,
+        61.3,
+        570.0,
+        197.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 4,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 136.2
+       }
+      }
+     ],
+     "text": "Explain why the polarity of the output of the op-amp changes when the switch\ncloses.\n..................................................................................................................................\n..................................................................................................................................\n..................................................................................................................................\n..............................................................................................................................[3]",
+     "marks": 3,
+     "path": "10(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "10(b)(i)",
+       "text": "–\n+\noutput is positive\n–\n+\nwith switch closed, V is more (positive) than V so output is negative\n–\n+\n(allow similar scheme if V more positive than V treated first)",
+       "codes": [
+        "M1",
+        "A1",
+        "A1",
+        "[3]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          387.6,
+          559.0,
+          446.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Explain why the polarity of the output of the op-amp changes when the switch closes.",
+       "text": "Explain why the polarity of the output of the op-amp changes when the switch closes."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 4
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 21,
+       "bbox": [
+        30.0,
+        204.3,
+        570.0,
+        429.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 93.8,
+        "height_pt": 225.2
+       }
+      }
+     ],
+     "text": "A red light-emitting diode (LED) is to be used to indicate when the door is open.\nA green LED is to indicate when the door is closed.\nOn Fig. 10.1,\n1.   draw symbols for the LEDs to show how they are connected to the output of the\nop-amp,\n[1]\n2.  identify the green LED with the letter G.\n[1]\nPlease turn over for Question 11.",
+     "marks": 2,
+     "path": "10(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "10(b)(ii)",
+       "text": "1.\ndiodes connected correctly between output and earth\n2.\ngreen identified correctly\n(do not allow this mark if not argued in (i))",
+       "codes": [
+        "M1",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          450.8,
+          559.0,
+          497.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "A red light-emitting diode (LED) is to be used to indicate when the door is open. A green LED is to indicate when the door is closed.",
+       "text": "A red light-emitting diode (LED) is to be used to indicate when the door is open. A green LED is to indicate when the door is closed."
+      },
+      {
+       "type": "text",
+       "html": "On Fig. 10.1,",
+       "text": "On Fig. 10.1,"
+      },
+      {
+       "type": "text",
+       "html": "<b>1. </b>draw symbols for the LEDs to show how they are connected to the output of the op-amp,",
+       "text": "1. draw symbols for the LEDs to show how they are connected to the output of the op-amp,"
+      },
+      {
+       "type": "text",
+       "html": "<b>2.</b> identify the green LED with the letter G.",
+       "text": "2. identify the green LED with the letter G."
+      },
+      {
+       "type": "text",
+       "html": "<b>Please turn over for Question 11.</b>",
+       "text": "Please turn over for Question 11."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 93.8
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "10(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A circuit incorporating an ideal op-amp is to be used to indicate whether a door is open or closed. Resistors, each of resistance <i>R</i>, are connected to the inputs of the op-amp, as shown in Fig. 10.1.",
+     "text": "A circuit incorporating an ideal op-amp is to be used to indicate whether a door is open or closed. Resistors, each of resistance R, are connected to the inputs of the op-amp, as shown in Fig. 10.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2010ON_43_q10b_fig10-1",
+     "caption": "Fig. 10.1"
+    },
+    {
+     "type": "text",
+     "html": "The switch S is attached to the door so that, when the door is open, the switch is open. The switch closes when the door is closed.",
+     "text": "The switch S is attached to the door so that, when the door is open, the switch is open. The switch closes when the door is closed."
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2010,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 3,
+ "paper_code": "9702/43",
+ "paper_type": "a_level_structured",
+ "total_marks": 8,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

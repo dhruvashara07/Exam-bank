@@ -1,0 +1,386 @@
+{
+ "id": "9702_2010ON_42_q11",
+ "number": 11,
+ "segments": [],
+ "text": "",
+ "marks": 8,
+ "figures": [
+  {
+   "caption": "Fig. 11.1",
+   "page": 22,
+   "bbox": [
+    107.5,
+    295.0,
+    461.5,
+    404.5
+   ],
+   "id": "9702_2010ON_42_q11b_fig11-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 22,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      106.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 45.2
+     }
+    }
+   ],
+   "text": "Wire pairs provide one means of communication but they are subject to high levels of\nnoise and attenuation.\nExplain what is meant by",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 22,
+       "bbox": [
+        30.0,
+        113.3,
+        570.0,
+        184.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 71.2
+       }
+      }
+     ],
+     "text": "noise,\n..................................................................................................................................\n..............................................................................................................................[1]",
+     "marks": 1,
+     "path": "11(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "11(a)(i)",
+       "text": "unwanted random power / signal / energy",
+       "codes": [
+        "B1",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          546.5,
+          559.0,
+          567.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "<i>noise</i>,",
+       "text": "noise,"
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 22,
+       "bbox": [
+        30.0,
+        191.3,
+        570.0,
+        262.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 71.2
+       }
+      }
+     ],
+     "text": "attenuation.\n..................................................................................................................................\n..............................................................................................................................[1]",
+     "marks": 1,
+     "path": "11(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "11(a)(ii)",
+       "text": "loss of (signal) power / energy",
+       "codes": [
+        "B1",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          571.8,
+          559.0,
+          592.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "<i>attenuation</i>.",
+       "text": "attenuation."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "11(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Wire pairs provide one means of communication but they are subject to high levels of",
+     "text": "Wire pairs provide one means of communication but they are subject to high levels of"
+    },
+    {
+     "type": "text",
+     "html": "noise and attenuation. Explain what is meant by",
+     "text": "noise and attenuation. Explain what is meant by"
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 22,
+     "bbox": [
+      30.0,
+      269.3,
+      570.0,
+      458.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 32.4,
+      "height_pt": 189.2
+     }
+    }
+   ],
+   "text": "A microphone is connected to a receiver using a wire pair, as shown in Fig. 11.1.\nwire pair\nreceiver\nmicrophone\nThe wire pair has an attenuation per unit length of 12 dB km–1. The noise power in the\nwire pair is 3.4 × 10–9 W.\nThe microphone produces a signal power of 2.9 lW.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 22,
+       "bbox": [
+        30.0,
+        465.3,
+        570.0,
+        652.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "length =  …… m [4]",
+        "working_gap_pt": 144.6,
+        "height_pt": 187.2
+       }
+      }
+     ],
+     "text": "Calculate the maximum length of the wire pair so that the minimum signal-to-noise\nratio is 24 dB.\nlength =  ............................................ m [4]",
+     "marks": 4,
+     "path": "11(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "11(b)(i)",
+       "text": "either signal-to-noise ratio at mic.\n= 10 lg (P / P )\n2\n1\n–6\n–9\n= 10 lg ({2.9 × 10 } / {3.4 × 10 })\n= 29 dB\nmaximum length\n= (29 – 24) / 12\n= 0.42 km = 420 m\nor\nsignal-to-noise ratio at receiver = 10 lg (P / P )\n2\n1\n–9\nat receiver, 24 = 10 lg(P / {3.4 × 10 })\n–7\nP = 8.54 × 10\nW\n–6\n–7\npower loss in cables = 10 lg({2.9 × 10 } / {8.54 × 10 })\n= 5.3 dB\nlength = 5.3 / 12 km\n= 440 m",
+       "codes": [
+        "C1",
+        "A1",
+        "C1",
+        "A1",
+        "[4]",
+        "(C1)",
+        "(A1)",
+        "(C1)",
+        "(A1)"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          609.8,
+          559.0,
+          782.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the maximum length of the wire pair so that the minimum signal-to-noise ratio is 24 dB.",
+       "text": "Calculate the maximum length of the wire pair so that the minimum signal-to-noise ratio is 24 dB."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "length =",
+       "unit": "m"
+      },
+      {
+       "type": "marks",
+       "value": 4
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 22,
+       "bbox": [
+        30.0,
+        659.0,
+        570.0,
+        782.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 123.5
+       }
+      }
+     ],
+     "text": "Communication over distances greater than that calculated in (i) is required.\nSuggest how the circuit of Fig. 11.1 may be modified so that the minimum\nsignal-to-noise ratio at the receiver is not reduced.\n..................................................................................................................................\n..................................................................................................................................\n..............................................................................................................................[2]",
+     "marks": 2,
+     "path": "11(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "11(b)(ii)",
+       "text": "coupled to the microphone\n(repeater amplifiers scores no mark)",
+       "codes": [
+        "M1",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          36.0,
+          71.9,
+          559.0,
+          117.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Communication over distances greater than that calculated in <b>(i)</b> is required. Suggest how the circuit of Fig. 11.1 may be modified so that the minimum signal-to-noise ratio at the receiver is not reduced.",
+       "text": "Communication over distances greater than that calculated in (i) is required. Suggest how the circuit of Fig. 11.1 may be modified so that the minimum signal-to-noise ratio at the receiver is not reduced."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "11(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A microphone is connected to a receiver using a wire pair, as shown in Fig. 11.1.",
+     "text": "A microphone is connected to a receiver using a wire pair, as shown in Fig. 11.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2010ON_42_q11b_fig11-1",
+     "caption": "Fig. 11.1"
+    },
+    {
+     "type": "text",
+     "html": "The wire pair has an attenuation per unit length of 12 dB km<sup>–1</sup>. The noise power in the wire pair is 3.4 × 10<sup>–9</sup> W. The microphone produces a signal power of 2.9 lW.",
+     "text": "The wire pair has an attenuation per unit length of 12 dB km–1. The noise power in the wire pair is 3.4 × 10–9 W. The microphone produces a signal power of 2.9 lW."
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2010,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "total_marks": 8,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

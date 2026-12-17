@@ -1,0 +1,307 @@
+{
+ "id": "9702_2010ON_22_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 6,
+   "bbox": [
+    30.0,
+    61.3,
+    570.0,
+    423.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 127.9,
+    "height_pt": 362.2
+   }
+  }
+ ],
+ "text": "2\nA ball is thrown from a point P, which is at ground level, as illustrated in Fig. 2.1.\nwall\npath of ball\nh\nP\n36°\nThe initial velocity of the ball is 12.4 m s–1 at an angle of 36° to the horizontal.\nThe ball just passes over a wall of height h. The ball reaches the wall 0.17 s after it has been\nthrown.",
+ "marks": 7,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 6,
+   "bbox": [
+    154.0,
+    200.0,
+    414.0,
+    371.5
+   ],
+   "id": "9702_2010ON_22_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      432.2,
+      570.0,
+      451.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 19.3
+     }
+    }
+   ],
+   "text": "Assuming air resistance to be negligible, calculate",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        458.2,
+        570.0,
+        632.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "distance =  ……m [2]",
+        "working_gap_pt": 144.6,
+        "height_pt": 174.3
+       }
+      }
+     ],
+     "text": "the horizontal distance of point P from the wall,\ndistance =  ..............................................m [2]",
+     "marks": 2,
+     "path": "2(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(a)(i)",
+       "text": "–1\nV = 12.4 cos36° (= 10.0 ms )\nH\ndistance = 10.0 × 0.17\n= 1.7 m",
+       "codes": [
+        "C1",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 2,
+         "bbox": [
+          36.0,
+          337.0,
+          559.0,
+          383.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the horizontal distance of point P from the wall,",
+       "text": "the horizontal distance of point P from the wall,"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "distance =",
+       "unit": "m"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        61.3,
+        570.0,
+        235.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "h =  ……m [3]",
+        "working_gap_pt": 144.6,
+        "height_pt": 174.2
+       }
+      }
+     ],
+     "text": "the height h of the wall.\nh =  ..............................................m [3]",
+     "marks": 3,
+     "path": "2(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(a)(ii)",
+       "text": "–1\nV = 12.4 sin36° (= 7.29 ms )\nV\n2\nh = 7.29 × 0.17 – ½ × 9.81 × 0.17\n= 1.1 m",
+       "codes": [
+        "C1",
+        "C1",
+        "A1",
+        "[3]"
+       ],
+       "segments": [
+        {
+         "page": 2,
+         "bbox": [
+          36.0,
+          387.6,
+          559.0,
+          434.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the height <i>h</i> of the wall.",
+       "text": "the height h of the wall."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "h =",
+       "unit": "m"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "2(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Assuming air resistance to be negligible, calculate",
+     "text": "Assuming air resistance to be negligible, calculate"
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 7,
+     "bbox": [
+      30.0,
+      242.0,
+      570.0,
+      326.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 84.5
+     }
+    }
+   ],
+   "text": "A second ball is thrown from point P with the same velocity as the ball in (a). For this\nball, air resistance is not negligible.\nThis ball hits the wall and rebounds.\nOn Fig. 2.1, sketch the path of this ball between point P and the point where it first hits\nthe ground.\n[2]",
+   "marks": 2,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "",
+     "codes": [
+      "B1",
+      "B1",
+      "[2]"
+     ],
+     "segments": [
+      {
+       "page": 2,
+       "bbox": [
+        36.0,
+        450.8,
+        559.0,
+        484.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A second ball is thrown from point P with the same velocity as the ball in <b>(a)</b>. For this ball, air resistance is not negligible. This ball hits the wall and rebounds.",
+     "text": "A second ball is thrown from point P with the same velocity as the ball in (a). For this ball, air resistance is not negligible. This ball hits the wall and rebounds."
+    },
+    {
+     "type": "text",
+     "html": "On Fig. 2.1, sketch the path of this ball between point P and the point where it first hits the ground.",
+     "text": "On Fig. 2.1, sketch the path of this ball between point P and the point where it first hits the ground."
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2010,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 2,
+ "variant": 2,
+ "paper_code": "9702/22",
+ "paper_type": "as_structured",
+ "total_marks": 7,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A ball is thrown from a point P, which is at ground level, as illustrated in Fig. 2.1.",
+   "text": "A ball is thrown from a point P, which is at ground level, as illustrated in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2010ON_22_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "The initial velocity of the ball is 12.4 m s<sup>–1</sup> at an angle of 36° to the horizontal. The ball just passes over a wall of height <i>h</i>. The ball reaches the wall 0.17 s after it has been thrown.",
+   "text": "The initial velocity of the ball is 12.4 m s–1 at an angle of 36° to the horizontal. The ball just passes over a wall of height h. The ball reaches the wall 0.17 s after it has been thrown."
+  }
+ ]
+}

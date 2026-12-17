@@ -1,0 +1,674 @@
+{
+ "id": "9702_2010ON_31_q01",
+ "number": 1,
+ "segments": [
+  {
+   "page": 3,
+   "bbox": [
+    30.0,
+    84.4,
+    527.0,
+    296.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 43.9,
+    "height_pt": 212.1
+   }
+  }
+ ],
+ "text": "1\nIn this experiment, you will determine the resistance of an unknown resistor.\nYou have been supplied with a chain of eight resistors, as shown in Fig. 1.1.\nterminal\nterminal\nConnection to one or more of the resistors can be made by attaching a crocodile clip between\nindividual resistors.\nThe resistance of each individual resistor is 1000Ω.\nThe formula for the total resistance R of resistors in series is\nR = R1 + R2 + R3 + ....",
+ "marks": 20,
+ "figures": [
+  {
+   "caption": "Fig. 1.1",
+   "page": 3,
+   "bbox": [
+    53.0,
+    135.5,
+    513.5,
+    197.0
+   ],
+   "id": "9702_2010ON_31_q01_fig1-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 1.2",
+   "page": 3,
+   "bbox": [
+    48.5,
+    328.5,
+    527.0,
+    607.0
+   ],
+   "id": "9702_2010ON_31_q01ai_fig1-2",
+   "part": "(a)(i)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2010ON_31_q01ciii_grid1",
+   "caption": null,
+   "page": 5,
+   "bbox": [
+    54.8,
+    60.8,
+    527.0,
+    745.1
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [],
+   "text": "",
+   "marks": 2,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        30.0,
+        300.5,
+        527.0,
+        650.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 54.9,
+        "height_pt": 349.5
+       }
+      }
+     ],
+     "text": "Set up the circuit in Fig. 1.2, with resistor X in the position shown.\nd.c. power supply\nX\ncrocodile\nclip Y\nmeter\nresistance\nmetre rule\ncrocodile\nwire\nclip Z\na\nb\nOnly the ﬁ rst resistor in the chain is included in the circuit. This has resistance R of\n1000Ω.",
+     "marks": 1,
+     "path": "1(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "1(a)(i)",
+       "text": "",
+       "codes": [
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 2,
+         "bbox": [
+          36.0,
+          71.9,
+          559.0,
+          92.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Set up the circuit in Fig. 1.2, with resistor X in the position shown.",
+       "text": "Set up the circuit in Fig. 1.2, with resistor X in the position shown."
+      },
+      {
+       "type": "figure",
+       "id": "9702_2010ON_31_q01ai_fig1-2",
+       "caption": "Fig. 1.2"
+      },
+      {
+       "type": "text",
+       "html": "Only the ﬁ rst resistor in the chain is included in the circuit. This has resistance <i>R</i> of 1000 Ω.",
+       "text": "Only the ﬁ rst resistor in the chain is included in the circuit. This has resistance R of 1000 Ω."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 54.9
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        30.0,
+        657.4,
+        527.0,
+        756.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 2,
+        "answer_line": "a = ……",
+        "working_gap_pt": 14.1,
+        "height_pt": 98.6
+       }
+      }
+     ],
+     "text": "Place Z on the resistance wire and move Z until the meter reading is zero.\nMeasure and record lengths a and b.\na = .................................\nb = .................................",
+     "marks": 1,
+     "path": "1(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "1(a)(ii)",
+       "text": "",
+       "codes": [
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 2,
+         "bbox": [
+          36.0,
+          97.1,
+          559.0,
+          117.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Place Z on the resistance wire and move Z until the meter reading is zero.",
+       "text": "Place Z on the resistance wire and move Z until the meter reading is zero."
+      },
+      {
+       "type": "text",
+       "html": "Measure and record lengths <i>a</i> and <i>b</i>.",
+       "text": "Measure and record lengths a and b."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "a ="
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "b ="
+      }
+     ]
+    }
+   ],
+   "path": "1(a)"
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      56.5,
+      527.0,
+      306.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 8.1,
+      "height_pt": 250.0
+     }
+    }
+   ],
+   "text": "Vary R by adjusting the position of Y on the chain of resistors.\nUse\nRepeat (a)(ii) until you have six sets of readings of R, a and b.\nb\nInclude values of      in your table of results.\na",
+   "marks": 10,
+   "path": "1(b)",
+   "mark_scheme": [
+    {
+     "label": "1(b)",
+     "text": "",
+     "codes": [
+      "[5]",
+      "[1]",
+      "[1]",
+      "[1]",
+      "[1]",
+      "[1]"
+     ],
+     "segments": [
+      {
+       "page": 2,
+       "bbox": [
+        36.0,
+        135.1,
+        559.0,
+        411.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Vary <i>R</i> by adjusting the position of Y on the chain of resistors.",
+     "text": "Vary R by adjusting the position of Y on the chain of resistors."
+    },
+    {
+     "type": "text",
+     "html": "Repeat <b>(a)(ii)</b> until you have six sets of readings of <i>R</i>, <i>a</i> and <i>b</i>.",
+     "text": "Repeat (a)(ii) until you have six sets of readings of R, a and b."
+    },
+    {
+     "type": "text",
+     "html": "Include values of in your table of results.\\(\\frac{b}{a}\\)",
+     "text": "Include values of in your table of results.b/a"
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 5,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        30.0,
+        464.2,
+        527.0,
+        489.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": -1.0,
+        "height_pt": 24.8
+       }
+      }
+     ],
+     "text": "b\n(c) (i)  Plot a graph of      on the y-axis against R on the x-axis.\na",
+     "marks": 2,
+     "path": "1(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "1(c)(i)",
+       "text": "Sensible scales must be used. No awkward scales (e.g. 3:10).\nScales must be chosen so that the plotted points occupy at least half the graph\ngrid in both x and y directions.\nScales must be labelled with the quantity which is being plotted. Ignore units.\nScale markings should be no more than three large squares apart.\nAll observations must be plotted. Ignore any plot off the grid.\nWrite a ringed total of plotted points.\nRing and check a suspect point.\nWork to an accuracy of half a small square.\nDo not accept blobs (points with diameter > 0.5 small square).",
+       "codes": [
+        "[1]",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 2,
+         "bbox": [
+          36.0,
+          428.5,
+          559.0,
+          588.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of on the \\(\\frac{b}{a}\\) <i>y</i>-axis against <i>R</i> on the <i>x</i>-axis.",
+       "text": "Plot a graph of on the b/a y-axis against R on the x-axis."
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        30.0,
+        492.1,
+        527.0,
+        513.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 21.4
+       }
+      }
+     ],
+     "text": "Draw the straight line of best ﬁ t.",
+     "marks": 2,
+     "path": "1(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "1(c)(ii)",
+       "text": "Judge by balance of at least 5 trend points about candidate’s line.\nThere must be an even distribution of points either side of the line along the full\nlength.\nLine must not be kinked. Do not allow lines thicker than half a small square.\nQuality.\nScatter of points must be less than ± 200 Ω in the R – axis about a straight line.\nAll points in the table must be plotted (at least 5) for this mark to be awarded.",
+       "codes": [
+        "[1]",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 2,
+         "bbox": [
+          36.0,
+          592.9,
+          559.0,
+          715.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best ﬁ t.",
+       "text": "Draw the straight line of best ﬁ t."
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        30.0,
+        518.5,
+        527.0,
+        725.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient = ……",
+        "working_gap_pt": 172.5,
+        "height_pt": 206.5
+       }
+      },
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        58.5,
+        527.0,
+        749.0
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 18.3,
+        "height_pt": 690.5
+       }
+      }
+     ],
+     "text": "Determine the gradient of this line.\ngradient = .................................\nUse",
+     "marks": 1,
+     "path": "1(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "1(c)(iii)",
+       "text": "The hypotenuse of the triangle must be at least half the length of the drawn line.\nBoth read-offs must be accurate to half a small square.",
+       "codes": [
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 2,
+         "bbox": [
+          36.0,
+          720.3,
+          559.0,
+          766.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of this line.",
+       "text": "Determine the gradient of this line."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "figure",
+       "id": "9702_2010ON_31_q01ciii_grid1",
+       "caption": null
+      }
+     ]
+    }
+   ],
+   "path": "1(c)"
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      56.5,
+      527.0,
+      326.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "X = ……",
+      "working_gap_pt": 146.1,
+      "height_pt": 270.0
+     }
+    }
+   ],
+   "text": "The quantities a, b and R are related by the equation\nUse\na\nX\n=\nb\nR\nwhere X is the resistance of resistor X.\nUse your answer in (c)(iii) to determine the value of X.\nGive an appropriate unit.\nX = .................................",
+   "marks": 1,
+   "path": "1(d)",
+   "mark_scheme": [
+    {
+     "label": "1(d)",
+     "text": "1\nX",
+     "codes": [
+      "[1]"
+     ],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        75.1,
+        559.0,
+        122.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The quantities <i>a</i>, <i>b</i> and <i>R</i> are related by the equation",
+     "text": "The quantities a, b and R are related by the equation"
+    },
+    {
+     "type": "text",
+     "html": "\\(\\frac{a}{b}\\) = \\(\\frac{X}{R}\\)",
+     "text": "a/b = X/R"
+    },
+    {
+     "type": "text",
+     "html": "where <i>X</i> is the resistance of resistor X.",
+     "text": "where X is the resistance of resistor X."
+    },
+    {
+     "type": "text",
+     "html": "Use your answer in <b>(c)(iii)</b> to determine the value of <i>X</i>. Give an appropriate unit.",
+     "text": "Use your answer in (c)(iii) to determine the value of X. Give an appropriate unit."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "X ="
+    }
+   ]
+  },
+  {
+   "label": "e",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      333.7,
+      527.0,
+      790.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "R = ……",
+      "working_gap_pt": 146.1,
+      "height_pt": 456.3
+     }
+    },
+    {
+     "page": 7,
+     "bbox": [
+      30.0,
+      75.8,
+      570.0,
+      84.4
+     ],
+     "continued": true,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 1.0,
+      "height_pt": 8.6
+     }
+    }
+   ],
+   "text": "Using your graph, determine the value of R that would be needed for the lengths a and b\nto be equal to each other.\nR = .................................\nUse",
+   "marks": 2,
+   "path": "1(e)",
+   "mark_scheme": [
+    {
+     "label": "1(e)",
+     "text": "= 1",
+     "codes": [
+      "[1]",
+      "[1]"
+     ],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        142.9,
+        559.0,
+        214.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Using your graph, determine the value of <i>R</i> that would be needed for the lengths <i>a</i> and <i>b</i> to be equal to each other.",
+     "text": "Using your graph, determine the value of R that would be needed for the lengths a and b to be equal to each other."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "R ="
+    },
+    {
+     "type": "text",
+     "html": "<i>Use</i>",
+     "text": "Use"
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2010,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 3,
+ "variant": 1,
+ "paper_code": "9702/31",
+ "paper_type": "advanced_practical_skills",
+ "total_marks": 20,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "In this experiment, you will determine the resistance of an unknown resistor.",
+   "text": "In this experiment, you will determine the resistance of an unknown resistor."
+  },
+  {
+   "type": "text",
+   "html": "You have been supplied with a chain of eight resistors, as shown in Fig. 1.1.",
+   "text": "You have been supplied with a chain of eight resistors, as shown in Fig. 1.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2010ON_31_q01_fig1-1",
+   "caption": "Fig. 1.1"
+  },
+  {
+   "type": "text",
+   "html": "Connection to one or more of the resistors can be made by attaching a crocodile clip between individual resistors. The resistance of each individual resistor is 1000 Ω. The formula for the total resistance <i>R</i> of resistors in series is",
+   "text": "Connection to one or more of the resistors can be made by attaching a crocodile clip between individual resistors. The resistance of each individual resistor is 1000 Ω. The formula for the total resistance R of resistors in series is"
+  },
+  {
+   "type": "text",
+   "html": "<i>R</i> = <i>R</i><sub>1</sub> + <i>R</i><sub>2</sub> + <i>R</i><sub>3</sub> + ....",
+   "text": "R = R1 + R2 + R3 + ...."
+  }
+ ]
+}
