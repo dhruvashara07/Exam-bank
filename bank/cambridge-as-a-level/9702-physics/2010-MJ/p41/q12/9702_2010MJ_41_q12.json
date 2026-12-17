@@ -1,0 +1,305 @@
+{
+ "id": "9702_2010MJ_41_q12",
+ "number": 12,
+ "segments": [
+  {
+   "page": 21,
+   "bbox": [
+    30.0,
+    61.3,
+    570.0,
+    340.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 56.2,
+    "height_pt": 279.2
+   }
+  }
+ ],
+ "text": "A ground station on Earth transmits a signal of frequency 14 GHz and power 18 kW towards\na communications satellite orbiting the Earth, as illustrated in Fig. 12.1.\nground station,\nsignal power\n18kW\nsatellite\nEarth\nThe loss in signal power between the ground station and the satellite is 190 dB.",
+ "marks": 5,
+ "figures": [
+  {
+   "caption": "Fig. 12.1",
+   "page": 21,
+   "bbox": [
+    57.0,
+    98.0,
+    509.0,
+    312.5
+   ],
+   "id": "9702_2010MJ_41_q12_fig12-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 21,
+     "bbox": [
+      30.0,
+      347.3,
+      570.0,
+      521.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "power  =   ……  W [3]",
+      "working_gap_pt": 144.6,
+      "height_pt": 174.2
+     }
+    }
+   ],
+   "text": "Calculate the power of the signal received by the satellite.\npower  =   ..........................................  W [3]",
+   "marks": 3,
+   "path": "12(a)",
+   "mark_scheme": [
+    {
+     "label": "12(a)",
+     "text": "1\n2\n3\n2\n3\n2\n–15\nW",
+     "codes": [
+      "C1",
+      "C1",
+      "A1",
+      "[3]"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        36.0,
+        470.6,
+        559.0,
+        532.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Calculate the power of the signal received by the satellite.",
+     "text": "Calculate the power of the signal received by the satellite."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "power =",
+     "unit": "W"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 21,
+     "bbox": [
+      30.0,
+      528.0,
+      570.0,
+      547.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 19.5
+     }
+    }
+   ],
+   "text": "The signal received by the satellite is amplified and transmitted back to Earth.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 21,
+       "bbox": [
+        30.0,
+        554.0,
+        570.0,
+        599.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "frequency  =   ……  GHz [1]",
+        "working_gap_pt": 15.8,
+        "height_pt": 45.5
+       }
+      }
+     ],
+     "text": "Suggest a frequency for the signal that is sent back to Earth.\nfrequency  =   ......................................  GHz [1]",
+     "marks": 1,
+     "path": "12(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "12(b)(i)",
+       "text": "",
+       "codes": [
+        "B1",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          549.0,
+          559.0,
+          570.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Suggest a frequency for the signal that is sent back to Earth.",
+       "text": "Suggest a frequency for the signal that is sent back to Earth."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "frequency =",
+       "unit": "GHz"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 21,
+       "bbox": [
+        30.0,
+        606.0,
+        570.0,
+        677.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 71.5
+       }
+      }
+     ],
+     "text": "Give a reason for your answer in (i).\n..................................................................................................................................\n..............................................................................................................................[1]",
+     "marks": 1,
+     "path": "12(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "12(b)(ii)",
+       "text": "to avoid interference of uplink with / by downlink",
+       "codes": [
+        "B1",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          574.3,
+          559.0,
+          608.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Give a reason for your answer in <b>(i)</b>.",
+       "text": "Give a reason for your answer in (i)."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "12(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The signal received by the satellite is amplified and transmitted back to Earth.",
+     "text": "The signal received by the satellite is amplified and transmitted back to Earth."
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2010,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 1,
+ "paper_code": "9702/41",
+ "paper_type": "a_level_structured",
+ "total_marks": 5,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A ground station on Earth transmits a signal of frequency 14 GHz and power 18 kW towards a communications satellite orbiting the Earth, as illustrated in Fig. 12.1.",
+   "text": "A ground station on Earth transmits a signal of frequency 14 GHz and power 18 kW towards a communications satellite orbiting the Earth, as illustrated in Fig. 12.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2010MJ_41_q12_fig12-1",
+   "caption": "Fig. 12.1"
+  },
+  {
+   "type": "text",
+   "html": "The loss in signal power between the ground station and the satellite is 190 dB.",
+   "text": "The loss in signal power between the ground station and the satellite is 190 dB."
+  }
+ ]
+}

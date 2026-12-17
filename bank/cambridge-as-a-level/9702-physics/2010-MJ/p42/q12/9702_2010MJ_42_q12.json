@@ -1,0 +1,292 @@
+{
+ "id": "9702_2010MJ_42_q12",
+ "number": 12,
+ "segments": [
+  {
+   "page": 20,
+   "bbox": [
+    30.0,
+    60.5,
+    570.0,
+    93.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 4.0,
+    "height_pt": 32.5
+   }
+  }
+ ],
+ "text": "A telephone link between two towns is to be provided using an optic fibre. The length of the\noptic fibre between the two towns is 75 km.",
+ "marks": 8,
+ "figures": [],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 20,
+     "bbox": [
+      30.0,
+      99.5,
+      570.0,
+      236.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 136.5
+     }
+    }
+   ],
+   "text": "State two changes that occur in a signal as it is transmitted along an optic fibre.\n1.  ......................................................................................................................................\n..........................................................................................................................................\n2.  ......................................................................................................................................\n..........................................................................................................................................\n[2]",
+   "marks": 2,
+   "path": "12(a)",
+   "mark_scheme": [
+    {
+     "label": "12(a)",
+     "text": "",
+     "codes": [
+      "B1",
+      "B1",
+      "[2]"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        36.0,
+        71.4,
+        559.0,
+        105.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "State two changes that occur in a signal as it is transmitted along an optic fibre.",
+     "text": "State two changes that occur in a signal as it is transmitted along an optic fibre."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "1."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "2."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 20,
+     "bbox": [
+      30.0,
+      255.5,
+      570.0,
+      301.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 2.8,
+      "height_pt": 45.5
+     }
+    }
+   ],
+   "text": "The optic fibre has an attenuation per unit length of 1.6 dB km–1. The minimum\npermissible signal-to-noise power ratio in the fibre is 25 dB. The average noise power in\nthe optic fibre is 6.1 × 10–19 W.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 20,
+       "bbox": [
+        30.0,
+        307.5,
+        570.0,
+        376.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 14.8,
+        "height_pt": 69.0
+       }
+      }
+     ],
+     "text": "Suggest one reason why power ratios are expressed in dB.\n..................................................................................................................................\n............................................................................................................................  [1]",
+     "marks": 1,
+     "path": "12(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "12(b)(i)",
+       "text": "or\ncalculations involve addition & subtraction rather than multiplication and division",
+       "codes": [
+        "B1",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          36.0,
+          122.0,
+          559.0,
+          168.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Suggest one reason why power ratios are expressed in dB.",
+       "text": "Suggest one reason why power ratios are expressed in dB."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 20,
+       "bbox": [
+        30.0,
+        383.0,
+        570.0,
+        583.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 144.6,
+        "height_pt": 200.0
+       }
+      }
+     ],
+     "text": "The signal input power to the optic fibre is designed to be 6.5 mW.\nDetermine whether repeater amplifiers are necessary in the optic fibre between the\ntwo towns.\n[5]",
+     "marks": 5,
+     "path": "12(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "12(b)(ii)",
+       "text": "–19\n/ (6.1 × 10\n))\nmin\n–16\nminimum signal power = 1.93 × 10\nW\n–3\n–16\nsignal loss = 10 lg(6.5 × 10 )/(1.93 × 10\n)\n= 135 dB\nmaximum cable length = 135 / 1.6\n= 85 km so no repeaters necessary",
+       "codes": [
+        "C1",
+        "C1",
+        "C1",
+        "C1",
+        "A1",
+        "[5]"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          36.0,
+          173.3,
+          559.0,
+          259.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The signal input power to the optic fibre is designed to be 6.5 mW. Determine whether repeater amplifiers are necessary in the optic fibre between the two towns.",
+       "text": "The signal input power to the optic fibre is designed to be 6.5 mW. Determine whether repeater amplifiers are necessary in the optic fibre between the two towns."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 144.6
+      },
+      {
+       "type": "marks",
+       "value": 5
+      }
+     ]
+    }
+   ],
+   "path": "12(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The optic fibre has an attenuation per unit length of 1.6 dB km<sup>–1</sup>. The minimum permissible signal-to-noise power ratio in the fibre is 25 dB. The average noise power in the optic fibre is 6.1 × 10<sup>–19</sup> W.",
+     "text": "The optic fibre has an attenuation per unit length of 1.6 dB km–1. The minimum permissible signal-to-noise power ratio in the fibre is 25 dB. The average noise power in the optic fibre is 6.1 × 10–19 W."
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2010,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "total_marks": 8,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A telephone link between two towns is to be provided using an optic fibre. The length of the optic fibre between the two towns is 75 km.",
+   "text": "A telephone link between two towns is to be provided using an optic fibre. The length of the optic fibre between the two towns is 75 km."
+  }
+ ]
+}

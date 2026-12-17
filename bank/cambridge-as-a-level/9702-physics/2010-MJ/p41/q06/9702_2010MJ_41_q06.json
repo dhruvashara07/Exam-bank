@@ -1,0 +1,208 @@
+{
+ "id": "9702_2010MJ_41_q06",
+ "number": 6,
+ "segments": [
+  {
+   "page": 12,
+   "bbox": [
+    30.0,
+    61.3,
+    570.0,
+    336.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 66.1,
+    "height_pt": 274.7
+   }
+  }
+ ],
+ "text": "6\nA student is asked to design a circuit by which a direct voltage of peak value 9.0 V is obtained\nfrom a 240 V alternating supply.\nThe student uses a transformer that may be considered to be ideal and a bridge rectifier\nincorporating four ideal diodes.\nThe partially completed circuit diagram is shown in Fig. 6.1.\n+\n240V\nload\n–",
+ "marks": 5,
+ "figures": [
+  {
+   "caption": "Fig. 6.1",
+   "page": 12,
+   "bbox": [
+    92.5,
+    137.5,
+    475.5,
+    334.0
+   ],
+   "id": "9702_2010MJ_41_q06_fig6-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 12,
+     "bbox": [
+      30.0,
+      342.8,
+      570.0,
+      375.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 32.2
+     }
+    }
+   ],
+   "text": "On Fig. 6.1, draw symbols for the four diodes so as to produce the polarity across the\nload as shown on the diagram.\n[2]",
+   "marks": 2,
+   "path": "6(a)",
+   "mark_scheme": [
+    {
+     "label": "6(a)",
+     "text": "",
+     "codes": [
+      "M1",
+      "A1",
+      "[2]"
+     ],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        597.5,
+        559.0,
+        631.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "On Fig. 6.1, draw symbols for the four diodes so as to produce the polarity across the load as shown on the diagram.",
+     "text": "On Fig. 6.1, draw symbols for the four diodes so as to produce the polarity across the load as shown on the diagram."
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 12,
+     "bbox": [
+      30.0,
+      381.8,
+      570.0,
+      596.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "ratio =  …… [3]",
+      "working_gap_pt": 135.8,
+      "height_pt": 214.2
+     }
+    }
+   ],
+   "text": "Calculate the ratio\nnumber of turns on the secondary coil\n.\nnumber of turns on the primary coil\nratio =  ................................................ [3]",
+   "marks": 3,
+   "path": "6(b)",
+   "mark_scheme": [
+    {
+     "label": "6(b)",
+     "text": "= V / V\nS\nP\nS\nP\nrms\n= 9.0 / (√2 × 240)\n= 1/38 or 1/37 or 0.027",
+     "codes": [
+      "C1",
+      "C1",
+      "A1",
+      "[3]"
+     ],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        648.0,
+        559.0,
+        708.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Calculate the ratio",
+     "text": "Calculate the ratio"
+    },
+    {
+     "type": "text",
+     "html": ".",
+     "text": "."
+    },
+    {
+     "type": "text",
+     "html": "\\(\\frac{\\text{number of turns on the secondary coil}}{\\text{number of turns on the primary coil}}\\)",
+     "text": "(number of turns on the secondary coil)/(number of turns on the primary coil)"
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "ratio ="
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2010,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 1,
+ "paper_code": "9702/41",
+ "paper_type": "a_level_structured",
+ "total_marks": 5,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student is asked to design a circuit by which a direct voltage of peak value 9.0 V is obtained from a 240 V alternating supply. The student uses a transformer that may be considered to be ideal and a bridge rectifier incorporating four ideal diodes. The partially completed circuit diagram is shown in Fig. 6.1.",
+   "text": "A student is asked to design a circuit by which a direct voltage of peak value 9.0 V is obtained from a 240 V alternating supply. The student uses a transformer that may be considered to be ideal and a bridge rectifier incorporating four ideal diodes. The partially completed circuit diagram is shown in Fig. 6.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2010MJ_41_q06_fig6-1",
+   "caption": "Fig. 6.1"
+  }
+ ]
+}

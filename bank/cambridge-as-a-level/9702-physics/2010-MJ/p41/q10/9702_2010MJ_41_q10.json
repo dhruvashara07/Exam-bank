@@ -1,0 +1,301 @@
+{
+ "id": "9702_2010MJ_41_q10",
+ "number": 10,
+ "segments": [],
+ "text": "",
+ "marks": 9,
+ "figures": [
+  {
+   "caption": "Fig. 10.1",
+   "page": 19,
+   "bbox": [
+    184.0,
+    87.0,
+    384.5,
+    246.5
+   ],
+   "id": "9702_2010MJ_41_q10b_fig10-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 10.2",
+   "page": 19,
+   "bbox": [
+    250.0,
+    318.0,
+    318.0,
+    415.0
+   ],
+   "id": "9702_2010MJ_41_q10b_fig10-2",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 18,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      314.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 9,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 253.2
+     }
+    }
+   ],
+   "text": "Briefly explain the principles of CT scanning.\n..........................................................................................................................................\n..........................................................................................................................................\n..........................................................................................................................................\n..........................................................................................................................................\n..........................................................................................................................................\n..........................................................................................................................................\n..........................................................................................................................................\n..........................................................................................................................................\n......................................................................................................................................[6]",
+   "marks": 6,
+   "path": "10(a)",
+   "mark_scheme": [
+    {
+     "label": "10(a)",
+     "text": "",
+     "codes": [
+      "B1",
+      "B1",
+      "B1",
+      "B1",
+      "B1",
+      "B1",
+      "B1",
+      "[6]"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        36.0,
+        71.4,
+        559.0,
+        181.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Briefly explain the principles of CT scanning.",
+     "text": "Briefly explain the principles of CT scanning."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 9
+    },
+    {
+     "type": "marks",
+     "value": 6
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 19,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      443.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 61.1,
+      "height_pt": 381.7
+     }
+    }
+   ],
+   "text": "A simple section through a body consists of four voxels, as illustrated in Fig. 10.1.\nsection\ndirections\nof viewing\nAn X-ray image of the section is obtained by viewing along each of the directions shown\nin Fig. 10.1.\nThe detector readings for each direction of viewing are summed to give the pattern of\nreadings shown in Fig. 10.2.\n25\n22\n34\n31\nFor any one direction, the total of the detector readings is 16.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 19,
+       "bbox": [
+        30.0,
+        449.7,
+        570.0,
+        508.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "background reading =  …… [1]",
+        "working_gap_pt": 15.8,
+        "height_pt": 58.3
+       }
+      }
+     ],
+     "text": "For the pattern of readings of Fig. 10.2, state the magnitude of the background\nreading.\nbackground reading =  ................................................ [1]",
+     "marks": 1,
+     "path": "10(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "10(b)(i)",
+       "text": "",
+       "codes": [
+        "A1",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          197.9,
+          559.0,
+          219.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "For the pattern of readings of Fig. 10.2, state the magnitude of the background reading.",
+       "text": "For the pattern of readings of Fig. 10.2, state the magnitude of the background reading."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "background reading ="
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 19,
+       "bbox": [
+        30.0,
+        514.7,
+        570.0,
+        534.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 19.3
+       }
+      }
+     ],
+     "text": "On Fig. 10.1, mark the pattern of pixels for the four-voxel section.\n[2]",
+     "marks": 2,
+     "path": "10(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "10(b)(ii)",
+       "text": "to give\n3\n2\n6\n5",
+       "codes": [
+        "C1",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          223.2,
+          559.0,
+          287.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "On Fig. 10.1, mark the pattern of pixels for the four-voxel section.",
+       "text": "On Fig. 10.1, mark the pattern of pixels for the four-voxel section."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "10(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A simple section through a body consists of four voxels, as illustrated in Fig. 10.1.",
+     "text": "A simple section through a body consists of four voxels, as illustrated in Fig. 10.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2010MJ_41_q10b_fig10-1",
+     "caption": "Fig. 10.1"
+    },
+    {
+     "type": "text",
+     "html": "An X-ray image of the section is obtained by viewing along each of the directions shown in Fig. 10.1. The detector readings for each direction of viewing are summed to give the pattern of readings shown in Fig. 10.2.",
+     "text": "An X-ray image of the section is obtained by viewing along each of the directions shown in Fig. 10.1. The detector readings for each direction of viewing are summed to give the pattern of readings shown in Fig. 10.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2010MJ_41_q10b_fig10-2",
+     "caption": "Fig. 10.2"
+    },
+    {
+     "type": "text",
+     "html": "For any one direction, the total of the detector readings is 16.",
+     "text": "For any one direction, the total of the detector readings is 16."
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2010,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 1,
+ "paper_code": "9702/41",
+ "paper_type": "a_level_structured",
+ "total_marks": 9,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

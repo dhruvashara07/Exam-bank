@@ -1,0 +1,550 @@
+{
+ "id": "9702_2010MJ_32_q01",
+ "number": 1,
+ "segments": [
+  {
+   "page": 3,
+   "bbox": [
+    30.0,
+    87.3,
+    570.0,
+    106.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 4.0,
+    "height_pt": 19.2
+   }
+  }
+ ],
+ "text": "1\nIn this experiment, you will measure the current through a set of resistors.",
+ "marks": 20,
+ "figures": [
+  {
+   "caption": "Fig. 1.1",
+   "page": 3,
+   "bbox": [
+    120.5,
+    156.0,
+    446.5,
+    343.0
+   ],
+   "id": "9702_2010MJ_32_q01ai_fig1-1",
+   "part": "(a)(i)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2010MJ_32_q01ciii_grid1",
+   "caption": null,
+   "page": 5,
+   "bbox": [
+    57.1,
+    69.3,
+    514.6,
+    753.6
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        30.0,
+        113.3,
+        570.0,
+        345.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 92.8,
+        "height_pt": 231.7
+       }
+      }
+     ],
+     "text": "Connect the circuit of Fig. 1.1, ensuring that the movable lead is connected between\nresistors 1 and 2.\nA\nZ\n1\n2\n3",
+     "marks": 0,
+     "path": "1(a)(i)",
+     "content": [
+      {
+       "type": "text",
+       "html": "Connect the circuit of Fig. 1.1, ensuring that the movable lead is connected between",
+       "text": "Connect the circuit of Fig. 1.1, ensuring that the movable lead is connected between"
+      },
+      {
+       "type": "text",
+       "html": "resistors 1 and 2.",
+       "text": "resistors 1 and 2."
+      },
+      {
+       "type": "figure",
+       "id": "9702_2010MJ_32_q01ai_fig1-1",
+       "caption": "Fig. 1.1"
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 92.8
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        30.0,
+        351.7,
+        570.0,
+        498.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "I =  …… A",
+        "working_gap_pt": 103.7,
+        "height_pt": 146.8
+       }
+      }
+     ],
+     "text": "Close the switch and record the ammeter reading I. Open the switch after recording\nyour measurement.\nI =  ................................................... A",
+     "marks": 0,
+     "path": "1(a)(ii)",
+     "content": [
+      {
+       "type": "text",
+       "html": "Close the switch and record the ammeter reading <i>I</i>. Open the switch after recording your measurement.",
+       "text": "Close the switch and record the ammeter reading I. Open the switch after recording your measurement."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "I =",
+       "unit": "A"
+      }
+     ]
+    }
+   ],
+   "path": "1(a)"
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 4,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      212.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "formula R = R1 + R2 + R3 + …… )",
+      "working_gap_pt": 15.8,
+      "height_pt": 151.2
+     }
+    }
+   ],
+   "text": "By adjusting the movable lead, the resistor Z may be connected in series with a\nnumber N of other resistors. Each of the resistors labelled 1 to 12 has a resistance\nof 22 Ω.\nRepeat (a)(ii) for different values of N until you have six sets of readings for N and I.\nInclude in your table of results values of 1–I and the total resistance R  of the 22 Ω resistors\nconnected into the circuit.\n(The total resistance R of the 22 Ω resistors in series can be determined using the\nformula R = R1 + R2 + R3 + ................ )",
+   "marks": 12,
+   "path": "1(b)",
+   "mark_scheme": [
+    {
+     "label": "1(b)",
+     "text": "",
+     "codes": [
+      "[5]",
+      "[2]",
+      "[1]",
+      "[1]",
+      "[1]",
+      "[1]",
+      "[1]"
+     ],
+     "segments": [
+      {
+       "page": 2,
+       "bbox": [
+        36.0,
+        72.6,
+        559.0,
+        401.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "By adjusting the movable lead, the resistor Z may be connected in series with a number <i>N</i> of other resistors. Each of the resistors labelled 1 to 12 has a resistance of 22 Ω. Repeat <b>(a)(ii)</b> for different values of <i>N</i> until you have six sets of readings for <i>N</i> and <i>I</i>.",
+     "text": "By adjusting the movable lead, the resistor Z may be connected in series with a number N of other resistors. Each of the resistors labelled 1 to 12 has a resistance of 22 Ω. Repeat (a)(ii) for different values of N until you have six sets of readings for N and I."
+    },
+    {
+     "type": "text",
+     "html": "1–",
+     "text": "1–"
+    },
+    {
+     "type": "text",
+     "html": "Include in your table of results values of and the total resistance <i>R</i> of the 22 Ω resistors",
+     "text": "Include in your table of results values of and the total resistance R of the 22 Ω resistors"
+    },
+    {
+     "type": "text",
+     "html": "<i>I</i>",
+     "text": "I"
+    },
+    {
+     "type": "text",
+     "html": "connected into the circuit.",
+     "text": "connected into the circuit."
+    },
+    {
+     "type": "text",
+     "html": "(The total resistance <i>R</i> of the 22 Ω resistors in series can be determined using the formula <i>R</i> = <i>R</i><sub>1</sub> + <i>R</i><sub>2</sub> + <i>R</i><sub>3</sub> + …… )",
+     "text": "(The total resistance R of the 22 Ω resistors in series can be determined using the formula R = R1 + R2 + R3 + …… )"
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 6,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        30.0,
+        552.8,
+        570.0,
+        579.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 1.3,
+        "height_pt": 26.2
+       }
+      }
+     ],
+     "text": "Plot a graph of R on the y-axis against 1–I on the x-axis.",
+     "marks": 2,
+     "path": "1(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "1(c)(i)",
+       "text": "Axes –\nSensible scales must be used. Awkward scales (e.g. 3:10) are not allowed.\nScales must be chosen so that the plotted points occupy at least half the graph grid in\nboth x and y directions. Indicate false origin with FO.\nScales must be labelled with the quantity that is being plotted. Ignore units.\nAllow inverted axes but do not allow the wrong graph.\nScale markings should be no more than three large squares apart.\nPlots –\nAll observations must be plotted. Write a ringed total of plotted points.\nDo not accept blobs (points > half a small square).\nRing and check a suspect plot. Tick if correct. Re-plot if incorrect.\nWork to an accuracy of half a small square.",
+       "codes": [
+        "[1]",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 2,
+         "bbox": [
+          36.0,
+          418.6,
+          559.0,
+          603.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "1",
+       "text": "1"
+      },
+      {
+       "type": "text",
+       "html": "Plot a graph of <i>R</i> on the <i>y</i>-axis against – on the <i>x</i>-axis.",
+       "text": "Plot a graph of R on the y-axis against – on the x-axis."
+      },
+      {
+       "type": "text",
+       "html": "<i>I</i>",
+       "text": "I"
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        30.0,
+        581.3,
+        570.0,
+        600.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 19.2
+       }
+      }
+     ],
+     "text": "Draw the line of best fit.",
+     "marks": 2,
+     "path": "1(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "1(c)(ii)",
+       "text": "Judge by the balance of at least 5 trend plots about the candidate’s line.\nThere must be an even distribution of points either side of the line along the whole\nlength. Indicate best line if candidate’s line is not the best line.\nLine must not be kinked or thicker than 1 mm.\nQuality –\nJudge by scatter of all points about a straight line.\nAll plots in the table must be within 10 Ω of a straight line.\nDo not award if wrong graph or wrong trend.",
+       "codes": [
+        "[1]",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 2,
+         "bbox": [
+          36.0,
+          608.3,
+          559.0,
+          743.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the line of best fit.",
+       "text": "Draw the line of best fit."
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        30.0,
+        607.3,
+        570.0,
+        786.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 2,
+        "answer_line": "gradient =  ……",
+        "working_gap_pt": 123.8,
+        "height_pt": 179.2
+       }
+      },
+      {
+       "page": 5,
+       "bbox": [
+        30.0,
+        67.0,
+        570.0,
+        757.0
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 0,
+        "height_pt": 690.0
+       }
+      }
+     ],
+     "text": "Determine the gradient and y-intercept of the line of best fit.\ngradient =  ......................................................\ny-intercept =  ......................................................",
+     "marks": 2,
+     "path": "1(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "1(c)(iii)",
+       "text": "The hypotenuse of the triangle must be at least half the length of the drawn line.\nBoth read-offs must be accurate to half a small square. If incorrect, write in the correct\nvalue.\nCheck for ∆y/∆x (i.e. do not allow ∆x/∆y).\ny-intercept –\nEither from graph or by substitution of correct read-offs into y = mx + c.\nCheck for and label false origin.",
+       "codes": [
+        "[1]",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          71.9,
+          559.0,
+          194.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient and <i>y</i>-intercept of the line of best fit.",
+       "text": "Determine the gradient and y-intercept of the line of best fit."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "y-intercept ="
+      },
+      {
+       "type": "figure",
+       "id": "9702_2010MJ_32_q01ciii_grid1",
+       "caption": null
+      }
+     ]
+    }
+   ],
+   "path": "1(c)"
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      576.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 2,
+      "answer_line": "G =  ……",
+      "working_gap_pt": 371.3,
+      "height_pt": 515.2
+     }
+    }
+   ],
+   "text": "The quantities R and I are related by the equation\nR = G\n––I + H\nwhere G and H are constants.\nUse your answers to (c)(iii) to determine values for G and H. You should include units\nwhere appropriate.\nG =  ......................................................\nH =  ......................................................",
+   "marks": 2,
+   "path": "1(d)",
+   "mark_scheme": [
+    {
+     "label": "1(d)",
+     "text": "",
+     "codes": [
+      "[1]",
+      "[1]"
+     ],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        211.8,
+        559.0,
+        309.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The quantities <i>R</i> and <i>I</i> are related by the equation",
+     "text": "The quantities R and I are related by the equation"
+    },
+    {
+     "type": "text",
+     "html": "<i>G</i> <i>R</i> = –– + H <i>I</i>",
+     "text": "G R = –– + H I"
+    },
+    {
+     "type": "text",
+     "html": "where <i>G</i> and <i>H</i> are constants.",
+     "text": "where G and H are constants."
+    },
+    {
+     "type": "text",
+     "html": "Use your answers to <b>(c)(iii)</b> to determine values for <i>G</i> and <i>H</i>. You should include units where appropriate.",
+     "text": "Use your answers to (c)(iii) to determine values for G and H. You should include units where appropriate."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "G ="
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "H ="
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2010,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 3,
+ "variant": 2,
+ "paper_code": "9702/32",
+ "paper_type": "advanced_practical_skills",
+ "total_marks": 20,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "In this experiment, you will measure the current through a set of resistors.",
+   "text": "In this experiment, you will measure the current through a set of resistors."
+  }
+ ]
+}

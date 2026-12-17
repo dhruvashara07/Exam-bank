@@ -1,0 +1,774 @@
+{
+ "id": "9702_2010MJ_51_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    61.3,
+    570.0,
+    484.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 99.9,
+    "height_pt": 422.7
+   }
+  },
+  {
+   "page": 6,
+   "bbox": [
+    30.0,
+    61.0,
+    570.0,
+    132.5
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 8.3,
+    "height_pt": 71.5
+   }
+  }
+ ],
+ "text": "2\nThe reactance Xc of a capacitor is defined as\nXc = V0\nI0\nwhere V0 is the peak voltage across the capacitor and I0 is the peak current through the\ncapacitor.\nAn experiment is carried out to investigate how the reactance of a capacitor varies with the\nfrequency f of the a.c. supply to the capacitor.\nThe equipment is set up as shown in Fig. 2.1.\nC\na.c.\nto dual-beam\npower\noscilloscope\nsupply\nThe dual-beam oscilloscope is used to determine values of V0 and I0.\nIt is suggested that Xc and f are related by the equation\n1\nXc =\n2\u0002fC\nwhere C is the capacitance of the capacitor.",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 5,
+   "bbox": [
+    90.5,
+    227.0,
+    478.0,
+    454.0
+   ],
+   "id": "9702_2010MJ_51_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 2.2",
+   "page": 6,
+   "bbox": [
+    47.0,
+    250.0,
+    521.5,
+    486.0
+   ],
+   "id": "9702_2010MJ_51_q02b_fig2-2",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2010MJ_51_q02ciii_grid1",
+   "caption": null,
+   "page": 7,
+   "bbox": [
+    69.4,
+    65.5,
+    491.0,
+    741.1
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      136.3,
+      570.0,
+      214.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "gradient = …… [1]",
+      "working_gap_pt": 32.8,
+      "height_pt": 78.2
+     }
+    }
+   ],
+   "text": "A graph is plotted with Xc on the y-axis and 1\nf on the x-axis. Express the gradient in\nterms of C.\ngradient = ................................................. [1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "A1\n1\n1\n0.159\n=\nAllow\n2πC\n6.28C\nC",
+     "codes": [],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        124.2,
+        559.0,
+        159.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A graph is plotted with <i>X</i><sub>c</sub> on the <i>y</i>-axis and \\(\\frac{1}{f}\\) on the <i>x</i>-axis. Express the gradient in terms of <i>C</i>.",
+     "text": "A graph is plotted with Xc on the y-axis and 1/f on the x-axis. Express the gradient in terms of C."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "gradient ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      221.3,
+      570.0,
+      528.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 30.6,
+      "height_pt": 306.7
+     }
+    }
+   ],
+   "text": "Values of f, V0 and I0 are given in Fig. 2.2.\n1\nI0 / 10–3 A\nf  / 10–3 s\nf / Hz\nV0 / V\nXc / \u0003\n220\n5.0 ± 0.2\n15 ± 0.2\n250\n5.0 ± 0.2\n17 ± 0.2\n300\n5.0 ± 0.2\n21 ± 0.2\n350\n5.0 ± 0.2\n24 ± 0.2\n400\n5.0 ± 0.2\n28 ± 0.2\n450\n5.0 ± 0.2\n31 ± 0.2\nCalculate and record values of 1\nf and Xc in Fig. 2.2. Include the absolute uncertainties\nin Xc.\n[3]",
+   "marks": 3,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "T1\nT1 awarded for 1/f column; ignore rounding and sf\n4.55\n330 or\nT2\ne.g. allow 4.54 or 4.544 or 4.545\n333\n4.00\n290 or\nT2 awarded for X column – must be values in table\nc\n294\n3.33\n240 or\n238\n2.86\n210 or\n208\n2.50\n180 or\n179\n2.22\n160 or\n161\nU1\nAllow one significant figure.\n± 20 (allow ± 17 or 18 or\n19), decreasing to ± 10\nst\nDo not allow ± 10 for 1 row.\n(allow ± 7)",
+     "codes": [],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        159.4,
+        559.0,
+        384.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Values of <i>f</i>, <i>V</i><sub>0</sub> and <i>I</i><sub>0</sub> are given in Fig. 2.2.",
+     "text": "Values of f, V0 and I0 are given in Fig. 2.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2010MJ_51_q02b_fig2-2",
+     "caption": "Fig. 2.2"
+    },
+    {
+     "type": "text",
+     "html": "Calculate and record values of \\(\\frac{1}{f}\\) and <i>X</i><sub>c</sub> in Fig. 2.2. Include the absolute uncertainties in <i>X</i><sub>c</sub>.",
+     "text": "Calculate and record values of 1/f and Xc in Fig. 2.2. Include the absolute uncertainties in Xc."
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        531.0,
+        570.0,
+        558.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 0.9,
+        "height_pt": 27.0
+       }
+      }
+     ],
+     "text": "Plot a graph of Xc / \u0003 against 1\nf / 10–3 s. Include error bars for Xc.\n[2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "G1\nSix points plotted\nMust be within half a small square. Allow ecf from\ncorrectly\ntable.\nU2\nError bars in X plotted\nCheck first and last point. Must be accurate within half\nc\ncorrectly\na small square. All plots must have error bars.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          385.9,
+          559.0,
+          456.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of <i>X</i><sub>c </sub>/ \u0003 against \\(\\frac{1}{f}\\) / 10<sup>–3 </sup>s. Include error bars for <i>X</i><sub>c</sub>.",
+       "text": "Plot a graph of Xc / \u0003 against 1/f / 10–3 s. Include error bars for Xc."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        559.5,
+        570.0,
+        592.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 32.5
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph.\nBoth lines should be clearly labelled.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "G2\nLine of best fit\nIf points are plotted correctly then lower end of line\nshould pass between (2.0, 142) and (2.0, 148) and\nupper end of line should pass between (4.85, 360) and\n(4.95, 360). Allow ecf from points plotted incorrectly –\nexaminer judgement.\nG3\nWorst acceptable\nLine should be clearly labelled or dashed. Should\nstraight line.\npass from top of top error bar to bottom of bottom\nSteepest or shallowest\nerror bar or bottom of top error bar to top of bottom\npossible line that passes\nerror bar. Mark scored only if error bars are plotted.\nthrough all the error bars.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          457.9,
+          559.0,
+          601.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled.",
+       "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        598.5,
+        570.0,
+        742.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient =  …… [2]",
+        "working_gap_pt": 100.9,
+        "height_pt": 143.5
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        63.5,
+        570.0,
+        742.0
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 46.7,
+        "height_pt": 678.5
+       }
+      }
+     ],
+     "text": "Determine the gradient of the line of best fit. Include the uncertainty in your\nanswer.\ngradient =  ................................................ [2]\n360\n340\nXc/Ω\n320\n300\n280\n260\n240\n220\n200\n180\n160\n140\n2.0\n2.5\n3.0\n3.5\n4.0\n4.5\n5.0\n1\n/10–3s\nf",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iii)",
+       "text": "C1\nGradient of best-fit line\nThe triangle used should be at least half the length of\nthe drawn line. Check the read-offs. Work to half a\nsmall square. Do not penalise POT.\nU3\nError in gradient\nMethod of determining absolute error.\nDifference in worst gradient and gradient.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          602.8,
+          559.0,
+          683.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the line of best fit. Include the uncertainty in your answer.",
+       "text": "Determine the gradient of the line of best fit. Include the uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "figure",
+       "id": "9702_2010MJ_51_q02ciii_grid1",
+       "caption": null
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 46.7
+      }
+     ]
+    }
+   ],
+   "path": "2(c)",
+   "mark_scheme": [
+    {
+     "label": "2(c)",
+     "text": "1.\nUncertainty = gradient of line of best fit – gradient of worst acceptable line\n2.\nUncertainty = ½ (steepest worst line gradient – shallowest worst line gradient)",
+     "codes": [],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        384.2,
+        559.0,
+        454.4
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      233.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "C =  …… [3]",
+      "working_gap_pt": 129.2,
+      "height_pt": 171.7
+     }
+    }
+   ],
+   "text": "Using your answer to (c)(iii), determine the value of C. Include the absolute uncertainty\nin your value and an appropriate unit.\nC =  ................................................ [3]",
+   "marks": 3,
+   "path": "2(d)",
+   "mark_scheme": [
+    {
+     "label": "2(d)",
+     "text": "C2\nC = 1/(2π × gradient)\nGradient must be used correctly.\nAllow ecf from (c)(iii). Do not penalise POT.\n= 0.159/gradient\nIf gradient within range given, then C in range\n–6\n(2.08 – 2.21) × 10\nU4\nMethod of determining\nUses worst gradient and finds difference.\nerror in C\nAllow fractional error methods.\nDo not check calculation.\n–1\n–1\n–1\nC3\nConsistent unit of C : F\nPenalise POT; allow sΩ\nor Ω\nHz . Should be\n–6\nabout 10\nF.\nUnit must be consistent with working.",
+     "codes": [],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        89.7,
+        559.0,
+        258.5
+       ]
+      }
+     ]
+    },
+    {
+     "label": "2(d)",
+     "text": "Uncertainty = C from gradient – C from worst acceptable line\n∆C\n∆gradient\n=\nC\ngradient",
+     "codes": [],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        471.6,
+        559.0,
+        559.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Using your answer to <b>(c)(iii)</b>, determine the value of <i>C</i>. Include the absolute uncertainty in your value and an appropriate unit.",
+     "text": "Using your answer to (c)(iii), determine the value of C. Include the absolute uncertainty in your value and an appropriate unit."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "C ="
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "e",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      239.7,
+      570.0,
+      259.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 1.7,
+      "height_pt": 19.3
+     }
+    }
+   ],
+   "text": "The time constant \u0002 is defined as \u0002 = CR where R is the total resistance of the circuit.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        265.7,
+        570.0,
+        396.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "\u0002 =  …… s [1]",
+        "working_gap_pt": 98.1,
+        "height_pt": 130.3
+       }
+      }
+     ],
+     "text": "C is placed in a circuit with total resistance 220 k\u0003. Determine the value of \u0002.\n\u0002 =  .............................................. s [1]",
+     "marks": 1,
+     "path": "2(e)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(e)(i)",
+       "text": "C4\n0.455 – 0.490 given to 3 sf\nAnswer must be in ranges given.\nor 0.46 – 0.49 given to 2 sf",
+       "codes": [],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          262.6,
+          559.0,
+          296.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "<i>C</i> is placed in a circuit with total resistance 220 k\u0003. Determine the value of <i>\u0002</i>.",
+       "text": "C is placed in a circuit with total resistance 220 k\u0003. Determine the value of \u0002."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "\u0002 =",
+       "unit": "s"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        402.7,
+        570.0,
+        574.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "percentage uncertainty =  …… % [1]",
+        "working_gap_pt": 128.7,
+        "height_pt": 171.8
+       }
+      }
+     ],
+     "text": "The percentage uncertainty in the total resistance of the circuit is ±10%. Determine\nthe percentage uncertainty in \u0002.\npercentage uncertainty =  ............................................ % [1]",
+     "marks": 1,
+     "path": "2(e)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(e)(ii)",
+       "text": "U5\nPercentage uncertainty in\nExpect to see similar calculation to above.\ngradient + 10%\nAllow using largest or smallest value methods.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          297.1,
+          559.0,
+          379.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The percentage uncertainty in the total resistance of the circuit is ±10%. Determine the percentage uncertainty in <i>\u0002</i>.",
+       "text": "The percentage uncertainty in the total resistance of the circuit is ±10%. Determine the percentage uncertainty in \u0002."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "percentage uncertainty =",
+       "unit": "%"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "2(e)",
+   "mark_scheme": [
+    {
+     "label": "2(e)",
+     "text": "Substitution method to find worst acceptable τ using either\n3\n3\nlargest C × 242 × 10 or smallest C × 198 × 10\n∆τ\nPercentage uncertainty =\n×100\nτ\n∆gradient\n∆C\n×100+10 =\n×100 +10\nPercentage uncertainty =\ngradient\nC",
+     "codes": [],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        580.2,
+        559.0,
+        709.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The time constant <i>\u0002</i> is defined as <i>\u0002</i> = <i>CR</i> where <i>R</i> is the total resistance of the circuit.",
+     "text": "The time constant \u0002 is defined as \u0002 = CR where R is the total resistance of the circuit."
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "mark_scheme": [
+  {
+   "label": "2",
+   "text": "Mark\nExpected Answer\nAdditional Guidance",
+   "codes": [],
+   "segments": [
+    {
+     "page": 3,
+     "bbox": [
+      36.0,
+      71.9,
+      559.0,
+      120.1
+     ]
+    }
+   ]
+  }
+ ],
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2010,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 5,
+ "variant": 1,
+ "paper_code": "9702/51",
+ "paper_type": "planning_analysis_evaluation",
+ "total_marks": 15,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "The reactance <i>X</i><sub>c</sub> of a capacitor is defined as",
+   "text": "The reactance Xc of a capacitor is defined as"
+  },
+  {
+   "type": "text",
+   "html": "<i>X</i><sub>c</sub> = \\(\\frac{V_{0}}{I_{0}}\\)",
+   "text": "Xc = V_0/I_0"
+  },
+  {
+   "type": "text",
+   "html": "where <i>V</i><sub>0</sub> is the peak voltage across the capacitor and <i>I</i><sub>0</sub> is the peak current through the capacitor.",
+   "text": "where V0 is the peak voltage across the capacitor and I0 is the peak current through the capacitor."
+  },
+  {
+   "type": "text",
+   "html": "An experiment is carried out to investigate how the reactance of a capacitor varies with the frequency <i>f</i> of the a.c. supply to the capacitor.",
+   "text": "An experiment is carried out to investigate how the reactance of a capacitor varies with the frequency f of the a.c. supply to the capacitor."
+  },
+  {
+   "type": "text",
+   "html": "The equipment is set up as shown in Fig. 2.1.",
+   "text": "The equipment is set up as shown in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2010MJ_51_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "The dual-beam oscilloscope is used to determine values of <i>V</i><sub>0</sub> and <i>I</i><sub>0</sub>.",
+   "text": "The dual-beam oscilloscope is used to determine values of V0 and I0."
+  },
+  {
+   "type": "text",
+   "html": "It is suggested that <i>X</i><sub>c</sub> and <i>f</i> are related by the equation",
+   "text": "It is suggested that Xc and f are related by the equation"
+  },
+  {
+   "type": "text",
+   "html": "1",
+   "text": "1"
+  },
+  {
+   "type": "text",
+   "html": "<i>X</i><sub>c</sub> = 2\u0002<i>fC</i>",
+   "text": "Xc = 2\u0002fC"
+  },
+  {
+   "type": "text",
+   "html": "where <i>C</i> is the capacitance of the capacitor.",
+   "text": "where C is the capacitance of the capacitor."
+  }
+ ]
+}

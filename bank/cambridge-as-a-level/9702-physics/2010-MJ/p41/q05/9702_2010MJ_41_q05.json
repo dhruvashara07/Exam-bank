@@ -1,0 +1,458 @@
+{
+ "id": "9702_2010MJ_41_q05",
+ "number": 5,
+ "segments": [],
+ "text": "",
+ "marks": 11,
+ "figures": [
+  {
+   "caption": "Fig. 5.1",
+   "page": 10,
+   "bbox": [
+    63.0,
+    100.0,
+    505.0,
+    290.0
+   ],
+   "id": "9702_2010MJ_41_q05a_fig5-1",
+   "part": "(a)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 5.2",
+   "page": 10,
+   "bbox": [
+    204.5,
+    454.5,
+    364.0,
+    604.5
+   ],
+   "id": "9702_2010MJ_41_q05aii_fig5-2",
+   "part": "(a)(ii)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 10,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      292.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 41.3,
+      "height_pt": 230.7
+     }
+    }
+   ],
+   "text": "5\n(a) A constant current is maintained in a long straight vertical wire.  A Hall probe is positioned\na distance r from the centre of the wire, as shown in Fig. 5.1.\ncurrent-carrying\nwire\nHall probe\nX\nY\nterminals to\nr\nHall probe circuitry\nand voltmeter",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        30.0,
+        298.7,
+        570.0,
+        409.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 110.3
+       }
+      }
+     ],
+     "text": "Explain why, when the Hall probe is rotated about the horizontal axis XY, the Hall\nvoltage varies between a maximum positive value and a maximum negative value.\n..................................................................................................................................\n..................................................................................................................................\n..............................................................................................................................[2]",
+     "marks": 2,
+     "path": "5(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "5(a)(i)",
+       "text": "H\neither V max when plane and B-field are normal to each other\nH\nor\nV zero when plane and B-field are parallel\nH\nor\nV depends on sine of angle between plane and B-field\nH",
+       "codes": [
+        "B1",
+        "B1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          331.8,
+          559.0,
+          391.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Explain why, when the Hall probe is rotated about the horizontal axis XY, the Hall voltage varies between a maximum positive value and a maximum negative value.",
+       "text": "Explain why, when the Hall probe is rotated about the horizontal axis XY, the Hall voltage varies between a maximum positive value and a maximum negative value."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        30.0,
+        415.7,
+        570.0,
+        682.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 23.4,
+        "height_pt": 266.8
+       }
+      },
+      {
+       "page": 11,
+       "bbox": [
+        30.0,
+        61.0,
+        570.0,
+        352.5
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 144.6,
+        "height_pt": 291.5
+       }
+      }
+     ],
+     "text": "The maximum Hall voltage VH is measured at different distances r.\nData for VH and the corresponding values of r are shown in Fig. 5.2.\nVH / V\nr / cm\n0.290\n1.0\n0.190\n1.5\n0.140\n2.0\n0.097\n3.0\n0.073\n4.0\n0.060\n5.0\nIt is thought that VH and r are related by an expression of the form\nVH = k\nr\nwhere k is a constant.\n1.   Without drawing a graph, use data from Fig. 5.2 to suggest whether the\nexpression is valid.\n[2]\n2.  A graph showing the variation with 1\nr of VH is plotted.\nState the features of the graph that suggest that the expression is valid.\n..............................................................................................................................\n..........................................................................................................................[1]",
+     "marks": 3,
+     "path": "5(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "5(a)(ii)",
+       "text": "calculates V r at least three times\nH\nto 1 s.f. constant so valid or approx constant so valid\nor to 2 s.f., not constant so invalid\n2\nstraight line passes through origin",
+       "codes": [
+        "M1",
+        "A1",
+        "[2]",
+        "B1",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          395.1,
+          559.0,
+          466.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The maximum Hall voltage <i>V</i><sub>H</sub> is measured at different distances <i>r</i>. Data for <i>V</i><sub>H</sub> and the corresponding values of <i>r</i> are shown in Fig. 5.2.",
+       "text": "The maximum Hall voltage VH is measured at different distances r. Data for VH and the corresponding values of r are shown in Fig. 5.2."
+      },
+      {
+       "type": "figure",
+       "id": "9702_2010MJ_41_q05aii_fig5-2",
+       "caption": "Fig. 5.2"
+      },
+      {
+       "type": "text",
+       "html": "It is thought that <i>V</i><sub>H</sub> and <i>r</i> are related by an expression of the form",
+       "text": "It is thought that VH and r are related by an expression of the form"
+      },
+      {
+       "type": "text",
+       "html": "<i>V</i><sub>H</sub> = \\(\\frac{k}{r}\\)",
+       "text": "VH = k/r"
+      },
+      {
+       "type": "text",
+       "html": "where <i>k</i> is a constant.",
+       "text": "where k is a constant."
+      },
+      {
+       "type": "text",
+       "html": "<b> 1.</b> Without drawing a graph, use data from Fig. 5.2 to suggest whether the expression is valid.",
+       "text": "1. Without drawing a graph, use data from Fig. 5.2 to suggest whether the expression is valid."
+      },
+      {
+       "type": "text",
+       "html": "<b>2.</b> A graph showing the variation with \\(\\frac{1}{r}\\) of <i>V</i><sub>H</sub> is plotted.",
+       "text": "2. A graph showing the variation with 1/r of VH is plotted."
+      },
+      {
+       "type": "text",
+       "html": "State the features of the graph that suggest that the expression is valid.",
+       "text": "State the features of the graph that suggest that the expression is valid."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "5(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> A constant current is maintained in a long straight vertical wire. A Hall probe is positioned",
+     "text": "A constant current is maintained in a long straight vertical wire. A Hall probe is positioned"
+    },
+    {
+     "type": "text",
+     "html": "a distance <i>r</i> from the centre of the wire, as shown in Fig. 5.1.",
+     "text": "a distance r from the centre of the wire, as shown in Fig. 5.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2010MJ_41_q05a_fig5-1",
+     "caption": "Fig. 5.1"
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 11,
+     "bbox": [
+      30.0,
+      359.0,
+      570.0,
+      402.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 43.5
+     }
+    }
+   ],
+   "text": "The Hall probe in (a) is now replaced with a small coil of wire connected to a sensitive\nvoltmeter. The coil is arranged so that its plane is normal to the magnetic field of the\nwire.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        30.0,
+        411.0,
+        570.0,
+        547.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 4,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 136.5
+       }
+      }
+     ],
+     "text": "State Faraday’s law of electromagnetic induction and hence explain why the\nvoltmeter indicates a zero reading.\n..................................................................................................................................\n..................................................................................................................................\n..................................................................................................................................\n..............................................................................................................................[3]",
+     "marks": 3,
+     "path": "5(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(i)",
+       "text": "rate of change of (magnetic) flux (linkage)\nconstant field in coil / flux (linkage) of coil does not change",
+       "codes": [
+        "M1",
+        "A1",
+        "B1",
+        "[3]"
+       ],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          483.6,
+          559.0,
+          530.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State Faraday’s law of electromagnetic induction and hence explain why the voltmeter indicates a zero reading.",
+       "text": "State Faraday’s law of electromagnetic induction and hence explain why the voltmeter indicates a zero reading."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 4
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        30.0,
+        554.0,
+        570.0,
+        742.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 6,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 188.5
+       }
+      }
+     ],
+     "text": "State three different ways in which an e.m.f. may be induced in the coil.\n1.  ..............................................................................................................................\n..................................................................................................................................\n2.  ..............................................................................................................................\n..................................................................................................................................\n3.  ..............................................................................................................................\n..................................................................................................................................\n[3]",
+     "marks": 3,
+     "path": "5(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "5(b)(ii)",
+       "text": "rotate coil\nmove coil towards / away from wire (1 mark each, max 3)",
+       "codes": [
+        "B3",
+        "[3]"
+       ],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          534.2,
+          559.0,
+          580.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State three different ways in which an e.m.f. may be induced in the coil.",
+       "text": "State three different ways in which an e.m.f. may be induced in the coil."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "1."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "2."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "3."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "5(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The Hall probe in <b>(a)</b> is now replaced with a small coil of wire connected to a sensitive voltmeter. The coil is arranged so that its plane is normal to the magnetic field of the wire.",
+     "text": "The Hall probe in (a) is now replaced with a small coil of wire connected to a sensitive voltmeter. The coil is arranged so that its plane is normal to the magnetic field of the wire."
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2010,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 1,
+ "paper_code": "9702/41",
+ "paper_type": "a_level_structured",
+ "total_marks": 11,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

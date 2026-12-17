@@ -1,0 +1,369 @@
+{
+ "id": "9702_2010MJ_41_q09",
+ "number": 9,
+ "segments": [
+  {
+   "page": 16,
+   "bbox": [
+    30.0,
+    126.3,
+    570.0,
+    319.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 42.3,
+    "height_pt": 193.2
+   }
+  }
+ ],
+ "text": "9\nThe circuit diagram of Fig. 9.1 is an amplifier circuit incorporating an operational amplifier\n(op-amp).\n4.2kΩ\n+9V\n1.0kΩ\n–\n+\n+\n1.5V\n–9V\nV\n–",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 9.1",
+   "page": 16,
+   "bbox": [
+    133.0,
+    165.0,
+    436.0,
+    317.5
+   ],
+   "id": "9702_2010MJ_41_q09_fig9-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        30.0,
+        326.2,
+        570.0,
+        345.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 19.3
+       }
+      }
+     ],
+     "text": "On Fig. 9.1, mark, with the letter X, the virtual earth.\n[1]",
+     "marks": 1,
+     "path": "9(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "9(a)(i)",
+       "text": "",
+       "codes": [
+        "B1",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          474.3,
+          559.0,
+          495.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "On Fig. 9.1, mark, with the letter X, the virtual earth.",
+       "text": "On Fig. 9.1, mark, with the letter X, the virtual earth."
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        30.0,
+        352.2,
+        570.0,
+        475.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 4,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 123.3
+       }
+      }
+     ],
+     "text": "Explain what is meant by a virtual earth.\n..................................................................................................................................\n..................................................................................................................................\n..................................................................................................................................\n..............................................................................................................................[3]",
+     "marks": 3,
+     "path": "9(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "9(a)(ii)",
+       "text": "non-inverting input is at earth (potential) / earthed / at 0 V\nif amplifier is not to saturate, inverting input must be (almost)\nat earth potential / 0 (V) same potential as inverting input",
+       "codes": [
+        "M1",
+        "M1",
+        "A1",
+        "[3]"
+       ],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          499.5,
+          559.0,
+          558.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Explain what is meant by a <i>virtual earth</i>.",
+       "text": "Explain what is meant by a virtual earth."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 4
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "9(a)"
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      482.2,
+      570.0,
+      501.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 19.3
+     }
+    }
+   ],
+   "text": "In bright sunlight, the light-dependent resistor (LDR) has resistance 200 Ω.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 16,
+       "bbox": [
+        30.0,
+        508.2,
+        570.0,
+        682.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "reading  =   …… V [3]",
+        "working_gap_pt": 144.6,
+        "height_pt": 174.3
+       }
+      }
+     ],
+     "text": "Calculate, for the LDR in bright sunlight, the voltmeter reading.\nreading  =   ............................................ V [3]",
+     "marks": 3,
+     "path": "9(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "9(b)(i)",
+       "text": "(amplifier) gain (= –4.2 / 1.2) = –3.5\n(voltmeter) reading = –3.5 × –1.5\n= 5.25 V\n(total disregard of signs or incorrect sign in answer, max 2 marks)",
+       "codes": [
+        "C1",
+        "C1",
+        "A1",
+        "[3]"
+       ],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          576.2,
+          559.0,
+          648.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate, for the LDR in bright sunlight, the voltmeter reading.",
+       "text": "Calculate, for the LDR in bright sunlight, the voltmeter reading."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "reading =",
+       "unit": "V"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 17,
+       "bbox": [
+        30.0,
+        61.3,
+        570.0,
+        210.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 4,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 149.2
+       }
+      }
+     ],
+     "text": "The sunlight incident on the LDR becomes less bright.\nState and explain the effect on the voltmeter reading of this decrease in\nbrightness.\n..................................................................................................................................\n..................................................................................................................................\n..................................................................................................................................\n..............................................................................................................................[3]",
+     "marks": 3,
+     "path": "9(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "9(b)(ii)",
+       "text": "(amplifier) gain decreases\n(voltmeter) reading decreases",
+       "codes": [
+        "M1",
+        "M1",
+        "A1",
+        "[3]"
+       ],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          653.0,
+          559.0,
+          699.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The sunlight incident on the LDR becomes less bright. State and explain the effect on the voltmeter reading of this decrease in brightness.",
+       "text": "The sunlight incident on the LDR becomes less bright. State and explain the effect on the voltmeter reading of this decrease in brightness."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 4
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "9(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "In bright sunlight, the light-dependent resistor (LDR) has resistance 200 Ω.",
+     "text": "In bright sunlight, the light-dependent resistor (LDR) has resistance 200 Ω."
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2010,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 1,
+ "paper_code": "9702/41",
+ "paper_type": "a_level_structured",
+ "total_marks": 10,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "The circuit diagram of Fig. 9.1 is an amplifier circuit incorporating an operational amplifier (op-amp).",
+   "text": "The circuit diagram of Fig. 9.1 is an amplifier circuit incorporating an operational amplifier (op-amp)."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2010MJ_41_q09_fig9-1",
+   "caption": "Fig. 9.1"
+  }
+ ]
+}
