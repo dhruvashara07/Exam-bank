@@ -342,6 +342,7 @@ def unit(doc, pno, clip, figs, cstyle, store, docname, ctx=None):
     _old_alev_ = bool(re.search(r'[/\\]9702[/\\](?:19|20)(?:0\d)-', str(doc.name or '')))   # 9702 to 2009 (round 65)
     _alev_run_ = False   # (round 65 try: splitting words by glyph style showed the classifier's noise - 'r', 'f' - reverted)
     _i_alev_ = bool(re.search(r'[/\\]9702[/\\]201[0-7]-', str(doc.name or '')))   # 9702 2010-2017 (r72: Verdana 'I')
+    _sfw_ = docname == 'qp' and bool(re.search(r'[/\\]9702[/\\]20(?:0\d|1[0-6])-', str(doc.name or '')))   # (598)
     _cst_ = lambda c_: cstyle.get((round(c_['origin'][0], 1), round(c_['origin'][1], 1)), 'r')
     page = doc[pno]
     import layout as _lay_t
@@ -382,6 +383,9 @@ def unit(doc, pno, clip, figs, cstyle, store, docname, ctx=None):
                 l = dict(l, spans=[s_ for s_ in l['spans'] if not any(h.contains(fitz.Point((s_['bbox'][0] + s_['bbox'][2]) / 2,
                                                                                              (s_['bbox'][1] + s_['bbox'][3]) / 2)) for h in hide)])
             dx, dy = l['dir'][0] * m.a + l['dir'][1] * m.c, l['dir'][0] * m.b + l['dir'][1] * m.d
+            if _sfw_ and l['bbox'][0] < 70 and re.fullmatch(r'Space for working\.?', ''.join(c_['c'] for s_ in l['spans'] for c_ in s_['chars']).strip()):
+                continue                       # (A5a 598) 9702 MCQ 2009-2014: 'Space for working' under every question is
+                #                                page furniture, not question text (it was in 362 questions)
             for s in l['spans']:
                 font = s['font']
                 ctl_ = ''.join(c_['c'] for c_ in s['chars']).strip()
@@ -506,12 +510,22 @@ def unit(doc, pno, clip, figs, cstyle, store, docname, ctx=None):
                         st_ = nameless_style(doc, font)    # ... and bold / italic / regular by their letter widths
                         bold = bold or 'b' in st_
                         italic = italic or 'i' in st_
-                    if len(w['t']) == 1 and (w['t'].isalpha() or (w['t'] in '[]{}<>\\^_|~`@#' and _old_doc(doc))) and re.search(r'TT[0-9A-F]+o00$', font):
+                    if len(w['t']) == 1 and (w['t'].isalpha() or (w['t'] in '[]{}<>\\^_|~`@#' and _old_doc(doc))) and (
+                            re.search(r'TT[0-9A-F]+o00$', font) or (_i_alev_ and re.search(r'TT[0-9A-F]+oI00$', font))):
+                        # (A5a 597, 2014 MJ 42 'near x R 0') the italic twin subset re-encodes too: 'R' draws '='
                         # (a bracket too: '[' draws '≥' in 2011 ON 51's symbol subset, round 26)
                         from store_text import glyph_remap   # a re-encoded symbol ('R' drawn as '=', 2014 MJ 63)
                         g_ = glyph_remap(page, font, w['t'], chars[0]['bbox'], s['size'])
+                        if _i_alev_ and g_ in ('Y', '[') and 0.80 <= w['w'] / max(w['s'], 1.0) <= 0.87:
+                            g_ = {'Y': '≤', '[': '≥'}[g_]   # (A5a 574) 2012-14 practical MS: the codes 'Y' / '[' of a symbol
+                            #                            subset draw '⩽' / '⩾' (0.83 em, no Y / [ is that wide; an italic twin
+                            #                            fooled the shape test). The same codes in 2011 ON 51 (round 26)
                         if g_ != w['t']:
                             w['t'] = g_; w['f'] = 'symbol'
+                    if _i_alev_ and w['t'] in ('Y', '[') and re.search(r'TT[0-9A-F]+oI?00$', font) and 0.80 <= w['w'] / max(w['s'], 1.0) <= 0.87:
+                        from store_text import _tiny_font
+                        if _tiny_font(page, font):     # (A5a 574) its italic twin 'TT488AoI00' and a '[' (not read above)
+                            w['t'] = {'Y': '≤', '[': '≥'}[w['t']]; w['f'] = 'symbol'
                     if MATHS:                         # equation-editor symbol codes ('#' printed as ×, maths only)
                         g_ = maths_glyph(font, w['t'], [c_ for c_ in chars], s['size'])
                         if g_ != w['t']:

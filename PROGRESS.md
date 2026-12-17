@@ -34,11 +34,15 @@ Read this first in every session. Update it before ending a session.
   column lost in every practical q1, table cells moved, letter column, '4 max.', points ending with their mark, justified gaps,
   operator clearance, P1/M3 codes, values tables, double gap close). Golden 0, freeze 0. Rendered r30 (/tmp, not kept):
   pairs p00-p05 + every changed one looked at; p06-p42 NOT yet looked at one by one after the last changes.
-  NEXT: (1) render all 86 again (ms_compare --zoom, left half 3/4) and look at EVERY pair against ALEVEL_PLAN 8 - fix as classes,
-  re-render all after each change, data diff; (2) resolve the other reason classes (reasons.py classes A5a: ms_marksum after the
-  marks fix, checks.text, ms_table, verify, ms_align (parent), MCQ 'options not found', ms_sweep codes, figures, 2 'no mark
-  scheme for' flags); (3) pass 2 (sessions 9702/2012-MJ .. 2014-ON + 9702/2015-MJ 2015-ON 2016-MJ for the 3 re-shown A4
-  questions); (4) round on https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8; approve A5a + re-approve the 3 A4 papers; then A5b.
+  2026-12-17 (chat 7): all 86 rendered again and read one by one (r31-r35, every change re-rendered, token / marks diff of every
+  changed file): classes 574-598 (re-encoded symbols Y/[/R/#, torn 2012 formulas, root as brace, Uncertainties working by
+  its U code, limitations relayout, 6 wrong Marks totals 12/16/21/0 of 20/15, a planning q1 that fell to the printed copy,
+  'Space for working' in 362 MCQ questions). All 174 reasons resolved (142 passed, 30 fixed, 2 known; 0 open). Golden 0,
+  freeze 0 (0620 2012-ON + 0607 2024-MJ ms_rebuild old = new). A4 effect: 33 approved 2015-16 practical / planning MS re-wrap
+  (no text / mark change) -> re-show + re-approve. Local builds discarded (copy /tmp/local_store) for pass 2.
+  NEXT: (1) pass 2 on GitHub: sessions 9702/2012-MJ .. 2014-ON + 2015-MJ 2015-ON 2016-FM 2016-MJ 2016-ON + 2009-ON (598),
+  reasons=pass2 A5a; read only its diff; (2) round on https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8 (fixes + A4 re-shows
+  + calibration); approve A5a + re-approve the changed A4 / 2009-ON papers; then A5b (2010-2011).
 
 ## Chemistry 0620 (started 2026-11-25) - plan: docs/CHEM_PLAN.md, entry: docs/START_HERE.md, steps: docs/PLAYBOOK.md
 - 2026-11-25: analysis + CHEM_PLAN.md (Dhruv's decisions D1-D4: Unicode like physics + LaTeX only where needed; MS columns

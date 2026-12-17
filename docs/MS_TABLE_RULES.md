@@ -371,3 +371,6 @@ row (317).
   inside a cell closed; tall brackets drawn whole; Verdana 'I' in serif; Greek letters clear of the next word.
 - 9702 r73 (563): a bar whose words just above cover < 60 % of it is a fraction bar, not their underline; a small line joined
   onto the line above is never placed again. THE target for every 9702 MS: docs/ALEVEL_PLAN.md section 8 (our layout, their data).
+- 9702 A5a (574-598): symbols re-encoded as letters ('Y' <=, '[' >=, 'R' =, '#' <=, U+0336 minus) are written as the symbol;
+  formulas are never torn by gap closers (a fraction bar over / under = a formula); root strokes are drawings, not braces;
+  every 2012-16 practical / planning Marks column must add up to the question (checked by script with every render pass).

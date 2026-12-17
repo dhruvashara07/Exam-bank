@@ -264,3 +264,7 @@ MATHS_PLAN.md if the plan changed; docs/NEXT_CHAT.md prompt; `pipeline/push.sh`;
   run; after each change diff the DATA of every changed file (a font leak into label / Total templates was invisible on
   the target pictures). ERROR_PATTERNS 555-563. THE target: ALEVEL_PLAN section 8 - our layout, the
   original's data (text, marks, formulas, pictures) put in our table the proper way.
+- (A5a chat 7, 574-598) With EVERY render pass of the practical / planning MS also run `pipeline/ms_marksum.py` on all the
+  batch's 3x / 5x papers: every Marks column must add up to the question (renders alone passed 12/20, 16/20, 21/20, 0/15).
+  Re-encoded symbol letters ('Y' <=, '[' >=, 'R' =, '#') hide in italic twin fonts 'TT...oI00' too. Question side of old
+  MCQ: page furniture between questions ('Space for working', 2009-2014) is dropped in store.py, not in segmentation.

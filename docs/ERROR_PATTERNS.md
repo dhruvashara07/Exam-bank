@@ -2245,3 +2245,52 @@ A5a (9702 2012-MJ .. 2014-ON, 2026-12-16) - found by rendering all 86 distinct p
      Approved A4: 2015 MJ 34 q1, 2015 ON 34 q1, 2016 MJ 52 q1 fill better (one word moved up) - re-show + re-approve.
 KNOWN (A5a, 1 question): 2013 ON 53 q1 method-of-analysis ruled table keeps its '[1]' marks inside the table (making it our
 rows re-wrapped it word by word); marks visible, Marks column 13 of 15.
+A5a chat 7 (2026-12-17): all 86 distinct practical / planning MS rendered again (r31-r35, left half 3/4) and read one by one
+against ALEVEL_PLAN 8; every change re-rendered + token / marks diff of every changed file; 9702 2010-2016 gated unless said:
+574. Symbol subsets re-use letter codes: a lone 'Y' / '[' 0.80-0.87 em wide draws '<=' / '>=' (2012 ON 31/33/35, 2014 MJ
+     31/32/35: 'Range: Delta a [ 39 cm', '2.0 cm <= L Y 8.0 cm'); the italic twin font 'TT...oI00' was never tested (store.py,
+     9702 2010-17 - needs run.py).
+575. 2012 is 'pre09': the note-gap closer pulled the 2nd numerator / denominator of 'Dm/m x100 + 2 x DA/A' 40 pt left -
+     torn formulas in every 2012 planning q2. A gap with a fraction bar over / under its words is a formula, never a note.
+576. A root sign drawn as straight strokes ending in its bar ('1/2 sqrt(T/mu)') was taken for a brace (pieces < 14 pt wide):
+     the formula fell apart and its A1 vanished. Strokes touching a root's bar are a drawing; the bars inside one path count
+     as fraction bars (sub-row split); a code's mark goes beside the words, not on the numerator line above them.
+577. The justified-gap closer (568) closed the gap a superscript printed on a line of its own sits in ('N Hz-2 m-2').
+578. Bold '(d)(ii)' inside a planning Expected Answer cell was read as a part label (a row 2(d)(ii) in the wrong place);
+     '(e)(ii) [U5]' working with no (e)(ii) row in the table goes under its parent (e).
+579. 'max. 4' (number after max.) on the limitations head was not read: 2013 MJ 31 q2 had 12 of 20 marks.
+580. The bottom of the page-header box ('Page 3 | Mark Scheme ...') caught above a unit's first text: stubs over the row.
+581. 2012-14 points end with their mark: a paragraph gap under a formula is no new point (2013 MJ 51 'A eta = ... / Must
+     include gradient ... [1]').
+582. Planning 'Uncertainties in Question 2' pieces go under the row whose code they name ('[U4]' -> the U4 point), unnamed
+     pieces after the piece before them; a numerator '1' over 'min E x min m' is no item number (cut into a sub-row).
+583. Limitations table relayout: 'newton-' + 'meter' joins without a space; tab / justified gaps -> one space; '4 max.' and
+     '(4 max)' never part; a centred head ('Do not credit') starts at the cell's left; a spaced list '/' may end a line.
+584. (_al_op_gap) the line's mark in the Marks column counted as the line's end: no sign on a marked line was ever moved;
+     the printed space after the narrow sign is kept after ours.
+585. A full stop printed red / green (Word leftover) is black.
+586. 2012 MJ 33 '70 # theta # 80': the PDF's substituted font PRINTS '#' for '<=' -> '<='; a lone combining long stroke
+     U+0336 typed as the minus ('Lmax - Lmin', 2014 ON 33) -> '–' on the baseline.
+588. A flattened planning table: a point starts where its printed row starts (T1's guidance sat under T2's mark).
+589. A label printed '(' + bold 'a)' ('(a) (i)', 2014 MJ 32): one token, else no label ('2' / '2(ii)').
+590. '(4 max)' bracketed on the limitations head re-wrapped onto two lines lost one 4 (2014 MJ 33 / ON 31 / ON 36: 16 of 20):
+     read on the printed head row before the relayout.
+591. A printed first column holding only the row letters A-F (wide, 2014 MJ 33 / 34) -> a letter column of ours (16 pt).
+592. A note printed under a whole-cell table from its left border, justified: at the cell's text left, one space.
+593. An item code under a numerator line ('5g / A C = ... 28 pi2'): the cut goes before the numerator; a numerator is never
+     cut from its formula line when the denominator is the next line ('gradient / A mu0 = / 0.72NI').
+594. Bracket-extension pieces alone (no top / bottom) are absolute-value bars '|b|' (2013 ON 36), drawn straight.
+595. Superscript '–' + '1' printed as two runs: the '1' was a mark (2014 MJ 33 q1: 21 of 20).
+596. A '[1]' printed past the page's right edge widened its unit by 8 pt: the whole planning q1 fell to the printed copy
+     (2013 ON 51 q1: marks inside the text, Marks column 0) -> papers 3 / 5 units up to W + 15 keep our width.
+597. (papers 2 / 4, 2014 MJ 42) the italic twin subset re-encodes too: 'near x R 0' = 'x = 0' (glyph_remap now also for
+     'TT...oI00', 9702 2010-17): 3 questions.
+598. (question side, MCQ 2009-2014) 'Space for working' printed under every question was kept as question text and layout
+     (341 A5a + 21 approved 2009 ON questions): dropped (store.py, 9702 qp 2009-2016). Twin variants are now identical and
+     stored once (18 more same_as in 2012 MJ 13).
+KNOWN (A5a, 1 question each, text and marks right): 2013 MJ 21 q5(a) the ')' of a bold '(B1)' sits left in the Answer cell and
+'max. 3' overlaps the last '(B1)'; 2013 MJ 42 q12(c) the label overlaps 'levels shown' and the lines under its values table
+start left of the Answer column; 2013 ON 43 q8 'Section B' printed inside the last row; 2014 MJ 33 2(f) top-border stubs over
+the head row; planning 'Uncertainties' working keeps its printed indent (as approved A4).
+LESSON (chat 7): the marks check by script (Marks column sum = question total on every practical / planning MS) found 6
+wrong totals the renders alone had passed earlier (12/20, 16/20, 21/20, 0/15) - run it with every render pass.
