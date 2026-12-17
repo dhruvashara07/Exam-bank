@@ -1,0 +1,38 @@
+{
+ "batch": "A5b",
+ "subject": "9702",
+ "sessions": [
+  "2010-MJ",
+  "2010-ON",
+  "2011-MJ",
+  "2011-ON"
+ ],
+ "created": "2026-12-17T06:27:46+00:00",
+ "phases": {
+  "build": [
+   {
+    "start": "2026-12-17T06:27:46+00:00",
+    "end": null
+   }
+  ],
+  "claude": [],
+  "claude1": [],
+  "claude2": [],
+  "review": [],
+  "fix": []
+ },
+ "github_runs": [],
+ "counts": {},
+ "errors": [],
+ "tokens": [],
+ "events": [
+  {
+   "at": "2026-12-17T06:27:46+00:00",
+   "task": "start A5b --subject"
+  },
+  {
+   "at": "2026-12-17T06:27:46+00:00",
+   "task": "phase A5b build"
+  }
+ ]
+}

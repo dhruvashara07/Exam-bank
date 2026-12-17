@@ -2288,6 +2288,11 @@ against ALEVEL_PLAN 8; every change re-rendered + token / marks diff of every ch
 598. (question side, MCQ 2009-2014) 'Space for working' printed under every question was kept as question text and layout
      (341 A5a + 21 approved 2009 ON questions): dropped (store.py, 9702 qp 2009-2016). Twin variants are now identical and
      stored once (18 more same_as in 2012 MJ 13).
+599. (REPEAT of r64, found by pass 2) the r71 change 547 put the leader strip inside its own branch: every dotted leader
+     glued to a word ('……(allow', 'oscillates......') came back in a rebuilt 2009-2011 MS (2009 ON rebuilt in pass 2 showed
+     them in 16 approved questions). Restored for years < 2012 (2012+ kept as approved: a single '…' at a word is an
+     ellipsis). 2009 ON put back to its approved state (its rebuild also changed practical question cuts - examiner column
+     527 -> 570 - drift since A0): 'Space for working' (598) for 2009 ON 21 questions + that drift go with batch A6.
 KNOWN (A5a, 1 question each, text and marks right): 2013 MJ 21 q5(a) the ')' of a bold '(B1)' sits left in the Answer cell and
 'max. 3' overlaps the last '(B1)'; 2013 MJ 42 q12(c) the label overlaps 'levels shown' and the lines under its values table
 start left of the Answer column; 2013 ON 43 q8 'Section B' printed inside the last row; 2014 MJ 33 2(f) top-border stubs over

@@ -9,7 +9,7 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 | A2 | 2021-FM 2021-MJ 2021-ON 2022-FM 2022-MJ 2022-ON 2023-FM 2023-MJ 2023-ON | 117 | 17.5 | 49.4 | 40.3 | 0.0 | 0.0 | 57.8 | 15 | 18 | 2 | n/a |
 | A3 | 2018-FM 2018-MJ 2018-ON 2019-FM 2019-ON 2020-FM 2020-MJ 2020-ON | 100 | 9.6 | 10.9 | 24.5 | 0.0 | 10.1 | 44.2 | 11 | 4 | 1 | n/a |
 | A4 | 2015-MJ 2015-ON 2016-FM 2016-MJ 2016-ON 2017-FM 2017-MJ 2017-ON | 112 | 10.7 | 15.4 | 50.4 | 0.0 | 79.8 | 140.9 | 13 | 20 | 3 | n/a |
-| A5a | 2012-MJ 2012-ON 2013-MJ 2013-ON 2014-MJ 2014-ON |  | 13.0 | 12.8 | 0.0 | 0.0 | 0.0 | 13.0 |  | 0 | 0 | n/a |
+| A5a | 2012-MJ 2012-ON 2013-MJ 2013-ON 2014-MJ 2014-ON | 102 | 13.0 | 25.3 | 0.0 | 0.0 | 0.0 | 13.0 | 20 | 2 | 1 | n/a |
 | C0 | 2005-MJ 2015-MJ 2024-MJ 2026-MJ | 56 | 9.0 | 0.2 | 79.2 | 0.0 | 58.0 | 146.2 | 16 | 26 | 1 | n/a |
 | C1 | 2024-FM 2024-ON 2025-FM 2025-MJ 2025-ON 2026-FM | 70 | 15.5 | 0.2 | 88.1 | 0.0 | 0.4 | 104.0 | 10 | 8 | 2 | n/a |
 | C2a | 2022-ON 2023-FM 2023-MJ 2023-ON | 58 | 14.1 | 0.1 | 52.0 | 0.0 | 0.4 | 66.5 | 10 | 8 | 2 | n/a |
@@ -115,6 +115,11 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 - [new] pattern 562: r72: pi crowding E → _al_greek_gap (found by dhruv)
 - [new] pattern 561: own: serif via 'f' leaked into label/Total templates → own key gi (found by claude)
 - [new] pattern 563: r73: 1/2 drawn twice, long fraction bar shortened as an underline → consumed-line skip + bar coverage test (found by dhruv)
+
+### A5a
+- [new] pattern 579: limitations head 'max. 4' / '(4 max)' re-wrapped: 8 marks lost (6 schemes) → read the head marks before relayout; marks-sum script with every render (found by claude)
+- [new] pattern 598: 'Space for working' kept as question text in old MCQ (362 q) → store.py drops the line (9702 qp 2009-2016) (found by claude)
+- [repeat] pattern 599: dotted leaders back in 2009-ON MS (547 change put the strip inside its branch) → strip restored for <2012; found by the pass-2 rebuild of approved 2009-ON (found by claude)
 
 ### C0
 - [new] pattern 280: ms_align read chem labels at y 14.0 only → top Q-column word (tool) (found by claude)
@@ -491,6 +496,7 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 - A4: pattern 512 came back: picture options: Unicode Greek in a Symbol span
 - A4: pattern 555 came back: r72: printed line breaks kept, text short of the cell edge
 - A4: pattern 557 came back: r72: long formula / graph list squeezed or scaled, overlapping
+- A5a: pattern 599 came back: dotted leaders back in 2009-ON MS (547 change put the strip inside its branch)
 - C0: pattern 96 came back: straight lines have empty boxes: structure bonds ignored by intersects (my own new chem code)
 - C1: pattern 315 came back: end atom H beside a displayed formula became question text away from its bond (2025 ON 23 q37, 2025 FM 12 q10) - 285 too narrow
 - C1: pattern 319 came back: _wrap_overrun: row grew by a full line though the cell had room (2015 MJ 21 6(a)(iv)); and V path commands not moved -> stop-clock boxes black (2025 MJ 63 2(a)), missed by my own check

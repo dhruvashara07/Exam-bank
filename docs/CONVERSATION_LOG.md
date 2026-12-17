@@ -1073,3 +1073,15 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   planning MS (86) rendered BEFORE resolving reasons. 2012-14 bring new print habits (justified lines, '[n]' marks, 'P1' codes,
   marks at the END of a point, unbordered letter columns); classes 564-573. Checkpoint pushed; review of the remaining pairs,
   the other reason classes, pass 2 and the round continue in the next chat (context budget).
+
+## 2026-12-17 - 9702 pipeline chat 7 (A5a continued, shared account)
+- Dhruv's prompt: continue A5a (the 4 steps in PROGRESS), ALEVEL_PLAN 8 first, full cycle, then A5b. No new decisions asked.
+- Done: all 86 distinct 2012-14 practical / planning MS rendered and read one by one (r31-r35, left half 3/4), every change
+  re-rendered + a token / marks diff of every changed file; classes 574-598. Worst finds: 6 Marks columns with the wrong total
+  (12/20, 16/20 x3, 21/20, 0/15 - a planning q1 that had fallen to the printed copy), torn 2012 planning formulas (the pre09
+  note closer), a root sign taken for a brace, re-encoded symbols ('Y' / '[' / 'R' / '#' drawn as <=, >=, =), and on the
+  question side 'Space for working' kept as text in 362 old MCQ questions (also in the approved 2009 ON). All 174 reasons
+  resolved (142 passed, 30 fixed, 2 known). The A4 practical / planning MS re-wrap slightly with the shared fixes (33, no text /
+  mark change): re-show.
+- Lesson: the Marks-sum script found totals the pictures had passed - it now runs with every render pass (skill doc). A fix
+  attempt that broke label detection (moving the planning working left) was reverted at once and written as known, not chased.

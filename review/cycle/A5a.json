@@ -25,7 +25,12 @@
   ],
   "claude1": [],
   "claude2": [],
-  "review": [],
+  "review": [
+   {
+    "start": "2026-12-17T06:27:15+00:00",
+    "end": null
+   }
+  ],
   "fix": []
  },
  "github_runs": [
@@ -37,10 +42,47 @@
    "start": "2026-12-16T09:37:20Z",
    "end": "2026-12-16T09:50:08Z",
    "minutes": 12.8
+  },
+  {
+   "id": 49989024714,
+   "name": "Question bank",
+   "branch": "main",
+   "conclusion": "success",
+   "start": "2026-12-17T06:05:56Z",
+   "end": "2026-12-17T06:18:24Z",
+   "minutes": 12.5
   }
  ],
- "counts": {},
- "errors": [],
+ "counts": {
+  "papers": 102,
+  "round_items": 20
+ },
+ "errors": [
+  {
+   "pattern": "579",
+   "kind": "new",
+   "what": "limitations head 'max. 4' / '(4 max)' re-wrapped: 8 marks lost (6 schemes)",
+   "fix": "read the head marks before relayout; marks-sum script with every render",
+   "found_by": "claude",
+   "at": "2026-12-17T06:27:15+00:00"
+  },
+  {
+   "pattern": "598",
+   "kind": "new",
+   "what": "'Space for working' kept as question text in old MCQ (362 q)",
+   "fix": "store.py drops the line (9702 qp 2009-2016)",
+   "found_by": "claude",
+   "at": "2026-12-17T06:27:15+00:00"
+  },
+  {
+   "pattern": "599",
+   "kind": "repeat",
+   "what": "dotted leaders back in 2009-ON MS (547 change put the strip inside its branch)",
+   "fix": "strip restored for <2012; found by the pass-2 rebuild of approved 2009-ON",
+   "found_by": "claude",
+   "at": "2026-12-17T06:27:15+00:00"
+  }
+ ],
  "tokens": [],
  "events": [
   {
@@ -114,6 +156,38 @@
   {
    "at": "2026-12-17T06:05:32+00:00",
    "task": "push code 574-598 + docs; dispatch pass 2"
+  },
+  {
+   "at": "2026-12-17T06:24:23+00:00",
+   "task": "round 74 build"
+  },
+  {
+   "at": "2026-12-17T06:27:15+00:00",
+   "task": "gh A5a 49989024714"
+  },
+  {
+   "at": "2026-12-17T06:27:15+00:00",
+   "task": "count A5a papers=102"
+  },
+  {
+   "at": "2026-12-17T06:27:15+00:00",
+   "task": "error A5a --pattern"
+  },
+  {
+   "at": "2026-12-17T06:27:15+00:00",
+   "task": "error A5a --pattern"
+  },
+  {
+   "at": "2026-12-17T06:27:15+00:00",
+   "task": "error A5a --pattern"
+  },
+  {
+   "at": "2026-12-17T06:27:15+00:00",
+   "task": "phase A5a review"
+  },
+  {
+   "at": "2026-12-17T06:27:15+00:00",
+   "task": "round 74 published (20 items); docs + push; A5b pass 1"
   }
  ]
 }

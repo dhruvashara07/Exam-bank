@@ -40,9 +40,14 @@ Read this first in every session. Update it before ending a session.
   'Space for working' in 362 MCQ questions). All 174 reasons resolved (142 passed, 30 fixed, 2 known; 0 open). Golden 0,
   freeze 0 (0620 2012-ON + 0607 2024-MJ ms_rebuild old = new). A4 effect: 33 approved 2015-16 practical / planning MS re-wrap
   (no text / mark change) -> re-show + re-approve. Local builds discarded (copy /tmp/local_store) for pass 2.
-  NEXT: (1) pass 2 on GitHub: sessions 9702/2012-MJ .. 2014-ON + 2015-MJ 2015-ON 2016-FM 2016-MJ 2016-ON + 2009-ON (598),
-  reasons=pass2 A5a; read only its diff; (2) round on https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8 (fixes + A4 re-shows
-  + calibration); approve A5a + re-approve the changed A4 / 2009-ON papers; then A5b (2010-2011).
+  Pass 2 (run 49989024714, 12.5 min): GitHub = local build byte for byte (2012-16); 0 open (151 passed, 27 verified, 2 known);
+  collateral all explained (359 MCQ = 598, MS = the classes). It also rebuilt approved 2009 ON and showed leaders back (599,
+  fixed) and practical cut drift since A0 -> 2009 ON restored to its approved state (approvals back), handled with A6.
+  Round 74 (20 items: 12 fixes, 3 approved A4 re-shows, 5 calibration) on https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8.
+  NEXT: (1) read round 74 (db_list feedback_r74), fix what is wrong as classes, review_round.py close 74, approve A5a (102
+  papers; approve.py --pending) - A4 approvals stayed (cuts unchanged, MS re-wrap shown in r74); (2) A5b (2010-2011): pass 1
+  dispatched with this push if GitHub was free (see BATCH_LOG A5b) - then render every distinct practical / planning MS +
+  ms_marksum, reasons as classes, pass 2, round.
 
 ## Chemistry 0620 (started 2026-11-25) - plan: docs/CHEM_PLAN.md, entry: docs/START_HERE.md, steps: docs/PLAYBOOK.md
 - 2026-11-25: analysis + CHEM_PLAN.md (Dhruv's decisions D1-D4: Unicode like physics + LaTeX only where needed; MS columns

@@ -1255,12 +1255,20 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                     continue
                 m2_ = re.fullmatch(r'(%s)?(.*?)(%s)?' % (L_, L_), t['t'])
                 core_ = m2_.group(2)
-                if 2010 <= int(q['id'].split('_')[1][:4]) <= 2016 and m2_.group(3) == '...' and not m2_.group(1) \
+                g1_, g3_ = m2_.group(1) or '', m2_.group(3) or ''
+                if 2010 <= int(q['id'].split('_')[1][:4]) <= 2016 and g3_ == '...' and not g1_ \
                         and re.fullmatch(r'[A-Za-z]+', core_ or ''):
-                    core_ = t['t']                    # (547) 'affected by...' / 'Increase T by...': an ellipsis, not a leader
-                    lead_ = len(m2_.group(1) or '')
-                    w_ = t['w'] / max(1, len(t['t']))
-                    t = dict(t, t=core_, x=round(t['x'] + lead_ * w_, 2), w=round(len(core_) * w_, 2))
+                    g3_ = ''                          # (547) 'affected by...' / 'Increase T by...': an ellipsis, not a leader
+                if int(q['id'].split('_')[1][:4]) >= 2012:
+                    g1_ = g3_ = ''                    # (A5a 599) 2012+: kept as approved (no leaders there: '…leading', '...)')
+                if g1_ and len(g1_) == 1 and re.match(r'[A-Za-z]', core_ or ''):
+                    g1_ = ''                          # a single '…' before a word: an ellipsis
+                if g3_ and len(g3_) == 1 and re.search(r'[A-Za-z]$', core_ or ''):
+                    g3_ = ''                          # ('maximum…'): an ellipsis
+                core_ = t['t'][len(g1_):len(t['t']) - len(g3_)]
+                if core_ != t['t']:                   # (A5a 599: the strip lay inside the 547 branch - every '…(' / '..…(allow'
+                    w_ = t['w'] / max(1, len(t['t']))   # leader came back from r71 on: 2009 ON rebuilt with '……(allow')
+                    t = dict(t, t=core_, x=round(t['x'] + len(g1_) * w_, 2), w=round(len(core_) * w_, 2))
                 out2_.append(t)
             out_ = out2_
             return dict(u, text=out_) if out_ != u['text'] else u

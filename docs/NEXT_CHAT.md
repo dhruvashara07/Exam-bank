@@ -10,13 +10,14 @@ messages short.
 
 # Pipeline track: AS & A Level Physics 9702 (its own chat)
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: you are
-the PIPELINE track; read docs/ALEVEL_PLAN.md (sections 3b-7), PROGRESS 'PIPELINE NEXT', ERROR_PATTERNS 517-573 and
-MS_TABLE_RULES (9702 2010-2016 lines). Section 5 (usage budget) applies.
-Task: continue batch A5a (9702 2012-MJ .. 2014-ON, 102 papers; PROGRESS 'PIPELINE NEXT' lists the 4 steps left). FIRST read
-ALEVEL_PLAN section 8 (our layout, the original's data) - every mark scheme is judged against it. Full cycle (PLAYBOOK 1a):
-reasons as classes, render every distinct practical / planning MS of the batch (ms_compare --zoom, left half, 3/4) before
-the round and after every change, data diff of changed files, golden 0, freeze 0, push with pipeline/push.sh, pass 2,
-round on the shared review page (https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8), approve, docs, then A5b (2010-2011).
+the PIPELINE track; read docs/ALEVEL_PLAN.md (sections 3b-7, then 8 FIRST), PROGRESS 'PIPELINE NEXT', ERROR_PATTERNS 517-599
+and MS_TABLE_RULES (9702 2010-2016 lines). Section 5 (usage budget) applies.
+Task: (1) round 74 is on the shared review page (https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8): read my answers
+(feedback_r74), fix what is wrong as classes (re-render every distinct 2012-16 practical / planning MS + ms_marksum after each
+change, data diff), close the round, approve A5a (9702 2012-MJ .. 2014-ON). (2) Then batch A5b (2010-2011; pass 1 may already
+be built - BATCH_LOG / PROGRESS say): full cycle (PLAYBOOK 1a), render every distinct practical / planning MS (ms_compare --zoom,
+left half, 3/4) before the round and after every change, golden 0, freeze 0, push with pipeline/push.sh, pass 2, round on the
+same page, approve, docs.
 Ask me with options only for real decisions. Keep messages short.
 
 # Prompt for the next chat
