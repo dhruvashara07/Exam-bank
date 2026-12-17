@@ -1,0 +1,494 @@
+{
+ "id": "9702_2007ON_04_q08",
+ "number": 8,
+ "segments": [],
+ "text": "",
+ "marks": 9,
+ "figures": [
+  {
+   "caption": "Fig. 8.1",
+   "page": 18,
+   "bbox": [
+    140.0,
+    164.5,
+    430.5,
+    381.0
+   ],
+   "id": "9702_2007ON_04_q08a_fig8-1",
+   "part": "(a)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 8.2",
+   "page": 19,
+   "bbox": [
+    115.5,
+    86.5,
+    455.0,
+    386.0
+   ],
+   "id": "9702_2007ON_04_q08b_fig8-2",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 8.3",
+   "page": 19,
+   "bbox": [
+    150.5,
+    486.5,
+    418.0,
+    629.0
+   ],
+   "id": "9702_2007ON_04_q08b_fig8-3",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 8.4",
+   "page": 20,
+   "bbox": [
+    188.0,
+    137.5,
+    381.5,
+    344.5
+   ],
+   "id": "9702_2007ON_04_q08ci_fig8-4",
+   "part": "(c)(i)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 18,
+     "bbox": [
+      30.0,
+      137.7,
+      570.0,
+      450.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 74.9,
+      "height_pt": 312.3
+     }
+    }
+   ],
+   "text": "8\n(a) Fig. 8.1 shows a circuit incorporating an ideal operational amplifier (op-amp).\n+ 9V\n–\n+\n– 9V\nV1\nVOUT\nV2\nThe voltages applied to the inverting and the non-inverting inputs are V1 and V2\nrespectively.\nState the value of the output voltage VOUT when",
+   "marks": 1,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 18,
+       "bbox": [
+        30.0,
+        454.8,
+        570.0,
+        502.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "VOUT = …… V",
+        "working_gap_pt": 12.5,
+        "height_pt": 47.2
+       }
+      }
+     ],
+     "text": "V1 > V2,\nVOUT = .................................................... V",
+     "marks": 0,
+     "path": "8(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "8(a)(i)",
+       "text": "",
+       "codes": [],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          36.0,
+          97.1,
+          559.0,
+          117.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "<i>V</i><sub>1</sub> &gt; <i>V</i><sub>2</sub>,",
+       "text": "V1 > V2,"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "VOUT =",
+       "unit": "V"
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 18,
+       "bbox": [
+        30.0,
+        506.8,
+        570.0,
+        565.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "VOUT = …… V",
+        "working_gap_pt": 12.5,
+        "height_pt": 58.2
+       }
+      }
+     ],
+     "text": "V1 < V2.\nVOUT = .................................................... V\n[1]",
+     "marks": 0,
+     "path": "8(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "8(a)(ii)",
+       "text": "",
+       "codes": [
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          36.0,
+          122.4,
+          559.0,
+          143.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "<i>V</i><sub>1</sub> &lt; <i>V</i><sub>2</sub>.",
+       "text": "V1 < V2."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "VOUT =",
+       "unit": "V"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "8(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> Fig. 8.1 shows a circuit incorporating an ideal operational amplifier (op-amp).",
+     "text": "Fig. 8.1 shows a circuit incorporating an ideal operational amplifier (op-amp)."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2007ON_04_q08a_fig8-1",
+     "caption": "Fig. 8.1"
+    },
+    {
+     "type": "text",
+     "html": "The voltages applied to the inverting and the non-inverting inputs are <i>V</i><sub>1</sub> and <i>V</i><sub>2</sub> respectively.",
+     "text": "The voltages applied to the inverting and the non-inverting inputs are V1 and V2 respectively."
+    },
+    {
+     "type": "text",
+     "html": "State the value of the output voltage <i>V</i><sub>OUT</sub> when",
+     "text": "State the value of the output voltage VOUT when"
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 19,
+     "bbox": [
+      30.0,
+      59.7,
+      570.0,
+      631.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 91.4,
+      "height_pt": 571.3
+     }
+    }
+   ],
+   "text": "The circuit of Fig. 8.2 is used to monitor the input voltage VIN.\n+V\nA\n+5.0V\n–\n+\nB\n+3.0V\n–\n+\nVIN\nred\ngreen\nAt point A, a potential of 5.0 V is maintained. At point B, a potential of 3.0 V is\nmaintained.\nComplete Fig. 8.3 by indicating with a tick (✓) the light-emitting diodes (LEDs) that are\nconducting for the input voltages VIN shown. Also, mark with a cross () those LEDs that\nare not conducting.\nVIN / V\nred LED\ngreen LED\n+2.0\n+4.0\n+6.0\n[3]",
+   "marks": 3,
+   "path": "8(b)",
+   "mark_scheme": [
+    {
+     "label": "8(b)",
+     "text": "\u0001 ..........................................................................................................................B1\n\u0001 ..........................................................................................................................B1\n\u0002 ..........................................................................................................................B1",
+     "codes": [
+      "[3]"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        36.0,
+        160.4,
+        559.0,
+        219.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The circuit of Fig. 8.2 is used to monitor the input voltage <i>V</i><sub>IN</sub>.",
+     "text": "The circuit of Fig. 8.2 is used to monitor the input voltage VIN."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2007ON_04_q08b_fig8-2",
+     "caption": "Fig. 8.2"
+    },
+    {
+     "type": "text",
+     "html": "At point A, a potential of 5.0 V is maintained. At point B, a potential of 3.0 V is maintained.",
+     "text": "At point A, a potential of 5.0 V is maintained. At point B, a potential of 3.0 V is maintained."
+    },
+    {
+     "type": "text",
+     "html": "Complete Fig. 8.3 by indicating with a tick (✓) the light-emitting diodes (LEDs) that are conducting for the input voltages <i>V</i><sub>IN</sub> shown. Also, mark with a cross ( ) those LEDs that are not conducting.",
+     "text": "Complete Fig. 8.3 by indicating with a tick (✓) the light-emitting diodes (LEDs) that are conducting for the input voltages VIN shown. Also, mark with a cross ( ) those LEDs that are not conducting."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2007ON_04_q08b_fig8-3",
+     "caption": "Fig. 8.3"
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 91.4
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 20,
+     "bbox": [
+      30.0,
+      59.7,
+      570.0,
+      80.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 20.8
+     }
+    }
+   ],
+   "text": "The input voltage VIN in (b) is provided by a sensor circuit.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 20,
+       "bbox": [
+        30.0,
+        85.7,
+        570.0,
+        346.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 205.5,
+        "height_pt": 260.8
+       }
+      }
+     ],
+     "text": "Complete Fig. 8.4 to show a sensor circuit that will provide a voltage output that\nincreases as the temperature of the sensor decreases. Show clearly the output\nconnections from the circuit.\n[2]",
+     "marks": 2,
+     "path": "8(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "8(c)(i)",
+       "text": "cct: thermistor and resistor in series ………………………………………………...M1\noutput connections across thermistor ...................................................................A1",
+       "codes": [
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          36.0,
+          236.2,
+          559.0,
+          269.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Complete Fig. 8.4 to show a sensor circuit that will provide a voltage output that increases as the temperature of the sensor decreases. Show clearly the output connections from the circuit.",
+       "text": "Complete Fig. 8.4 to show a sensor circuit that will provide a voltage output that increases as the temperature of the sensor decreases. Show clearly the output connections from the circuit."
+      },
+      {
+       "type": "figure",
+       "id": "9702_2007ON_04_q08ci_fig8-4",
+       "caption": "Fig. 8.4"
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 205.5
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 20,
+       "bbox": [
+        30.0,
+        353.3,
+        570.0,
+        529.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 6,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 175.7
+       }
+      }
+     ],
+     "text": "Explain the operation of the sensor circuit.\n..................................................................................................................................\n..................................................................................................................................\n..................................................................................................................................\n..................................................................................................................................\n..................................................................................................................................\n..............................................................................................................................[3]",
+     "marks": 3,
+     "path": "8(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "8(c)(ii)",
+       "text": "p.d. across thermistor = R / (R + R ) × V ...........................................................M1\nT\nT\nas R increases, output increases ........................................................................A1\nT",
+       "codes": [
+        "[3]"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          36.0,
+          274.2,
+          559.0,
+          321.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Explain the operation of the sensor circuit.",
+       "text": "Explain the operation of the sensor circuit."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 6
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "8(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The input voltage <i>V</i><sub>IN</sub> in <b>(b)</b> is provided by a sensor circuit.",
+     "text": "The input voltage VIN in (b) is provided by a sensor circuit."
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2007,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 0,
+ "paper_code": "9702/04",
+ "paper_type": "a_level_structured",
+ "total_marks": 9,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}
