@@ -48,11 +48,22 @@ Read this first in every session. Update it before ending a session.
   limitations table edges, Greek letter scripts, tiny 1/2, |b| bars); blast 2010-16 read old vs new (50 q); all 86 re-rendered
   (r36), marks script 0 off in 2012-16 (2013 ON 53 q1 known). Golden 0, freeze 0. A5a APPROVED (102 papers). The 5 fixes and
   2016 MJ 23 q3 (approved A4, '½') go into the next round as rechecks.
-  A5b (2010-2011, 68 papers): GitHub pass 1 run 49992189166 built; marks script shows 19 practical / planning Marks columns off
-  (2010 MJ/ON q1 19/20, q2 8-12/20, 2011 MJ 52 17/15).
-  NEXT: A5b - reasons.py classes A5b; render every distinct 2010-11 practical / planning MS (left half 3/4) + ms_marksum, fix as
-  classes (gated, blast 2010-16), pass 2, round 75 on https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8 with the r74 rechecks,
-  approve, docs.
+  A5b (2010-2011, 68 papers): GitHub pass 1 run 49992189166 built; marks script showed 19 practical / planning Marks columns off.
+  2026-12-17 (chat 8): all 58 distinct 2010-11 practical / planning MS rendered (left half 3/4) and read one by one, re-read after
+  the fixes by a row-hash image diff (r1 -> r2) + data diffs; classes 605-626 (limitations heads '(4)' / '[4]' -> 8 marks, 12 lost
+  '[1]' in 2010 ON 31/33, '(f)(i),(ii)' / '(i) Problems' / unlabelled tables (MS_SPLIT for 9702), 2011 MJ 52 q2 planning table
+  that had fallen apart, torn numerators, '(Graph)' indent, subscript note gaps, planning '[E3]' working, values-table rules,
+  |x| bars, theory 'B1' codes taken as side notes, 'max n' notes). All 121 reasons resolved (pass 1: 101 passed, 20 fixed;
+  pass 2: 0 open). Marks script: every 2010-11 practical / planning Marks column = question total except 2011 MJ 35 q1/q2
+  (the printed MS sums 18 / 19 of 20 - calibration). Blast 2012-16: 20 approved questions change (all read; 2 re-shown, rest
+  improvements: fractions, 'max n', values-table rules) -> re-approve with A5b; other 9702 years: only 2009 ON 42 q9 ('max 2',
+  goes with A6). Golden 0, freeze 0 (0607 2024-MJ, 0620 2012-ON, 0625 2019-MJ old vs new identical). Pushed 565d51d3d; pass 2
+  run 50019032671 (14 min): GitHub = local byte for byte.
+  Round 75 (22 items: 10 A5b fixes, 6 round-74 rechecks incl. 2016 MJ 23 q3, 2 approved re-shows, 4 calibration; see
+  review/rounds/75.json) on https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8 - WAITING FOR DHRUV.
+  NEXT: read round 75 (db_list feedback_r75), fix what is wrong as classes, approve A5b (68) + re-approve the 20 changed 2012-16
+  questions' papers (2012 MJ 34/41/42, 2012 ON 22/23/34/35/41/51/53, 2013 ON 41/43, 2014 MJ 41, 2015 MJ 22/31, 2016 FM 22,
+  2016 ON 21/23/33), docs; then A6 (2007-2009, incl. re-approving 2009 ON after its rebuild).
 
 ## Chemistry 0620 (started 2026-11-25) - plan: docs/CHEM_PLAN.md, entry: docs/START_HERE.md, steps: docs/PLAYBOOK.md
 - 2026-11-25: analysis + CHEM_PLAN.md (Dhruv's decisions D1-D4: Unicode like physics + LaTeX only where needed; MS columns

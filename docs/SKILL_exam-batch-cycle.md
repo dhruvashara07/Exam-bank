@@ -270,3 +270,9 @@ MATHS_PLAN.md if the plan changed; docs/NEXT_CHAT.md prompt; `pipeline/push.sh`;
   MCQ: page furniture between questions ('Space for working', 2009-2014) is dropped in store.py, not in segmentation.
 - (r74) Never park a wrong word / heading as 'known, cosmetic' (Dhruv marked 'Section B' in a row wrong): known is only for
   looks that do not change content. When Dhruv says 'check others too', blast the class over every 2010-16 MS, not the batch.
+- (A5b chat 8, 605-626) Re-render after fixes cheaply: keep the previous renders and diff them by row hashes
+  (difflib over pixel-row md5s - robust to shifts) - read only the changed bands, then the few whole renders that moved
+  everywhere. Each era prints the same table differently ('(4)', '[4]', '4 max', '(f)(i),(ii)', '(i) Problems', no label):
+  list the forms first, fix the class once. A printed blank (missing glyph in Cambridge's PDF) is '= print', but put it in
+  the round as calibration. Old vs new code proofs for frozen subjects: two git worktrees (HEAD and HEAD + changed
+  pipeline files), `ms_rebuild --write` in each, `diff -rq` the stores - never write frozen files in the main clone.

@@ -10,15 +10,13 @@ messages short.
 
 # Pipeline track: AS & A Level Physics 9702 (its own chat)
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: you are
-the PIPELINE track; read docs/ALEVEL_PLAN.md (sections 3b-7, then 8 FIRST), PROGRESS 'PIPELINE NEXT', ERROR_PATTERNS 517-604
+the PIPELINE track; read docs/ALEVEL_PLAN.md (sections 3b-7, then 8 FIRST), PROGRESS 'PIPELINE NEXT', ERROR_PATTERNS 517-626
 and MS_TABLE_RULES (9702 2010-2016 lines). Section 5 (usage budget) applies.
-Task: batch A5b (9702 2010-MJ .. 2011-ON, 68 papers; GitHub pass 1 already built, PROGRESS 'PIPELINE NEXT'). FIRST read
-ALEVEL_PLAN section 8 (our layout, the original's data). Full cycle (PLAYBOOK 1a): reasons as classes, render every distinct
-practical / planning MS (ms_compare --zoom, left half, 3/4) + ms_marksum before the round and after every change, data diff
-of changed files, golden 0, freeze 0, push with pipeline/push.sh, pass 2, round 75 on the shared review page
-(https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8) with the 6 round-74 rechecks, approve, docs; then A6 (2007-2009, incl.
-re-approving 2009 ON after its rebuild).
-Ask me with options only for real decisions. Keep messages short.
+Task: round 75 is on the shared review page (https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8, collection feedback_r75):
+read my answers, fix what is wrong as classes (gated, blast 2010-16, re-render the practical / planning MS of the class +
+ms_marksum, data diff), golden 0, freeze 0, push with pipeline/push.sh, then approve A5b (68 papers) and re-approve the
+2012-16 papers whose questions changed (list in PROGRESS), docs. Then A6 (2007-2009, incl. re-approving 2009 ON after its
+rebuild) with the full cycle (PLAYBOOK 1a, ALEVEL_PLAN 8). Ask me with options only for real decisions. Keep messages short.
 
 # Prompt for the next chat
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: git pull,

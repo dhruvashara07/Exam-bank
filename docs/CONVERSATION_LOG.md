@@ -1089,3 +1089,18 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   Section B for', '2f looks messed up - two edges above, broken below', 'pi square - that 2 looks odd, check others too'.
   Fixed as classes 600-604 with a blast over 2010-16 (50 questions read old vs new); calibration 2013 ON 41 q8 was one I had
   written down as 'known, cosmetic' - a stray heading is wrong content, not cosmetic. A5a approved (102).
+
+## 2026-12-17 - 9702 pipeline chat 8 (A5b 2010-2011, shared account)
+- Dhruv's prompt: A5b full cycle (ALEVEL_PLAN 8 first), round 75 with the 6 round-74 rechecks, approve, docs; then A6. No
+  decisions asked.
+- Done: all 58 distinct 2010-11 practical / planning MS rendered and read one by one; the first pass found 22 classes
+  (605-626). Worst: 2011 MJ 52 q2 planning table fallen apart (rows printed tight to their rules), 8-12 marks missing from
+  every 2010 practical q2 (limitations heads '(4)' / '[4]' read differently than 2012-16), tables printed with no or odd
+  labels ('(f)(i),(ii)', '(i) Problems', nothing - MS_SPLIT now works for 9702), torn formulas, theory 'B1' codes dropped as
+  side notes. Re-check after fixes by row-hash image diff (only changed bands read) + data diffs. Blast 2012-16: 20 approved
+  questions change (read; mostly improvements). Golden 0, freeze 0 via two git worktrees (old vs new code). Pass 2 = local.
+  All 121 reasons resolved. Round 75 (22 items) on the shared page.
+- Mistake caught: a broad `git checkout -- store bank` to reset the 2012-16 blast would have wiped the A5b local build too (the
+  auto-mode guard stopped it) - re-running the rebuild with the corrected code converges instead; restore only named files.
+- Lesson: each print era has its own forms of the same table (head '(4)' vs '4 max' vs '[4]', label forms); list the forms in
+  the batch before fixing, and treat the Marks-sum script hits as real until each is explained.

@@ -19,12 +19,17 @@
   "claude": [
    {
     "start": "2026-12-17T09:17:58+00:00",
-    "end": null
+    "end": "2026-12-17T09:36:29+00:00"
    }
   ],
   "claude1": [],
   "claude2": [],
-  "review": [],
+  "review": [
+   {
+    "start": "2026-12-17T09:39:44+00:00",
+    "end": null
+   }
+  ],
   "fix": []
  },
  "github_runs": [
@@ -47,7 +52,11 @@
    "minutes": 14.1
   }
  ],
- "counts": {},
+ "counts": {
+  "papers": 68,
+  "questions": 58,
+  "round_items": 22
+ },
  "errors": [
   {
    "pattern": "605",
@@ -383,6 +392,22 @@
   {
    "at": "2026-12-17T09:35:23+00:00",
    "task": "gh A5b 50019032671"
+  },
+  {
+   "at": "2026-12-17T09:36:29+00:00",
+   "task": "phase A5b claude"
+  },
+  {
+   "at": "2026-12-17T09:36:29+00:00",
+   "task": "build round 75"
+  },
+  {
+   "at": "2026-12-17T09:39:44+00:00",
+   "task": "count A5b papers=68"
+  },
+  {
+   "at": "2026-12-17T09:39:44+00:00",
+   "task": "phase A5b review"
   }
  ]
 }

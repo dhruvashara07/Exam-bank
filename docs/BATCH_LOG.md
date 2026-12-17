@@ -10,7 +10,7 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 | A3 | 2018-FM 2018-MJ 2018-ON 2019-FM 2019-ON 2020-FM 2020-MJ 2020-ON | 100 | 9.6 | 10.9 | 24.5 | 0.0 | 10.1 | 44.2 | 11 | 4 | 1 | n/a |
 | A4 | 2015-MJ 2015-ON 2016-FM 2016-MJ 2016-ON 2017-FM 2017-MJ 2017-ON | 112 | 10.7 | 15.4 | 50.4 | 0.0 | 79.8 | 140.9 | 13 | 20 | 3 | n/a |
 | A5a | 2012-MJ 2012-ON 2013-MJ 2013-ON 2014-MJ 2014-ON | 102 | 13.0 | 25.3 | 0.0 | 0.0 | 15.4 | 28.4 | 20 | 7 | 1 | n/a |
-| A5b | 2010-MJ 2010-ON 2011-MJ 2011-ON |  | 0.0 | 0 | 0.0 | 0.0 | 0.0 | 0.0 |  | 0 | 0 | n/a |
+| A5b | 2010-MJ 2010-ON 2011-MJ 2011-ON | 68 | 74.4 | 25.4 | 18.5 | 0.0 | 0.0 | 92.9 | 22 | 22 | 0 | n/a |
 | C0 | 2005-MJ 2015-MJ 2024-MJ 2026-MJ | 56 | 9.0 | 0.2 | 79.2 | 0.0 | 58.0 | 146.2 | 16 | 26 | 1 | n/a |
 | C1 | 2024-FM 2024-ON 2025-FM 2025-MJ 2025-ON 2026-FM | 70 | 15.5 | 0.2 | 88.1 | 0.0 | 0.4 | 104.0 | 10 | 8 | 2 | n/a |
 | C2a | 2022-ON 2023-FM 2023-MJ 2023-ON | 58 | 14.1 | 0.1 | 52.0 | 0.0 | 0.4 | 66.5 | 10 | 8 | 2 | n/a |
@@ -126,6 +126,30 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 - [new] pattern 602: superscript after a big symbol-font pi ran into it (28 pi2, 2014 MJ 51/52/53) → Greek letter at its line size, script moved clear (found by dhruv)
 - [new] pattern 603: tiny stacked 1/2 in a formula (2012 ON 51/53, 2016 MJ 23) → written as one ½ at the formula size (found by dhruv)
 - [new] pattern 604: absolute-value bars drawn as thin strokes far from b (2013 ON 36) → written as | characters tight to the letter (found by dhruv)
+
+### A5b
+- [new] pattern 605: limitations head (4) without max: 8 lost (2010 MJ 31-35 q2) → read (n) after Limitations/Improvements (found by claude)
+- [new] pattern 606: note-gap closer pulled < over subscripts / (allow) over superscripts → gap measured after the line's scripts (found by claude)
+- [new] pattern 607: '(f)(i),(ii)' label as one word: table under 2(e) → read as part letter, heading at cell left (found by claude)
+- [new] pattern 608: tables / first points printed with no part label → MS_SPLIT / MS_RELABEL for 9702 (run.py) (found by claude)
+- [new] pattern 609: '5)' near the right edge taken as a mark → n) is text (found by claude)
+- [new] pattern 610: table heading in the same unit drawn over the row above (scaled) → table its own sub-row (found by claude)
+- [new] pattern 611: planning [E3]/[E4]/[E5] working all under U3 → E = U code (found by claude)
+- [new] pattern 612: values table in a planning cell lost its rules → kept as drawn + lost edge redrawn (found by claude)
+- [new] pattern 613: head [4] made a part-total column: 12 marks lost (2010 ON 31/33) → [n] with words right of it is no mark column (found by claude)
+- [new] pattern 614: long numerator over a bar above the label line torn into the row above → joins its line; compound paths split (found by claude)
+- [new] pattern 615: (Graph) side heading shifted all text 55 pt → starts at answer left (found by claude)
+- [new] pattern 616: 'Or:' cut into its own sub-row → Or: is an alternative (found by claude)
+- [new] pattern 617: line with >= mid-sentence not joined → equation opens only after a short name (found by claude)
+- [new] pattern 618: numbered items joined / continuation split in table cells → item lines + hanging continuation (found by claude)
+- [new] pattern 619: box-drawing / two-stroke  → x| bars|written as | (found by claude)
+- [new] pattern 620: denominator 2 at the right edge taken as a mark → digit under a bar is no mark (found by claude)
+- [new] pattern 621: column line A1 closed by note-gap: roots left behind → no close on column lines / flattened tables (found by claude)
+- [new] pattern 622: planning rows tight to rules: q2 fell apart (2011 MJ 52) → row by word middle (found by claude)
+- [new] pattern 623: glued slash run overflowed the next column → break after / when wider than column (found by claude)
+- [new] pattern 624: note under table kept printed indent → cell text left (found by claude)
+- [new] pattern 625: B1 codes right of (a)'s codes dropped as side notes → a code is never a note (found by claude)
+- [new] pattern 626: 'max n' inside a bracketed note dropped → kept as text (found by claude)
 
 ### C0
 - [new] pattern 280: ms_align read chem labels at y 14.0 only → top Q-column word (tool) (found by claude)
