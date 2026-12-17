@@ -1,0 +1,360 @@
+{
+ "id": "9702_2011MJ_43_q09",
+ "number": 9,
+ "segments": [],
+ "text": "",
+ "marks": 9,
+ "figures": [
+  {
+   "caption": "Fig. 9.1",
+   "page": 20,
+   "bbox": [
+    71.5,
+    416.0,
+    497.5,
+    660.0
+   ],
+   "id": "9702_2011MJ_43_q09b_fig9-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 20,
+     "bbox": [
+      30.0,
+      122.3,
+      570.0,
+      384.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 144.1,
+      "height_pt": 261.7
+     }
+    }
+   ],
+   "text": "9\n(a) Describe the structure of a metal wire strain gauge. You may draw a diagram if you\nwish.\n..........................................................................................................................................\n..........................................................................................................................................\n..........................................................................................................................................\n....................................................................................................................................  [3]",
+   "marks": 3,
+   "path": "9(a)",
+   "mark_scheme": [
+    {
+     "label": "9(a)",
+     "text": "",
+     "codes": [
+      "B1",
+      "B1",
+      "B1",
+      "[3]"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        36.0,
+        97.1,
+        559.0,
+        143.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> Describe the structure of a metal wire strain gauge. You may draw a diagram if you",
+     "text": "Describe the structure of a metal wire strain gauge. You may draw a diagram if you"
+    },
+    {
+     "type": "text",
+     "html": "wish.",
+     "text": "wish."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 4
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 20,
+     "bbox": [
+      30.0,
+      389.5,
+      570.0,
+      734.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 68.3,
+      "height_pt": 345.0
+     }
+    }
+   ],
+   "text": "A strain gauge S is connected into the circuit of Fig. 9.1.\n+4.5V\nRF\nstrain\ngauge S\n+9V\nR\n–\nR\n+\n–9V\nV1\nVOUT\n1.0kΩ\nRF\nV2\nThe operational amplifier (op-amp) is ideal.\nThe output potential VOUT of the circuit is given by the expression\nVOUT  =  RF\nR × (V2  –  V1).",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 20,
+       "bbox": [
+        30.0,
+        743.9,
+        570.0,
+        798.1
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 14.3,
+        "height_pt": 54.2
+       }
+      }
+     ],
+     "text": "State the name given to the ratio RF\nR .\n............................................................................................................................  [1]",
+     "marks": 1,
+     "path": "9(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "9(b)(i)",
+       "text": "",
+       "codes": [
+        "B1",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          160.4,
+          559.0,
+          181.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State the name given to the ratio \\(\\frac{R_{\\text{F}}}{R}\\)",
+       "text": "State the name given to the ratio R_F/R"
+      },
+      {
+       "type": "text",
+       "html": ".",
+       "text": "."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 21,
+       "bbox": [
+        30.0,
+        61.3,
+        570.0,
+        263.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "V1  =   ……  V  [3]",
+        "working_gap_pt": 141.3,
+        "height_pt": 201.7
+       }
+      }
+     ],
+     "text": "The strain gauge S has resistance 125 Ω when not under strain.\nCalculate the magnitude of V1 such that, when the strain gauge S is not strained,\nthe output VOUT is zero.\nV1  =   ...........................................  V  [3]",
+     "marks": 3,
+     "path": "9(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "9(b)(ii)",
+       "text": "+\n–\n= 0, then V = V\nor V = V\nOUT\n1\n2\nV = (1000/1125) × 4.5\n1\nV = 4.0 V\n1",
+       "codes": [
+        "C1",
+        "C1",
+        "A1",
+        "[3]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          185.7,
+          559.0,
+          232.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The strain gauge S has resistance 125 Ω when not under strain. Calculate the magnitude of <i>V</i><sub>1</sub> such that, when the strain gauge S is not strained, the output <i>V</i><sub>OUT</sub> is zero.",
+       "text": "The strain gauge S has resistance 125 Ω when not under strain. Calculate the magnitude of V1 such that, when the strain gauge S is not strained, the output VOUT is zero."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "V1 =",
+       "unit": "V"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 21,
+       "bbox": [
+        30.0,
+        268.0,
+        570.0,
+        484.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "VOUT  =   ……  V  [2]",
+        "working_gap_pt": 141.3,
+        "height_pt": 216.5
+       }
+      }
+     ],
+     "text": "In a particular test, the resistance of S increases to 128 Ω. V1 is unchanged.\nThe ratio RF\nR is 12.\nCalculate the magnitude of VOUT .\nVOUT  =   ...........................................  V  [2]",
+     "marks": 2,
+     "path": "9(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "9(b)(iii)",
+       "text": "2\n= 3.99 V\nV\n= 12 × (3.99 – 4.00)\nOUT\n= (–) 0.12 V",
+       "codes": [
+        "C1",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          236.3,
+          559.0,
+          295.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "In a particular test, the resistance of S increases to 128 Ω. <i>V</i><sub>1</sub> is unchanged. The ratio \\(\\frac{R_{\\text{F}}}{R}\\) is 12. Calculate the magnitude of <i>V</i><sub>OUT</sub> .",
+       "text": "In a particular test, the resistance of S increases to 128 Ω. V1 is unchanged. The ratio R_F/R is 12. Calculate the magnitude of VOUT ."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "VOUT =",
+       "unit": "V"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "9(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A strain gauge S is connected into the circuit of Fig. 9.1.",
+     "text": "A strain gauge S is connected into the circuit of Fig. 9.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2011MJ_43_q09b_fig9-1",
+     "caption": "Fig. 9.1"
+    },
+    {
+     "type": "text",
+     "html": "The operational amplifier (op-amp) is ideal. The output potential <i>V</i><sub>OUT</sub> of the circuit is given by the expression",
+     "text": "The operational amplifier (op-amp) is ideal. The output potential VOUT of the circuit is given by the expression"
+    },
+    {
+     "type": "text",
+     "html": "<i>V</i><sub>OUT</sub> = \\(\\frac{R_{\\text{F}}}{R}\\) × (<i>V</i><sub>2</sub> – <i>V</i><sub>1</sub>).",
+     "text": "VOUT = R_F/R × (V2 – V1)."
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2011,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 3,
+ "paper_code": "9702/43",
+ "paper_type": "a_level_structured",
+ "total_marks": 9,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

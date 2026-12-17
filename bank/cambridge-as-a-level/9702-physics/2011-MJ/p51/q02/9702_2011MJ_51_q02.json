@@ -1,0 +1,762 @@
+{
+ "id": "9702_2011MJ_51_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    61.3,
+    570.0,
+    475.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 65.5,
+    "height_pt": 413.7
+   }
+  },
+  {
+   "page": 6,
+   "bbox": [
+    30.0,
+    61.0,
+    570.0,
+    145.5
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 15.8,
+    "height_pt": 84.5
+   }
+  }
+ ],
+ "text": "2\nA student is investigating how a volume of nitrogen gas is affected by the pressure exerted\non it.\nA sample of nitrogen gas is trapped in a vertical tube of uniform cross-sectional area by a\nsmall volume of oil. Pressure is applied by a pump. The applied pressure is measured on a\ngauge, as shown in Fig. 2.1.\nnitrogen\nh\npressure gauge\noil\npump\nair\nThe temperature T of the nitrogen is 290 K.\nAn experiment is carried out to investigate how the height h of nitrogen trapped in the tube\nvaries with the pressure p.\nIt is suggested that p and h are related by the equation\npAh = NkT\nwhere A is the cross-sectional area of the tube, k is the Boltzmann constant and N is the\nnumber of molecules of nitrogen gas.",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 5,
+   "bbox": [
+    98.5,
+    150.5,
+    470.0,
+    408.0
+   ],
+   "id": "9702_2011MJ_51_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 2.2",
+   "page": 6,
+   "bbox": [
+    133.5,
+    315.0,
+    480.0,
+    505.0
+   ],
+   "id": "9702_2011MJ_51_q02b_fig2-2",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2011MJ_51_q02ciii_grid1",
+   "caption": null,
+   "page": 7,
+   "bbox": [
+    42.3,
+    64.2,
+    520.7,
+    740.6
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      149.3,
+      570.0,
+      282.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "gradient = ……[1]",
+      "working_gap_pt": 87.9,
+      "height_pt": 133.2
+     }
+    }
+   ],
+   "text": "A graph is plotted of p on the y-axis against 1\nh on the x-axis. Express the gradient in\nterms of N.\ngradient = ..................................................[1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "NkT/A\n290Nk/A\nA1",
+     "codes": [],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        113.8,
+        559.0,
+        129.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A graph is plotted of <i>p</i> on the <i>y</i>-axis against \\(\\frac{1}{h}\\) on the <i>x</i>-axis. Express the gradient in terms of <i>N</i>.",
+     "text": "A graph is plotted of p on the y-axis against 1/h on the x-axis. Express the gradient in terms of N."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "gradient ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      289.3,
+      570.0,
+      572.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 23.3,
+      "height_pt": 282.7
+     }
+    }
+   ],
+   "text": "Values of p and h are given in Fig. 2.2.\np / 105 Pa\nh / 10–3 m\n1.10\n400 ± 5\n1.22\n360 ± 5\n1.38\n320 ± 5\n1.57\n280 ± 5\n1.83\n240 ± 5\n2.09\n210 ± 5\nCalculate and record values of 1\nh in Fig. 2.2. Include the absolute uncertainties in 1\nh .\n[3]",
+   "marks": 3,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "T1\n1\nColumn heading. Allow equivalent unit.\n–1\n/ m\n–1\n–1\ne.g. h\n/ m\nh\nT2\n2.5 or 2.50\nA mixture of 2sf and 3sf is allowed.\n2.8 or 2.78\n3.1 or 3.13\n3.6 or 3.57\n4.2 or 4.17\n4.8 or 4.76\nU1\nAllow more than one significant figure.\nFrom ± 0.03 to ± 0.1, ± 0.11 or ± 0.12",
+     "codes": [],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        129.8,
+        559.0,
+        270.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Values of <i>p</i> and <i>h</i> are given in Fig. 2.2.",
+     "text": "Values of p and h are given in Fig. 2.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2011MJ_51_q02b_fig2-2",
+     "caption": "Fig. 2.2"
+    },
+    {
+     "type": "text",
+     "html": "Calculate and record values of \\(\\frac{1}{h}\\) in Fig. 2.2. Include the absolute uncertainties in 1 .",
+     "text": "Calculate and record values of 1/h in Fig. 2.2. Include the absolute uncertainties in 1 ."
+    },
+    {
+     "type": "text",
+     "html": "<i>h</i>",
+     "text": "h"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        575.4,
+        570.0,
+        602.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 1.4,
+        "height_pt": 27.1
+       }
+      }
+     ],
+     "text": "Plot a graph of p / 105 Pa against 1\nh / m–1. Include error bars for 1\nh.\n[2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "G1\nSix points plotted correctly\nCheck second and fifth plots and other\nanomalous plots. Must be less than half a\nsmall square. Ecf allowed from table.\nU2\nHalf square or greater loses the mark. Ecf\n1\nAll error bars in\nplotted correctly\nallowed from table.\nh",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          270.2,
+          559.0,
+          343.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of <i>p</i> / 10<sup>5</sup> Pa against \\(\\frac{1}{h}\\) / m<sup>–1</sup>. Include error bars for 1 .",
+       "text": "Plot a graph of p / 105 Pa against 1/h / m–1. Include error bars for 1 ."
+      },
+      {
+       "type": "text",
+       "html": "<i>h</i>",
+       "text": "h"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        617.4,
+        570.0,
+        650.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 32.6
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph.\nBoth lines should be clearly labelled.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "G2\nLine of best fit\nIf points are plotted correctly then lower end\nof line should pass between (2.20, 1.0) and\n(2.30, 1.0) and upper end of line should\npass between (4.75, 2.1) and (4.85, 2.1).\nAllow ecf from points plotted incorrectly –\nexaminer judgement.\nG3\nWorst acceptable straight line.\nLine should be clearly labelled or dashed.\nSteepest or shallowest possible line\nShould pass from top of top error bar to\nthat passes through all the error bars.\nbottom of bottom error bar or bottom of top\nerror bar to top of bottom error bar. Mark\nscored only if error bars are plotted.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          343.3,
+          559.0,
+          489.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled.",
+       "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        656.4,
+        570.0,
+        787.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient = ……[2]",
+        "working_gap_pt": 87.9,
+        "height_pt": 130.6
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        62.0,
+        570.0,
+        741.5
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 46.5,
+        "height_pt": 679.5
+       }
+      }
+     ],
+     "text": "Determine the gradient of the line of best fit. Include the uncertainty in your\nanswer.\ngradient = ..................................................[2]\n2.1\n2.0\n1.9\np/105 Pa\n1.8\n1.7\n1.6\n1.5\n1.4\n1.3\n1.2\n1.1\n1.0\n2.0\n2.5\n3.0\n3.5\n4.0\n4.5\n5.0\n5.5\n1\n/m–1\nh",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iii)",
+       "text": "C1\nGradient of best fit line\nThe triangle used should be at least half the\nlength of the drawn line. Check the read\noffs. Work to half a small square. Do not\npenalise POT.\nU3\nUncertainty in gradient\nMethod of determining absolute uncertainty\nDifference in worst gradient and gradient.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          489.0,
+          559.0,
+          571.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the line of best fit. Include the uncertainty in your answer.",
+       "text": "Determine the gradient of the line of best fit. Include the uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "figure",
+       "id": "9702_2011MJ_51_q02ciii_grid1",
+       "caption": null
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 46.5
+      }
+     ]
+    }
+   ],
+   "path": "2(c)",
+   "mark_scheme": [
+    {
+     "label": "2(c)",
+     "text": "Uncertainty = gradient of line of best fit – gradient of worst acceptable line\nUncertainty = ½ (steepest worst line gradient – shallowest worst line gradient)",
+     "codes": [],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        97.1,
+        559.0,
+        143.2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      234.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "N = ……[2]",
+      "working_gap_pt": 130.4,
+      "height_pt": 173.2
+     }
+    }
+   ],
+   "text": "In this experiment, A = 3.14 × 10–6 m2 and k = 1.38 × 10–23 J K–1. Using your answer in\n(c)(iii), determine the value of N. Include the absolute uncertainty in your value.\nN = ............................................................[2]",
+   "marks": 2,
+   "path": "2(d)",
+   "mark_scheme": [
+    {
+     "label": "2(d)",
+     "text": "C2\nGradient must be used.\ngradient×A\nValue of N =\nAllow ecf from (c)(iii) but penalise POT.\nkT\nDetermines uncertainty in N\nU4\nMethod required.\nDo not check calculation.",
+     "codes": [],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        571.5,
+        559.0,
+        632.4
+       ]
+      }
+     ]
+    },
+    {
+     "label": "2(d)",
+     "text": "∆m\n×N\nm\nA\nkT",
+     "codes": [],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        163.8,
+        559.0,
+        255.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "In this experiment, <i>A</i> = 3.14 × 10<sup>–6</sup> m<sup>2</sup> and <i>k</i> = 1.38 × 10<sup>–23</sup> J K<sup>–1</sup>. Using your answer in , determine the value of <i>N</i>. Include the absolute uncertainty in your value.",
+     "text": "In this experiment, A = 3.14 × 10–6 m2 and k = 1.38 × 10–23 J K–1. Using your answer in , determine the value of N. Include the absolute uncertainty in your value."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "N ="
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "e",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        240.9,
+        570.0,
+        482.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "h = ……[2]",
+        "working_gap_pt": 172.9,
+        "height_pt": 241.6
+       }
+      }
+     ],
+     "text": "The pressure is reduced so that p = 1.10 × 105 Pa and the temperature decreases\nby 12 ±1 K.\nDetermine h using the relationship given and your answer in (d).\nh = ............................................................[2]",
+     "marks": 2,
+     "path": "2(e)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(e)(i)",
+       "text": "C3\nMethod to determine h\nNkT\n−20\nh =\n=1.111×10\n×N ; T = 278 K\npA\nMust use answer from (d).\nC4\nBetween 0.361 and 0.391 given to 2 or\nMust be in range. Allow 0.36, 0.37, 0.38 or\n3 sf\n0.39.\nAssume metres unless otherwise specified.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          632.4,
+          559.0,
+          720.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The pressure is reduced so that <i>p</i> = 1.10 × 10<sup>5</sup> Pa and the temperature decreases",
+       "text": "The pressure is reduced so that p = 1.10 × 105 Pa and the temperature decreases"
+      },
+      {
+       "type": "text",
+       "html": "by 12 ±1 K.",
+       "text": "by 12 ±1 K."
+      },
+      {
+       "type": "text",
+       "html": "Determine <i>h</i> using the relationship given and your answer in <b>(d)</b>.",
+       "text": "Determine h using the relationship given and your answer in (d)."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "h ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        488.9,
+        570.0,
+        620.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "percentage uncertainty = …… % [1]",
+        "working_gap_pt": 102.0,
+        "height_pt": 131.6
+       }
+      }
+     ],
+     "text": "Determine the percentage uncertainty in your value of h.\npercentage uncertainty = ........................................................ % [1]",
+     "marks": 1,
+     "path": "2(e)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(e)(ii)",
+       "text": "% uncertainty in N + % uncertainty in T)\nU5\nPercentage uncertainty\n[Allow ∆T to be 0.5 or 1]",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          720.6,
+          559.0,
+          778.6
+         ]
+        },
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          56.9,
+          559.0,
+          92.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the percentage uncertainty in your value of <i>h</i>.",
+       "text": "Determine the percentage uncertainty in your value of h."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "percentage uncertainty =",
+       "unit": "%"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "2(e)",
+   "mark_scheme": [
+    {
+     "label": "2(e)",
+     "text": "∆h\n×100\nh",
+     "codes": [],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        272.4,
+        559.0,
+        334.8
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "mark_scheme": [
+  {
+   "label": "2",
+   "text": "Expected Answer\nAdditional Guidance",
+   "codes": [],
+   "segments": [
+    {
+     "page": 3,
+     "bbox": [
+      36.0,
+      71.9,
+      559.0,
+      113.8
+     ]
+    }
+   ]
+  }
+ ],
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2011,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 5,
+ "variant": 1,
+ "paper_code": "9702/51",
+ "paper_type": "planning_analysis_evaluation",
+ "total_marks": 15,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student is investigating how a volume of nitrogen gas is affected by the pressure exerted on it.",
+   "text": "A student is investigating how a volume of nitrogen gas is affected by the pressure exerted on it."
+  },
+  {
+   "type": "text",
+   "html": "A sample of nitrogen gas is trapped in a vertical tube of uniform cross-sectional area by a small volume of oil. Pressure is applied by a pump. The applied pressure is measured on a gauge, as shown in Fig. 2.1.",
+   "text": "A sample of nitrogen gas is trapped in a vertical tube of uniform cross-sectional area by a small volume of oil. Pressure is applied by a pump. The applied pressure is measured on a gauge, as shown in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2011MJ_51_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "The temperature <i>T</i> of the nitrogen is 290 K.",
+   "text": "The temperature T of the nitrogen is 290 K."
+  },
+  {
+   "type": "text",
+   "html": "An experiment is carried out to investigate how the height <i>h</i> of nitrogen trapped in the tube varies with the pressure <i>p</i>.",
+   "text": "An experiment is carried out to investigate how the height h of nitrogen trapped in the tube varies with the pressure p."
+  },
+  {
+   "type": "text",
+   "html": "It is suggested that <i>p</i> and <i>h</i> are related by the equation",
+   "text": "It is suggested that p and h are related by the equation"
+  },
+  {
+   "type": "text",
+   "html": "<i>pAh</i> = <i>NkT</i>",
+   "text": "pAh = NkT"
+  },
+  {
+   "type": "text",
+   "html": "where <i>A</i> is the cross-sectional area of the tube, <i>k</i> is the Boltzmann constant and <i>N</i> is the number of molecules of nitrogen gas.",
+   "text": "where A is the cross-sectional area of the tube, k is the Boltzmann constant and N is the number of molecules of nitrogen gas."
+  }
+ ]
+}

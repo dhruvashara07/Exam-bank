@@ -1,0 +1,263 @@
+{
+ "id": "9702_2011MJ_42_q12",
+ "number": 12,
+ "segments": [],
+ "text": "",
+ "marks": 7,
+ "figures": [],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 24,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      93.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 32.2
+     }
+    }
+   ],
+   "text": "The signal-to-noise ratio in an optic fibre must not fall below 24 dB. The average noise\npower in the fibre is 5.6 × 10–19 W.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 24,
+       "bbox": [
+        30.0,
+        100.3,
+        570.0,
+        274.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "power  =   …… W  [3]",
+        "working_gap_pt": 144.6,
+        "height_pt": 174.2
+       }
+      }
+     ],
+     "text": "Calculate the minimum effective signal power in the optic fibre.\npower  =   ........................................... W  [3]",
+     "marks": 3,
+     "path": "12(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "12(a)(i)",
+       "text": "1\n2\n–19\n24 = 10 lg(P / {5.6 × 10\n})\n1\n–16\nP = 1.4 × 10\nW\n1",
+       "codes": [
+        "C1",
+        "C1",
+        "A1",
+        "[3]"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          36.0,
+          71.9,
+          559.0,
+          118.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the minimum effective signal power in the optic fibre.",
+       "text": "Calculate the minimum effective signal power in the optic fibre."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "power =",
+       "unit": "W"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 24,
+       "bbox": [
+        30.0,
+        281.0,
+        570.0,
+        481.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "length  =   …… km  [3]",
+        "working_gap_pt": 144.6,
+        "height_pt": 200.0
+       }
+      }
+     ],
+     "text": "The fibre has an attenuation per unit length of 1.9 dB km–1.\nCalculate the maximum uninterrupted length of fibre for an input signal of power\n3.5 mW.\nlength  =   ......................................... km  [3]",
+     "marks": 3,
+     "path": "12(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "12(a)(ii)",
+       "text": "1\n2\n–3\n–16\n1.9 = 1 / L × 10 lg({3.5 × 10 }/{1.4 × 10\n})\nL = 1 km\nor\n–3\n–19\nattenuation = 10 lg({3.5 × 10 }/{5.6 × 10\n})\n(C1)\n= 158 dB\nattenuation along fibre = (158 – 24)\n(C1)\nL = (158 – 24) / 1.9 = 71 km\n(A1)",
+       "codes": [
+        "C1",
+        "C1",
+        "A1",
+        "[3]"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          36.0,
+          122.5,
+          559.0,
+          231.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The fibre has an attenuation per unit length of 1.9 dB km<sup>–1</sup>. Calculate the maximum uninterrupted length of fibre for an input signal of power 3.5 mW.",
+       "text": "The fibre has an attenuation per unit length of 1.9 dB km–1. Calculate the maximum uninterrupted length of fibre for an input signal of power 3.5 mW."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "length =",
+       "unit": "km"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "12(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The signal-to-noise ratio in an optic fibre must not fall below 24 dB. The average noise",
+     "text": "The signal-to-noise ratio in an optic fibre must not fall below 24 dB. The average noise"
+    },
+    {
+     "type": "text",
+     "html": "power in the fibre is 5.6 × 10<sup>–19</sup> W.",
+     "text": "power in the fibre is 5.6 × 10–19 W."
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 24,
+     "bbox": [
+      30.0,
+      487.8,
+      570.0,
+      572.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 84.2
+     }
+    }
+   ],
+   "text": "Suggest why infra-red radiation, rather than ultraviolet radiation, is used for long-distance\ncommunication using optic fibres.\n..........................................................................................................................................\n....................................................................................................................................  [1]",
+   "marks": 1,
+   "path": "12(b)",
+   "mark_scheme": [
+    {
+     "label": "12(b)",
+     "text": "",
+     "codes": [
+      "B1",
+      "[1]"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        36.0,
+        236.3,
+        559.0,
+        257.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Suggest why infra-red radiation, rather than ultraviolet radiation, is used for long-distance communication using optic fibres.",
+     "text": "Suggest why infra-red radiation, rather than ultraviolet radiation, is used for long-distance communication using optic fibres."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2011,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "total_marks": 7,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

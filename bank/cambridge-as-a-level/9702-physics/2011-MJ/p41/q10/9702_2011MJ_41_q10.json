@@ -1,0 +1,399 @@
+{
+ "id": "9702_2011MJ_41_q10",
+ "number": 10,
+ "segments": [],
+ "text": "",
+ "marks": 9,
+ "figures": [
+  {
+   "caption": "Fig. 10.1",
+   "page": 20,
+   "bbox": [
+    181.0,
+    412.0,
+    414.5,
+    533.5
+   ],
+   "id": "9702_2011MJ_41_q10c_fig10-1",
+   "part": "(c)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 10.2",
+   "page": 20,
+   "bbox": [
+    179.5,
+    581.0,
+    416.0,
+    735.5
+   ],
+   "id": "9702_2011MJ_41_q10c_fig10-2",
+   "part": "(c)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 20,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      132.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 71.2
+     }
+    }
+   ],
+   "text": "State what is meant by the acoustic impedance Z  of a medium.\n..........................................................................................................................................\n......................................................................................................................................[1]",
+   "marks": 1,
+   "path": "10(a)",
+   "mark_scheme": [
+    {
+     "label": "10(a)",
+     "text": "",
+     "codes": [
+      "B1",
+      "[1]"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        36.0,
+        262.1,
+        559.0,
+        282.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "State what is meant by the <i>acoustic impedance Z </i>of a medium.",
+     "text": "State what is meant by the acoustic impedance Z of a medium."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 20,
+     "bbox": [
+      30.0,
+      139.3,
+      570.0,
+      366.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 227.2
+     }
+    }
+   ],
+   "text": "Two media have acoustic impedances Z1 and Z2.\nThe intensity reflection coefficient α for the boundary between the two media is given\nby\nα = (Z2 – Z1)2\n.\n(Z2 + Z1)2\nDescribe the effect on the transmission of ultrasound through a boundary where there is\na large difference between the acoustic impedances of the two media.\n..........................................................................................................................................\n..........................................................................................................................................\n..........................................................................................................................................\n......................................................................................................................................[3]",
+   "marks": 3,
+   "path": "10(b)",
+   "mark_scheme": [
+    {
+     "label": "10(b)",
+     "text": "coefficient for transmitted intensity = (1 – α)",
+     "codes": [
+      "M1",
+      "M1",
+      "A1",
+      "[3]"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        36.0,
+        296.2,
+        559.0,
+        355.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Two media have acoustic impedances <i>Z</i><sub>1</sub> and <i>Z</i><sub>2</sub>. The intensity reflection coefficient <i>α</i> for the boundary between the two media is given by",
+     "text": "Two media have acoustic impedances Z1 and Z2. The intensity reflection coefficient α for the boundary between the two media is given by"
+    },
+    {
+     "type": "text",
+     "html": "<sup>2</sup>",
+     "text": "2"
+    },
+    {
+     "type": "text",
+     "html": "<i>α</i> = \\(\\frac{(Z_{2} – Z_{1})}{(Z + Z )}\\)<sup>2</sup> . <sub>2</sub><sub>1</sub>",
+     "text": "α = ((Z_2 – Z_1))/((Z + Z ))2 . 21"
+    },
+    {
+     "type": "text",
+     "html": "Describe the effect on the transmission of ultrasound through a boundary where there is a large difference between the acoustic impedances of the two media.",
+     "text": "Describe the effect on the transmission of ultrasound through a boundary where there is a large difference between the acoustic impedances of the two media."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 4
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 20,
+     "bbox": [
+      30.0,
+      373.3,
+      570.0,
+      737.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 34.9,
+      "height_pt": 364.2
+     }
+    },
+    {
+     "page": 21,
+     "bbox": [
+      30.0,
+      61.0,
+      570.0,
+      117.5
+     ],
+     "continued": true,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 2.8,
+      "height_pt": 56.5
+     }
+    }
+   ],
+   "text": "Data for the acoustic impedance Z  and the absorption coefficient μ  for fat and for muscle\nare shown in Fig. 10.1.\nμ / m–1\nZ / kg m–2 s–1\n1.3 × 106\nfat\n48\n1.7 × 106\nmuscle\n23\nThe thickness x of the layer of fat on an animal, as illustrated in Fig. 10.2, is to be\ninvestigated using ultrasound.\nsurface S\nfat\nmuscle\nincident\nultrasound\nx\nThe intensity of the parallel ultrasound beam entering the surface S of the layer of fat is I.\nThe beam is reflected from the boundary between fat and muscle.\nThe intensity of the reflected ultrasound detected at the surface S of the fat is 0.012 I.\nCalculate",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 21,
+       "bbox": [
+        30.0,
+        126.3,
+        570.0,
+        300.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "coefficient =  ……[2]",
+        "working_gap_pt": 144.6,
+        "height_pt": 174.2
+       }
+      }
+     ],
+     "text": "the intensity reflection coefficient at the boundary between the fat and the muscle,\ncoefficient =  ..................................................[2]",
+     "marks": 2,
+     "path": "10(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "10(c)(i)",
+       "text": "2\n2\n= 0.018",
+       "codes": [
+        "C1",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          369.1,
+          559.0,
+          402.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the intensity reflection coefficient at the boundary between the fat and the muscle,",
+       "text": "the intensity reflection coefficient at the boundary between the fat and the muscle,"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "coefficient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 21,
+       "bbox": [
+        30.0,
+        307.0,
+        570.0,
+        481.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "x =  …… cm [3]",
+        "working_gap_pt": 144.6,
+        "height_pt": 174.0
+       }
+      }
+     ],
+     "text": "the thickness x  of the layer of fat.\nx =  .......................................... cm [3]",
+     "marks": 3,
+     "path": "10(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "10(c)(ii)",
+       "text": "–2\n–2\n0.012 = 0.018 exp(–48 × 2x × 10 )\nx = 0.42 cm",
+       "codes": [
+        "C1",
+        "C1",
+        "A1",
+        "[3]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          404.8,
+          559.0,
+          450.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the thickness <i>x</i> of the layer of fat.",
+       "text": "the thickness x of the layer of fat."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "x =",
+       "unit": "cm"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "10(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Data for the acoustic impedance <i>Z</i> and the absorption coefficient <i>μ</i> for fat and for muscle are shown in Fig. 10.1.",
+     "text": "Data for the acoustic impedance Z and the absorption coefficient μ for fat and for muscle are shown in Fig. 10.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2011MJ_41_q10c_fig10-1",
+     "caption": "Fig. 10.1"
+    },
+    {
+     "type": "text",
+     "html": "The thickness <i>x</i> of the layer of fat on an animal, as illustrated in Fig. 10.2, is to be investigated using ultrasound.",
+     "text": "The thickness x of the layer of fat on an animal, as illustrated in Fig. 10.2, is to be investigated using ultrasound."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2011MJ_41_q10c_fig10-2",
+     "caption": "Fig. 10.2"
+    },
+    {
+     "type": "text",
+     "html": "The intensity of the parallel ultrasound beam entering the surface S of the layer of fat is <i>I</i>. The beam is reflected from the boundary between fat and muscle. The intensity of the reflected ultrasound detected at the surface S of the fat is 0.012 <i>I</i>. Calculate",
+     "text": "The intensity of the parallel ultrasound beam entering the surface S of the layer of fat is I. The beam is reflected from the boundary between fat and muscle. The intensity of the reflected ultrasound detected at the surface S of the fat is 0.012 I. Calculate"
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2011,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 1,
+ "paper_code": "9702/41",
+ "paper_type": "a_level_structured",
+ "total_marks": 9,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

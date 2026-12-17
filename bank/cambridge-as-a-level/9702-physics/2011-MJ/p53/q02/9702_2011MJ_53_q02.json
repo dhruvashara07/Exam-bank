@@ -1,0 +1,794 @@
+{
+ "id": "9702_2011MJ_53_q02",
+ "number": 2,
+ "segments": [
+  {
+   "page": 5,
+   "bbox": [
+    30.0,
+    61.3,
+    570.0,
+    381.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 42.6,
+    "height_pt": 320.2
+   }
+  },
+  {
+   "page": 6,
+   "bbox": [
+    30.0,
+    61.0,
+    570.0,
+    130.5
+   ],
+   "continued": true,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 11.3,
+    "height_pt": 69.5
+   }
+  }
+ ],
+ "text": "2\nA student is investigating a non-inverting operational amplifier (op-amp) circuit.\nThe circuit is set up as shown in Fig. 2.1.\n+18V\n+\n–\nE\nF\n–18V\nV\nR\nThe op-amp is connected to a +18 V and –18 V power supply.\nE is the e.m.f. of the cell, which has a value of 1.6 ± 0.1 V.\nAn experiment is carried out to investigate how the reading V on the voltmeter varies with\nresistance R.\nIt is suggested that V and R are related by the equation\nV = F\nRE + E\nwhere F is the resistance of the fixed resistor in the circuit.",
+ "marks": 15,
+ "figures": [
+  {
+   "caption": "Fig. 2.1",
+   "page": 5,
+   "bbox": [
+    168.5,
+    113.0,
+    401.0,
+    290.5
+   ],
+   "id": "9702_2011MJ_53_q02_fig2-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 2.2",
+   "page": 6,
+   "bbox": [
+    59.5,
+    288.0,
+    508.5,
+    489.0
+   ],
+   "id": "9702_2011MJ_53_q02b_fig2-2",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "id": "9702_2011MJ_53_q02ciii_grid1",
+   "caption": null,
+   "page": 7,
+   "bbox": [
+    62.0,
+    64.2,
+    506.3,
+    742.6
+   ],
+   "alt": "",
+   "kind": "graph_grid",
+   "part": "(c)(iii)"
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      137.3,
+      570.0,
+      255.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "gradient = ……[1]",
+      "working_gap_pt": 73.7,
+      "height_pt": 118.2
+     }
+    }
+   ],
+   "text": "A graph is plotted of V\nE on the y-axis against 1\nR on the x-axis. Express the gradient in\nterms of F.\ngradient = ..................................................[1]",
+   "marks": 1,
+   "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "F\nA1",
+     "codes": [],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        109.6,
+        559.0,
+        122.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A graph is plotted of \\(\\frac{V}{E}\\) on the <i>y</i>-axis against 1 on the <i>x</i>-axis. Express the gradient in",
+     "text": "A graph is plotted of V/E on the y-axis against 1 on the x-axis. Express the gradient in"
+    },
+    {
+     "type": "text",
+     "html": "<i>R</i>",
+     "text": "R"
+    },
+    {
+     "type": "text",
+     "html": "terms of <i>F</i>.",
+     "text": "terms of F."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "gradient ="
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 6,
+     "bbox": [
+      30.0,
+      262.2,
+      570.0,
+      542.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 21.2,
+      "height_pt": 280.3
+     }
+    }
+   ],
+   "text": "Values of R and V are given in Fig. 2.2.\nR / Ω\nV / V\n1\nV\nR / 10–3Ω–1\nE\n150\n14.4 ± 0.1\n220\n10.4 ± 0.1\n330\n7.4 ± 0.1\n470\n5.6 ± 0.1\n680\n4.4 ± 0.1\n860\n3.8 ± 0.1\nCalculate and record values of 1\nR / 10–3Ω–1 and V\nE in Fig. 2.2. Include the absolute\nuncertainties in V\nE.\n[3]",
+   "marks": 3,
+   "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "T1 for 1/R.\nT1\n6.7 or 6.67\n9.0 or 9.00\nT2\n4.5 or 4.55\n6.5 or 6.50\nT2 for V/E.\n3.0 or 3.03\n4.6 or 4.63\nMust be 2sf or 3sf; a mixture is allowed\n2.1 or 2.13\n3.5 or 3.50\n1.5 or 1.47\n2.8 or 2.75\n1.2 or 1.16\n2.4 or 2.38\nU1\nFrom ± 0.6 or ± 0.7, to ± 0.2\nAllow more than one significant figure.",
+     "codes": [],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        122.8,
+        559.0,
+        225.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Values of <i>R</i> and <i>V</i> are given in Fig. 2.2.",
+     "text": "Values of R and V are given in Fig. 2.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2011MJ_53_q02b_fig2-2",
+     "caption": "Fig. 2.2"
+    },
+    {
+     "type": "text",
+     "html": "Calculate and record values of \\(\\frac{1}{R}\\) / 10<sup>–3</sup> Ω<sup>–1</sup> and \\(\\frac{V}{E}\\) in Fig. 2.2. Include the absolute uncertainties in \\(\\frac{V}{E}\\).",
+     "text": "Calculate and record values of 1/R / 10–3 Ω–1 and V/E in Fig. 2.2. Include the absolute uncertainties in V/E."
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        545.1,
+        570.0,
+        572.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 0.9,
+        "height_pt": 27.4
+       }
+      }
+     ],
+     "text": "Plot a graph of V\nE against 1\nR / 10–3Ω–1. Include error bars for V\nE.\n[2]",
+     "marks": 2,
+     "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "G1\nSix points plotted correctly\nCheck second and fifth plots and other\nanomalous plots. Must be less than half a\nsmall square. Ecf allowed from table.\nU2\nAll error bars in V/E plotted correctly\nHalf square or greater loses the mark. Ecf\nallowed from table.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          225.8,
+          559.0,
+          290.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Plot a graph of \\(\\frac{V}{E}\\) against 1 / 10<sup>–3</sup> Ω<sup>–1</sup>. Include error bars for \\(\\frac{V}{E}\\).",
+       "text": "Plot a graph of V/E against 1 / 10–3 Ω–1. Include error bars for V/E."
+      },
+      {
+       "type": "text",
+       "html": "<i>R</i>",
+       "text": "R"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        587.6,
+        570.0,
+        620.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 32.4
+       }
+      }
+     ],
+     "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph.\nBoth lines should be clearly labelled.\n[2]",
+     "marks": 2,
+     "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "G2\nLine of best fit\nIf points are plotted correctly then lower end\nof line should pass between (0, 0.9) and\n(0, 1.1) and upper end of line should pass\nbetween (7, 9.3) and (7, 9.5). Allow ecf\nfrom points plotted incorrectly – examiner\njudgement.\nG3\nWorst acceptable straight line.\nLine should be clearly labelled or dashed.\nSteepest or shallowest possible line\nShould pass from top of top error bar to\nthat passes through all the error bars.\nbottom of bottom error bar or bottom of top\nerror bar to top of bottom error bar. Mark\nscored only if error bars are plotted.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          290.1,
+          559.0,
+          430.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled.",
+       "text": "Draw the straight line of best fit and a worst acceptable straight line on your graph. Both lines should be clearly labelled."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        30.0,
+        626.6,
+        570.0,
+        757.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "gradient = ……[2]",
+        "working_gap_pt": 87.9,
+        "height_pt": 130.4
+       }
+      },
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        62.0,
+        570.0,
+        743.5
+       ],
+       "continued": true,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 46.5,
+        "height_pt": 681.5
+       }
+      }
+     ],
+     "text": "Determine the gradient of the line of best fit. Include the uncertainty in your\nanswer.\ngradient = ..................................................[2]\n11\n10\nV\nE\n9\n8\n7\n6\n5\n4\n3\n2\n1\n0\n0\n1\n2\n3\n4\n5\n6\n7\n1\nR/10–3Ω–1",
+     "marks": 2,
+     "path": "2(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iii)",
+       "text": "C1\nGradient of best fit line\nThe triangle used should be at least half the\nlength of the drawn line. Check the read\noffs. Work to half a small square. Do not\npenalise POT.\nU3\nUncertainty in gradient\nMethod of determining absolute uncertainty.\nDifference in worst gradient and gradient.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          430.2,
+          559.0,
+          507.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the gradient of the line of best fit. Include the uncertainty in your answer.",
+       "text": "Determine the gradient of the line of best fit. Include the uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "gradient ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      },
+      {
+       "type": "figure",
+       "id": "9702_2011MJ_53_q02ciii_grid1",
+       "caption": null
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 46.5
+      }
+     ]
+    }
+   ],
+   "path": "2(c)",
+   "mark_scheme": [
+    {
+     "label": "2(c)",
+     "text": "Uncertainty = gradient of line of best fit – gradient of worst acceptable line\nUncertainty = ½ (steepest worst line gradient – shallowest worst line gradient)",
+     "codes": [],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        97.1,
+        559.0,
+        143.2
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      234.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "F = ……[2]",
+      "working_gap_pt": 130.4,
+      "height_pt": 173.2
+     }
+    }
+   ],
+   "text": "Using your answer in (c)(iii), determine the value of F. Include the absolute uncertainty\nin your value and an appropriate unit.\nF = ............................................................[2]",
+   "marks": 2,
+   "path": "2(d)",
+   "mark_scheme": [
+    {
+     "label": "2(d)",
+     "text": "C2\n(Gradient value) Ω\nGradient must be used correctly. Expect\nabout 1200 Ω\nAllow ecf from (c)(iii) but penalise POT.\nDo not penalise sf or rounding errors.\nU4\nDetermines uncertainty in F\nAllow ecf from POT.",
+     "codes": [],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        507.1,
+        559.0,
+        572.2
+       ]
+      }
+     ]
+    },
+    {
+     "label": "2(d)",
+     "text": "",
+     "codes": [],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        147.7,
+        559.0,
+        181.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Using your answer in <b>(c)(iii)</b>, determine the value of <i>F</i>. Include the absolute uncertainty in your value and an appropriate unit.",
+     "text": "Using your answer in (c)(iii), determine the value of F. Include the absolute uncertainty in your value and an appropriate unit."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "F ="
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "e",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      240.9,
+      570.0,
+      260.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 19.6
+     }
+    }
+   ],
+   "text": "For one measurement, R has a value of 120 Ω ± 5%.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        267.7,
+        570.0,
+        450.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "E = ……[2]",
+        "working_gap_pt": 113.9,
+        "height_pt": 182.8
+       }
+      }
+     ],
+     "text": "Determine the value of V\nE using the relationship given and your answer in (d).\nInclude the absolute uncertainty in your answer.\nV\nE = ...........................................................[2]",
+     "marks": 2,
+     "path": "2(e)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(e)(i)",
+       "text": "C3\nDetermines V/E correctly.\nAnswer should be approximately 11; F from\n(d) must be used.\nF\n+1\nR\nU5\nDetermines absolute uncertainty\nShould be approximately 15% of R /R\n(about 1.5). Several possible methods.",
+       "codes": [
+        "1"
+       ],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          572.2,
+          559.0,
+          652.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the value of \\(\\frac{V}{E}\\) using the relationship given and your answer in <b>(d)</b>.",
+       "text": "Determine the value of V/E using the relationship given and your answer in (d)."
+      },
+      {
+       "type": "text",
+       "html": "Include the absolute uncertainty in your answer.",
+       "text": "Include the absolute uncertainty in your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "V/E ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        466.0,
+        570.0,
+        583.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "voltmeter reading = …… V [1]",
+        "working_gap_pt": 87.9,
+        "height_pt": 117.5
+       }
+      }
+     ],
+     "text": "Determine the expected voltmeter reading.\nvoltmeter reading = ............................... V [1]",
+     "marks": 1,
+     "path": "2(e)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(e)(ii)",
+       "text": "C4\nIn the range 17.2 to 18.0 given to 2 or\nAllow 17 or 18 to 2sf.\n3sf\nMust be (e)(i) × 1.6",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          652.8,
+          559.0,
+          712.0
+         ]
+        },
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          56.9,
+          559.0,
+          92.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Determine the expected voltmeter reading.",
+       "text": "Determine the expected voltmeter reading."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "voltmeter reading =",
+       "unit": "V"
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "2(e)",
+   "mark_scheme": [
+    {
+     "label": "2(e)",
+     "text": "\n∆m  F\n×\n[Allow V/E instead of F/R]\nm\nR\n\n\n\n∆F  F\n×\n[Allow V/E instead of F/R]\nF\nR\n\n\n 6\n∆m  F\n+\n×\n[Allow V/E instead of F/R]\n120\nm\nR\n\n\n 6\n∆F  F\n+\n×\n[Allow V/E instead of F/R]\n120\nF\nR\n\n",
+     "codes": [],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        185.7,
+        559.0,
+        371.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "For one measurement, <i>R</i> has a value of 120 Ω ± 5%.",
+     "text": "For one measurement, R has a value of 120 Ω ± 5%."
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "mark_scheme": [
+  {
+   "label": "2",
+   "text": "Expected Answer\nAdditional Guidance",
+   "codes": [],
+   "segments": [
+    {
+     "page": 3,
+     "bbox": [
+      36.0,
+      71.9,
+      559.0,
+      109.6
+     ]
+    }
+   ]
+  }
+ ],
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2011,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 5,
+ "variant": 3,
+ "paper_code": "9702/53",
+ "paper_type": "planning_analysis_evaluation",
+ "total_marks": 15,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A student is investigating a non-inverting operational amplifier (op-amp) circuit.",
+   "text": "A student is investigating a non-inverting operational amplifier (op-amp) circuit."
+  },
+  {
+   "type": "text",
+   "html": "The circuit is set up as shown in Fig. 2.1.",
+   "text": "The circuit is set up as shown in Fig. 2.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2011MJ_53_q02_fig2-1",
+   "caption": "Fig. 2.1"
+  },
+  {
+   "type": "text",
+   "html": "The op-amp is connected to a +18 V and –18 V power supply.",
+   "text": "The op-amp is connected to a +18 V and –18 V power supply."
+  },
+  {
+   "type": "text",
+   "html": "<i>E</i> is the e.m.f. of the cell, which has a value of 1.6 ± 0.1 V.",
+   "text": "E is the e.m.f. of the cell, which has a value of 1.6 ± 0.1 V."
+  },
+  {
+   "type": "text",
+   "html": "An experiment is carried out to investigate how the reading <i>V</i> on the voltmeter varies with resistance <i>R</i>.",
+   "text": "An experiment is carried out to investigate how the reading V on the voltmeter varies with resistance R."
+  },
+  {
+   "type": "text",
+   "html": "It is suggested that <i>V</i> and <i>R</i> are related by the equation",
+   "text": "It is suggested that V and R are related by the equation"
+  },
+  {
+   "type": "text",
+   "html": "<i>V</i> = \\(\\frac{F}{R}\\) <i>E</i> + <i>E</i>",
+   "text": "V = F/R E + E"
+  },
+  {
+   "type": "text",
+   "html": "where <i>F</i> is the resistance of the fixed resistor in the circuit.",
+   "text": "where F is the resistance of the fixed resistor in the circuit."
+  }
+ ]
+}

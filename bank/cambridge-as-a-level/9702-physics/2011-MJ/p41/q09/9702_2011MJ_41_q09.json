@@ -1,0 +1,327 @@
+{
+ "id": "9702_2011MJ_41_q09",
+ "number": 9,
+ "segments": [],
+ "text": "",
+ "marks": 8,
+ "figures": [
+  {
+   "caption": "Fig. 9.1",
+   "page": 18,
+   "bbox": [
+    93.0,
+    269.0,
+    495.5,
+    563.0
+   ],
+   "id": "9702_2011MJ_41_q09b_fig9-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 9.2",
+   "page": 19,
+   "bbox": [
+    157.5,
+    87.0,
+    438.0,
+    312.5
+   ],
+   "id": "9702_2011MJ_41_q09b_fig9-2",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 18,
+     "bbox": [
+      30.0,
+      126.3,
+      570.0,
+      236.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 110.2
+     }
+    }
+   ],
+   "text": "9\n(a) An operational amplifier (op-amp) may be used as a comparator.\nState the function of a comparator.\n..........................................................................................................................................\n..........................................................................................................................................\n......................................................................................................................................[2]",
+   "marks": 2,
+   "path": "9(a)",
+   "mark_scheme": [
+    {
+     "label": "9(a)",
+     "text": "",
+     "codes": [
+      "M1",
+      "A1",
+      "[2]"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        36.0,
+        94.8,
+        559.0,
+        128.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> An operational amplifier (op-amp) may be used as a comparator.",
+     "text": "An operational amplifier (op-amp) may be used as a comparator."
+    },
+    {
+     "type": "text",
+     "html": "State the function of a comparator.",
+     "text": "State the function of a comparator."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 18,
+     "bbox": [
+      30.0,
+      243.3,
+      570.0,
+      565.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 46.5,
+      "height_pt": 321.7
+     }
+    },
+    {
+     "page": 19,
+     "bbox": [
+      30.0,
+      61.0,
+      570.0,
+      340.5
+     ],
+     "continued": true,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 62.6,
+      "height_pt": 279.5
+     }
+    }
+   ],
+   "text": "The variation with temperature θ of the resistance R of a thermistor is shown in Fig. 9.1.\n4.0\n3.0\nR/kΩ\n2.0\n1.0\n0\n0\n5\n10\n15\n20\n25\n30\nθ/°C\nThe thermistor is connected into the circuit of Fig. 9.2.\n+5V\n2.0kΩ\nX\n+9V\n–\n+\n–9V\nVOUT\n2.0kΩ\nThe op-amp may be considered to be ideal.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 19,
+       "bbox": [
+        30.0,
+        347.2,
+        570.0,
+        547.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "resistance =  …… Ω [2]",
+        "working_gap_pt": 141.3,
+        "height_pt": 200.3
+       }
+      }
+     ],
+     "text": "The temperature of the thermistor is 10 °C.\nDetermine the resistance of the variable resistor X such that the output potential\nVOUT is zero.\nresistance =  ............................................ Ω [2]",
+     "marks": 2,
+     "path": "9(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "9(b)(i)",
+       "text": "resistance of X = 2.5 kΩ",
+       "codes": [
+        "C1",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          141.6,
+          559.0,
+          175.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The temperature of the thermistor is 10 °C. Determine the resistance of the variable resistor X such that the output potential <i>V</i><sub>OUT</sub> is zero.",
+       "text": "The temperature of the thermistor is 10 °C. Determine the resistance of the variable resistor X such that the output potential VOUT is zero."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "resistance =",
+       "unit": "Ω"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 19,
+       "bbox": [
+        30.0,
+        554.0,
+        570.0,
+        729.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 5,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 175.5
+       }
+      }
+     ],
+     "text": "The resistance of the resistor X is now held constant at the value calculated in (i).\nDescribe the change in the output potential VOUT as the temperature of the\nthermistor is changed from 5 °C to 20 °C.\n..................................................................................................................................\n..................................................................................................................................\n..................................................................................................................................\n..................................................................................................................................\n..............................................................................................................................[4]",
+     "marks": 4,
+     "path": "9(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "9(b)(ii)",
+       "text": "–\n+\nso V\nis –9 V\nOUT\n–\n+\nat 20 ˚C / at > 10 ˚C, V < V and V\nis +9 V\nOUT\nV\nswitches between negative and positive at 10 ˚C\nOUT\n(allow similar scheme if 20 ˚C treated first)",
+       "codes": [
+        "M1",
+        "A1",
+        "B1",
+        "B1",
+        "[4]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          178.1,
+          559.0,
+          249.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The resistance of the resistor X is now held constant at the value calculated in <b>(i)</b>. Describe the change in the output potential <i>V</i><sub>OUT</sub> as the temperature of the thermistor is changed from 5 °C to 20 °C.",
+       "text": "The resistance of the resistor X is now held constant at the value calculated in (i). Describe the change in the output potential VOUT as the temperature of the thermistor is changed from 5 °C to 20 °C."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 5
+      },
+      {
+       "type": "marks",
+       "value": 4
+      }
+     ]
+    }
+   ],
+   "path": "9(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The variation with temperature <i>θ</i> of the resistance <i>R</i> of a thermistor is shown in Fig. 9.1.",
+     "text": "The variation with temperature θ of the resistance R of a thermistor is shown in Fig. 9.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2011MJ_41_q09b_fig9-1",
+     "caption": "Fig. 9.1"
+    },
+    {
+     "type": "text",
+     "html": "The thermistor is connected into the circuit of Fig. 9.2.",
+     "text": "The thermistor is connected into the circuit of Fig. 9.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2011MJ_41_q09b_fig9-2",
+     "caption": "Fig. 9.2"
+    },
+    {
+     "type": "text",
+     "html": "The op-amp may be considered to be ideal.",
+     "text": "The op-amp may be considered to be ideal."
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2011,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 1,
+ "paper_code": "9702/41",
+ "paper_type": "a_level_structured",
+ "total_marks": 8,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}
