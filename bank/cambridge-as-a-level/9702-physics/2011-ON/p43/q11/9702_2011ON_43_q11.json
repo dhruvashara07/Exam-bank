@@ -1,0 +1,463 @@
+{
+ "id": "9702_2011ON_43_q11",
+ "number": 11,
+ "segments": [],
+ "text": "",
+ "marks": 9,
+ "figures": [
+  {
+   "caption": "Fig. 11.1",
+   "page": 20,
+   "bbox": [
+    171.5,
+    248.0,
+    397.0,
+    446.5
+   ],
+   "id": "9702_2011ON_43_q11b_fig11-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 20,
+     "bbox": [
+      30.0,
+      61.3,
+      570.0,
+      197.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 136.2
+     }
+    }
+   ],
+   "text": "Distinguish between sharpness and contrast in X-ray imaging.\nsharpness:  .......................................................................................................................\n..........................................................................................................................................\ncontrast:  ...........................................................................................................................\n..........................................................................................................................................\n[2]",
+   "marks": 2,
+   "path": "11(a)",
+   "mark_scheme": [
+    {
+     "label": "11(a)",
+     "text": "ease with which edges of structures can be seen\ndifference in degree of blackening between structures",
+     "codes": [
+      "B1",
+      "B1",
+      "[2]"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        36.0,
+        401.1,
+        559.0,
+        435.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Distinguish between <i>sharpness</i> and <i>contrast</i> in X-ray imaging.",
+     "text": "Distinguish between sharpness and contrast in X-ray imaging."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "sharpness:"
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "contrast:"
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 20,
+     "bbox": [
+      30.0,
+      204.3,
+      570.0,
+      593.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 40.3,
+      "height_pt": 388.7
+     }
+    }
+   ],
+   "text": "A student investigates the absorption of X-ray radiation in a model arm. A cross-section\nof the model arm is shown in Fig. 11.1.\n4.0cm\nmuscle\nbone\nB\nB\nM\nM\n8.0cm\nParallel X-ray beams are directed along the line MM and along the line BB.\nThe linear absorption coefficients of the muscle and of the bone are 0.20 cm–1 and\n12 cm–1 respectively.\nCalculate the ratio\nintensity of emergent X-ray beam from model\nintensity of incident X-ray beam on model\nfor a parallel X-ray beam directed along the line",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 20,
+       "bbox": [
+        30.0,
+        599.6,
+        570.0,
+        773.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "ratio =  …… [2]",
+        "working_gap_pt": 144.6,
+        "height_pt": 173.9
+       }
+      }
+     ],
+     "text": "MM,\nratio =  ................................................. [2]",
+     "marks": 2,
+     "path": "11(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "11(b)(i)",
+       "text": "–µx\n0\nI/I\n= exp(–0.20 × 8)\n0\n= 0.20",
+       "codes": [
+        "C1",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          36.0,
+          452.5,
+          559.0,
+          499.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "MM,",
+       "text": "MM,"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "ratio ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 21,
+       "bbox": [
+        30.0,
+        61.3,
+        570.0,
+        235.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "ratio =  ……  [3]",
+        "working_gap_pt": 144.6,
+        "height_pt": 174.2
+       }
+      }
+     ],
+     "text": "BB.\nratio =  ................................................  [3]",
+     "marks": 3,
+     "path": "11(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "11(b)(ii)",
+       "text": "0\n1\n1\n2\n2\nI/I = exp(–0.20 × 4) × exp(–12 × 4)\n0\n–22\nI/I = 6.4 × 10\nor I/I\n≈ 0\n0\n0",
+       "codes": [
+        "C1",
+        "C1",
+        "A1",
+        "[3]"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          36.0,
+          504.6,
+          559.0,
+          553.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "BB.",
+       "text": "BB."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "ratio ="
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "11(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A student investigates the absorption of X-ray radiation in a model arm. A cross-section of the model arm is shown in Fig. 11.1.",
+     "text": "A student investigates the absorption of X-ray radiation in a model arm. A cross-section of the model arm is shown in Fig. 11.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2011ON_43_q11b_fig11-1",
+     "caption": "Fig. 11.1"
+    },
+    {
+     "type": "text",
+     "html": "Parallel X-ray beams are directed along the line MM and along the line BB. The linear absorption coefficients of the muscle and of the bone are 0.20 cm<sup>–1</sup> and cm<sup>–1</sup> respectively.",
+     "text": "Parallel X-ray beams are directed along the line MM and along the line BB. The linear absorption coefficients of the muscle and of the bone are 0.20 cm–1 and cm–1 respectively."
+    },
+    {
+     "type": "text",
+     "html": "Calculate the ratio",
+     "text": "Calculate the ratio"
+    },
+    {
+     "type": "text",
+     "html": "\\(\\frac{\\text{intensity of emergent X-ray beam from model}}{\\text{intensity of incident X-ray beam on model}}\\)",
+     "text": "(intensity of emergent X-ray beam from model)/(intensity of incident X-ray beam on model)"
+    },
+    {
+     "type": "text",
+     "html": "for a parallel X-ray beam directed along the line",
+     "text": "for a parallel X-ray beam directed along the line"
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 21,
+     "bbox": [
+      30.0,
+      242.0,
+      570.0,
+      261.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 19.5
+     }
+    }
+   ],
+   "text": "State whether your answers in (b) would indicate that the X-ray image",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 21,
+       "bbox": [
+        30.0,
+        268.0,
+        570.0,
+        313.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 45.5
+       }
+      }
+     ],
+     "text": "is sharp,\n............................................................................................................................. [1]",
+     "marks": 1,
+     "path": "11(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "11(c)(i)",
+       "text": "",
+       "codes": [
+        "B1",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          36.0,
+          569.5,
+          559.0,
+          590.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "is sharp,",
+       "text": "is sharp,"
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 21,
+       "bbox": [
+        30.0,
+        320.0,
+        570.0,
+        365.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 45.5
+       }
+      }
+     ],
+     "text": "has good contrast.\n............................................................................................................................. [1]",
+     "marks": 1,
+     "path": "11(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "11(c)(ii)",
+       "text": "",
+       "codes": [
+        "B1",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          36.0,
+          594.8,
+          559.0,
+          616.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "has good contrast.",
+       "text": "has good contrast."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "11(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "State whether your answers in <b>(b)</b> would indicate that the X-ray image",
+     "text": "State whether your answers in (b) would indicate that the X-ray image"
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2011,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 3,
+ "paper_code": "9702/43",
+ "paper_type": "a_level_structured",
+ "total_marks": 9,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

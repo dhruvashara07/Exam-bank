@@ -1,0 +1,365 @@
+{
+ "id": "9702_2011ON_22_q05",
+ "number": 5,
+ "segments": [
+  {
+   "page": 9,
+   "bbox": [
+    30.0,
+    61.3,
+    570.0,
+    370.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 22.6,
+    "height_pt": 309.2
+   }
+  }
+ ],
+ "text": "5\nA potentiometer circuit that is used as a means of comparing potential differences is shown\nin Fig. 5.1.\nE1\nr1\nR1\nH\nG\nI1\nmetal wire\nB\nJ\nF\nI2\nI3\nA\nC\nD\nr2\nE2\nA cell of e.m.f. E1 and internal resistance r1 is connected in series with a resistor of resistance\nR1 and a uniform metal wire of total resistance R2.\nA second cell of e.m.f. E2 and internal resistance r2 is connected in series with a sensitive\nammeter and is then connected across the wire at BJ. The connection at J is halfway along\nthe wire. The current directions are shown on Fig. 5.1.",
+ "marks": 6,
+ "figures": [
+  {
+   "caption": "Fig. 5.1",
+   "page": 9,
+   "bbox": [
+    157.0,
+    98.5,
+    411.0,
+    290.5
+   ],
+   "id": "9702_2011ON_22_q05_fig5-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 9,
+     "bbox": [
+      30.0,
+      376.9,
+      570.0,
+      396.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 19.6
+     }
+    }
+   ],
+   "text": "Use Kirchhoff’s laws to obtain the relation",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        30.0,
+        402.9,
+        570.0,
+        448.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 12.5,
+        "height_pt": 45.6
+       }
+      }
+     ],
+     "text": "between the currents I1, I2 and I3,\n..............................................................................................................................[1]",
+     "marks": 1,
+     "path": "5(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "5(a)(i)",
+       "text": "1\n3\n2",
+       "codes": [
+        "A1",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          578.6,
+          559.0,
+          599.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "between the currents <i>I</i><sub>1</sub>, <i>I</i><sub>2</sub> and <i>I</i><sub>3</sub>,",
+       "text": "between the currents I1, I2 and I3,"
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        30.0,
+        454.9,
+        570.0,
+        500.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 12.5,
+        "height_pt": 45.6
+       }
+      }
+     ],
+     "text": "between E1, R1, R2, r1, I1 and I2 in loop HBJFGH,\n..............................................................................................................................[1]",
+     "marks": 1,
+     "path": "5(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "5(a)(ii)",
+       "text": "1\n2 2\n1 2\n1 1\n1 1\n2\n2",
+       "codes": [
+        "A1",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          604.6,
+          559.0,
+          638.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "between <i>E</i><sub>1</sub>, <i>R</i><sub>1</sub>, <i>R</i><sub>2</sub>, <i>r</i><sub>1</sub>, <i>I</i><sub>1</sub> and <i>I</i><sub>2</sub> in loop HBJFGH,",
+       "text": "between E1, R1, R2, r1, I1 and I2 in loop HBJFGH,"
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        30.0,
+        506.9,
+        570.0,
+        552.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 1,
+        "answer_line": null,
+        "working_gap_pt": 12.5,
+        "height_pt": 45.6
+       }
+      }
+     ],
+     "text": "between E1, E2, r1, r2, R1, R2, I1 and I3 in the loop HBCDJFGH.\n..............................................................................................................................[2]",
+     "marks": 2,
+     "path": "5(a)(iii)",
+     "mark_scheme": [
+      {
+       "label": "5(a)(iii)",
+       "text": "1\n2\n= –І r + І (R + r + R / 2)\n3 2\n1\n1\n1\n2",
+       "codes": [
+        "B1",
+        "B1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          642.5,
+          559.0,
+          677.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "between <i>E</i><sub>1</sub>, <i>E</i><sub>2</sub>, <i>r</i><sub>1</sub>, <i>r</i><sub>2</sub>, <i>R</i><sub>1</sub>, <i>R</i><sub>2</sub>, <i>I</i><sub>1</sub> and <i>I</i><sub>3</sub> in the loop HBCDJFGH.",
+       "text": "between E1, E2, r1, r2, R1, R2, I1 and I3 in the loop HBCDJFGH."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 1
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "5(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Use Kirchhoff’s laws to obtain the relation",
+     "text": "Use Kirchhoff’s laws to obtain the relation"
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 9,
+     "bbox": [
+      30.0,
+      558.9,
+      570.0,
+      695.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 136.6
+     }
+    }
+   ],
+   "text": "The connection at J is moved along the wire. Explain why the reading on the ammeter\nchanges.\n..........................................................................................................................................\n..........................................................................................................................................\n..........................................................................................................................................\n......................................................................................................................................[2]",
+   "marks": 2,
+   "path": "5(b)",
+   "mark_scheme": [
+    {
+     "label": "5(b)",
+     "text": "2",
+     "codes": [
+      "B1",
+      "B1",
+      "[2]"
+     ],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        693.9,
+        559.0,
+        727.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The connection at J is moved along the wire. Explain why the reading on the ammeter changes.",
+     "text": "The connection at J is moved along the wire. Explain why the reading on the ammeter changes."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 4
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2011,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 2,
+ "variant": 2,
+ "paper_code": "9702/22",
+ "paper_type": "as_structured",
+ "total_marks": 6,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A potentiometer circuit that is used as a means of comparing potential differences is shown in Fig. 5.1.",
+   "text": "A potentiometer circuit that is used as a means of comparing potential differences is shown in Fig. 5.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2011ON_22_q05_fig5-1",
+   "caption": "Fig. 5.1"
+  },
+  {
+   "type": "text",
+   "html": "A cell of e.m.f. <i>E</i><sub>1</sub> and internal resistance <i>r</i><sub>1</sub> is connected in series with a resistor of resistance <i>R</i><sub>1</sub> and a uniform metal wire of total resistance <i>R</i><sub>2</sub>. A second cell of e.m.f. <i>E</i><sub>2</sub> and internal resistance <i>r</i><sub>2</sub> is connected in series with a sensitive ammeter and is then connected across the wire at BJ. The connection at J is halfway along the wire. The current directions are shown on Fig. 5.1.",
+   "text": "A cell of e.m.f. E1 and internal resistance r1 is connected in series with a resistor of resistance R1 and a uniform metal wire of total resistance R2. A second cell of e.m.f. E2 and internal resistance r2 is connected in series with a sensitive ammeter and is then connected across the wire at BJ. The connection at J is halfway along the wire. The current directions are shown on Fig. 5.1."
+  }
+ ]
+}

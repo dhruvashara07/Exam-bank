@@ -1,0 +1,434 @@
+{
+ "id": "9702_2011ON_41_q11",
+ "number": 11,
+ "segments": [
+  {
+   "page": 23,
+   "bbox": [
+    30.0,
+    61.3,
+    570.0,
+    525.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 43.7,
+    "height_pt": 463.7
+   }
+  }
+ ],
+ "text": "A simplified block diagram of a mobile phone handset is shown in Fig. 11.1.\naerial\nA\nB\namplifier\nr.f.\namplifier\nmodulator\noscillator\ndemodulator\nparallel-to-\nserial-to-\nserial\nparallel\nC\nDAC\na.f.\nD\namplifier\nmicrophone\nloudspeaker",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 11.1",
+   "page": 23,
+   "bbox": [
+    108.5,
+    86.5,
+    487.5,
+    523.0
+   ],
+   "id": "9702_2011ON_41_q11_fig11-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 23,
+     "bbox": [
+      30.0,
+      544.8,
+      570.0,
+      564.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 19.2
+     }
+    }
+   ],
+   "text": "Name and state the function of",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 23,
+       "bbox": [
+        30.0,
+        570.8,
+        570.0,
+        668.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 97.2
+       }
+      }
+     ],
+     "text": "block A,\n..................................................................................................................................\n..................................................................................................................................\n..............................................................................................................................[2]",
+     "marks": 2,
+     "path": "11(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "11(a)(i)",
+       "text": "so that one aerial can be used for transmission and reception",
+       "codes": [
+        "M1",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          36.0,
+          71.9,
+          559.0,
+          105.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "block A,",
+       "text": "block A,"
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 23,
+       "bbox": [
+        30.0,
+        674.8,
+        570.0,
+        772.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 97.2
+       }
+      }
+     ],
+     "text": "block B,\n..................................................................................................................................\n..................................................................................................................................\n..............................................................................................................................[2]",
+     "marks": 2,
+     "path": "11(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "11(a)(ii)",
+       "text": "to select (one) carrier frequency (and reject others)",
+       "codes": [
+        "M1",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          36.0,
+          109.8,
+          559.0,
+          143.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "block B,",
+       "text": "block B,"
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 24,
+       "bbox": [
+        30.0,
+        61.3,
+        570.0,
+        158.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 97.2
+       }
+      }
+     ],
+     "text": "block C,\n..................................................................................................................................\n..................................................................................................................................\n..............................................................................................................................[2]",
+     "marks": 2,
+     "path": "11(a)(iii)",
+     "mark_scheme": [
+      {
+       "label": "11(a)(iii)",
+       "text": "converts microphone output to a digital signal",
+       "codes": [
+        "M1",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          36.0,
+          147.7,
+          559.0,
+          181.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "block C,",
+       "text": "block C,"
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "iv",
+     "segments": [
+      {
+       "page": 24,
+       "bbox": [
+        30.0,
+        165.3,
+        570.0,
+        262.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 97.2
+       }
+      }
+     ],
+     "text": "block D.\n..................................................................................................................................\n..................................................................................................................................\n..............................................................................................................................[2]",
+     "marks": 2,
+     "path": "11(a)(iv)",
+     "mark_scheme": [
+      {
+       "label": "11(a)(iv)",
+       "text": "to increase (power of) signal to drive the loudspeaker",
+       "codes": [
+        "M1",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          36.0,
+          185.7,
+          559.0,
+          219.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "block D.",
+       "text": "block D."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "11(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Name and state the function of",
+     "text": "Name and state the function of"
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 24,
+     "bbox": [
+      30.0,
+      269.3,
+      570.0,
+      418.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 149.2
+     }
+    }
+   ],
+   "text": "Give two reasons why communication between a mobile phone handset and the base\nstation is conducted using UHF.\n1.  ......................................................................................................................................\n..........................................................................................................................................\n2.  ......................................................................................................................................\n..........................................................................................................................................\n[2]",
+   "marks": 2,
+   "path": "11(b)",
+   "mark_scheme": [
+    {
+     "label": "11(b)",
+     "text": "short range so less interference between base stations\nlarger waveband so more carrier frequencies",
+     "codes": [
+      "B2",
+      "[2]"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        36.0,
+        236.3,
+        559.0,
+        295.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Give two reasons why communication between a mobile phone handset and the base station is conducted using UHF.",
+     "text": "Give two reasons why communication between a mobile phone handset and the base station is conducted using UHF."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "1."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "2."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2011,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 1,
+ "paper_code": "9702/41",
+ "paper_type": "a_level_structured",
+ "total_marks": 10,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A simplified block diagram of a mobile phone handset is shown in Fig. 11.1.",
+   "text": "A simplified block diagram of a mobile phone handset is shown in Fig. 11.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2011ON_41_q11_fig11-1",
+   "caption": "Fig. 11.1"
+  }
+ ]
+}

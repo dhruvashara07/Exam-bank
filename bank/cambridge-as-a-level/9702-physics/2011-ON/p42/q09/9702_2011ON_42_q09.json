@@ -1,0 +1,430 @@
+{
+ "id": "9702_2011ON_42_q09",
+ "number": 9,
+ "segments": [],
+ "text": "",
+ "marks": 10,
+ "figures": [
+  {
+   "caption": "Fig. 9.1",
+   "page": 19,
+   "bbox": [
+    72.0,
+    378.5,
+    523.0,
+    567.5
+   ],
+   "id": "9702_2011ON_42_q09b_fig9-1",
+   "part": "(b)",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 9.2",
+   "page": 20,
+   "bbox": [
+    126.5,
+    113.5,
+    469.0,
+    405.0
+   ],
+   "id": "9702_2011ON_42_q09c_fig9-2",
+   "part": "(c)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 19,
+     "bbox": [
+      30.0,
+      126.5,
+      570.0,
+      276.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 149.5
+     }
+    }
+   ],
+   "text": "9\n(a) State two effects of negative feedback on the gain of an amplifier incorporating an\noperational amplifier (op-amp).\n1.  ......................................................................................................................................\n..........................................................................................................................................\n2.  ......................................................................................................................................\n..........................................................................................................................................\n[2]",
+   "marks": 2,
+   "path": "9(a)",
+   "mark_scheme": [
+    {
+     "label": "9(a)",
+     "text": "increased stability\ngreater bandwidth or less distortion",
+     "codes": [
+      "B2",
+      "[2]"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        36.0,
+        97.1,
+        559.0,
+        155.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> State two effects of negative feedback on the gain of an amplifier incorporating an",
+     "text": "State two effects of negative feedback on the gain of an amplifier incorporating an"
+    },
+    {
+     "type": "text",
+     "html": "operational amplifier (op-amp).",
+     "text": "operational amplifier (op-amp)."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "1."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "2."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 19,
+     "bbox": [
+      30.0,
+      282.5,
+      570.0,
+      569.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 72.3,
+      "height_pt": 287.0
+     }
+    }
+   ],
+   "text": "An incomplete circuit diagram of a non-inverting amplifier using an ideal op-amp is\nshown in Fig. 9.1.\n+9V\n–\n+\n12kΩ\n–9V\nR",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 19,
+       "bbox": [
+        30.0,
+        576.3,
+        570.0,
+        595.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 19.2
+       }
+      }
+     ],
+     "text": "Complete the circuit diagram of Fig. 9.1.  Label the input and the output.\n[2]",
+     "marks": 2,
+     "path": "9(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "9(b)(i)",
+       "text": "–\n+\nV\nclear and input to V clear\nOUT",
+       "codes": [
+        "B1",
+        "B1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          173.0,
+          559.0,
+          206.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Complete the circuit diagram of Fig. 9.1. Label the input and the output.",
+       "text": "Complete the circuit diagram of Fig. 9.1. Label the input and the output."
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 19,
+       "bbox": [
+        30.0,
+        602.3,
+        570.0,
+        789.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "resistance =  …… Ω [2]",
+        "working_gap_pt": 141.8,
+        "height_pt": 187.2
+       }
+      }
+     ],
+     "text": "Calculate the resistance of resistor R so that the non-inverting amplifier has a\nvoltage gain of 15.\nresistance =  ............................................. Ω [2]",
+     "marks": 2,
+     "path": "9(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "9(b)(ii)",
+       "text": "F\n15 = 1 + 12000/R\nR = 860 Ω",
+       "codes": [
+        "C1",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          211.0,
+          559.0,
+          257.8
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the resistance of resistor R so that the non-inverting amplifier has a voltage gain of 15.",
+       "text": "Calculate the resistance of resistor R so that the non-inverting amplifier has a voltage gain of 15."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "resistance =",
+       "unit": "Ω"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "9(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "An incomplete circuit diagram of a non-inverting amplifier using an ideal op-amp is shown in Fig. 9.1.",
+     "text": "An incomplete circuit diagram of a non-inverting amplifier using an ideal op-amp is shown in Fig. 9.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2011ON_42_q09b_fig9-1",
+     "caption": "Fig. 9.1"
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 20,
+     "bbox": [
+      30.0,
+      61.9,
+      570.0,
+      420.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 46.7,
+      "height_pt": 358.1
+     }
+    }
+   ],
+   "text": "On Fig. 9.2, draw a graph to show the variation with input potential VIN of the output\npotential VOUT .\nYou should consider input potentials in the range 0 to +1.0 V.\n16\nVOUT/V\n12\n8\n4\n0\n0\n0.2\n0.4\n0.6\n0.8\n1.0\nVIN/V\n[2]",
+   "marks": 2,
+   "path": "9(c)",
+   "mark_scheme": [
+    {
+     "label": "9(c)",
+     "text": "straight line from (0.6,9.0) to (1.0,9.0)",
+     "codes": [
+      "B1",
+      "B1",
+      "[2]"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        36.0,
+        275.0,
+        559.0,
+        308.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "On Fig. 9.2, draw a graph to show the variation with input potential <i>V</i><sub>IN</sub> of the output potential <i>V</i><sub>OUT </sub>. You should consider input potentials in the range 0 to +1.0 V.",
+     "text": "On Fig. 9.2, draw a graph to show the variation with input potential VIN of the output potential VOUT . You should consider input potentials in the range 0 to +1.0 V."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2011ON_42_q09c_fig9-2",
+     "caption": "Fig. 9.2"
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 46.7
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "d",
+   "segments": [
+    {
+     "page": 20,
+     "bbox": [
+      30.0,
+      426.5,
+      570.0,
+      537.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 110.5
+     }
+    }
+   ],
+   "text": "The output of the amplifier circuit of Fig. 9.1 may be connected to a relay.\nState and explain one purpose of a relay.\n..........................................................................................................................................\n..........................................................................................................................................\n......................................................................................................................................[2]",
+   "marks": 2,
+   "path": "9(d)",
+   "mark_scheme": [
+    {
+     "label": "9(d)",
+     "text": "relay can be used to switch a large current/voltage\noutput current of op-amp is a few mA/very small\nrelay can be used as a remote switch\nfor inhospitable region/avoids using long heavy cables",
+     "codes": [
+      "M1",
+      "A1",
+      "[2]",
+      "(M1)",
+      "(A1)"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        36.0,
+        325.6,
+        559.0,
+        384.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The output of the amplifier circuit of Fig. 9.1 may be connected to a relay. State and explain one purpose of a relay.",
+     "text": "The output of the amplifier circuit of Fig. 9.1 may be connected to a relay. State and explain one purpose of a relay."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2011,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 2,
+ "paper_code": "9702/42",
+ "paper_type": "a_level_structured",
+ "total_marks": 10,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

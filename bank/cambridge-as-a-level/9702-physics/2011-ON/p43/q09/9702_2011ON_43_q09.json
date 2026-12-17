@@ -1,0 +1,342 @@
+{
+ "id": "9702_2011ON_43_q09",
+ "number": 9,
+ "segments": [],
+ "text": "",
+ "marks": 7,
+ "figures": [
+  {
+   "caption": "Fig. 9.1",
+   "page": 18,
+   "bbox": [
+    70.5,
+    236.5,
+    498.0,
+    473.0
+   ],
+   "id": "9702_2011ON_43_q09b_fig9-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 18,
+     "bbox": [
+      30.0,
+      126.3,
+      570.0,
+      184.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "resistance =  …… Ω  [1]",
+      "working_gap_pt": 15.8,
+      "height_pt": 58.2
+     }
+    }
+   ],
+   "text": "9\n(a) The resistance of a light-dependent resistor (LDR) is approximately 500 Ω in daylight.\nSuggest an approximate value for the resistance of the LDR in darkness.\nresistance =  ............................................ Ω  [1]",
+   "marks": 1,
+   "path": "9(a)",
+   "mark_scheme": [
+    {
+     "label": "9(a)",
+     "text": "",
+     "codes": [
+      "B1",
+      "[1]"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        36.0,
+        96.7,
+        559.0,
+        117.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "<b>) </b> The resistance of a light-dependent resistor (LDR) is approximately 500 Ω in daylight.",
+     "text": "The resistance of a light-dependent resistor (LDR) is approximately 500 Ω in daylight."
+    },
+    {
+     "type": "text",
+     "html": "Suggest an approximate value for the resistance of the LDR in darkness.",
+     "text": "Suggest an approximate value for the resistance of the LDR in darkness."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "resistance =",
+     "unit": "Ω"
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 18,
+     "bbox": [
+      30.0,
+      191.3,
+      570.0,
+      514.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 86.2,
+      "height_pt": 322.7
+     }
+    }
+   ],
+   "text": "An electronic light-meter is used to warn when light intensity becomes low.\nA light-dependent resistor is connected into the circuit of Fig. 9.1.\n+4.5V\n1.7kΩ\n+9V\n–\nP\n+2.5V\n+\nR\nR\n–9V\nred\ngreen\nThe operational amplifier (op-amp) is ideal.\nThe resistors R are to ensure that the light-emitting diodes (LEDs) do not over-heat.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 18,
+       "bbox": [
+        30.0,
+        520.8,
+        570.0,
+        540.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 19.2
+       }
+      }
+     ],
+     "text": "On Fig. 9.1, mark the polarity of the point P for the red LED to be emitting light.  [1]",
+     "marks": 1,
+     "path": "9(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "9(b)(i)",
+       "text": "",
+       "codes": [
+        "B1",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          36.0,
+          134.7,
+          559.0,
+          155.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "On Fig. 9.1, mark the polarity of the point P for the red LED to be emitting light.",
+       "text": "On Fig. 9.1, mark the polarity of the point P for the red LED to be emitting light."
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 18,
+       "bbox": [
+        30.0,
+        541.8,
+        570.0,
+        678.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 4,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 136.2
+       }
+      }
+     ],
+     "text": "The LDR is in daylight and has a resistance of 500 Ω.\nState and explain which diode, red or green, will be emitting light.\n..................................................................................................................................\n..................................................................................................................................\n..................................................................................................................................\n............................................................................................................................. [3]",
+     "marks": 3,
+     "path": "9(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "9(b)(ii)",
+       "text": "+\n= (500/2200) × 4.5\n≈ 1 V\n–\n+\nV > V so output is negative\ngreen LED on, (red LED off)\n+\n(allow full ecf of incorrect value of V )",
+       "codes": [
+        "B1",
+        "M1",
+        "A1",
+        "[3]"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          36.0,
+          160.0,
+          559.0,
+          232.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The LDR is in daylight and has a resistance of 500 Ω. State and explain which diode, red or green, will be emitting light.",
+       "text": "The LDR is in daylight and has a resistance of 500 Ω. State and explain which diode, red or green, will be emitting light."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 4
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 18,
+       "bbox": [
+        30.0,
+        684.8,
+        570.0,
+        795.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 3,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 110.2
+       }
+      }
+     ],
+     "text": "The intensity of the light decreases and the LDR is in darkness.\nState and explain the effect on the LEDs of this change in intensity.\n..................................................................................................................................\n..................................................................................................................................\n............................................................................................................................. [2]",
+     "marks": 2,
+     "path": "9(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "9(b)(iii)",
+       "text": "+\n+\n–\ngreen LED off, red LED on",
+       "codes": [
+        "M1",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 6,
+         "bbox": [
+          36.0,
+          236.7,
+          559.0,
+          270.6
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "The intensity of the light decreases and the LDR is in darkness. State and explain the effect on the LEDs of this change in intensity.",
+       "text": "The intensity of the light decreases and the LDR is in darkness. State and explain the effect on the LEDs of this change in intensity."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 3
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "9(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "An electronic light-meter is used to warn when light intensity becomes low. A light-dependent resistor is connected into the circuit of Fig. 9.1.",
+     "text": "An electronic light-meter is used to warn when light intensity becomes low. A light-dependent resistor is connected into the circuit of Fig. 9.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2011ON_43_q09b_fig9-1",
+     "caption": "Fig. 9.1"
+    },
+    {
+     "type": "text",
+     "html": "The operational amplifier (op-amp) is ideal. The resistors R are to ensure that the light-emitting diodes (LEDs) do not over-heat.",
+     "text": "The operational amplifier (op-amp) is ideal. The resistors R are to ensure that the light-emitting diodes (LEDs) do not over-heat."
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2011,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 3,
+ "paper_code": "9702/43",
+ "paper_type": "a_level_structured",
+ "total_marks": 7,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}
