@@ -10,7 +10,7 @@ re-wrap, tick table closed); A0 58/58 and A1 91/95 approved (4 MCQ papers held f
 2026-12-14 (chat 4): A3 built (100/100 exact, fixes 510-512, known 513-515); round 69 (4 'wrong': 1 fix 516, brackets kept,
 1 question) -> A3 100/100 approved.
 2026-12-15/16: A4 (112) approved after rounds 70-73. 2026-12-17: A5a (102) approved (round 74); A5b (68) built, fixed
-(605-626), round 75 open. NEXT: round 75, approve A5b, then A6 2007-2009.
+(605-626), round 75 (11 wrong -> 627-633), A5b approved. NEXT: A6 2007-2009.
 
 ## 1. What was uploaded (count from the branch, 2026-12-08)
 - 725 qp, 710 ms, 101 ci + 112 ir (practical instructions: never processed), 52 er, 50 gt, 1 in.

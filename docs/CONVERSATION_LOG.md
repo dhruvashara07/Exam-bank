@@ -1104,3 +1104,12 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   auto-mode guard stopped it) - re-running the rebuild with the corrected code converges instead; restore only named files.
 - Lesson: each print era has its own forms of the same table (head '(4)' vs '4 max' vs '[4]', label forms); list the forms in
   the batch before fixing, and treat the Marks-sum script hits as real until each is explained.
+- (same chat, after round 75) Dhruv: 11 of 22 wrong; 3 decisions asked with options (2011 MJ 35 marks -> follow the question
+  paper; blank range signs -> fill in; bigger ½ -> all years). Fixed as classes 627-633 (+ grid centring on the question side),
+  blast of every 9702 session read as old-vs-new row-hash diff sheets (2010-16: 143, 2017-26: 236 questions besides the 608
+  code-width-only ones), golden 0, freeze 0 (old vs new worktrees). A5b approved (68) + 238 changed approved papers re-approved.
+  A6 GitHub pass 1 dispatched (run 50035365173).
+- Lessons: a picture-level complaint ('different font') can be the SVG textLength stretching a word to the PRINTED width - check
+  w against our font's width; a fix that grows a glyph must respect the cell's room (one size per cell); data slips of
+  Cambridge's own file (missing [1], blank glyphs) are asked once with options and stored as data (alevel_ms_fix.json).
+

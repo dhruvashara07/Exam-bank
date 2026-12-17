@@ -1,0 +1,47 @@
+{
+ "batch": "A6",
+ "subject": "0607",
+ "sessions": [],
+ "created": "2026-12-17T10:49:15+00:00",
+ "phases": {
+  "build": [
+   {
+    "start": "2026-12-17T10:49:15+00:00",
+    "end": null
+   }
+  ],
+  "claude": [],
+  "claude1": [],
+  "claude2": [],
+  "review": [],
+  "fix": []
+ },
+ "github_runs": [
+  {
+   "id": 50035365173,
+   "name": "Question bank",
+   "branch": "main",
+   "conclusion": null,
+   "start": "2026-12-17T10:49:17Z",
+   "end": "2026-12-17T10:49:22Z",
+   "minutes": 0.1
+  }
+ ],
+ "counts": {},
+ "errors": [],
+ "tokens": [],
+ "events": [
+  {
+   "at": "2026-12-17T10:49:15+00:00",
+   "task": "start A6"
+  },
+  {
+   "at": "2026-12-17T10:49:15+00:00",
+   "task": "phase A6 build"
+  },
+  {
+   "at": "2026-12-17T10:49:42+00:00",
+   "task": "gh A6 50035365173"
+  }
+ ]
+}

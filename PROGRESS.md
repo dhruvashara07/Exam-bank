@@ -59,11 +59,13 @@ Read this first in every session. Update it before ending a session.
   improvements: fractions, 'max n', values-table rules) -> re-approve with A5b; other 9702 years: only 2009 ON 42 q9 ('max 2',
   goes with A6). Golden 0, freeze 0 (0607 2024-MJ, 0620 2012-ON, 0625 2019-MJ old vs new identical). Pushed 565d51d3d; pass 2
   run 50019032671 (14 min): GitHub = local byte for byte.
-  Round 75 (22 items: 10 A5b fixes, 6 round-74 rechecks incl. 2016 MJ 23 q3, 2 approved re-shows, 4 calibration; see
-  review/rounds/75.json) on https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8 - WAITING FOR DHRUV.
-  NEXT: read round 75 (db_list feedback_r75), fix what is wrong as classes, approve A5b (68) + re-approve the 20 changed 2012-16
-  questions' papers (2012 MJ 34/41/42, 2012 ON 22/23/34/35/41/51/53, 2013 ON 41/43, 2014 MJ 41, 2015 MJ 22/31, 2016 FM 22,
-  2016 ON 21/23/33), docs; then A6 (2007-2009, incl. re-approving 2009 ON after its rebuild).
+  Round 75 (22 items): 11 ok, 11 wrong -> classes 627-633 (Marks codes kept the printed font's width; '½' 1.3x in ALL years
+  (Dhruv: yes); values tables one line per cell; note under limitations tables 11 pt; empty table tail; 2010 ON grids centred on
+  what they draw; 2011 MJ 35 marks per the question paper and 2011 MJ 31/33/35 range signs filled in - Dhruv's choices, data in
+  pipeline/alevel_ms_fix.json). Blast 2005-2026 read as old-vs-new diff sheets; marks sums exact; golden 0; freeze 0.
+  A5b APPROVED (68) + 238 changed approved papers re-approved (2012-2026, 2005 ON). 2009 ON (4 papers changed) waits for A6.
+  NEXT: A6 (2007-MJ .. 2009-ON, incl. re-approving 2009 ON after its rebuild): GitHub pass 1 run 50035365173 dispatched
+  2026-12-17 10:49 (sessions + reasons=pass1 A6). Next chat: git pull, reasons.py status / classes A6, full cycle.
 
 ## Chemistry 0620 (started 2026-11-25) - plan: docs/CHEM_PLAN.md, entry: docs/START_HERE.md, steps: docs/PLAYBOOK.md
 - 2026-11-25: analysis + CHEM_PLAN.md (Dhruv's decisions D1-D4: Unicode like physics + LaTeX only where needed; MS columns

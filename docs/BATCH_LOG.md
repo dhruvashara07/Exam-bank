@@ -10,7 +10,7 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 | A3 | 2018-FM 2018-MJ 2018-ON 2019-FM 2019-ON 2020-FM 2020-MJ 2020-ON | 100 | 9.6 | 10.9 | 24.5 | 0.0 | 10.1 | 44.2 | 11 | 4 | 1 | n/a |
 | A4 | 2015-MJ 2015-ON 2016-FM 2016-MJ 2016-ON 2017-FM 2017-MJ 2017-ON | 112 | 10.7 | 15.4 | 50.4 | 0.0 | 79.8 | 140.9 | 13 | 20 | 3 | n/a |
 | A5a | 2012-MJ 2012-ON 2013-MJ 2013-ON 2014-MJ 2014-ON | 102 | 13.0 | 25.3 | 0.0 | 0.0 | 15.4 | 28.4 | 20 | 7 | 1 | n/a |
-| A5b | 2010-MJ 2010-ON 2011-MJ 2011-ON | 68 | 74.4 | 25.4 | 18.5 | 0.0 | 0.0 | 92.9 | 22 | 22 | 0 | n/a |
+| A5b | 2010-MJ 2010-ON 2011-MJ 2011-ON | 68 | 74.4 | 25.4 | 18.5 | 0.0 | 3.4 | 96.3 | 22 | 30 | 0 | n/a |
 | C0 | 2005-MJ 2015-MJ 2024-MJ 2026-MJ | 56 | 9.0 | 0.2 | 79.2 | 0.0 | 58.0 | 146.2 | 16 | 26 | 1 | n/a |
 | C1 | 2024-FM 2024-ON 2025-FM 2025-MJ 2025-ON 2026-FM | 70 | 15.5 | 0.2 | 88.1 | 0.0 | 0.4 | 104.0 | 10 | 8 | 2 | n/a |
 | C2a | 2022-ON 2023-FM 2023-MJ 2023-ON | 58 | 14.1 | 0.1 | 52.0 | 0.0 | 0.4 | 66.5 | 10 | 8 | 2 | n/a |
@@ -150,6 +150,14 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 - [new] pattern 624: note under table kept printed indent → cell text left (found by claude)
 - [new] pattern 625: B1 codes right of (a)'s codes dropped as side notes → a code is never a note (found by claude)
 - [new] pattern 626: 'max n' inside a bracketed note dropped → kept as text (found by claude)
+- [new] pattern None:  →  (found by dhruv)
+- [new] pattern None:  →  (found by dhruv)
+- [new] pattern None:  →  (found by dhruv)
+- [new] pattern None:  →  (found by dhruv)
+- [new] pattern None:  →  (found by dhruv)
+- [new] pattern None:  →  (found by dhruv)
+- [new] pattern None:  →  (found by dhruv)
+- [new] pattern None:  →  (found by dhruv)
 
 ### C0
 - [new] pattern 280: ms_align read chem labels at y 14.0 only → top Q-column word (tool) (found by claude)
