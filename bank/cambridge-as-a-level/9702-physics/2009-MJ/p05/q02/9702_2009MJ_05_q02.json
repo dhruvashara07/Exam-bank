@@ -82,10 +82,8 @@
   }
  ],
  "review": {
-  "reasons": [
-   "no mark scheme for 2(a), 2(b), 2(c)(i), 2(c)(ii), 2(c)(iii), 2(c)(iv), 2(d)"
-  ],
-  "status": "flagged"
+  "reasons": [],
+  "status": "auto"
  },
  "parts": [
   {
@@ -112,6 +110,24 @@
    "text": "A graph is plotted with lg Ion the y-axis and lg d on the x-axis. Express the gradient and\ny-intercept in terms of p and q.\ngradient = …………………………………\ny-intercept = …………………………………\n[1]",
    "marks": 1,
    "path": "2(a)",
+   "mark_scheme": [
+    {
+     "label": "2(a)",
+     "text": "gradient = q\ny-intercept = lg p or log p",
+     "codes": [],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        114.6,
+        559.0,
+        148.0
+       ]
+      }
+     ]
+    }
+   ],
    "content": [
     {
      "type": "text",
@@ -163,6 +179,24 @@
    "text": "Values of dand Iare given in Fig. 2.2.\nI / A\nlg (I / A)\nd / 10–5 m\nlg (d / 10–5 m)\n2.6 ± 0.1\n15\n3.5 ± 0.1\n19\n4.4 ± 0.1\n23\n5.4 ± 0.1\n27\n6.4 ± 0.1\n31\nCalculate and record values of lg (d / 10–5 m)and lg (I/ A) in Fig. 2.2. Include in the table\nthe absolute errors in lg (I/ A).\n[3]",
    "marks": 3,
    "path": "2(b)",
+   "mark_scheme": [
+    {
+     "label": "2(b)",
+     "text": "T1 is awarded for correct values lg d\n1.176 or 1.18\n0.415 or 0.41\nT2 is awarded for correct values lg I\n1.279 or 1.28\n0.544 or 0.54\nA mixture of 2dp and 3dp is allowed within\n1.362 or 1.36\n0.643 or 0.64\neach column\n1.431 or 1.43\n0.732 or 0.73\n1.491 or 1.49\n0.806 or 0.81\n± 0.016 or ± 0.017 or ± 0.02\nAllow more than one significant figures.\ndecreasing to ± 0.006 or ± 0.007\nor ± 0.01",
+     "codes": [],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        153.0,
+        559.0,
+        278.6
+       ]
+      }
+     ]
+    }
+   ],
    "content": [
     {
      "type": "text",
@@ -215,6 +249,24 @@
      "text": "Plot a graph of lg (I/ A) against lg (d / 10–5 m). Include error bars for lg (I/ A).\n[2]",
      "marks": 2,
      "path": "2(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(i)",
+       "text": "Five points plotted correctly\nMust be within half a small square. Use\ntransparency. Ecf allowed from table.\nError bars in lg I plotted correctly.\nCheck first and last point. Must be accurate\nwithin half a small square. Ecf allowed from\ntable.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          283.7,
+          559.0,
+          368.2
+         ]
+        }
+       ]
+      }
+     ],
      "content": [
       {
        "type": "text",
@@ -251,6 +303,24 @@
      "text": "Draw the line of best fit and a worst acceptable straight line on your graph. Both\nlines should be clearly labelled.\n[2]",
      "marks": 2,
      "path": "2(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(ii)",
+       "text": "Line of best fit\nIf points are plotted correctly then lower end\nof line should pass between (1.15, 0.370) and\n(1.15, 0.385) and upper end of line should\npass between (1.50, 0.815) and (1.50, 0.825).\nAllow ecf from points plotted incorrectly –\nexaminer judgement.\nWorst acceptable straight line.\nLine should be clearly labelled or dashed.\nSteepest or shallowest possible\nShould pass from top of top error bar to\nline that passes through all the\nbottom of bottom error bar or bottom of top\nerror bars.\nerror bar to top of bottom error bar. Mark\nscored only if error bars are plotted.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          373.3,
+          559.0,
+          533.7
+         ]
+        }
+       ]
+      }
+     ],
      "content": [
       {
        "type": "text",
@@ -304,6 +374,24 @@
      "text": "Determine the gradient of the line of best fit. Include the error in your answer.\ngradient = ………………………………… [2]\n0.85\n0.80\nlg (I/A)\n0.75\n0.70\n0.65\n0.60\n0.55\n0.50\n0.45\n0.40\n0.35\n1.15\n1.20\n1.25\n1.30\n1.35\n1.40\n1.45\n1.50\nlg (d/10-5 m)",
      "marks": 2,
      "path": "2(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iii)",
+       "text": "Gradient of best fit line\nThe triangle used should be greater than half\nthe length of the drawn line. Check the “read\noffs”. Work to half a small square. Do not\npenalise POT.\nError in gradient\nMethod of determining absolute error\nDifference in worst gradient and gradient.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          538.7,
+          559.0,
+          635.9
+         ]
+        }
+       ]
+      }
+     ],
      "content": [
       {
        "type": "text",
@@ -360,6 +448,24 @@
      "text": "Determine the y-intercept of the line of best fit. Include the error in your answer.\ny-intercept = ………………………………… [2]",
      "marks": 2,
      "path": "2(c)(iv)",
+     "mark_scheme": [
+      {
+       "label": "2(c)(iv)",
+       "text": "y-intercept\nMust be negative and the gradient must be\nused. Check substitution into c = y – mx.\nAllow ecf from (c)(iii).\nIf gradient within range given, then y-intercept\nshould be about –1.1\nMethod of determining error in\nDetermines worst y-intercept using worst\ny-intercept\ngradient and finds difference.\nCheck substitution but do not check\ncalculation.\nDo not allow ecf from false origin read-off.",
+       "codes": [],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          640.9,
+          559.0,
+          788.6
+         ]
+        }
+       ]
+      }
+     ],
      "content": [
       {
        "type": "text",
@@ -383,7 +489,41 @@
      ]
     }
    ],
-   "path": "2(c)"
+   "path": "2(c)",
+   "mark_scheme": [
+    {
+     "label": "2(c)",
+     "text": "1. Uncertainty = gradient of line of best fit – gradient of worst acceptable line\n2. Uncertainty = ½ (steepest worst line gradient – shallowest worst line gradient)",
+     "codes": [],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        301.5,
+        559.0,
+        347.6
+       ]
+      }
+     ]
+    },
+    {
+     "label": "2(c)",
+     "text": "1. Uncertainty = y-intercept of line of best fit – y-intercept of worst acceptable line\n2. Uncertainty = ½ (steepest worst line y-intercept – shallowest worst line y-intercept)",
+     "codes": [],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        352.1,
+        559.0,
+        436.1
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "label": "d",
@@ -409,6 +549,40 @@
    "text": "Using your answers to (c)(iii) and (c)(iv), determine the values of p and q. Include the\nerror in your values. You need not give the units of p and q.\np = …………………………………\nq = …………………………………\n[3]",
    "marks": 3,
    "path": "2(d)",
+   "mark_scheme": [
+    {
+     "label": "2(d)",
+     "text": "candidate’s y-intercept\np = 10\np should be about 0.08. Allow ecf from\n(c)(iv).\nIf FO used then p should be about 2.34 to\n2.43.\nq = in the range 1.20–1.30 and\nCandidate’s gradient must be used.\ngiven to 2 or 3 sf.\nMethod for determining errors in\nDetermines worst p using worst y-intercept\nvalues of p and q.\nand finds difference. Allow ecf from (c)(iv).\nq error must be same as error in gradient.",
+     "codes": [],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        72.4,
+        559.0,
+        297.0
+       ]
+      }
+     ]
+    },
+    {
+     "label": "2(d)",
+     "text": "",
+     "codes": [],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        453.2,
+        559.0,
+        512.0
+       ]
+      }
+     ]
+    }
+   ],
    "content": [
     {
      "type": "text",
@@ -438,6 +612,24 @@
   }
  ],
  "type": "structured",
+ "mark_scheme": [
+  {
+   "label": "2",
+   "text": "Expected Answer\nAdditional Guidance",
+   "codes": [],
+   "segments": [
+    {
+     "page": 3,
+     "bbox": [
+      36.0,
+      71.9,
+      559.0,
+      114.6
+     ]
+    }
+   ]
+  }
+ ],
  "syllabus": "9702",
  "subject": "Physics",
  "board": "CAIE",
