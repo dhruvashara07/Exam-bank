@@ -64,11 +64,17 @@ Read this first in every session. Update it before ending a session.
   what they draw; 2011 MJ 35 marks per the question paper and 2011 MJ 31/33/35 range signs filled in - Dhruv's choices, data in
   pipeline/alevel_ms_fix.json). Blast 2005-2026 read as old-vs-new diff sheets; marks sums exact; golden 0; freeze 0.
   A5b APPROVED (68) + 238 changed approved papers re-approved (2012-2026, 2005 ON). 2009 ON (4 papers changed) waits for A6.
-  NEXT: A6 (2007-MJ .. 2009-ON, incl. re-approving 2009 ON after its rebuild): GitHub pass 1 run 50035365173 (5.7 min) built
-  41 papers (2007-MJ/ON 6+6, 2008-MJ/ON 6+6, 2009-MJ 5, 2009-ON 12). Its reasons step found 0 papers (A6 record was not yet
-  pushed with subject 9702 -> SYL 0607): pass1 re-run locally (--skip-checks) -> 84 open reasons (ms_marksum 20, ms_sweep 18,
-  checks.text 15, ms_align 10, flags 6, figure 6, piece 6, build 2, marks 1 - 2007 MJ 01 26/40). Next chat: git pull,
-  reasons.py classes A6, full cycle. (Lesson: `batch_log.py start <b> --subject 9702` and push BEFORE dispatching pass 1.)
+  2026-12-18 (chat 9): A6 full cycle. All 42 distinct 2007-09 practical / planning MS rendered and read one by one (r1-r9, row-hash
+  diffs, Marks-sum script each pass): pass 1 had them on the generic pre-2009 path (17 Marks columns off). The 2010-16 rules now
+  start at 2007 (one gate change) + era classes 634-652 (ERROR_PATTERNS): heading indents, label repeats, marks column, cp1252,
+  codes column off, limitations heads, '(i) & (ii)' rows, 'Question N' / shorthand summary dropped, 2007 MJ 01 q27-40 (question
+  side), data fills (alevel_ms_fix.json: Delta, <, <=, 2009 ON 52 C3 mark). Theory blast 83 q read old vs new (improvements:
+  bigger 1/2, Section B dropped, fractions, tables, Verdana I). Golden 0, freeze 0 (0625 2019-MJ 41, 0620 2012-ON 32, 0607
+  2024-MJ 41 run.py old vs new identical). Pushed d64080c97; pass 2 run 50285666859 = local; all 122 reasons resolved (0 open).
+  Round 76 (20 items) on https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8.
+  NEXT: read round 76 (feedback_r76), fix, close, then approve A6 (43 papers) incl. re-approving 2009 ON - EXCEPT 2009 MJ 31 until
+  its 'Special case' line (2(d), superscripts 'nd' off their numbers, '0' moved) is fixed (OPEN, ERROR_PATTERNS A6 known list).
+  Then A7 (2002-2006).
 
 ## Chemistry 0620 (started 2026-11-25) - plan: docs/CHEM_PLAN.md, entry: docs/START_HERE.md, steps: docs/PLAYBOOK.md
 - 2026-11-25: analysis + CHEM_PLAN.md (Dhruv's decisions D1-D4: Unicode like physics + LaTeX only where needed; MS columns

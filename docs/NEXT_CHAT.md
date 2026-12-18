@@ -10,13 +10,12 @@ messages short.
 
 # Pipeline track: AS & A Level Physics 9702 (its own chat)
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: you are
-the PIPELINE track; read docs/ALEVEL_PLAN.md (sections 3b-7, then 8 FIRST), PROGRESS 'PIPELINE NEXT', ERROR_PATTERNS 517-633
-and MS_TABLE_RULES (9702 2010-2016 lines). Section 5 (usage budget) applies.
-Task: batch A6 (9702 2007-MJ .. 2009-ON; GitHub pass 1 run 50035365173 already dispatched, PROGRESS 'PIPELINE NEXT'). FIRST read
-ALEVEL_PLAN section 8 (our layout, the original's data). Full cycle (PLAYBOOK 1a): reasons as classes, render every distinct
-practical / planning MS (ms_compare --zoom, left half, 3/4) + ms_marksum before the round and after every change, data diff of
-changed files, golden 0, freeze 0, push with pipeline/push.sh, pass 2, round 76 on the shared review page
-(https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8), approve (incl. re-approving 2009 ON after its rebuild), docs.
+the PIPELINE track; read docs/ALEVEL_PLAN.md (sections 3b-7, then 8 FIRST), PROGRESS 'PIPELINE NEXT', ERROR_PATTERNS 517-652
+and MS_TABLE_RULES (9702 lines). Section 5 (usage budget) applies.
+Task: close batch A6 (9702 2007-MJ .. 2009-ON, PROGRESS 'PIPELINE NEXT'): round 76 is on the shared review page
+(https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8) - read feedback_r76, fix every 'wrong' as a class (ERROR_PATTERNS 634-652 are
+the A6 classes), render every changed 2007-09 practical / planning MS + ms_marksum, golden 0, freeze 0, push, close round 76,
+approve A6 (incl. re-approving 2009 ON; 2009 MJ 31 only after its OPEN 'Special case' line is fixed), docs. Then A7 (2002-2006).
 Ask me with options only for real decisions. Keep messages short.
 
 # Prompt for the next chat

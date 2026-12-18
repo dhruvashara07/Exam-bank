@@ -381,3 +381,7 @@ row (317).
   table ('(f)(i),(ii)', '(i) Problems', none printed -> MS_SPLIT) gives ONE row; marks on a point's FIRST line in 2010-11 (2012-14
   at its end); planning '[E3]' = U3; small values tables keep their rules; tight planning rows by word middles; '|x|' bars as '|'.
 - 9702 r75 (627-631): Marks-column codes at our font's width; '½' 1.3x (all years, one size per cell); small values tables one line per cell; notes under limitations tables 11 pt one line under the table; an empty table tail dropped.
+- 9702 A6 (634-651, 2007-09): the 2010-16 portrait rules run from 2007 (papers 3 / 5 by code without its leading 0); skill /
+  planning headings at the number column are laid at the answer's left; a label repeats per marking point (no relabel); papers
+  3 / 5 have no codes column; limitations heads '[4]' / '(max 4 marks)' / 'Max 4 | Max 4' / a printed '[8]' give ONE 8; code +
+  subscript cells ('Cs ...') hang; '(i) & (ii)' tables are one row; 'Question N' and 'Summary of shorthand notation' go.

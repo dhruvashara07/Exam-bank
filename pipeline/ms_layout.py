@@ -1270,6 +1270,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
             drop = set(); moved = {}
             for a in u['text']:
                 if re.fullmatch(r'max\.?', a['t'].strip()) and (a['x'] > 0.8 * u['w'] or _R('ms_max_n')) and not (
+                        MP.ALEVEL and a['x'] <= 0.8 * u['w'] and 2007 <= int(q['id'].split('_')[1][:4]) <= 2009) and not (
                         MP.ALEVEL and a['x'] <= 0.8 * u['w'] and any(o['t'] == ')' and abs(o['y'] - a['y']) < 2 and 0 < o['x'] - a['x'] < 45
                                                                      for o in u['text'])):   # (A5b 626: '(... M1 & A1 for each, max 4)'
                     #                               inside a bracketed note mid-line is text - it was dropped, a lone ')' left)

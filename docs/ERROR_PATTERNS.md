@@ -2400,3 +2400,48 @@ drawn grid, so 'centred' grids sat left: _grid_centre centres what a pure grid (
 Answered, no change: 2010 MJ 23 q5 '(M1)(A1) as printed' = our text in our font (627 made the width ours).
 Blast: 9702 2005-2026: 608 questions only code widths (627), ~330 '½' (628) - read old vs new as row-hash diff sheets (2010-16
 143 questions, 2017-26 236 questions); 242 approved papers re-approved after the check (2009 ON waits for A6).
+
+### A6 (9702 2007-MJ .. 2009-ON, 2026-12-18, chat 9) - 634-651
+All 42 distinct practical / planning MS rendered (left half 3/4) and read one by one (r1 -> r9, row-hash diffs between passes),
+Marks-sum script with every pass. Pass 1 had them on the generic pre-2009 path: rows by question order with skill headings
+dropped into the wrong rows, tables re-wrapped word by word, 17 Marks columns off (0/20, 2/20, 4/20, 0/15 ...).
+634. The 2010-16 portrait rules (every '2010 <= year <= 2016' gate in ms_layout / ms.py is_column_format) now start at 2007;
+     papers 3 / 5 test the paper code without its leading 0 ('05'[0] was '0': 2007-09 planning got none of the al35_ rules);
+     plan16_ (planning reader 526) reads 2007-09 'ms_05' too ('1 Planning (15 marks)' / '(a)' at the number column: 2009 MJ 05 had
+     no mark scheme at all). Skill / planning headings printed at the number column ('Graph (3 marks)', 'Quality of data',
+     '2 Analysis, ...') set their unit's left and pushed every answer line 40-64 pt right: _alev09_heads moves a heading line to
+     the answer text's left (practical units with no label: the median line start); lines inside a ruled table, marked planning
+     lines and a question number + its heading never move.
+635. 2007-09 practical schemes repeat a label for every marking point ('(a)(ii) First value of d' + '(a)(ii) First value of h'):
+     the 'printed twice = the next roman' relabel (2005 MJ 02) is off for them (2007 MJ 32 q2 had shifted labels and 4/20 marks).
+636. ONE '[4]' printed 15 pt left of the '[1]' column made a 'part-total column' (every '[1]' dropped): a marks column needs 2+.
+637. A Word font printing Windows-1252 codes as C1 controls (2007 ON 31: '\x96' en dash, '\x92' quote, '\x8f' opening quote)
+     drew empty boxes: written as the characters (_c1252, all 9702 - no C1 char in any 2010+ store).
+638. 'B1' / 'A2' inside a limitations or analysis table (2009 MJ 32 q2 'B1 Use longer wire', 2008 MJ 05 'A1 | A2' head) made a
+     codes column: every word right of it dropped as a side note. Papers 3 / 5 2007-09 mark with [n]: no codes column.
+639. Limitations heads of 2007-09: 'Improvements.', 'Limitation (4 max)', 'Problem (P) | Solution (S)', 'Limitations/ sources of
+     error' -> the whole-cell table (T) for paper 3 (not paper 5: its values tables stay small).
+640. Their 8: '[4]' on the head line or the line under it, '(max 4 marks)', 'Max 4 | Max 4' under the table; a printed '[8]' under
+     the table is the same 8 (moved beside the head, never added twice); one 8 per row label (a table over a page break).
+641. A table whose right border lies 1.4 pt past the unit's edge (2008 ON 32 2(f)) counted 2 columns, no table: the border counts.
+642. Whole-cell table cells: 'Cs  Motion/position ...' (code + subscript) - its printed lines hang under the text and continue it
+     (also after a line ending in '/'); 643: a head word printed 1.5 pt right of its column rule belongs to that column.
+644. '(f) (i) & (ii) Identify ...' / '(e) (i)' + 'and (ii)' on the next page: ONE row (ms.py + layout drop the '(i) & (ii)').
+646. 'Question 1' / 'Question 2 Analysis, ...' heads: the number is our Q column (a stray heading row otherwise, r74 600).
+647. (data, alevel_ms_fix.json - like r75 633) blank / misread glyphs: 2007 ON 31 Delta (hypotenuse of the Delta, Dy/Dx, 2 mm <= Dx),
+     2008 ON 32 'T(d) < T(c)' (read as a prime), 2008 MJ 04 q3 '<= +-0.6' (italic twin read as a division sign).
+648. KNOWN (data mark): 2009 ON 52 2(d) C3 'Unit of g' printed at a page top under a superscript line - the flattened planning
+     table lost its code; its 1 kept as data until the flatten reads it.
+649. Planning 'D' item lists: item '1.' / '2.' (with the next / previous number under it) is no question number (2009 ON 51/52).
+650. 'Summary of shorthand notation ...' printed after the last question (2008 ON 05): not its scheme - cut.
+652. (theory 2007-09, pass 2 'not fixed') 'any two, M1 + A1 each, max 4 ..... [4]': 'max 4' mid-line was moved beside the
+     part total and both dropped (2009 ON 41 q3, approved A0 too): 'max n' mid-line stays text for 9702 2007-09 (3 questions).
+651. (question side, 2007 MJ 01) '27' printed at x 43.5, 6 pt left of the number column: questions 27-40 had gone into question 26
+     (layout.label_tokens, 9702 2007-09 two-digit numbers only - the only such word in every 2007-09 qp).
+KNOWN / = print (A6): 2007 ON 31 blank glyphs with no clear meaning ('(l ?, V ?)', 'V ? 1', 'A (V ?-1)') shown blank as printed;
+2009 MJ 31 2(d) 'Special case: ... [2]' (Marks 22 of 20 = the print's alternative); 2007 ON 01 q23 first line kept as a picture
+(its minus / pi glyphs are blank in the text layer). Cosmetic, < 5 questions: indents of '(Graph)' continuation lines, the 8
+beside 'Max 4 Max 4' (2008 MJ 31) / under the table (2009 ON 32) instead of the head, '(i)' on 2(g)(i)-type table rows,
+2008 MJ 05 q1 heading indents, 2009 MJ 31 'Special case' line (superscripts 'nd' off their numbers, '0' moved - OPEN, next chat).
+LESSON (A6): a new era of an old layout ('2010-16 rules') is first widened as ONE change (gates), then rendered in full: 17 wrong
+Marks columns became 1 with the first rebuild; the rest were era forms (heads, labels) - list them from the renders, fix once.

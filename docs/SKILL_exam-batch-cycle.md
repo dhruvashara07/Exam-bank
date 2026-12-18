@@ -281,3 +281,7 @@ MATHS_PLAN.md if the plan changed; docs/NEXT_CHAT.md prompt; `pipeline/push.sh`;
   never pushes a line past its cell (one size per cell). Slips in Cambridge's own file (a missing [1], a blank glyph): ask
   once with options, store the decision as data (pipeline/alevel_ms_fix.json), never edit a JSON. Re-approve every approved
   paper a blast changes after reading its old-vs-new diff bands.
+- (A6, 634-652) A new era of an old layout (9702 2007-09 vs the approved 2010-16 rules): widen the proven gates as ONE change,
+  render every practical / planning MS, then fix the era's own forms as classes (heads, label repeats, headings at the number
+  column). After every ms_rebuild check its CHANGED count - a syntax error makes it silently change nothing. After pass 2 set
+  the 'not fixed' / NEW reasons with --rid or --match: a broad set turns 'verified' into 'passed'.

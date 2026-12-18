@@ -1113,3 +1113,16 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   w against our font's width; a fix that grows a glyph must respect the cell's room (one size per cell); data slips of
   Cambridge's own file (missing [1], blank glyphs) are asked once with options and stored as data (alevel_ms_fix.json).
 
+
+## 2026-12-18 - 9702 pipeline chat 9 (A6 2007-2009, shared account)
+- Dhruv's prompt: A6 full cycle (ALEVEL_PLAN 8 first), round 76, approve incl. 2009 ON re-approval, docs. No decisions asked.
+- Done: all 42 distinct 2007-09 practical / planning MS rendered and read one by one (r1-r9). Pass 1 had them on the generic
+  pre-2009 path: rows in the wrong place, tables re-wrapped word by word, 17 wrong Marks columns, 2009 MJ 05 with no mark scheme,
+  2009 ON 51/52 (approved in A0) almost empty. One gate change (2010-16 rules from 2007) fixed most; era classes 634-652 the rest.
+  Question side: 2007 MJ 01 had only 26 of 40 questions (q27 number printed 6 pt left). Theory blast (83 q) read old vs new.
+  Golden 0, freeze 0 (old vs new code on one 0625 / 0620 / 0607 paper). Pass 2 = local; 0 open reasons. Round 76: 20 items.
+- Not approved yet (round first). Open: 2009 MJ 31 2(d) 'Special case' line garbled (kept out of the round and approval).
+- Lessons: a new era of an old layout - widen the proven rules as ONE change, render all, then list the era's own forms (heads
+  '[4]' / '(max 4 marks)' / 'Max 4 | Max 4' / printed [8]; labels repeated per point; headings at the number column). A broad
+  'reasons.py set' after pass 2 turned 2 'verified' into 'passed' (known; use --rid / --match). A syntax error from a replace that
+  cut a comment made one ms_rebuild silently do nothing - check CHANGED counts after every rebuild.

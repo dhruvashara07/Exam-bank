@@ -15,17 +15,26 @@
    {
     "start": "2026-12-17T10:49:15+00:00",
     "end": "2026-12-17T10:56:51+00:00"
+   },
+   {
+    "start": "2026-12-18T11:27:35+00:00",
+    "end": "2026-12-18T11:37:33+00:00"
    }
   ],
   "claude": [
    {
     "start": "2026-12-18T10:38:49+00:00",
-    "end": null
+    "end": "2026-12-18T11:27:35+00:00"
    }
   ],
   "claude1": [],
   "claude2": [],
-  "review": [],
+  "review": [
+   {
+    "start": "2026-12-18T11:42:08+00:00",
+    "end": null
+   }
+  ],
   "fix": []
  },
  "github_runs": [
@@ -37,9 +46,22 @@
    "start": "2026-12-17T10:49:17Z",
    "end": "2026-12-17T10:49:22Z",
    "minutes": 0.1
+  },
+  {
+   "id": 50285666859,
+   "name": "Question bank",
+   "branch": "main",
+   "conclusion": "success",
+   "start": "2026-12-18T11:27:13Z",
+   "end": "2026-12-18T11:33:31Z",
+   "minutes": 6.3
   }
  ],
- "counts": {},
+ "counts": {
+  "papers": 43,
+  "questions": 463,
+  "round_items": 20
+ },
  "errors": [],
  "tokens": [],
  "events": [
@@ -82,6 +104,30 @@
   {
    "at": "2026-12-18T11:25:38+00:00",
    "task": "reasons resolved (0 open); golden + freeze"
+  },
+  {
+   "at": "2026-12-18T11:27:35+00:00",
+   "task": "phase A6 claude"
+  },
+  {
+   "at": "2026-12-18T11:27:35+00:00",
+   "task": "phase A6 build"
+  },
+  {
+   "at": "2026-12-18T11:37:33+00:00",
+   "task": "phase A6 build"
+  },
+  {
+   "at": "2026-12-18T11:37:34+00:00",
+   "task": "gh A6 50285666859"
+  },
+  {
+   "at": "2026-12-18T11:42:08+00:00",
+   "task": "count A6 papers=43"
+  },
+  {
+   "at": "2026-12-18T11:42:08+00:00",
+   "task": "phase A6 review"
   }
  ]
 }
