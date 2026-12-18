@@ -289,7 +289,10 @@ def label_tokens(page, top, bottom):
             nxt = [v for v in words if abs(v[1] - y0) < 3 and x1 < v[0] < x1 + 25 and re.fullmatch(r'\d{1,2}', v[4])]
             if nxt:
                 toks.append({'kind': 'q', 'val': int(nxt[0][4]), 'x0': x0, 'y0': y0, 'y1': y1})
-        if QNUM_X[0] <= x0 <= QNUM_X[1] and re.fullmatch(r'\d{1,2}', w):
+        if (QNUM_X[0] <= x0 <= QNUM_X[1] or (40.0 <= x0 < QNUM_X[0] and re.fullmatch(r'\d{2}', w) and x1 > QNUM_X[0] + 6
+                                              and _alev_page(page) and re.search(r'/200[7-9]-', page.parent.name or ''))) \
+                and re.fullmatch(r'\d{1,2}', w):
+            #   (A6 651, 9702 2007 MJ 01: '27' printed at x 43.5 - questions 27-40 all went into question 26)
             toks.append({'kind': 'q', 'val': int(w), 'x0': x0, 'y0': y0, 'y1': y1})
         elif QNUM_X[1] < x0 <= 72 and re.fullmatch(r'\d{1,2}', w) and _chem_page(page) and any(
                 abs(v[1] - y0) < 3 and x1 < v[0] < x1 + 25 and re.match(r'[A-Z]', v[4]) for v in words) and _own_font(page, x0, y0, w) \

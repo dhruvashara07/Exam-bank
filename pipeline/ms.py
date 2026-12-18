@@ -762,7 +762,7 @@ def is_column_format(doc):
             continue                           # SCHEME' (2009 ON 42: the whole MS read as a table, 1 row - ALEVEL A0)
         t = page.get_text()
         if 'Question' in t and re.search(r'\b[Aa]nswers?\b', t) and 'Mark' in t:    # 'Answer', 'Expected answer'
-            if a_ and 2010 <= int((re.search(r'/((?:19|20)\d\d)-', doc.name or '') or [0, '9999'])[1]) <= 2016 and not any(
+            if a_ and 2007 <= int((re.search(r'/((?:19|20)\d\d)-', doc.name or '') or [0, '9999'])[1]) <= 2016 and not any(
                     w[4] == 'Question' and any(abs(v[1] - w[1]) < 4 and re.fullmatch(r'[Aa]nswers?', v[4]) for v in ws_)
                     for ws_ in [page.get_text('words')] for w in ws_):
                 continue      # (9702 A4, 521) 2016 MJ 5x: 'Question 2 Analysis ...' heading + a 'Mark | Expected Answer'
@@ -823,8 +823,9 @@ def structured_rows_columns(doc):
     MATHS, mr, qoff = _maths(doc), None, 0
     CHEM_ = subjects.is_chem(subjects.path_syl(doc.name) or "")   # chemistry-only label rules (427)
     ALEV_ = subjects.is_alevel(subjects.path_syl(doc.name) or "")
-    plan16_ = ALEV_ and bool(re.search(r'/(201[0-6])-[A-Z]{2}/ms_5\d', doc.name or ''))   # 9702 planning MS 2010-2016 (526)
+    plan16_ = ALEV_ and bool(re.search(r'/(200[7-9]|201[0-6])-[A-Z]{2}/ms_(?:5\d|05)', doc.name or ''))   # 9702 planning MS 2010-2016 (526)
     old09_ = int((re.search(r'/((?:19|20)\d\d)-', doc.name or '') or [0, '9999'])[1]) < 2009
+    old10_ = 2007 <= int((re.search(r'/((?:19|20)\d\d)-', doc.name or '') or [0, '9999'])[1]) < 2010
     old05_ = int((re.search(r'/((?:19|20)\d\d)-', doc.name or '') or [0, '9999'])[1]) < 2005
     doc_mr = None
     if MATHS:
@@ -869,6 +870,9 @@ def structured_rows_columns(doc):
             if ALEV_ and OLD_L[0] <= x0 <= OLD_L[1] and re.fullmatch(r'\(([a-p])\)\(i\),\(ii\)', w):
                 toks.append((y0, 'l', w[1]))                     # (A5b 607, 2010 MJ 32-35) '(f)(i),(ii) Identify limitations
                 continue                                         # and improvements': the table is ONE row 2(f) (as 518)
+            if ALEV_ and old10_ and w == '(i)' and any(abs(v[1] - y0) < 3 and 0 < v[0] - x1 < 14 and v[4] in ('and', '&') for v in words) \
+                    and any(abs(v[1] - y0) < 3 and 0 < v[0] - x1 < 45 and v[4] == '(ii)' for v in words):
+                continue      # (A6 644, 2007-09) '(f) (i) & (ii) Identify limitations ...' / '(e) (i) and (ii)': one row 2(f)
             if ALEV_ and w == '(i)' and any(abs(v[1] - y0) < 3 and 0 < v[0] - x1 < 16 and v[4] in ('Limitations', 'Problems') for v in words):
                 continue      # (9702 A4, 518) '(g) | (i) Limitations | (ii) Improvements': the table's head, not a label (row 2(g))
             m = re.fullmatch(r'(\d{1,2})\(([a-p])\)[–-]\(([a-p])\)', w)         # '4(a)–(g)'
