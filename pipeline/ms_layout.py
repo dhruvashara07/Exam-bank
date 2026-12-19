@@ -975,6 +975,83 @@ def _c1252(s):
     return ''.join(out)
 
 
+def _only_frame(v_):
+    """True when a row's lines are only its cell frame: full-height column rules and the bottom rule (r77 662)."""
+    for l in v_['lines']:
+        b_ = MP._bbox(l['d'])
+        if not b_ or not ((b_[2] - b_[0] < 1 and b_[3] - b_[1] >= v_['h'] - 1)
+                          or (b_[3] - b_[1] < 1 and b_[3] >= v_['h'] - 1)):
+            return False
+    return True
+
+
+_VFRAC = '\u00bd\u00bc\u00be\u2153\u2154\u215b'
+
+
+def _frac_size(v):
+    """(Dhruv r77 664, 2008 ON 05 2(c)(iii) '2. Uncertainty = 1/2 (...)': 'that fraction looks odd') a fraction character
+    printed at 14.3 pt in an 11 pt line: it takes the line's size; what follows on its line closes up."""
+    out_ = []
+    tx = v['text']
+    big = [t for t in tx if t['t'] and t['t'][0] in _VFRAC and len(t['t']) <= 2 and t.get('s', 11) > 12]
+    if not big:
+        return v
+    for f in big:
+        ln_ = [t for t in tx if abs(t['y'] - f['y']) < 6 and t is not f]          # the line with its indices
+        bs_ = [t.get('s', 11) for t in ln_ if abs(t['y'] - f['y']) < 1 and t.get('s', 11) >= 9]
+        s_ = sorted(bs_)[len(bs_) // 2] if bs_ else 11.0
+        k_ = s_ / f['s']
+        dw_ = f['w'] * (1 - k_)
+        for t in ln_:
+            if t['x'] > f['x']:
+                t['x'] = round(t['x'] - dw_, 2)
+        f['s'], f['w'] = s_, round(f['w'] * k_, 2)
+    return v
+
+
+def _nuc_gap(v):
+    """(Dhruv r77 661, 2008 MJ 02 7(b)(i)) '236 92 U -> 232 90 Th' over '+ 4 2 He': the lower index of one line touched the
+    upper index of the next (lines 12.7 pt apart, as printed for plain text). Lines carrying indices get the room they
+    need: 1.5 pt between the lowest ink of a line and the highest of the next; what is below moves down, the row grows."""
+    big = sorted({round(t['y'], 1) for t in v['text'] if t.get('s', 11) >= 9 and not t.get('dir')})
+    if len(big) < 2 or not any(t.get('s', 11) < 9 for t in v['text']):
+        return v
+    ls = []
+    for b in big:
+        if ls and b - ls[-1] < 2.5:
+            continue
+        ls.append(b)
+    own = {b: [] for b in ls}                          # each token with its own ink top / bottom
+    for t in v['text']:
+        if t.get('dir') or not t['t'].strip():
+            continue
+        b = min(ls, key=lambda b_: abs(b_ - t['y']))
+        if abs(b - t['y']) < 7:
+            sm = t.get('s', 11) < 9
+            own[b].append((t['x'], t['x'] + t.get('w', 5), t['y'] - (5.0 if sm else 7.5), t['y'] + (1.5 if sm else 2.3),
+                           sm and (t['y'] - b if True else 0)))   # > 0: a lower index, < 0: an upper index
+    sh = []
+    for a, b in zip(ls, ls[1:]):
+        need = 0.0
+        for x0, x1, _, bot, sa in own[a]:
+            for u0, u1, top, _, sb in own[b]:
+                if sa and sb and sa > 1 and sb < -1 and x0 < u1 + 1 and u0 < x1 + 1:   # a lower index over an upper one
+                    need = max(need, bot + 0.8 - top)
+        if need > 1.5:                                 # a real touch, not a hair's width
+            sh.append(((a + b) / 2, round(need, 2)))
+    acc = sum(d for c, d in sh)
+    if not sh:
+        return v
+    def dy(y):
+        return y + sum(d for c, d in sh if y > c)
+    v = dict(v, text=[dict(t, y=round(dy(t['y']), 2)) for t in v['text']],
+             lines=[dict(l, d=_map_path(l['d'], lambda x: x, dy)) for l in v['lines']], h=round(v['h'] + acc, 2))
+    for k in ('glyphs', 'figs', 'images'):
+        if v.get(k):
+            v[k] = [dict(g, y=round(dy(g['y']), 2)) if 'y' in g else g for g in v[k]]
+    return v
+
+
 def _alev09_plus(u):
     """9702 2007-09 (Dhruv r76 658, 2008 MJ 02 7(b)(i) 'why He is below, it should be in same line'): an equation printed
     over two lines so that each mark (M1, A1) has its own line - '236U -> 232Th' / '+ 4He'. The '+ ...' line joins the
@@ -3129,6 +3206,7 @@ def _al_bound(e1, e2):
     return e2[1] - (e1[1] + e1[0]['w']) <= 0.8 or e1[0]['t'] in _AL_OPS or e2[0]['t'] in _AL_OPS \
         or e1[0]['t'] in ('–', '-') or e2[0]['t'] in ('–', '-') or bool(re.match(r'[–−-]\d', e2[0]['t'])) \
         or (e1[0].get('s', 11) < 9 and e2[1] - (e1[1] + e1[0]['w']) <= 2.0) \
+        or (MP.ALEV_YR <= 2009 and bool(re.search(r'[(\[][\u00d7x\u00f7]?$', e1[0]['t']))) \
         or (bool(re.fullmatch(r'[\d.,]+', e1[0]['t'])) and bool(re.fullmatch(r'[a-zA-Z\u03a9\u03bc\u00b0%]{1,3}[.,;)]*', e2[0]['t']))
             and e2[1] - (e1[1] + e1[0]['w']) <= 3.5)   # ('1.4 -1.5', '2 - 5'; a unit 'mA-1 mm-1'; '0.90 s.')
 
@@ -5761,8 +5839,6 @@ def build(q, store):
     uniq = _common_columns(uniq)
     if MP.ALEVEL and any(0x80 <= ord(c_) < 0xA0 for _, u in uniq for t in u['text'] for c_ in t['t']):
         uniq = [(r, dict(u, text=[dict(t, t=_c1252(t['t'])) for t in u['text']])) for r, u in uniq]   # (A6 637)
-    if MP.ALEVEL and 2007 <= int(q['id'].split('_')[1][:4]) <= 2009:
-        uniq = [(r, _alev09_plus(u)) for r, u in uniq]     # (A6 r76 658)
     if MP.ALEVEL and 2007 <= int(q['id'].split('_')[1][:4]) <= 2009 and (q.get('paper') or {}).get('paper') in (3, 5):
         uniq = [(r, _alev09_heads(u, (q.get('paper') or {}).get('paper') == 3)) for r, u in uniq]   # (A6 634)
         if (q.get('paper') or {}).get('paper') == 5 and q['id'].endswith('_q01'):   # the planning question only
@@ -5978,15 +6054,17 @@ def build(q, store):
                         y_ = min([t['y'] for t in tv_['text'] if ql_ <= t['x'] < W - 44] + [14.0])
                         tv_['text'] = [t for t in tv_['text'] if t['x'] < W - 44] + [dict(t, y=round(max(y_, 14.0), 2)) for t in mk_]
                         v['text'] = []
-            out = [v for v in out if v['text'] or v['lines'] or v.get('figs') or v.get('images')]
+            out = [v for v in out if v['text'] or not _only_frame(v) or v.get('figs') or v.get('images')]   # (r77 662)
             for i_ in range(1, len(out)):             # (A6 r76 656) notes printed indented under a limitations table start at
                 v = out[i_]                           # the cell's text left like every other line ('X - Other valid ...')
-                if not v.get('cont') or not any(out[k_]['lines'] for k_ in (i_ - 1, i_ - 2) if k_ >= 1) or v['lines']:
+                if not v.get('cont') or not any(not _only_frame(out[k_]) for k_ in (i_ - 1, i_ - 2) if k_ >= 1) or not _only_frame(v):
                     continue
                 ans_ = [t for t in v['text'] if ql_ <= t['x'] < W - 44]
                 if ans_ and min(t['x'] for t in ans_) > ql_ + 40:
                     d_ = round(ql_ + 5 - min(t['x'] for t in ans_), 2)
                     v['text'] = [dict(t, x=round(t['x'] + d_, 2)) if ql_ <= t['x'] < W - 44 else t for t in v['text']]
+        if MP.ALEVEL and (2007 <= MP.ALEV_YR <= 2009 or os.environ.get('NUCGAP')):
+            out = [_nuc_gap(_frac_size(copy.deepcopy(v))) for v in out]   # (A6 r77 661, 664)
         return {'w': W, 'h': round(sum(v['h'] for v in out), 2), 'rows': out, 'problems': [], 'modes': modes,
                 'printed_total': None, 'info': {k: first[k] for k in ('edges', 'new_edges', 'new_w')}, 'has_header': True}
     widths = MP.column_widths(units)

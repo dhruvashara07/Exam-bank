@@ -2476,3 +2476,16 @@ again); 2009 ON 33 2(h) head 'Improvements.' re-wrapped into the LEFT head cell 
 line - seg/first_sh path, pre-existing); 2009 MJ 31 'Special case' line. = print: 2009 ON 33 'Es' empty; 2009 ON 22 6(c)
 table; 2009 ON 52 2(e)(ii) 'b' list head (like 'g', 'Gradient'); 2008 ON 05 2(d) nested e/m fractions; 2007 ON 01 Omega /
 alpha / beta / pi blank in the PDF's text layer (no ink in any renderer).
+Round 77 (Dhruv, 2026-12-19: 7 ok, 4 wrong):
+661. 658 undone (Dhruv: '+ 4He' stays on its own line - M1 / A1 each have one - but 'put it properly, padding, no
+     overlap'): a lower index ('90' of 232/90 Th) touching an upper index of the next line ('4' of 4/2 He) pushes the next
+     line down (_nuc_gap: only lower-over-upper index pairs that overlap in x and touch by > 1.5 pt). Also fixed the
+     stacked 3/2 e over 2/3 k (2009 MJ 21/22 4(b)).
+662. A row left with only its cell frame after the 'Max 4' row went (2008 MJ 31 2(f): an empty line under the table)
+     is removed; the notes under the table use the same test (_only_frame), so they now start at the answer left.
+663. '(x' at a line end ('range (7.00 - 7.35) (x / 10-7).'): an opening bracket (with x / ÷) never ends a line.
+664. Fraction characters (½ ¼ ¾ ⅓ ⅔ ⅛) printed at 14.3 pt in 11 pt lines 'look odd': they take their line's size,
+     the rest of the line (indices too) closes up. 2007-09 only for now: approved 2010-2019 MS carry ~550 such tokens
+     in other layout paths -> NEXT (with the question tables; re-show approved samples).
+Still: 2007 ON 05 Fig. 2.2 - the mark boxes are drawn in the same path as the table, so the FIGURE crop keeps them (653
+fixed the question text only); goes with 'question tables -> text tables' (the text table will not carry them).

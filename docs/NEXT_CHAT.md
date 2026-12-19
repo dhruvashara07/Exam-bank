@@ -12,11 +12,12 @@ messages short.
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: you are
 the PIPELINE track; read docs/ALEVEL_PLAN.md (sections 3b-7, then 8 FIRST), PROGRESS 'PIPELINE NEXT', ERROR_PATTERNS 517-660
 and MS_TABLE_RULES (9702 lines). Section 5 (usage budget) applies.
-Task: (1) read round 77 on the shared review page (https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8, feedback_r77):
-any 'wrong' -> fix as a class, re-approve. (2) Question tables printed as 'Fig.' pictures -> real text tables in ALL 9702
+Task: (1) read round 78 on the shared review page (https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8, feedback_r78):
+any 'wrong' -> fix as a class; approve 2008 MJ 02/31, 2008 ON 05 when ok. (1b) ERROR_PATTERNS 664 (½ at 14.3 pt) for
+2010-2019 MS (other layout paths, ~550 tokens), re-show approved samples. (2) Question tables printed as 'Fig.' pictures -> real text tables in ALL 9702
 years (Dhruv's choice r76; ERROR_PATTERNS 'OPEN after r76'): grid() fails on 2007 ON 05 (0 segments at the stored box) and
 2008 ON 05 (text drawn as lines) - make it a class, rebuild, show every approved paper whose tables change. (3) 2009 ON 33
-2(h) head and 2009 MJ 31 'Special case' line, then approve those two. Then A7 (2002-2006). ERROR_PATTERNS 517-660.
+2(h) head and 2009 MJ 31 'Special case' line, then approve those two. Then A7 (2002-2006). ERROR_PATTERNS 517-664. 2007 ON 05 (held): Fig. 2.2 table picture keeps mark boxes - solved by the text table.
 Ask me with options only for real decisions. Keep messages short.
 
 # Prompt for the next chat

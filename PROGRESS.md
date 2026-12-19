@@ -78,8 +78,10 @@ Read this first in every session. Update it before ending a session.
   q11 option split. All 42 practical / planning MS rendered again (r11-r13), marksum, golden 0, freeze 0. GitHub pass run
   50462905688 = local (A6 reasons: 0 open). APPROVED 26 A6 papers + 2009 ON 11/12/21/22/41/42 re-approved + 10 changed 2010-12
   re-approved. HELD (11): the papers of round 77's items (2007 ON 01/05/31, 2008 MJ 02/05/31, 2008 ON 05, 2009 MJ 32, 2009 ON 52)
-  and the open 2009 MJ 31, 2009 ON 33. Round 77 (11 rechecks) on the review page: read feedback_r77, approve the held 9.
-  NEXT (pipeline): question tables printed as 'Fig.' pictures -> real text tables in ALL 9702 years (Dhruv's choice r76;
+  and the open 2009 MJ 31, 2009 ON 33. Round 77 = 7 ok / 4 wrong: approved 2007 ON 01/31, 2008 MJ 05, 2009 MJ 32, 2009 ON 52;
+  fixed 661-664 (index collision, empty frame row, '(x' wrap, ½ size); round 78 = 2008 MJ 02/31, 2008 ON 05 (held until ok).
+  2007 ON 05 held for the question-table work (Fig. 2.2 picture still carries mark boxes).
+  NEXT (pipeline): read round 78; then 664 (½ size) for 2010-2019 MS too; question tables printed as 'Fig.' pictures -> real text tables in ALL 9702 years (Dhruv's choice r76;
   approved papers with such tables rebuilt and shown again); 2009 ON 33 2(h) head re-wrap; 2009 MJ 31 'Special case' line
   (both held back from approval). Then A7 (2002-2006).
 
