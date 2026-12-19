@@ -338,6 +338,25 @@ def _chem_cell_pictures(doc, pno, clip, store):
     return out
 
 
+_BLANK_CC = {}
+
+
+def _blank_cc(page, font, c):
+    """(A6 r76, 2007 ON 31 MS 1(e)) 9702 2007-09: a control code of a text font that prints nothing (TT800o00 0x02 after
+    'm=', TT803o00 0x05 in 'A (V  -1)') made its whole line a row of glyph pictures (Times, letter-spaced). No ink: a space."""
+    if not OPT.ALEV_OLD or not c['c'] or ord(c['c'][0]) >= 32:
+        return False
+    k = (page.parent.name, page.number, tuple(round(v, 1) for v in c['bbox']))   # per place: one code can be ink here, blank there
+    if k not in _BLANK_CC:
+        r = fitz.Rect(c['bbox'])
+        if r.width < 2:                   # a fraction part ('1' '2' of HelveticaFraction, 1 pt wide) inks outside its box
+            _BLANK_CC[k] = False
+        else:
+            pm = page.get_pixmap(dpi=150, clip=r, colorspace=fitz.csGRAY)
+            _BLANK_CC[k] = not any(v < 128 for v in pm.samples)
+    return _BLANK_CC[k]
+
+
 def unit(doc, pno, clip, figs, cstyle, store, docname, ctx=None):
     _old_alev_ = bool(re.search(r'[/\\]9702[/\\](?:19|20)(?:0\d)-', str(doc.name or '')))   # 9702 to 2009 (round 65)
     _alev_run_ = False   # (round 65 try: splitting words by glyph style showed the classifier's noise - 'r', 'f' - reverted)
@@ -406,7 +425,7 @@ def unit(doc, pno, clip, figs, cstyle, store, docname, ctx=None):
                                                     and c['bbox'][2] - c['bbox'][0] >= 6 and 'allandnone' not in font.lower()
                                                     for c in s['chars'])   # (a WIDE control code of a text font is a printed
                 #   symbol - the '…' of '……1……', 2026 MJ 12 q37; narrow ones are invisible and stay spaces, 410)
-                if wide_cc or any(odd(c['c'], font) for c in s['chars']) or (MATHS and re.search(r'mt\s*extra', font.lower())
+                if wide_cc or any(odd(c['c'], font) and not _blank_cc(page, font, c) for c in s['chars']) or (MATHS and re.search(r'mt\s*extra', font.lower())
                                                                     and any(c['c'].strip() for c in s['chars'])) \
                         or (MATHS and font.split('+')[-1] == 'MMEtc' and any(c['c'] == 'o' for c in s['chars'])) \
                         or (MATHS and any(cstyle.get((round(c['origin'][0], 1), round(c['origin'][1], 1))) == 'sym' for c in s['chars'])) \
@@ -612,6 +631,14 @@ def unit(doc, pno, clip, figs, cstyle, store, docname, ctx=None):
             if not its_:                  # (C8) the examiner rule sharing a path with a scheme's arrow (2002 ON 02 q1): not
                 continue                  # content - the arrow stays
             dr = dict(dr, items=its_)
+        if docname == 'qp' and OPT.ALEV_OLD and any(it[0] == 'l' and min(it[1].x, it[2].x) > 527 for it in dr['items']):
+            # (A6 r76 653, 2007 ON 05) mark boxes drawn in the same path as a table (clean.strip_examiner_boxes cannot take
+            # them without the table): their short lines right of the examiner rule (x 530) are not content
+            its_ = [it for it in dr['items'] if not (it[0] == 'l' and min(it[1].x, it[2].x) > 527
+                                                      and max(abs(it[1].x - it[2].x), abs(it[1].y - it[2].y)) < 33)]
+            if not its_:
+                continue
+            dr = dict(dr, items=its_)
         cbox = clip + (-tol, -tol, tol, tol)
         if scissor is not None:
             cbox = cbox & (scissor + (-.5, -.5, .5, .5))
@@ -810,6 +837,9 @@ def unit(doc, pno, clip, figs, cstyle, store, docname, ctx=None):
         bands = V5.answer_bands(u, {f['id']: f['size_pt'] for f in figs})
         if bands:
             u['answer'] = bands
+    if OPT.ALEV_OLD and any(re.search(r'[\x00-\x08\x0b\x0c\x0e-\x1f]', t['t']) for t in u['text']):
+        u['text'] = [dict(t, t=re.sub(r'[\x00-\x08\x0b\x0c\x0e-\x1f]', '', t['t'])) for t in u['text']]   # (blank codes, _blank_cc)
+        u['text'] = [t for t in u['text'] if t['t']]
     right = max([t['x'] + t['w'] for t in u['text'] if not t.get('dir')] + [u['w']])
     if right > u['w']:                     # text running past the cut's edge: widen the piece to hold it
         u['w'] = round(right + 1, 2)
@@ -1642,6 +1672,7 @@ def build(pid):
     MATHS_TEXT = subjects.subject(meta['syllabus'])['maths_text']
     import store_text as _stx; _stx.CHEM[0] = subjects.is_chem(meta['syllabus'])     # (control codes are spaces, 357)
     OPT.CHEM_LETTERS = subjects.is_chem(meta['syllabus'])        # (store_options: outlined letters are text, 303)
+    OPT.ALEV_OLD = subjects.is_alevel(meta['syllabus']) and 2007 <= int(meta['year']) <= 2009
     V5.MATHS[0] = bool(MATHS_TEXT)
     shutil.rmtree(store, ignore_errors=True)
     for d in ('figures', 'glyphs'):

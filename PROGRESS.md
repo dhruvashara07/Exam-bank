@@ -72,9 +72,13 @@ Read this first in every session. Update it before ending a session.
   bigger 1/2, Section B dropped, fractions, tables, Verdana I). Golden 0, freeze 0 (0625 2019-MJ 41, 0620 2012-ON 32, 0607
   2024-MJ 41 run.py old vs new identical). Pushed d64080c97; pass 2 run 50285666859 = local; all 122 reasons resolved (0 open).
   Round 76 (20 items) on https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8.
-  NEXT: read round 76 (feedback_r76), fix, close, then approve A6 (43 papers) incl. re-approving 2009 ON - EXCEPT 2009 MJ 31 until
-  its 'Special case' line (2(d), superscripts 'nd' off their numbers, '0' moved) is fixed (OPEN, ERROR_PATTERNS A6 known list).
-  Then A7 (2002-2006).
+  2026-12-19 (chat 10): round 76 = 9 ok / 11 wrong, fixed as classes 653-660 (ERROR_PATTERNS): examiner mark boxes, 'total'
+  sentence word (10 approved 2010-12 questions restored + re-approved), headings to the top of their own row (Dhruv's choice),
+  'Max 4 Max 4' row, planning-scheme tabs, '+ 4He' line join, blank control codes (whole lines as glyph pictures), 2007 ON 01
+  q11 option split. All 42 practical / planning MS rendered again (r11-r13), marksum, golden 0, freeze 0. Round 77 = rechecks.
+  NEXT (pipeline): question tables printed as 'Fig.' pictures -> real text tables in ALL 9702 years (Dhruv's choice r76;
+  approved papers with such tables rebuilt and shown again); 2009 ON 33 2(h) head re-wrap; 2009 MJ 31 'Special case' line
+  (both held back from approval). Then A7 (2002-2006).
 
 ## Chemistry 0620 (started 2026-11-25) - plan: docs/CHEM_PLAN.md, entry: docs/START_HERE.md, steps: docs/PLAYBOOK.md
 - 2026-11-25: analysis + CHEM_PLAN.md (Dhruv's decisions D1-D4: Unicode like physics + LaTeX only where needed; MS columns

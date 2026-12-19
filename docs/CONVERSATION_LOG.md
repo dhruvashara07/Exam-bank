@@ -1126,3 +1126,13 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   '[4]' / '(max 4 marks)' / 'Max 4 | Max 4' / printed [8]; labels repeated per point; headings at the number column). A broad
   'reasons.py set' after pass 2 turned 2 'verified' into 'passed' (known; use --rid / --match). A syntax error from a replace that
   cut a comment made one ms_rebuild silently do nothing - check CHANGED counts after every rebuild.
+
+## 2026-12-19 - 9702 pipeline chat 10 (A6 round 76, shared account)
+- Dhruv: 'review is done'. Round 76: 9 ok, 11 wrong. Decisions (AskUserQuestion): question tables -> real text tables in ALL
+  9702 years (approved ones rebuilt and shown again); skill headings at the top of their own row.
+- Fixed as classes 653-660: mark boxes (clean + store, 2007-09 papers 3/5 only), 'total' sentence word (also 10 approved
+  2010-12 questions), headings / label climb / row rules, 'Max 4 Max 4' row, planning tabs (q1 only), '+ 4He' join, blank
+  control codes, 2007 ON 01 q11 options. Renders r11-r13 of all 42 practical / planning MS, marksum, golden 0, freeze 0.
+- Caught by marksum: the planning-tab rule also hit paper 5 q2 (2009 ON 52: values moved, 'Unit of g' lost) - limited to q1.
+- Caught by render: the lone-heading de-indent moved every 'Total' row left - 'Total' excluded.
+- Open: question tables (next chat, all years), 2009 ON 33 2(h) head re-wrap, 2009 MJ 31 'Special case' (both not approved).

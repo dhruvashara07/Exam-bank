@@ -10,12 +10,13 @@ messages short.
 
 # Pipeline track: AS & A Level Physics 9702 (its own chat)
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: you are
-the PIPELINE track; read docs/ALEVEL_PLAN.md (sections 3b-7, then 8 FIRST), PROGRESS 'PIPELINE NEXT', ERROR_PATTERNS 517-652
+the PIPELINE track; read docs/ALEVEL_PLAN.md (sections 3b-7, then 8 FIRST), PROGRESS 'PIPELINE NEXT', ERROR_PATTERNS 517-660
 and MS_TABLE_RULES (9702 lines). Section 5 (usage budget) applies.
-Task: close batch A6 (9702 2007-MJ .. 2009-ON, PROGRESS 'PIPELINE NEXT'): round 76 is on the shared review page
-(https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8) - read feedback_r76, fix every 'wrong' as a class (ERROR_PATTERNS 634-652 are
-the A6 classes), render every changed 2007-09 practical / planning MS + ms_marksum, golden 0, freeze 0, push, close round 76,
-approve A6 (incl. re-approving 2009 ON; 2009 MJ 31 only after its OPEN 'Special case' line is fixed), docs. Then A7 (2002-2006).
+Task: (1) read round 77 on the shared review page (https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8, feedback_r77):
+any 'wrong' -> fix as a class, re-approve. (2) Question tables printed as 'Fig.' pictures -> real text tables in ALL 9702
+years (Dhruv's choice r76; ERROR_PATTERNS 'OPEN after r76'): grid() fails on 2007 ON 05 (0 segments at the stored box) and
+2008 ON 05 (text drawn as lines) - make it a class, rebuild, show every approved paper whose tables change. (3) 2009 ON 33
+2(h) head and 2009 MJ 31 'Special case' line, then approve those two. Then A7 (2002-2006). ERROR_PATTERNS 517-660.
 Ask me with options only for real decisions. Keep messages short.
 
 # Prompt for the next chat

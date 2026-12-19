@@ -2445,3 +2445,34 @@ beside 'Max 4 Max 4' (2008 MJ 31) / under the table (2009 ON 32) instead of the 
 2008 MJ 05 q1 heading indents, 2009 MJ 31 'Special case' line (superscripts 'nd' off their numbers, '0' moved - OPEN, next chat).
 LESSON (A6): a new era of an old layout ('2010-16 rules') is first widened as ONE change (gates), then rendered in full: 17 wrong
 Marks columns became 1 with the first rebuild; the rest were era forms (heads, labels) - list them from the renders, fix once.
+Round 76 (Dhruv, 2026-12-19: 9 ok, 11 wrong; chosen: question tables -> text tables in ALL 9702 years (next chat), skill
+headings 'top of its own row'):
+653. Mark boxes right of the examiner rule (2007-09 papers 3 / 5, '... [2]  [ ]'): (a) one path of 13-17 short lines
+     (clean.strip_examiner_boxes: a column of boxes drawn as ONE path; total circle ending at x 577 - limit 575 -> 579);
+     (b) boxes drawn in the SAME path as a table (2007 ON 05 Fig. 2.2): store.unit drops qp line items right of x 527 that
+     are < 33 pt long (OPT.ALEV_OLD). Only 2007-09 papers 3 / 5 print them (scan of every 9702 qp). Also took the empty
+     space at the end of 2007 ON 31 q1.
+654. 'total' lowercase followed by a word ('total resistance = ...', 'total variation ...') was dropped as a Total row in
+     every ALEVEL year: a sentence word. Restored 'total' in 10 approved 2010-12 questions (re-approved) + 4 A6.
+655. Skill / planning headings ('Table of results (2 marks)', 'Quality of data') printed ABOVE their point ended the unit
+     before it - shown at the bottom of the wrong row: they move to the top of the next unit (_alev09_head_down), the Q
+     label climbs to them, the row rule above goes across Q and the one below stops at the answer (portrait post-pass);
+     a lone bold heading printed indented ('1(d)   Conclusions') starts at the answer left (never 'Total').
+656. 'Max 4  Max 4' printed under a limitations table: the row goes, its 8 beside the table head; indented notes under
+     the table start at the answer left.
+657. Planning schemes 2007-09 (paper 5 q1 ONLY - on q2 the code-gap rule moved values and lost marks: 2009 ON 52 14/15,
+     caught by marksum): 'P1 <57 pt tab> text' -> text 8 pt after the code (hanging lines and their underlines with it);
+     '(n marks)' headings bold at the codes' left. Codes further right ('A1  A2' heads of a table) are not codes.
+658. An equation printed over two lines so that each mark has its own line ('236U -> 232Th' / '+ 4He', M1 / A1): the
+     '+ ...' line joins the line above (marks stay stacked) - 9702 2007-09, any paper.
+659. Control codes of a text font that print NOTHING (2007 ON 31 MS 'm=\x02', '(V \x05 -1)'; 2007 ON 01 q23 / q39) made
+     the whole span glyph pictures (Times-like, letter-spaced 'candidate s figures ...'): store._blank_cc renders the
+     code's own box; no ink -> not odd, the code is stripped (OPT.ALEV_OLD). Narrow codes (< 2 pt: HelveticaFraction
+     '1' '2' ink outside their box) are never blank.
+660. (question side) 2007 ON 01 q11 options drawn as one figure with A-D over it: store_options ALEV_OLD retries labels
+     with reach 45 and compares max extents (min >= 0.3 max) - 4 option pictures.
+OPEN after r76 (next chat): question tables -> text tables, all 9702 years (Dhruv's choice; approved papers rebuilt and shown
+again); 2009 ON 33 2(h) head 'Improvements.' re-wrapped into the LEFT head cell (a '[4]' mid-line shifts the rest of the
+line - seg/first_sh path, pre-existing); 2009 MJ 31 'Special case' line. = print: 2009 ON 33 'Es' empty; 2009 ON 22 6(c)
+table; 2009 ON 52 2(e)(ii) 'b' list head (like 'g', 'Gradient'); 2008 ON 05 2(d) nested e/m fractions; 2007 ON 01 Omega /
+alpha / beta / pi blank in the PDF's text layer (no ink in any renderer).

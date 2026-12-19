@@ -240,10 +240,12 @@ def strip_examiner_boxes(path):
         hits = []
         for d in page.get_drawings():
             r = d['rect']
-            if r.x0 < 500 or r.x1 > 575:
+            if r.x0 < 500 or r.x1 > 579:                 # (2007 ON 05: the total circle ends at 577)
                 continue
             kinds = {it[0] for it in d['items']}
             sq = 24 < r.width < 32 and 24 < r.height < 32 and r.x0 > 525
+            sq = sq or (kinds <= {'l'} and len(d['items']) >= 8 and r.x0 > 525 and 24 < r.width < 32 and r.height > 24)
+            # (A6 r76 653, 2007 ON 05) a column of boxes drawn as one path of lines
             circ = 'c' in kinds and 25 < r.width < 50 and 25 < r.height < 50
             side = kinds <= {'l'} and r.x0 > 525 and ((r.height < 1 and 24 < r.width < 32) or (r.width < 1 and 24 < r.height < 32))
             if sq or circ or side:

@@ -975,6 +975,141 @@ def _c1252(s):
     return ''.join(out)
 
 
+def _alev09_plus(u):
+    """9702 2007-09 (Dhruv r76 658, 2008 MJ 02 7(b)(i) 'why He is below, it should be in same line'): an equation printed
+    over two lines so that each mark (M1, A1) has its own line - '236U -> 232Th' / '+ 4He'. The '+ ...' line joins the
+    line above (the marks stay where they are: the Marks column stacks them)."""
+    tx = u['text']
+    lines = {}
+    for t in sorted([t for t in tx if t.get('s', 11) >= 9], key=lambda t: (t['y'], t['x'])):
+        k = next((k_ for k_ in lines if abs(k_ - t['y']) < 2.5), t['y'])
+        lines.setdefault(k, []).append(t)
+    for t in tx:                                       # nuclide numbers / indices go with the nearest full-size line
+        if t.get('s', 11) < 9 and lines:
+            k = min(lines, key=lambda k_: abs(k_ - t['y']))
+            if abs(k - t['y']) < 8:
+                lines[k].append(t)
+    ks = sorted(lines)
+    mv = {}
+    for a, b in zip(ks, ks[1:]):
+        la = sorted([t for t in lines[a] if t['x'] < 0.75 * u['w']], key=lambda t: t['x'])
+        lb = sorted([t for t in lines[b] if t['x'] < 0.75 * u['w']], key=lambda t: t['x'])
+        big_a = [t for t in la if t.get('s', 11) >= 9]
+        big_b = [t for t in lb if t.get('s', 11) >= 9]
+        if not big_a or not big_b or big_b[0]['t'] not in ('+', '+ ') or not 8 < b - a < 22:
+            continue
+        if not any(t['t'] in ('→', '->', '=') for t in big_a) or any(t['t'] == '+' for t in big_a[-1:]):
+            continue
+        ea = max(t['x'] + t['w'] for t in la)
+        if ea + 4 + (max(t['x'] + t['w'] for t in lb) - lb[0]['x']) > 0.75 * u['w'] or lb[0]['x'] < big_a[0]['x']:
+            continue
+        dx, dy = ea + 4 - lb[0]['x'], a - b
+        for t in lb:
+            mv[id(t)] = (dx, dy)
+    if not mv:
+        return u
+    return dict(u, text=[dict(t, x=round(t['x'] + mv[id(t)][0], 2), y=round(t['y'] + mv[id(t)][1], 2)) if id(t) in mv else t
+                         for t in tx])
+
+
+def _alev09_plan(u):
+    """9702 2007-09 planning schemes (Dhruv r76 657, 2008 MJ 05: 'show it properly'): codes 'P1' / 'M3' / 'D1/2/3/4' print
+    their text after a wide tab (57 pt) - the text goes 8 pt after the code (its hanging lines with it); a heading
+    'Defining the problem (3 marks)' starts at the codes' left (2008 MJ 05 prints 'Safety considerations' 21 pt left of
+    it) and is bold like 2007's."""
+    tx = u['text']
+    lines = {}
+    for t in sorted(tx, key=lambda t: (t['y'], t['x'])):
+        k = next((k_ for k_ in lines if abs(k_ - t['y']) < 2.5), t['y'])
+        lines.setdefault(k, []).append(t)
+    code_ = re.compile(r'[PMASDCT]\d(?:/\d)*')
+    mv, bold = {}, set()
+    codes = []
+    for k in sorted(lines):
+        lw = sorted([t for t in lines[k] if t.get('s', 11) >= 9], key=lambda t: t['x'])
+        if len(lw) >= 2 and code_.fullmatch(lw[0]['t']) and lw[0]['x'] < 0.3 * u['w']:
+            codes.append((k, lw))
+    if not codes:
+        return u
+    cl_ = min(lw[0]['x'] for k, lw in codes)
+    codes = [(k, lw) for k, lw in codes if lw[0]['x'] < cl_ + 4]   # 'A1 A2' heads of a ruled table sit further right
+    ks = sorted(lines)
+    for k, lw in codes:
+        gap_ = lw[1]['x'] - (lw[0]['x'] + lw[0]['w'])
+        if 3 <= gap_ <= 14:                              # 'D1/2/3/4Relevant' (2008 MJ 05) touches: 8 pt too
+            continue
+        tx0_ = lw[1]['x']
+        d_ = -(gap_ - 8)
+        for t in lines[k]:
+            if t['x'] >= tx0_ - 0.5:
+                mv[id(t)] = d_
+        for k2 in ks[ks.index(k) + 1:]:                  # its hanging lines (start under the text, no code)
+            l2 = sorted([t for t in lines[k2] if t.get('s', 11) >= 9], key=lambda t: t['x'])
+            if not l2 or abs(l2[0]['x'] - tx0_) > 3 or code_.fullmatch(l2[0]['t']):
+                break
+            for t in lines[k2]:
+                mv[id(t)] = d_
+    for k in ks:
+        lw = sorted([t for t in lines[k] if t.get('s', 11) >= 9], key=lambda t: t['x'])
+        txt_ = ' '.join(t['t'] for t in lw)
+        if lw and re.search(r'\(\d+ marks?\)\s*$', txt_) and not code_.fullmatch(lw[0]['t']) and lw[0]['x'] < 0.4 * u['w']:
+            d_ = cl_ - lw[0]['x']
+            for t in lines[k]:
+                mv[id(t)] = d_
+                bold.add(id(t))
+    if not mv and not bold:
+        return u
+    mt_ = [t for t in tx if mv.get(id(t))]
+    nl_ = []
+    for l in u['lines']:                                 # underlines of moved words go with them
+        b_ = MP._bbox(l['d'])
+        if b_ and b_[3] - b_[1] < 1.6 and 2 < b_[2] - b_[0] < 0.5 * u['w']:
+            t_ = next((t for t in mt_ if abs(b_[1] - t['y']) < 4 and b_[0] < t['x'] + t['w'] and b_[2] > t['x']), None)
+            if t_ is not None:
+                l = {**l, 'd': _map_path(l['d'], lambda x, d_=mv[id(t_)]: x + d_, lambda y: y)}
+        nl_.append(l)
+    return dict(u, lines=nl_, text=[dict(t, x=round(t['x'] + mv.get(id(t), 0), 2), **({'b': 1} if id(t) in bold else {})) for t in tx])
+
+
+def _alev09_head_down(uniq):
+    """9702 2007-09 papers 3 / 5 (Dhruv r76 655, chosen: 'top of its own row'): a skill / planning heading printed ABOVE a
+    point ('Table of results (2 marks)', 'Quality of data', 'Graph (3 marks)') ended the unit before it - shown at the bottom
+    of the wrong row. Trailing heading lines (every large word bold, no label, no mark, no 'Total') move to the top of the
+    next unit; that unit's text and rules move down by the heading's height."""
+    out = list(uniq)
+    for k_ in range(len(out) - 1):
+        r, u = out[k_]
+        lines = {}
+        for t in sorted(u['text'], key=lambda t: (t['y'], t['x'])):
+            kk = next((a for a in lines if abs(a - t['y']) < 2.5), t['y'])
+            lines.setdefault(kk, []).append(t)
+        ks = sorted(lines)
+        head = []
+        for kk in reversed(ks):
+            lw = sorted(lines[kk], key=lambda t: t['x'])
+            big = [t for t in lw if t.get('s', 11) >= 9]
+            if not big or not all(t.get('b') for t in big) or LABEL_RE.match(big[0]['t']) or COMBO_RE.match(big[0]['t']) \
+                    or any(re.fullmatch(r'\[?\d{1,2}\]?', t['t']) and t['x'] > 0.55 * u['w'] for t in lw) \
+                    or any('Total' in t['t'] for t in lw) or big[0]['x'] > 0.4 * u['w']:
+                break
+            head.insert(0, kk)
+        if not head or len(head) == len(ks):
+            continue
+        r2, u2 = out[k_ + 1]
+        y0_ = head[0] - 9.5                            # the heading block's top (line centre - ascent)
+        dy_ = round(head[-1] - head[0] + 13.7, 2)      # its height, one line gap under it
+        moved = [dict(t, y=round(t['y'] - (head[0] - 13.0), 2)) for kk in head for t in lines[kk]]
+        keep = [t for kk in ks if kk not in head for t in lines[kk]]
+        y_cut = head[0] - 9.5
+        out[k_] = (r, dict(u, text=keep, lines=[l for l in u['lines'] if (b_ := MP._bbox(l['d'])) is None or b_[1] < y_cut],
+                          h=round(max(0.0, min(u['h'], max([t['y'] + 4 for t in keep] + [0]))), 2)))
+        t2 = [dict(t, y=round(t['y'] + dy_, 2)) for t in u2['text']]
+        l2 = [dict(l, d=_map_path(l['d'], lambda a: a, lambda a, d_=dy_: a + d_)) for l in u2['lines']]
+        f2 = [dict(f, y=round(f['y'] + dy_, 2)) if isinstance(f, dict) and 'y' in f else f for f in (u2.get('figs') or [])]
+        out[k_ + 1] = (r2, dict(u2, text=moved + t2, lines=l2, figs=f2, h=round(u2['h'] + dy_, 2)))
+    return out
+
+
 def _alev09_heads(u, prac=False):
     """9702 2007-2009 papers 3 / 5 (A6 634): skill / planning headings ('Graph (3 marks)', 'Quality of data', '2 Analysis,
     ...') are printed at the number column, left of the answer text; a unit holding one made every labelled line of that
@@ -1635,7 +1770,8 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                 if MP.ALEVEL and t['t'] == 'total' and any(abs(o['y'] - t['y']) < 2.5 and o['x'] < t['x'] and re.search(r'[a-z]{2}', o['t'])
                                                           for o in ws):
                     continue                      # (9702 478) '... put a ringed total [4]': a word in the sentence, its mark stays
-                if MP.ALEVEL and t['t'] == 'Total':        # (9702 A2) '... plotted.  Total length of bar must ...': a sentence word
+                if MP.ALEVEL and t['t'] in ('Total', 'total'):   # (9702 A2) '... plotted.  Total length of bar must ...': a sentence word
+                    #   (A6 r76 654, 2009 ON 22 6(a) 'total resistance in series = 2R': 'total' and the '2' had been dropped)
                     nx_ = min((o for o in ws if abs(o['y'] - t['y']) < 2.5 and o['x'] > t['x']), key=lambda o: o['x'], default=None)
                     if nx_ is not None and re.fullmatch(r'[a-z]{2,}[a-z.,;]*', nx_['t']):
                         continue
@@ -5625,8 +5761,13 @@ def build(q, store):
     uniq = _common_columns(uniq)
     if MP.ALEVEL and any(0x80 <= ord(c_) < 0xA0 for _, u in uniq for t in u['text'] for c_ in t['t']):
         uniq = [(r, dict(u, text=[dict(t, t=_c1252(t['t'])) for t in u['text']])) for r, u in uniq]   # (A6 637)
+    if MP.ALEVEL and 2007 <= int(q['id'].split('_')[1][:4]) <= 2009:
+        uniq = [(r, _alev09_plus(u)) for r, u in uniq]     # (A6 r76 658)
     if MP.ALEVEL and 2007 <= int(q['id'].split('_')[1][:4]) <= 2009 and (q.get('paper') or {}).get('paper') in (3, 5):
         uniq = [(r, _alev09_heads(u, (q.get('paper') or {}).get('paper') == 3)) for r, u in uniq]   # (A6 634)
+        if (q.get('paper') or {}).get('paper') == 5 and q['id'].endswith('_q01'):   # the planning question only
+            uniq = [(r, _alev09_plan(u)) for r, u in uniq]   # (A6 r76 657)
+        uniq = _alev09_head_down(uniq)                # (A6 r76 655) a heading belongs to the point under it
         cut_ = False                                  # (A6 650, 2008 ON 05) 'Summary of shorthand notation which may be used in
         for k_, (r, u) in enumerate(uniq):            # annotating scripts' printed after the last question: not its scheme
             if cut_:
@@ -5788,6 +5929,64 @@ def build(q, store):
                 for t in v['text']:
                     if t['t'] == '→' and t.get('f') == 'sans':
                         t['f'] = 'symbol'
+        if MP.ALEVEL and 2007 <= int(q['id'].split('_')[1][:4]) <= 2009 and (q.get('paper') or {}).get('paper') in (3, 5):
+            ql_ = (first.get('new_edges') or [44.0])[0]   # (A6 r76 655) a heading moved to the top of its
+            fx_ = sorted(min(t['x'] for t in r_['text'] if t['x'] >= ql_) for r_ in out[1:]
+                         if any(ql_ <= t['x'] < W - 44 for t in r_['text']))
+            ax_ = fx_[len(fx_) // 4] if fx_ else ql_ + 5
+            for r_ in out[1:]:                        # (A6 r76 655) a lone bold heading printed indented ('1(d)  Conclusions',
+                a_ = [t for t in r_['text'] if ql_ <= t['x'] < W - 44]   # 2009 MJ 32) starts at the answer left
+                if a_ and all(t.get('b') for t in a_ if t.get('s', 11) >= 9) and min(t['x'] for t in a_) > ax_ + 10 \
+                        and not any(t['t'].lower().startswith('total') for t in r_['text']) \
+                        and max(t['y'] for t in a_) - min(t['y'] for t in a_) < 3:
+                    d_ = min(t['x'] for t in a_) - ax_
+                    r_['text'] = [dict(t, x=round(t['x'] - d_, 2)) if ql_ <= t['x'] < W - 44 else t for t in r_['text']]
+            for i_ in range(2, len(out)):             # point's unit is that row's first sub-row: the Q label (and the row rule)
+                n_ = out[i_]                          # go up to it (over every heading stacked above it in the unit)
+                if n_.get('cont') or not any(t['x'] < ql_ for t in n_['text']):
+                    continue
+                j_ = i_
+                while j_ - 1 >= 1 and out[j_ - 1].get('cont') \
+                        and not any(t['x'] < ql_ for t in out[j_ - 1]['text']) and out[j_ - 1]['text'] \
+                        and all(t.get('b') for t in out[j_ - 1]['text'] if t.get('s', 11) >= 9 and t['x'] < W - 44):
+                    j_ -= 1
+                if j_ == i_:
+                    continue
+                v = out[j_]
+                labs_ = [t for t in n_['text'] if t['x'] < ql_]
+                n_['text'] = [t for t in n_['text'] if t['x'] >= ql_]
+                v['text'] = v['text'] + [dict(t, y=min([o['y'] for o in v['text']] + [t['y']])) for t in labs_]
+                v.pop('cont', None)
+                n_['cont'] = True
+                def _bot(r_, x0_):                    # the row's bottom rule from x0_ (0: across Q, ql_: answer only)
+                    for k2, l in enumerate(r_['lines']):
+                        b_ = MP._bbox(l['d'])
+                        if b_ and b_[3] - b_[1] < 1 and abs(b_[3] - r_['h']) < 1 and b_[2] - b_[0] > 0.5 * W:
+                            r_['lines'][k2] = {**l, 'd': 'M%.2f %.2fL%.2f %.2fL%.2f %.2fL%.2f %.2fZ' % (
+                                x0_, b_[1], b_[2], b_[1], b_[2], b_[3], x0_, b_[3])}
+                _bot(out[i_ - 1], ql_)
+                if j_ - 1 >= 1:
+                    _bot(out[j_ - 1], 0.0)
+            for i_ in range(1, len(out)):             # (A6 r76 656) 'Max 4  Max 4' printed under a limitations table: its 8
+                v = out[i_]                           # goes beside the table head, the line goes (the head says '(4 max)')
+                ans_ = [t for t in v['text'] if ql_ <= t['x'] < W - 44]
+                if ans_ and all(re.fullmatch(r'[Mm]ax\.?|\d', t['t']) for t in ans_) and any(t['t'].lower().startswith('max') for t in ans_):
+                    tab_ = next((k_ for k_ in range(i_ - 1, 0, -1) if out[k_]['lines']), None)
+                    if tab_ is not None:
+                        mk_ = [t for t in v['text'] if t['x'] >= W - 44]
+                        tv_ = out[tab_]
+                        y_ = min([t['y'] for t in tv_['text'] if ql_ <= t['x'] < W - 44] + [14.0])
+                        tv_['text'] = [t for t in tv_['text'] if t['x'] < W - 44] + [dict(t, y=round(max(y_, 14.0), 2)) for t in mk_]
+                        v['text'] = []
+            out = [v for v in out if v['text'] or v['lines'] or v.get('figs') or v.get('images')]
+            for i_ in range(1, len(out)):             # (A6 r76 656) notes printed indented under a limitations table start at
+                v = out[i_]                           # the cell's text left like every other line ('X - Other valid ...')
+                if not v.get('cont') or not any(out[k_]['lines'] for k_ in (i_ - 1, i_ - 2) if k_ >= 1) or v['lines']:
+                    continue
+                ans_ = [t for t in v['text'] if ql_ <= t['x'] < W - 44]
+                if ans_ and min(t['x'] for t in ans_) > ql_ + 40:
+                    d_ = round(ql_ + 5 - min(t['x'] for t in ans_), 2)
+                    v['text'] = [dict(t, x=round(t['x'] + d_, 2)) if ql_ <= t['x'] < W - 44 else t for t in v['text']]
         return {'w': W, 'h': round(sum(v['h'] for v in out), 2), 'rows': out, 'problems': [], 'modes': modes,
                 'printed_total': None, 'info': {k: first[k] for k in ('edges', 'new_edges', 'new_w')}, 'has_header': True}
     widths = MP.column_widths(units)

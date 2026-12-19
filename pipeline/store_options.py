@@ -66,6 +66,7 @@ def labels(page, box, reach=30):
 
 
 CHEM_LETTERS = False         # set by store.build for chemistry
+ALEV_OLD = False             # set by store.build: 9702 2007-2009 (A6 r76 653: letters printed 35 pt above the drawings)
 
 
 def _segments(page, box, detail=False):
@@ -337,6 +338,8 @@ def diagram_options(page, box, with_labels=False, strict=False):
     The crop is cut into the grid the letters are printed in; every drawn piece and word goes to the
     option whose cell holds its centre."""
     lab = labels(page, box)
+    if ALEV_OLD and sorted(lab) != list(LETTERS):
+        lab = labels(page, box, reach=45)             # (A6 653, 2007 ON 01 q11: the letter row 35 pt above the arrows)
     if sorted(lab) != list(LETTERS) or any(len(v) != 1 for v in lab.values()):
         return None
     lab = {k: v[0] for k, v in lab.items()}
@@ -425,7 +428,11 @@ def diagram_options(page, box, with_labels=False, strict=False):
             if (regions[ks[i]] & regions[ks[j]]).get_area() > 0.15 * min(regions[ks[i]].get_area(), regions[ks[j]].get_area()):
                 return None                   # the drawings interlock: one figure with labels on it
     areas = sorted(r.get_area() for r in regions.values())
-    if areas[0] < 0.2 * areas[-1]:             # four options are drawings of about the same size
+    if ALEV_OLD:                               # (A6 653) arrows as options: a vertical arrow is thin - compare their extents
+        areas = sorted(max(r.width, r.height) for r in regions.values())
+        if areas[0] < 0.3 * areas[-1]:
+            return None
+    elif areas[0] < 0.2 * areas[-1]:           # four options are drawings of about the same size
         return None
     crops = {k: (ink[k] + (-1.5, -1.5, 1.5, 1.5)) if not ink[k].is_empty else regions[k] for k in LETTERS}
     # final test: every drawn piece and label near the options is shown WHOLE in exactly one option picture
