@@ -77,7 +77,8 @@
 "status": "passed",
 "note": "extra 1-1.5 %: the '1/2' drawn 1.3x (r75 628, Dhruv: all years) - nothing missing",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2007MJ_01_q05",
@@ -102,7 +103,8 @@
 "status": "passed",
 "note": "options in a table / beside a diagram: in the question picture",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2007MJ_01_q40",
@@ -114,7 +116,8 @@
 "status": "passed",
 "note": "editable text 89-96 %: blank / picture glyphs of old subsets",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2007MJ_02_q01",
@@ -126,7 +129,8 @@
 "status": "passed",
 "note": "extra 1-1.5 %: the '1/2' drawn 1.3x (r75 628, Dhruv: all years) - nothing missing",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2007MJ_02_q01",
@@ -138,7 +142,8 @@
 "status": "passed",
 "note": "extra 1-1.5 %: the '1/2' drawn 1.3x (r75 628, Dhruv: all years) - nothing missing",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2007MJ_02_q02",
@@ -150,7 +155,8 @@
 "status": "passed",
 "note": "extra 1-1.5 %: the '1/2' drawn 1.3x (r75 628, Dhruv: all years) - nothing missing",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2007MJ_02_q02",
@@ -162,7 +168,8 @@
 "status": "passed",
 "note": "extra 1-1.5 %: the '1/2' drawn 1.3x (r75 628, Dhruv: all years) - nothing missing",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2007MJ_02_q03",
@@ -174,7 +181,8 @@
 "status": "passed",
 "note": "extra 1-1.5 %: the '1/2' drawn 1.3x (r75 628, Dhruv: all years) - nothing missing",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2007MJ_02_q03",
@@ -186,7 +194,8 @@
 "status": "passed",
 "note": "extra 1-1.5 %: the '1/2' drawn 1.3x (r75 628, Dhruv: all years) - nothing missing",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2007MJ_04_q03",
@@ -198,7 +207,8 @@
 "status": "passed",
 "note": "extra 1-1.5 %: the '1/2' drawn 1.3x (r75 628, Dhruv: all years) - nothing missing",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2007MJ_04_q03",
@@ -210,7 +220,8 @@
 "status": "passed",
 "note": "extra 1-1.5 %: the '1/2' drawn 1.3x (r75 628, Dhruv: all years) - nothing missing",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2007MJ_04_q05",
@@ -222,7 +233,8 @@
 "status": "passed",
 "note": "extra 1-1.5 %: the '1/2' drawn 1.3x (r75 628, Dhruv: all years) - nothing missing",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2007MJ_04_q06",
@@ -234,7 +246,8 @@
 "status": "passed",
 "note": "extra 1-1.5 %: the '1/2' drawn 1.3x (r75 628, Dhruv: all years) - nothing missing",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2007MJ_04_q06",
@@ -246,7 +259,8 @@
 "status": "passed",
 "note": "extra 1-1.5 %: the '1/2' drawn 1.3x (r75 628, Dhruv: all years) - nothing missing",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2007MJ_04_q08",
@@ -258,7 +272,8 @@
 "status": "passed",
 "note": "extra 1-1.5 %: the '1/2' drawn 1.3x (r75 628, Dhruv: all years) - nothing missing",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2007MJ_05_q01",
@@ -295,6 +310,19 @@
 "rid": "f5c3db530c",
 "status": "passed",
 "note": "limitations / values tables drawn as ruled tables (2010-16 rules, 517 / 531 / 629) - looked at in every render",
+"pattern": null,
+"from": "pass2",
+"pass2": "gone"
+},
+{
+"qid": "9702_2007MJ_05_q02",
+"check": "ms_table",
+"detail": "row 17: table / graph drawn as lines",
+"part": "",
+"blocking": false,
+"rid": "7a60b81b11",
+"status": "open",
+"note": "",
 "pattern": null,
 "from": "pass2"
 },
@@ -438,7 +466,8 @@
 "status": "passed",
 "note": "limitations / values tables drawn as ruled tables (2010-16 rules, 517 / 531 / 629) - looked at in every render",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2007ON_32_q01",
@@ -606,7 +635,8 @@
 "status": "passed",
 "note": "planning codes A1 / A2 / B1 printed inside the answer text: data",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2008MJ_05_q01",
@@ -618,7 +648,8 @@
 "status": "passed",
 "note": "limitations / values tables drawn as ruled tables (2010-16 rules, 517 / 531 / 629) - looked at in every render",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2008MJ_05_q02",
@@ -630,7 +661,8 @@
 "status": "passed",
 "note": "limitations / values tables drawn as ruled tables (2010-16 rules, 517 / 531 / 629) - looked at in every render",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2008MJ_31_q01",
@@ -655,7 +687,8 @@
 "status": "passed",
 "note": "limitations table one row 2(f) (518) / theory 4(b) printed without romans: as printed",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2008MJ_31_q02",
@@ -836,7 +869,8 @@
 "status": "passed",
 "note": "limitations / values tables drawn as ruled tables (2010-16 rules, 517 / 531 / 629) - looked at in every render",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2008ON_31_q02",
@@ -965,7 +999,8 @@
 "status": "passed",
 "note": "planning codes A1 / A2 / B1 printed inside the answer text: data",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2009MJ_05_q01",
@@ -977,7 +1012,8 @@
 "status": "passed",
 "note": "planning codes A1 / A2 / B1 printed inside the answer text: data",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2009MJ_05_q01",
@@ -1028,7 +1064,8 @@
 "status": "passed",
 "note": "limitations / values tables drawn as ruled tables (2010-16 rules, 517 / 531 / 629) - looked at in every render",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2009MJ_21",
@@ -1053,7 +1090,8 @@
 "status": "passed",
 "note": "13 of 11: either / or alternatives (M1 A1 twice) as printed",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2009MJ_21_q04",
@@ -1065,7 +1103,8 @@
 "status": "passed",
 "note": "limitations table one row 2(f) (518) / theory 4(b) printed without romans: as printed",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2009MJ_22",
@@ -1090,7 +1129,8 @@
 "status": "passed",
 "note": "editable text 89-96 %: blank / picture glyphs of old subsets",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2009MJ_22_q04",
@@ -1102,7 +1142,8 @@
 "status": "passed",
 "note": "limitations table one row 2(f) (518) / theory 4(b) printed without romans: as printed",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2009MJ_31_q02",
@@ -1153,7 +1194,8 @@
 "status": "passed",
 "note": "planning codes A1 / A2 / B1 printed inside the answer text: data",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2009MJ_32_q02",
@@ -1165,7 +1207,8 @@
 "status": "passed",
 "note": "planning codes A1 / A2 / B1 printed inside the answer text: data",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2009MJ_32_q02",
@@ -1177,7 +1220,8 @@
 "status": "passed",
 "note": "limitations / values tables drawn as ruled tables (2010-16 rules, 517 / 531 / 629) - looked at in every render",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2009ON_11_q03",
@@ -1241,7 +1285,8 @@
 "status": "passed",
 "note": "limitations / values tables drawn as ruled tables (2010-16 rules, 517 / 531 / 629) - looked at in every render",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2009ON_22_q07",
@@ -1344,7 +1389,8 @@
 "status": "passed",
 "note": "limitations / values tables drawn as ruled tables (2010-16 rules, 517 / 531 / 629) - looked at in every render",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2009ON_34_q02",
@@ -1525,7 +1571,8 @@
 "status": "passed",
 "note": "planning codes A1 / A2 / B1 printed inside the answer text: data",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2009ON_51_q01",
@@ -1537,7 +1584,8 @@
 "status": "passed",
 "note": "planning codes A1 / A2 / B1 printed inside the answer text: data",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2009ON_51_q02",
@@ -1575,7 +1623,8 @@
 "status": "passed",
 "note": "planning codes A1 / A2 / B1 printed inside the answer text: data",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2009ON_52_q01",
@@ -1587,7 +1636,8 @@
 "status": "passed",
 "note": "planning codes A1 / A2 / B1 printed inside the answer text: data",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2009ON_52_q02",

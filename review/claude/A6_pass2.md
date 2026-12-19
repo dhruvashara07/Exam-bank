@@ -1,226 +1,75 @@
 # A6 pass 2 (diff against pass 1)
 
-Reasons: 122; verified 23, NOT FIXED 4, NEW 38; changed questions 160 (139 collateral).
+Reasons: 123; verified 21, NOT FIXED 0, NEW 1; changed questions 47 (33 collateral).
 
 Look only at: NOT FIXED, NEW and COLLATERAL changes (each is set to fixed / passed / ask).
 
 ## not fixed
 
-- 14f8ae4413 9702_2009MJ_31_q02 flag.flag: part marks from the mark scheme add up to 16 of 20
-- b705f5ee94 9702_2009ON_41_q03 ms_marksum: Marks column adds up to 0, question has 9 (hint: Guidance / max / OR rows give false hits)
-- ae0ed61236 9702_2009ON_41_q04 ms_marksum: Marks column adds up to 10, question has 12 (hint: Guidance / max / OR rows give false hits)
-- 5a047df057 9702_2009ON_42_q02 ms_marksum: Marks column adds up to 8, question has 11 (hint: Guidance / max / OR rows give false hits)
 
 ## NEW
 
-- 9e5c5ad8b3 9702_2007MJ_01_q40 checks.text: editable text has 89% of the printed words
-- 3aad718421 9702_2007MJ_01_q28 flag.flag: options not found as text (likely in a table or diagrams)
-- 9ba440aecf 9702_2007MJ_01_q02 verify: 2: missing 0.0% extra 1.0%
-- 336b7041eb 9702_2007MJ_02_q01 verify: 1(a): missing 0.0% extra 1.3%
-- 9ac66894f6 9702_2007MJ_02_q01 verify: 1(a)(ii) ms: missing 0.0% extra 1.5%
-- eb062060c6 9702_2007MJ_02_q02 verify: 2(b) ms: missing 0.0% extra 1.4%
-- 5a86142005 9702_2007MJ_02_q02 verify: 2(c)(ii) ms: missing 0.0% extra 1.2%
-- 9ef9f016b8 9702_2007MJ_02_q03 verify: 3(c)(i) ms: missing 0.0% extra 1.5%
-- 10980582a7 9702_2007MJ_02_q03 verify: 3(c)(ii) ms: missing 0.0% extra 1.5%
-- c2800a1614 9702_2007MJ_04_q03 verify: 3(c) ms: missing 0.0% extra 1.3%
-- 6bac7faf4f 9702_2007MJ_04_q03 verify: 3(d)(i) ms: missing 0.0% extra 1.1%
-- bec0eea787 9702_2007MJ_04_q05 verify: 5(a)(iii) ms: missing 0.0% extra 1.2%
-- 69226eb2fd 9702_2007MJ_04_q06 verify: 6(b)(ii) ms: missing 0.0% extra 1.1%
-- 6315f98e3e 9702_2007MJ_04_q06 verify: 6(b)(iii) ms: missing 0.0% extra 1.1%
-- a684ce3083 9702_2007MJ_04_q08 verify: 8(b)(ii) ms: missing 0.0% extra 1.2%
-- f5c3db530c 9702_2007MJ_05_q02 ms_table: 2(b): table / graph drawn as lines
-- 9338276c55 9702_2007ON_05_q02 ms_table: row 7: table / graph drawn as lines
-- 8d13a57cd8 9702_2008MJ_05_q01 ms_table: row 12: table / graph drawn as lines
-- 081fba842c 9702_2008MJ_05_q02 ms_table: 2(b): table / graph drawn as lines
-- 62838b0418 9702_2008ON_05_q02 ms_table: 2(b): table / graph drawn as lines
-- e0df2ae06f 9702_2009MJ_05_q02 ms_table: 2(b): table / graph drawn as lines
-- 8f222309d4 9702_2009MJ_21_q02 ms_marksum: Marks column adds up to 13, question has 11 (hint: Guidance / max / OR rows give false hits)
-- 674ac0f0d9 9702_2009MJ_22_q01 checks.text: editable text has 96% of the printed words
-- 9c1408906d 9702_2009MJ_32_q02 ms_table: row 20: table / graph drawn as lines
-- cbcad1fd7f 9702_2009ON_22_q06 ms_table: 6(c): table / graph drawn as lines
-- 9be269d883 9702_2009ON_33_q02 ms_table: 2(h): table / graph drawn as lines
-- 98e17ff138 9702_2008MJ_05_q01 ms_sweep: code in answer A2
-- 87a9be15d0 9702_2009MJ_05_q01 ms_sweep: code in answer A1
-- 3907fcb243 9702_2009MJ_05_q01 ms_sweep: code in answer A2
-- e4c2a1dc4c 9702_2009MJ_32_q02 ms_sweep: code in answer B1
-- 100d613ba9 9702_2009MJ_32_q02 ms_sweep: code in answer B2
-- 137ea42d6b 9702_2009ON_51_q01 ms_sweep: code in answer A1
-- 0ab3aaa454 9702_2009ON_51_q01 ms_sweep: code in answer A2
-- e5e2e03859 9702_2009ON_52_q01 ms_sweep: code in answer A1
-- d9ea9a744e 9702_2009ON_52_q01 ms_sweep: code in answer A2
-- 06748fa11c 9702_2008MJ_31_q02 ms_align: 2(f)(parent)
-- a268487b49 9702_2009MJ_21_q04 ms_align: 4(b)(parent)
-- ce81304943 9702_2009MJ_22_q04 ms_align: 4(b)(parent)
+- 7a60b81b11 9702_2007MJ_05_q02 ms_table: row 17: table / graph drawn as lines
 
 ## Changed questions
 
-- 9702_2007MJ_01_q26 [q] COLLATERAL
-- 9702_2007MJ_01_q27 [added] COLLATERAL
-- 9702_2007MJ_01_q28 [added] COLLATERAL
-- 9702_2007MJ_01_q29 [added] COLLATERAL
-- 9702_2007MJ_01_q30 [added] COLLATERAL
-- 9702_2007MJ_01_q31 [added] COLLATERAL
-- 9702_2007MJ_01_q32 [added] COLLATERAL
-- 9702_2007MJ_01_q33 [added] COLLATERAL
-- 9702_2007MJ_01_q34 [added] COLLATERAL
-- 9702_2007MJ_01_q35 [added] COLLATERAL
-- 9702_2007MJ_01_q36 [added] COLLATERAL
-- 9702_2007MJ_01_q37 [added] COLLATERAL
-- 9702_2007MJ_01_q38 [added] COLLATERAL
-- 9702_2007MJ_01_q39 [added] COLLATERAL
-- 9702_2007MJ_01_q40 [added] COLLATERAL
-- 9702_2007MJ_02_q01 [ms] COLLATERAL
-- 9702_2007MJ_02_q02 [ms] COLLATERAL
-- 9702_2007MJ_02_q03 [ms] COLLATERAL
 - 9702_2007MJ_02_q04 [ms] COLLATERAL
-- 9702_2007MJ_02_q05 [ms] COLLATERAL
 - 9702_2007MJ_02_q06 [ms] COLLATERAL
-- 9702_2007MJ_04_q01 [ms] COLLATERAL
-- 9702_2007MJ_04_q03 [ms] COLLATERAL
-- 9702_2007MJ_04_q05 [ms] COLLATERAL
-- 9702_2007MJ_04_q07 [ms] COLLATERAL
-- 9702_2007MJ_05_q01 [ms] COLLATERAL
-- 9702_2007MJ_05_q02 [ms] COLLATERAL
-- 9702_2007MJ_31_q01 [ms] COLLATERAL
-- 9702_2007MJ_31_q02 [ms] COLLATERAL
-- 9702_2007MJ_32_q01 [ms] COLLATERAL
-- 9702_2007MJ_32_q02 [ms] COLLATERAL
-- 9702_2007ON_02_q05 [ms] COLLATERAL
-- 9702_2007ON_04_q01 [ms] COLLATERAL
-- 9702_2007ON_04_q03 [ms] COLLATERAL
-- 9702_2007ON_04_q04 [ms] COLLATERAL
-- 9702_2007ON_04_q05 [ms] COLLATERAL
-- 9702_2007ON_04_q07 [ms] COLLATERAL
-- 9702_2007ON_04_q09 [ms] COLLATERAL
-- 9702_2007ON_04_q10 [ms] COLLATERAL
-- 9702_2007ON_04_q11 [ms] COLLATERAL
-- 9702_2007ON_05_q01 [ms] COLLATERAL
-- 9702_2007ON_05_q02 [ms] COLLATERAL
+- 9702_2007MJ_04_q09 [ms] COLLATERAL
+- 9702_2007MJ_05_q01 [q+ms] COLLATERAL
+- 9702_2007MJ_05_q02 [q+ms] COLLATERAL
+- 9702_2007MJ_31_q01 [q+ms] COLLATERAL
+- 9702_2007MJ_31_q02 [q+ms] COLLATERAL
+- 9702_2007ON_01_q11 [q] COLLATERAL
+- 9702_2007ON_01_q23 [q] COLLATERAL
+- 9702_2007ON_01_q30 [q] COLLATERAL
+- 9702_2007ON_01_q38 [q] COLLATERAL
+- 9702_2007ON_01_q39 [q] COLLATERAL
+- 9702_2007ON_01_q40 [q] COLLATERAL
+- 9702_2007ON_05_q01 [q+ms] COLLATERAL
+- 9702_2007ON_05_q02 [q+ms] COLLATERAL
 - 9702_2007ON_31_q01 [q+ms] COLLATERAL
 - 9702_2007ON_31_q02 [q+ms] COLLATERAL
-- 9702_2007ON_32_q01 [q+ms] COLLATERAL
+- 9702_2007ON_32_q01 [ms] COLLATERAL
 - 9702_2007ON_32_q02 [ms] COLLATERAL
-- 9702_2008MJ_02_q02 [ms] COLLATERAL
-- 9702_2008MJ_02_q03 [ms] COLLATERAL
-- 9702_2008MJ_02_q04 [ms] COLLATERAL
-- 9702_2008MJ_02_q05 [ms] COLLATERAL
 - 9702_2008MJ_02_q07 [ms] COLLATERAL
-- 9702_2008MJ_04_q01 [ms] COLLATERAL
-- 9702_2008MJ_04_q02 [ms] COLLATERAL
-- 9702_2008MJ_04_q03 [q+ms] COLLATERAL
-- 9702_2008MJ_04_q04 [ms] COLLATERAL
-- 9702_2008MJ_04_q05 [ms] COLLATERAL
-- 9702_2008MJ_04_q06 [ms] COLLATERAL
-- 9702_2008MJ_04_q07 [ms] COLLATERAL
-- 9702_2008MJ_04_q08 [ms] COLLATERAL
-- 9702_2008MJ_04_q10 [ms] COLLATERAL
-- 9702_2008MJ_04_q11 [ms] COLLATERAL
-- 9702_2008MJ_04_q12 [ms] COLLATERAL
-- 9702_2008MJ_05_q01 [ms] expected
-- 9702_2008MJ_05_q02 [ms] COLLATERAL
-- 9702_2008MJ_31_q01 [ms] expected
+- 9702_2008MJ_05_q01 [q+ms] expected
+- 9702_2008MJ_05_q02 [q] COLLATERAL
+- 9702_2008MJ_31_q01 [q+ms] expected
 - 9702_2008MJ_31_q02 [q+ms] expected
-- 9702_2008MJ_32_q01 [ms] COLLATERAL
-- 9702_2008MJ_32_q02 [ms] expected
-- 9702_2008ON_02_q03 [ms] COLLATERAL
-- 9702_2008ON_02_q04 [ms] COLLATERAL
-- 9702_2008ON_02_q05 [ms] COLLATERAL
-- 9702_2008ON_02_q06 [ms] COLLATERAL
-- 9702_2008ON_02_q07 [ms] COLLATERAL
-- 9702_2008ON_02_q08 [ms] COLLATERAL
-- 9702_2008ON_04_q01 [ms] COLLATERAL
-- 9702_2008ON_04_q02 [ms] COLLATERAL
-- 9702_2008ON_04_q05 [ms] COLLATERAL
-- 9702_2008ON_04_q06 [ms] COLLATERAL
-- 9702_2008ON_04_q07 [ms] COLLATERAL
-- 9702_2008ON_04_q08 [ms] COLLATERAL
-- 9702_2008ON_04_q09 [ms] COLLATERAL
-- 9702_2008ON_04_q10 [ms] COLLATERAL
-- 9702_2008ON_04_q11 [ms] COLLATERAL
-- 9702_2008ON_05_q01 [ms] COLLATERAL
-- 9702_2008ON_05_q02 [ms] expected
-- 9702_2008ON_31_q01 [ms] COLLATERAL
+- 9702_2008MJ_32_q01 [q+ms] COLLATERAL
+- 9702_2008MJ_32_q02 [q+ms] expected
+- 9702_2008ON_05_q01 [q] COLLATERAL
+- 9702_2008ON_05_q02 [q+ms] expected
+- 9702_2008ON_31_q01 [q+ms] COLLATERAL
 - 9702_2008ON_31_q02 [q+ms] expected
-- 9702_2008ON_32_q01 [q+ms] COLLATERAL
-- 9702_2008ON_32_q02 [q+ms] expected
-- 9702_2009MJ_01_q33 [q] COLLATERAL
-- 9702_2009MJ_04_q01 [ms] COLLATERAL
-- 9702_2009MJ_04_q02 [ms] COLLATERAL
-- 9702_2009MJ_04_q03 [ms] COLLATERAL
-- 9702_2009MJ_04_q04 [ms] COLLATERAL
-- 9702_2009MJ_04_q05 [ms] COLLATERAL
-- 9702_2009MJ_04_q06 [q+ms] COLLATERAL
-- 9702_2009MJ_04_q07 [ms] COLLATERAL
-- 9702_2009MJ_04_q08 [ms] COLLATERAL
-- 9702_2009MJ_04_q09 [ms] COLLATERAL
-- 9702_2009MJ_04_q11 [q+ms] COLLATERAL
-- 9702_2009MJ_04_q13 [ms] COLLATERAL
+- 9702_2008ON_32_q01 [q] COLLATERAL
+- 9702_2008ON_32_q02 [q] expected
+- 9702_2009MJ_04_q06 [ms] COLLATERAL
 - 9702_2009MJ_05_q01 [q+ms] expected
 - 9702_2009MJ_05_q02 [q+ms] expected
-- 9702_2009MJ_21_q01 [added] COLLATERAL
-- 9702_2009MJ_21_q02 [added] COLLATERAL
-- 9702_2009MJ_21_q03 [added] COLLATERAL
-- 9702_2009MJ_21_q04 [added] COLLATERAL
-- 9702_2009MJ_21_q05 [added] COLLATERAL
-- 9702_2009MJ_21_q06 [added] COLLATERAL
-- 9702_2009MJ_21_q07 [added] COLLATERAL
-- 9702_2009MJ_21_q08 [added] COLLATERAL
-- 9702_2009MJ_22_q01 [added] COLLATERAL
-- 9702_2009MJ_22_q02 [added] COLLATERAL
-- 9702_2009MJ_22_q03 [added] COLLATERAL
-- 9702_2009MJ_22_q04 [added] COLLATERAL
-- 9702_2009MJ_22_q05 [added] COLLATERAL
-- 9702_2009MJ_22_q06 [added] COLLATERAL
-- 9702_2009MJ_22_q07 [added] COLLATERAL
-- 9702_2009MJ_22_q08 [added] COLLATERAL
-- 9702_2009MJ_31_q01 [q+ms] COLLATERAL
-- 9702_2009MJ_31_q02 [q+ms] expected
-- 9702_2009MJ_32_q01 [ms] COLLATERAL
+- 9702_2009MJ_22_q01 [ms] COLLATERAL
+- 9702_2009MJ_31_q01 [q] COLLATERAL
+- 9702_2009MJ_31_q02 [q] COLLATERAL
+- 9702_2009MJ_32_q01 [q+ms] COLLATERAL
 - 9702_2009MJ_32_q02 [q+ms] expected
-- 9702_2009ON_11_q34 [q] COLLATERAL
-- 9702_2009ON_21_q03 [ms] COLLATERAL
-- 9702_2009ON_21_q06 [ms] COLLATERAL
-- 9702_2009ON_22_q02 [ms] COLLATERAL
-- 9702_2009ON_22_q03 [ms] COLLATERAL
-- 9702_2009ON_22_q04 [ms] COLLATERAL
-- 9702_2009ON_22_q06 [q+ms] COLLATERAL
-- 9702_2009ON_31_q01 [ms] COLLATERAL
+- 9702_2009ON_22_q06 [ms] COLLATERAL
 - 9702_2009ON_31_q02 [ms] expected
-- 9702_2009ON_32_q01 [q+ms] expected
-- 9702_2009ON_32_q02 [q+ms] COLLATERAL
 - 9702_2009ON_33_q01 [ms] COLLATERAL
-- 9702_2009ON_33_q02 [ms] expected
-- 9702_2009ON_34_q01 [ms] COLLATERAL
-- 9702_2009ON_34_q02 [ms] expected
-- 9702_2009ON_41_q01 [ms] COLLATERAL
-- 9702_2009ON_41_q02 [ms] COLLATERAL
-- 9702_2009ON_41_q03 [ms] expected
-- 9702_2009ON_41_q04 [ms] expected
-- 9702_2009ON_41_q05 [ms] COLLATERAL
-- 9702_2009ON_41_q06 [q] COLLATERAL
-- 9702_2009ON_41_q08 [ms] COLLATERAL
-- 9702_2009ON_41_q10 [ms] COLLATERAL
-- 9702_2009ON_41_q11 [ms] COLLATERAL
-- 9702_2009ON_41_q12 [ms] COLLATERAL
-- 9702_2009ON_42_q01 [ms] COLLATERAL
-- 9702_2009ON_42_q03 [ms] COLLATERAL
-- 9702_2009ON_42_q04 [ms] COLLATERAL
-- 9702_2009ON_42_q05 [q+ms] COLLATERAL
-- 9702_2009ON_42_q06 [ms] COLLATERAL
-- 9702_2009ON_42_q08 [ms] COLLATERAL
-- 9702_2009ON_42_q10 [q+ms] COLLATERAL
-- 9702_2009ON_42_q12 [ms] COLLATERAL
-- 9702_2009ON_51_q01 [q+ms] expected
-- 9702_2009ON_51_q02 [q+ms] expected
-- 9702_2009ON_52_q01 [q+ms] expected
-- 9702_2009ON_52_q02 [q+ms] expected
+- 9702_2009ON_41_q03 [ms] COLLATERAL
+- 9702_2009ON_51_q02 [ms] expected
+- 9702_2009ON_52_q01 [ms] expected
+- 9702_2009ON_52_q02 [ms] expected
 
 ## gone (passed)
 
+- 9702_2007MJ_05_q02 ms_table: 2(b): table / graph drawn as lines
 - 9702_2007ON_32_q02 ms_align: 2(i)
 - 9702_2008ON_05_q02 ms_sweep: code in answer A1
 - 9702_2008ON_05_q02 ms_sweep: code in answer C1
 - 9702_2008ON_05_q02 ms_sweep: code in answer C2
 - 9702_2008ON_05_q02 ms_sweep: code in answer C3
 - 9702_2008ON_05_q02 ms_sweep: code in answer C4
+- 9702_2009MJ_05_q01 ms_sweep: no table (scan?)
+- 9702_2009MJ_05_q02 ms_sweep: no table (scan?)
 
