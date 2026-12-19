@@ -75,7 +75,10 @@ Read this first in every session. Update it before ending a session.
   2026-12-19 (chat 10): round 76 = 9 ok / 11 wrong, fixed as classes 653-660 (ERROR_PATTERNS): examiner mark boxes, 'total'
   sentence word (10 approved 2010-12 questions restored + re-approved), headings to the top of their own row (Dhruv's choice),
   'Max 4 Max 4' row, planning-scheme tabs, '+ 4He' line join, blank control codes (whole lines as glyph pictures), 2007 ON 01
-  q11 option split. All 42 practical / planning MS rendered again (r11-r13), marksum, golden 0, freeze 0. Round 77 = rechecks.
+  q11 option split. All 42 practical / planning MS rendered again (r11-r13), marksum, golden 0, freeze 0. GitHub pass run
+  50462905688 = local (A6 reasons: 0 open). APPROVED 26 A6 papers + 2009 ON 11/12/21/22/41/42 re-approved + 10 changed 2010-12
+  re-approved. HELD (11): the papers of round 77's items (2007 ON 01/05/31, 2008 MJ 02/05/31, 2008 ON 05, 2009 MJ 32, 2009 ON 52)
+  and the open 2009 MJ 31, 2009 ON 33. Round 77 (11 rechecks) on the review page: read feedback_r77, approve the held 9.
   NEXT (pipeline): question tables printed as 'Fig.' pictures -> real text tables in ALL 9702 years (Dhruv's choice r76;
   approved papers with such tables rebuilt and shown again); 2009 ON 33 2(h) head re-wrap; 2009 MJ 31 'Special case' line
   (both held back from approval). Then A7 (2002-2006).

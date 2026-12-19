@@ -59,6 +59,15 @@
    "start": "2026-12-18T11:27:13Z",
    "end": "2026-12-18T11:33:31Z",
    "minutes": 6.3
+  },
+  {
+   "id": 50462905688,
+   "name": "Question bank",
+   "branch": "main",
+   "conclusion": "success",
+   "start": "2026-12-19T08:01:48Z",
+   "end": "2026-12-19T08:12:22Z",
+   "minutes": 10.6
   }
  ],
  "counts": {
@@ -66,7 +75,72 @@
   "questions": 463,
   "round_items": 20
  },
- "errors": [],
+ "errors": [
+  {
+   "pattern": "653",
+   "kind": "new",
+   "what": "examiner mark boxes (one path / with a table)",
+   "fix": "ERROR_PATTERNS 653",
+   "found_by": "claude",
+   "at": "2026-12-19T08:15:13+00:00"
+  },
+  {
+   "pattern": "654",
+   "kind": "new",
+   "what": "'total' sentence word dropped",
+   "fix": "ERROR_PATTERNS 654",
+   "found_by": "claude",
+   "at": "2026-12-19T08:15:13+00:00"
+  },
+  {
+   "pattern": "655",
+   "kind": "new",
+   "what": "headings at the bottom of the wrong row",
+   "fix": "ERROR_PATTERNS 655",
+   "found_by": "claude",
+   "at": "2026-12-19T08:15:13+00:00"
+  },
+  {
+   "pattern": "656",
+   "kind": "new",
+   "what": "'Max 4 Max 4' row",
+   "fix": "ERROR_PATTERNS 656",
+   "found_by": "claude",
+   "at": "2026-12-19T08:15:13+00:00"
+  },
+  {
+   "pattern": "657",
+   "kind": "new",
+   "what": "planning tabs",
+   "fix": "ERROR_PATTERNS 657",
+   "found_by": "claude",
+   "at": "2026-12-19T08:15:13+00:00"
+  },
+  {
+   "pattern": "658",
+   "kind": "new",
+   "what": "'+ 4He' line",
+   "fix": "ERROR_PATTERNS 658",
+   "found_by": "claude",
+   "at": "2026-12-19T08:15:13+00:00"
+  },
+  {
+   "pattern": "659",
+   "kind": "new",
+   "what": "blank control codes as glyph lines",
+   "fix": "ERROR_PATTERNS 659",
+   "found_by": "claude",
+   "at": "2026-12-19T08:15:13+00:00"
+  },
+  {
+   "pattern": "660",
+   "kind": "new",
+   "what": "MCQ options as one figure",
+   "fix": "ERROR_PATTERNS 660",
+   "found_by": "claude",
+   "at": "2026-12-19T08:15:13+00:00"
+  }
+ ],
  "tokens": [],
  "events": [
   {
@@ -144,6 +218,42 @@
   {
    "at": "2026-12-19T07:15:51+00:00",
    "task": "round 76 read: 9 ok, 11 wrong"
+  },
+  {
+   "at": "2026-12-19T08:15:13+00:00",
+   "task": "gh A6 50462905688"
+  },
+  {
+   "at": "2026-12-19T08:15:13+00:00",
+   "task": "error A6 --pattern"
+  },
+  {
+   "at": "2026-12-19T08:15:13+00:00",
+   "task": "error A6 --pattern"
+  },
+  {
+   "at": "2026-12-19T08:15:13+00:00",
+   "task": "error A6 --pattern"
+  },
+  {
+   "at": "2026-12-19T08:15:13+00:00",
+   "task": "error A6 --pattern"
+  },
+  {
+   "at": "2026-12-19T08:15:13+00:00",
+   "task": "error A6 --pattern"
+  },
+  {
+   "at": "2026-12-19T08:15:13+00:00",
+   "task": "error A6 --pattern"
+  },
+  {
+   "at": "2026-12-19T08:15:13+00:00",
+   "task": "error A6 --pattern"
+  },
+  {
+   "at": "2026-12-19T08:15:13+00:00",
+   "task": "error A6 --pattern"
   }
  ]
 }
