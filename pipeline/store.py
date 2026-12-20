@@ -1673,6 +1673,7 @@ def build(pid):
     import store_text as _stx; _stx.CHEM[0] = subjects.is_chem(meta['syllabus'])     # (control codes are spaces, 357)
     OPT.CHEM_LETTERS = subjects.is_chem(meta['syllabus'])        # (store_options: outlined letters are text, 303)
     OPT.ALEV_OLD = subjects.is_alevel(meta['syllabus']) and 2007 <= int(meta['year']) <= 2009
+    OPT.ALEV = subjects.is_alevel(meta['syllabus'])
     V5.MATHS[0] = bool(MATHS_TEXT)
     shutil.rmtree(store, ignore_errors=True)
     for d in ('figures', 'glyphs'):

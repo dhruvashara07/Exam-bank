@@ -67,6 +67,7 @@ def labels(page, box, reach=30):
 
 CHEM_LETTERS = False         # set by store.build for chemistry
 ALEV_OLD = False             # set by store.build: 9702 2007-2009 (A6 r76 653: letters printed 35 pt above the drawings)
+ALEV = False                 # set by store.build: 9702 (666: question tables printed as 'Fig.' are text tables in every year)
 
 
 def _segments(page, box, detail=False):
@@ -75,10 +76,19 @@ def _segments(page, box, detail=False):
     {'curve': n, 'slant': n, 'shade': n} instead of their sum."""
     hs, vs, other = [], [], 0
     cnt = {'curve': 0, 'slant': 0, 'shade': 0}
+    bx_ = box + (-1, -1, 1, 1)
     for dr in page.get_drawings():
         r = dr['rect']
-        if not (box + (-1, -1, 1, 1)).contains(fitz.Point((r.x0 + r.x1) / 2, (r.y0 + r.y1) / 2)):
-            continue
+        if not bx_.contains(fitz.Point((r.x0 + r.x1) / 2, (r.y0 + r.y1) / 2)):
+            if not (ALEV and r.intersects(box) and dr['type'] == 's'):
+                continue
+            # (666, 9702 2007 ON 05 Fig. 2.2) one path holds a table AND things far outside the crop (mark boxes down
+            # the page): its own lines inside the crop count
+            its_ = [it for it in dr['items'] if it[0] == 'l'
+                    and bx_.contains(fitz.Point((it[1].x + it[2].x) / 2, (it[1].y + it[2].y) / 2))]
+            if not its_:
+                continue
+            dr = dict(dr, items=its_)
         if (dr.get('fill_opacity') or 1) < 0.3 and dr['type'] == 'f':
             continue
         if CHEM_LETTERS and dr.get('fill') is not None and dr['type'] == 'f' and r.width <= 11 and r.height <= 12 \
@@ -142,6 +152,23 @@ def grid(page, box, table=False):
     elif sum(other.values()):
         return None
     hs, vs = _merge(hs), _merge(vs)
+    extra = []
+    if ALEV:                  # (666) strokes shorter than 8 pt are glyphs drawn as lines (a '±' in a cell, 2008 ON 05 Fig. 2.2)
+        if ALEV_OLD:          # or mark boxes right of the examiner rule (2007 ON 05, 653): no table rules
+            hs = [h for h in hs if not (h[0] > 527 and h[1] - h[0] < 33)]
+            vs = [v for v in vs if not (v[2] > 527 and v[1] - v[0] < 33)]
+        sh, sv = [h for h in hs if h[1] - h[0] < 8], [v for v in vs if v[1] - v[0] < 8]
+        hs, vs = [h for h in hs if h[1] - h[0] >= 8], [v for v in vs if v[1] - v[0] >= 8]
+        for v in sv:          # a '+' (short h through the middle of a short v) with a bar just under it = '±'
+            cx = v[2]
+            if any(h[0] < cx < h[1] and v[0] < h[2] < v[1] for h in sh):
+                bar = [h for h in sh if h[0] < cx < h[1] and 0 < h[2] - v[1] < 2.5]
+                if bar:
+                    extra.append((cx - 3, v[0], cx + 3, bar[0][2], '±'))
+            elif not any(h[0] - 1 < cx < h[1] + 1 and v[0] - 1 < h[2] < v[1] + 1 for h in sh):
+                return None   # some other drawn glyph: keep the picture
+        if len(sv) and not extra:
+            return None
     if not hs or not vs:
         return None
     x0, x1 = min(h[0] for h in hs), max(h[1] for h in hs)
@@ -158,21 +185,32 @@ def grid(page, box, table=False):
     top_ok = abs(full_h[0] - y0) <= 2 or any(abs(h[2] - y0) <= 2 and h[1] - h[0] >= 0.4 * W for h in hs)
     if not top_ok or abs(full_h[-1] - y1) > 2:
         return None
-    words_ = [w for w in words(page) if fitz.Rect(w[:4]).intersects(box)]
+    words_ = [w for w in words(page) if fitz.Rect(w[:4]).intersects(box)] + extra
     inside = [w for w in words_ if x0 - 1 <= (w[0] + w[2]) / 2 <= x1 + 1 and y0 - 1 <= (w[1] + w[3]) / 2 <= y1 + 1]
     if len(inside) < 3:
         return None
     # text that is in the crop but outside the grid (a caption is fine, a labelled drawing is not)
     stray = [w for w in words_ if w not in inside and not re.match(r'(Fig|Table)', w[4])]
+    if ALEV:                  # (666) a sentence above / under the grid in the crop ('Data: C = ...', 2016 ON 51) is question text
+        stray = [w for w in stray if not (w[3] < y0 + 1 or w[1] > y1 - 1)]
     if len(stray) > 6:
         return None
     cols = sorted({round(v[2], 1) for v in vs})
-    return {'rows': rows, 'cols': cols, 'rect': fitz.Rect(x0, y0, x1, y1)}
+    if ALEV and len(cols) > 12:   # (666) a graph grid (its ticks went with the short strokes) is no table
+        return None
+    for i, e in enumerate(extra):  # (666) a drawn '±' sits on its words' line (table_rows orders a cell by line, then x)
+        ln = [w for w in inside if w[1] - 1 <= (e[1] + e[3]) / 2 <= w[3] + 1 and len(w) > 5]
+        if ln:
+            extra[i] = (e[0], ln[0][1], e[2], ln[0][3], e[4])
+    g = {'rows': rows, 'cols': cols, 'rect': fitz.Rect(x0, y0, x1, y1)}
+    if extra:
+        g['extra'] = extra
+    return g
 
 
 def table_rows(page, g):
     """Cell texts row by row (rows between consecutive horizontal rules; cells between vertical rules)."""
-    ws_ = words(page)
+    ws_ = words(page) + g.get('extra', [])
     ys, xs = g['rows'], g['cols']
     out = []
     for ya, yb in zip(ys, ys[1:]):

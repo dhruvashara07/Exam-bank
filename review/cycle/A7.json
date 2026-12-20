@@ -1,0 +1,43 @@
+{
+ "batch": "A7",
+ "subject": "9702",
+ "sessions": [
+  "2002-MJ",
+  "2002-ON",
+  "2003-MJ",
+  "2003-ON",
+  "2004-MJ",
+  "2004-ON",
+  "2005-MJ",
+  "2006-MJ",
+  "2006-ON"
+ ],
+ "created": "2026-12-20T15:09:25+00:00",
+ "phases": {
+  "build": [
+   {
+    "start": "2026-12-20T15:09:25+00:00",
+    "end": null
+   }
+  ],
+  "claude": [],
+  "claude1": [],
+  "claude2": [],
+  "review": [],
+  "fix": []
+ },
+ "github_runs": [],
+ "counts": {},
+ "errors": [],
+ "tokens": [],
+ "events": [
+  {
+   "at": "2026-12-20T15:09:25+00:00",
+   "task": "start A7 --subject"
+  },
+  {
+   "at": "2026-12-20T15:09:25+00:00",
+   "task": "phase A7 build"
+  }
+ ]
+}

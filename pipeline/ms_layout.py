@@ -1266,9 +1266,13 @@ def _alev09_heads(u, prac=False):
         d_ = round(xb - big[0]['x'], 2)
         if any(t['x'] > 0.55 * u['w'] and re.fullmatch(r'[\[(]?\d{1,2}[\])]?', t['t']) for t in lw) and not prac:
             continue                              # (planning: a marked line stays - its mark must keep its gap)
-        for t in lw:
+        sm_ = [t for k2_, lw2_ in lines.items() if k2_ != k and -6 < k2_ - k < 4.5 for t in lw2_
+               if t.get('s', 11) < 9 and t['x'] >= big[0]['x']]   # (r76 open, 2009 MJ 31 'Special case: If 2nd ...') its
+        last_ = max(lw, key=lambda t: t['x'])
+        for t in lw + sm_:                        # superscripts 2.5+ pt above the line ('nd') are keyed as a line of their own
             if (t in big or (t.get('s', 11) < 9 and t['x'] >= big[0]['x'])) and not (
-                    t['x'] > 0.55 * u['w'] and re.fullmatch(r'[\[(]?\d{1,2}[\])]?', t['t'])):
+                    t['x'] > 0.55 * u['w'] and re.fullmatch(r'[\[(]?\d{1,2}[\])]?', t['t'])
+                    and (t is last_ or not prac)):  # (a '2' / '0' inside the text - 'then 2nd Vol = 0' - is no mark)
                 mv[id(t)] = d_                    # (the line's mark stays in the marks area)
     if not mv:
         return u
@@ -1773,12 +1777,16 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                                 for o in lw2_)) >= (1 if ox_ is not None else 2):
                         continue                  # (C7 457) a column of an unruled table ('liquid | colour | pH', 2007 ON 05 2(a))
                     d_ = gap_ - 8.0; x0_ = b_['x'] - 0.5; ly_ = b_['y']
+                    xr_ = min([bv_[0] for l in u['lines'] if (bv_ := MP._bbox(l['d'])) and bv_[2] - bv_[0] < 1.6
+                               and bv_[3] - bv_[1] > 8 and bv_[0] > b_['x'] and bv_[1] - 2 <= ly_ <= bv_[3] + 10] or [1e9]) \
+                        if al1012_ else 1e9       # (r76 open, 2009 ON 33 2(h)) a head '... limitation.   [4] | Improvements.':
+                    #                               the close stops at the column rule - the next cell's words stay in their cell
                     for t in u['text']:
-                        if t['x'] >= x0_ and ly_ - 8 <= t['y'] <= ly_ + 4 and not in_marks(t, u) and not part_total(t, u):
+                        if x0_ <= t['x'] < xr_ and ly_ - 8 <= t['y'] <= ly_ + 4 and not in_marks(t, u) and not part_total(t, u):
                             t['x'] = round(t['x'] - d_, 2)
                     for k_, l in enumerate(u['lines']):
                         bb_ = MP._bbox(l['d'])
-                        if bb_ and bb_[0] >= x0_ - 1 and ly_ - 8 <= bb_[1] <= ly_ + 5 and bb_[3] - bb_[1] < 2 and bb_[2] < mk_x * u['w']:
+                        if bb_ and bb_[0] >= x0_ - 1 and bb_[2] < xr_ and ly_ - 8 <= bb_[1] <= ly_ + 5 and bb_[3] - bb_[1] < 2 and bb_[2] < mk_x * u['w']:
                             u['lines'][k_] = {**l, 'd': _map_path(l['d'], lambda x, d_=d_: x - d_, lambda y: y)}
                     break                         # (one gap per line)
     # a brace running from one printed part into the next ('(d)(i) ... } both B1 (ii)', 2014 ON 21 q10): one unit, so one row
@@ -2662,7 +2670,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                                                                   f'L{ib_[1]:.2f} {ye_ + 0.24:.2f}L{ib_[0]:.2f} {ye_ + 0.24:.2f}Z',
                                                                   lambda x: x + itab_[4], lambda y: y - top + ysh(y)),
                                                    'fill': '#000000', '_it': 1})
-            for l in (_split_hbars(u['lines']) if MP.ALEVEL and MP.ALEV_YR <= 2009 else u['lines']):
+            for l in (_split_hbars(u["lines"]) if MP.ALEVEL else u["lines"]):   # (665: 2010+ too)
                 pts_ = [float(x_) for x_ in MP.NUM.findall(l['d'])]
                 bb = MP._bbox(l['d']) or ((min(pts_[0::2]), min(pts_[1::2]), max(pts_[0::2]), max(pts_[1::2])) if len(pts_) >= 4 else None)
                 if bb is None or (min(bb[2] - bb[0], bb[3] - bb[1]) <= 1.0 and (bb[2] - bb[0] > 0.8 * u['w'] or bb[3] - bb[1] > 0.8 * u['h'])
@@ -2984,7 +2992,8 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
             _al_greek_sub(v, L, M)                # (r74, 602) a sub / superscript after a Greek letter clear of our glyph
             _al_half(v, L, M)                     # (r74, 603) a tiny stacked 1/2 -> '½' at the line's size
             _al_boxbar(v, M)                      # (A5b 619) '│d│' printed with box-drawing bars -> '|d|' (604's look)
-            _al_half_big(v, L, M)                 # (r75, 628) '½' drawn 1.3x the line's size (Dhruv: 'looks small')
+            _al_half_big(v, L, M, 1.0 if int(q['id'].split('_')[1][:4]) >= 2010 else 1.3)   # (r75, 628) '½' 1.3x the
+            #   line's size (Dhruv: 'looks small'); (r77 664, Dhruv: 2010-2019 at the line's size)
         if MP.ALEVEL and q['id'] in AL_FIX:
             _al_fix(v, L, M, AL_FIX[q['id']])     # (r75, 632-633) Cambridge's own slips, approved by Dhruv (data file)
         if MP.ALEVEL and int(q['id'].split('_')[1][:4]) <= 2016:
@@ -3672,11 +3681,11 @@ def _al_marks_w(v, M):
             t['w'] = n_
 
 
-def _al_half_big(v, L, M):
+def _al_half_big(v, L, M, k0=1.3):
     """(r75, 628, 2012 ON 51 2(d)(ii) 'still 1/2 looks small, this is what I want', 2016 MJ 23 3(b)): our font's '½' is
     drawn small (its digits about half the line's figures). Every '½' in the Answer column is drawn at 1.3x its line's size,
     a token holding it ('½mv') split around it; what follows on its line moves right by the extra width."""
-    K0_ = 1.3
+    K0_ = k0                                        # (r77 664 -> 2010-2019 too: 'the 14.3 pt fraction looks odd': 1.0)
     tg_ = [t for t in v['text'] if '½' in t['t'] and L < t['x'] < M and t.get('s', 11) >= 9 and not t.get('_hb')]
     for t in tg_:                                   # one size in the cell: a full line (no room to grow) keeps every '½'
         ln_ = [o for o in v['text'] if L < o['x'] < M and abs(o['y'] - t['y']) <= 8]   # of the cell at the size it fits
@@ -6308,7 +6317,7 @@ def build(q, store):
         for v in out:
             for c0_, c1_ in zip(eg_, eg_[1:]):
                 if c1_ - c0_ > 60:
-                    _al_half_big(v, c0_, c1_)
+                    _al_half_big(v, c0_, c1_, 1.0 if int(q['id'].split('_')[1][:4]) <= 2019 else 1.3)   # (664: 2017-19 too)
     return {'w': W, 'h': round(sum(v['h'] for v in out), 2), 'rows': out, 'problems': problems, 'modes': modes,
             'printed_total': printed_total,
             'info': {k: first[k] for k in ('edges', 'new_edges', 'new_w')} if first else None,
