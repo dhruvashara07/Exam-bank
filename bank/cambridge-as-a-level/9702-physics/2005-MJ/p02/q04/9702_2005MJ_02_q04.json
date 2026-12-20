@@ -1,0 +1,429 @@
+{
+ "id": "9702_2005MJ_02_q04",
+ "number": 4,
+ "segments": [
+  {
+   "page": 8,
+   "bbox": [
+    30.0,
+    62.8,
+    570.0,
+    406.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 46.3,
+    "height_pt": 343.7
+   }
+  }
+ ],
+ "text": "A glass fibre of length 0.24 m and area of cross-section 7.9 ×10–7m2is tested until it breaks.\n4\nThe variation with load F of the extension x of the fibre is shown in Fig. 4.1.\n4\nx/10–4 m\n3\n2\n1\n0\n0\n20\n40\n60\n80\nF/N",
+ "marks": 11,
+ "figures": [
+  {
+   "caption": "Fig. 4.1",
+   "page": 8,
+   "bbox": [
+    126.0,
+    108.5,
+    436.0,
+    404.5
+   ],
+   "id": "9702_2005MJ_02_q04_fig4-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      413.2,
+      570.0,
+      458.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 1,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 45.3
+     }
+    }
+   ],
+   "text": "State whether glass is ductile, brittle or polymeric.\n......................................................................................................................................[1]",
+   "marks": 1,
+   "path": "4(a)",
+   "mark_scheme": [
+    {
+     "label": "4(a)",
+     "text": "(a)\nbrittle\nB1",
+     "codes": [
+      "B1",
+      "[1]"
+     ],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        520.2,
+        559.0,
+        541.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "State whether glass is ductile, brittle or polymeric.",
+     "text": "State whether glass is ductile, brittle or polymeric."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 1
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      465.2,
+      570.0,
+      484.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 19.3
+     }
+    }
+   ],
+   "text": "Use Fig. 4.1 to determine, for this sample of glass,",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 8,
+       "bbox": [
+        30.0,
+        491.2,
+        570.0,
+        651.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "ultimate tensile stress = …… Pa  [2]",
+        "working_gap_pt": 130.8,
+        "height_pt": 160.3
+       }
+      }
+     ],
+     "text": "the ultimate tensile stress,\nultimate tensile stress = ........................................... Pa  [2]",
+     "marks": 2,
+     "path": "4(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "4(b)(i)",
+       "text": "(b) (i) stress = force/area\nC1\n-7\n= 60/(7.9 × 10 )\n7\n= 7.6 × 10 Pa\nA1",
+       "codes": [
+        "C1",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          545.6,
+          559.0,
+          593.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the ultimate tensile stress,",
+       "text": "the ultimate tensile stress,"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "ultimate tensile stress =",
+       "unit": "Pa"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        30.0,
+        59.0,
+        570.0,
+        219.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "Young modulus = …… Pa  [3]",
+        "working_gap_pt": 130.8,
+        "height_pt": 160.5
+       }
+      }
+     ],
+     "text": "the Young modulus,\nYoung modulus = ........................................... Pa  [3]",
+     "marks": 3,
+     "path": "4(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "4(b)(ii)",
+       "text": "(ii) Young modulus = stress/strain\nC1\n-3\nlimiting strain = 0.03/24 (= 1.25 × 10 )\nC1\n7\n-3\n10\nYoung modulus = (7.6 × 10 )/(1.25 × 10 ) = 6.1 × 10\nPa\nA1",
+       "codes": [
+        "C1",
+        "C1",
+        "A1",
+        "[3]"
+       ],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          597.8,
+          559.0,
+          645.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the Young modulus,",
+       "text": "the Young modulus,"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "Young modulus =",
+       "unit": "Pa"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 9,
+       "bbox": [
+        30.0,
+        226.0,
+        570.0,
+        386.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "maximum strain energy = …… J  [2]",
+        "working_gap_pt": 130.8,
+        "height_pt": 160.5
+       }
+      }
+     ],
+     "text": "the maximum strain energy stored in the fibre before it breaks.\nmaximum strain energy = .............................................. J  [2]",
+     "marks": 2,
+     "path": "4(b)(iii)",
+     "mark_scheme": [
+      {
+       "label": "4(b)(iii)",
+       "text": "-4\n(iii) energy = ½ × 60 × 3.0 × 10\nC1\n-3\n= 9.0 × 10 J\nA1",
+       "codes": [
+        "C1",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          650.8,
+          559.0,
+          685.0
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the maximum strain energy stored in the fibre before it breaks.",
+       "text": "the maximum strain energy stored in the fibre before it breaks."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "maximum strain energy =",
+       "unit": "J"
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "4(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "Use Fig. 4.1 to determine, for this sample of glass,",
+     "text": "Use Fig. 4.1 to determine, for this sample of glass,"
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 9,
+     "bbox": [
+      30.0,
+      393.0,
+      570.0,
+      542.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 149.5
+     }
+    }
+   ],
+   "text": "A hard ball and a soft ball, with equal masses and volumes, are thrown at a glass\nwindow. The balls hit the window at the same speed. Suggest why the hard ball is more\nlikely than the soft ball to break the glass window.\n..........................................................................................................................................\n..........................................................................................................................................\n..........................................................................................................................................\n......................................................................................................................................[3]",
+   "marks": 3,
+   "path": "4(c)",
+   "mark_scheme": [
+    {
+     "label": "4(c)",
+     "text": "(c)\nIf hard, ball does not deform (much)\nB1\nand either (all) kinetic energy converted to strain energy\nB1\nIf soft, E becomes strain energy of ball and window\nB1\nk\n(no mention of strain energy, max 2 marks)\nor impulse for hard ball takes place over shorter time (B1)\nlarger force/greater stress (B1)",
+     "codes": [
+      "B1",
+      "B1",
+      "B1",
+      "[3]"
+     ],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        689.6,
+        559.0,
+        773.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A hard ball and a soft ball, with equal masses and volumes, are thrown at a glass window. The balls hit the window at the same speed. Suggest why the hard ball is more likely than the soft ball to break the glass window.",
+     "text": "A hard ball and a soft ball, with equal masses and volumes, are thrown at a glass window. The balls hit the window at the same speed. Suggest why the hard ball is more likely than the soft ball to break the glass window."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 4
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2005,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 0,
+ "paper_code": "9702/02",
+ "paper_type": "as_structured",
+ "total_marks": 11,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A glass fibre of length 0.24 m and area of cross-section 7.9 × 10<sup>–7</sup> m<sup>2</sup> is tested until it breaks. The variation with load <i>F</i> of the extension <i>x</i> of the fibre is shown in Fig. 4.1.",
+   "text": "A glass fibre of length 0.24 m and area of cross-section 7.9 × 10–7 m2 is tested until it breaks. The variation with load F of the extension x of the fibre is shown in Fig. 4.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2005MJ_02_q04_fig4-1",
+   "caption": "Fig. 4.1"
+  }
+ ]
+}

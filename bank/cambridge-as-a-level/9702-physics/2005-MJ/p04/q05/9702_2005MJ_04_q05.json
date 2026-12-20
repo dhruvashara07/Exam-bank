@@ -1,0 +1,243 @@
+{
+ "id": "9702_2005MJ_04_q05",
+ "number": 5,
+ "segments": [
+  {
+   "page": 10,
+   "bbox": [
+    30.0,
+    59.0,
+    570.0,
+    523.0
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 113.1,
+    "height_pt": 464.0
+   }
+  }
+ ],
+ "text": "5\nAn isolated conducting sphere of radius ris given a charge +Q. This charge may be\nassumed to act as a point charge situated at the centre of the sphere, as shown in Fig. 5.1.\n+Q\nr\nFig. 5.2. shows the variation with distance xfrom the centre of the sphere of the potential V\ndue to the charge +Q.\nV\n00\nr\n2r\n3r\n4r\nx",
+ "marks": 4,
+ "figures": [
+  {
+   "caption": "Fig. 5.1",
+   "page": 10,
+   "bbox": [
+    232.0,
+    103.0,
+    336.0,
+    265.5
+   ],
+   "id": "9702_2005MJ_04_q05_fig5-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 5.2",
+   "page": 10,
+   "bbox": [
+    159.5,
+    318.0,
+    410.5,
+    521.0
+   ],
+   "id": "9702_2005MJ_04_q05_fig5-2",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 5.3",
+   "page": 11,
+   "bbox": [
+    159.5,
+    103.0,
+    410.0,
+    289.5
+   ],
+   "id": "9702_2005MJ_04_q05b_fig5-3",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 10,
+     "bbox": [
+      30.0,
+      529.5,
+      570.0,
+      575.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 1,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 45.5
+     }
+    }
+   ],
+   "text": "State the relation between electric field and potential.\n......................................................................................................................................[1]",
+   "marks": 1,
+   "path": "5(a)",
+   "mark_scheme": [
+    {
+     "label": "5(a)",
+     "text": "field strength = potential gradient [- sign not required]\n[allow E = ∆V/∆x but not E = V/d]",
+     "codes": [
+      "B1",
+      "[1]"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        36.0,
+        320.3,
+        559.0,
+        353.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "State the relation between electric field and potential.",
+     "text": "State the relation between electric field and potential."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 1
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 11,
+     "bbox": [
+      30.0,
+      59.0,
+      570.0,
+      291.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 106.0,
+      "height_pt": 232.5
+     }
+    }
+   ],
+   "text": "Using the relation in (a), on Fig. 5.3 sketch a graph to show the variation with distance x\nof the electric field E due to the charge +Q.\nE\n0\n0\nr\n2r\n3r\n4r\nx\n[3]",
+   "marks": 3,
+   "path": "5(b)",
+   "mark_scheme": [
+    {
+     "label": "5(b)",
+     "text": "(b)\nNo field for x < r\nfor x > r, curve in correct direction, not going to zero\ndiscontinuity at x = r (vertical line required)",
+     "codes": [
+      "B1",
+      "B1",
+      "B1",
+      "[3]"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        36.0,
+        358.2,
+        559.0,
+        404.3
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Using the relation in <b>(a)</b>, on Fig. 5.3 sketch a graph to show the variation with distance <i>x</i> of the electric field <i>E</i> due to the charge +<i>Q</i>.",
+     "text": "Using the relation in (a), on Fig. 5.3 sketch a graph to show the variation with distance x of the electric field E due to the charge +Q."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2005MJ_04_q05b_fig5-3",
+     "caption": "Fig. 5.3"
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 106.0
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2005,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 0,
+ "paper_code": "9702/04",
+ "paper_type": "a2_structured",
+ "total_marks": 4,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "An isolated conducting sphere of radius <i>r</i> is given a charge +<i>Q</i>. This charge may be assumed to act as a point charge situated at the centre of the sphere, as shown in Fig. 5.1.",
+   "text": "An isolated conducting sphere of radius r is given a charge +Q. This charge may be assumed to act as a point charge situated at the centre of the sphere, as shown in Fig. 5.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2005MJ_04_q05_fig5-1",
+   "caption": "Fig. 5.1"
+  },
+  {
+   "type": "text",
+   "html": "Fig. 5.2. shows the variation with distance <i>x</i> from the centre of the sphere of the potential <i>V</i> due to the charge +<i>Q</i>.",
+   "text": "Fig. 5.2. shows the variation with distance x from the centre of the sphere of the potential V due to the charge +Q."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2005MJ_04_q05_fig5-2",
+   "caption": "Fig. 5.2"
+  }
+ ]
+}

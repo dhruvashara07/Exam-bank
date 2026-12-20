@@ -1,0 +1,278 @@
+{
+ "id": "9702_2005MJ_04_q03",
+ "number": 3,
+ "segments": [],
+ "text": "",
+ "marks": 8,
+ "figures": [
+  {
+   "caption": "Fig. 3.1",
+   "page": 7,
+   "bbox": [
+    116.0,
+    209.5,
+    457.0,
+    315.5
+   ],
+   "id": "9702_2005MJ_04_q03b_fig3-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 7,
+     "bbox": [
+      30.0,
+      59.0,
+      570.0,
+      156.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 97.5
+     }
+    }
+   ],
+   "text": "3\n(a)\nDefine specific latent heat of fusion.\n..........................................................................................................................................\n..........................................................................................................................................\n......................................................................................................................................[2]",
+   "marks": 2,
+   "path": "3(a)",
+   "mark_scheme": [
+    {
+     "label": "3(a)",
+     "text": "(thermal) energy/heat required to convert unit mass/1 kg of\nsolid to liquid\nwith no change in temperature/at melting point",
+     "codes": [
+      "M1",
+      "A1",
+      "[2]"
+     ],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        484.8,
+        559.0,
+        530.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Define <i>specific latent heat of fusion</i>.",
+     "text": "Define specific latent heat of fusion."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 7,
+     "bbox": [
+      30.0,
+      163.0,
+      570.0,
+      317.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 26.2,
+      "height_pt": 154.5
+     }
+    }
+   ],
+   "text": "A mass of 24 g of ice at –15 °C is taken from a freezer and placed in a beaker containing\n200 g of water at 28 °C. Data for ice and for water are given in Fig. 3.1.\nspecific heat capacity\nspecific latent heat of fusion\n/ J kg–1K–1\n/ J kg–1\n2.1 × 103\n3.3 × 105\nice\n4.2 × 103\nwater\n–",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        324.0,
+        570.0,
+        505.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "energy = …… J  [3]",
+        "working_gap_pt": 138.9,
+        "height_pt": 181.5
+       }
+      }
+     ],
+     "text": "Calculate the quantity of thermal energy required to convert the ice at –15 °C to\nwater at 0 °C.\nenergy = ....................................... J  [3]",
+     "marks": 3,
+     "path": "3(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "3(b)(i)",
+       "text": "-3\n3\n(b) (i)\nenergy required to warm ice = 24 × 10 × 2.1 × 10 × 15 (= 756 J)\n-3\n3\nenergy required to melt ice at 0 °C = 24 × 10 × 330 × 10 (= 7920 J) C1\ntotal energy = 8700 J",
+       "codes": [
+        "C1",
+        "3",
+        "A1",
+        "[3]"
+       ],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          536.1,
+          559.0,
+          583.1
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the quantity of thermal energy required to convert the ice at –15 °C to water at 0 °C.",
+       "text": "Calculate the quantity of thermal energy required to convert the ice at –15 °C to water at 0 °C."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "energy =",
+       "unit": "J"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 7,
+       "bbox": [
+        30.0,
+        512.1,
+        570.0,
+        693.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "temperature = …… °C  [3]",
+        "working_gap_pt": 138.9,
+        "height_pt": 181.4
+       }
+      }
+     ],
+     "text": "Assuming that the beaker has negligible mass, calculate the final temperature of\nthe water in the beaker.\ntemperature = ..................................... °C  [3]",
+     "marks": 3,
+     "path": "3(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "3(b)(ii)",
+       "text": "-3\n3\n(ii) energy lost by warm water = 200 × 10 × 4.2 × 10 × (28 - T)\n200 × 4.2 × (28 - T) = 24 × 4.2 × T + 8676\nT = 16 °C\n[allow 2 marks if ∆T calculated]\n[allow 2 marks if (24 x 4.2 x T) omitted]\n[allow 1 mark for 224 x 4.2 x (28 - T) = 8676, T - 19 °C]",
+       "codes": [
+        "C1",
+        "C1",
+        "A1",
+        "[3]"
+       ],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          588.4,
+          559.0,
+          675.5
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Assuming that the beaker has negligible mass, calculate the final temperature of the water in the beaker.",
+       "text": "Assuming that the beaker has negligible mass, calculate the final temperature of the water in the beaker."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "temperature =",
+       "unit": "°C"
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "3(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A mass of 24 g of ice at –15 °C is taken from a freezer and placed in a beaker containing 200 g of water at 28 °C. Data for ice and for water are given in Fig. 3.1.",
+     "text": "A mass of 24 g of ice at –15 °C is taken from a freezer and placed in a beaker containing 200 g of water at 28 °C. Data for ice and for water are given in Fig. 3.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2005MJ_04_q03b_fig3-1",
+     "caption": "Fig. 3.1"
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2005,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 4,
+ "variant": 0,
+ "paper_code": "9702/04",
+ "paper_type": "a2_structured",
+ "total_marks": 8,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}
