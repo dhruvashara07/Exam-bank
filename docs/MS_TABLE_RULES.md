@@ -385,3 +385,4 @@ row (317).
   planning headings at the number column are laid at the answer's left; a label repeats per marking point (no relabel); papers
   3 / 5 have no codes column; limitations heads '[4]' / '(max 4 marks)' / 'Max 4 | Max 4' / a printed '[8]' give ONE 8; code +
   subscript cells ('Cs ...') hang; '(i) & (ii)' tables are one row; 'Question N' and 'Summary of shorthand notation' go.
+- 9702 chat 11 (666-670): question tables printed as 'Fig.' are text tables (drawn '±' read, mark boxes no rules); '½' at the line size 2010-19 (1.3x only 2020+); a note-gap close never crosses a table column rule; a heading line moved left takes its superscripts, only its last token can be its mark.

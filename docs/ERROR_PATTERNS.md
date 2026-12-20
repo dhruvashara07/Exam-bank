@@ -2493,3 +2493,39 @@ Round 78 (2026-12-20: 2 ok, 1 wrong):
 665. An equation's two fraction bars drawn as ONE path of two strokes ('Delta(e/m)/(e/m) = Delta gradient/gradient',
      2008 ON 05 2(d)): its box was taken as one underline of the words above and redrawn from 'm' to 'gradient' - one
      bar through the '='. Same-height strokes of one path are split first (_split_hbars; 2007-09 for now -> 2010+ NEXT).
+Round 79 (2026-12-20: 1 ok) - 2008 ON 05 approved. Chat 11, the A6 classes for all 9702 years (Dhruv r76 / r77):
+666. (question side, all 9702, Dhruv r76 'que table should not be an image') question tables captioned 'Fig. n.n' stayed
+     pictures when store_options.grid() failed: (a) 2007 ON 05 Fig. 2.2 - ONE path holds the table and the mark boxes down
+     the page, its box centre lies outside the crop -> 0 segments: for 9702 a stroked path crossing the crop gives its own
+     lines inside it; (b) mark boxes right of x 527 (< 33 pt, 2007-09) are no rules; (c) 2008 ON 05 - every '±' in the
+     cells is DRAWN (a 6 pt '+' over a bar): strokes < 8 pt are glyphs, a '+'/bar pair is a '±' in the cell text, any
+     other drawn glyph keeps the picture; (d) 2016 ON 51 / 53 - the 'Data: C = ...' sentence above the grid in the crop
+     is question text, not stray words; (e) > 12 columns = graph paper (its ticks went with the short strokes). Survey of
+     all 3199 9702 'Fig.' pictures: 7 tables -> text (2007 MJ 05, 2007 ON 05, 2008 ON 05, 2009 MJ 05 Fig. 2.2; 2016 ON
+     51 / 53 Fig. 2.2; 2017 MJ 41 Fig. 10.1); graphs and circuits unchanged (blast: only those 7 questions).
+667. (664 widened, Dhruv) '½' at the LINE's size in 2010-2019 MS too (628's 1.3x kept for 2020+): 211 approved questions
+     change only the '½' size and the x of what follows it (token diff of all 226 changed files: nothing else).
+668. (665 widened) same-height strokes of one path split for every 9702 year: 2010+ draws the same (8 questions, paths
+     only), no text moves.
+669. (r76 open, 2009 ON 33 2(h)) the pre-2017 note-gap closer ('limitation.      [4]') pulled the rest of the line left
+     across the table's column rule: 'Improvements.' fell into the left head cell. The close stops at the next column rule.
+670. (r76 open, 2009 MJ 31 2(d) 'Special case: If 2nd ...') _alev09_heads moved a line printed at the number column but
+     left its superscripts ('nd', keyed as a line of their own 2.5+ pt above) and every digit right of 0.55 w ('2', '0'
+     taken as the line's mark): words over each other. Superscripts within -6..+4.5 pt move with the line; only the
+     line's LAST token can be its mark. The '2' in Marks was the '2' of 'for 2nd' (Marks now 20 of 20, not 22).
+     Caught by GitHub (run 50641901008 = full run.py of 29 sessions): the first 666 version dropped short strokes and read
+     crossing paths for EVERY 9702 table -> MCQ option tables with fraction bars changed rows / option text (2011 MJ 11 q9
+     '4 1 mv 2', 2016 MJ 13 q7), 6 planning values tables lost a row. Narrowed: crossing paths only 2007-09 (grid() only),
+     short strokes dropped only when a drawn '±' is found, the > 12 columns guard only then. Local rebuild = pre-run state.
+     NOT mine, found by the same run (approvals revoked, round 80): 10 approved practical papers (2010 ON 31/33/35/36, 2012
+     ON 31/36, 2013 MJ 33, 2013 ON 31/33, 2017 ON 31) rebuilt with the CURRENT code trim the empty space after the last part
+     (653's examiner-column work) - old code gives the same; store drift since they were approved.
+A7 (9702 2002-MJ .. 2006-ON, chat 11) - pass 1 run 50641901008 (with the changed sessions): 276 reasons, NOT yet resolved.
+Classes: 71 'no table' = 2002 scanned MS (D3); 3 'no questions' = scanned qp 2003 MJ 02/06, ON 02 (D3); paper 6 'marks 100,
+cover 40' + options page coverage (463); 52 'code in answer' = practical criteria labels (as A0); 40 verify 1-2 % extra ink;
+25 MCQ options in tables / figures; 26 marksum. THE open class: 2003-06 practical-test MS (papers 3 / 5, 21 questions) are
+on the old reader (481): one row per printed label, headings not sub-rows, marks lost (2003 MJ 03 19/25, 2004 MJ 03 2/25,
+2005 MJ 05 3/30, 2006 ON 03 0/25 - its print has no [n] at all). Experiment (ms_layout _Y0, env AL03=1, default OFF):
+the 2007-16 rules from 2003 for papers 3 / 5 -> sub-rows + marks beside points (2004 MJ 03 24/25), but era forms remain:
+a part's first line goes to the row above (label printed lower than its first line), 'Graph' heading in the label column,
+'25 marks in total' inside the last cell, some heading lines joined to the next line. Next chat: those forms, then on.

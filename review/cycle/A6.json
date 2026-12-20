@@ -139,6 +139,30 @@
    "fix": "ERROR_PATTERNS 660",
    "found_by": "claude",
    "at": "2026-12-19T08:15:13+00:00"
+  },
+  {
+   "pattern": "666",
+   "kind": "new",
+   "what": "question tables as Fig. pictures (one path with mark boxes, drawn ±)",
+   "fix": "store_options.grid 9702",
+   "found_by": "claude",
+   "at": "2026-12-20T15:20:17+00:00"
+  },
+  {
+   "pattern": "669",
+   "kind": "new",
+   "what": "note-gap close across column rule",
+   "fix": "stop at rule",
+   "found_by": "claude",
+   "at": "2026-12-20T15:20:17+00:00"
+  },
+  {
+   "pattern": "670",
+   "kind": "new",
+   "what": "heading move left superscripts / digits",
+   "fix": "move with line",
+   "found_by": "claude",
+   "at": "2026-12-20T15:20:18+00:00"
   }
  ],
  "tokens": [],
@@ -270,6 +294,22 @@
   {
    "at": "2026-12-20T15:08:53+00:00",
    "task": "task 2 a-d done locally; blast 226 q classified (664 / 665 / tables / 2 held fixes); golden 0, freeze 0"
+  },
+  {
+   "at": "2026-12-20T15:20:17+00:00",
+   "task": "error A6 --pattern"
+  },
+  {
+   "at": "2026-12-20T15:20:17+00:00",
+   "task": "error A6 --pattern"
+  },
+  {
+   "at": "2026-12-20T15:20:18+00:00",
+   "task": "error A6 --pattern"
+  },
+  {
+   "at": "2026-12-20T16:03:04+00:00",
+   "task": "round 80: Task 2 samples"
   }
  ]
 }

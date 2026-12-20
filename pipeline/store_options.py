@@ -70,7 +70,7 @@ ALEV_OLD = False             # set by store.build: 9702 2007-2009 (A6 r76 653: l
 ALEV = False                 # set by store.build: 9702 (666: question tables printed as 'Fig.' are text tables in every year)
 
 
-def _segments(page, box, detail=False):
+def _segments(page, box, detail=False, crossing=False):
     """Straight axis-aligned rule segments inside box, and whether anything else (curves, slanted lines,
     filled shapes that are not thin rules) is drawn there. detail=True: the third value is a dict
     {'curve': n, 'slant': n, 'shade': n} instead of their sum."""
@@ -80,7 +80,7 @@ def _segments(page, box, detail=False):
     for dr in page.get_drawings():
         r = dr['rect']
         if not bx_.contains(fitz.Point((r.x0 + r.x1) / 2, (r.y0 + r.y1) / 2)):
-            if not (ALEV and r.intersects(box) and dr['type'] == 's'):
+            if not (crossing and r.intersects(box) and dr['type'] == 's'):
                 continue
             # (666, 9702 2007 ON 05 Fig. 2.2) one path holds a table AND things far outside the crop (mark boxes down
             # the page): its own lines inside the crop count
@@ -145,7 +145,7 @@ def grid(page, box, table=False):
     """The table grid inside box, or None: {'rows': [y...], 'cols': [x...], 'rect': Rect}.
     table=True (the crop is captioned 'Table n.n'): shaded cells and up to 3 slanted lines/curves (a split corner
     cell) are fine - the layout draws them; an embedded picture or a real drawing (more curves) makes it a figure."""
-    hs, vs, other = _segments(page, box, detail=True)
+    hs, vs, other = _segments(page, box, detail=True, crossing=ALEV_OLD)   # (666: one path with the mark boxes, 2007-09)
     if table:
         if has_picture(page, box) or other['curve'] + other['slant'] > 3:
             return None
@@ -158,17 +158,14 @@ def grid(page, box, table=False):
             hs = [h for h in hs if not (h[0] > 527 and h[1] - h[0] < 33)]
             vs = [v for v in vs if not (v[2] > 527 and v[1] - v[0] < 33)]
         sh, sv = [h for h in hs if h[1] - h[0] < 8], [v for v in vs if v[1] - v[0] < 8]
-        hs, vs = [h for h in hs if h[1] - h[0] >= 8], [v for v in vs if v[1] - v[0] >= 8]
         for v in sv:          # a '+' (short h through the middle of a short v) with a bar just under it = '±'
             cx = v[2]
             if any(h[0] < cx < h[1] and v[0] < h[2] < v[1] for h in sh):
                 bar = [h for h in sh if h[0] < cx < h[1] and 0 < h[2] - v[1] < 2.5]
                 if bar:
                     extra.append((cx - 3, v[0], cx + 3, bar[0][2], '±'))
-            elif not any(h[0] - 1 < cx < h[1] + 1 and v[0] - 1 < h[2] < v[1] + 1 for h in sh):
-                return None   # some other drawn glyph: keep the picture
-        if len(sv) and not extra:
-            return None
+        if extra:             # only a table with drawn '±' signs drops its short strokes (other tables as before: MCQ
+            hs, vs = [h for h in hs if h[1] - h[0] >= 8], [v for v in vs if v[1] - v[0] >= 8]   # fraction bars split rows)
     if not hs or not vs:
         return None
     x0, x1 = min(h[0] for h in hs), max(h[1] for h in hs)
@@ -196,7 +193,7 @@ def grid(page, box, table=False):
     if len(stray) > 6:
         return None
     cols = sorted({round(v[2], 1) for v in vs})
-    if ALEV and len(cols) > 12:   # (666) a graph grid (its ticks went with the short strokes) is no table
+    if extra and len(cols) > 12:  # (666) a graph grid (its ticks went with the short strokes) is no table
         return None
     for i, e in enumerate(extra):  # (666) a drawn '±' sits on its words' line (table_rows orders a cell by line, then x)
         ln = [w for w in inside if w[1] - 1 <= (e[1] + e[3]) / 2 <= w[3] + 1 and len(w) > 5]

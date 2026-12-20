@@ -82,9 +82,19 @@ Read this first in every session. Update it before ending a session.
   fixed 661-664 (index collision, empty frame row, '(x' wrap, ½ size); round 78 = 2008 MJ 02/31, 2008 ON 05 (held until ok).
   Round 78: 2008 MJ 02/31 ok (approved); 2008 ON 05 2(d) bars -> 665, round 79 (1 item).
   2007 ON 05 held for the question-table work (Fig. 2.2 picture still carries mark boxes).
-  NEXT (pipeline): read round 78; then 664 (½ size) for 2010-2019 MS too; question tables printed as 'Fig.' pictures -> real text tables in ALL 9702 years (Dhruv's choice r76;
-  approved papers with such tables rebuilt and shown again); 2009 ON 33 2(h) head re-wrap; 2009 MJ 31 'Special case' line
-  (both held back from approval). Then A7 (2002-2006).
+  2026-12-20 (chat 11): round 79 ok -> 2008 ON 05 approved. A6 classes for all years (ERROR_PATTERNS 666-670): question
+  tables printed as 'Fig.' -> text tables (7 questions: 2007 MJ/ON 05, 2008 ON 05, 2009 MJ 05, 2016 ON 51/53, 2017 MJ 41);
+  '½' at line size 2010-19 (211 approved q, nothing else changed); split fraction bars 2010+ (8 q, paths only); 2009 ON 33
+  2(h) head and 2009 MJ 31 'Special case' fixed. Blast of all 9702 MS (226 files token-diffed), golden 0, freeze 0 (0607
+  old = new code). GitHub run 50641901008 (A7 pass 1 + 29 changed sessions) caught collateral of the first 666 version
+  (MCQ option tables) -> narrowed, rebuilt locally; it also revoked 10 approved practical papers (store drift: empty space
+  after the last part trimmed - old code does the same). Round 80 (12 items) on https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8.
+  A7: pass 1 done (276 reasons, classes in ERROR_PATTERNS 'A7'), NOT resolved; practical-test MS 2003-06 need the 2007-16
+  rules (experiment AL03, off) + era forms.
+  NEXT (pipeline): read round 80 (feedback_r80) -> approve 2007 ON 05, 2009 MJ 31, 2009 ON 33 and re-approve the 10 drifted
+  practical papers (2010 ON 31/33/35/36, 2012 ON 31/36, 2013 MJ 33, 2013 ON 31/33, 2017 ON 31) if ok; ask Dhruv whether '½'
+  should be line size in 2020-26 too (still 1.3x there). Then A7: practical-test MS (AL03 on + the forms in ERROR_PATTERNS
+  'A7'), resolve all 276 reasons, render every distinct practical MS, pass 2 (include the 2010-19 sessions again), round.
 
 ## Chemistry 0620 (started 2026-11-25) - plan: docs/CHEM_PLAN.md, entry: docs/START_HERE.md, steps: docs/PLAYBOOK.md
 - 2026-11-25: analysis + CHEM_PLAN.md (Dhruv's decisions D1-D4: Unicode like physics + LaTeX only where needed; MS columns

@@ -1279,6 +1279,12 @@ def _alev09_heads(u, prac=False):
     return dict(u, text=[dict(t, x=round(t['x'] + mv[id(t)], 2)) if id(t) in mv else t for t in tx])
 
 
+def _Y0(q):
+    """(A7) the 2007-2016 portrait rules start at 2003 for the 2003-2006 practical tests (papers 3 / 5): ALEVEL_PLAN 8."""
+    return 2003 if (q['id'].split('_')[2].lstrip('0')[:1] in ('3', '5') and int(q['id'].split('_')[1][:4]) <= 2006
+                    and os.environ.get('AL03', '0') == '1') else 2007   # (OFF until the A7 forms are fixed: NEXT)
+
+
 def _alev_old_practical(uniq, q):
     """9702 practical tests 2002-2006 (ERROR_PATTERNS 480): the mark scheme prints 'Part (b) (ii)', '(c)  (i)', '(d 1)',
     '2 A1' at the left of a line, '(1 mark)' notes inside the text and '3/2/1/0' as a part's mark. The reader (ms.py
@@ -1443,7 +1449,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
     (re-wrapped when too wide), marks right-aligned in the Marks column; the printed '[Total: n]' goes (ours is drawn)."""
     A = M - L - 10
     alev_off_, alev_ref_ = {}, None               # (9702 517) a ruled table split over pages / rows: every piece is placed by the
-    if MP.ALEVEL and 2007 <= int(q['id'].split('_')[1][:4]) <= 2016:   # question's fullest piece (units start at their own left
+    if MP.ALEVEL and _Y0(q) <= int(q['id'].split('_')[1][:4]) <= 2016:   # question's fullest piece (units start at their own left
         rs_ = {}                                  # edge: a piece printed without the label column sits 42 pt 'left')
         for u_ in units:
             bs_ = [b_ for l in u_['lines'] if (b_ := MP._bbox(l['d'])) and b_[2] - b_[0] < 1.6 and b_[3] - b_[1] > 8]
@@ -1504,7 +1510,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
             drop = set(); moved = {}
             for a in u['text']:
                 if re.fullmatch(r'max\.?', a['t'].strip()) and (a['x'] > 0.8 * u['w'] or _R('ms_max_n')) and not (
-                        MP.ALEVEL and a['x'] <= 0.8 * u['w'] and 2007 <= int(q['id'].split('_')[1][:4]) <= 2009) and not (
+                        MP.ALEVEL and a['x'] <= 0.8 * u['w'] and _Y0(q) <= int(q['id'].split('_')[1][:4]) <= 2009) and not (
                         MP.ALEVEL and a['x'] <= 0.8 * u['w'] and any(o['t'] == ')' and abs(o['y'] - a['y']) < 2 and 0 < o['x'] - a['x'] < 45
                                                                      for o in u['text'])):   # (A5b 626: '(... M1 & A1 for each, max 4)'
                     #                               inside a bracketed note mid-line is text - it was dropped, a lone ')' left)
@@ -1583,7 +1589,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                 m2_ = re.fullmatch(r'(%s)?(.*?)(%s)?' % (L_, L_), t['t'])
                 core_ = m2_.group(2)
                 g1_, g3_ = m2_.group(1) or '', m2_.group(3) or ''
-                if 2007 <= int(q['id'].split('_')[1][:4]) <= 2016 and g3_ == '...' and not g1_ \
+                if _Y0(q) <= int(q['id'].split('_')[1][:4]) <= 2016 and g3_ == '...' and not g1_ \
                         and re.fullmatch(r'[A-Za-z]+', core_ or ''):
                     g3_ = ''                          # (547) 'affected by...' / 'Increase T by...': an ellipsis, not a leader
                 if int(q['id'].split('_')[1][:4]) >= 2012:
@@ -1612,7 +1618,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
         units = [dict(u, text=[dict(t, t=t['t'][1:-1], w=round(6.73 * (len(t['t']) - 2), 2))
                                if re.fullmatch(r'\[[ABCM]\d{1,2}\]', t['t']) else t for t in u['text']]) for u in units]
     code_xs = [t['x'] / u['w'] for u in units for t in u['text'] if CODE.match(t['t']) and t['x'] > 0.5 * u['w']] if pre09 else []
-    if MP.ALEVEL and 2007 <= int(q['id'].split('_')[1][:4]) <= 2009 and q['id'].split('_')[2].lstrip('0')[0] in '35':
+    if MP.ALEVEL and _Y0(q) <= int(q['id'].split('_')[1][:4]) <= 2009 and q['id'].split('_')[2].lstrip('0')[0] in '35':
         code_xs = []                              # (A6 638) papers 3 / 5 mark with '[n]': 'B1' / 'A2' in a limitations or analysis
         #                                           table (2009 MJ 32 q2, 2008 MJ 05 q1) made a codes column - every word right of
         #                                           it dropped as a side note, the '[1]' marks lost
@@ -1622,15 +1628,15 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
     tot_x = None                                  # no codes, plain marks '1' + a part-total column right of them (2004 ON 03)
     if pre09 and not code_xs:
         nx = sorted({round(t['x'] / u['w'], 2) for u in units for t in u['text']
-                     if re.fullmatch(r'\(?\d{1,2}\)?' if not (MP.ALEVEL and 2007 <= int(q['id'].split('_')[1][:4]) <= 2016)
+                     if re.fullmatch(r'\(?\d{1,2}\)?' if not (MP.ALEVEL and _Y0(q) <= int(q['id'].split('_')[1][:4]) <= 2016)
                                      else r'\[\d{1,2}\]', t['t']) and t['x'] > 0.72 * u['w']   # (9702 A5a: marks are '[n]';
                      #                                     'scores 4 marks' / 'at least 4 points' in the text made a 'total column')
                      and not (MP.ALEVEL and t.get('nomark'))   # (9702 480) '(1 mark)' notes are no marks column
-                     and not (MP.ALEVEL and 2007 <= int(q['id'].split('_')[1][:4]) <= 2016 and any(
+                     and not (MP.ALEVEL and _Y0(q) <= int(q['id'].split('_')[1][:4]) <= 2016 and any(
                          o is not t and abs(o['y'] - t['y']) < 2.5 and o['x'] > t['x'] + t['w'] for o in u['text']))})
         #   (A5b 613, 2010 ON 31 '(ii) Improvements [4] | Do not credit': the head's '[4]' made a 'total column' and every
         #    '[1]' right of it a part total - all 12 marks lost; a mark is the last thing on its line)
-        if nx and nx[-1] - nx[0] > 0.04 and MP.ALEVEL and 2007 <= int(q['id'].split('_')[1][:4]) <= 2009 and sum(
+        if nx and nx[-1] - nx[0] > 0.04 and MP.ALEVEL and _Y0(q) <= int(q['id'].split('_')[1][:4]) <= 2009 and sum(
                 1 for u in units for t in u['text'] if re.fullmatch(r'\[\d{1,2}\]', t['t']) and t['x'] < (nx[-1] - 0.02) * u['w']
                 and t['x'] > 0.72 * u['w']) < 2:
             nx = [nx[-1]]                          # (A6 636, 2007 MJ 32 2(d)(ii)) ONE '[4]' printed 15 pt left of the '[1]'s
@@ -1641,26 +1647,26 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
     def in_marks(t, u):
         if t.get('nomark'):
             return False
-        if MP.ALEVEL and 2007 <= int(q['id'].split('_')[1][:4]) <= 2016 and re.fullmatch(r'\d{1,2}', t['t']) and any(
+        if MP.ALEVEL and _Y0(q) <= int(q['id'].split('_')[1][:4]) <= 2016 and re.fullmatch(r'\d{1,2}', t['t']) and any(
                 o is not t and abs(o['y'] - t['y']) < 2.5 and 0 <= t['x'] - (o['x'] + o['w']) <= 7 and re.search(r'[A-Za-z]', o['t'])
                 and not re.fullmatch(r'[A-Z]\d{0,2}|max\.?|marks?', o['t']) for o in u['text']):
             return False                          # (539) '(at least 5' at a line end: a word right before it, not a mark
-        if MP.ALEVEL and 2007 <= int(q['id'].split('_')[1][:4]) <= 2016 and re.fullmatch(r'\d{1,2}', t['t']) and any(
+        if MP.ALEVEL and _Y0(q) <= int(q['id'].split('_')[1][:4]) <= 2016 and re.fullmatch(r'\d{1,2}', t['t']) and any(
                 (bf_ := MP._bbox(sp_)) and bf_[3] - bf_[1] < 1.6 and bf_[2] - bf_[0] > 4 and bf_[0] - 1 < t['x'] + t['w'] / 2 < bf_[2] + 1
                 and 0 < t['y'] - 0.7 * t.get('s', 11) - bf_[1] < 6 for l in u['lines'] for sp_ in (re.findall(r'M[^M]+', l['d']) or [l['d']])):
             return False                          # (A5b 620, 2011 MJ 52 A2 'v = ... x sqrt(g/2)') a denominator under its bar
-        if MP.ALEVEL and 2007 <= int(q['id'].split('_')[1][:4]) <= 2016 and re.fullmatch(r'\d{1,2}\)[.,;]?', t['t']):
+        if MP.ALEVEL and _Y0(q) <= int(q['id'].split('_')[1][:4]) <= 2016 and re.fullmatch(r'\d{1,2}\)[.,;]?', t['t']):
             return False                          # (A5b 609, 2010 MJ 34 '(minimum 5) must be' near the right edge): '5)' is text
-        if MP.ALEVEL and 2007 <= int(q['id'].split('_')[1][:4]) <= 2014 and re.fullmatch(r'\d{1,2}', t['t']) and any(
+        if MP.ALEVEL and _Y0(q) <= int(q['id'].split('_')[1][:4]) <= 2014 and re.fullmatch(r'\d{1,2}', t['t']) and any(
                 o is not t and abs(o['y'] - t['y']) < 2.5 and 0 <= o['x'] - (t['x'] + t['w']) <= 8
                 and not re.fullmatch(r'[\[(]?\d{1,2}[\])]?|[ABCM]\d{1,2}|max\.?|marks?', o['t']) for o in u['text']):
             return False                          # (A5a, 'n + 1/I / A-1' at the line end) a mark is the last thing on its line
-        if (MP.CHEM or (MP.ALEVEL and 2007 <= int(q['id'].split('_')[1][:4]) <= 2016)) and t.get('s', 11) < 9 and any(
+        if (MP.CHEM or (MP.ALEVEL and _Y0(q) <= int(q['id'].split('_')[1][:4]) <= 2016)) and t.get('s', 11) < 9 and any(
                 o is not t and o.get('s', 11) >= 9 and abs(o['y'] - t['y']) < (6.5 if MP.ALEVEL else 5) and -1 <= t['x'] - (o['x'] + o['w']) <= 2
                 for o in u['text']):                  # (9702 2010-16 too, 536: the '2' of 'k = pi2 x 10^2c' at the line end;
             #                                           A5a: 'A-1' raised 5 pt at the line end was a mark)
             return False                          # chemistry: the subscript of 'V2O5' at the line end (2005 MJ 03 4(c)(i), 294)
-        if MP.ALEVEL and 2007 <= int(q['id'].split('_')[1][:4]) <= 2016 and t.get('s', 11) < 9 and any(
+        if MP.ALEVEL and _Y0(q) <= int(q['id'].split('_')[1][:4]) <= 2016 and t.get('s', 11) < 9 and any(
                 o is not t and o.get('s', 11) < 9 and abs(o['y'] - t['y']) < 1.5 and -0.5 <= t['x'] - (o['x'] + o['w']) <= 1.5
                 and o['t'] in ('–', '-', '−') for o in u['text']):
             return False                          # (A5a 595, 2014 MJ 33 '(A–1)' superscript '–' + '1' split: the 1 was a mark)
@@ -1670,7 +1676,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                 any(o is not t and o.get('s', 11) < 9 and -1 <= o['x'] - (t['x'] + t['w']) <= 2 and abs(o['y'] - t['y']) < 6
                     for o in u['text'])):
             return False                          # chemistry: '... 6, 7' / '9th' / 'rate of reaction (1)' at a line end: words (434)
-        if (MP.CHEM or (MP.ALEVEL and 2007 <= int(q['id'].split('_')[1][:4]) <= 2016 and not (
+        if (MP.CHEM or (MP.ALEVEL and _Y0(q) <= int(q['id'].split('_')[1][:4]) <= 2016 and not (
                 re.fullmatch(r'\d{1,2}', t['t']) and not any(o is not t and abs(o['y'] - t['y']) < 2.5 and (
                     0 <= t['x'] - (o['x'] + o['w']) <= 8 or 0 <= o['x'] - (t['x'] + t['w']) <= 8) for o in u['text'])))) and any((lambda b_: b_ is not None and b_[2] - b_[0] < 1.6 and b_[3] - b_[1] > 8 and b_[0] > t['x'] + t['w']
                             and b_[1] - 2 <= t['y'] <= b_[3] + 2)(MP._bbox(l['d'])) for l in u['lines']):
@@ -1679,7 +1685,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
         if MP.CHEM and re.fullmatch(r'\d{1,2}', t['t']) and int(q['id'].split('_')[1][:4]) < 2005 and sum(
                 1 for o in u['text'] if o is not t and abs(o['y'] - t['y']) < 2.5 and o['x'] < t['x'] and re.fullmatch(r'\d+(?:\.\d+)?', o['t'])) >= 4:
             return False                          # (C8) the last values of a row of numbers ('Time/Min 0 0.5 1 ... 4 4.5 5', 2004 MJ 06 q4)
-        if (MP.CHEM or (MP.ALEVEL and 2007 <= int(q['id'].split('_')[1][:4]) <= 2016)) and t['t'] == '+' and not any(
+        if (MP.CHEM or (MP.ALEVEL and _Y0(q) <= int(q['id'].split('_')[1][:4]) <= 2016)) and t['t'] == '+' and not any(
                 o is not t and abs(o['y'] - t['y']) < 3 and CODE.match(o['t']) for o in u['text']):   # (9702 r70: 'y = mx + c')
             return False                          # chemistry: 'Na+ + e -> Na': the '+' between terms (C5 r60)
         if pre09 and JOINED.match(t['t']) and t['x'] > 0.5 * u['w']:
@@ -1692,7 +1698,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
 
     def side_note(t, u):                          # right of the codes: the part maximum 'M2' and notes 'mark along- side diagram'
         return bool(code_xs) and t['x'] > (code_med + 0.04) * u['w'] and not re.fullmatch(r'[\[(]?\d{1,2}[\])]?', t['t']) \
-            and not (MP.ALEVEL and 2007 <= int(q['id'].split('_')[1][:4]) <= 2016 and CODE.match(t['t']))
+            and not (MP.ALEVEL and _Y0(q) <= int(q['id'].split('_')[1][:4]) <= 2016 and CODE.match(t['t']))
         #   (A5b 625, 2011 MJ 42 q11: (a)'s '(M1)' codes at 0.71 of the width, (b)'s 'B1' at 0.86 - a code is never a note)
 
     ctot_x = None                                 # (C8) chemistry 2004 practicals: a '1' per line and the part total '[3]'
@@ -1742,7 +1748,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
             #   then 16.3 no longer lined up with it (2003 MJ 05 2(f))
             for lw_ in lines_:
                 lw_.sort(key=lambda t: t['x'])
-                if MP.ALEVEL and 2007 <= int(q['id'].split('_')[1][:4]) <= 2016 and (MP.ALEV16_KIND == 'P' or sum(
+                if MP.ALEVEL and _Y0(q) <= int(q['id'].split('_')[1][:4]) <= 2016 and (MP.ALEV16_KIND == 'P' or sum(
                         1 for a_, b_ in zip(lw_, lw_[1:]) if b_['x'] - (a_['x'] + a_['w']) > 25) >= 2):
                     continue                      # (A5b 621, 2011 MJ 52 A1 'q2 against p | q against sqrt p | ...') a line
                     #                               printed in columns: no note gap (the fill reflow lays the columns)
@@ -1750,7 +1756,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                     gap_ = b_['x'] - (a_['x'] + a_['w'])
                     if gap_ <= 40 or a_['x'] < 0.12 * u['w']:
                         continue
-                    al1012_ = MP.ALEVEL and 2007 <= int(q['id'].split('_')[1][:4]) <= 2016   # (9702 A5a: 2012 is 'pre09')
+                    al1012_ = MP.ALEVEL and _Y0(q) <= int(q['id'].split('_')[1][:4]) <= 2016   # (9702 A5a: 2012 is 'pre09')
                     if ((MP.CHEM and int(q['id'].split('_')[1][:4]) < 2009) or al1012_) and any(
                             (bv_ := MP._bbox(l['d'])) and bv_[2] - bv_[0] < 1.6 and bv_[3] - bv_[1] > 8
                             and a_['x'] + a_['w'] <= bv_[0] <= b_['x'] and bv_[1] - 2 <= b_['y'] <= bv_[3] + 10 for l in u['lines']):
@@ -1831,7 +1837,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
     # (r72) Dhruv: 'use the whole cell width, not the printed line breaks' - 9702 2010-2016 papers 3 / 5: a printed line that
     # was full (its next word did not fit in the printed column) continues on the line above in our wider cell. The printed
     # column's right edge: a planning table column ('_cr', set by _alev16_flatten), else the text's right edge in the question
-    al35_ = MP.ALEVEL and 2007 <= int(q['id'].split('_')[1][:4]) <= 2016 and q['id'].split('_')[2].lstrip('0')[0] in '35'
+    al35_ = MP.ALEVEL and _Y0(q) <= int(q['id'].split('_')[1][:4]) <= 2016 and q['id'].split('_')[2].lstrip('0')[0] in '35'
     al_rgap_ = None
     if al35_:
         rg_ = [u_['w'] - (t['x'] + t['w']) for u_ in units for t in u_['text'] if t.get('s', 11) >= 9 and '_cr' not in t
@@ -1903,7 +1909,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
         if pre09:
             qx_ = 0.15 if (MP.CHEM and int(q['id'].split('_')[1][:4]) < 2005) else 0.1   # (C8) 2004 MJ 03: '1.' at x 90
             ws = [t for t in ws if not (t['t'] == qn + '.' and t['x'] < qx_ * u['w'] and not (
-                MP.ALEVEL and 2007 <= int(q['id'].split('_')[1][:4]) <= 2016 and any(   # (A6 649, 2009 ON 51 / 52 'D ... 1. Detail
+                MP.ALEVEL and _Y0(q) <= int(q['id'].split('_')[1][:4]) <= 2016 and any(   # (A6 649, 2009 ON 51 / 52 'D ... 1. Detail
                     o['t'] in (str(int(qn) + 1) + '.', str(int(qn) - 1) + '.') and abs(o['x'] - t['x']) < 2 and 0 < abs(o['y'] - t['y']) < 60 for o in ws)))]
             #                                     on measuring ...': item 1. (with a 2. under it) is no question number
             HEAD = {'QU.', 'QUESTION', 'MARK', 'MARKS', 'SCHEME', 'TARGET', 'GRADE', 'QU', 'NO.'}
@@ -1917,7 +1923,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
         if not ws:
             continue
         ws = [t for t in ws if t['t'].strip()]          # pieces blanked by the merges above
-        if MP.ALEVEL and 2007 <= int(q['id'].split('_')[1][:4]) <= 2016:   # (541) a 2.8pt-wide '=' in its own font next to
+        if MP.ALEVEL and _Y0(q) <= int(q['id'].split('_')[1][:4]) <= 2016:   # (541) a 2.8pt-wide '=' in its own font next to
             ws = [t for t in ws if not (t['t'] == '=' and t['w'] < 0.35 * t.get('s', 11))]   # '<=': a spacer, not '='
         # lines by baseline; small raised/lowered pieces (cm³, ½mv², ¹³¹₅₄Xe) join the nearest normal line
         anch = sorted({round(t['y']) for t in ws if t.get('s', 11) >= 9})
@@ -1995,7 +2001,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
         # split the unit at lines that start with a part label
         segs = []
         pieces_ = []
-        alev16_ = MP.ALEVEL and 2007 <= int(q['id'].split('_')[1][:4]) <= 2016   # (517) 9702 portrait: straight rules are table lines
+        alev16_ = MP.ALEVEL and _Y0(q) <= int(q['id'].split('_')[1][:4]) <= 2016   # (517) 9702 portrait: straight rules are table lines
         roots_ = []
         if alev16_:                                   # (A5a 576, 2012 MJ 52 2(a) '1/2 sqrt(T/mu)') a root sign drawn as straight
             for l in u['lines']:                      # strokes ending in its bar over the radicand is no brace: it and the
@@ -2332,7 +2338,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
             tk_ = 1.0                                 # chemistry: a ruled table in this segment is never wrapped - scaled to fit (r60,
             alev_rt_ = False                          # (9702 A4, 517) 2010-2016 portrait MS: the limitations / improvements table
             wc_box_ = None                            # (r70) the whole-cell table's printed box (x0, x1, y0, y1)
-            if MP.ALEVEL and 2007 <= int(q['id'].split('_')[1][:4]) <= 2016 and MP.ALEV16_KIND not in ('P', 'P2', 'Q'):   # (ruled, 3+ columns) was re-wrapped word by
+            if MP.ALEVEL and _Y0(q) <= int(q['id'].split('_')[1][:4]) <= 2016 and MP.ALEV16_KIND not in ('P', 'P2', 'Q'):   # (ruled, 3+ columns) was re-wrapped word by
                 sy0_ = min(t['y'] for lw_ in sg['lines'] for t in lw_) - 12; sy1_ = max(t['y'] for lw_ in sg['lines'] for t in lw_) + 6
                 vb_ = [MP._bbox(l['d']) for l in u['lines']]           # word into our narrower column: cells out of their rows
                 vb_ = [b_ for b_ in vb_ if b_ and b_[2] - b_[0] < 1.6 and b_[3] - b_[1] > 8 and b_[1] < sy1_ and b_[3] > sy0_
@@ -2800,14 +2806,14 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                     mx_ = mxb_
                 mx_ += [int(t['t'][1]) for t in v['text'] if re.fullmatch(r'\[\d\]', t['t']) and t['y'] < 22]
                 mx_ += pre_mx_
-                if MP.ALEVEL and 2007 <= int(q['id'].split('_')[1][:4]) <= 2009:   # (A6 640) 2007-09 head forms: '[4]' on the
+                if MP.ALEVEL and _Y0(q) <= int(q['id'].split('_')[1][:4]) <= 2009:   # (A6 640) 2007-09 head forms: '[4]' on the
                     hb9_ = min([t['y'] for t in v['text'] if L < t['x'] < M] + [14.0])   # head's line or the line under it, '(max 4
                     mx9_ = [int(t['t'][1]) for t in v['text'] if re.fullmatch(r'\[\d\]', t['t']) and t['y'] < hb9_ + 16]   # marks)'
                     mx9_ += [int(t['t']) for t in v['text'] if re.fullmatch(r'\d', t['t']) and any(
                         re.fullmatch(r'\(?[Mm]ax\.?', o['t']) and abs(o['y'] - t['y']) < 2 and 0 < t['x'] - o['x'] < 30 for o in v['text'])]
                     if mx9_:
                         mx_ = mx9_
-                if mx_ and MP.ALEVEL and 2007 <= int(q['id'].split('_')[1][:4]) <= 2009:
+                if mx_ and MP.ALEVEL and _Y0(q) <= int(q['id'].split('_')[1][:4]) <= 2009:
                     if label in MP._MX_SEEN:
                         mx_ = []                      # (A6 645, 2009 MJ 32 2(f)) the table's second piece (next page, merged
                     MP._MX_SEEN.add(label)            # into the same cell): its 8 once
@@ -2861,7 +2867,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
             v['lines'] += [_rect(L - 0.3, 0, L + 0.3, v['h']), _rect(M - 0.3, 0, M + 0.3, v['h'])]
             v['_lab'] = label
             rows.append(v)
-    if MP.ALEVEL and 2007 <= int(q['id'].split('_')[1][:4]) <= 2016 and rows:   # (540) 'Section B' (the next section's
+    if MP.ALEVEL and _Y0(q) <= int(q['id'].split('_')[1][:4]) <= 2016 and rows:   # (540) 'Section B' (the next section's
         rows[:] = [v for v in rows if not re.fullmatch(r'Section [AB]',        # heading, printed under a question): not ours
                                                        ' '.join(t['t'] for t in sorted(v['text'], key=lambda t: t['x'])
                                                                 if t['x'] > L - 1 and t['t'].strip()).strip())]
@@ -2941,7 +2947,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
         rows.sort(key=lambda v: v['_k'])
     for v in rows:
         v.pop('_lab', None); v.pop('_k', None)
-        if MP.ALEVEL and 2007 <= int(q['id'].split('_')[1][:4]) <= 2016:   # (553) a big bracket token over its neighbour
+        if MP.ALEVEL and _Y0(q) <= int(q['id'].split('_')[1][:4]) <= 2016:   # (553) a big bracket token over its neighbour
             tx_ = v['text']                                                 # (2015 ON 51 '(0.32 x 10-3)2'): moved clear
             for t in tx_:
                 if t['t'] not in ('(', ')') or t.get('s', 11) < 12:
@@ -2961,7 +2967,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                         for o in tx_:
                             if o is t or (o['x'] >= t['x'] and abs(o['y'] - t['y']) < 9 and o['x'] - t['x'] < 6 + t['w']):
                                 o['x'] = round(o['x'] + d_, 2)
-        if MP.ALEVEL and 2007 <= int(q['id'].split('_')[1][:4]) <= 2016 and any(t['t'] in ('#', '\u0336') for t in v['text']):
+        if MP.ALEVEL and _Y0(q) <= int(q['id'].split('_')[1][:4]) <= 2016 and any(t['t'] in ('#', '\u0336') for t in v['text']):
             for t in v['text']:                   # (A5a 586, 2012 MJ 33 2(b)(ii) '70° # θ # 80°') the PDF's substituted symbol
                 if t['t'] == '#' and L < t['x'] < M:   # font prints '≤' as '#' (the page shows '#' too): a range sign
                     t['t'] = '≤'
@@ -2978,7 +2984,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                         for o in v['text']:
                             if o is not t and abs(o['y'] - t['y']) < 3 and o['x'] >= t['x'] - 0.5 and o['x'] < M:
                                 o['x'] = round(o['x'] + d_, 2)
-        if MP.ALEVEL and 2007 <= int(q['id'].split('_')[1][:4]) <= 2016 and any(t.get('c') for t in v['text']):
+        if MP.ALEVEL and _Y0(q) <= int(q['id'].split('_')[1][:4]) <= 2016 and any(t.get('c') for t in v['text']):
             for t in v['text']:                   # (A5a 585) a full stop printed in red / green (a Word leftover): black, ours
                 if t.get('c') and re.fullmatch(r'[.,;:]', t['t']):
                     t.pop('c')
@@ -2988,7 +2994,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
             _al_greek_gap(v, L, M)
             if int(q['id'].split('_')[1][:4]) < 2015:
                 _al_op_gap(v, L, M)
-        if MP.ALEVEL and 2007 <= int(q['id'].split('_')[1][:4]) <= 2016:
+        if MP.ALEVEL and _Y0(q) <= int(q['id'].split('_')[1][:4]) <= 2016:
             _al_greek_sub(v, L, M)                # (r74, 602) a sub / superscript after a Greek letter clear of our glyph
             _al_half(v, L, M)                     # (r74, 603) a tiny stacked 1/2 -> '½' at the line's size
             _al_boxbar(v, M)                      # (A5b 619) '│d│' printed with box-drawing bars -> '|d|' (604's look)
@@ -3016,7 +3022,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
             b_['cont'] = True
         elif lb or not pre09:
             shown_ = lb[0]['t'] if lb else None   # (2013+: only the row just above, as before)
-    if MP.ALEVEL and 2007 <= int(q['id'].split('_')[1][:4]) <= 2016:
+    if MP.ALEVEL and _Y0(q) <= int(q['id'].split('_')[1][:4]) <= 2016:
         # (r70, 529) Dhruv: 'no need for a cell divider after the 6th point - the MS has a new page': a row with no label that
         # starts a new printed page continues the row above (one cell)
         mg_ = []
@@ -5855,7 +5861,7 @@ def build(q, store):
             uniq = ruled
             MP.FORCE_WRAP = True
     uniq = [(r, _tighten(_under_images(_dedupe(_unshrink(_bottom_rule(u)))))) for r, u in uniq]
-    if MP.ALEVEL and 2007 <= int(q['id'].split('_')[1][:4]) <= 2016 and (q.get('paper') or {}).get('paper') in (3, 5):
+    if MP.ALEVEL and _Y0(q) <= int(q['id'].split('_')[1][:4]) <= 2016 and (q.get('paper') or {}).get('paper') in (3, 5):
         uniq = [(r, dict(u, w=W) if W + 2 < u['w'] <= W + 15 else u) for r, u in uniq]   # (A5a 596, 2013 ON 51 q1) a '[1]'
         #   printed past the page's right edge widened its unit by 8 pt: the whole scheme fell to the printed copy ('same'),
         #   marks inside the text - the unit keeps our width, the mark still goes to the Marks column
@@ -5866,7 +5872,7 @@ def build(q, store):
     uniq = _common_columns(uniq)
     if MP.ALEVEL and any(0x80 <= ord(c_) < 0xA0 for _, u in uniq for t in u['text'] for c_ in t['t']):
         uniq = [(r, dict(u, text=[dict(t, t=_c1252(t['t'])) for t in u['text']])) for r, u in uniq]   # (A6 637)
-    if MP.ALEVEL and 2007 <= int(q['id'].split('_')[1][:4]) <= 2009 and (q.get('paper') or {}).get('paper') in (3, 5):
+    if MP.ALEVEL and _Y0(q) <= int(q['id'].split('_')[1][:4]) <= 2009 and (q.get('paper') or {}).get('paper') in (3, 5):
         uniq = [(r, _alev09_heads(u, (q.get('paper') or {}).get('paper') == 3)) for r, u in uniq]   # (A6 634)
         if (q.get('paper') or {}).get('paper') == 5 and q['id'].endswith('_q01'):   # the planning question only
             uniq = [(r, _alev09_plan(u)) for r, u in uniq]   # (A6 r76 657)
@@ -5883,10 +5889,10 @@ def build(q, store):
                 uniq[k_] = (r, dict(u, text=[t for t in u['text'] if t['y'] < y0_],
                                     lines=[l for l in u['lines'] if (b_ := MP._bbox(l['d'])) is None or b_[3] < y0_]))
         uniq = [(r, u) for r, u in uniq if u['text'] or u['lines']]   # headings printed at the number column set the unit's left
-    if MP.ALEVEL and int(q['id'].split('_')[1][:4]) < 2007 and (q.get('paper') or {}).get('paper') in (3, 5):
+    if MP.ALEVEL and int(q['id'].split('_')[1][:4]) < _Y0(q) and (q.get('paper') or {}).get('paper') in (3, 5):
         uniq = _alev_old_practical(uniq, q)           # 9702 practical tests 2002-2006: rows by the reader's labels (480)
     units = [u for _, u in uniq]
-    if MP.ALEVEL and 2007 <= int(q['id'].split('_')[1][:4]) <= 2016 and all(u['w'] <= W + 2 for u in units):
+    if MP.ALEVEL and _Y0(q) <= int(q['id'].split('_')[1][:4]) <= 2016 and all(u['w'] <= W + 2 for u in units):
         def _hdr_box(u):                              # (A5a 580, 2013 MJ 35 1(c)(iii)) the bottom of the page header box
             tt_ = [t['y'] - 0.8 * t.get('s', 11) for t in u['text']]   # ('Page 3 | Mark Scheme | Syllabus | Paper') caught
             if not tt_:                               # above a unit's first text on a new page: its stubs poke in from above
@@ -6032,7 +6038,7 @@ def build(q, store):
                 for t in v['text']:
                     if t['t'] == '→' and t.get('f') == 'sans':
                         t['f'] = 'symbol'
-        if MP.ALEVEL and 2007 <= int(q['id'].split('_')[1][:4]) <= 2009 and (q.get('paper') or {}).get('paper') in (3, 5):
+        if MP.ALEVEL and _Y0(q) <= int(q['id'].split('_')[1][:4]) <= 2009 and (q.get('paper') or {}).get('paper') in (3, 5):
             ql_ = (first.get('new_edges') or [44.0])[0]   # (A6 r76 655) a heading moved to the top of its
             fx_ = sorted(min(t['x'] for t in r_['text'] if t['x'] >= ql_) for r_ in out[1:]
                          if any(ql_ <= t['x'] < W - 44 for t in r_['text']))

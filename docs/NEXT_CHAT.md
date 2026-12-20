@@ -10,21 +10,16 @@ messages short.
 
 # Pipeline track: AS & A Level Physics 9702 (its own chat)
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: you are
-the PIPELINE track; read docs/ALEVEL_PLAN.md (sections 3b-7, then 8 FIRST), PROGRESS 'PIPELINE NEXT', ERROR_PATTERNS 517-665
-and MS_TABLE_RULES (9702 lines). Section 5 (usage budget) applies.
-Task 1 - close A6: read round 79 on the shared review page (https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8,
-feedback_r79; 2008 ON 05 2(d)) and approve 2008 ON 05 when ok. Held: 2007 ON 05, 2009 MJ 31, 2009 ON 33.
-Task 2 - classes found in A6 that also touch approved years (one GitHub-checked change, then a review round of approved
-samples, re-approve): (a) question tables printed as 'Fig.' pictures -> real text tables in ALL 9702 years (Dhruv's
-choice r76): grid() fails on 2007 ON 05 Fig. 2.2 (0 segments at the stored box; mark boxes in the same path) and 2008 ON 05
-(text drawn as lines); (b) 664 fraction characters at 14.3 pt -> line size for 2010-2019 MS (~550 tokens, other layout
-paths); (c) 665 split fraction bars (one path, two strokes) for 2010+; (d) 2009 ON 33 2(h) head re-wrap and 2009 MJ 31
-'Special case' line -> approve those, and 2007 ON 05 after (a).
-Task 3 - batch A7: 9702 2002-MJ .. 2006-ON (ALEVEL_PLAN: one-digit papers 1-6, 2002-06 practical test 3 / 5 totals 25,
-scanned papers listed in 3b, old paper 6 options - ask me). Full cycle (PLAYBOOK 1a): GitHub pass 1, reasons as classes,
-render every distinct practical / planning MS (ms_compare --zoom, left half, 3/4) + ms_marksum before the round and after
-every change, data diff of changed files, golden 0, freeze 0, push with pipeline/push.sh, pass 2, round on the review page,
-approve, docs. Ask me with options only for real decisions. Keep messages short.
+the PIPELINE track; read docs/ALEVEL_PLAN.md (sections 3b-7, then 8 FIRST), PROGRESS 'PIPELINE NEXT', ERROR_PATTERNS 600-670
++ the 'A7' block, and MS_TABLE_RULES (9702 lines). Section 5 (usage budget) applies.
+Task 1: read round 80 on the shared review page (https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8, feedback_r80); if ok
+approve 2007 ON 05, 2009 MJ 31, 2009 ON 33 and re-approve the 10 practical papers PROGRESS lists; fix what is wrong as classes.
+Task 2: batch A7 (9702 2002-MJ .. 2006-ON). Pass 1 is done (review/claude/A7_reasons.json, 276 open). First the 2003-06
+practical-test MS (papers 3 / 5, 21 questions): turn on the 2007-16 rules (ms_layout _Y0, AL03) and fix the era forms listed
+in ERROR_PATTERNS 'A7' (first line before the label, 'Graph' heading, '25 marks in total', heading joins); render all 21
+(ms_compare --zoom, left half, 3/4) + ms_marksum after every change; 2005 ON 03/05 (approved A0) change with them - re-show.
+Then resolve every reason as classes, golden 0, freeze 0, push, pass 2 (A7 + the 2010-19 sessions), round, approve, docs.
+Ask me with options only for real decisions (also: '½' at line size in 2020-26 too?). Keep messages short.
 
 # Prompt for the next chat
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: git pull,

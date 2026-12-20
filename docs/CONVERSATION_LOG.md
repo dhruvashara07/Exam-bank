@@ -1136,3 +1136,12 @@ the other open items (see earlier entries) still wait for approval; hourly task 
 - Caught by marksum: the planning-tab rule also hit paper 5 q2 (2009 ON 52: values moved, 'Unit of g' lost) - limited to q1.
 - Caught by render: the lone-heading de-indent moved every 'Total' row left - 'Total' excluded.
 - Open: question tables (next chat, all years), 2009 ON 33 2(h) head re-wrap, 2009 MJ 31 'Special case' (both not approved).
+
+## 2026-12-20 - 9702 pipeline chat 11 (A6 close, A6 classes in all years, A7 start; shared account)
+- Round 79 ok: 2008 ON 05 approved. Question tables -> text tables (7 questions), '½' line size 2010-19, split bars 2010+,
+  2009 ON 33 / 2009 MJ 31 fixed (666-670). Round 80 (12 items) out.
+- Caught by GitHub, not by my local blast: my local check rebuilt MS only (ms_rebuild) and 7 papers' questions; the
+  grid change also touched MCQ option tables in other papers -> lesson: a store_options / store change needs a question-side
+  blast (run.py of every session it can touch, or a grid() survey of every table) BEFORE the push, not only MS.
+- Found: 10 approved practical papers drifted (current code trims the empty space after the last part) - in round 80.
+- A7 not finished: pass 1 reasons classified, the practical-test MS need the 2007-16 rules + era forms (next chat).
