@@ -2489,3 +2489,7 @@ Round 77 (Dhruv, 2026-12-19: 7 ok, 4 wrong):
      in other layout paths -> NEXT (with the question tables; re-show approved samples).
 Still: 2007 ON 05 Fig. 2.2 - the mark boxes are drawn in the same path as the table, so the FIGURE crop keeps them (653
 fixed the question text only); goes with 'question tables -> text tables' (the text table will not carry them).
+Round 78 (2026-12-20: 2 ok, 1 wrong):
+665. An equation's two fraction bars drawn as ONE path of two strokes ('Delta(e/m)/(e/m) = Delta gradient/gradient',
+     2008 ON 05 2(d)): its box was taken as one underline of the words above and redrawn from 'm' to 'gradient' - one
+     bar through the '='. Same-height strokes of one path are split first (_split_hbars; 2007-09 for now -> 2010+ NEXT).

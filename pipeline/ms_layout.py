@@ -985,6 +985,24 @@ def _only_frame(v_):
     return True
 
 
+def _split_hbars(lines):
+    """(Dhruv r78 665, 2008 ON 05 2(d) 'Delta(e/m) / (e/m) = Delta gradient / gradient'): the two fraction bars of an
+    equation are ONE drawn path of two strokes at the same height; its box was taken as one bar under the words above
+    and redrawn from 'm' to 'gradient' - one long bar through the '='. Each stroke is a bar of its own."""
+    out_ = []
+    for l in lines:
+        d_ = l.get('d', '')
+        sp_ = re.findall(r'M\s*([\d.]+)[ ,]([\d.]+)\s*L\s*([\d.]+)[ ,]([\d.]+)\s*(?=M|$)', d_)
+        if len(sp_) >= 2 and re.fullmatch(r'(?:M\s*[\d.]+[ ,][\d.]+\s*L\s*[\d.]+[ ,][\d.]+\s*)+', d_) \
+                and all(abs(float(a[1]) - float(a[3])) < 0.3 for a in sp_) \
+                and max(float(a[1]) for a in sp_) - min(float(a[1]) for a in sp_) < 0.3:
+            for a in sp_:
+                out_.append({**l, 'd': f'M{a[0]} {a[1]}L{a[2]} {a[3]}'})
+        else:
+            out_.append(l)
+    return out_
+
+
 _VFRAC = '\u00bd\u00bc\u00be\u2153\u2154\u215b'
 
 
@@ -2644,7 +2662,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
                                                                   f'L{ib_[1]:.2f} {ye_ + 0.24:.2f}L{ib_[0]:.2f} {ye_ + 0.24:.2f}Z',
                                                                   lambda x: x + itab_[4], lambda y: y - top + ysh(y)),
                                                    'fill': '#000000', '_it': 1})
-            for l in u['lines']:
+            for l in (_split_hbars(u['lines']) if MP.ALEVEL and MP.ALEV_YR <= 2009 else u['lines']):
                 pts_ = [float(x_) for x_ in MP.NUM.findall(l['d'])]
                 bb = MP._bbox(l['d']) or ((min(pts_[0::2]), min(pts_[1::2]), max(pts_[0::2]), max(pts_[1::2])) if len(pts_) >= 4 else None)
                 if bb is None or (min(bb[2] - bb[0], bb[3] - bb[1]) <= 1.0 and (bb[2] - bb[0] > 0.8 * u['w'] or bb[3] - bb[1] > 0.8 * u['h'])
