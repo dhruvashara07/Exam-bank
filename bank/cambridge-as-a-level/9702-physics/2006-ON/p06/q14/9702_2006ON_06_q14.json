@@ -1,0 +1,260 @@
+{
+ "id": "9702_2006ON_06_q14",
+ "number": 14,
+ "segments": [
+  {
+   "page": 17,
+   "bbox": [
+    30.0,
+    124.0,
+    570.0,
+    182.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 15.8,
+    "height_pt": 58.5
+   }
+  }
+ ],
+ "text": "14\nA radio station on Earth transmits a signal of power 2.4 kW in the direction of a geostationary\nsatellite.\nThe power loss between the radio station and the satellite is 170 dB.",
+ "marks": 8,
+ "figures": [],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 17,
+     "bbox": [
+      30.0,
+      189.0,
+      570.0,
+      312.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 123.5
+     }
+    }
+   ],
+   "text": "Explain what is meant by a geostationary satellite.\n..........................................................................................................................................\n..........................................................................................................................................\n..........................................................................................................................................\n..................................................................................................................................... [3]",
+   "marks": 3,
+   "path": "14(a)",
+   "mark_scheme": [
+    {
+     "label": "14(a)",
+     "text": "satellite with orbit having period 24 hours\norbits above the Equator\nfrom west to east / orbits in same sense",
+     "codes": [
+      "B1",
+      "B1",
+      "B1",
+      "[3]"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        36.0,
+        109.8,
+        559.0,
+        155.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Explain what is meant by a <i>geostationary</i> satellite.",
+     "text": "Explain what is meant by a geostationary satellite."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 4
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 17,
+     "bbox": [
+      30.0,
+      319.0,
+      570.0,
+      520.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 171.8,
+      "height_pt": 201.5
+     }
+    }
+   ],
+   "text": "Calculate the signal power received by the satellite.\npower = ………………………… W [3]",
+   "marks": 3,
+   "path": "14(b)",
+   "mark_scheme": [
+    {
+     "label": "14(b)",
+     "text": "(b)\nloss = 10 lg(P / P )\n2\n1\n-170 = 10 lg(P / 2400)\n2\n-14\nP\n= 2.4 × 10\nW\n2",
+     "codes": [
+      "C1",
+      "C1",
+      "A1",
+      "[3]"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        36.0,
+        160.4,
+        559.0,
+        207.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Calculate the signal power received by the satellite.",
+     "text": "Calculate the signal power received by the satellite."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "power =",
+     "unit": "W"
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 171.8
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 17,
+     "bbox": [
+      30.0,
+      527.0,
+      570.0,
+      663.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 136.5
+     }
+    }
+   ],
+   "text": "Suggest why the carrier frequency of the signal received by the satellite is changed and\nthe signal is amplified before transmission back to Earth.\n..........................................................................................................................................\n..........................................................................................................................................\n..........................................................................................................................................\n..................................................................................................................................... [2]",
+   "marks": 2,
+   "path": "14(c)",
+   "mark_scheme": [
+    {
+     "label": "14(c)",
+     "text": "(c)\namplified otherwise power too low to be picked up on Earth\neither frequency changed to prevent swamping / interference of signal\nreceived (from Earth)\nor prevent feedback",
+     "codes": [
+      "B1",
+      "B1",
+      "[2]"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        36.0,
+        211.8,
+        559.0,
+        270.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Suggest why the carrier frequency of the signal received by the satellite is changed and the signal is amplified before transmission back to Earth.",
+     "text": "Suggest why the carrier frequency of the signal received by the satellite is changed and the signal is amplified before transmission back to Earth."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 4
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "option": "Telecommunications",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2006,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 6,
+ "variant": 0,
+ "paper_code": "9702/06",
+ "paper_type": "options",
+ "total_marks": 8,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A radio station on Earth transmits a signal of power 2.4 kW in the direction of a geostationary satellite.",
+   "text": "A radio station on Earth transmits a signal of power 2.4 kW in the direction of a geostationary satellite."
+  },
+  {
+   "type": "text",
+   "html": "The power loss between the radio station and the satellite is 170 dB.",
+   "text": "The power loss between the radio station and the satellite is 170 dB."
+  }
+ ]
+}

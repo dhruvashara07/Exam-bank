@@ -1,0 +1,547 @@
+{
+ "id": "9702_2006ON_04_q06",
+ "number": 6,
+ "segments": [
+  {
+   "page": 10,
+   "bbox": [
+    30.0,
+    59.0,
+    570.0,
+    356.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 65.5,
+    "height_pt": 297.5
+   }
+  }
+ ],
+ "text": "6\nAn alternating supply of frequency 50 Hz and having an output of 6.0 V r.m.s. is to be\nrectified so as to provide direct current for a resistor R. The circuit of Fig. 6.1 is used.\nA\n50Hz\nR\n6.0Vr.m.s\nB\nThe diode is ideal. The Y-plates of a cathode-ray oscilloscope (c.r.o.) are connected between\npoints A and B.",
+ "marks": 12,
+ "figures": [
+  {
+   "caption": "Fig. 6.1",
+   "page": 10,
+   "bbox": [
+    129.5,
+    105.0,
+    440.0,
+    315.5
+   ],
+   "id": "9702_2006ON_04_q06_fig6-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 6.2",
+   "page": 11,
+   "bbox": [
+    117.0,
+    120.0,
+    451.0,
+    464.0
+   ],
+   "id": "9702_2006ON_04_q06b_fig6-2",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [],
+   "text": "",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        30.0,
+        363.0,
+        570.0,
+        564.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 171.8,
+        "height_pt": 201.5
+       }
+      }
+     ],
+     "text": "(i)\nCalculate the maximum potential difference across the diode during one cycle.\npotential difference = ………………………… V [2]",
+     "marks": 2,
+     "path": "6(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "6(a)(i)",
+       "text": "peak voltage = 6√2\npeak voltage = 8.48 V",
+       "codes": [
+        "C1",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          71.6,
+          559.0,
+          103.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the maximum potential difference across the diode during one cycle.",
+       "text": "Calculate the maximum potential difference across the diode during one cycle."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "potential difference =",
+       "unit": "V"
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 171.8
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        30.0,
+        571.0,
+        570.0,
+        655.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "lines",
+        "dotted_lines": 2,
+        "answer_line": null,
+        "working_gap_pt": 15.8,
+        "height_pt": 84.5
+       }
+      }
+     ],
+     "text": "State the potential difference across R when the diode has maximum potential\ndifference across it. Give a reason for your answer.\n...................................................................................................................................\n.............................................................................................................................. [1]",
+     "marks": 1,
+     "path": "6(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "6(a)(ii)",
+       "text": "zero because either no current in circuit (and V = IR)\nor\nall p.d. across diode",
+       "codes": [
+        "B1",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          106.9,
+          559.0,
+          138.2
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "State the potential difference across R when the diode has maximum potential difference across it. Give a reason for your answer.",
+       "text": "State the potential difference across R when the diode has maximum potential difference across it. Give a reason for your answer."
+      },
+      {
+       "type": "answer",
+       "kind": "lines",
+       "lines": 2
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "path": "6(a)"
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 11,
+     "bbox": [
+      30.0,
+      62.8,
+      570.0,
+      466.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 284.4,
+      "height_pt": 403.2
+     }
+    }
+   ],
+   "text": "The Y-plate sensitivity of the c.r.o. is set at 2.0 V cm–1and the time-base at 5.0 ms cm–1.\nOn Fig. 6.2, draw the waveform that is seen on the screen of the c.r.o.\n[3]\n1.0cm\n1.0cm",
+   "marks": 3,
+   "path": "6(b)",
+   "mark_scheme": [
+    {
+     "label": "6(b)",
+     "text": "half-wave rectification\npeak height at about 4.25 cm\nhalf-period spacing of 2.0 cm",
+     "codes": [
+      "B1",
+      "B1",
+      "B1",
+      "[3]"
+     ],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        141.4,
+        559.0,
+        195.7
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The Y-plate sensitivity of the c.r.o. is set at 2.0 V cm<sup>–1</sup> and the time-base at 5.0 ms cm<sup>–1</sup>.",
+     "text": "The Y-plate sensitivity of the c.r.o. is set at 2.0 V cm–1 and the time-base at 5.0 ms cm–1."
+    },
+    {
+     "type": "text",
+     "html": "On Fig. 6.2, draw the waveform that is seen on the screen of the c.r.o.",
+     "text": "On Fig. 6.2, draw the waveform that is seen on the screen of the c.r.o."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2006ON_04_q06b_fig6-2",
+     "caption": "Fig. 6.2"
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 284.4
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 11,
+     "bbox": [
+      30.0,
+      472.8,
+      570.0,
+      505.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 32.2
+     }
+    }
+   ],
+   "text": "A capacitor of capacitance 180 µF is connected into the circuit to provide smoothing of\nthe potential difference across the resistor R.",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        30.0,
+        506.8,
+        570.0,
+        526.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 4.0,
+        "height_pt": 19.2
+       }
+      }
+     ],
+     "text": "On Fig. 6.1, show the position of the capacitor in the circuit.\n[1]",
+     "marks": 1,
+     "path": "6(c)(i)",
+     "mark_scheme": [
+      {
+       "label": "6(c)(i)",
+       "text": "capacitor shown in parallel with resistor",
+       "codes": [
+        "B1",
+        "[1]"
+       ],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          198.9,
+          559.0,
+          218.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "On Fig. 6.1, show the position of the capacitor in the circuit.",
+       "text": "On Fig. 6.1, show the position of the capacitor in the circuit."
+      },
+      {
+       "type": "marks",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 11,
+       "bbox": [
+        30.0,
+        527.8,
+        570.0,
+        729.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 171.8,
+        "height_pt": 201.2
+       }
+      }
+     ],
+     "text": "Calculate the energy stored in the fully-charged capacitor.\nenergy = ………………………… J [3]",
+     "marks": 3,
+     "path": "6(c)(ii)",
+     "mark_scheme": [
+      {
+       "label": "6(c)(ii)",
+       "text": "2\neither\nenergy = ½CV or = ½QV and Q = CV\n–6\n2\n= ½ x 180 x 10\nx (6√2)\n–3\n= 6.48 x 10\nJ",
+       "codes": [
+        "C1",
+        "C1",
+        "A1",
+        "[3]"
+       ],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          221.9,
+          559.0,
+          265.4
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "Calculate the energy stored in the fully-charged capacitor.",
+       "text": "Calculate the energy stored in the fully-charged capacitor."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "energy =",
+       "unit": "J"
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 171.8
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    },
+    {
+     "label": "iii",
+     "segments": [
+      {
+       "page": 12,
+       "bbox": [
+        30.0,
+        59.0,
+        570.0,
+        307.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 171.8,
+        "height_pt": 248.5
+       }
+      }
+     ],
+     "text": "During discharge, the potential difference across the capacitor falls to 0.43 V0,\nwhere V0 is the maximum potential difference across the capacitor.\nCalculate the fraction of the total energy that remains in the capacitor after the\ndischarge.\nfraction = ………………………… [2]",
+     "marks": 2,
+     "path": "6(c)(iii)",
+     "mark_scheme": [
+      {
+       "label": "6(c)(iii)",
+       "text": "2\neither fraction = 0.43 or final energy = 1.2 mJ\nfraction = 0.18",
+       "codes": [
+        "C1",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 3,
+         "bbox": [
+          36.0,
+          268.6,
+          559.0,
+          299.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "During discharge, the potential difference across the capacitor falls to 0.43<i> V</i><sub>0</sub>, where <i>V</i><sub>0</sub>",
+       "text": "During discharge, the potential difference across the capacitor falls to 0.43 V0, where V0"
+      },
+      {
+       "type": "text",
+       "html": "is the maximum potential difference across the capacitor.",
+       "text": "is the maximum potential difference across the capacitor."
+      },
+      {
+       "type": "text",
+       "html": "Calculate the fraction of the total energy that remains in the capacitor after the discharge.",
+       "text": "Calculate the fraction of the total energy that remains in the capacitor after the discharge."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "fraction ="
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 171.8
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "6(c)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A capacitor of capacitance 180 µF is connected into the circuit to provide smoothing of the potential difference across the resistor R.",
+     "text": "A capacitor of capacitance 180 µF is connected into the circuit to provide smoothing of the potential difference across the resistor R."
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2006,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 4,
+ "variant": 0,
+ "paper_code": "9702/04",
+ "paper_type": "a2_structured",
+ "total_marks": 12,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "An alternating supply of frequency 50 Hz and having an output of 6.0 V r.m.s. is to be rectified so as to provide direct current for a resistor R. The circuit of Fig. 6.1 is used.",
+   "text": "An alternating supply of frequency 50 Hz and having an output of 6.0 V r.m.s. is to be rectified so as to provide direct current for a resistor R. The circuit of Fig. 6.1 is used."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2006ON_04_q06_fig6-1",
+   "caption": "Fig. 6.1"
+  },
+  {
+   "type": "text",
+   "html": "The diode is ideal. The Y-plates of a cathode-ray oscilloscope (c.r.o.) are connected between points A and B.",
+   "text": "The diode is ideal. The Y-plates of a cathode-ray oscilloscope (c.r.o.) are connected between points A and B."
+  }
+ ]
+}
