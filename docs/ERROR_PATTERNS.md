@@ -2537,3 +2537,35 @@ Round 80 (Dhruv, 2026-12-20: 10 ok, 2 'wrong'): 12 papers approved (2007 ON 05, 
      on three lines, the 'and (ii)' row goes (_and_ii, 2007-09 practical path). Dhruv chose it for this form only (2009 ON 33
      stays '2(h)').
 - 2016 ON 51: his note was a question ('is the question table text?') - yes, it is text (666); no change.
+Round 81 (Dhruv, 2026-12-20: 2 ok, 1 wrong) - 2009 MJ 31 approved:
+672. (r81, 2009 MJ 32 1(d) 'that 1/2 on the power looks very small, increase it') a '½' in a superscript ('cm^-½') was
+     left at its 7 pt script size: scripts take the 1.3x of 628 too (_al_half_big, all 9702 years); what follows on its
+     base line moves right. Blast: 39 questions 2008-2025 changed, token-diffed (only '½' size / x after it; one bar).
+A7 (chat 12) - the 2003-06 practical tests on the 2007-16 rules (AL03 now ON) + their print forms; all 23 distinct
+schemes rendered (ms_compare --zoom, left half) and read after every change (r1 -> r2), ms_marksum every pass:
+673. (_alev03_pre, papers 3 / 5 2003-06) 'N marks in total' / '[Total: N marks]' lines go; 'Part' before a label goes;
+     '3/2/1/0' = 3 marks; a label / mark printed 1-3.5 pt off its point's first line sits on it (the line went to the row
+     above); '(g' + small '1' + ')' criterion labels = the part label; a lone letter 2-4.5 pt under a word = its subscript
+     ('T' 'o'); theta drawn as a filled outline (2003 MJ) and ASCII glyph pictures (2006 MJ 05 '4.7 x 10 ... m') become
+     text, bullet glyphs '▪'; 'Graph' in the label column = a bold side heading; the length l (and an italic I) in serif
+     italic (l vs I); Times-printed schemes (2005 / 2006 ON 03) take our font's word widths (they were squeezed /
+     stretched); '(1 mark)' never a mark; 'B1 = 0' never a mark; '(d)(iii)' starting a continued line is text.
+     Era join / cut rules (ALEV_YR <= 2006): a line with the point's mark is a title (no join unless it ends in a
+     connector); a new line in capitals / a number / 'e.g.' / a bullet never joins; a short line + lower case = the next
+     list item; '(1 mark)' alone joins the line above; a double-spaced scheme (2004 ON 05) cuts only at a marked line;
+     planning codes A1-D (incl. 'C', 'D1/2') start items. Data (alevel_ms_fix.json): 2003 MJ 05 alpha / beta (read as
+     'µ' / '∂'), 2006 MJ 03 '<=' ('Y'), 2006 MJ 05 lg(I/A) slash, 2003 ON 05 two '…' (blank glyphs).
+674. (ms.py alevel_practical_rows) '2 A1 Use of ...' (the answer starting at x 117 < 125 in the label zone) was no question
+     label: 2005 MJ 05 q2's whole scheme sat in 1(g) (q1 30 / q2 0 marks); a part's mark '3' at the top of a page was
+     read as the page header ('Paper 3'): 2003 MJ 05 1(a)(v) 'Measurements' (3 marks) lost. All 16 practical papers
+     2003-06: marks 25 / 30 exact, every Marks column = question total (2006 ON 03 prints no marks at all).
+675. (theory 2002-06) a '1' per point + a bold '[n]' part-total column 0.04 apart (2004 ON 04): the totals are no marks
+     (they showed '1 2', q2 had 0); a number with a word right after it ('= 3 mJ', '3 600') is text.
+676. (theory 2002-06) 'Option M – Medical Physics' (the next option's heading) under a question's last row dropped
+     (28 questions of paper 6); 'Al' / '(Al)' printed for A1 is the code; a word before a dotted leader keeps its own
+     width (it took a dot's width per letter: 'energy', 'reduced' squeezed, 22 questions); 'max n' after '–' stays text.
+KNOWN (A7, not in the round): 2003 ON 06 q6 (c) '[4]' printed at the page foot (y 795) is lost on the question side (4 of
+8 - paper held); '(ii)1' / '(ii)2' sub-labels (2003 ON 04 q5, 2004 MJ 04 q8, 2004 ON 06 q5): the (b)(ii) scheme shows in
+the (b)(i) row (text and marks whole); 2004 MJ 06 q4 / q12 '(B1) – max 4)' after an in-text code: 'max' sits in Marks and
+the '4' is lost (2 questions); cosmetic: 2004 MJ 03 'Curved trend ...' (page-top continuation) in the Quality row,
+planning q2 lists joined where a short printed line ends in lower case (2004 MJ 05, 2005 MJ 05 'when not in use do not').

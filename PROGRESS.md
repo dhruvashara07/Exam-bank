@@ -93,9 +93,15 @@ Read this first in every session. Update it before ending a session.
   rules (experiment AL03, off) + era forms.
   Round 80: 10 ok -> 12 papers approved; Dhruv: '½' 1.3x in ALL years (664/667 undone, blast read); 2009 MJ 31 2(e) Q cell
   '2(e)(i) / & / 2(e)(ii)' (671). 2009 MJ 31 still held (re-show).
-  NEXT (pipeline): round 81 = 2009 MJ 31 q02 (stacked label) + 2 samples of 2007-09 '½' back at 1.3x; approve 2009 MJ 31.
-  Then A7: practical-test MS (AL03 on + the forms in ERROR_PATTERNS 'A7'), resolve all 276 reasons, render every distinct
-  practical MS, pass 2 (A7 + the 2007-19 sessions changed in chat 11), round.
+  2026-12-20 (chat 12): round 81 = 2 ok (2009 MJ 31 APPROVED), 1 wrong (2009 MJ 32 1(d) script '½' small -> 672, all years,
+  39 q token-diffed). A7: practical tests 2003-06 on the 2007-16 rules (AL03 ON) + era forms 673, reader 674 (2005 MJ 05
+  q2 scheme, 2003 MJ 05 'Measurements'), theory 675-676 (2004 ON 04 part totals, paper 6 'Option' headings, leader
+  widths). All 23 practical schemes rendered and read (r1 -> r2), marksum: every practical Marks column = total. All
+  276 reasons resolved (249 passed, 18 fixed, 9 known - ERROR_PATTERNS 'KNOWN (A7'). Golden 0, freeze 0 (0607 / 0620 /
+  0625 old = new code). 2005 ON 03 / 05 (approved A0) changed -> approvals revoked, re-show in the round.
+  NEXT (pipeline): pass 2 on GitHub (A7 + 2005-ON + the chat-11 2007-19 sessions + the 672 '½' sessions 2020-25), look at
+  its diff (review/claude/A7_pass2.md), round 82 (fixes + 2005 ON 03/05 + calibration + 2009 MJ 32 q1), approve A7
+  except 2003 ON 06 (q6 [4] lost, known).
 
 ## Chemistry 0620 (started 2026-11-25) - plan: docs/CHEM_PLAN.md, entry: docs/START_HERE.md, steps: docs/PLAYBOOK.md
 - 2026-11-25: analysis + CHEM_PLAN.md (Dhruv's decisions D1-D4: Unicode like physics + LaTeX only where needed; MS columns

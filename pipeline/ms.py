@@ -261,7 +261,8 @@ def alevel_practical_rows(doc):
         alltext = ' '.join(l['text'] for l in lines)
         if re.search(r'minimum mark required|MAXIMUM MARK\s*:', alltext):
             continue                                       # grade thresholds / second cover (2005 MJ)
-        head = [l['y1'] for l in lines if l['y0'] < 100 and re.search(r'Mark Scheme|Syllabus|GCE|Page \d|^\s*Paper\s*$|^\s*9702\s*$|^\s*0?[35]\s*$', l['text'])]
+        head = [l['y1'] for l in lines if l['y0'] < 100 and re.search(r'Mark Scheme|Syllabus|GCE|Page \d|^\s*Paper\s*$|^\s*9702\s*$', l['text'])
+                or (l['y0'] < 50 and re.search(r'^\s*0?[35]\s*$', l['text']))]   # (A7) not a part's mark '3' (2003 MJ 05 1(a)(v))
         top = (max(head) + 4) if head else 66
         foot = [l['y0'] for l in lines if l['y0'] > page.rect.height - 90 and re.search(r'©|UCLES|University of Cambridge', l['text'])]
         bottom = (min(foot) if foot else page.rect.height - 40) - 4
@@ -285,7 +286,8 @@ def alevel_practical_rows(doc):
                 continue
             nq, lt, rm = m.group(1), m.group(2), m.group(3)
             if nq and not (lt or rm):
-                if int(nq) != q + 1 or not re.fullmatch(r'\s*(?:Question\s+)?\d{1,2}(?:\s+[A-D]\d(?:/\d)?)?\s*', left) or \
+                if int(nq) != q + 1 or not (re.fullmatch(r'\s*(?:Question\s+)?\d{1,2}(?:\s+[A-D]\d(?:/\d)?)?\s*', left)
+                                            or re.fullmatch(r'\s*\d{1,2}\s+[A-D]\d(?:/\d)?\s+\S.*', left)) or \
                         (starts and 0 < g[0]['y0'] - starts[-1][0] < 8):
                     continue                               # '9 sets of readings ...', a criterion number under '(d 1)'
             elif nq and int(nq) not in (q, q + 1):

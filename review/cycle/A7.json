@@ -43,7 +43,16 @@
   }
  ],
  "counts": {},
- "errors": [],
+ "errors": [
+  {
+   "pattern": "672",
+   "kind": "new",
+   "what": "",
+   "fix": "",
+   "found_by": "claude",
+   "at": "2026-12-20T17:28:48+00:00"
+  }
+ ],
  "tokens": [],
  "events": [
   {
@@ -81,6 +90,38 @@
   {
    "at": "2026-12-20T16:04:46+00:00",
    "task": "phase A7 claude"
+  },
+  {
+   "at": "2026-12-20T17:18:55+00:00",
+   "task": "round 81 build"
+  },
+  {
+   "at": "2026-12-20T17:20:22+00:00",
+   "task": "A7 practical-test MS: AL03 + era forms"
+  },
+  {
+   "at": "2026-12-20T17:28:48+00:00",
+   "task": "error A7 --pattern"
+  },
+  {
+   "at": "2026-12-20T17:40:46+00:00",
+   "task": "A7 practical MS forms: run.py of 16 practical papers"
+  },
+  {
+   "at": "2026-12-20T17:42:07+00:00",
+   "task": "golden + freeze"
+  },
+  {
+   "at": "2026-12-20T17:46:54+00:00",
+   "task": "resolve reasons: question-side sheets"
+  },
+  {
+   "at": "2026-12-20T17:49:14+00:00",
+   "task": "reasons resolved; blast + freeze before push"
+  },
+  {
+   "at": "2026-12-20T17:50:38+00:00",
+   "task": "docs + push before pass 2"
   }
  ]
 }
