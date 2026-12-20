@@ -1,0 +1,196 @@
+{
+ "id": "9702_2004MJ_06_q05",
+ "number": 5,
+ "segments": [],
+ "text": "",
+ "marks": 5,
+ "figures": [
+  {
+   "caption": "Fig. 5.1",
+   "page": 8,
+   "bbox": [
+    86.5,
+    363.0,
+    479.5,
+    499.5
+   ],
+   "id": "9702_2004MJ_06_q05b_fig5-1",
+   "part": "(b)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      124.0,
+      570.0,
+      325.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "volume  =  ……m3[3]",
+      "working_gap_pt": 116.0,
+      "height_pt": 201.5
+     }
+    }
+   ],
+   "text": "Expanded polystyrene has a density of 15 kg m–3.\n5\n(a)\nCalculate the volume of expanded polystyrene required as a buoyancy aid so that it\nprovides a resultant upward force of 25 N when totally submerged in water of density\n1.0 × 103kg m–3.\nvolume  =  ..........................................m3[3]",
+   "marks": 3,
+   "path": "5(a)",
+   "mark_scheme": [
+    {
+     "label": "5(a)",
+     "text": "force = upthrust – weight of polystyrene in air\n25 = V x (1000 – 15) x 9.8\n-3\n3\nV = 2.6 x 10 m",
+     "codes": [
+      "C1",
+      "C1",
+      "A1",
+      "[3]"
+     ],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        526.0,
+        559.0,
+        568.9
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Expanded polystyrene has a density of 15 kg m<sup>–3</sup>.",
+     "text": "Expanded polystyrene has a density of 15 kg m–3."
+    },
+    {
+     "type": "text",
+     "html": "Calculate the volume of expanded polystyrene required as a buoyancy aid so that it provides a resultant upward force of 25 N when totally submerged in water of density 1.0 × 10<sup>3</sup> kg m<sup>–3</sup>.",
+     "text": "Calculate the volume of expanded polystyrene required as a buoyancy aid so that it provides a resultant upward force of 25 N when totally submerged in water of density 1.0 × 103 kg m–3."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "volume =",
+     "unit": "m3"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 8,
+     "bbox": [
+      30.0,
+      332.0,
+      570.0,
+      657.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 3,
+      "answer_line": null,
+      "working_gap_pt": 49.9,
+      "height_pt": 325.5
+     }
+    }
+   ],
+   "text": "A rowing boat has a cross-section as illustrated in Fig. 5.1.\nB\nB\nA\nIn order to improve its buoyancy in the event that it turns over, expanded polystyrene\nblocks are to be fitted inside the boat.\nSuggest, with a reason, whether the blocks should be fixed at position A on the keel or\nat the two positions marked B.\n..........................................................................................................................................\n..........................................................................................................................................\n..................................................................................................................................... [2]",
+   "marks": 2,
+   "path": "5(b)",
+   "mark_scheme": [
+    {
+     "label": "5(b)",
+     "text": "boat will tend to right itself/float higher in the water\nif at positions B\nTotal",
+     "codes": [
+      "M1",
+      "A1",
+      "[2]",
+      "[5]"
+     ],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        572.0,
+        559.0,
+        606.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A rowing boat has a cross-section as illustrated in Fig. 5.1.",
+     "text": "A rowing boat has a cross-section as illustrated in Fig. 5.1."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2004MJ_06_q05b_fig5-1",
+     "caption": "Fig. 5.1"
+    },
+    {
+     "type": "text",
+     "html": "In order to improve its buoyancy in the event that it turns over, expanded polystyrene blocks are to be fitted inside the boat.",
+     "text": "In order to improve its buoyancy in the event that it turns over, expanded polystyrene blocks are to be fitted inside the boat."
+    },
+    {
+     "type": "text",
+     "html": "Suggest, with a reason, whether the blocks should be fixed at position A on the keel or at the two positions marked B.",
+     "text": "Suggest, with a reason, whether the blocks should be fixed at position A on the keel or at the two positions marked B."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 3
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "option": "The Physics of Fluids",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2004,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 6,
+ "variant": 0,
+ "paper_code": "9702/06",
+ "paper_type": "options",
+ "total_marks": 5,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

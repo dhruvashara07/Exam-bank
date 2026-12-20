@@ -1,0 +1,357 @@
+{
+ "id": "9702_2004MJ_02_q05",
+ "number": 5,
+ "segments": [
+  {
+   "page": 10,
+   "bbox": [
+    30.0,
+    59.0,
+    570.0,
+    233.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 55.7,
+    "height_pt": 174.5
+   }
+  }
+ ],
+ "text": "5\nTwo forces, each of magnitude F, form a couple acting on the edge of a disc of radius r, as\nshown in Fig. 5.1.\nr\nF\nF",
+ "marks": 6,
+ "figures": [
+  {
+   "caption": "Fig. 5.1",
+   "page": 10,
+   "bbox": [
+    150.0,
+    104.0,
+    422.0,
+    231.5
+   ],
+   "id": "9702_2004MJ_02_q05_fig5-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 10,
+     "bbox": [
+      30.0,
+      240.0,
+      570.0,
+      272.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 32.5
+     }
+    }
+   ],
+   "text": "The disc is made to complete nrevolutions about an axis through its centre, normal to\nthe plane of the disc. Write down an expression for",
+   "marks": 2,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        30.0,
+        279.0,
+        570.0,
+        322.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "distance  =  ……",
+        "working_gap_pt": 15.8,
+        "height_pt": 43.5
+       }
+      }
+     ],
+     "text": "the distance moved by a point on the circumference of the disc,\ndistance  =  .........................................................",
+     "marks": 0,
+     "path": "5(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "5(a)(i)",
+       "text": "(i)\ndistance = 2πnr",
+       "codes": [
+        "B1"
+       ],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          66.1,
+          559.0,
+          78.3
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the distance moved by a point on the circumference of the disc,",
+       "text": "the distance moved by a point on the circumference of the disc,"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "distance ="
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 10,
+       "bbox": [
+        30.0,
+        331.0,
+        570.0,
+        389.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "work done  =  ……",
+        "working_gap_pt": 15.8,
+        "height_pt": 58.5
+       }
+      }
+     ],
+     "text": "the work done by one of the two forces.\nwork done  =  ..........................................................\n[2]",
+     "marks": 0,
+     "path": "5(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "5(a)(ii)",
+       "text": "(ii)\nwork done = F x 2 πnr (accept e.c.f.)",
+       "codes": [
+        "B1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          78.3,
+          559.0,
+          98.9
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the work done by one of the two forces.",
+       "text": "the work done by one of the two forces."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "work done ="
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "5(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "The disc is made to complete <i>n</i> revolutions about an axis through its centre, normal to the plane of the disc. Write down an expression for",
+     "text": "The disc is made to complete n revolutions about an axis through its centre, normal to the plane of the disc. Write down an expression for"
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 10,
+     "bbox": [
+      30.0,
+      409.0,
+      570.0,
+      467.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 14.9,
+      "height_pt": 58.5
+     }
+    }
+   ],
+   "text": "Using your answer to (a), show that the work W done by a couple producing a torque T\nwhen it turns through n revolutions is given by\nW  =  2πnT.\n[2]",
+   "marks": 2,
+   "path": "5(b)",
+   "mark_scheme": [
+    {
+     "label": "5(b)",
+     "text": "total work done = 2 x F x 2πnr\nbut torque T = 2Fr\nhence work done = T x 2πn",
+     "codes": [
+      "B1",
+      "B1",
+      "A0",
+      "[2]"
+     ],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        102.1,
+        559.0,
+        146.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Using your answer to <b>(a)</b>, show that the work <i>W</i> done by a couple producing a torque <i>T</i> when it turns through <i>n</i> revolutions is given by",
+     "text": "Using your answer to (a), show that the work W done by a couple producing a torque T when it turns through n revolutions is given by"
+    },
+    {
+     "type": "text",
+     "html": "<i>W </i>= 2π<i>nT</i>.",
+     "text": "W = 2πnT."
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 11,
+     "bbox": [
+      30.0,
+      59.0,
+      570.0,
+      221.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "power  =  ……W  [2]",
+      "working_gap_pt": 119.8,
+      "height_pt": 162.5
+     }
+    }
+   ],
+   "text": "A car engine produces a torque of 470 N m at 2400 revolutions per minute. Calculate\nthe output power of the engine.\npower  =  ..................................W  [2]",
+   "marks": 2,
+   "path": "5(c)",
+   "mark_scheme": [
+    {
+     "label": "5(c)",
+     "text": "power = work done/time (= 470 x 2π x 2400)/60)\n5\n= 1.2 x 10 W\nTotal",
+     "codes": [
+      "A1",
+      "[2]",
+      "[6]"
+     ],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        149.6,
+        559.0,
+        186.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A car engine produces a torque of 470 N m at 2400 revolutions per minute. Calculate the output power of the engine.",
+     "text": "A car engine produces a torque of 470 N m at 2400 revolutions per minute. Calculate the output power of the engine."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "power =",
+     "unit": "W"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2004,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 0,
+ "paper_code": "9702/02",
+ "paper_type": "as_structured",
+ "total_marks": 6,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "Two forces, each of magnitude <i>F</i>, form a couple acting on the edge of a disc of radius <i>r</i>, as shown in Fig. 5.1.",
+   "text": "Two forces, each of magnitude F, form a couple acting on the edge of a disc of radius r, as shown in Fig. 5.1."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2004MJ_02_q05_fig5-1",
+   "caption": "Fig. 5.1"
+  }
+ ]
+}

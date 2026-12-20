@@ -1,0 +1,341 @@
+{
+ "id": "9702_2004MJ_02_q07",
+ "number": 7,
+ "segments": [
+  {
+   "page": 15,
+   "bbox": [
+    30.0,
+    59.0,
+    570.0,
+    104.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 4.0,
+    "height_pt": 45.5
+   }
+  }
+ ],
+ "text": "7\nA household electric lamp is rated as 240 V, 60 W. The filament of the lamp is made from\ntungsten and is a wire of constant radius 6.0 × 10–6m. The resistivity of tungsten at the\nnormal operating temperature of the lamp is 7.9 × 10–7Ωm.",
+ "marks": 7,
+ "figures": [],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 15,
+     "bbox": [
+      30.0,
+      111.0,
+      570.0,
+      130.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 4.0,
+      "height_pt": 19.5
+     }
+    }
+   ],
+   "text": "For the lamp at its normal operating temperature,",
+   "marks": 3,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        137.0,
+        570.0,
+        271.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "answer_line",
+        "dotted_lines": 1,
+        "answer_line": "current  =  ……A",
+        "working_gap_pt": 106.8,
+        "height_pt": 134.5
+       }
+      }
+     ],
+     "text": "calculate the current in the lamp,\ncurrent  =  ........................................A",
+     "marks": 0,
+     "path": "7(a)(i)",
+     "mark_scheme": [
+      {
+       "label": "7(a)(i)",
+       "text": "(i)\nP = VI\ncurrent = 60/240 = 0.25 A",
+       "codes": [
+        "C1",
+        "A1"
+       ],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          349.7,
+          559.0,
+          372.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "calculate the current in the lamp,",
+       "text": "calculate the current in the lamp,"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "current =",
+       "unit": "A"
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 15,
+       "bbox": [
+        30.0,
+        280.0,
+        570.0,
+        454.0
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 144.6,
+        "height_pt": 174.0
+       }
+      }
+     ],
+     "text": "show that the resistance of the filament is 960 Ω.\n(ii)\n[3]",
+     "marks": 0,
+     "path": "7(a)(ii)",
+     "mark_scheme": [
+      {
+       "label": "7(a)(ii)",
+       "text": "(ii)\nR ( = V/I) = 240/0.25\n= 960 Ω",
+       "codes": [
+        "M1",
+        "A0",
+        "[3]"
+       ],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          372.7,
+          559.0,
+          404.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "show that the resistance of the filament is 960 Ω.",
+       "text": "show that the resistance of the filament is 960 Ω."
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 144.6
+      },
+      {
+       "type": "marks",
+       "value": 3
+      }
+     ]
+    }
+   ],
+   "path": "7(a)",
+   "content": [
+    {
+     "type": "text",
+     "html": "For the lamp at its normal operating temperature,",
+     "text": "For the lamp at its normal operating temperature,"
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 15,
+     "bbox": [
+      30.0,
+      460.7,
+      570.0,
+      635.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "length  =  ……m  [3]",
+      "working_gap_pt": 144.6,
+      "height_pt": 174.3
+     }
+    }
+   ],
+   "text": "Calculate the length of the filament.\nlength  =  ........................................m  [3]",
+   "marks": 3,
+   "path": "7(b)",
+   "mark_scheme": [
+    {
+     "label": "7(b)",
+     "text": "R = ρ L/A (wrong formula, 0/3)\n-7\n-6 2\n960 = (7.9 x 10 x L)/(π x {6.0 x 10 } )\nL = 0.137 m\n(use of A = 2πr, then allow 1/3 marks only for resistivity formula)",
+     "codes": [
+      "C1",
+      "C1",
+      "A1",
+      "[3]"
+     ],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        407.9,
+        559.0,
+        466.6
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Calculate the length of the filament.",
+     "text": "Calculate the length of the filament."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "length =",
+     "unit": "m"
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 15,
+     "bbox": [
+      30.0,
+      641.5,
+      570.0,
+      713.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 71.5
+     }
+    }
+   ],
+   "text": "Comment on your answer to (b).\n..........................................................................................................................................\n....................................................................................................................................[1]",
+   "marks": 1,
+   "path": "7(c)",
+   "mark_scheme": [
+    {
+     "label": "7(c)",
+     "text": "e.g. the filament must be coiled/it is long for a lamp\n(allow any sensible comment based on candidate's answer for L)\nTotal",
+     "codes": [
+      "B1",
+      "[1]",
+      "[7]"
+     ],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        469.8,
+        559.0,
+        505.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Comment on your answer to <b>(b)</b>.",
+     "text": "Comment on your answer to (b)."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2004,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 0,
+ "paper_code": "9702/02",
+ "paper_type": "as_structured",
+ "total_marks": 7,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A household electric lamp is rated as 240 V, 60 W. The filament of the lamp is made from tungsten and is a wire of constant radius 6.0 × 10<sup>–6</sup> m. The resistivity of tungsten at the normal operating temperature of the lamp is 7.9 × 10<sup>–7</sup> Ω m.",
+   "text": "A household electric lamp is rated as 240 V, 60 W. The filament of the lamp is made from tungsten and is a wire of constant radius 6.0 × 10–6 m. The resistivity of tungsten at the normal operating temperature of the lamp is 7.9 × 10–7 Ω m."
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "id": "9702_2004MJ_02_q08",
+ "number": 8,
+ "segments": [
+  {
+   "page": 16,
+   "bbox": [
+    30.0,
+    59.0,
+    570.0,
+    340.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 62.3,
+    "height_pt": 281.5
+   }
+  }
+ ],
+ "text": "A thermistor has resistance 3900 Ωat 0 °C and resistance 1250 Ωat 30 °C. The thermistor is\n8\nconnected into the circuit of Fig. 8.1 in order to monitor temperature changes.\nthermistor\n1.50V\nR\nV\nThe battery of e.m.f. 1.50 V has negligible internal resistance and the voltmeter has infinite\nresistance.",
+ "marks": 6,
+ "figures": [
+  {
+   "caption": "Fig. 8.1",
+   "page": 16,
+   "bbox": [
+    170.5,
+    103.5,
+    396.5,
+    301.5
+   ],
+   "id": "9702_2004MJ_02_q08_fig8-1",
+   "part": "",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      349.0,
+      570.0,
+      523.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 144.6,
+      "height_pt": 174.0
+     }
+    }
+   ],
+   "text": "The voltmeter is to read 1.00 V at 0 °C. Show that the resistance of resistor R is 7800 Ω.\n(a)\n[2]",
+   "marks": 2,
+   "path": "8(a)",
+   "mark_scheme": [
+    {
+     "label": "8(a)",
+     "text": "V/E = R/R\nor\n0.5 = l x 3900\ntot\n1.0/1.5 = R/(R + 3900)\nor\n1.0 = 0.5R/3900\nR = 7800Ω.\nor\nR = 7800Ω",
+     "codes": [
+      "C1",
+      "M1",
+      "A0",
+      "[2]"
+     ],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        505.4,
+        559.0,
+        549.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The voltmeter is to read 1.00 V at 0 °C. Show that the resistance of resistor R is 7800 Ω.",
+     "text": "The voltmeter is to read 1.00 V at 0 °C. Show that the resistance of resistor R is 7800 Ω."
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 144.6
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      529.7,
+      570.0,
+      717.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "reading  =  ……V  [2]",
+      "working_gap_pt": 144.6,
+      "height_pt": 187.3
+     }
+    }
+   ],
+   "text": "The temperature of the thermistor is increased to 30 °C. Determine the reading on the\nvoltmeter.\nreading  =  ...................................V  [2]",
+   "marks": 2,
+   "path": "8(b)",
+   "mark_scheme": [
+    {
+     "label": "8(b)",
+     "text": "V = 1.5 x (7800/{7800 + 1250})\nor\nI = 1.5/(7800 + 1250)\n= 1.29 V..\nor\nV = IR = 1.29 V",
+     "codes": [
+      "C1",
+      "A1",
+      "[2]"
+     ],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        552.2,
+        559.0,
+        583.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The temperature of the thermistor is increased to 30 °C. Determine the reading on the voltmeter.",
+     "text": "The temperature of the thermistor is increased to 30 °C. Determine the reading on the voltmeter."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "reading =",
+     "unit": "V"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 17,
+     "bbox": [
+      30.0,
+      59.0,
+      570.0,
+      246.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "reading  =  ……V  [2]",
+      "working_gap_pt": 144.6,
+      "height_pt": 187.0
+     }
+    }
+   ],
+   "text": "The voltmeter in Fig. 8.1 is replaced with one having a resistance of 7800 Ω.\n(c)\nCalculate the reading on this voltmeter for the thermistor at a temperature of 0 °C.\nreading  =  ...................................V  [2]",
+   "marks": 2,
+   "path": "8(c)",
+   "mark_scheme": [
+    {
+     "label": "8(c)",
+     "text": "Combined resistance of R and voltmeter is 3900 Ω\nreading at 0 °C is 0.75 V\nTotal",
+     "codes": [
+      "C1",
+      "A1",
+      "[2]",
+      "[6]"
+     ],
+     "segments": [
+      {
+       "page": 4,
+       "bbox": [
+        36.0,
+        586.7,
+        559.0,
+        640.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The voltmeter in Fig. 8.1 is replaced with one having a resistance of 7800 Ω. Calculate the reading on this voltmeter for the thermistor at a temperature of 0 °C.",
+     "text": "The voltmeter in Fig. 8.1 is replaced with one having a resistance of 7800 Ω. Calculate the reading on this voltmeter for the thermistor at a temperature of 0 °C."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "reading =",
+     "unit": "V"
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2004,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 0,
+ "paper_code": "9702/02",
+ "paper_type": "as_structured",
+ "total_marks": 6,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A thermistor has resistance 3900 Ω at 0 °C and resistance 1250 Ω at 30 °C. The thermistor is connected into the circuit of Fig. 8.1 in order to monitor temperature changes.",
+   "text": "A thermistor has resistance 3900 Ω at 0 °C and resistance 1250 Ω at 30 °C. The thermistor is connected into the circuit of Fig. 8.1 in order to monitor temperature changes."
+  },
+  {
+   "type": "figure",
+   "id": "9702_2004MJ_02_q08_fig8-1",
+   "caption": "Fig. 8.1"
+  },
+  {
+   "type": "text",
+   "html": "The battery of e.m.f. 1.50 V has negligible internal resistance and the voltmeter has infinite resistance.",
+   "text": "The battery of e.m.f. 1.50 V has negligible internal resistance and the voltmeter has infinite resistance."
+  }
+ ]
+}
