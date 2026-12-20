@@ -1,0 +1,221 @@
+{
+ "id": "9702_2004ON_06_q09",
+ "number": 9,
+ "segments": [
+  {
+   "page": 15,
+   "bbox": [
+    30.0,
+    59.0,
+    570.0,
+    97.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 5.0,
+    "height_pt": 38.5
+   }
+  }
+ ],
+ "text": "9\nA person listens to music using personal headphones.\nThe sound power incident on one eardrum of area 65 mm2is 0.33 µW.",
+ "marks": 5,
+ "figures": [],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 15,
+     "bbox": [
+      30.0,
+      104.0,
+      570.0,
+      265.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "answer_line",
+      "dotted_lines": 1,
+      "answer_line": "I.L. = …… dB    [4]",
+      "working_gap_pt": 131.6,
+      "height_pt": 161.0
+     }
+    }
+   ],
+   "text": "Determine the intensity level I.L. of the sound at the eardrum.\nI.L. = .................................................... dB    [4]",
+   "marks": 4,
+   "path": "9(a)",
+   "mark_scheme": [
+    {
+     "label": "9(a)",
+     "text": "-6\n-6\nintensity = (0.33× 10 ) / (65× 10 )\n-3\n-2\n= 5.1 (5.08) × 10 W m\n-3\n-12\nI.L. = 10 lg (5.08× 10 ) / (1.0× 10\n)\n= 97 dB",
+     "codes": [
+      "C1",
+      "C1",
+      "C1",
+      "A1",
+      "[4]"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        36.0,
+        386.3,
+        559.0,
+        445.0
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Determine the intensity level <i>I</i>.<i>L</i>. of the sound at the eardrum.",
+     "text": "Determine the intensity level I.L. of the sound at the eardrum."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "I.L. =",
+     "unit": "dB"
+    },
+    {
+     "type": "marks",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 15,
+     "bbox": [
+      30.0,
+      271.7,
+      570.0,
+      343.0
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 71.3
+     }
+    },
+    {
+     "page": 16,
+     "bbox": [
+      30.0,
+      59.5,
+      570.0,
+      105.0
+     ],
+     "continued": true,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 45.5
+     }
+    }
+   ],
+   "text": "Suggest the effect on hearing ability of exposure to the intensity level calculated in (a).\n..........................................................................................................................................\n......................................................................................................................................[1]\nOption P\nEnvironmental Physics",
+   "marks": 1,
+   "path": "9(b)",
+   "mark_scheme": [
+    {
+     "label": "9(b)",
+     "text": "(long-term exposure) could cause deafness OR\n(short-term exposure) could cause tinnitus",
+     "codes": [
+      "B1",
+      "[1]"
+     ],
+     "segments": [
+      {
+       "page": 6,
+       "bbox": [
+        36.0,
+        449.6,
+        559.0,
+        483.0
+       ]
+      },
+      {
+       "page": 7,
+       "bbox": [
+        36.0,
+        56.2,
+        559.0,
+        103.5
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "Suggest the effect on hearing ability of exposure to the intensity level calculated in <b>(a)</b>.",
+     "text": "Suggest the effect on hearing ability of exposure to the intensity level calculated in (a)."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 1
+    },
+    {
+     "type": "text",
+     "html": "<b>Option P</b>",
+     "text": "Option P"
+    },
+    {
+     "type": "text",
+     "html": "<b>Environmental Physics</b>",
+     "text": "Environmental Physics"
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2004,
+ "session": "ON",
+ "season": "October-November",
+ "paper": 6,
+ "variant": 0,
+ "paper_code": "9702/06",
+ "paper_type": "options",
+ "total_marks": 5,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "A person listens to music using personal headphones. The sound power incident on one eardrum of area 65 mm<sup>2</sup> is 0.33 µW.",
+   "text": "A person listens to music using personal headphones. The sound power incident on one eardrum of area 65 mm2 is 0.33 µW."
+  }
+ ]
+}
