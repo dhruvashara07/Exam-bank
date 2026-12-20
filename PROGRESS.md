@@ -99,9 +99,12 @@ Read this first in every session. Update it before ending a session.
   widths). All 23 practical schemes rendered and read (r1 -> r2), marksum: every practical Marks column = total. All
   276 reasons resolved (249 passed, 18 fixed, 9 known - ERROR_PATTERNS 'KNOWN (A7'). Golden 0, freeze 0 (0607 / 0620 /
   0625 old = new code). 2005 ON 03 / 05 (approved A0) changed -> approvals revoked, re-show in the round.
-  NEXT (pipeline): pass 2 on GitHub (A7 + 2005-ON + the chat-11 2007-19 sessions + the 672 '½' sessions 2020-25), look at
-  its diff (review/claude/A7_pass2.md), round 82 (fixes + 2005 ON 03/05 + calibration + 2009 MJ 32 q1), approve A7
-  except 2003 ON 06 (q6 [4] lost, known).
+  Pass 2 (run 50659269084, 47 sessions, ~47 min): 0 not fixed, 8 new (planning codes / '(parent)' - passed), 61
+  collateral = the A7 classes themselves (+ 2003 ON 01 q39 / 2006 ON 01 q11 option metadata, 2020-25 table rows and
+  2023 ON 11 q14 / 2024 FM 12 q20 options as text: drift to the current code, read - correct). 0 open.
+  Round 82 (17 items) on https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8.
+  NEXT (pipeline): read round 82 (db_list feedback_r82), fix what is wrong as classes, approve A7 (not 2003 ON 06: q6 [4]
+  lost, known) + re-approve 2005 ON 03 / 05 and 2009 MJ 32 if ok; then the known A7 items (ERROR_PATTERNS 'KNOWN (A7').
 
 ## Chemistry 0620 (started 2026-11-25) - plan: docs/CHEM_PLAN.md, entry: docs/START_HERE.md, steps: docs/PLAYBOOK.md
 - 2026-11-25: analysis + CHEM_PLAN.md (Dhruv's decisions D1-D4: Unicode like physics + LaTeX only where needed; MS columns

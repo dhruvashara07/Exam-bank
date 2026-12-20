@@ -10,15 +10,11 @@ messages short.
 
 # Pipeline track: AS & A Level Physics 9702 (its own chat)
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: you are
-the PIPELINE track; read docs/ALEVEL_PLAN.md (sections 3b-7, then 8 FIRST), PROGRESS 'PIPELINE NEXT', ERROR_PATTERNS 600-670
+the PIPELINE track; read docs/ALEVEL_PLAN.md (sections 3b-7, then 8 FIRST), PROGRESS 'PIPELINE NEXT', ERROR_PATTERNS 660-676
 + the 'A7' block, and MS_TABLE_RULES (9702 lines). Section 5 (usage budget) applies.
-Task 1: round 80 is closed (PROGRESS). Put round 81 on the shared review page (https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8):
-2009 MJ 31 q02 (stacked '2(e)(i) / & / 2(e)(ii)' label) + 2 samples of 2007-09 '½' back at 1.3x; approve 2009 MJ 31 when ok.
-Task 2: batch A7 (9702 2002-MJ .. 2006-ON). Pass 1 is done (review/claude/A7_reasons.json, 276 open). First the 2003-06
-practical-test MS (papers 3 / 5, 21 questions): turn on the 2007-16 rules (ms_layout _Y0, AL03) and fix the era forms listed
-in ERROR_PATTERNS 'A7' (first line before the label, 'Graph' heading, '25 marks in total', heading joins); render all 21
-(ms_compare --zoom, left half, 3/4) + ms_marksum after every change; 2005 ON 03/05 (approved A0) change with them - re-show.
-Then resolve every reason as classes, golden 0, freeze 0, push, pass 2 (A7 + the 2010-19 sessions), round, approve, docs.
+Task: finish batch A7 (9702 2002-MJ .. 2006-ON) as PROGRESS 'PIPELINE NEXT' says: read pass 2's diff (review/claude/A7_pass2.md,
+only what it lists), round 82 on the shared review page (https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8), approve A7 when
+ok (not 2003 ON 06 until its q6 [4] is fixed), docs. Then the known A7 items if cheap, else the next batch per ALEVEL_PLAN.
 Ask me with options only for real decisions. Keep messages short.
 
 # Prompt for the next chat

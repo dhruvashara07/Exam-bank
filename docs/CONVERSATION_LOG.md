@@ -1145,3 +1145,20 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   blast (run.py of every session it can touch, or a grid() survey of every table) BEFORE the push, not only MS.
 - Found: 10 approved practical papers drifted (current code trims the empty space after the last part) - in round 80.
 - A7 not finished: pass 1 reasons classified, the practical-test MS need the 2007-16 rules + era forms (next chat).
+
+## 2026-12-20 chat 12 (pipeline, 9702 round 81 + A7)
+- Dhruv's prompt: round 81 (2009 MJ 31 stacked label + 2 '½' samples), approve 2009 MJ 31; A7: practical-test MS 2003-06 on
+  the 2007-16 rules + era forms, render all, resolve every reason, pass 2, round, approve, docs. No decisions asked.
+- Round 81: 2 ok, 1 wrong: 2009 MJ 32 1(d) 'that 1/2 on power looks very small, increase it' -> 672 (a script '½' 1.3x too,
+  all years; 39 questions token-diffed). 2009 MJ 31 approved.
+- A7: AL03 on (default); the renders listed ~15 print forms of 2003-06 (labels 2 pt under the first line, '3/2/1/0', 'marks in
+  total', theta drawn as outlines, glyph-picture digits, bullets, (g1) labels, subscripts at full size, Times widths, lists
+  without full stops joined, double spacing) -> one pre-pass + era join / cut rules (673). The marks script then found two
+  READER bugs the layout could not show: 2005 MJ 05 q2's scheme in 1(g) (q1 30 / q2 0 marks) and 2003 MJ 05 'Measurements'
+  (3 marks) cut as page header (674). Theory 2002-06 via marksum: 2004 ON 04 part totals (675), 28 paper-6 questions with
+  the next option's heading, squeezed leader words (676). 276 reasons: 249 passed, 18 fixed, 9 known. Golden 0, freeze 0.
+- Lessons: run ms_marksum on the THEORY papers of an old batch too (it found 2004 ON 04 and the Option headings); a data
+  fix line must include the code column ('B3 Method ...') - check the fix took effect by printing the row's line; a rule
+  keyed on 'bold' failed because the token was not bold - print the token first.
+- Known (not in the round): 2003 ON 06 q6 [4] at the page foot (paper held), '(ii)1' sub-labels (3 q), 2004 MJ 06 'max 4'
+  after an in-text code (2 q).
