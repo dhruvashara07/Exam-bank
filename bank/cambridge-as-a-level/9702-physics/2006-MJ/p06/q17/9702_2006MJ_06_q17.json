@@ -1,0 +1,287 @@
+{
+ "id": "9702_2006MJ_06_q17",
+ "number": 17,
+ "segments": [],
+ "text": "",
+ "marks": 6,
+ "figures": [],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 20,
+     "bbox": [
+      30.0,
+      59.0,
+      570.0,
+      182.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 4,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 123.5
+     }
+    }
+   ],
+   "text": "17\n(a)\nState two sources of noise associated with metal cables.\n1. ......................................................................................................................................\n..........................................................................................................................................\n2. ......................................................................................................................................\n..................................................................................................................................... [2]",
+   "marks": 2,
+   "path": "17(a)",
+   "mark_scheme": [
+    {
+     "label": "17(a)",
+     "text": "",
+     "codes": [
+      "B2",
+      "[2]"
+     ],
+     "segments": [
+      {
+       "page": 5,
+       "bbox": [
+        36.0,
+        478.8,
+        559.0,
+        550.1
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "State two sources of noise associated with metal cables.",
+     "text": "State two sources of noise associated with metal cables."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "1."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "2."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 20,
+     "bbox": [
+      30.0,
+      189.0,
+      570.0,
+      284.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 95.5
+     }
+    }
+   ],
+   "text": "A metal cable has a signal attenuation of 5.8 dB km–1and the noise power in the cable\nis 7.6 µW.\nAn input signal to the cable has a power of 2.6 W and the minimum acceptable signal-\nto-noise ratio is 35 dB.\nCalculate",
+   "marks": 0,
+   "parts": [
+    {
+     "label": "i",
+     "segments": [
+      {
+       "page": 20,
+       "bbox": [
+        30.0,
+        293.0,
+        570.0,
+        494.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 171.8,
+        "height_pt": 201.5
+       }
+      }
+     ],
+     "text": "the minimum acceptable signal power in the cable,\npower = ……………………………… W [2]",
+     "marks": 2,
+     "path": "17(b)(i)",
+     "mark_scheme": [
+      {
+       "label": "17(b)(i)",
+       "text": "number of dB = 10 lg (P /P )\n2\n1\n-6\n35 = 10 lg (P/{7.6 × 10 })\nP = 0.024 W",
+       "codes": [
+        "C1",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          554.6,
+          559.0,
+          601.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the minimum acceptable signal power in the cable,",
+       "text": "the minimum acceptable signal power in the cable,"
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "power =",
+       "unit": "W"
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 171.8
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    },
+    {
+     "label": "ii",
+     "segments": [
+      {
+       "page": 20,
+       "bbox": [
+        30.0,
+        496.0,
+        570.0,
+        697.5
+       ],
+       "continued": false,
+       "answer_space": {
+        "kind": "none",
+        "dotted_lines": 0,
+        "answer_line": null,
+        "working_gap_pt": 171.8,
+        "height_pt": 201.5
+       }
+      }
+     ],
+     "text": "the maximum uninterrupted length of cable for the transmission of this signal.\nlength = ……………………………… km [2]",
+     "marks": 2,
+     "path": "17(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "17(b)(ii)",
+       "text": "length = 20.3/5.8 = 3.5 km",
+       "codes": [
+        "C1",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 5,
+         "bbox": [
+          36.0,
+          606.2,
+          559.0,
+          639.7
+         ]
+        }
+       ]
+      }
+     ],
+     "content": [
+      {
+       "type": "text",
+       "html": "the maximum uninterrupted length of cable for the transmission of this signal.",
+       "text": "the maximum uninterrupted length of cable for the transmission of this signal."
+      },
+      {
+       "type": "answer",
+       "kind": "answer_line",
+       "prefix": "length =",
+       "unit": "km"
+      },
+      {
+       "type": "answer",
+       "kind": "space",
+       "height_pt": 171.8
+      },
+      {
+       "type": "marks",
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "path": "17(b)",
+   "content": [
+    {
+     "type": "text",
+     "html": "A metal cable has a signal attenuation of 5.8 dB km<sup>–1</sup> and the noise power in the cable is 7.6 µW.",
+     "text": "A metal cable has a signal attenuation of 5.8 dB km–1 and the noise power in the cable is 7.6 µW."
+    },
+    {
+     "type": "text",
+     "html": "An input signal to the cable has a power of 2.6 W and the minimum acceptable signal- to-noise ratio is 35 dB.",
+     "text": "An input signal to the cable has a power of 2.6 W and the minimum acceptable signal- to-noise ratio is 35 dB."
+    },
+    {
+     "type": "text",
+     "html": "Calculate",
+     "text": "Calculate"
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "option": "Telecommunications",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2006,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 6,
+ "variant": 0,
+ "paper_code": "9702/06",
+ "paper_type": "options",
+ "total_marks": 6,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1"
+}

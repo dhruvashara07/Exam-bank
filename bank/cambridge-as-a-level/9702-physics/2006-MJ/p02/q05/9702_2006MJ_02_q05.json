@@ -1,0 +1,344 @@
+{
+ "id": "9702_2006MJ_02_q05",
+ "number": 5,
+ "segments": [
+  {
+   "page": 10,
+   "bbox": [
+    30.0,
+    59.0,
+    570.0,
+    376.5
+   ],
+   "continued": false,
+   "answer_space": {
+    "kind": "none",
+    "dotted_lines": 0,
+    "answer_line": null,
+    "working_gap_pt": 59.0,
+    "height_pt": 317.5
+   }
+  }
+ ],
+ "text": "5\nFig. 5.1 shows the variation with force Fof the extension xof a spring as the force is\nincreased to F3 and then decreased to zero.\nF3\nF\nF2\nF1\n0\n0\nx1\nx2\nx",
+ "marks": 8,
+ "figures": [
+  {
+   "caption": "Fig. 5.1",
+   "page": 10,
+   "bbox": [
+    152.0,
+    104.0,
+    431.0,
+    374.5
+   ],
+   "id": "9702_2006MJ_02_q05_fig5-1",
+   "part": "",
+   "alt": ""
+  },
+  {
+   "caption": "Fig. 5.2",
+   "page": 11,
+   "bbox": [
+    139.0,
+    104.5,
+    430.5,
+    237.5
+   ],
+   "id": "9702_2006MJ_02_q05c_fig5-2",
+   "part": "(c)",
+   "alt": ""
+  }
+ ],
+ "review": {
+  "reasons": [],
+  "status": "auto"
+ },
+ "parts": [
+  {
+   "label": "a",
+   "segments": [
+    {
+     "page": 10,
+     "bbox": [
+      30.0,
+      383.0,
+      570.0,
+      454.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "lines",
+      "dotted_lines": 2,
+      "answer_line": null,
+      "working_gap_pt": 15.8,
+      "height_pt": 71.5
+     }
+    }
+   ],
+   "text": "State, with a reason, whether the spring is undergoing an elastic change.\n..........................................................................................................................................\n..................................................................................................................................... [1]",
+   "marks": 1,
+   "path": "5(a)",
+   "mark_scheme": [
+    {
+     "label": "5(a)",
+     "text": "",
+     "codes": [
+      "M1",
+      "A0",
+      "[1]"
+     ],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        74.2,
+        559.0,
+        120.2
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "State, with a reason, whether the spring is undergoing an elastic change.",
+     "text": "State, with a reason, whether the spring is undergoing an elastic change."
+    },
+    {
+     "type": "answer",
+     "kind": "lines",
+     "lines": 2
+    },
+    {
+     "type": "marks",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "label": "b",
+   "segments": [
+    {
+     "page": 10,
+     "bbox": [
+      30.0,
+      461.0,
+      570.0,
+      740.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 171.8,
+      "height_pt": 279.5
+     }
+    }
+   ],
+   "text": "The extension of the spring is increased from x1 to x2.\nShow that the work W done in extending the spring is given by\nW =  \u0001\u0002k(x2\n2 – x1\n2),\nwhere k is the spring constant.\n[3]",
+   "marks": 3,
+   "path": "5(b)",
+   "mark_scheme": [
+    {
+     "label": "5(b)",
+     "text": "= ½Fx\n½(F + F )(x – x )\n2\n1\n2\n1\n2\n½k(x + x )(x – x )\n2\n1\n2\n1\n2\n2\nwork done = ½k(x\n– x )\n2\n1",
+     "codes": [
+      "B1",
+      "A1",
+      "A1",
+      "A0",
+      "[3]"
+     ],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        125.5,
+        559.0,
+        184.8
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "The extension of the spring is increased from <i>x</i><sub>1</sub> <i>x</i><sub>2</sub>.",
+     "text": "The extension of the spring is increased from x1 x2."
+    },
+    {
+     "type": "text",
+     "html": "to",
+     "text": "to"
+    },
+    {
+     "type": "text",
+     "html": "Show that the work <i>W</i> done in extending the spring is given by",
+     "text": "Show that the work W done in extending the spring is given by"
+    },
+    {
+     "type": "text",
+     "html": "<i>W</i> = \u0001\u0002 <i>k</i> (<i>x</i><sub>2</sub> <i>x</i><sub>1</sub><sup>2</sup>),",
+     "text": "W = \u0001\u0002 k (x2 x12),"
+    },
+    {
+     "type": "text",
+     "html": "–",
+     "text": "–"
+    },
+    {
+     "type": "text",
+     "html": "where <i>k</i> is the spring constant.",
+     "text": "where k is the spring constant."
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 171.8
+    },
+    {
+     "type": "marks",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "label": "c",
+   "segments": [
+    {
+     "page": 11,
+     "bbox": [
+      30.0,
+      59.0,
+      570.0,
+      564.5
+     ],
+     "continued": false,
+     "answer_space": {
+      "kind": "none",
+      "dotted_lines": 0,
+      "answer_line": null,
+      "working_gap_pt": 168.0,
+      "height_pt": 505.5
+     }
+    }
+   ],
+   "text": "A trolley of mass 850 g is held between two fixed points by means of identical springs,\nas shown in Fig. 5.2.\ntrolley\nspring\nWhen the trolley is in equilibrium, the springs are each extended by 4.5 cm. Each spring\nhas a spring constant 16 N cm–1.\nThe trolley is moved a distance of 1.5 cm along the direction of the springs. This causes\nthe extension of one spring to be increased and the extension of the other spring to be\ndecreased. The trolley is then released. The trolley accelerates and reaches its\nmaximum speed at the equilibrium position.\nAssuming that the springs obey Hooke’s law, use the expression in (b) to determine the\nmaximum speed of the trolley.\nspeed = ………………………….  m s–1[4]",
+   "marks": 4,
+   "path": "5(c)",
+   "mark_scheme": [
+    {
+     "label": "5(c)",
+     "text": "2\n2\n2\n2\n= 0.36 J\n2\n–1",
+     "codes": [
+      "2",
+      "C1",
+      "C1",
+      "C1",
+      "A1",
+      "[4]"
+     ],
+     "segments": [
+      {
+       "page": 3,
+       "bbox": [
+        36.0,
+        188.8,
+        559.0,
+        248.4
+       ]
+      }
+     ]
+    }
+   ],
+   "content": [
+    {
+     "type": "text",
+     "html": "A trolley of mass 850 g is held between two fixed points by means of identical springs, as shown in Fig. 5.2.",
+     "text": "A trolley of mass 850 g is held between two fixed points by means of identical springs, as shown in Fig. 5.2."
+    },
+    {
+     "type": "figure",
+     "id": "9702_2006MJ_02_q05c_fig5-2",
+     "caption": "Fig. 5.2"
+    },
+    {
+     "type": "text",
+     "html": "When the trolley is in equilibrium, the springs are each extended by 4.5 cm. Each spring has a spring constant 16 N cm<sup>–1</sup>.",
+     "text": "When the trolley is in equilibrium, the springs are each extended by 4.5 cm. Each spring has a spring constant 16 N cm–1."
+    },
+    {
+     "type": "text",
+     "html": "The trolley is moved a distance of 1.5 cm along the direction of the springs. This causes the extension of one spring to be increased and the extension of the other spring to be decreased. The trolley is then released. The trolley accelerates and reaches its maximum speed at the equilibrium position.",
+     "text": "The trolley is moved a distance of 1.5 cm along the direction of the springs. This causes the extension of one spring to be increased and the extension of the other spring to be decreased. The trolley is then released. The trolley accelerates and reaches its maximum speed at the equilibrium position."
+    },
+    {
+     "type": "text",
+     "html": "Assuming that the springs obey Hooke’s law, use the expression in <b>(b)</b> to determine the maximum speed of the trolley.",
+     "text": "Assuming that the springs obey Hooke’s law, use the expression in (b) to determine the maximum speed of the trolley."
+    },
+    {
+     "type": "answer",
+     "kind": "answer_line",
+     "prefix": "speed =",
+     "unit": ". m s–1"
+    },
+    {
+     "type": "answer",
+     "kind": "space",
+     "height_pt": 168.0
+    },
+    {
+     "type": "marks",
+     "value": 4
+    }
+   ]
+  }
+ ],
+ "type": "structured",
+ "syllabus": "9702",
+ "subject": "Physics",
+ "board": "CAIE",
+ "exam": "AS & A Level",
+ "year": 2006,
+ "session": "MJ",
+ "season": "May-June",
+ "paper": 2,
+ "variant": 0,
+ "paper_code": "9702/02",
+ "paper_type": "as_structured",
+ "total_marks": 8,
+ "topic": null,
+ "subtopic": null,
+ "keywords": [],
+ "difficulty": null,
+ "pipeline_version": "2.1",
+ "content": [
+  {
+   "type": "text",
+   "html": "Fig. 5.1 shows the variation with force <i>F</i> of the extension <i>x</i> of a spring as the force is",
+   "text": "Fig. 5.1 shows the variation with force F of the extension x of a spring as the force is"
+  },
+  {
+   "type": "text",
+   "html": "and then decreased to zero.",
+   "text": "and then decreased to zero."
+  },
+  {
+   "type": "text",
+   "html": "increased to <i>F</i><sub>3</sub>",
+   "text": "increased to F3"
+  },
+  {
+   "type": "figure",
+   "id": "9702_2006MJ_02_q05_fig5-1",
+   "caption": "Fig. 5.1"
+  }
+ ]
+}
