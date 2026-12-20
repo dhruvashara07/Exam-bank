@@ -2529,3 +2529,11 @@ on the old reader (481): one row per printed label, headings not sub-rows, marks
 the 2007-16 rules from 2003 for papers 3 / 5 -> sub-rows + marks beside points (2004 MJ 03 24/25), but era forms remain:
 a part's first line goes to the row above (label printed lower than its first line), 'Graph' heading in the label column,
 '25 marks in total' inside the last cell, some heading lines joined to the next line. Next chat: those forms, then on.
+Round 80 (Dhruv, 2026-12-20: 10 ok, 2 'wrong'): 12 papers approved (2007 ON 05, 2009 ON 33 + the 10 drifted practical papers).
+- 667 + 664 UNDONE (Dhruv, after a side-by-side picture: 'C everywhere'): '½' 1.3x in ALL 9702 years (628); _frac_size no
+  longer runs (2007-09 '½' back to 1.3x). Blast 2007-19: 185 questions back to their pre-chat state; 2007-09 ½ now 1.3x;
+  the rest = 665 path splits (same drawing).
+671. (r80, 2009 MJ 31 2(e)) '(e)(i)' + 'and (ii)' over the limitations table: the Q cell shows '2(e)(i)' / '&' / '2(e)(ii)'
+     on three lines, the 'and (ii)' row goes (_and_ii, 2007-09 practical path). Dhruv chose it for this form only (2009 ON 33
+     stays '2(h)').
+- 2016 ON 51: his note was a question ('is the question table text?') - yes, it is text (666); no change.

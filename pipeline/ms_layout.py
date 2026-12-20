@@ -1027,6 +1027,33 @@ def _frac_size(v):
     return v
 
 
+def _and_ii(out):
+    """(Dhruv r80, 2009 MJ 31 2(e)(i) 'and (ii)' over the limitations table) a row whose answer is only 'and (ii)' / '& (ii)'
+    under a label ending '(i)': the Q cell of the table row below shows '2(e)(i)' / '&' / '2(e)(ii)' on three lines, the
+    'and (ii)' row goes."""
+    res = []
+    i = 0
+    while i < len(out):
+        v = out[i]
+        lab = [t for t in v['text'] if re.fullmatch(r'\d{1,2}(\([a-z]\))+\(i\)', t['t']) and t['x'] < 40]
+        ans = [t for t in v['text'] if t not in lab]
+        if lab and i + 1 < len(out) and out[i + 1].get('cont') and [t['t'] for t in sorted(ans, key=lambda t: t['x'])] in (
+                ['and', '(ii)'], ['&', '(ii)']) and not any(t['x'] < 40 for t in out[i + 1]['text']):
+            l0 = lab[0]; nx = dict(out[i + 1]); s_ = l0.get('s', 11)
+            c_ = l0['x'] + l0.get('w', 0.5 * s_ * len(l0['t'])) / 2
+            two = l0['t'][:-3] + '(ii)'
+            w2 = l0.get('w', 0.5 * s_ * len(l0['t'])) * len(two) / len(l0['t'])
+            add = [dict(l0, y=round(l0['y'], 2)),
+                   dict(l0, t='&', x=round(c_ - 0.33 * s_, 2), y=round(l0['y'] + 1.2 * s_, 2), w=round(0.67 * s_, 2), b=0),
+                   dict(l0, t=two, x=round(c_ - w2 / 2, 2), y=round(l0['y'] + 2.4 * s_, 2), w=round(w2, 2))]
+            nx['text'] = nx['text'] + add
+            nx.pop('cont', None)
+            res.append(nx); i += 2
+            continue
+        res.append(v); i += 1
+    return res
+
+
 def _nuc_gap(v):
     """(Dhruv r77 661, 2008 MJ 02 7(b)(i)) '236 92 U -> 232 90 Th' over '+ 4 2 He': the lower index of one line touched the
     upper index of the next (lines 12.7 pt apart, as printed for plain text). Lines carrying indices get the room they
@@ -2998,7 +3025,7 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
             _al_greek_sub(v, L, M)                # (r74, 602) a sub / superscript after a Greek letter clear of our glyph
             _al_half(v, L, M)                     # (r74, 603) a tiny stacked 1/2 -> '½' at the line's size
             _al_boxbar(v, M)                      # (A5b 619) '│d│' printed with box-drawing bars -> '|d|' (604's look)
-            _al_half_big(v, L, M, 1.0 if int(q['id'].split('_')[1][:4]) >= 2010 else 1.3)   # (r75, 628) '½' 1.3x the
+            _al_half_big(v, L, M, 1.3)   # (r75, 628) '½' 1.3x the
             #   line's size (Dhruv: 'looks small'); (r77 664, Dhruv: 2010-2019 at the line's size)
         if MP.ALEVEL and q['id'] in AL_FIX:
             _al_fix(v, L, M, AL_FIX[q['id']])     # (r75, 632-633) Cambridge's own slips, approved by Dhruv (data file)
@@ -3691,7 +3718,7 @@ def _al_half_big(v, L, M, k0=1.3):
     """(r75, 628, 2012 ON 51 2(d)(ii) 'still 1/2 looks small, this is what I want', 2016 MJ 23 3(b)): our font's '½' is
     drawn small (its digits about half the line's figures). Every '½' in the Answer column is drawn at 1.3x its line's size,
     a token holding it ('½mv') split around it; what follows on its line moves right by the extra width."""
-    K0_ = k0                                        # (r77 664 -> 2010-2019 too: 'the 14.3 pt fraction looks odd': 1.0)
+    K0_ = k0                                        # (Dhruv r80: 1.3 in all years)
     tg_ = [t for t in v['text'] if '½' in t['t'] and L < t['x'] < M and t.get('s', 11) >= 9 and not t.get('_hb')]
     for t in tg_:                                   # one size in the cell: a full line (no room to grow) keeps every '½'
         ln_ = [o for o in v['text'] if L < o['x'] < M and abs(o['y'] - t['y']) <= 8]   # of the cell at the size it fits
@@ -6097,7 +6124,8 @@ def build(q, store):
                     d_ = round(ql_ + 5 - min(t['x'] for t in ans_), 2)
                     v['text'] = [dict(t, x=round(t['x'] + d_, 2)) if ql_ <= t['x'] < W - 44 else t for t in v['text']]
         if MP.ALEVEL and (2007 <= MP.ALEV_YR <= 2009 or os.environ.get('NUCGAP')):
-            out = [_nuc_gap(_frac_size(copy.deepcopy(v))) for v in out]   # (A6 r77 661, 664)
+            out = [_nuc_gap(copy.deepcopy(v)) for v in out]   # (A6 r77 661; 664 '_frac_size' undone, Dhruv r80: '½' 1.3x everywhere)
+            out = _and_ii(out)                        # (Dhruv r80, 2009 MJ 31 2(e)) '(e)(i)' + 'and (ii)': stacked label
         return {'w': W, 'h': round(sum(v['h'] for v in out), 2), 'rows': out, 'problems': [], 'modes': modes,
                 'printed_total': None, 'info': {k: first[k] for k in ('edges', 'new_edges', 'new_w')}, 'has_header': True}
     widths = MP.column_widths(units)
@@ -6323,7 +6351,7 @@ def build(q, store):
         for v in out:
             for c0_, c1_ in zip(eg_, eg_[1:]):
                 if c1_ - c0_ > 60:
-                    _al_half_big(v, c0_, c1_, 1.0 if int(q['id'].split('_')[1][:4]) <= 2019 else 1.3)   # (664: 2017-19 too)
+                    _al_half_big(v, c0_, c1_, 1.3)   # (Dhruv r80: 1.3x in ALL years - 664 / 667 undone)
     return {'w': W, 'h': round(sum(v['h'] for v in out), 2), 'rows': out, 'problems': problems, 'modes': modes,
             'printed_total': printed_total,
             'info': {k: first[k] for k in ('edges', 'new_edges', 'new_w')} if first else None,
