@@ -22,21 +22,7 @@
  ],
  "text": "An initially stationary firework explodes and splits into two fragments that move horizontally in\nopposite directions.\nThe total kinetic energy transferred to the fragments by the explosion is E.\nOne fragment has mass m and the other one has mass 2m.\nWhat is the speed of the fragment of mass m immediately after the explosion?\nE\n2\nE\n2\nE\n4\nE\nA\nB\nC\nD\nm\nm\n3\nm\n3\nm",
  "marks": 1,
- "figures": [
-  {
-   "page": 10,
-   "bbox": [
-    67.9,
-    299.0,
-    420.0,
-    335.9
-   ],
-   "id": "9702_2024FM_12_q20_figA",
-   "caption": null,
-   "part": "",
-   "alt": ""
-  }
- ],
+ "figures": [],
  "review": {
   "reasons": [],
   "status": "auto"
@@ -45,19 +31,23 @@
  "options": [
   {
    "label": "A",
-   "text": ""
+   "text": "√(E/m)",
+   "tex": "\\sqrt{\\frac{E}{m}}"
   },
   {
    "label": "B",
-   "text": ""
+   "text": "√(2E/m)",
+   "tex": "\\sqrt{\\frac{2E}{m}}"
   },
   {
    "label": "C",
-   "text": ""
+   "text": "√(2E/3m)",
+   "tex": "\\sqrt{\\frac{2E}{3m}}"
   },
   {
    "label": "D",
-   "text": ""
+   "text": "√(4E/3m)",
+   "tex": "\\sqrt{\\frac{4E}{3m}}"
   }
  ],
  "has_diagram": false,
@@ -101,9 +91,29 @@
    "text": "What is the speed of the fragment of mass m immediately after the explosion?"
   },
   {
-   "type": "figure",
-   "id": "9702_2024FM_12_q20_figA",
-   "caption": null
+   "type": "options",
+   "options": [
+    {
+     "label": "A",
+     "html": "\\(\\sqrt{\\frac{E}{m}}\\)",
+     "text": "√(E/m)"
+    },
+    {
+     "label": "B",
+     "html": "\\(\\sqrt{\\frac{2E}{m}}\\)",
+     "text": "√(2E/m)"
+    },
+    {
+     "label": "C",
+     "html": "\\(\\sqrt{\\frac{2E}{3m}}\\)",
+     "text": "√(2E/3m)"
+    },
+    {
+     "label": "D",
+     "html": "\\(\\sqrt{\\frac{4E}{3m}}\\)",
+     "text": "√(4E/3m)"
+    }
+   ]
   }
  ]
 }
