@@ -326,7 +326,9 @@ def fig5_1():
     return svg(w, h, ''.join(o))
 
 
-FIGS = {'9702_2003ON_04_q01ai_fig1-1': fig1_1, '9702_2003ON_04_q01b_fig1-2': fig1_2, '9702_2003ON_04_q02b_fig2-1': fig2_1,
+# Fig. 1.2 (the Earth) stays the printed picture: Dhruv round 87, 'replace ours with the original for this image'
+# (fig1_2 kept above for reference, not written)
+FIGS = {'9702_2003ON_04_q01ai_fig1-1': fig1_1, '9702_2003ON_04_q02b_fig2-1': fig2_1,
         '9702_2003ON_04_q04_fig4-1': fig4_1, '9702_2003ON_04_q04_fig4-2': fig4_2, '9702_2003ON_04_q04b_fig4-3': fig4_3,
         '9702_2003ON_04_q05b_fig5-1': fig5_1}
 

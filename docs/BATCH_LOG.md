@@ -12,7 +12,7 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 | A5a | 2012-MJ 2012-ON 2013-MJ 2013-ON 2014-MJ 2014-ON | 102 | 13.0 | 25.3 | 0.0 | 0.0 | 15.4 | 28.4 | 20 | 7 | 1 | n/a |
 | A5b | 2010-MJ 2010-ON 2011-MJ 2011-ON | 68 | 74.4 | 25.4 | 18.5 | 0.0 | 3.4 | 96.3 | 22 | 30 | 0 | n/a |
 | A6 | 2007-MJ 2007-ON 2008-MJ 2008-ON 2009-MJ 2009-ON | 43 | 17.6 | 17.0 | 48.8 | 0.0 | 0.0 | 66.4 | 20 | 12 | 0 | n/a |
-| A7 | 2002-MJ 2002-ON 2003-MJ 2003-ON 2004-MJ 2004-ON 2005-MJ 2006-MJ 2006-ON |  | 44.6 | 43.8 | 6.8 | 0.0 | 0.0 | 51.4 |  | 4 | 0 | n/a |
+| A7 | 2002-MJ 2002-ON 2003-MJ 2003-ON 2004-MJ 2004-ON 2005-MJ 2006-MJ 2006-ON |  | 44.6 | 43.8 | 6.8 | 0.0 | 0.0 | 51.4 |  | 7 | 0 | n/a |
 | C0 | 2005-MJ 2015-MJ 2024-MJ 2026-MJ | 56 | 9.0 | 0.2 | 79.2 | 0.0 | 58.0 | 146.2 | 16 | 26 | 1 | n/a |
 | C1 | 2024-FM 2024-ON 2025-FM 2025-MJ 2025-ON 2026-FM | 70 | 15.5 | 0.2 | 88.1 | 0.0 | 0.4 | 104.0 | 10 | 8 | 2 | n/a |
 | C2a | 2022-ON 2023-FM 2023-MJ 2023-ON | 58 | 14.1 | 0.1 | 52.0 | 0.0 | 0.4 | 66.5 | 10 | 8 | 2 | n/a |
@@ -180,6 +180,9 @@ Minutes are active time (pauses / usage limits not counted). "Ours" = build + Cl
 - [new] pattern 680: planning code gap fix moved the [2] mark of the A1 line into the text (marksum 8/10) → own function _alev06_plan, marks keep their column (found by claude)
 - [new] pattern 681: page-top code point joined into the row above (paper id 05 tested as 0) → paper number test + codes as item starts (found by claude)
 - [new] pattern 677: '±1' squeezed →  fitz length drops text after ±:widths char by char (_hw) (found by claude)
+- [new] pattern 685: approved 2004 ON 06 q3 garbled ('3.1 × 10^19', Symbol × with the superscripts) → operator 1-3.2 pt above its line sits on it (found by claude)
+- [new] pattern 689: footer bottom cut answer spaces (2003 MJ 04 q5) → footer code dropped as a token, bottom unchanged (found by claude)
+- [new] pattern 691: redrawn SVGs in pt units cut off in the Figures section → unitless sizes like every figure (found by claude)
 
 ### C0
 - [new] pattern 280: ms_align read chem labels at y 14.0 only → top Q-column word (tool) (found by claude)

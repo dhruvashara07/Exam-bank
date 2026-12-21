@@ -2602,6 +2602,8 @@ lists joined where a short printed line ends in lower case (2004 MJ 05, 2005 MJ 
      equator ellipse's axis ratio), equator = the great circle normal to the axis (far half dashed), rotation arrows =
      circles of latitude round the axis with the head along the tangent, axis solid outside / dashed inside. Traced
      points copy the print's wobble.
+     (r87: Dhruv still did not like it - 'replace ours with the original for this image': Fig. 1.2 stays the printed
+     picture; the other 6 redraws of the paper are kept. A redraw that fails twice goes back to the print.)
 677. (r82, 2003 MJ 03 / 2009 ON 31) '+' with a filled bar drawn under it is '±' (_al_plusbar, 9702 <= 2009); fitz's helv
      length drops what follows '±' ('±1' = width of '±', squeezed to a tiny '±1') and gives 'θ' a space's width ('Δθto'):
      widths are summed char by char (_hw; _alev03_pre's word-width pass too).

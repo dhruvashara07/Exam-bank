@@ -1176,3 +1176,5 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   'all'. My question was wrong: only 7 are blurry (2003 ON 04), 18 are sharp shaded drawings - told him, redrew the 7.
   Lesson: look at the pictures before describing them in a question. A footer-bottom change shrank pieces (2003 MJ 04
   q5 lost a work band) - caught by diffing unit heights after run.py, reverted to a token filter. Round 85.
+- 2026-12-22: rounds 85-87. Redrawn figures were cut off in the Figures section ('pt' sizes, 691); Fig. 1.2 redrawn
+  twice (traced, then 3D) and still not liked -> the printed picture back (Dhruv's word). 2003 ON 04 approved: A7 done.
