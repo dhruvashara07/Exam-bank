@@ -124,7 +124,8 @@ Read this first in every session. Update it before ending a session.
   Approved the 7 round-84-ok papers (2002 MJ / ON 06, 2003 MJ 04, 2004 MJ 04 / 06, 2004 ON 06, 2006 MJ 06).
   Round 85: 2003 ON 06 q6 ok (approved); 2003 ON 04 x4 wrong - the Figures section showed the redrawn figures cut off
   ('pt' sizes, 691). Round 86 (4 items).
-  NEXT (pipeline): read round 86; approve 9702_2003ON_04 when ok (then all of A7 is approved);
+  Round 86: q2/q4/q5 ok; q1 Fig. 1.2 'looks bad, redraw with maths' -> built in 3D (692). Round 87 (1 item).
+  NEXT (pipeline): read round 87; approve 9702_2003ON_04 when ok (then all of A7 is approved);
   then the next batch in docs/ALEVEL_PLAN.md.
 
 ## Chemistry 0620 (started 2026-11-25) - plan: docs/CHEM_PLAN.md, entry: docs/START_HERE.md, steps: docs/PLAYBOOK.md

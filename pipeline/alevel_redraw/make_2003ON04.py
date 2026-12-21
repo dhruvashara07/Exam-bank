@@ -73,32 +73,74 @@ def fig1_1():
 
 # ------------------------------------------------------------------ Fig. 1.2: the Earth, axis, equator
 def fig1_2():
+    """Drawn in 3D and projected (Dhruv round 86: 'redraw using math, not traced'): a sphere of radius R whose axis n
+    is tilted towards the viewer as printed (the equator's ellipse 50.1 x 28.5 pt -> n_z = 0.568, the axis on screen
+    along (0.4355, -0.9002)); the equator is the great circle at right angles to n (far half dashed), the rotation
+    arrows are circles of latitude round the axis beyond the poles, both turning west to east, arrowheads along the
+    circle's tangent."""
     w, h = 245.5, 186.31
-    cx, cy, r = 136.26, 83.31, 50.0
+    C, R = (136.26, 83.31), 50.0
+    nz = 0.568
+    ux, uy = 0.4355, -0.9002                               # the axis on screen (towards the North pole)
+    s_ = math.sqrt(1 - nz * nz)
+    n = (s_ * ux, s_ * uy, nz)                             # unit axis in 3D (x right, y down, z to the viewer)
+    a = (-uy, ux, 0.0)                                     # in the equator plane, across the screen
+    b = (n[1] * a[2] - n[2] * a[1], n[2] * a[0] - n[0] * a[2], n[0] * a[1] - n[1] * a[0])   # n x a
+
+    def pt(hh, rr, t):                                     # a point of the circle of latitude: height hh, radius rr
+        v = [hh * n[k] + rr * (math.cos(t) * a[k] + math.sin(t) * b[k]) for k in range(3)]
+        return C[0] + v[0], C[1] + v[1], v[2]
+
+    def arc(hh, rr, t0, t1, N=90):
+        return [pt(hh, rr, t0 + (t1 - t0) * i / N) for i in range(N + 1)]
+
+    def pd(ps):
+        return 'M' + 'L'.join(f'{x:.2f} {y:.2f}' for x, y, *_ in ps)
+
     o = []
-    # equator: ellipse, semi-axes 50.1 (along 25.8 deg) and 28.5; the far half dashed
-    ang = math.radians(25.82)
-    ca, sa = math.cos(ang), math.sin(ang)
-    def ep(t):
-        x, y = 50.1 * math.cos(t), 28.46 * math.sin(t)
-        return cx + x * ca - y * sa, cy + x * sa + y * ca
-    front = [ep(math.radians(t)) for t in range(0, 181, 6)]
-    back = [ep(math.radians(t)) for t in range(180, 361, 6)]
-    o.append(path(smooth(back), sw=0.6, col=GREY, dash='2.2 1.6'))
-    o.append(path(smooth(front), sw=0.7, col='#333333'))
-    # the axis (dashed, grey) through the centre
-    o.append(line(98.8, 158.7, 176.5, 3.0, sw=0.55, col=GREY, dash='2.2 1.6'))
-    # the sphere
-    o.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" stroke="#000000" stroke-width="1.15" fill="none"/>')
-    o.append(f'<circle cx="{cx}" cy="{cy}" r="1.9" fill="#000000"/>')
-    # rotation arrows round the axis (top and bottom)
-    o.append(path(smooth([(155.5, 15.0), (156.6, 21.0), (159.8, 25.2), (163.6, 28.2), (168.0, 29.4), (176.0, 29.2)]), sw=0.6, col=GREY))
-    o.append(path('M179.0 17.4L175.4 26.6L179.0 28.9Z', sw=0, fill='#000000'))
-    o.append(path(smooth([(94.5, 136.5), (95.2, 141.0), (97.6, 145.2), (101.0, 148.3), (105.5, 150.0), (116.2, 150.0)]), sw=0.6, col=GREY))
-    o.append(path('M120.6 138.4L115.9 147.6L120.9 149.2Z', sw=0, fill='#000000'))
+    # equator: front (z > 0) solid, back dashed
+    eq = arc(0, R, 0, 2 * math.pi, 360)
+    front, back, cur, fr = [], [], [], None
+    for p_ in eq:
+        f_ = p_[2] >= 0
+        if fr is None or f_ == fr:
+            cur.append(p_)
+        else:
+            (front if fr else back).append(cur); cur = [cur[-1], p_]
+        fr = f_
+    (front if fr else back).append(cur)
+    for seg in back:
+        o.append(path(pd(seg), sw=0.6, col='#000000', dash='2.4 1.8'))
+    for seg in front:
+        o.append(path(pd(seg), sw=0.8, col='#000000'))
+    # the axis: solid outside the sphere, dashed inside
+    def ax(t):
+        return C[0] + t * ux, C[1] + t * uy
+    L1, L2 = 92.0, 87.0                                    # ends beyond the poles (as printed: 176.5 3.0 / 98.8 158.7)
+    rin = R
+    o.append(line(*ax(rin), *ax(L1), sw=0.7))
+    o.append(line(*ax(-rin), *ax(-L2), sw=0.7))
+    o.append(line(*ax(-rin), *ax(rin), sw=0.6, dash='2.4 1.8'))
+    # the sphere and its centre
+    o.append(f'<circle cx="{C[0]}" cy="{C[1]}" r="{R}" stroke="#000000" stroke-width="1.2" fill="none"/>')
+    o.append(f'<circle cx="{C[0]}" cy="{C[1]}" r="1.9" fill="#000000"/>')
+    # rotation arrows: circles of latitude round the axis beyond each pole, from the back-left round the front to the
+    # right-hand side, the head along the tangent (west to east: the near side moves to the right)
+    tf = max((math.radians(d) for d in range(360)), key=lambda t: pt(0, 1, t)[2])   # the circle's front-most point
+    d_ = 1 if pt(0, 1, tf + 0.01)[0] > pt(0, 1, tf)[0] else -1                        # the way that runs to the right there
+    for hh in (76.0, -86.0):
+        rr = 10.5
+        t0, t1 = tf - d_ * math.radians(115), tf + d_ * math.radians(100)
+        ps = arc(hh, rr, t0, t1)
+        o.append(path(pd([q for q in ps[:-4] if q[2] > 0]), sw=2.6, col='#ffffff'))   # (the axis passes behind the arc)
+        o.append(path(pd(ps[:-4]), sw=0.8))
+        (x1, y1, _), (x0, y0, _) = ps[-1], ps[-6]
+        o.append(head(x1, y1, math.atan2(y1 - y0, x1 - x0), L=7.0, half=2.6))
     # labels and their leader lines
-    o.append(line(61.0, 112.0, cx - 1.5, cy + 0.6, sw=0.55, col=GREY))
-    o.append(line(175.0, 116.5, 199.5, 131.0, sw=0.55, col=GREY))
+    ex, ey, _ = min((pt(0, R, math.radians(d)) for d in range(360)), key=lambda q: (q[0] - 175.0) ** 2 + (q[1] - 116.5) ** 2)
+    #   (the equator's front point nearest the printed leader's end)
+    o.append(line(61.0, 112.0, C[0] - 1.5, C[1] + 0.6, sw=0.55))
+    o.append(line(ex + 1.0, ey + 0.8, 199.5, 131.0, sw=0.55))
     o.append(text(3.0, 113.8, 'mass', 11.0))
     o.append(text(3.0, 125.8, '5.98 x 10<tspan font-size="7.5" dy="-4.2">24</tspan><tspan dy="4.2"> kg</tspan>', 11.0))
     o.append(text(203.0, 135.6, 'Equator', 11.0))

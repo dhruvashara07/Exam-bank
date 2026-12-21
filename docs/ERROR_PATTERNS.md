@@ -2597,6 +2597,11 @@ lists joined where a short printed line ends in lower case (2004 MJ 05, 2005 MJ 
      page's Figures section, the site) 1 pt = 1.33 px - each figure enlarged and cut off at the right and bottom; our
      figures give unitless sizes (1 unit = 1 pt = the viewBox). The question page was right (it scales the picture).
      Check a new figure in the Figures section too, not only on the question page.
+692. (r86, 2003 ON 04 Fig. 1.2 'arrow doesn't look like an arrow, the Earth doesn't look like it - redraw with maths,
+     don't trace') a redraw of a 3D picture is built in 3D and projected: sphere + axis tilt read from the print (the
+     equator ellipse's axis ratio), equator = the great circle normal to the axis (far half dashed), rotation arrows =
+     circles of latitude round the axis with the head along the tangent, axis solid outside / dashed inside. Traced
+     points copy the print's wobble.
 677. (r82, 2003 MJ 03 / 2009 ON 31) '+' with a filled bar drawn under it is '±' (_al_plusbar, 9702 <= 2009); fitz's helv
      length drops what follows '±' ('±1' = width of '±', squeezed to a tiny '±1') and gives 'θ' a space's width ('Δθto'):
      widths are summed char by char (_hw; _alev03_pre's word-width pass too).

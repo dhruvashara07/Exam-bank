@@ -12,7 +12,7 @@ messages short.
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: you are
 the PIPELINE track; read docs/ALEVEL_PLAN.md (sections 3b-7, then 8 FIRST), PROGRESS 'PIPELINE NEXT', ERROR_PATTERNS 660-682
 + the 'A7' block, and MS_TABLE_RULES (9702 lines). Section 5 (usage budget) applies.
-Task: read round 86 (db_list feedback_r86 on the review page https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8), fix what
+Task: read round 87 (db_list feedback_r87 on the review page https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8), fix what
 is wrong as classes, approve the 9 pending A7 papers (PROGRESS 'PIPELINE NEXT'), then start the next batch in
 docs/ALEVEL_PLAN.md.
 
