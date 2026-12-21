@@ -111,8 +111,9 @@ Read this first in every session. Update it before ending a session.
   review/claude/A7_pass3.md: 0 not fixed, 4 new (1% ink from 679, passed), 61 collateral = Greek letters in Symbol font
   now our sans (678, 55 q) + the r82 MS classes - read. Reasons: 261 passed, 18 verified, 9 known, 0 open.
   Round 83 (8 items: the 7 r82 fixes + 2009 ON 31 q1, approved paper changed by the '±' fix) on the review page.
-  NEXT (pipeline): read round 83 (db_list feedback_r83); when ok approve A7 (not 2003 ON 06) + 2005 ON 03 / 05 +
-  2009 ON 31 again; then the known A7 items (ERROR_PATTERNS 'KNOWN (A7').
+  2026-12-21: round 83 = 8 ok, 0 wrong (closed). Approved 55 A7 papers + 2009 ON 31 again; 2003 ON 06 held (q6 [4]).
+  NEXT (pipeline): the known A7 items (ERROR_PATTERNS 'KNOWN (A7)': 2003 ON 06 q6 [4] lost -> then approve it; '(ii)1'
+  sub-labels 3 q; 2004 MJ 06 q4/q12 'max 4' after an in-text code), then the next batch in docs/ALEVEL_PLAN.md.
 
 ## Chemistry 0620 (started 2026-11-25) - plan: docs/CHEM_PLAN.md, entry: docs/START_HERE.md, steps: docs/PLAYBOOK.md
 - 2026-11-25: analysis + CHEM_PLAN.md (Dhruv's decisions D1-D4: Unicode like physics + LaTeX only where needed; MS columns

@@ -1167,3 +1167,4 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   re-render: 2004 MJ 05 first lines 4 pt right (10 -> 11 pt grow from the code), 2004 ON 05 q2 A3-B2 in A2's cell (paper
   id '05' tested as '0'), 2003 MJ 03 '±1' tiny (fitz length bug after '±'). Lesson: fitz.get_text_length is wrong for
   some non-Latin strings - sum per char. Pass 3 next (store.py question-side fixes), then round 83.
+- 2026-12-21: round 83 = 8 ok. A7 approved (55 papers) + 2009 ON 31 re-approved; 2003 ON 06 held for its q6 [4].
