@@ -127,7 +127,11 @@ Read this first in every session. Update it before ending a session.
   Round 86: q2/q4/q5 ok; q1 Fig. 1.2 'looks bad, redraw with maths' -> built in 3D (692). Round 87 (1 item).
   Round 87: Fig. 1.2 'replace ours with the original' -> the printed picture again; 2003 ON 04 approved.
   A7 DONE: every 2002-2006 paper approved (the 3 scanned question papers are left out, ALEVEL_PLAN D3).
-  NEXT (pipeline): the next batch in docs/ALEVEL_PLAN.md (open A7 cosmetics: ERROR_PATTERNS 'KNOWN (A7, still open').
+  2026-12-22: the 2 open A7 cosmetics fixed (693 page-top line to the row above, 694 indented lists one item per line):
+  4 practical questions changed (2003 MJ 05 q2, 2004 MJ 03 q1, 2004 MJ 05 q2, 2005 MJ 05 q2), their papers revoked,
+  round 88. Golden 0, freeze identical, marksum exact.
+  NEXT (pipeline): read round 88, re-approve 2003 MJ 05, 2004 MJ 03, 2004 MJ 05, 2005 MJ 05; then the next batch in
+  docs/ALEVEL_PLAN.md.
 
 ## Chemistry 0620 (started 2026-11-25) - plan: docs/CHEM_PLAN.md, entry: docs/START_HERE.md, steps: docs/PLAYBOOK.md
 - 2026-11-25: analysis + CHEM_PLAN.md (Dhruv's decisions D1-D4: Unicode like physics + LaTeX only where needed; MS columns

@@ -12,8 +12,8 @@ messages short.
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: you are
 the PIPELINE track; read docs/ALEVEL_PLAN.md (sections 3b-7, then 8 FIRST), PROGRESS 'PIPELINE NEXT', ERROR_PATTERNS 660-682
 + the 'A7' block, and MS_TABLE_RULES (9702 lines). Section 5 (usage budget) applies.
-Task: batch A7 (9702 2002-2006) is approved. Start the next batch in docs/ALEVEL_PLAN.md as PROGRESS 'PIPELINE NEXT' says
-(read its section first; the review page https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8 has no open round).
+Task: read round 88 (db_list feedback_r88 on https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8), re-approve the 4 A7 papers
+it re-shows when ok (PROGRESS 'PIPELINE NEXT'), then start the next batch in docs/ALEVEL_PLAN.md.
 
 # Prompt for the next chat
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: git pull,

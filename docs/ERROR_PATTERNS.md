@@ -2564,8 +2564,7 @@ schemes rendered (ms_compare --zoom, left half) and read after every change (r1 
 676. (theory 2002-06) 'Option M – Medical Physics' (the next option's heading) under a question's last row dropped
      (28 questions of paper 6); 'Al' / '(Al)' printed for A1 is the code; a word before a dotted leader keeps its own
      width (it took a dot's width per letter: 'energy', 'reduced' squeezed, 22 questions); 'max n' after '–' stays text.
-KNOWN (A7, still open, cosmetic): 2004 MJ 03 'Curved trend ...' (page-top continuation) in the Quality row; planning q2
-lists joined where a short printed line ends in lower case (2004 MJ 05, 2005 MJ 05 'when not in use do not').
+(A7 known cosmetics, both fixed 2026-12-22 -> 693, 694.)
 683. (A7 known, 2003 ON 06 q6) a '[4]' printed level with the page footer, right of it (y 795, footer at 800), was cut with the
      footer (question 4 of 8): visible_lines keeps a right-hand '[n]' line that starts above the content bottom (A-level).
 684. (A7 known, 2003 ON 04 q4/q5, 2003 MJ 04 q6, 2004 MJ 04 q8, 2004 ON 06 q3/q5) numbered items of a part printed glued to
@@ -2604,6 +2603,14 @@ lists joined where a short printed line ends in lower case (2004 MJ 05, 2005 MJ 
      points copy the print's wobble.
      (r87: Dhruv still did not like it - 'replace ours with the original for this image': Fig. 1.2 stays the printed
      picture; the other 6 redraws of the paper are kept. A redraw that fails twice goes back to the print.)
+693. (A7 known, 2004 MJ 03 1(e)(iii)) a page-top line with no mark before the next point's heading line (its mark on it:
+     'Curved trend cannot score this mark. / Quality of results 1') ends the point above: it moves to that row
+     (_alev03_pre, when the previous row's last point had its mark on its first line).
+694. (A7 known, 2004 MJ 05 / 2005 MJ 05 / 2003 MJ 05 planning q2 'store source in lead lined box when not in use do not
+     point ...') an indented list (10+ pt right of the text column's start; labels, codes, 'e.g.' and numbers are no line
+     starts): a printed line is its own item unless it ends with ',' / a joining word, or it was full (the next line's
+     first word would not fit) and the next line is no instruction ('use', 'do', 'store' ...). 'use' at a line end is a
+     noun here, not a joining word.
 677. (r82, 2003 MJ 03 / 2009 ON 31) '+' with a filled bar drawn under it is '±' (_al_plusbar, 9702 <= 2009); fitz's helv
      length drops what follows '±' ('±1' = width of '±', squeezed to a tiny '±1') and gives 'θ' a space's width ('Δθto'):
      widths are summed char by char (_hw; _alev03_pre's word-width pass too).

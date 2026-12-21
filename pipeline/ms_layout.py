@@ -1628,6 +1628,36 @@ def _alev03_pre(uniq, q):
                 pu_['h'] = round(dy_ + u['h'], 2)
                 pu_['src'] = dict(pu_['src'], box=pu_['src']['box'][:3] + [u['src']['box'][3]])
                 continue
+        if pr_ and pr_[0].get('label') == r.get('label') and u['src']['page'] == pr_[1]['src']['page'] + 1 and tx \
+                and not u.get('glyphs') and not u.get('figs'):
+            lys_ = sorted({round(t['y'], 1) for t in tx if t.get('s', 11) >= 9})
+            lns2_ = [[t for t in tx if abs(t['y'] - y_) < 1.5] for y_ in lys_]
+            mk_ = [any(t['x'] > 0.7 * u['w'] and MARKISH(t['t']) and not t.get('nomark') for t in ln_) for ln_ in lns2_]
+            k_ = mk_.index(True) if True in mk_ else 0
+            ptx_ = pr_[1]['text']
+            plys_ = sorted({round(t['y'], 1) for t in ptx_ if t.get('s', 11) >= 9})
+            pmk_ = [any(t['x'] > 0.7 * pr_[1]['w'] and MARKISH(t['t']) and not t.get('nomark') and abs(t['y'] - y_) < 1.5
+                        for t in ptx_) for y_ in plys_]
+            if 1 <= k_ <= 2 and plys_ and not pmk_[-1] and True in pmk_ and all(min(t['x'] for t in ln_) > 0.12 * u['w']
+                                                                                 for ln_ in lns2_[:k_]) \
+                    and not any(l_ for l_ in (u.get('lines') or []) if (b_ := MP._bbox(l_['d'])) and 1 < b_[3] and b_[1] < lys_[k_] - 6):
+                # (A7 known, 2004 MJ 03 1(e)(iii)) the first line(s) of a page with no mark, before the next point's heading
+                # line (its mark is on it: 'Quality of results  1'), end the point above ('Line of best fit ... /
+                # Curved trend cannot score this mark.'): they go to that row
+                pitch_ = (plys_[-1] - plys_[0]) / max(1, len(plys_) - 1) if len(plys_) > 1 else 11.5
+                pitch_ = min(pitch_, 12.0)
+                y0_ = plys_[-1] + pitch_ - lys_[0]
+                mv_ = [t for ln_ in lns2_[:k_] for t in ln_]
+                mvs_ = [t for t in tx if t.get('s', 11) < 9 and any(abs(t['y'] - o['y']) < 6 and abs(t['x'] - o['x'] - o['w']) < 3
+                                                                    for o in mv_)]
+                ids_ = {id(t) for t in mv_ + mvs_}
+                pr_[1]['text'] = ptx_ + [dict(t, y=round(t['y'] + y0_, 2)) for t in mv_ + mvs_]
+                pr_[1]['h'] = round(max(pr_[1]['h'], lys_[k_ - 1] + y0_ + 7.0), 2)
+                up_ = lys_[k_] - lys_[0]
+                u['text'] = [dict(t, y=round(t['y'] - up_, 2)) for t in tx if id(t) not in ids_]
+                u['lines'] = [l_ if (MP._bbox(l_['d']) or [0, 0, 0, 0])[3] <= 1 else dict(l_, d=_map_path(l_['d'], lambda x: x, lambda y: y - up_))
+                              for l_ in (u.get('lines') or [])]   # (the rule at the piece's top stays)
+                u['h'] = round(u['h'] - up_, 2)
         out.append((r, u))
     return out
 
@@ -3569,6 +3599,25 @@ def _al_soft(pl, lw, wrapped, sg, u, in_marks, col_r):
         if (any(in_marks(t, u) for t in pl) and not cn_) or f_ in ('e.g.', '▪'):   # with the point's mark is its title,
             return False                            # 'e.g.' starts an example, and a new line in capitals / a number starts a new
         ra0_ = max(t['x'] + t['w'] for t in big_a)
+        st_ = {}                                    # the text column's start: the leftmost place where a printed line
+        for t in sorted(u['text'], key=lambda t: t['x']):   # starts (labels, codes and 'e.g.' are no line starts)
+            if t.get('s', 11) >= 9 and t['x'] > 0.06 * u['w'] and not in_marks(t, u) \
+                    and not re.fullmatch(r'\(?(?:[a-h]|[ivx]{1,4})\)|e\.g\.|[A-D]\d?(?:/[A-D]?\d)*|\d{1,2}', t['t']):
+                st_.setdefault(round(t['y']), round(t['x']))
+        cs_ = collections.Counter(st_.values())
+        x0c_ = min(list(cs_) or [big_a[0]['x']])
+        cn2_ = big_a[-1]['t'].endswith(',') or big_a[-1]['t'].lower() in (
+            'to', 'of', 'in', 'than', 'from', 'and', 'or', 'be', 'is', 'are', 'at', 'with', 'the', 'a', 'an', 'for', 'by', 'on',
+            'into', 'between', 'e.g.', 'i.e.', '=', '+', '±', 'x', '×')    # ('... when not in use' ends an item: 'use' is a noun)
+        mxr_ = max([t['x'] + t['w'] for t in u['text'] if t.get('s', 11) >= 9 and not in_marks(t, u)] + [ra0_])
+        if big_a[0]['x'] - x0c_ > 10 and not cn2_ and (ra0_ + 0.25 * s_ + big_b[0]['w'] < mxr_ - 1 or f_.lower() in (
+                'use', 'do', 'store', 'keep', 'wear', 'place', 'avoid', 'check', 'measure', 'ensure', 'repeat', 'handle', 'never',
+                'always', 'take', 'switch', 'stand', 'fix', 'tap', 'shield', 'screen')):
+            #   (the next line's first word would have fitted: the line ended there on purpose, or it starts a new item with
+            #    an instruction verb ('... high/low pressure / use safety screens'); a full line wrapped and goes on - 2004 ON
+            #    05 'If incorrect, mark the / correct position ...')
+            return False                            # (A7 known, 2005 MJ 05 q2 'store source in lead lined box when not in use /
+            #                                         do not point source ...') an indented list: each printed line an item
         if re.match(r'[a-z(]', f_) and not cn_ and ra0_ < (col_r or 0.9 * u['w']) - 90:
             return False                            # (a short line, then lower case: the next item of an indented list)
         if (re.match(r'[A-Z]', f_) or re.match(r'\d', f_)) and not cn_:
