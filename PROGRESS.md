@@ -107,9 +107,12 @@ Read this first in every session. Update it before ending a session.
   solid grids, '=' column + bracket gaps < 2007, planning code gap 2003-06, page-top code point = own row, (d)(iii) tail
   joins its cell). A7 practical + theory rebuilt: marksum all exact (2006 ON 03 prints none), theory 0 changed by the
   last fixes, golden 0, freeze old = new. Question-side fixes (store.py) need run.py -> pass 3 on the Action.
-  NEXT (pipeline): pass 3 (A7 sessions + 2009-ON), read A7_pass3.md; round 83 = the 7 r82 wrong items re-shown (+ tell
-  Dhruv: A1/B2/C1... are Cambridge's marking-point codes, 1 mark each, the Marks column shows them; the 'double-spaced'
-  note meant the print leaves a blank line between every line); then approve A7 (not 2003 ON 06) + 2005 ON 03 / 05.
+  Pass 3 (Action built 11 sessions; reasons pass run locally - the Action has no 'pass3' command, use 'pass2' again):
+  review/claude/A7_pass3.md: 0 not fixed, 4 new (1% ink from 679, passed), 61 collateral = Greek letters in Symbol font
+  now our sans (678, 55 q) + the r82 MS classes - read. Reasons: 261 passed, 18 verified, 9 known, 0 open.
+  Round 83 (8 items: the 7 r82 fixes + 2009 ON 31 q1, approved paper changed by the '±' fix) on the review page.
+  NEXT (pipeline): read round 83 (db_list feedback_r83); when ok approve A7 (not 2003 ON 06) + 2005 ON 03 / 05 +
+  2009 ON 31 again; then the known A7 items (ERROR_PATTERNS 'KNOWN (A7').
 
 ## Chemistry 0620 (started 2026-11-25) - plan: docs/CHEM_PLAN.md, entry: docs/START_HERE.md, steps: docs/PLAYBOOK.md
 - 2026-11-25: analysis + CHEM_PLAN.md (Dhruv's decisions D1-D4: Unicode like physics + LaTeX only where needed; MS columns

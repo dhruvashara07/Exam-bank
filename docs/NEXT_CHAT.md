@@ -12,9 +12,8 @@ messages short.
 Exam-bank (repo dhruvashara07/Exam-bank). First add the repo with push access. Follow docs/START_HERE.md exactly: you are
 the PIPELINE track; read docs/ALEVEL_PLAN.md (sections 3b-7, then 8 FIRST), PROGRESS 'PIPELINE NEXT', ERROR_PATTERNS 660-682
 + the 'A7' block, and MS_TABLE_RULES (9702 lines). Section 5 (usage budget) applies.
-Task: finish batch A7 (9702 2002-MJ .. 2006-ON) as PROGRESS 'PIPELINE NEXT' says: read pass 3's diff (review/claude/A7_pass3.md,
-only what it lists), round 83 (the 7 round-82 fixes) on the shared review page (https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8),
-approve A7 when ok (not 2003 ON 06 until its q6 [4] is fixed) + 2005 ON 03 / 05, docs. Then the known A7 items if cheap, else the next batch per ALEVEL_PLAN.
+Task: finish batch A7 (9702 2002-MJ .. 2006-ON) as PROGRESS 'PIPELINE NEXT' says: read round 83's answers (pass 3 is read: review/claude/A7_pass3.md), round 83 (the 7 round-82 fixes) on the shared review page (https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8),
+approve A7 when ok (not 2003 ON 06 until its q6 [4] is fixed) + 2005 ON 03 / 05 + 2009 ON 31, docs. Then the known A7 items if cheap, else the next batch per ALEVEL_PLAN.
 Ask me with options only for real decisions. Keep messages short.
 
 # Prompt for the next chat

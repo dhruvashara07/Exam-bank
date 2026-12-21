@@ -1,0 +1,110 @@
+# A7 pass 2 (diff against pass 1)
+
+Reasons: 288; verified 18, NOT FIXED 0, NEW 4; changed questions 73 (61 collateral).
+
+Look only at: NOT FIXED, NEW and COLLATERAL changes (each is set to fixed / passed / ask).
+
+## not fixed
+
+
+## NEW
+
+- 94adf6852e 9702_2004MJ_04_q07 verify: 7(c) ms: missing 0.0% extra 1.1%
+- b37251f097 9702_2004ON_06_q15 verify: 15(a)(ii) ms: missing 0.0% extra 1.0%
+- 7fffe3228f 9702_2005MJ_02_q04 verify: 4(a) ms: missing 0.0% extra 1.1%
+- 97c4779be8 9702_2006MJ_02_q01 verify: 1(b) ms: missing 0.0% extra 1.0%
+
+## Changed questions
+
+- 9702_2002MJ_01_q03 [q] COLLATERAL
+- 9702_2002MJ_01_q21 [q] COLLATERAL
+- 9702_2002MJ_01_q27 [q] COLLATERAL
+- 9702_2002MJ_01_q28 [q] COLLATERAL
+- 9702_2002MJ_01_q38 [q] COLLATERAL
+- 9702_2002MJ_01_q40 [q] COLLATERAL
+- 9702_2002MJ_02_q09 [q] COLLATERAL
+- 9702_2002MJ_03_q01 [q] COLLATERAL
+- 9702_2002MJ_06_q06 [q] COLLATERAL
+- 9702_2002MJ_06_q12 [q] COLLATERAL
+- 9702_2002ON_01_q26 [q] COLLATERAL
+- 9702_2002ON_01_q39 [q] COLLATERAL
+- 9702_2002ON_02_q01 [q] COLLATERAL
+- 9702_2002ON_02_q08 [q] COLLATERAL
+- 9702_2002ON_04_q08 [q] COLLATERAL
+- 9702_2002ON_06_q06 [q] COLLATERAL
+- 9702_2003MJ_01_q07 [q] COLLATERAL
+- 9702_2003MJ_01_q20 [q] COLLATERAL
+- 9702_2003MJ_01_q25 [q] COLLATERAL
+- 9702_2003MJ_03_q01 [q+ms] expected
+- 9702_2003MJ_04_q05 [q] COLLATERAL
+- 9702_2003MJ_05_q01 [q+ms] expected
+- 9702_2003MJ_05_q02 [q+ms] expected
+- 9702_2003ON_01_q38 [q] COLLATERAL
+- 9702_2003ON_03_q01 [q+ms] expected
+- 9702_2003ON_04_q02 [q] COLLATERAL
+- 9702_2003ON_04_q05 [ms] COLLATERAL
+- 9702_2003ON_04_q06 [q] COLLATERAL
+- 9702_2003ON_05_q01 [ms] expected
+- 9702_2003ON_05_q02 [ms] COLLATERAL
+- 9702_2003ON_06_q06 [q+ms] COLLATERAL
+- 9702_2004MJ_02_q02 [ms] COLLATERAL
+- 9702_2004MJ_02_q05 [q+ms] COLLATERAL
+- 9702_2004MJ_02_q07 [ms] COLLATERAL
+- 9702_2004MJ_03_q01 [q+ms] expected
+- 9702_2004MJ_04_q03 [q] COLLATERAL
+- 9702_2004MJ_04_q04 [q] COLLATERAL
+- 9702_2004MJ_04_q07 [q] COLLATERAL
+- 9702_2004MJ_05_q02 [q+ms] COLLATERAL
+- 9702_2004MJ_06_q02 [q] COLLATERAL
+- 9702_2004MJ_06_q07 [q+ms] COLLATERAL
+- 9702_2004MJ_06_q08 [ms] COLLATERAL
+- 9702_2004MJ_06_q13 [ms] COLLATERAL
+- 9702_2004ON_02_q07 [q] COLLATERAL
+- 9702_2004ON_03_q01 [q] expected
+- 9702_2004ON_04_q02 [q] expected
+- 9702_2004ON_04_q06 [q+ms] expected
+- 9702_2004ON_05_q01 [ms] expected
+- 9702_2004ON_05_q02 [ms] COLLATERAL
+- 9702_2004ON_06_q03 [q] COLLATERAL
+- 9702_2004ON_06_q11 [q+ms] COLLATERAL
+- 9702_2005MJ_02_q05 [q] COLLATERAL
+- 9702_2005MJ_02_q08 [q] COLLATERAL
+- 9702_2005MJ_03_q01 [ms] expected
+- 9702_2005MJ_04_q02 [q] COLLATERAL
+- 9702_2005MJ_04_q04 [q] COLLATERAL
+- 9702_2005MJ_05_q01 [ms] expected
+- 9702_2005MJ_06_q05 [q+ms] COLLATERAL
+- 9702_2006MJ_02_q02 [q] COLLATERAL
+- 9702_2006MJ_02_q08 [ms] COLLATERAL
+- 9702_2006MJ_03_q01 [q+ms] COLLATERAL
+- 9702_2006MJ_04_q08 [q] COLLATERAL
+- 9702_2006MJ_05_q01 [q+ms] COLLATERAL
+- 9702_2006MJ_05_q02 [q] COLLATERAL
+- 9702_2006MJ_06_q07 [q+ms] COLLATERAL
+- 9702_2006MJ_06_q11 [ms] COLLATERAL
+- 9702_2006MJ_06_q12 [ms] COLLATERAL
+- 9702_2006ON_02_q03 [q+ms] COLLATERAL
+- 9702_2006ON_02_q04 [q] COLLATERAL
+- 9702_2006ON_02_q06 [q+ms] COLLATERAL
+- 9702_2006ON_04_q03 [ms] COLLATERAL
+- 9702_2006ON_04_q08 [q] COLLATERAL
+- 9702_2006ON_06_q06 [q+ms] COLLATERAL
+
+## gone (passed)
+
+- 9702_2002ON_06_q11 verify: 11(a): missing 0.0% extra 1.4%
+- 9702_2003MJ_05_q01 flag.flag: no mark scheme for 1(a)(i), 1(a)(ii), 1(a)(iii)
+- 9702_2003MJ_05_q01 ms_align: 1(a)(i) 1(a)(ii) 1(a)(iii)
+- 9702_2003ON_05_q01 ms_align: 1(e)(parent)
+- 9702_2004MJ_05_q01 ms_align: 1(a)(vii)
+- 9702_2005MJ_05_q01 ms_align: 1(f)(iii)
+- 9702_2005MJ_05_q01 ms_sweep: code in answer A1
+- 9702_2005MJ_05_q01 ms_sweep: code in answer A2
+- 9702_2005MJ_05_q01 ms_sweep: code in answer A3
+- 9702_2005MJ_05_q01 ms_sweep: code in answer B1
+- 9702_2005MJ_05_q01 ms_sweep: code in answer B2
+- 9702_2005MJ_05_q01 ms_sweep: code in answer B3
+- 9702_2005MJ_06_q04 verify: 4(b)(ii) ms: missing 0.0% extra 1.1%
+- 9702_2006MJ_05_q01 ms_align: 1(f)(ii) 1(g) 1(h)
+- 9702_2006ON_05_q01 ms_align: 1(e)
+

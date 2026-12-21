@@ -1327,7 +1327,7 @@
 "note": "extra 1.0-2.2 % ink, 0.0 % missing: our 11 pt Unicode text and the 1.3x '½' (628) vs the print - nothing missing",
 "pattern": null,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "9702_2002ON_06_q12",
@@ -1638,7 +1638,8 @@
 "status": "passed",
 "note": "planning criteria codes A1-B3 (2005 MJ 05 q2 now its own question, 2003 MJ 05 B3 after the alpha / beta fix): the answer's labels, as A0",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2003MJ_06",
@@ -1858,7 +1859,8 @@
 "status": "passed",
 "note": "(d1)-(f5) criterion lists marked under (d)/(e)/(f) (the criterion labels are now the part labels, 673): '(parent)' form as A4-A6",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2003ON_05_q01",
@@ -2132,6 +2134,18 @@
 "pattern": null,
 "from": "pass1",
 "pass2": "present"
+},
+{
+"qid": "9702_2004MJ_04_q07",
+"check": "verify",
+"detail": "7(c) ms: missing 0.0% extra 1.1%",
+"part": "7(c)",
+"blocking": false,
+"rid": "94adf6852e",
+"status": "passed",
+"note": "pass 3: 1% extra ink = the r82 '=' / bracket closing-up (679); rendered 2004 MJ 04 q7, 2005 MJ 02 q4: match the print",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2004MJ_04_q08",
@@ -2810,6 +2824,18 @@
 "pass2": "present"
 },
 {
+"qid": "9702_2004ON_06_q15",
+"check": "verify",
+"detail": "15(a)(ii) ms: missing 0.0% extra 1.0%",
+"part": "15(a)(ii)",
+"blocking": false,
+"rid": "b37251f097",
+"status": "passed",
+"note": "pass 3: 1% extra ink = the r82 '=' / bracket closing-up (679); rendered 2004 MJ 04 q7, 2005 MJ 02 q4: match the print",
+"pattern": null,
+"from": "pass2"
+},
+{
 "qid": "9702_2005MJ_01_q25",
 "check": "checks.figure",
 "detail": "9702_2005MJ_01_q25_figA: crop cut: 1 text line(s) half inside",
@@ -2860,6 +2886,18 @@
 "pattern": null,
 "from": "pass1",
 "pass2": "present"
+},
+{
+"qid": "9702_2005MJ_02_q04",
+"check": "verify",
+"detail": "4(a) ms: missing 0.0% extra 1.1%",
+"part": "4(a)",
+"blocking": false,
+"rid": "7fffe3228f",
+"status": "passed",
+"note": "pass 3: 1% extra ink = the r82 '=' / bracket closing-up (679); rendered 2004 MJ 04 q7, 2005 MJ 02 q4: match the print",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2005MJ_02_q05",
@@ -3105,7 +3143,8 @@
 "status": "passed",
 "note": "planning criteria codes A1-B3 (2005 MJ 05 q2 now its own question, 2003 MJ 05 B3 after the alpha / beta fix): the answer's labels, as A0",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2005MJ_05_q02",
@@ -3117,7 +3156,8 @@
 "status": "passed",
 "note": "planning criteria codes A1-B3 (2005 MJ 05 q2 now its own question, 2003 MJ 05 B3 after the alpha / beta fix): the answer's labels, as A0",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2005MJ_05_q02",
@@ -3129,7 +3169,8 @@
 "status": "passed",
 "note": "planning criteria codes A1-B3 (2005 MJ 05 q2 now its own question, 2003 MJ 05 B3 after the alpha / beta fix): the answer's labels, as A0",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2005MJ_05_q02",
@@ -3141,7 +3182,8 @@
 "status": "passed",
 "note": "planning criteria codes A1-B3 (2005 MJ 05 q2 now its own question, 2003 MJ 05 B3 after the alpha / beta fix): the answer's labels, as A0",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2005MJ_05_q02",
@@ -3153,7 +3195,8 @@
 "status": "passed",
 "note": "planning criteria codes A1-B3 (2005 MJ 05 q2 now its own question, 2003 MJ 05 B3 after the alpha / beta fix): the answer's labels, as A0",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2005MJ_05_q02",
@@ -3165,7 +3208,8 @@
 "status": "passed",
 "note": "planning criteria codes A1-B3 (2005 MJ 05 q2 now its own question, 2003 MJ 05 B3 after the alpha / beta fix): the answer's labels, as A0",
 "pattern": null,
-"from": "pass2"
+"from": "pass2",
+"pass2": "present"
 },
 {
 "qid": "9702_2005MJ_05_q02",
@@ -3230,7 +3274,7 @@
 "note": "extra 1.0-2.2 % ink, 0.0 % missing: our 11 pt Unicode text and the 1.3x '½' (628) vs the print - nothing missing",
 "pattern": null,
 "from": "pass1",
-"pass2": "present"
+"pass2": "gone"
 },
 {
 "qid": "9702_2005MJ_06_q05",
@@ -3283,6 +3327,18 @@
 "pattern": null,
 "from": "pass1",
 "pass2": "present"
+},
+{
+"qid": "9702_2006MJ_02_q01",
+"check": "verify",
+"detail": "1(b) ms: missing 0.0% extra 1.0%",
+"part": "1(b)",
+"blocking": false,
+"rid": "97c4779be8",
+"status": "passed",
+"note": "pass 3: 1% extra ink = the r82 '=' / bracket closing-up (679); rendered 2004 MJ 04 q7, 2005 MJ 02 q4: match the print",
+"pattern": null,
+"from": "pass2"
 },
 {
 "qid": "9702_2006MJ_02_q04",
