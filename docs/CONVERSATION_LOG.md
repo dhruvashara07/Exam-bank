@@ -1162,3 +1162,8 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   keyed on 'bold' failed because the token was not bold - print the token first.
 - Known (not in the round): 2003 ON 06 q6 [4] at the page foot (paper held), '(ii)1' sub-labels (3 q), 2004 MJ 06 'max 4'
   after an in-text code (2 q).
+- 2026-12-21 (same chat): round 82 = 10 ok, 7 wrong -> 677-682. Caught by marksum: the first planning-gap fix moved the
+  '[2]' mark of the 'A1' line into the text (2005 MJ / ON 05 q2 8-9 of 10) - fixed with its own function. Caught by the
+  re-render: 2004 MJ 05 first lines 4 pt right (10 -> 11 pt grow from the code), 2004 ON 05 q2 A3-B2 in A2's cell (paper
+  id '05' tested as '0'), 2003 MJ 03 '±1' tiny (fitz length bug after '±'). Lesson: fitz.get_text_length is wrong for
+  some non-Latin strings - sum per char. Pass 3 next (store.py question-side fixes), then round 83.

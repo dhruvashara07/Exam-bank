@@ -103,8 +103,13 @@ Read this first in every session. Update it before ending a session.
   collateral = the A7 classes themselves (+ 2003 ON 01 q39 / 2006 ON 01 q11 option metadata, 2020-25 table rows and
   2023 ON 11 q14 / 2024 FM 12 q20 options as text: drift to the current code, read - correct). 0 open.
   Round 82 (17 items) on https://claude.ai/artifact/8YDJDKJCXfURh5QFLnpTw8.
-  NEXT (pipeline): read round 82 (db_list feedback_r82), fix what is wrong as classes, approve A7 (not 2003 ON 06: q6 [4]
-  lost, known) + re-approve 2005 ON 03 / 05 and 2009 MJ 32 if ok; then the known A7 items (ERROR_PATTERNS 'KNOWN (A7').
+  2026-12-21: round 82 = 10 ok, 7 wrong -> 677-682 (± bar + char-by-char widths, question-side Greek size / subscripts /
+  solid grids, '=' column + bracket gaps < 2007, planning code gap 2003-06, page-top code point = own row, (d)(iii) tail
+  joins its cell). A7 practical + theory rebuilt: marksum all exact (2006 ON 03 prints none), theory 0 changed by the
+  last fixes, golden 0, freeze old = new. Question-side fixes (store.py) need run.py -> pass 3 on the Action.
+  NEXT (pipeline): pass 3 (A7 sessions + 2009-ON), read A7_pass3.md; round 83 = the 7 r82 wrong items re-shown (+ tell
+  Dhruv: A1/B2/C1... are Cambridge's marking-point codes, 1 mark each, the Marks column shows them; the 'double-spaced'
+  note meant the print leaves a blank line between every line); then approve A7 (not 2003 ON 06) + 2005 ON 03 / 05.
 
 ## Chemistry 0620 (started 2026-11-25) - plan: docs/CHEM_PLAN.md, entry: docs/START_HERE.md, steps: docs/PLAYBOOK.md
 - 2026-11-25: analysis + CHEM_PLAN.md (Dhruv's decisions D1-D4: Unicode like physics + LaTeX only where needed; MS columns

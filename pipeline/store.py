@@ -828,6 +828,20 @@ def unit(doc, pno, clip, figs, cstyle, store, docname, ctx=None):
                     o is not t and o.get('s', 11) >= 9.5 and 0 < o['y'] - t['y'] < 6 and 0 <= t['x'] - (o['x'] + o['w']) <= 12
                     and re.search(r'[A-Z]', o['t']) for o in u['text']):
                 t['t'] = '−'; t['y'] = round(t['y'] - 1.0, 2)
+    if docname == 'qp' and re.search(r'[/\\]9702[/\\]200[2-6]-', str(doc.name or '')):
+        for t in u['text']:               # (A7 r82, 2003 ON 03 'T' + 'o') a 1-2 letter word printed 9 pt, 2-4.5 pt under the
+            if 8.5 <= t.get('s', 11) <= 9.6 and len(t['t']) <= 2 and any(   # word it touches, is its subscript: our script size
+                    o is not t and o.get('s', 11) >= 10.5 and -0.5 <= t['x'] - (o['x'] + o['w']) <= 2.0
+                    and 1.5 <= t['y'] - o['y'] <= 4.5 for o in u['text']):   # (it showed as a big misplaced letter)
+                t['s'] = 7.7; t['w'] = round(t['w'] * 7.7 / 9.0, 2)
+        for t in u['text']:               # (A7 r82, 2003 MJ 05 q2 'gamma looks different') a Greek letter on a text line in the
+            if len(t['t']) == 1 and '\u0391' <= t['t'] <= '\u03c9':   # Symbol font: the line's size and our font, like alpha
+                ln_ = [o for o in u['text'] if o is not t and abs(o['y'] - t['y']) < 0.8 and o.get('s', 11) >= 10]
+                if ln_ and t.get('s', 11) < 10 and t.get('s', 11) >= 8.5:
+                    s0_ = max(o['s'] for o in ln_)
+                    t['w'] = round(t['w'] * s0_ / t['s'], 2); t['s'] = s0_
+                if t.get('f') == 'symbol':
+                    t['f'] = 'sans'
     if not u['glyphs']:
         del u['glyphs']
     ctx = ctx or {}
@@ -1548,6 +1562,9 @@ def save_figure(f, q, meta, qdoc, store):
                  f' data-measure="{str(measure).lower()}" data-source="{label["source"]["paper"]} {label["source"]["session"]} p{f["page"]}"')
         svg = re.sub(r'<svg ', '<svg' + attrs + ' ', svg, count=1)
         svg = re.sub(r'(<svg[^>]*>)', r'\1' + f'<title>{f["id"]}</title><desc>{json.dumps(label)}</desc>', svg, count=1)
+        if re.match(r'9702_200[2-6]', f['id']) and re.search(r'_grid\d*$', f['id']):
+            svg = re.sub(r' stroke-dasharray="[.\d]+,[.\d]+"', '', svg)   # (A7 r82, 2004 ON 05 'grid looks faint, redraw it like
+            #   the others'): 2004-05 grids are printed in dots - solid lines at the print's widths, as every other grid
         open(os.path.join(store, 'figures', name), 'w').write(svg)
     label['file'] = name
     if clash:

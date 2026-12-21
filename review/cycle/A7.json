@@ -65,6 +65,30 @@
    "fix": "",
    "found_by": "claude",
    "at": "2026-12-20T17:28:48+00:00"
+  },
+  {
+   "pattern": "680",
+   "kind": "new",
+   "what": "planning code gap fix moved the [2] mark of the A1 line into the text (marksum 8/10)",
+   "fix": "own function _alev06_plan, marks keep their column",
+   "found_by": "claude",
+   "at": "2026-12-21T07:40:54+00:00"
+  },
+  {
+   "pattern": "681",
+   "kind": "new",
+   "what": "page-top code point joined into the row above (paper id 05 tested as 0)",
+   "fix": "paper number test + codes as item starts",
+   "found_by": "claude",
+   "at": "2026-12-21T07:40:54+00:00"
+  },
+  {
+   "pattern": "677",
+   "kind": "new",
+   "what": "'±1' squeezed",
+   "fix": " fitz length drops text after ±:widths char by char (_hw)",
+   "found_by": "claude",
+   "at": "2026-12-21T07:40:54+00:00"
   }
  ],
  "tokens": [],
@@ -152,6 +176,30 @@
   {
    "at": "2026-12-20T18:42:39+00:00",
    "task": "phase A7 review"
+  },
+  {
+   "at": "2026-12-21T07:25:32+00:00",
+   "task": "round 82 answers: 7 wrong"
+  },
+  {
+   "at": "2026-12-21T07:31:43+00:00",
+   "task": "r82 fixes: rebuild + renders"
+  },
+  {
+   "at": "2026-12-21T07:40:54+00:00",
+   "task": "error A7 --pattern"
+  },
+  {
+   "at": "2026-12-21T07:40:54+00:00",
+   "task": "error A7 --pattern"
+  },
+  {
+   "at": "2026-12-21T07:40:54+00:00",
+   "task": "error A7 --pattern"
+  },
+  {
+   "at": "2026-12-21T07:40:54+00:00",
+   "task": "r82 fixed (677-682), push + pass 3"
   }
  ]
 }

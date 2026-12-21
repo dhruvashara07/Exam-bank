@@ -2569,3 +2569,23 @@ KNOWN (A7, not in the round): 2003 ON 06 q6 (c) '[4]' printed at the page foot (
 the (b)(i) row (text and marks whole); 2004 MJ 06 q4 / q12 '(B1) – max 4)' after an in-text code: 'max' sits in Marks and
 the '4' is lost (2 questions); cosmetic: 2004 MJ 03 'Curved trend ...' (page-top continuation) in the Quality row,
 planning q2 lists joined where a short printed line ends in lower case (2004 MJ 05, 2005 MJ 05 'when not in use do not').
+677. (r82, 2003 MJ 03 / 2009 ON 31) '+' with a filled bar drawn under it is '±' (_al_plusbar, 9702 <= 2009); fitz's helv
+     length drops what follows '±' ('±1' = width of '±', squeezed to a tiny '±1') and gives 'θ' a space's width ('Δθto'):
+     widths are summed char by char (_hw; _alev03_pre's word-width pass too).
+678. (r82, 2003 MJ 05 q2 'γ looks different', 2003 ON 03 'subscript weird', question side, store.py 9702 2002-06) a single
+     Greek letter on a text line in 8.5-10 pt is the line's size and sans; an 8.5-9.6 pt 1-2 char token 1.5-4.5 pt under
+     the word before it is a subscript (7.7 pt). Dotted grids (_gridN figures 2002-06) are drawn solid (r82 2004 ON 05
+     'faint grid'). Needs run.py of the sessions (pass 3).
+679. (r82, 2004 MJ 06 q7 'space after force on particle, equations odd', theory < 2007, _al06_eq) a stacked '=' column
+     printed 25+ pt after its words moves 8 pt after them; a lone '(' / ')' 1.5-4.5 pt from its word closes up; a single
+     Greek letter keeps 1 pt before the next word.
+680. (r82, 2005 MJ 05 q2 'too much space after A B C D', _alev06_plan) the 2003-06 planning question (paper 5 q2): the
+     text column moves to 8 pt after the widest code ('2  A1 ...': the question number before the code is skipped; the
+     '[n]' marks keep their column - the first try moved '[2]' into the text: Marks 8 of 10, caught by ms_marksum). A code
+     line's words grow 10 -> 11 pt from their own start, not the code's (2004 MJ 05: first lines 4 pt right of the rest).
+681. (2004 ON 05 q2, found on the re-render) a point that starts a new printed page ('A3 Measurement of P ... 1') was
+     joined into the row above (529 'a row with no label on a new page continues the row above'): its paper id '05' gave
+     '0' for the '3'/'5' test, and codes A1-D were no item starts; now a code point with its own mark starts its own row
+     (also 2003-05 q1 'Graph Plotting of points' / 'Line of best fit' rows of paper 3/5: 7 questions, each point one row).
+682. (r82, 2006 MJ 05 1(d)(iii) 'this belongs to the previous cell') a unit with the same label on the same page, directly
+     under the previous one, starting with a lower-case / reference word ('(d)(iii) gradient for m.') joins it.
