@@ -2579,6 +2579,20 @@ lists joined where a short printed line ends in lower case (2004 MJ 05, 2005 MJ 
 687. (2003 ON 06 q6, found on the round-84 picture) paper 6 2002-06: the next option's heading 'Option M / Medical Physics'
      at the top of its first page was a piece of the previous option's last question (17 questions, approved papers): a
      bold centred 'Option X' first line (+ the bold title under it) is above the content top (page_bounds).
+688. (r84, 2003 ON 04: 'all 3 figures need to be redrawn with high precision') the paper's 7 figures are low-resolution
+     pictures in Cambridge's PDF: drawn again as vector SVGs from measurements of the 300 dpi print (curves from their
+     equations / read-off points), pipeline/alevel_redraw/make_2003ON04.py -> <figure id>.svg, used by save_figure in
+     place of the picture ('redrawn': true). The figure's picture is printed as a column of tiles running past its crop
+     (clipped away): every tile of that column is the figure's - no unit picture (they were pictures of the page's text).
+     Other 9702 raster figures (2006 MJ 03 + 16 in 2011-2025) are sharp shaded drawings (gradients), kept as printed.
+689. (r84, 2003 ON 04 q4) 'resistance 1.5 k\x00, as shown in Fig.': a zero-width Helvetica code 0 made the rest of the
+     line glyph pictures (2002-06 now: a blank code); after a unit prefix k / M it is the ohm sign Cambridge's font
+     could not print (their PDF shows 'k,'). The 2003 footer code '9702/4/O/N03' (6 pt, 2 pt inside the content
+     bottom) was text in 4(b)(i): dropped (the content bottom unchanged - a footer bottom cut the pages' last answer
+     spaces, 2003 MJ 04 q5 lost a work band: caught by the height diff).
+690. (r84, 2003 ON 06 q6) 'Total 8' at 7 pt: our Total row took its size from the first word, a superscript '3'
+     (A-level: the first word of 10 pt or more); the '[4]' level with the footer is inside its piece (the box grows).
+     Kept as printed by Dhruv's choice: a '[n]' on its own line under the answer line (2002-2012, ~550 places).
 677. (r82, 2003 MJ 03 / 2009 ON 31) '+' with a filled bar drawn under it is '±' (_al_plusbar, 9702 <= 2009); fitz's helv
      length drops what follows '±' ('±1' = width of '±', squeezed to a tiny '±1') and gives 'θ' a space's width ('Δθto'):
      widths are summed char by char (_hw; _alev03_pre's word-width pass too).

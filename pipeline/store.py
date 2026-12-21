@@ -344,8 +344,12 @@ _BLANK_CC = {}
 def _blank_cc(page, font, c):
     """(A6 r76, 2007 ON 31 MS 1(e)) 9702 2007-09: a control code of a text font that prints nothing (TT800o00 0x02 after
     'm=', TT803o00 0x05 in 'A (V  -1)') made its whole line a row of glyph pictures (Times, letter-spaced). No ink: a space."""
-    if not OPT.ALEV_OLD or not c['c'] or ord(c['c'][0]) >= 32:
+    a06_ = bool(re.search(r'[/\\]9702[/\\]200[2-6]-', str(page.parent.name or '')))
+    if not (OPT.ALEV_OLD or a06_) or not c['c'] or ord(c['c'][0]) >= 32:
         return False
+    if a06_ and c['bbox'][2] - c['bbox'][0] < 0.1 and font.split('+')[-1] == 'Helvetica':
+        return True                       # (A7 r84, 2003 ON 04 q4 '1.5 k\x00, as shown in Fig.'): a code 0 of no width is no
+        #                                   picture - the line was kept as glyph pictures (its words were no text)
     k = (page.parent.name, page.number, tuple(round(v, 1) for v in c['bbox']))   # per place: one code can be ink here, blank there
     if k not in _BLANK_CC:
         r = fitz.Rect(c['bbox'])
@@ -670,6 +674,12 @@ def unit(doc, pno, clip, figs, cstyle, store, docname, ctx=None):
         if r.is_empty or r.width < (4 if MATHS and r.height >= 20 else 8) or r.height < 8 or not inside(r) or in_fig(r):
             #   (maths: a Venn letter pasted as a narrow image, 5-7 pt wide: 2020 ON 33 q8(b) lost R I O A T F C N, round 37)
             continue
+        if (OPT.ALEV_OLD or re.search(r'[/\\]9702[/\\]200[2-6]-', str(doc.name or ''))) and docname == 'qp' and any(
+                ((fitz.Rect(i2['bbox']).quad * m).rect & b_).get_area() > 4 for b_ in boxes for i2 in page.get_image_info()
+                if abs(i2['bbox'][0] - info['bbox'][0]) < 0.6 and abs(i2['bbox'][2] - info['bbox'][2]) < 0.6):
+            continue                          # (A7 r84, 2003 ON 04) a figure's picture is printed as a column of tiles that run
+            #                                   past its crop (clipped away): every tile of that column is the figure's, drawn
+            #                                   there - not a picture of the text it lies under
         if MATHS and info.get('width', 99) * info.get('height', 99) <= 16:
             continue                          # a 2x2 px mask stretched under a formula line (2022 ON 43 q5(c), M2 reasons):
             #                                   no picture - it made the cell a picture and broke the formula
@@ -851,12 +861,33 @@ def unit(doc, pno, clip, figs, cstyle, store, docname, ctx=None):
         bands = V5.answer_bands(u, {f['id']: f['size_pt'] for f in figs})
         if bands:
             u['answer'] = bands
-    if OPT.ALEV_OLD and any(re.search(r'[\x00-\x08\x0b\x0c\x0e-\x1f]', t['t']) for t in u['text']):
+    if OPT.ALEV_OLD or re.search(r'[/\\]9702[/\\]200[2-6]-', str(doc.name or '')):   # (A7 r84, 2003 ON 04 q4 '1.5 k\x00'): code 0 after a unit
+        for t in u['text']:                # prefix is the ohm sign (the PDF's font has no glyph for it: printed 'k,')
+            if '\x00' in t['t'] and re.search(r'(?:^|[\d\s])[kM]\x00', t['t']):
+                t['t'] = re.sub(r'(?<=[kM])\x00', 'Ω', t['t'])
+            elif t['t'].startswith('\x00'):
+                pv_ = [o for o in u['text'] if o is not t and abs(o['y'] - t['y']) < 1 and -0.5 <= t['x'] - (o['x'] + o['w']) <= 6.5
+                       and o['t'] in ('k', 'M')]
+                if pv_:                    # (the words after it move right by the sign's width)
+                    dw_ = round(0.77 * t.get('s', 11), 2)
+                    for o in u['text']:
+                        if abs(o['y'] - t['y']) < 1 and o['x'] > t['x'] + 0.5:
+                            o['x'] = round(o['x'] + dw_, 2)
+                    pv_[0]['t'] += 'Ω' + t['t'][1:]; pv_[0]['w'] = round(t['x'] + t['w'] - pv_[0]['x'] + dw_, 2); t['t'] = ''
+        u['text'] = [t for t in u['text'] if t['t']]
+    if (OPT.ALEV_OLD or re.search(r'[/\\]9702[/\\]200[2-6]-', str(doc.name or ''))) and any(re.search(r'[\x00-\x08\x0b\x0c\x0e-\x1f]', t['t']) for t in u['text']):
         u['text'] = [dict(t, t=re.sub(r'[\x00-\x08\x0b\x0c\x0e-\x1f]', '', t['t'])) for t in u['text']]   # (blank codes, _blank_cc)
         u['text'] = [t for t in u['text'] if t['t']]
     right = max([t['x'] + t['w'] for t in u['text'] if not t.get('dir')] + [u['w']])
     if right > u['w']:                     # text running past the cut's edge: widen the piece to hold it
         u['w'] = round(right + 1, 2)
+    if docname == 'qp' and re.search(r'[/\\]9702[/\\]200[2-6]-', str(doc.name or '')):
+        u['text'] = [t for t in u['text'] if not (re.fullmatch(r'9702/\d{1,2}/[A-Z]/[A-Z]{1,2}\d\d', t['t']) and t.get('s', 11) < 8)]
+        #   (A7 r84) the page footer '9702/4/O/N03' (6 pt, 2003) inside the piece's box: it was printed after 4(b)(i)'s [4]
+    low_ = max([t['y'] + 0.3 * t.get('s', 11) for t in u['text'] if re.fullmatch(r'\[\d{1,2}\]', t['t'])] + [0])
+    if docname == 'qp' and _sj_c_.is_alevel(_sj_c_.path_syl(doc.name) or '') and low_ > u['h']:
+        u['h'] = round(low_ + 1, 2)        # (A7 r84, 2003 ON 06 q6) a '[4]' level with the footer: the piece holds it
+        u['src']['box'][3] = round(u['src']['box'][1] + u['h'], 2)
     return u
 
 
@@ -1548,7 +1579,17 @@ def save_figure(f, q, meta, qdoc, store):
              'size_pt': [round(b.width, 2), round(b.height, 2)], 'size_mm': [round(b.width * PT2MM, 2), round(b.height * PT2MM, 2)],
              'measure': measure, 'scale_note': scale_note(pg, b),
              'source': {'paper': meta['paper_code'], 'session': f"{meta['session']} {meta['year']}", 'page': f['page'], 'box': [round(v, 2) for v in b]}}
-    if imgs:
+    rd_ = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'alevel_redraw', f['id'] + '.svg')
+    if imgs and os.path.exists(rd_):            # (A7 r84, Dhruv: 'redraw the figure with high precision') a blurry printed
+        name = f['id'] + '.svg'                 # picture drawn again by hand as a vector figure of the same size
+        label['kind'] = 'vector'; label['redrawn'] = True
+        svg = open(rd_).read()
+        attrs = (f' data-id="{f["id"]}" data-width-mm="{label["size_mm"][0]}" data-height-mm="{label["size_mm"][1]}"'
+                 f' data-measure="{str(measure).lower()}" data-source="{label["source"]["paper"]} {label["source"]["session"]} p{f["page"]}"')
+        svg = re.sub(r'<svg ', '<svg' + attrs + ' ', svg, count=1)
+        svg = re.sub(r'(<svg[^>]*>)', r'\1' + f'<title>{f["id"]}</title><desc>{json.dumps(label)}</desc>', svg, count=1)
+        open(os.path.join(store, 'figures', name), 'w').write(svg)
+    elif imgs:
         name = f['id'] + '.png'
         pg.get_pixmap(clip=b, dpi=300).save(os.path.join(store, 'figures', name))
     else:

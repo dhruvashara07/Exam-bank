@@ -116,7 +116,12 @@ Read this first in every session. Update it before ending a session.
   2002-06 papers 2-6: only 9 questions changed (all checked by render); approvals revoked for 2003 MJ 04, 2003 ON 04,
   2004 MJ 04, 2004 MJ 06, 2004 ON 06 (+ 2003 ON 06 held). 687: 'Option M' headings in 17 paper-6 questions (2002 MJ /
   ON, 2003 ON, 2004 ON, 2006 MJ 06 revoked). Golden 0, freeze identical. Round 84 (10 items) on the review page.
-  NEXT (pipeline): read round 84; approve the 9 pending A7 papers when ok (9702_2002MJ_06 2002ON_06 2003MJ_04 2003ON_04
+  2026-12-22: round 84 = 7 ok, 3 wrong (2003 ON 04 q4/q5 'redraw the figures', footer code; 2003 ON 06 q6 tiny
+  Total, [4] cut) -> 688-690: the 7 blurry figures of 2003 ON 04 redrawn as vector (pipeline/alevel_redraw), Ω,
+  footer, Total size. Dhruv: '[n]' on its own line stays as printed; 'redraw all 25 raster figures' - checked: only
+  the 7 of 2003 ON 04 are blurry, the other 18 are sharp shaded drawings (told him). run.py on all 2002-06 papers:
+  only 2003 ON 04 / 06 changed (+ tiny MS drift). Golden 0, freeze identical. Round 85 (5 items).
+  NEXT (pipeline): read round 85; approve the 9 pending A7 papers when ok (9702_2002MJ_06 2002ON_06 2003MJ_04 2003ON_04
   2003ON_06 2004MJ_04 2004MJ_06 2004ON_06 2006MJ_06); then the next batch in docs/ALEVEL_PLAN.md.
 
 ## Chemistry 0620 (started 2026-11-25) - plan: docs/CHEM_PLAN.md, entry: docs/START_HERE.md, steps: docs/PLAYBOOK.md

@@ -1171,3 +1171,8 @@ the other open items (see earlier entries) still wait for approval; hourly task 
 - 2026-12-21: known A7 items fixed (683-686). The re-render found an approved question garbled (2004 ON 06 q3 '3.1 × 10^19':
   Symbol '×' moved with the superscripts) - approved after rounds that never showed it. Lesson: after a fix, render every
   question it changed, also in approved papers, not only the round items. Round 84 next.
+- 2026-12-22: round 84 = 7 ok, 3 wrong -> 688-690 (2003 ON 04 figures redrawn as vector, Ω, footer code, Total size,
+  [4] crop). Asked Dhruv 2 questions: '[n]' alone under the answer line -> keep as printed; redraw 25 raster figures ->
+  'all'. My question was wrong: only 7 are blurry (2003 ON 04), 18 are sharp shaded drawings - told him, redrew the 7.
+  Lesson: look at the pictures before describing them in a question. A footer-bottom change shrank pieces (2003 MJ 04
+  q5 lost a work band) - caught by diffing unit heights after run.py, reverted to a token filter. Round 85.

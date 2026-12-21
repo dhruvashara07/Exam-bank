@@ -413,7 +413,9 @@ def _own_total(marks, info, rows):
         return None                                   # (5: maths Q | Answer | Marks | Partial | Guidance, 2026 MJ - no Total
         #                                               row at all was made for every 2026 MJ maths question, M2 reasons)
     ms0 = info['new_edges'][1]
-    tpl = next((dict(t) for v in rows for t in v['text'] if t.get('f')), {'s': 11.0, 'f': 'sans'})
+    tpl = next((dict(t) for v in rows for t in v['text'] if t.get('f') and (not MP.ALEVEL or t.get('s', 11) >= 10)),
+               {'s': 11.0, 'f': 'sans'})                # (A7 r84, 2003 ON 06 q6: the first word was a superscript '3' -
+    #                                                     'Total 8' came out at 7 pt)
     for k in ('i', 'c', 'role', 'u', 'dir'):
         tpl.pop(k, None)
     a = dict(tpl, t='Total', b=1, w=29.3, y=14.0); a['x'] = round(ms0 - 8 - a['w'], 2)

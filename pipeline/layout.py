@@ -144,10 +144,13 @@ def visible_lines(page, top, bottom):
                 continue
             x0, y0, x1, y1 = l['bbox']
             base = min(s['origin'][1] for s in spans)          # main baseline (subscripts sit lower)
-            mark_ = (x0 > 440 and y0 < bottom - 4 and re.fullmatch(r'\[\d{1,2}\]', ''.join(s['text'] for s in spans).strip())
+            mark_ = (x0 > 440 and y0 < bottom and re.fullmatch(r'\[\d{1,2}\]', ''.join(s['text'] for s in spans).strip())
                      and subjects.is_alevel(subjects.path_syl(page.parent.name) or ''))
             if (y0 < top - 2 or (y1 > bottom + 2 and base > bottom + 0.5) or x1 < CONTENT_X0 or x0 > CONTENT_X1) and not mark_:
                 continue      # (A7, 2003 ON 06 q6) a '[4]' printed level with the footer, right of it, is the part's mark
+            if y0 > 760 and re.fullmatch(r'9702/\d{1,2}/[A-Z]/[A-Z]{1,2}\d\d', ''.join(s['text'] for s in spans).strip()):
+                continue      # (A7 r84) the footer '9702/4/O/N03' (2003) 2 pt inside the content bottom: it was in 2003 ON 04
+                #               4(b)(i) - the bottom stays where it was (a footer bottom cut the pages' last answer spaces)
             if ''.join(s['text'] for s in spans).strip() == '.' and y0 > page.rect.height - 70 and _chem_pre05(page):
                 continue          # (C8) a stray '.' at the foot of 2004 ON 03 pages: the next part's text began '. (b) (i)'
             if _chem_pre05(page) and any(s['text'].strip() and set(s['text'].strip()) <= set('\x01\x02\x03\x04') for s in spans):
