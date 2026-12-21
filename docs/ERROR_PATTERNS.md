@@ -2564,11 +2564,21 @@ schemes rendered (ms_compare --zoom, left half) and read after every change (r1 
 676. (theory 2002-06) 'Option M – Medical Physics' (the next option's heading) under a question's last row dropped
      (28 questions of paper 6); 'Al' / '(Al)' printed for A1 is the code; a word before a dotted leader keeps its own
      width (it took a dot's width per letter: 'energy', 'reduced' squeezed, 22 questions); 'max n' after '–' stays text.
-KNOWN (A7, not in the round): 2003 ON 06 q6 (c) '[4]' printed at the page foot (y 795) is lost on the question side (4 of
-8 - paper held); '(ii)1' / '(ii)2' sub-labels (2003 ON 04 q5, 2004 MJ 04 q8, 2004 ON 06 q5): the (b)(ii) scheme shows in
-the (b)(i) row (text and marks whole); 2004 MJ 06 q4 / q12 '(B1) – max 4)' after an in-text code: 'max' sits in Marks and
-the '4' is lost (2 questions); cosmetic: 2004 MJ 03 'Curved trend ...' (page-top continuation) in the Quality row,
-planning q2 lists joined where a short printed line ends in lower case (2004 MJ 05, 2005 MJ 05 'when not in use do not').
+KNOWN (A7, still open, cosmetic): 2004 MJ 03 'Curved trend ...' (page-top continuation) in the Quality row; planning q2
+lists joined where a short printed line ends in lower case (2004 MJ 05, 2005 MJ 05 'when not in use do not').
+683. (A7 known, 2003 ON 06 q6) a '[4]' printed level with the page footer, right of it (y 795, footer at 800), was cut with the
+     footer (question 4 of 8): visible_lines keeps a right-hand '[n]' line that starts above the content bottom (A-level).
+684. (A7 known, 2003 ON 04 q4/q5, 2003 MJ 04 q6, 2004 MJ 04 q8, 2004 ON 06 q3/q5) numbered items of a part printed glued to
+     its label: '(ii)1', '(i)2' - ms.py reads '(ii)1' as the roman label (the scheme was in the part above: (b)(ii) in
+     (b)(i), or all of (b) in (b)); ms_layout: '(ii)1' -> label '(ii)' + item '1' in the text; '(ii)2' -> item '2' only
+     (the same part: no second label). '3 (a)(i)' as one word is a letter + roman label for 2002-06 too (2004 ON 06 q3, q11).
+685. (2004 ON 06 q3, found on the re-render) '3.1 × 10^19' garbled: the Symbol-font '×' (10 pt, 2 pt above its line) went
+     with the superscripts' line: an operator 1-3.2 pt above an 11 pt word next to it sits on that line, at its size (<2007).
+686. (A7 known, 2004 MJ 06 q4) '(any sensible suggestion (B1) with ... comment (B1) – max 4)': a bracketed note line ending
+     'n)' is text - its '(B1)' no code (codes column), its '4)' no part total (it was dropped).
+687. (2003 ON 06 q6, found on the round-84 picture) paper 6 2002-06: the next option's heading 'Option M / Medical Physics'
+     at the top of its first page was a piece of the previous option's last question (17 questions, approved papers): a
+     bold centred 'Option X' first line (+ the bold title under it) is above the content top (page_bounds).
 677. (r82, 2003 MJ 03 / 2009 ON 31) '+' with a filled bar drawn under it is '±' (_al_plusbar, 9702 <= 2009); fitz's helv
      length drops what follows '±' ('±1' = width of '±', squeezed to a tiny '±1') and gives 'θ' a space's width ('Δθto'):
      widths are summed char by char (_hw; _alev03_pre's word-width pass too).

@@ -38,10 +38,8 @@
   }
  ],
  "review": {
-  "reasons": [
-   "no mark scheme for 8(b)(ii)"
-  ],
-  "status": "flagged"
+  "reasons": [],
+  "status": "auto"
  },
  "parts": [
   {
@@ -152,16 +150,10 @@
      "mark_scheme": [
       {
        "label": "8(b)(i)",
-       "text": "(i)\nKr and U on right of peak in correct relative positions\n-10\n(ii)1 binding energy of U-235 = 2.8649 x 10\nJ\n-10\nbinding energy of Ba-144 = 1.9211 x 10\nJ\n-10\nbinding energy of Kr-90 = 1.2478 x 10\nJ\n-11\nenergy release = 3.04 x 10\nJ\n(-1 if 1 or 2 s.f.)\n2\n2 E = mc\n-11\n8 2\n-28\nm = (3.04 x 10\n)/3.0 x 10 ) = 3.38 x 10\nkg\n(ignore s.f.)",
+       "text": "(i)\nKr and U on right of peak in correct relative positions",
        "codes": [
         "B1",
-        "[1]",
-        "C2",
-        "A1",
-        "[3]",
-        "C1",
-        "A1",
-        "[2]"
+        "[1]"
        ],
        "segments": [
         {
@@ -170,7 +162,7 @@
           36.0,
           491.8,
           559.0,
-          580.3
+          504.4
          ]
         }
        ]
@@ -234,6 +226,31 @@
      "text": "The binding energy per nucleon of each nucleus is as follows.\n1.2191 × 10–12J\n235\n92U:\n1.3341 × 10–12J\n144\n56Ba:\n1.3864 × 10–12J\n90\n36Kr:\nUse these data to calculate\n1.\nthe energy release in this fission reaction (give your answer to three significant\nfigures),\nenergy  =  ........................................ J  [3]\n2.\nthe mass equivalent of this energy.\nmass  =  ........................................ kg  [2]",
      "marks": 5,
      "path": "8(b)(ii)",
+     "mark_scheme": [
+      {
+       "label": "8(b)(ii)",
+       "text": "-10\n(ii)1 binding energy of U-235 = 2.8649 x 10\nJ\n-10\nbinding energy of Ba-144 = 1.9211 x 10\nJ\n-10\nbinding energy of Kr-90 = 1.2478 x 10\nJ\n-11\nenergy release = 3.04 x 10\nJ\n(-1 if 1 or 2 s.f.)\n2\n2 E = mc\n-11\n8 2\n-28\nm = (3.04 x 10\n)/3.0 x 10 ) = 3.38 x 10\nkg\n(ignore s.f.)",
+       "codes": [
+        "C2",
+        "A1",
+        "[3]",
+        "C1",
+        "A1",
+        "[2]"
+       ],
+       "segments": [
+        {
+         "page": 4,
+         "bbox": [
+          36.0,
+          504.4,
+          559.0,
+          580.3
+         ]
+        }
+       ]
+      }
+     ],
      "content": [
       {
        "type": "text",

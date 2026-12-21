@@ -825,6 +825,7 @@ def structured_rows_columns(doc):
     MATHS, mr, qoff = _maths(doc), None, 0
     CHEM_ = subjects.is_chem(subjects.path_syl(doc.name) or "")   # chemistry-only label rules (427)
     ALEV_ = subjects.is_alevel(subjects.path_syl(doc.name) or "")
+    al06_ = ALEV_ and bool(re.search(r'/200[2-6]-[A-Z]{2}/ms', doc.name or ''))
     plan16_ = ALEV_ and bool(re.search(r'/(200[7-9]|201[0-6])-[A-Z]{2}/ms_(?:5\d|05)', doc.name or ''))   # 9702 planning MS 2010-2016 (526)
     old09_ = int((re.search(r'/((?:19|20)\d\d)-', doc.name or '') or [0, '9999'])[1]) < 2009
     old10_ = 2007 <= int((re.search(r'/((?:19|20)\d\d)-', doc.name or '') or [0, '9999'])[1]) < 2010
@@ -879,7 +880,8 @@ def structured_rows_columns(doc):
                 continue      # (9702 A4, 518) '(g) | (i) Limitations | (ii) Improvements': the table's head, not a label (row 2(g))
             m = re.fullmatch(r'(\d{1,2})\(([a-p])\)[–-]\(([a-p])\)', w)         # '4(a)–(g)'
             m2 = re.fullmatch(r'\(([a-p])\)[–-]?\(([a-p])\)', w)                # '(h)(l)' = (h) to (l)
-            m3 = re.fullmatch(r'\(([a-p])\)\(((?:i|ii|iii|iv|v|vi|vii|viii))\)', w) if (CHEM_ and pre09_l and old09_) or plan16_ else None
+            m3 = re.fullmatch(r'\(([a-p])\)\(((?:i|ii|iii|iv|v|vi|vii|viii))\)', w) if (CHEM_ and pre09_l and old09_) or plan16_ or al06_ \
+                else None         # (A7) 9702 2002-06: '3 (a)(i)' as one word (2004 ON 06 q3)
             if CHEM_ and pre09_l and old09_ and w == 'Question' and x0 <= OLD_L[1]:
                 # chemistry 2005 ON 03 (C7, 457): 'Question 1' heading lines, labels '(a)(i)' as one word
                 nq = [v for v in words if abs(v[1] - y0) < 3 and x1 < v[0] < x1 + 60 and re.fullmatch(r'\d{1,2}', v[4])]
@@ -914,6 +916,8 @@ def structured_rows_columns(doc):
                 toks.append((y0, 'r', w[1:-1]))                          # a roman part printed in the letter column
             elif OLD_R[0] <= x0 <= OLD_R[1] and re.fullmatch(r'\([ivx]+\)', w):
                 toks.append((y0, 'r', w[1:-1]))
+            elif ALEV_ and OLD_L[0] <= x0 <= OLD_R[1] + 4 and re.fullmatch(r'\((?:i|ii|iii|iv|v|vi)\)[1-3]', w):
+                toks.append((y0, 'r', w[1:w.index(')')]))   # (A7) 9702 2003-04 '(ii)1': item 1 of (b)(ii) (its '2' is text)
             elif CHEM_ and old05_ and OLD_R[0] <= x0 <= OLD_R[1] + 25 and re.fullmatch(r'\((ii|iii|iv|v|vi|vii)\)[A-Za-z]\w*', w):
                 toks.append((y0, 'r', re.match(r'\(([ivx]+)\)', w).group(1)))   # (C8) '(iii)from' as one word (2004 ON 03 4(b))
         if MATHS:

@@ -106,6 +106,20 @@ def page_bounds(page):
                 #   had NO questions, 2023 MJ 33, M2 reasons)
             if y0 < 58 and y1 < 72 and re.fullmatch(r'\d{1,2}', t) and 240 < x0 < 360:   # page number (lower when a barcode sits above it)
                 top = max(top, y1 + 4)
+    if subjects.is_alevel(subjects.path_syl(page.parent.name) or '') and re.search(r'[/\\]200[2-6]-[A-Z]{2}[/\\]qp_0?6\b', page.parent.name or ''):
+        ls_ = sorted([l for b in page.get_text('dict')['blocks'] if b['type'] == 0 for l in b['lines']
+                      if ''.join(s['text'] for s in l['spans']).strip() and top - 2 <= l['bbox'][1] < bottom
+                      and l['bbox'][0] < 500], key=lambda l: l['bbox'][1])        # ('For Examiner's Use' in the margin)
+        if ls_ and re.fullmatch(r'Option [A-Z]', ''.join(s['text'] for s in ls_[0]['spans']).strip()) \
+                and 150 < ls_[0]['bbox'][0] < 330 and all(s['flags'] & 16 for s in ls_[0]['spans'] if s['text'].strip()):
+            hy_ = ls_[0]['bbox'][3]               # (A7, 9702 2002-06 paper 6) 'Option M / Medical Physics' at the top of the
+            for l in ls_[1:]:                     # option's first page: a heading, no question's (it was the end of the
+                if l['bbox'][1] - hy_ < 30 and 120 < l['bbox'][0] < 330 and all(   # previous option's last question)
+                        s['flags'] & 16 for s in l['spans'] if s['text'].strip()):
+                    hy_ = l['bbox'][3]
+                else:
+                    break
+            top = max(top, hy_ + 3)
     if len(_BOUNDS) > 4000:
         _BOUNDS.clear()
     _BOUNDS[key] = (top, bottom)
@@ -130,8 +144,10 @@ def visible_lines(page, top, bottom):
                 continue
             x0, y0, x1, y1 = l['bbox']
             base = min(s['origin'][1] for s in spans)          # main baseline (subscripts sit lower)
-            if y0 < top - 2 or (y1 > bottom + 2 and base > bottom + 0.5) or x1 < CONTENT_X0 or x0 > CONTENT_X1:
-                continue
+            mark_ = (x0 > 440 and y0 < bottom - 4 and re.fullmatch(r'\[\d{1,2}\]', ''.join(s['text'] for s in spans).strip())
+                     and subjects.is_alevel(subjects.path_syl(page.parent.name) or ''))
+            if (y0 < top - 2 or (y1 > bottom + 2 and base > bottom + 0.5) or x1 < CONTENT_X0 or x0 > CONTENT_X1) and not mark_:
+                continue      # (A7, 2003 ON 06 q6) a '[4]' printed level with the footer, right of it, is the part's mark
             if ''.join(s['text'] for s in spans).strip() == '.' and y0 > page.rect.height - 70 and _chem_pre05(page):
                 continue          # (C8) a stray '.' at the foot of 2004 ON 03 pages: the next part's text began '. (b) (i)'
             if _chem_pre05(page) and any(s['text'].strip() and set(s['text'].strip()) <= set('\x01\x02\x03\x04') for s in spans):

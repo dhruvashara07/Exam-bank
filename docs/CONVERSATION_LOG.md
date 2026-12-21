@@ -1168,3 +1168,6 @@ the other open items (see earlier entries) still wait for approval; hourly task 
   id '05' tested as '0'), 2003 MJ 03 '±1' tiny (fitz length bug after '±'). Lesson: fitz.get_text_length is wrong for
   some non-Latin strings - sum per char. Pass 3 next (store.py question-side fixes), then round 83.
 - 2026-12-21: round 83 = 8 ok. A7 approved (55 papers) + 2009 ON 31 re-approved; 2003 ON 06 held for its q6 [4].
+- 2026-12-21: known A7 items fixed (683-686). The re-render found an approved question garbled (2004 ON 06 q3 '3.1 × 10^19':
+  Symbol '×' moved with the superscripts) - approved after rounds that never showed it. Lesson: after a fix, render every
+  question it changed, also in approved papers, not only the round items. Round 84 next.

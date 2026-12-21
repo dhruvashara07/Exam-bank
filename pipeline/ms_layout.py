@@ -1968,7 +1968,8 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
     if pre09:                                     # 2008: codes printed '[B1]'
         units = [dict(u, text=[dict(t, t=t['t'][1:-1], w=round(6.73 * (len(t['t']) - 2), 2))
                                if re.fullmatch(r'\[[ABCM]\d{1,2}\]', t['t']) else t for t in u['text']]) for u in units]
-    code_xs = [t['x'] / u['w'] for u in units for t in u['text'] if CODE.match(t['t']) and t['x'] > 0.5 * u['w']] if pre09 else []
+    code_xs = [t['x'] / u['w'] for u in units for t in u['text'] if CODE.match(t['t']) and t['x'] > 0.5 * u['w']
+               and not (MP.ALEVEL and t.get('nomark'))] if pre09 else []     # (A7: '(B1)' inside a bracketed note is text)
     if MP.ALEVEL and _Y0(q) <= int(q['id'].split('_')[1][:4]) <= 2009 and q['id'].split('_')[2].lstrip('0')[0] in '35':
         code_xs = []                              # (A6 638) papers 3 / 5 mark with '[n]': 'B1' / 'A2' in a limitations or analysis
         #                                           table (2009 MJ 32 q2, 2008 MJ 05 q1) made a codes column - every word right of
@@ -2069,6 +2070,8 @@ def _old_rows(units, q, L=44.0, M=W - 44.0):
             ctot_x = min(bx_) - 0.01
 
     def part_total(t, u):                         # pre-2009 with codes: a bare number in the marks area is the part total
+        if MP.ALEVEL and t.get('nomark'):         # (A7, 2004 MJ 06 q4 '... (B1) – max 4)': the '4)' is the note's)
+            return False
         if ctot_x is not None:
             return t['x'] > ctot_x * u['w'] and bool(re.fullmatch(r'\[\d{1,2}\]', t['t']))
         if MP.CHEM and not code_xs:               # chemistry 2005 prints no codes: '[1]' per line is a mark (295)
@@ -6257,7 +6260,17 @@ def build(q, store):
     if MP.ALEVEL and int(q['id'].split('_')[1][:4]) <= 2009:
         uniq = [(r, _al_plusbar(dict(u, text=[dict(t) for t in u['text']]))) for r, u in uniq]
     if MP.ALEVEL and int(q['id'].split('_')[1][:4]) < 2007:
-        uniq = [(r, _al06_eq(u)) for r, u in uniq]    # (A7 r82)
+        def _op_base(u):                              # (A7, 2004 ON 06 q3 '3.1 × 10^19' garbled) an operator in the Symbol
+            tx_ = [dict(t) for t in u['text']]        # font (10 pt, 2 pt above the line) went with the line's superscripts:
+            for t in tx_:                             # it sits on its line, at the line's size
+                if t['t'] in ('×', '÷', '±', '≈') and 9.3 < t.get('s', 11) < 10.8:
+                    nb_ = [o for o in tx_ if o is not t and o.get('s', 11) >= 10.8 and 1.0 < o['y'] - t['y'] < 3.2
+                           and -25 < o['x'] - t['x'] < 25]
+                    if nb_:
+                        o_ = min(nb_, key=lambda o: abs(o['x'] - t['x']))
+                        t['y'] = o_['y']; t['s'] = o_.get('s', 11)
+            return dict(u, text=tx_)
+        uniq = [(r, _al06_eq(_op_base(u))) for r, u in uniq]    # (A7 r82)
     if MP.ALEVEL and int(q['id'].split('_')[1][:4]) < 2007 and (q.get('paper') or {}).get('paper') in (2, 4, 6):
         def _opt_head(u):                             # (A7) 'Option M – Medical Physics': the NEXT option's heading printed
             tx_ = u['text']                           # under a question's last row (paper 6 2003-06) - not its scheme
@@ -6270,7 +6283,24 @@ def build(q, store):
             for t in tx_:                             # (A7, 2004 ON 06 q2) 'Al' / '(Al)' printed for the code A1
                 if re.fullmatch(r'\(?Al\)?', t['t']) and t['x'] > 0.7 * u['w']:
                     t['t'] = t['t'].replace('Al', 'A1')
-            return dict(u, text=[t for t in tx_ if id(t) not in dr_]) if dr_ else u
+            for y_ in {round(t['y'], 1) for t in tx_ if t['t'] == 'max'}:   # (A7 known, 2004 MJ 06 q4) '(any sensible suggestion
+                ln_ = sorted([t for t in tx_ if abs(t['y'] - y_) < 1.5 and t.get('s', 11) >= 9], key=lambda t: t['x'])   # (B1)
+                if ln_ and ln_[0]['t'].startswith('(') and re.fullmatch(r'\d{1,2}\)', ln_[-1]['t']):   # with ... (B1) - max 4)':
+                    for t in ln_:                     # a note in brackets, its codes and 'max 4)' are text, no marks
+                        t['nomark'] = True
+            sp_ = []                                  # (A7 known) '(ii)1' / '(i)2': item 1 of (b)(ii) printed glued to its label:
+            for t in tx_:                             # the label is '(ii)', the '1' starts the text (2003 ON 04 q5, 2004 MJ 04 q8)
+                m_ = re.fullmatch(r'(\((?:i|ii|iii|iv|v|vi)\))([1-3])', t['t'])
+                if m_ and t['x'] < 0.3 * u['w']:
+                    w1_ = _hw(m_.group(1), t.get('s', 11)) * (1.06 if t.get('b') else 1.0)
+                    if m_.group(2) == '1':                # items 2, 3: the same part, no new label
+                        sp_.append(dict(t, t=m_.group(1), w=round(min(w1_, t['w'] - 2), 2)))
+                    sp_.append(dict(t, t=m_.group(2), x=round(t['x'] + t['w'] - _hw(m_.group(2), t.get('s', 11)), 2),
+                                    w=_hw(m_.group(2), t.get('s', 11))))
+                else:
+                    sp_.append(t)
+            tx_ = sp_
+            return dict(u, text=[t for t in tx_ if id(t) not in dr_])
         uniq = [(r, _opt_head(dict(u, text=[dict(t) for t in u['text']]))) for r, u in uniq]
     if MP.ALEVEL and _Y0(q) <= int(q['id'].split('_')[1][:4]) <= 2006 and (q.get('paper') or {}).get('paper') in (3, 5):
         uniq = _alev03_pre(uniq, q)                   # (A7) the 2003-06 practical tests' print forms

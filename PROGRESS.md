@@ -112,8 +112,12 @@ Read this first in every session. Update it before ending a session.
   now our sans (678, 55 q) + the r82 MS classes - read. Reasons: 261 passed, 18 verified, 9 known, 0 open.
   Round 83 (8 items: the 7 r82 fixes + 2009 ON 31 q1, approved paper changed by the '±' fix) on the review page.
   2026-12-21: round 83 = 8 ok, 0 wrong (closed). Approved 55 A7 papers + 2009 ON 31 again; 2003 ON 06 held (q6 [4]).
-  NEXT (pipeline): the known A7 items (ERROR_PATTERNS 'KNOWN (A7)': 2003 ON 06 q6 [4] lost -> then approve it; '(ii)1'
-  sub-labels 3 q; 2004 MJ 06 q4/q12 'max 4' after an in-text code), then the next batch in docs/ALEVEL_PLAN.md.
+  Known A7 items fixed (683-686: page-foot '[4]', '(ii)1' items, Symbol '×' line, '(B1) – max 4)' note); run.py on all
+  2002-06 papers 2-6: only 9 questions changed (all checked by render); approvals revoked for 2003 MJ 04, 2003 ON 04,
+  2004 MJ 04, 2004 MJ 06, 2004 ON 06 (+ 2003 ON 06 held). 687: 'Option M' headings in 17 paper-6 questions (2002 MJ /
+  ON, 2003 ON, 2004 ON, 2006 MJ 06 revoked). Golden 0, freeze identical. Round 84 (10 items) on the review page.
+  NEXT (pipeline): read round 84; approve the 9 pending A7 papers when ok (9702_2002MJ_06 2002ON_06 2003MJ_04 2003ON_04
+  2003ON_06 2004MJ_04 2004MJ_06 2004ON_06 2006MJ_06); then the next batch in docs/ALEVEL_PLAN.md.
 
 ## Chemistry 0620 (started 2026-11-25) - plan: docs/CHEM_PLAN.md, entry: docs/START_HERE.md, steps: docs/PLAYBOOK.md
 - 2026-11-25: analysis + CHEM_PLAN.md (Dhruv's decisions D1-D4: Unicode like physics + LaTeX only where needed; MS columns
