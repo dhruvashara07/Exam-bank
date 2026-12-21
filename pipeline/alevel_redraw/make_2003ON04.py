@@ -11,7 +11,7 @@ GREY = '#555555'
 
 
 def svg(w, h, body):
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="{w}pt" height="{h}pt" viewBox="0 0 {w} {h}">'
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="{w}" height="{h}" viewBox="0 0 {w} {h}">'
             f'<rect x="0" y="0" width="{w}" height="{h}" fill="#ffffff"/>{body}</svg>')
 
 

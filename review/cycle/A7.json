@@ -105,6 +105,14 @@
    "fix": "footer code dropped as a token, bottom unchanged",
    "found_by": "claude",
    "at": "2026-12-21T19:38:09+00:00"
+  },
+  {
+   "pattern": "691",
+   "kind": "new",
+   "what": "redrawn SVGs in pt units cut off in the Figures section",
+   "fix": "unitless sizes like every figure",
+   "found_by": "claude",
+   "at": "2026-12-21T19:52:30+00:00"
   }
  ],
  "tokens": [],
@@ -244,6 +252,10 @@
   {
    "at": "2026-12-21T19:38:09+00:00",
    "task": "r84 fixes 688-690, round 85 out"
+  },
+  {
+   "at": "2026-12-21T19:52:30+00:00",
+   "task": "error A7 --pattern"
   }
  ]
 }

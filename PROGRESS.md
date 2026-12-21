@@ -122,7 +122,9 @@ Read this first in every session. Update it before ending a session.
   the 7 of 2003 ON 04 are blurry, the other 18 are sharp shaded drawings (told him). run.py on all 2002-06 papers:
   only 2003 ON 04 / 06 changed (+ tiny MS drift). Golden 0, freeze identical. Round 85 (5 items).
   Approved the 7 round-84-ok papers (2002 MJ / ON 06, 2003 MJ 04, 2004 MJ 04 / 06, 2004 ON 06, 2006 MJ 06).
-  NEXT (pipeline): read round 85; approve 9702_2003ON_04 and 9702_2003ON_06 when ok (then all of A7 is approved);
+  Round 85: 2003 ON 06 q6 ok (approved); 2003 ON 04 x4 wrong - the Figures section showed the redrawn figures cut off
+  ('pt' sizes, 691). Round 86 (4 items).
+  NEXT (pipeline): read round 86; approve 9702_2003ON_04 when ok (then all of A7 is approved);
   then the next batch in docs/ALEVEL_PLAN.md.
 
 ## Chemistry 0620 (started 2026-11-25) - plan: docs/CHEM_PLAN.md, entry: docs/START_HERE.md, steps: docs/PLAYBOOK.md

@@ -2593,6 +2593,10 @@ lists joined where a short printed line ends in lower case (2004 MJ 05, 2005 MJ 
 690. (r84, 2003 ON 06 q6) 'Total 8' at 7 pt: our Total row took its size from the first word, a superscript '3'
      (A-level: the first word of 10 pt or more); the '[4]' level with the footer is inside its piece (the box grows).
      Kept as printed by Dhruv's choice: a '[n]' on its own line under the answer line (2002-2012, ~550 places).
+691. (r85, 2003 ON 04 'figures tab image looks broken') the redrawn SVGs gave width="432.5pt": shown alone (the review
+     page's Figures section, the site) 1 pt = 1.33 px - each figure enlarged and cut off at the right and bottom; our
+     figures give unitless sizes (1 unit = 1 pt = the viewBox). The question page was right (it scales the picture).
+     Check a new figure in the Figures section too, not only on the question page.
 677. (r82, 2003 MJ 03 / 2009 ON 31) '+' with a filled bar drawn under it is '±' (_al_plusbar, 9702 <= 2009); fitz's helv
      length drops what follows '±' ('±1' = width of '±', squeezed to a tiny '±1') and gives 'θ' a space's width ('Δθto'):
      widths are summed char by char (_hw; _alev03_pre's word-width pass too).
