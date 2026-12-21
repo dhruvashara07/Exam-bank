@@ -121,8 +121,9 @@ Read this first in every session. Update it before ending a session.
   footer, Total size. Dhruv: '[n]' on its own line stays as printed; 'redraw all 25 raster figures' - checked: only
   the 7 of 2003 ON 04 are blurry, the other 18 are sharp shaded drawings (told him). run.py on all 2002-06 papers:
   only 2003 ON 04 / 06 changed (+ tiny MS drift). Golden 0, freeze identical. Round 85 (5 items).
-  NEXT (pipeline): read round 85; approve the 9 pending A7 papers when ok (9702_2002MJ_06 2002ON_06 2003MJ_04 2003ON_04
-  2003ON_06 2004MJ_04 2004MJ_06 2004ON_06 2006MJ_06); then the next batch in docs/ALEVEL_PLAN.md.
+  Approved the 7 round-84-ok papers (2002 MJ / ON 06, 2003 MJ 04, 2004 MJ 04 / 06, 2004 ON 06, 2006 MJ 06).
+  NEXT (pipeline): read round 85; approve 9702_2003ON_04 and 9702_2003ON_06 when ok (then all of A7 is approved);
+  then the next batch in docs/ALEVEL_PLAN.md.
 
 ## Chemistry 0620 (started 2026-11-25) - plan: docs/CHEM_PLAN.md, entry: docs/START_HERE.md, steps: docs/PLAYBOOK.md
 - 2026-11-25: analysis + CHEM_PLAN.md (Dhruv's decisions D1-D4: Unicode like physics + LaTeX only where needed; MS columns
